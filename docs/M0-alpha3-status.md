@@ -1,0 +1,10 @@
+# M0-alpha3 — integrated scheduler reference fixture
+
+2026-12-09 (UTC+8). Partial local implementation against v0.11. Not a v0.12 release or full M0 acceptance.
+
+- Deterministic bounded event queue; exact integer world clock, distinct water/grain ledgers, field/owner/unit/frame checks, permission revalidation on execution, stable same-tick order, atomic advance, cancel, generation fencing, idempotency and rejected event receipts. Fixed synthetic world, trusted local roles.
+- Checkpoint and journal verification, pending-event replay, local outbox/inbox dedup, offline recovery to new file; forced exit before/after advance commit and before delivery acknowledgement. Schema3 incompatible with older databases; original alpha1/2 source and evidence preserved.
+- Run01 54/54 (9.300 s); run02 59/59 (9.352 s), including 23 alpha3 cases and 36 earlier regressions. Isolated venv on same host 59/59 (2.115 s). Python 3.13.5 SQLite 3.46.1 Linux, no third-party dependencies. Not cross-host CI.
+- Benchmark: five fresh-process and five same-process fresh DB repetitions, each 30 scheduled transfers and three advances, all identical verified checkpoint hash. Median subprocess wall 1.143717 s and in-process 0.129269 s. No equivalent A/B or OS cache control; not a performance improvement claim.
+- Archive SHA-256: `d5fc6511c397779cc01eccdfccb0f5be08ca59bf8b0b522ebb51976715cdba42` (40 files, 93438 bytes). Source, logs, prior archives and manifest in local ZIP; publication review pending. No source license selected. This note alone is not executable evidence.
+- All 331 formal E and 13 PLAY remain NOT_RUN. M0 pending: generic read/write sets and module dependency scheduling, continuous flux and source/sink transaction, resource reservations, dynamic field/frame integration, independent reproducibility and full gate review. Full-state JSON and replay on open are not scalable; current schema3 recovery uses full journal, not checkpoint-tail acceleration. No actual natural solver, production authentication, distributed delivery or power-loss guarantee. Do not advance to M1 before M0 review. Prior branches and main unchanged.
