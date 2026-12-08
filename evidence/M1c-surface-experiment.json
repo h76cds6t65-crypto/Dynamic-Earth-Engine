@@ -1,0 +1,1156 @@
+{
+  "two_cell": [
+    {
+      "dt_s": 1.0,
+      "a_kg": 65.8203125,
+      "b_kg": 34.1796875,
+      "head_difference_kg": 31.640625,
+      "analytic_difference_kg": 36.787944117144235,
+      "abs_error_kg": 5.147319117144235,
+      "balance_error_ng": 0
+    },
+    {
+      "dt_s": 0.5,
+      "a_kg": 67.180445790291,
+      "b_kg": 32.819554209709,
+      "head_difference_kg": 34.360891580582,
+      "analytic_difference_kg": 36.787944117144235,
+      "abs_error_kg": 2.427052536562236,
+      "balance_error_ng": 0
+    },
+    {
+      "dt_s": 0.25,
+      "a_kg": 67.803706522595,
+      "b_kg": 32.196293477405,
+      "head_difference_kg": 35.60741304519,
+      "analytic_difference_kg": 36.787944117144235,
+      "abs_error_kg": 1.1805310719542348,
+      "balance_error_ng": 0
+    }
+  ],
+  "grid": [
+    {
+      "level_mm": 1000,
+      "sea_cells": 4,
+      "basin_kg": 0.015,
+      "step_receipt": {
+        "status": "APPLIED",
+        "module": "HYD:surface-relaxation-v1",
+        "start": 0,
+        "end": 1000000000,
+        "rain_ng": 210000000000,
+        "sea_in_ng": 0,
+        "sea_out_ng": 5000000000,
+        "transfers": [
+          {
+            "source": "r0c2",
+            "destination": "r0c1",
+            "amount_ng": 1250000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r0c3",
+            "destination": "r0c2",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r0c4",
+            "destination": "r0c3",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c0",
+            "destination": "r1c0",
+            "amount_ng": 1250000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r1c2",
+            "destination": "r1c1",
+            "amount_ng": 1250000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r2c1",
+            "destination": "r1c1",
+            "amount_ng": 1250000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r1c3",
+            "destination": "r1c2",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c2",
+            "destination": "r2c2",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c4",
+            "destination": "r1c3",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c3",
+            "destination": "r2c3",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c0",
+            "destination": "r2c1",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c0",
+            "destination": "r2c0",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c1",
+            "destination": "r2c2",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c1",
+            "destination": "r2c1",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c3",
+            "destination": "r2c2",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c2",
+            "destination": "r2c2",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c4",
+            "destination": "r2c3",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c3",
+            "destination": "r2c3",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c4",
+            "destination": "r2c4",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c0",
+            "destination": "r3c1",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c0",
+            "destination": "r3c0",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c1",
+            "destination": "r3c2",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c1",
+            "destination": "r3c1",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c3",
+            "destination": "r3c2",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c2",
+            "destination": "r3c2",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c4",
+            "destination": "r3c3",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c3",
+            "destination": "r3c3",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c0",
+            "destination": "r4c1",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c1",
+            "destination": "r4c2",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c3",
+            "destination": "r4c2",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c4",
+            "destination": "r4c3",
+            "amount_ng": 1250000000,
+            "mode": "internal"
+          }
+        ],
+        "rounded_faces": 0,
+        "wet_cells": 24,
+        "stock_total_ng": 6000205000000000
+      },
+      "water_ng": {
+        "r0c0": 2000000000000000,
+        "r0c1": 2000000000000000,
+        "r0c2": 10000000000,
+        "r0c3": 10000000000,
+        "r0c4": 8750000000,
+        "r1c0": 2000000000000000,
+        "r1c1": 0,
+        "r1c2": 8750000000,
+        "r1c3": 8750000000,
+        "r1c4": 8750000000,
+        "r2c0": 8750000000,
+        "r2c1": 10000000000,
+        "r2c2": 15000000000,
+        "r2c3": 12500000000,
+        "r2c4": 10000000000,
+        "r3c0": 8750000000,
+        "r3c1": 10000000000,
+        "r3c2": 12500000000,
+        "r3c3": 10000000000,
+        "r3c4": 7500000000,
+        "r4c0": 7500000000,
+        "r4c1": 8750000000,
+        "r4c2": 11250000000,
+        "r4c3": 8750000000,
+        "r4c4": 8750000000
+      },
+      "sea": [
+        "r0c0",
+        "r0c1",
+        "r1c0",
+        "r1c1"
+      ],
+      "balance_error_ng": 0
+    },
+    {
+      "level_mm": 2000,
+      "sea_cells": 10,
+      "basin_kg": 3000.0,
+      "step_receipt": {
+        "status": "APPLIED",
+        "module": "HYD:surface-relaxation-v1",
+        "start": 1000000000,
+        "end": 2000000000,
+        "rain_ng": 150000000000,
+        "sea_in_ng": 0,
+        "sea_out_ng": 27031250000,
+        "transfers": [
+          {
+            "source": "r0c3",
+            "destination": "r0c2",
+            "amount_ng": 2500000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r0c4",
+            "destination": "r0c3",
+            "amount_ng": 2343750000,
+            "mode": "internal"
+          },
+          {
+            "source": "r0c3",
+            "destination": "r1c3",
+            "amount_ng": 156250000,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c0",
+            "destination": "r1c0",
+            "amount_ng": 2343750000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r1c3",
+            "destination": "r1c2",
+            "amount_ng": 2343750000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r1c4",
+            "destination": "r1c3",
+            "amount_ng": 2343750000,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c3",
+            "destination": "r2c3",
+            "amount_ng": 2343750000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r2c4",
+            "destination": "r1c4",
+            "amount_ng": 156250000,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c0",
+            "destination": "r2c1",
+            "amount_ng": 2343750000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r3c0",
+            "destination": "r2c0",
+            "amount_ng": 2343750000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c1",
+            "destination": "r2c1",
+            "amount_ng": 2500000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r2c4",
+            "destination": "r2c3",
+            "amount_ng": 2500000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r3c3",
+            "destination": "r2c3",
+            "amount_ng": 2500000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r3c4",
+            "destination": "r2c4",
+            "amount_ng": 2187500000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c0",
+            "destination": "r3c1",
+            "amount_ng": 2343750000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c0",
+            "destination": "r3c0",
+            "amount_ng": 2187500000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c1",
+            "destination": "r3c2",
+            "amount_ng": 2500000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r4c1",
+            "destination": "r3c1",
+            "amount_ng": 2343750000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c3",
+            "destination": "r3c2",
+            "amount_ng": 2500000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r4c2",
+            "destination": "r3c2",
+            "amount_ng": 2656250000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r3c4",
+            "destination": "r3c3",
+            "amount_ng": 2187500000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c3",
+            "destination": "r3c3",
+            "amount_ng": 2343750000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c4",
+            "destination": "r3c4",
+            "amount_ng": 156250000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c0",
+            "destination": "r4c1",
+            "amount_ng": 2187500000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c1",
+            "destination": "r4c2",
+            "amount_ng": 2343750000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c3",
+            "destination": "r4c2",
+            "amount_ng": 2343750000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c4",
+            "destination": "r4c3",
+            "amount_ng": 2343750000,
+            "mode": "internal"
+          }
+        ],
+        "rounded_faces": 0,
+        "wet_cells": 20,
+        "stock_total_ng": 13000259218750000
+      },
+      "water_ng": {
+        "r0c0": 3000000000000000,
+        "r0c1": 3000000000000000,
+        "r0c2": 0,
+        "r0c3": 19687500000,
+        "r0c4": 16406250000,
+        "r1c0": 3000000000000000,
+        "r1c1": 1000000000000000,
+        "r1c2": 0,
+        "r1c3": 16562500000,
+        "r1c4": 16562500000,
+        "r2c0": 16406250000,
+        "r2c1": 0,
+        "r2c2": 3000000000000000,
+        "r2c3": 0,
+        "r2c4": 19531250000,
+        "r3c0": 16250000000,
+        "r3c1": 19687500000,
+        "r3c2": 0,
+        "r3c3": 19531250000,
+        "r3c4": 13281250000,
+        "r4c0": 13125000000,
+        "r4c1": 16250000000,
+        "r4c2": 23281250000,
+        "r4c3": 16406250000,
+        "r4c4": 16250000000
+      },
+      "sea": [
+        "r0c0",
+        "r0c1",
+        "r0c2",
+        "r1c0",
+        "r1c1",
+        "r1c2",
+        "r2c1",
+        "r2c2",
+        "r2c3",
+        "r3c2"
+      ],
+      "balance_error_ng": 0
+    },
+    {
+      "level_mm": 0,
+      "sea_cells": 3,
+      "basin_kg": 3000.01,
+      "step_receipt": {
+        "status": "APPLIED",
+        "module": "HYD:surface-relaxation-v1",
+        "start": 2000000000,
+        "end": 3000000000,
+        "rain_ng": 220000000000,
+        "sea_in_ng": 0,
+        "sea_out_ng": 250007050781250,
+        "transfers": [
+          {
+            "source": "r0c2",
+            "destination": "r0c1",
+            "amount_ng": 1250000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r1c1",
+            "destination": "r0c1",
+            "amount_ng": 125001250000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r0c3",
+            "destination": "r0c2",
+            "amount_ng": 3710937500,
+            "mode": "internal"
+          },
+          {
+            "source": "r0c4",
+            "destination": "r0c3",
+            "amount_ng": 3300781250,
+            "mode": "internal"
+          },
+          {
+            "source": "r0c3",
+            "destination": "r1c3",
+            "amount_ng": 390625000,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c4",
+            "destination": "r0c4",
+            "amount_ng": 19531250,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c1",
+            "destination": "r1c0",
+            "amount_ng": 125001250000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r2c0",
+            "destination": "r1c0",
+            "amount_ng": 3300781250,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r1c3",
+            "destination": "r1c2",
+            "amount_ng": 3320312500,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c4",
+            "destination": "r1c3",
+            "amount_ng": 3320312500,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c3",
+            "destination": "r2c3",
+            "amount_ng": 3320312500,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c4",
+            "destination": "r1c4",
+            "amount_ng": 371093750,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c0",
+            "destination": "r2c1",
+            "amount_ng": 3300781250,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c0",
+            "destination": "r2c0",
+            "amount_ng": 3281250000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c1",
+            "destination": "r2c1",
+            "amount_ng": 3710937500,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c4",
+            "destination": "r2c3",
+            "amount_ng": 3691406250,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c3",
+            "destination": "r2c3",
+            "amount_ng": 3691406250,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c4",
+            "destination": "r2c4",
+            "amount_ng": 2910156250,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c0",
+            "destination": "r3c1",
+            "amount_ng": 3281250000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c0",
+            "destination": "r3c0",
+            "amount_ng": 2890625000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c1",
+            "destination": "r3c2",
+            "amount_ng": 3710937500,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c1",
+            "destination": "r3c1",
+            "amount_ng": 3281250000,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c3",
+            "destination": "r3c2",
+            "amount_ng": 3691406250,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c2",
+            "destination": "r3c2",
+            "amount_ng": 4160156250,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c4",
+            "destination": "r3c3",
+            "amount_ng": 2910156250,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c3",
+            "destination": "r3c3",
+            "amount_ng": 3300781250,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c4",
+            "destination": "r3c4",
+            "amount_ng": 371093750,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c0",
+            "destination": "r4c1",
+            "amount_ng": 2890625000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c1",
+            "destination": "r4c2",
+            "amount_ng": 3281250000,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c3",
+            "destination": "r4c2",
+            "amount_ng": 3300781250,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c4",
+            "destination": "r4c3",
+            "amount_ng": 3281250000,
+            "mode": "internal"
+          }
+        ],
+        "rounded_faces": 0,
+        "wet_cells": 25,
+        "stock_total_ng": 6750472167968750
+      },
+      "water_ng": {
+        "r0c0": 1000000000000000,
+        "r0c1": 1000000000000000,
+        "r0c2": 12460937500,
+        "r0c3": 28886718750,
+        "r0c4": 23125000000,
+        "r1c0": 1000000000000000,
+        "r1c1": 750007500000000,
+        "r1c2": 13320312500,
+        "r1c3": 23632812500,
+        "r1c4": 23593750000,
+        "r2c0": 23085937500,
+        "r2c1": 17011718750,
+        "r2c2": 3000010000000000,
+        "r2c3": 20703125000,
+        "r2c4": 28378906250,
+        "r3c0": 22578125000,
+        "r3c1": 28828125000,
+        "r3c2": 21562500000,
+        "r3c3": 28359375000,
+        "r3c4": 17832031250,
+        "r4c0": 17343750000,
+        "r4c1": 22578125000,
+        "r4c2": 35703125000,
+        "r4c3": 23085937500,
+        "r4c4": 22597656250
+      },
+      "sea": [
+        "r0c0",
+        "r0c1",
+        "r1c0"
+      ],
+      "balance_error_ng": 0
+    },
+    {
+      "level_mm": -2000,
+      "sea_cells": 0,
+      "basin_kg": 3000.02407470703,
+      "step_receipt": {
+        "status": "APPLIED",
+        "module": "HYD:surface-relaxation-v1",
+        "start": 3000000000,
+        "end": 4000000000,
+        "rain_ng": 250000000000,
+        "sea_in_ng": 0,
+        "sea_out_ng": 0,
+        "transfers": [
+          {
+            "source": "r0c2",
+            "destination": "r0c1",
+            "amount_ng": 2807617187,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c1",
+            "destination": "r0c1",
+            "amount_ng": 93752187500000,
+            "mode": "internal"
+          },
+          {
+            "source": "r0c3",
+            "destination": "r0c2",
+            "amount_ng": 4860839843,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c2",
+            "destination": "r0c2",
+            "amount_ng": 107421875,
+            "mode": "internal"
+          },
+          {
+            "source": "r0c4",
+            "destination": "r0c3",
+            "amount_ng": 4140625000,
+            "mode": "internal"
+          },
+          {
+            "source": "r0c3",
+            "destination": "r1c3",
+            "amount_ng": 656738281,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c4",
+            "destination": "r0c4",
+            "amount_ng": 58593750,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c1",
+            "destination": "r1c0",
+            "amount_ng": 93752187500000,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c0",
+            "destination": "r1c0",
+            "amount_ng": 4135742187,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c2",
+            "destination": "r1c1",
+            "amount_ng": 2915039062,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c1",
+            "destination": "r1c1",
+            "amount_ng": 3376464843,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c3",
+            "destination": "r1c2",
+            "amount_ng": 4204101562,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c2",
+            "destination": "r2c2",
+            "amount_ng": 415039062,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c4",
+            "destination": "r1c3",
+            "amount_ng": 4199218750,
+            "mode": "internal"
+          },
+          {
+            "source": "r1c3",
+            "destination": "r2c3",
+            "amount_ng": 4204101562,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c4",
+            "destination": "r1c4",
+            "amount_ng": 598144531,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c0",
+            "destination": "r2c1",
+            "amount_ng": 4135742187,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c0",
+            "destination": "r2c0",
+            "amount_ng": 4072265625,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c1",
+            "destination": "r2c2",
+            "amount_ng": 876464843,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c1",
+            "destination": "r2c1",
+            "amount_ng": 4853515625,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c3",
+            "destination": "r2c2",
+            "amount_ng": 1337890625,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c2",
+            "destination": "r2c2",
+            "amount_ng": 1445312500,
+            "mode": "internal"
+          },
+          {
+            "source": "r2c4",
+            "destination": "r2c3",
+            "amount_ng": 4797363281,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c3",
+            "destination": "r2c3",
+            "amount_ng": 4794921875,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c4",
+            "destination": "r2c4",
+            "amount_ng": 3479003906,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c0",
+            "destination": "r3c1",
+            "amount_ng": 4072265625,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c0",
+            "destination": "r3c0",
+            "amount_ng": 3417968750,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c1",
+            "destination": "r3c2",
+            "amount_ng": 4853515625,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c1",
+            "destination": "r3c1",
+            "amount_ng": 4072265625,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c3",
+            "destination": "r3c2",
+            "amount_ng": 4794921875,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c2",
+            "destination": "r3c2",
+            "amount_ng": 5712890625,
+            "mode": "internal"
+          },
+          {
+            "source": "r3c4",
+            "destination": "r3c3",
+            "amount_ng": 3479003906,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c3",
+            "destination": "r3c3",
+            "amount_ng": 4135742187,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c4",
+            "destination": "r3c4",
+            "amount_ng": 595703125,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c0",
+            "destination": "r4c1",
+            "amount_ng": 3417968750,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c1",
+            "destination": "r4c2",
+            "amount_ng": 4072265625,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c3",
+            "destination": "r4c2",
+            "amount_ng": 4135742187,
+            "mode": "internal"
+          },
+          {
+            "source": "r4c4",
+            "destination": "r4c3",
+            "amount_ng": 4074707031,
+            "mode": "internal"
+          }
+        ],
+        "rounded_faces": 18,
+        "wet_cells": 25,
+        "stock_total_ng": 6750722167968750
+      },
+      "water_ng": {
+        "r0c0": 1000010000000000,
+        "r0c1": 1093764995117187,
+        "r0c2": 24621582031,
+        "r0c3": 37509765626,
+        "r0c4": 29042968750,
+        "r1c0": 1093766323242187,
+        "r1c1": 562519416503905,
+        "r1c2": 24086914063,
+        "r1c3": 30080566407,
+        "r1c4": 29934082031,
+        "r2c0": 28886718751,
+        "r2c1": 31748046876,
+        "r2c2": 3000024074707030,
+        "r2c3": 43161621093,
+        "r2c4": 36462402344,
+        "r3c0": 27851562500,
+        "r3c1": 37265625000,
+        "r3c2": 45478515625,
+        "r3c3": 36384277343,
+        "r3c4": 21469726563,
+        "r4c0": 20507812500,
+        "r4c1": 27851562500,
+        "r4c2": 48198242187,
+        "r4c3": 28889160157,
+        "r4c4": 27927246094
+      },
+      "sea": [],
+      "balance_error_ng": 0
+    },
+    {
+      "level_mm": 5000,
+      "sea_cells": 25,
+      "basin_kg": 6000.0,
+      "step_receipt": {
+        "status": "APPLIED",
+        "module": "HYD:surface-relaxation-v1",
+        "start": 4000000000,
+        "end": 5000000000,
+        "rain_ng": 0,
+        "sea_in_ng": 0,
+        "sea_out_ng": 0,
+        "transfers": [],
+        "rounded_faces": 0,
+        "wet_cells": 22,
+        "stock_total_ng": 61000000000000000
+      },
+      "water_ng": {
+        "r0c0": 6000000000000000,
+        "r0c1": 6000000000000000,
+        "r0c2": 3000000000000000,
+        "r0c3": 2000000000000000,
+        "r0c4": 1000000000000000,
+        "r1c0": 6000000000000000,
+        "r1c1": 4000000000000000,
+        "r1c2": 3000000000000000,
+        "r1c3": 2000000000000000,
+        "r1c4": 1000000000000000,
+        "r2c0": 2000000000000000,
+        "r2c1": 3000000000000000,
+        "r2c2": 6000000000000000,
+        "r2c3": 3000000000000000,
+        "r2c4": 1000000000000000,
+        "r3c0": 1000000000000000,
+        "r3c1": 2000000000000000,
+        "r3c2": 3000000000000000,
+        "r3c3": 2000000000000000,
+        "r3c4": 0,
+        "r4c0": 0,
+        "r4c1": 1000000000000000,
+        "r4c2": 2000000000000000,
+        "r4c3": 1000000000000000,
+        "r4c4": 0
+      },
+      "sea": [
+        "r0c0",
+        "r0c1",
+        "r0c2",
+        "r0c3",
+        "r0c4",
+        "r1c0",
+        "r1c1",
+        "r1c2",
+        "r1c3",
+        "r1c4",
+        "r2c0",
+        "r2c1",
+        "r2c2",
+        "r2c3",
+        "r2c4",
+        "r3c0",
+        "r3c1",
+        "r3c2",
+        "r3c3",
+        "r3c4",
+        "r4c0",
+        "r4c1",
+        "r4c2",
+        "r4c3",
+        "r4c4"
+      ],
+      "balance_error_ng": 0
+    },
+    {
+      "level_mm": 0,
+      "sea_cells": 3,
+      "basin_kg": 6000.01,
+      "step_receipt": {
+        "status": "APPLIED",
+        "module": "HYD:surface-relaxation-v1",
+        "start": 5000000000,
+        "end": 6000000000,
+        "rain_ng": 220000000000,
+        "sea_in_ng": 0,
+        "sea_out_ng": 1625005000000000,
+        "transfers": [
+          {
+            "source": "r0c2",
+            "destination": "r0c1",
+            "amount_ng": 375001250000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r1c1",
+            "destination": "r0c1",
+            "amount_ng": 500001250000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r1c1",
+            "destination": "r1c0",
+            "amount_ng": 500001250000000,
+            "mode": "sea-out"
+          },
+          {
+            "source": "r2c0",
+            "destination": "r1c0",
+            "amount_ng": 250001250000000,
+            "mode": "sea-out"
+          }
+        ],
+        "rounded_faces": 0,
+        "wet_cells": 25,
+        "stock_total_ng": 44375215000000000
+      },
+      "water_ng": {
+        "r0c0": 1000000000000000,
+        "r0c1": 1000000000000000,
+        "r0c2": 2625008750000000,
+        "r0c3": 2000010000000000,
+        "r0c4": 1000010000000000,
+        "r1c0": 1000000000000000,
+        "r1c1": 3000007500000000,
+        "r1c2": 3000010000000000,
+        "r1c3": 2000010000000000,
+        "r1c4": 1000010000000000,
+        "r2c0": 1750008750000000,
+        "r2c1": 3000010000000000,
+        "r2c2": 6000010000000000,
+        "r2c3": 3000010000000000,
+        "r2c4": 1000010000000000,
+        "r3c0": 1000010000000000,
+        "r3c1": 2000010000000000,
+        "r3c2": 3000010000000000,
+        "r3c3": 2000010000000000,
+        "r3c4": 10000000000,
+        "r4c0": 10000000000,
+        "r4c1": 1000010000000000,
+        "r4c2": 2000010000000000,
+        "r4c3": 1000010000000000,
+        "r4c4": 10000000000
+      },
+      "sea": [
+        "r0c0",
+        "r0c1",
+        "r1c0"
+      ],
+      "balance_error_ng": 0
+    }
+  ]
+}

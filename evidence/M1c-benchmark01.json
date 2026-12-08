@@ -1,0 +1,64 @@
+{
+  "fixture": "six sea-level changes and six 1-s steps, replay/checkpoint, fresh DB each",
+  "cold": [
+    {
+      "seconds": 0.18904747100168606,
+      "hash": "8e366b54164df6463b1203c492a2ebd0d2d56cb2eb70ba8a667de4a295004b01",
+      "balance_error_ng": 0,
+      "wall_seconds": 1.3550168389992905
+    },
+    {
+      "seconds": 0.2029269300001033,
+      "hash": "8e366b54164df6463b1203c492a2ebd0d2d56cb2eb70ba8a667de4a295004b01",
+      "balance_error_ng": 0,
+      "wall_seconds": 1.2705213879999064
+    },
+    {
+      "seconds": 0.18541596499926527,
+      "hash": "8e366b54164df6463b1203c492a2ebd0d2d56cb2eb70ba8a667de4a295004b01",
+      "balance_error_ng": 0,
+      "wall_seconds": 1.2888115759997163
+    },
+    {
+      "seconds": 0.24705086500034668,
+      "hash": "8e366b54164df6463b1203c492a2ebd0d2d56cb2eb70ba8a667de4a295004b01",
+      "balance_error_ng": 0,
+      "wall_seconds": 1.298848728001758
+    },
+    {
+      "seconds": 0.1873397989984369,
+      "hash": "8e366b54164df6463b1203c492a2ebd0d2d56cb2eb70ba8a667de4a295004b01",
+      "balance_error_ng": 0,
+      "wall_seconds": 1.3246072350011673
+    }
+  ],
+  "warm": [
+    {
+      "seconds": 0.17261432699888246,
+      "hash": "8e366b54164df6463b1203c492a2ebd0d2d56cb2eb70ba8a667de4a295004b01",
+      "balance_error_ng": 0
+    },
+    {
+      "seconds": 0.16821646699827397,
+      "hash": "8e366b54164df6463b1203c492a2ebd0d2d56cb2eb70ba8a667de4a295004b01",
+      "balance_error_ng": 0
+    },
+    {
+      "seconds": 0.17446987999937846,
+      "hash": "8e366b54164df6463b1203c492a2ebd0d2d56cb2eb70ba8a667de4a295004b01",
+      "balance_error_ng": 0
+    },
+    {
+      "seconds": 0.19719339099901845,
+      "hash": "8e366b54164df6463b1203c492a2ebd0d2d56cb2eb70ba8a667de4a295004b01",
+      "balance_error_ng": 0
+    },
+    {
+      "seconds": 0.2167827599987504,
+      "hash": "8e366b54164df6463b1203c492a2ebd0d2d56cb2eb70ba8a667de4a295004b01",
+      "balance_error_ng": 0
+    }
+  ],
+  "median_cold_wall_s": 1.298848728001758,
+  "median_warm_s": 0.17446987999937846
+}
