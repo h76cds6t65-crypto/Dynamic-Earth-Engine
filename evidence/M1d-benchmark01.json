@@ -1,0 +1,74 @@
+{
+  "fixture": "six sea-level changes and six 1-s steps, replay/checkpoint, fresh DB each",
+  "cold": [
+    {
+      "seconds": 0.29980027099736617,
+      "hash": "11139cc21a99dbe250b446278169eea9e6b3c5ad5690d34c2e469015bca3e714",
+      "balance_error_ng": 0,
+      "solid_error_ng": 0,
+      "wall_seconds": 1.5470384469990677
+    },
+    {
+      "seconds": 0.3565362750014174,
+      "hash": "11139cc21a99dbe250b446278169eea9e6b3c5ad5690d34c2e469015bca3e714",
+      "balance_error_ng": 0,
+      "solid_error_ng": 0,
+      "wall_seconds": 1.41902532399763
+    },
+    {
+      "seconds": 0.27897488600137876,
+      "hash": "11139cc21a99dbe250b446278169eea9e6b3c5ad5690d34c2e469015bca3e714",
+      "balance_error_ng": 0,
+      "solid_error_ng": 0,
+      "wall_seconds": 1.6600149429978046
+    },
+    {
+      "seconds": 0.2831289569985529,
+      "hash": "11139cc21a99dbe250b446278169eea9e6b3c5ad5690d34c2e469015bca3e714",
+      "balance_error_ng": 0,
+      "solid_error_ng": 0,
+      "wall_seconds": 1.2922750430007
+    },
+    {
+      "seconds": 0.25256855499901576,
+      "hash": "11139cc21a99dbe250b446278169eea9e6b3c5ad5690d34c2e469015bca3e714",
+      "balance_error_ng": 0,
+      "solid_error_ng": 0,
+      "wall_seconds": 1.2135739990008005
+    }
+  ],
+  "warm": [
+    {
+      "seconds": 0.28097965399865643,
+      "hash": "11139cc21a99dbe250b446278169eea9e6b3c5ad5690d34c2e469015bca3e714",
+      "balance_error_ng": 0,
+      "solid_error_ng": 0
+    },
+    {
+      "seconds": 0.335195924002619,
+      "hash": "11139cc21a99dbe250b446278169eea9e6b3c5ad5690d34c2e469015bca3e714",
+      "balance_error_ng": 0,
+      "solid_error_ng": 0
+    },
+    {
+      "seconds": 0.32661188400015817,
+      "hash": "11139cc21a99dbe250b446278169eea9e6b3c5ad5690d34c2e469015bca3e714",
+      "balance_error_ng": 0,
+      "solid_error_ng": 0
+    },
+    {
+      "seconds": 0.2861491989970091,
+      "hash": "11139cc21a99dbe250b446278169eea9e6b3c5ad5690d34c2e469015bca3e714",
+      "balance_error_ng": 0,
+      "solid_error_ng": 0
+    },
+    {
+      "seconds": 0.2519016499973077,
+      "hash": "11139cc21a99dbe250b446278169eea9e6b3c5ad5690d34c2e469015bca3e714",
+      "balance_error_ng": 0,
+      "solid_error_ng": 0
+    }
+  ],
+  "median_cold_wall_s": 1.41902532399763,
+  "median_warm_s": 0.2861491989970091
+}

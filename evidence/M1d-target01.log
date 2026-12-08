@@ -1,0 +1,29 @@
+test_advection (test_m1d_sediment.SedimentOperator.test_advection) ... ok
+test_clean_sea_import (test_m1d_sediment.SedimentOperator.test_clean_sea_import) ... ok
+test_deposition_raises_bed (test_m1d_sediment.SedimentOperator.test_deposition_raises_bed) ... ok
+test_dry_deposit (test_m1d_sediment.SedimentOperator.test_dry_deposit) ... ok
+test_invalid_flux (test_m1d_sediment.SedimentOperator.test_invalid_flux) ... ok
+test_no_flow_no_erosion (test_m1d_sediment.SedimentOperator.test_no_flow_no_erosion) ... ok
+test_quantization_keeps_mass (test_m1d_sediment.SedimentOperator.test_quantization_keeps_mass) ... ok
+test_randomized_closed_faces (test_m1d_sediment.SedimentOperator.test_randomized_closed_faces) ... ok
+test_sea_export (test_m1d_sediment.SedimentOperator.test_sea_export) ... ok
+test_substrate_bound (test_m1d_sediment.SedimentOperator.test_substrate_bound) ... ok
+test_all_ocean_stationary (test_m1d_world.MorphWorld.test_all_ocean_stationary) ... ok
+test_atomic_late_failure (test_m1d_world.MorphWorld.test_atomic_late_failure) ... ok
+test_crash_and_retry (test_m1d_world.MorphWorld.test_crash_and_retry) ... ok
+test_erosion_and_deposition (test_m1d_world.MorphWorld.test_erosion_and_deposition) ... ok
+test_event_boundary (test_m1d_world.MorphWorld.test_event_boundary) ... ok
+test_fixed_sea_level_coast_change (test_m1d_world.MorphWorld.test_fixed_sea_level_coast_change) ... ok
+test_initial (test_m1d_world.MorphWorld.test_initial) ... ok
+test_no_bypass (test_m1d_world.MorphWorld.test_no_bypass) ... ok
+test_old_schema (test_m1d_world.MorphWorld.test_old_schema) ... ok
+test_reclassification_exports_suspended (test_m1d_world.MorphWorld.test_reclassification_exports_suspended) ... ok
+test_recovery_and_checkpoint (test_m1d_world.MorphWorld.test_recovery_and_checkpoint) ... ok
+test_retreat_retains_basin (test_m1d_world.MorphWorld.test_retreat_retains_basin) ... ok
+test_tamper_bed (test_m1d_world.MorphWorld.test_tamper_bed) ... ok
+test_tamper_solid (test_m1d_world.MorphWorld.test_tamper_solid) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 2.992s
+
+OK
