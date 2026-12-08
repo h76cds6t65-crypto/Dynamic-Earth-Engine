@@ -1,0 +1,44 @@
+{
+  "run_ids": [
+    "M0-alpha2-run01",
+    "M0-alpha2-benchmark01",
+    "M0-alpha2-run02"
+  ],
+  "commands": [
+    "python -m unittest discover -s tests -v",
+    "python -m tools.benchmark"
+  ],
+  "baseline_v011_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "alpha1_zip_sha256": "e109ca6851e4d752a8133a7d03b6c9b07c62680c9d1c7c75e73d62e6a25f2a57",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count_visible": 5,
+  "seed": 0,
+  "seed_used": false,
+  "formal_status": "NOT_RUN unchanged",
+  "local_results": "32/32 then 36/36; 10 benchmark repetitions verified",
+  "hashes": {
+    "README.md": "722c991c6f6fbc997947194a74a49f4d1a8f403abcaf1dd8bd48c50c242ffd24",
+    "docs/alpha1_README.md": "0ad0eadaf9998c29e71a144f18a46235f041bb39c10e130971faca38d9aabacd",
+    "docs/alpha1_SHA256SUMS.txt": "4e80005490063d81e7603b12d57281e46aa0c96d2e865d1d2c1031531ebbd059",
+    "docs/alpha2_fixture.md": "2eb83f6bf0f1343f81a352e9612babe2f4147052ffa396ee0c10c773fac5c90d",
+    "docs/field_registry.csv": "67539edf0c312431fc2720d1d7580de88b7b869fb54e1ac560b5dad2e0078bc0",
+    "docs/fixture.md": "dce922646fbd67ec8ae488e493460b45c9669cd5ef1c73ec322c2a7cdcf0bb5b",
+    "docs/progress.md": "b9744d2ca3a8f763d51665ca64b1a9013fb497f21b80cedc0c3baf924a0a4eab",
+    "evidence/M0-alpha1-run01.log": "9860f85f9bcf2e30739fc53e11c7216e45b484b97a1b25f100e8bcca7bda338f",
+    "evidence/M0-alpha2-benchmark01.json": "7f4b1e2a763ea5865ff88d6344f22ed55acbde0065ec2a024877e0bdc0b50219",
+    "evidence/M0-alpha2-run01.log": "7f998668797ba1c7d2f3a9b69ad3f3b21e476af808af66f3543ef863524e6dbd",
+    "evidence/M0-alpha2-run02.log": "9aac417f2e1a970ee658191054cad68cba9a33ccb343a6f0f5fced96a1fdea37",
+    "evidence/manifest.json": "e5e127195a82a98e4e3cecbaa906868d4a0582904b3296675988b56d1ac16193",
+    "historical/Dynamic_Earth_Engine_M0_alpha1.zip": "e109ca6851e4d752a8133a7d03b6c9b07c62680c9d1c7c75e73d62e6a25f2a57",
+    "src/m0.py": "de9e79dbc43ea770ac112e441d06ad873f8696efaf884335ada7d9154264a0f0",
+    "src/m0_v2.py": "653cb316783085372ee095c28b66718cbf8054e409330b3a050bf75d8eb94683",
+    "src/recovery.py": "d62fcab7f7b1e65f02a246bdd6e9dc8b52f145f17fd5e8c7ae9339255450a610",
+    "src/spacetime.py": "8a4ac95f7af5229cd85e8014a2eae0745f0eee9fb25e8281c3c23c7283ecf6fa",
+    "tests/test_alpha2.py": "ac289183e8bacc652a586b69efe26dfb9a6c7d7c3ccc898720606e30be5f8c87",
+    "tests/test_m0.py": "6249508966a9f18b8c27eb74b2591b8824d1faad4ac74989c6d08e078bce8016",
+    "tests/test_recovery.py": "7593ef73299ffa99242cac06174fbc1298152dc720410dc4f984a2bd9fb6f103",
+    "tools/benchmark.py": "cb4ff8268d4ec8af363061148e805a97e7937d9642b1022f00a41d50d87c8299"
+  }
+}

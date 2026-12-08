@@ -1,0 +1,21 @@
+test_competing_demand (test_m0.Ledger.test_competing_demand) ... ok
+test_conflict (test_m0.Ledger.test_conflict) ... ok
+test_corrupt_outbox_rejected (test_m0.Ledger.test_corrupt_outbox_rejected) ... ok
+test_corrupt_snapshot_rejected (test_m0.Ledger.test_corrupt_snapshot_rejected) ... ok
+test_crash_after (test_m0.Ledger.test_crash_after) ... ok
+test_crash_before (test_m0.Ledger.test_crash_before) ... ok
+test_genesis (test_m0.Ledger.test_genesis) ... ok
+test_idempotent (test_m0.Ledger.test_idempotent) ... ok
+test_invalid_envelope (test_m0.Ledger.test_invalid_envelope) ... ok
+test_invalid_numbers (test_m0.Ledger.test_invalid_numbers) ... ok
+test_non_forward (test_m0.Ledger.test_non_forward) ... ok
+test_overdraw (test_m0.Ledger.test_overdraw) ... ok
+test_reopen (test_m0.Ledger.test_reopen) ... ok
+test_stale (test_m0.Ledger.test_stale) ... ok
+test_transfer_conserved (test_m0.Ledger.test_transfer_conserved) ... ok
+test_unauthorized (test_m0.Ledger.test_unauthorized) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.873s
+
+OK

@@ -1,0 +1,454 @@
+[
+  {
+    "level_mm": 0,
+    "sea_cells": 3,
+    "sea": [
+      "r0c0",
+      "r0c1",
+      "r1c0"
+    ],
+    "central_basin_ng": 0,
+    "stock_total_ng": 3000100000000000,
+    "initial_ng": 3000100000000000,
+    "rain_in_ng": 0,
+    "runoff_out_ng": 0,
+    "sea_in_ng": 0,
+    "sea_out_ng": 0,
+    "balance_error_ng": 0,
+    "receipt": {
+      "status": "APPLIED",
+      "module": "CLM:prescribed-boundary-v1",
+      "tick": 0,
+      "old_level_mm": 0,
+      "level_mm": 0,
+      "inundated": [],
+      "disconnected": [],
+      "sea_in_ng": 0,
+      "sea_out_ng": 0,
+      "adjustments": []
+    }
+  },
+  {
+    "level_mm": 1000,
+    "sea_cells": 4,
+    "sea": [
+      "r0c0",
+      "r0c1",
+      "r1c0",
+      "r1c1"
+    ],
+    "central_basin_ng": 0,
+    "stock_total_ng": 6000000000000000,
+    "initial_ng": 3000100000000000,
+    "rain_in_ng": 0,
+    "runoff_out_ng": 0,
+    "sea_in_ng": 3000000000000000,
+    "sea_out_ng": 100000000000,
+    "balance_error_ng": 0,
+    "receipt": {
+      "status": "APPLIED",
+      "module": "CLM:prescribed-boundary-v1",
+      "tick": 0,
+      "old_level_mm": 0,
+      "level_mm": 1000,
+      "inundated": [
+        "r1c1"
+      ],
+      "disconnected": [],
+      "sea_in_ng": 3000000000000000,
+      "sea_out_ng": 100000000000,
+      "adjustments": [
+        {
+          "cell": "r0c0",
+          "delta_ng": 1000000000000000
+        },
+        {
+          "cell": "r0c1",
+          "delta_ng": 1000000000000000
+        },
+        {
+          "cell": "r1c0",
+          "delta_ng": 1000000000000000
+        },
+        {
+          "cell": "r1c1",
+          "delta_ng": -100000000000
+        }
+      ]
+    }
+  },
+  {
+    "level_mm": 2000,
+    "sea_cells": 10,
+    "sea": [
+      "r0c0",
+      "r0c1",
+      "r0c2",
+      "r1c0",
+      "r1c1",
+      "r1c2",
+      "r2c1",
+      "r2c2",
+      "r2c3",
+      "r3c2"
+    ],
+    "central_basin_ng": 3000000000000000,
+    "stock_total_ng": 13000000000000000,
+    "initial_ng": 3000100000000000,
+    "rain_in_ng": 0,
+    "runoff_out_ng": 0,
+    "sea_in_ng": 10000000000000000,
+    "sea_out_ng": 100000000000,
+    "balance_error_ng": 0,
+    "receipt": {
+      "status": "APPLIED",
+      "module": "CLM:prescribed-boundary-v1",
+      "tick": 0,
+      "old_level_mm": 1000,
+      "level_mm": 2000,
+      "inundated": [
+        "r0c2",
+        "r1c2",
+        "r2c1",
+        "r2c2",
+        "r2c3",
+        "r3c2"
+      ],
+      "disconnected": [],
+      "sea_in_ng": 7000000000000000,
+      "sea_out_ng": 0,
+      "adjustments": [
+        {
+          "cell": "r0c0",
+          "delta_ng": 1000000000000000
+        },
+        {
+          "cell": "r0c1",
+          "delta_ng": 1000000000000000
+        },
+        {
+          "cell": "r1c0",
+          "delta_ng": 1000000000000000
+        },
+        {
+          "cell": "r1c1",
+          "delta_ng": 1000000000000000
+        },
+        {
+          "cell": "r2c2",
+          "delta_ng": 3000000000000000
+        }
+      ]
+    }
+  },
+  {
+    "level_mm": 0,
+    "sea_cells": 3,
+    "sea": [
+      "r0c0",
+      "r0c1",
+      "r1c0"
+    ],
+    "central_basin_ng": 3000000000000000,
+    "stock_total_ng": 7000000000000000,
+    "initial_ng": 3000100000000000,
+    "rain_in_ng": 0,
+    "runoff_out_ng": 0,
+    "sea_in_ng": 10000000000000000,
+    "sea_out_ng": 6000100000000000,
+    "balance_error_ng": 0,
+    "receipt": {
+      "status": "APPLIED",
+      "module": "CLM:prescribed-boundary-v1",
+      "tick": 0,
+      "old_level_mm": 2000,
+      "level_mm": 0,
+      "inundated": [],
+      "disconnected": [
+        "r0c2",
+        "r1c1",
+        "r1c2",
+        "r2c1",
+        "r2c2",
+        "r2c3",
+        "r3c2"
+      ],
+      "sea_in_ng": 0,
+      "sea_out_ng": 6000000000000000,
+      "adjustments": [
+        {
+          "cell": "r0c0",
+          "delta_ng": -2000000000000000
+        },
+        {
+          "cell": "r0c1",
+          "delta_ng": -2000000000000000
+        },
+        {
+          "cell": "r1c0",
+          "delta_ng": -2000000000000000
+        }
+      ]
+    }
+  },
+  {
+    "level_mm": -2000,
+    "sea_cells": 0,
+    "sea": [],
+    "central_basin_ng": 3000000000000000,
+    "stock_total_ng": 7000000000000000,
+    "initial_ng": 3000100000000000,
+    "rain_in_ng": 0,
+    "runoff_out_ng": 0,
+    "sea_in_ng": 10000000000000000,
+    "sea_out_ng": 6000100000000000,
+    "balance_error_ng": 0,
+    "receipt": {
+      "status": "APPLIED",
+      "module": "CLM:prescribed-boundary-v1",
+      "tick": 0,
+      "old_level_mm": 0,
+      "level_mm": -2000,
+      "inundated": [],
+      "disconnected": [
+        "r0c0",
+        "r0c1",
+        "r1c0"
+      ],
+      "sea_in_ng": 0,
+      "sea_out_ng": 0,
+      "adjustments": []
+    }
+  },
+  {
+    "level_mm": 5000,
+    "sea_cells": 25,
+    "sea": [
+      "r0c0",
+      "r0c1",
+      "r0c2",
+      "r0c3",
+      "r0c4",
+      "r1c0",
+      "r1c1",
+      "r1c2",
+      "r1c3",
+      "r1c4",
+      "r2c0",
+      "r2c1",
+      "r2c2",
+      "r2c3",
+      "r2c4",
+      "r3c0",
+      "r3c1",
+      "r3c2",
+      "r3c3",
+      "r3c4",
+      "r4c0",
+      "r4c1",
+      "r4c2",
+      "r4c3",
+      "r4c4"
+    ],
+    "central_basin_ng": 6000000000000000,
+    "stock_total_ng": 61000000000000000,
+    "initial_ng": 3000100000000000,
+    "rain_in_ng": 0,
+    "runoff_out_ng": 0,
+    "sea_in_ng": 64000000000000000,
+    "sea_out_ng": 6000100000000000,
+    "balance_error_ng": 0,
+    "receipt": {
+      "status": "APPLIED",
+      "module": "CLM:prescribed-boundary-v1",
+      "tick": 0,
+      "old_level_mm": -2000,
+      "level_mm": 5000,
+      "inundated": [
+        "r0c0",
+        "r0c1",
+        "r0c2",
+        "r0c3",
+        "r0c4",
+        "r1c0",
+        "r1c1",
+        "r1c2",
+        "r1c3",
+        "r1c4",
+        "r2c0",
+        "r2c1",
+        "r2c2",
+        "r2c3",
+        "r2c4",
+        "r3c0",
+        "r3c1",
+        "r3c2",
+        "r3c3",
+        "r3c4",
+        "r4c0",
+        "r4c1",
+        "r4c2",
+        "r4c3",
+        "r4c4"
+      ],
+      "disconnected": [],
+      "sea_in_ng": 54000000000000000,
+      "sea_out_ng": 0,
+      "adjustments": [
+        {
+          "cell": "r0c0",
+          "delta_ng": 5000000000000000
+        },
+        {
+          "cell": "r0c1",
+          "delta_ng": 5000000000000000
+        },
+        {
+          "cell": "r0c2",
+          "delta_ng": 3000000000000000
+        },
+        {
+          "cell": "r0c3",
+          "delta_ng": 2000000000000000
+        },
+        {
+          "cell": "r0c4",
+          "delta_ng": 1000000000000000
+        },
+        {
+          "cell": "r1c0",
+          "delta_ng": 5000000000000000
+        },
+        {
+          "cell": "r1c1",
+          "delta_ng": 3000000000000000
+        },
+        {
+          "cell": "r1c2",
+          "delta_ng": 3000000000000000
+        },
+        {
+          "cell": "r1c3",
+          "delta_ng": 2000000000000000
+        },
+        {
+          "cell": "r1c4",
+          "delta_ng": 1000000000000000
+        },
+        {
+          "cell": "r2c0",
+          "delta_ng": 2000000000000000
+        },
+        {
+          "cell": "r2c1",
+          "delta_ng": 3000000000000000
+        },
+        {
+          "cell": "r2c2",
+          "delta_ng": 3000000000000000
+        },
+        {
+          "cell": "r2c3",
+          "delta_ng": 3000000000000000
+        },
+        {
+          "cell": "r2c4",
+          "delta_ng": 1000000000000000
+        },
+        {
+          "cell": "r3c0",
+          "delta_ng": 1000000000000000
+        },
+        {
+          "cell": "r3c1",
+          "delta_ng": 2000000000000000
+        },
+        {
+          "cell": "r3c2",
+          "delta_ng": 3000000000000000
+        },
+        {
+          "cell": "r3c3",
+          "delta_ng": 2000000000000000
+        },
+        {
+          "cell": "r4c1",
+          "delta_ng": 1000000000000000
+        },
+        {
+          "cell": "r4c2",
+          "delta_ng": 2000000000000000
+        },
+        {
+          "cell": "r4c3",
+          "delta_ng": 1000000000000000
+        }
+      ]
+    }
+  },
+  {
+    "level_mm": 0,
+    "sea_cells": 3,
+    "sea": [
+      "r0c0",
+      "r0c1",
+      "r1c0"
+    ],
+    "central_basin_ng": 6000000000000000,
+    "stock_total_ng": 46000000000000000,
+    "initial_ng": 3000100000000000,
+    "rain_in_ng": 0,
+    "runoff_out_ng": 0,
+    "sea_in_ng": 64000000000000000,
+    "sea_out_ng": 21000100000000000,
+    "balance_error_ng": 0,
+    "receipt": {
+      "status": "APPLIED",
+      "module": "CLM:prescribed-boundary-v1",
+      "tick": 0,
+      "old_level_mm": 5000,
+      "level_mm": 0,
+      "inundated": [],
+      "disconnected": [
+        "r0c2",
+        "r0c3",
+        "r0c4",
+        "r1c1",
+        "r1c2",
+        "r1c3",
+        "r1c4",
+        "r2c0",
+        "r2c1",
+        "r2c2",
+        "r2c3",
+        "r2c4",
+        "r3c0",
+        "r3c1",
+        "r3c2",
+        "r3c3",
+        "r3c4",
+        "r4c0",
+        "r4c1",
+        "r4c2",
+        "r4c3",
+        "r4c4"
+      ],
+      "sea_in_ng": 0,
+      "sea_out_ng": 15000000000000000,
+      "adjustments": [
+        {
+          "cell": "r0c0",
+          "delta_ng": -5000000000000000
+        },
+        {
+          "cell": "r0c1",
+          "delta_ng": -5000000000000000
+        },
+        {
+          "cell": "r1c0",
+          "delta_ng": -5000000000000000
+        }
+      ]
+    }
+  }
+]

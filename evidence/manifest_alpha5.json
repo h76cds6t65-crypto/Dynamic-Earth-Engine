@@ -1,0 +1,49 @@
+{
+  "run_ids": [
+    "M0-alpha5-run01",
+    "M0-alpha5-clean01",
+    "M0-alpha5-benchmark01"
+  ],
+  "baseline_archive_sha256": "bbe8edc8c9585869621111ed1fcf637bc70c78a027ff35002763a6adbc9b275f",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "seed": "fixed deterministic no PRNG",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s tests -v",
+  "benchmark_command": "python -m tools.benchmark_alpha5",
+  "fixture": "docs/alpha5_fixture.md",
+  "scope": "local minimal admission only; all formal E/PLAY NOT_RUN",
+  "owner": "CORE/HYD synthetic fixture",
+  "tolerance": "0 ng mass; exact ticks; dry linear reservoir finest error <4g of 100g initial, strict decrease; no general physics error bound",
+  "results": {
+    "run01": "105/105",
+    "clean01": "105/105",
+    "benchmark": "10 identical verified checkpoint digests"
+  },
+  "benchmark_medians_s": [
+    1.1891628029989079,
+    0.19532253599754767
+  ],
+  "source_sha256": {
+    "src/coupling.py": "e1c6b677f2b67b339c1770e98c1f02c1a533410298405c04c3db83c575b846e1",
+    "src/m0.py": "de9e79dbc43ea770ac112e441d06ad873f8696efaf884335ada7d9154264a0f0",
+    "src/m0_v2.py": "653cb316783085372ee095c28b66718cbf8054e409330b3a050bf75d8eb94683",
+    "src/m0_v3.py": "bfc2e6f96ac9e7d702bb32bac634970be56de50d3a86302491d128bc4eb16092",
+    "src/m0_v4.py": "369487ff3a8a4ae4f3bfd27ba54228f8ac39fe9a119861fd4850c8a897c017f5",
+    "src/m0_v5.py": "44207c0c515bdbd3640b62f5d276bc803c77aa7c59d75da197fad19a09e11e03",
+    "src/natural.py": "d4a324021fe3960056380733325f3bb3d9e2aac257b4cb079b08aaa5f8fbadfc",
+    "src/recovery.py": "d62fcab7f7b1e65f02a246bdd6e9dc8b52f145f17fd5e8c7ae9339255450a610",
+    "src/spacetime.py": "8a4ac95f7af5229cd85e8014a2eae0745f0eee9fb25e8281c3c23c7283ecf6fa",
+    "tests/test_alpha2.py": "ac289183e8bacc652a586b69efe26dfb9a6c7d7c3ccc898720606e30be5f8c87",
+    "tests/test_alpha3.py": "5cc565638315251f5c7ff04c53f965bd6f5918f3f3f8f92881556a5d9b351eee",
+    "tests/test_alpha4.py": "06c9a695c85b36ab763ce8b866b9c5b951d3817ae4ffd83e7e217169b745db0d",
+    "tests/test_alpha5.py": "cbfd00af2cf4cd731f66c018a6fc6d5419aa591a728677e0ac5059b7c08c85a3",
+    "tests/test_m0.py": "6249508966a9f18b8c27eb74b2591b8824d1faad4ac74989c6d08e078bce8016",
+    "tests/test_recovery.py": "7593ef73299ffa99242cac06174fbc1298152dc720410dc4f984a2bd9fb6f103",
+    "tools/benchmark.py": "cb4ff8268d4ec8af363061148e805a97e7937d9642b1022f00a41d50d87c8299",
+    "tools/benchmark_alpha3.py": "fa9e5e8ae9d46d5ac386997c293452f6e966decb9f897658fae97408360f0b74",
+    "tools/benchmark_alpha4.py": "ab137e337d181b68226fce74ac213b9b15ef2276dcd9db6bd38b1e8dd1b6d1a1",
+    "tools/benchmark_alpha5.py": "9eb269f3c4e2d4e7ff6cde1e654f93eed6fe059a9c8b43de505c0f6683d7614e"
+  },
+  "limitations": "same host; no OS cache control or equivalent A/B; fixed static registry and trusted roles"
+}

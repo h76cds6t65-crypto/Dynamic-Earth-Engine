@@ -1,0 +1,41 @@
+test_checkpoint (test_alpha2.Ledger2.test_checkpoint) ... ok
+test_checkpoint_corruption (test_alpha2.Ledger2.test_checkpoint_corruption) ... ok
+test_clock_limits (test_alpha2.Ledger2.test_clock_limits) ... ok
+test_crash_after (test_alpha2.Ledger2.test_crash_after) ... ok
+test_crash_before (test_alpha2.Ledger2.test_crash_before) ... ok
+test_deep_time (test_alpha2.Ledger2.test_deep_time) ... ok
+test_delivery_crash (test_alpha2.Ledger2.test_delivery_crash) ... ok
+test_journal_corruption (test_alpha2.Ledger2.test_journal_corruption) ... ok
+test_lease_fencing (test_alpha2.Ledger2.test_lease_fencing) ... ok
+test_no_implicit_migration (test_alpha2.Ledger2.test_no_implicit_migration) ... ok
+test_outbox_corruption (test_alpha2.Ledger2.test_outbox_corruption) ... ok
+test_rejects (test_alpha2.Ledger2.test_rejects) ... ok
+test_two_connections (test_alpha2.Ledger2.test_two_connections) ... ok
+test_invalid_frames (test_alpha2.TimeFrame.test_invalid_frames) ... ok
+test_local_displacement_and_rotation (test_alpha2.TimeFrame.test_local_displacement_and_rotation) ... ok
+test_tick_encoding (test_alpha2.TimeFrame.test_tick_encoding) ... ok
+test_competing_demand (test_m0.Ledger.test_competing_demand) ... ok
+test_conflict (test_m0.Ledger.test_conflict) ... ok
+test_corrupt_outbox_rejected (test_m0.Ledger.test_corrupt_outbox_rejected) ... ok
+test_corrupt_snapshot_rejected (test_m0.Ledger.test_corrupt_snapshot_rejected) ... ok
+test_crash_after (test_m0.Ledger.test_crash_after) ... ok
+test_crash_before (test_m0.Ledger.test_crash_before) ... ok
+test_genesis (test_m0.Ledger.test_genesis) ... ok
+test_idempotent (test_m0.Ledger.test_idempotent) ... ok
+test_invalid_envelope (test_m0.Ledger.test_invalid_envelope) ... ok
+test_invalid_numbers (test_m0.Ledger.test_invalid_numbers) ... ok
+test_non_forward (test_m0.Ledger.test_non_forward) ... ok
+test_overdraw (test_m0.Ledger.test_overdraw) ... ok
+test_reopen (test_m0.Ledger.test_reopen) ... ok
+test_stale (test_m0.Ledger.test_stale) ... ok
+test_transfer_conserved (test_m0.Ledger.test_transfer_conserved) ... ok
+test_unauthorized (test_m0.Ledger.test_unauthorized) ... ok
+test_checkpoint_tail_recovery (test_recovery.Recovery.test_checkpoint_tail_recovery) ... ok
+test_corrupt_journal_refused (test_recovery.Recovery.test_corrupt_journal_refused) ... ok
+test_existing_destination_refused (test_recovery.Recovery.test_existing_destination_refused) ... ok
+test_genesis_fallback (test_recovery.Recovery.test_genesis_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 4.915s
+
+OK

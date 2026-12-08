@@ -1,0 +1,16 @@
+field_group,owner,encoding,unit,invariant
+world/branch/schema,CORE,fixed ID/integer,none,one synthetic world branch schema2
+frame,CORE,fixed local-static ID,none,frame fixture separate from ledger
+clock,CORE,canonical decimal integer text,ns,0..10^30 strictly forward
+version,CORE,SQLite signed integer,none,monotonic +1 per accepted transaction
+stock,CORE,SQLite integer,g,nonnegative total 100000
+intent,CORE,canonical JSON,typed,actor key payload hash and expected version
+lease,CORE,SQLite integer generation,none,monotonic at recorded version
+receipt/event,CORE,canonical JSON,typed,unique actor/key and version
+outbox,CORE,receipt and ack bit,none,atomic with state; ack after receiver commit
+checkpoint,CORE,canonical JSON SHA256,typed,verify against entire committed history
+receiver inbox,CORE,world branch version key and receipt,none,dedup exact payload
+frame offset,CORE,exact rational,mm,snapshot only
+frame velocity,CORE,exact rational,mm/s,snapshot only
+frame rotation,CORE,proper signed permutation matrix,none,snapshot only
+frame omega,CORE,exact rational,rad/s,parent frame at snapshot

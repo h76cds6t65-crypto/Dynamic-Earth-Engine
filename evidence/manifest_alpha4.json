@@ -1,0 +1,44 @@
+{
+  "stage": "M0-alpha4",
+  "status": "PARTIAL_IMPLEMENTATION",
+  "baseline_alpha3_sha256": "d5fc6511c397779cc01eccdfccb0f5be08ca59bf8b0b522ebb51976715cdba42",
+  "baseline_v0_11_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "fixture": "docs/alpha4_fixture.md",
+  "seed": "none; deterministic explicit inputs",
+  "runs": [
+    {
+      "id": "M0-alpha4-run01",
+      "passed": 81,
+      "failed": 0,
+      "seconds": 14.184,
+      "raw": "evidence/M0-alpha4-run01.log",
+      "source": "historical/alpha4-run01/",
+      "source_manifest": "evidence/alpha4-run01-source.sha256"
+    },
+    {
+      "id": "M0-alpha4-run02",
+      "passed": 88,
+      "failed": 0,
+      "seconds": 11.918,
+      "raw": "evidence/M0-alpha4-run02.log",
+      "source_manifest": "evidence/alpha4-run02-source.sha256"
+    },
+    {
+      "id": "M0-alpha4-clean01",
+      "passed": 88,
+      "failed": 0,
+      "seconds": 2.499,
+      "raw": "evidence/M0-alpha4-clean01.log",
+      "note": "same host, isolated venv --without-pip, copied src/tests/tools, env -i"
+    }
+  ],
+  "command": "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s tests -v",
+  "benchmark": "evidence/M0-alpha4-benchmark01.json",
+  "benchmark_command": "PYTHONDONTWRITEBYTECODE=1 python -m tools.benchmark_alpha4",
+  "formal_E": "331 NOT_RUN",
+  "formal_PLAY": "13 NOT_RUN",
+  "limits": "docs/alpha4_gate_review.md"
+}

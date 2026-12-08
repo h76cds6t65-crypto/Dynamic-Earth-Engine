@@ -1,0 +1,18 @@
+{
+  "run_id": "M0-alpha1-run01",
+  "command": "python -m unittest discover -s tests -v",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "seed": 0,
+  "seed_used": false,
+  "baseline_v011_zip_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "result": "16 fixture tests PASS; all formal family statuses unchanged",
+  "hashes": {
+    "src/m0.py": "de9e79dbc43ea770ac112e441d06ad873f8696efaf884335ada7d9154264a0f0",
+    "tests/test_m0.py": "6249508966a9f18b8c27eb74b2591b8824d1faad4ac74989c6d08e078bce8016",
+    "docs/fixture.md": "dce922646fbd67ec8ae488e493460b45c9669cd5ef1c73ec322c2a7cdcf0bb5b",
+    "README.md": "0ad0eadaf9998c29e71a144f18a46235f041bb39c10e130971faca38d9aabacd",
+    "evidence/M0-alpha1-run01.log": "9860f85f9bcf2e30739fc53e11c7216e45b484b97a1b25f100e8bcca7bda338f"
+  }
+}

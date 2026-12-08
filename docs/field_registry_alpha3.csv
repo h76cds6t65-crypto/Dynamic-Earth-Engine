@@ -1,0 +1,13 @@
+field,owner,writer,encoding,unit,clock,version,invariant
+world/branch/schema,CORE,fixture,immutable strings/int,none,none,3,fixed identity
+clock,CORE,coordinator,canonical JSON integer,ns,world tick,3,monotone range 0..10^30
+version,CORE,transaction,SQLite int,none,world tick,3,strictly +1
+water,HYD,validated transaction,integer,g,world tick,3,nonnegative sum 100000
+grain,CIV,validated transaction,integer,g,world tick,3,nonnegative sum 20000
+permissions,CORE,admin,sorted strings,none,world tick,3,source control plus domain permission
+lease,CORE,admin,integer,none,world tick,3,generation increasing
+pending,CORE,validated transaction,canonical JSON,typed,integer due ns,3,stable event IDs and bounded count
+journal,CORE,transaction,canonical JSON and SHA256,typed,world tick,3,append only via runtime
+outbox,CORE,transaction/delivery,canonical JSON and ack bit,none,world tick,3,atomic with snapshot
+projection,CORE,none read-only,exact rational,mm and mm/s,snapshot tick,3,no state write
+checkpoint,CORE,coordinator maintenance,canonical state and chain SHA256,typed,world tick,3,verify against full replay no compaction

@@ -1,0 +1,7 @@
+field,owner,unit,scope,type,range,fixture_notes
+water,HYD,g,A/B,int,0..2^63-1 per stock,initial 100000 g; separate external in/out counters
+grain,CIV,g,A/B,int,0..2^63-1 per stock,initial 20000 g; separate external in/out counters
+clock,CORE,ns,world,int,0..10^30,integer synthetic world time; no astronomical conversions
+pending_reservation,CORE,g,per event,int,0..available,derived from pending event amount and reserved flag; not independent matter
+boundary_in/out,field owner,g,per field and direction,int,0..2^63-1,fixture-exterior declared source/sink
+flux_rate,field owner,g/s,proposal,int,1..2^63-1,constant; rate times interval must integrate to integer g

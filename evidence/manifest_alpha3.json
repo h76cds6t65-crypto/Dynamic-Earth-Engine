@@ -1,0 +1,43 @@
+{
+  "stage": "M0-alpha3",
+  "baseline_v0.11_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "baseline_alpha2_sha256": "05535323322bf3256bf0f67dea8b473a6739ace0bb7da495fb578f509472556a",
+  "status": "PARTIAL_IMPLEMENTATION",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "fixture": "docs/alpha3_fixture.md",
+  "seed": "none; deterministic explicit inputs",
+  "runs": [
+    {
+      "id": "M0-alpha3-run01",
+      "command": "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s tests -v",
+      "passed": 54,
+      "failed": 0,
+      "seconds": 9.3,
+      "raw": "evidence/M0-alpha3-run01.log",
+      "source": "historical/alpha3-run01/ (copy two files to src/m0_v3.py and tests/test_alpha3.py in separate working tree; remaining source unchanged)"
+    },
+    {
+      "id": "M0-alpha3-run02",
+      "command": "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s tests -v",
+      "passed": 59,
+      "failed": 0,
+      "seconds": 9.352,
+      "raw": "evidence/M0-alpha3-run02.log"
+    },
+    {
+      "id": "M0-alpha3-clean01",
+      "command": "python -m venv --without-pip $D/venv; copy src tests tools to $D/work; env -i PATH=$D/venv/bin:/usr/bin:/bin HOME=$D PYTHONDONTWRITEBYTECODE=1 $D/venv/bin/python -m unittest discover -s tests -v",
+      "passed": 59,
+      "failed": 0,
+      "seconds": 2.115,
+      "raw": "evidence/M0-alpha3-clean01.log",
+      "note": "same host; isolated venv and new working directory, not CI or independent hardware"
+    }
+  ],
+  "benchmark": "evidence/M0-alpha3-benchmark01.json",
+  "formal_E": "331 NOT_RUN",
+  "formal_PLAY": "13 NOT_RUN",
+  "failure_and_limits": "docs/alpha3_gate_review.md"
+}

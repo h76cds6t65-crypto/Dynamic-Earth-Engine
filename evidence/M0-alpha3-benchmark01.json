@@ -1,0 +1,88 @@
+{
+  "fixture": "30 scheduled transfers + 3 advance commands; full replay and checkpoint",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cold": [
+    {
+      "seconds": 0.11392892000003485,
+      "peak_rss_native_units": 98056,
+      "events": 30,
+      "commands": 33,
+      "checkpoint_hash": "fe83198cf773e8292bea3078db43cf1b648204789ec18d067f8be3ac3a697450",
+      "wall_seconds": 1.3548210399967502
+    },
+    {
+      "seconds": 0.10533664399918052,
+      "peak_rss_native_units": 98056,
+      "events": 30,
+      "commands": 33,
+      "checkpoint_hash": "fe83198cf773e8292bea3078db43cf1b648204789ec18d067f8be3ac3a697450",
+      "wall_seconds": 1.0785893219981517
+    },
+    {
+      "seconds": 0.09908128000097349,
+      "peak_rss_native_units": 98060,
+      "events": 30,
+      "commands": 33,
+      "checkpoint_hash": "fe83198cf773e8292bea3078db43cf1b648204789ec18d067f8be3ac3a697450",
+      "wall_seconds": 1.1437172219993954
+    },
+    {
+      "seconds": 0.10014949800097384,
+      "peak_rss_native_units": 98056,
+      "events": 30,
+      "commands": 33,
+      "checkpoint_hash": "fe83198cf773e8292bea3078db43cf1b648204789ec18d067f8be3ac3a697450",
+      "wall_seconds": 1.137417401001585
+    },
+    {
+      "seconds": 0.09432628200011095,
+      "peak_rss_native_units": 98060,
+      "events": 30,
+      "commands": 33,
+      "checkpoint_hash": "fe83198cf773e8292bea3078db43cf1b648204789ec18d067f8be3ac3a697450",
+      "wall_seconds": 1.1502830799981894
+    }
+  ],
+  "warm": [
+    {
+      "seconds": 0.13730944900089526,
+      "peak_rss_native_units": 98260,
+      "events": 30,
+      "commands": 33,
+      "checkpoint_hash": "fe83198cf773e8292bea3078db43cf1b648204789ec18d067f8be3ac3a697450"
+    },
+    {
+      "seconds": 0.12926920500103734,
+      "peak_rss_native_units": 98260,
+      "events": 30,
+      "commands": 33,
+      "checkpoint_hash": "fe83198cf773e8292bea3078db43cf1b648204789ec18d067f8be3ac3a697450"
+    },
+    {
+      "seconds": 0.13566075199923944,
+      "peak_rss_native_units": 98260,
+      "events": 30,
+      "commands": 33,
+      "checkpoint_hash": "fe83198cf773e8292bea3078db43cf1b648204789ec18d067f8be3ac3a697450"
+    },
+    {
+      "seconds": 0.1141813149988593,
+      "peak_rss_native_units": 98260,
+      "events": 30,
+      "commands": 33,
+      "checkpoint_hash": "fe83198cf773e8292bea3078db43cf1b648204789ec18d067f8be3ac3a697450"
+    },
+    {
+      "seconds": 0.11655433100168011,
+      "peak_rss_native_units": 98260,
+      "events": 30,
+      "commands": 33,
+      "checkpoint_hash": "fe83198cf773e8292bea3078db43cf1b648204789ec18d067f8be3ac3a697450"
+    }
+  ],
+  "cold_wall_median_seconds": 1.1437172219993954,
+  "warm_median_seconds": 0.12926920500103734,
+  "note": "RSS Linux KiB/macOS bytes; process lifetime high water. n=5; no stable p95, no OS cache eviction, no alpha2 equivalence or absolute performance claim."
+}

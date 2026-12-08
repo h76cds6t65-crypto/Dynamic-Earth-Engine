@@ -1,0 +1,6 @@
+# Dynamic Earth Engine M0-alpha2 — local reference prototype
+2026-12-09 UTC+8. Experimental incremental implementation against v0.11, not v0.12 or full M0 gate. Python 3.13.5 / SQLite 3.46.1 tested. No third-party code, data, external API or network required. Final language, license and publication policy pending.
+
+Run `python -m unittest discover -s tests -v` from this directory. Linux benchmark: `python -m tools.benchmark`. Alpha1 original source/tests/evidence retained. Alpha2 uses a new schema; old databases are explicitly rejected. `src/recovery.py` provides explicit offline repair-to-new-file; retire the old world before activating a recovered copy. Never run both with the same identity.
+
+Run01: 32/32. Run02: 36/36 including four offline recovery tests. Both raw logs retained. Benchmark01: five fresh-process and five same-process/fresh-DB repetitions, 100 transfers each, all exact. Not A/B or an absolute performance promise. See docs/alpha2_fixture.md, docs/field_registry.csv, docs/progress.md and evidence/manifest_alpha2.json. All formal 331 E and 13 PLAY families remain NOT_RUN; these results are narrower implementation evidence. No M1, astronomical solvers, actual user authentication, network delivery, full field registry, or playable world yet. Do not mistake fixtures for validated physical models.

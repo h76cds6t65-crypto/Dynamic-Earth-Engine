@@ -1,0 +1,98 @@
+{
+  "fixture": "20 x 1 s M1a fixed grid steps; full replay and checkpoint",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cold": [
+    {
+      "seconds": 0.15954857199903927,
+      "checkpoint": "bc9005ade04c7db85a36779648c435164facfdf011420d6234ba22bcc8b303b1",
+      "rain_ng": 4400000000000,
+      "out_ng": 1059355075210,
+      "stock_ng": 3440644924790,
+      "process_peak_rss_kib": 97548,
+      "wall_seconds": 1.2290457380004227
+    },
+    {
+      "seconds": 0.16713450699899113,
+      "checkpoint": "bc9005ade04c7db85a36779648c435164facfdf011420d6234ba22bcc8b303b1",
+      "rain_ng": 4400000000000,
+      "out_ng": 1059355075210,
+      "stock_ng": 3440644924790,
+      "process_peak_rss_kib": 97544,
+      "wall_seconds": 1.1187858040029823
+    },
+    {
+      "seconds": 0.15517691299828584,
+      "checkpoint": "bc9005ade04c7db85a36779648c435164facfdf011420d6234ba22bcc8b303b1",
+      "rain_ng": 4400000000000,
+      "out_ng": 1059355075210,
+      "stock_ng": 3440644924790,
+      "process_peak_rss_kib": 97528,
+      "wall_seconds": 1.0909821390014258
+    },
+    {
+      "seconds": 0.16760934600097244,
+      "checkpoint": "bc9005ade04c7db85a36779648c435164facfdf011420d6234ba22bcc8b303b1",
+      "rain_ng": 4400000000000,
+      "out_ng": 1059355075210,
+      "stock_ng": 3440644924790,
+      "process_peak_rss_kib": 97548,
+      "wall_seconds": 1.1891628029989079
+    },
+    {
+      "seconds": 0.20991914300248027,
+      "checkpoint": "bc9005ade04c7db85a36779648c435164facfdf011420d6234ba22bcc8b303b1",
+      "rain_ng": 4400000000000,
+      "out_ng": 1059355075210,
+      "stock_ng": 3440644924790,
+      "process_peak_rss_kib": 97544,
+      "wall_seconds": 1.47750118499971
+    }
+  ],
+  "warm": [
+    {
+      "seconds": 0.24984577099894523,
+      "checkpoint": "bc9005ade04c7db85a36779648c435164facfdf011420d6234ba22bcc8b303b1",
+      "rain_ng": 4400000000000,
+      "out_ng": 1059355075210,
+      "stock_ng": 3440644924790,
+      "process_peak_rss_kib": 97548
+    },
+    {
+      "seconds": 0.2561265580006875,
+      "checkpoint": "bc9005ade04c7db85a36779648c435164facfdf011420d6234ba22bcc8b303b1",
+      "rain_ng": 4400000000000,
+      "out_ng": 1059355075210,
+      "stock_ng": 3440644924790,
+      "process_peak_rss_kib": 97548
+    },
+    {
+      "seconds": 0.18701147799947648,
+      "checkpoint": "bc9005ade04c7db85a36779648c435164facfdf011420d6234ba22bcc8b303b1",
+      "rain_ng": 4400000000000,
+      "out_ng": 1059355075210,
+      "stock_ng": 3440644924790,
+      "process_peak_rss_kib": 97676
+    },
+    {
+      "seconds": 0.17663632999756373,
+      "checkpoint": "bc9005ade04c7db85a36779648c435164facfdf011420d6234ba22bcc8b303b1",
+      "rain_ng": 4400000000000,
+      "out_ng": 1059355075210,
+      "stock_ng": 3440644924790,
+      "process_peak_rss_kib": 97676
+    },
+    {
+      "seconds": 0.19532253599754767,
+      "checkpoint": "bc9005ade04c7db85a36779648c435164facfdf011420d6234ba22bcc8b303b1",
+      "rain_ng": 4400000000000,
+      "out_ng": 1059355075210,
+      "stock_ng": 3440644924790,
+      "process_peak_rss_kib": 97676
+    }
+  ],
+  "cold_median_s": 1.1891628029989079,
+  "warm_median_s": 0.19532253599754767,
+  "limitations": "Linux ru_maxrss is process lifetime peak; warm not per-run RSS; no cache flush, no equivalent A/B, same host"
+}

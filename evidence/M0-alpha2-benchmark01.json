@@ -1,0 +1,68 @@
+{
+  "fixture": "100 transfers, fresh SQLite DB; no OS cache flush",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cold": [
+    {
+      "seconds": 0.2897847519998322,
+      "process_peak_rss_kib": 97036,
+      "verified_transfers": 100,
+      "subprocess_wall_seconds": 1.6489379800004826
+    },
+    {
+      "seconds": 0.3168345559970476,
+      "process_peak_rss_kib": 97036,
+      "verified_transfers": 100,
+      "subprocess_wall_seconds": 1.5809559210028965
+    },
+    {
+      "seconds": 0.3305090950016165,
+      "process_peak_rss_kib": 97032,
+      "verified_transfers": 100,
+      "subprocess_wall_seconds": 1.4161850349992164
+    },
+    {
+      "seconds": 0.31632763800007524,
+      "process_peak_rss_kib": 96908,
+      "verified_transfers": 100,
+      "subprocess_wall_seconds": 1.3939528810005868
+    },
+    {
+      "seconds": 0.2923887140022998,
+      "process_peak_rss_kib": 96908,
+      "verified_transfers": 100,
+      "subprocess_wall_seconds": 1.5857150060001004
+    }
+  ],
+  "warm": [
+    {
+      "seconds": 0.33100560100137955,
+      "process_peak_rss_kib": 96920,
+      "verified_transfers": 100
+    },
+    {
+      "seconds": 0.27381944099761313,
+      "process_peak_rss_kib": 96920,
+      "verified_transfers": 100
+    },
+    {
+      "seconds": 0.26776414800042403,
+      "process_peak_rss_kib": 96920,
+      "verified_transfers": 100
+    },
+    {
+      "seconds": 0.3390525169998,
+      "process_peak_rss_kib": 96920,
+      "verified_transfers": 100
+    },
+    {
+      "seconds": 0.28561564600022393,
+      "process_peak_rss_kib": 96920,
+      "verified_transfers": 100
+    }
+  ],
+  "cold_wall_median_seconds": 1.5809559210028965,
+  "warm_median_seconds": 0.28561564600022393,
+  "note": "n=5; max not stable p95; RSS high water includes interpreter. Candidate baseline only; no A/B."
+}
