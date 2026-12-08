@@ -1,0 +1,5714 @@
+{
+  "fixture": "5s synthetic high-water then retreat to 0mm; fine-step approximation, not exact solution",
+  "coarse": {
+    "seconds": 0.017151334999653045,
+    "dt_ns": 1000000000,
+    "adaptive": false,
+    "trials": 0,
+    "rejected": 0,
+    "accepted": 0,
+    "hash": "06b9c464e2887a04f773fb11eebca1852b9a09ad84105b7463bddb4a8439224a",
+    "receipt_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "state": {
+      "config": {
+        "version": "M1d-grid-v1",
+        "elevation": {
+          "r0c0": -1000,
+          "r0c1": -1000,
+          "r0c2": 2000,
+          "r0c3": 3000,
+          "r0c4": 4000,
+          "r1c0": -1000,
+          "r1c1": 1000,
+          "r1c2": 2000,
+          "r1c3": 3000,
+          "r1c4": 4000,
+          "r2c0": 3000,
+          "r2c1": 2000,
+          "r2c2": -1000,
+          "r2c3": 2000,
+          "r2c4": 4000,
+          "r3c0": 4000,
+          "r3c1": 3000,
+          "r3c2": 2000,
+          "r3c3": 3000,
+          "r3c4": 5000,
+          "r4c0": 5000,
+          "r4c1": 4000,
+          "r4c2": 3000,
+          "r4c3": 4000,
+          "r4c4": 5000
+        },
+        "area_m2": 1,
+        "density_kg_m3": 1000,
+        "registry": {
+          "elevation_mm/r0c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r0c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r0c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r0c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r0c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "rain_in_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "runoff_out_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_in_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_out_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_level_mm": {
+            "owner": "CLM",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sediment_out_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          }
+        },
+        "active_modules": [
+          "CLM:prescribed-boundary-v1",
+          "HYD:surface-relaxation-v1",
+          "GEO:synthetic-sediment-v1"
+        ],
+        "max_step_ns": 1000000000,
+        "conductance_denominator_s": 8,
+        "solid_density_kg_m3": 1600,
+        "initial_thickness_mm": 500,
+        "entrainment_denominator": 10,
+        "suspension_denominator": 20
+      },
+      "config_hash": "5e8487140ac46f78d095aecb28a1f9b884f8cb1c25eca679275a4464f18c4f22",
+      "sea_level_mm": 0,
+      "sea": [
+        "r0c0",
+        "r0c1",
+        "r1c0"
+      ],
+      "water_ng": {
+        "r0c0": 1000000000000000,
+        "r0c1": 1000000000000000,
+        "r0c2": 1985151950378418,
+        "r0c3": 1758963214416503,
+        "r0c4": 961365724792481,
+        "r1c0": 1000000000000000,
+        "r1c1": 1933027711791991,
+        "r1c2": 2349958511047364,
+        "r1c3": 1867604790039063,
+        "r1c4": 983994527587891,
+        "r2c0": 1295150953063965,
+        "r2c1": 2414070199890137,
+        "r2c2": 5809817881469727,
+        "r2c3": 2969469822692870,
+        "r2c4": 997872261047365,
+        "r3c0": 810775445861816,
+        "r3c1": 1885958900756836,
+        "r3c2": 2971256257934570,
+        "r3c3": 1997288763427736,
+        "r3c4": 50000000000,
+        "r4c0": 125390625000,
+        "r4c1": 988510992431641,
+        "r4c2": 1998115122680665,
+        "r4c3": 1000050000000000,
+        "r4c4": 50000000000
+      },
+      "initial_ng": 3000100000000000,
+      "rain_in_ng": 1100000000000,
+      "runoff_out_ng": 0,
+      "sea_in_ng": 57999900000000000,
+      "sea_out_ng": 21022471578063961,
+      "solver_tick": 5000000000,
+      "bed_solid_ng": {
+        "r0c0": 800000000000000,
+        "r0c1": 800000000000000,
+        "r0c2": 655812751119437,
+        "r0c3": 768673388427736,
+        "r0c4": 795840848754884,
+        "r1c0": 800000000000000,
+        "r1c1": 542665686553387,
+        "r1c2": 709874777709962,
+        "r1c3": 784038527130128,
+        "r1c4": 798318183074952,
+        "r2c0": 705115392354033,
+        "r2c1": 718812430023195,
+        "r2c2": 776939568420411,
+        "r2c3": 796658973846436,
+        "r2c4": 799782226104737,
+        "r3c0": 779074184509278,
+        "r3c1": 786262017211915,
+        "r3c2": 796851386901856,
+        "r3c3": 799723876342774,
+        "r3c4": 800000000000000,
+        "r4c0": 799994992187500,
+        "r4c1": 798785141113282,
+        "r4c2": 799806512268067,
+        "r4c3": 800000000000000,
+        "r4c4": 800000000000000
+      },
+      "suspended_ng": {
+        "r0c0": 0,
+        "r0c1": 0,
+        "r0c2": 99257597518920,
+        "r0c3": 28406187900926,
+        "r0c4": 4041336160103,
+        "r1c0": 0,
+        "r1c1": 96651385589599,
+        "r1c2": 73174228068841,
+        "r1c3": 15105020955453,
+        "r1c4": 1659605942612,
+        "r2c0": 64757547653198,
+        "r2c1": 67528956233273,
+        "r2c2": 22485441716234,
+        "r2c3": 3312203794421,
+        "r2c4": 217299664281,
+        "r3c0": 18098680725788,
+        "r3c1": 13103445175960,
+        "r3c2": 3122904409243,
+        "r3c3": 275742445387,
+        "r3c4": 0,
+        "r4c0": 3682366167,
+        "r4c1": 1203875259436,
+        "r4c2": 193300549101,
+        "r4c3": 0,
+        "r4c4": 0
+      },
+      "elevation_mm": {
+        "r0c0": -1000,
+        "r0c1": -1000,
+        "r0c2": 1909,
+        "r0c3": 2980,
+        "r0c4": 3997,
+        "r1c0": -1000,
+        "r1c1": 839,
+        "r1c2": 1943,
+        "r1c3": 2990,
+        "r1c4": 3998,
+        "r2c0": 2940,
+        "r2c1": 1949,
+        "r2c2": -1015,
+        "r2c3": 1997,
+        "r2c4": 3999,
+        "r3c0": 3986,
+        "r3c1": 2991,
+        "r3c2": 1998,
+        "r3c3": 2999,
+        "r3c4": 5000,
+        "r4c0": 4999,
+        "r4c1": 3999,
+        "r4c2": 2999,
+        "r4c3": 4000,
+        "r4c4": 5000
+      },
+      "initial_solid_ng": 20000000000000000,
+      "sediment_out_ng": 274370693817087,
+      "integration_policy": {
+        "id": "m1e-step-double-v1",
+        "water_ng": 5000000000000,
+        "suspended_ng": 2000000000000,
+        "bed_ng": 2000000000000,
+        "export_ng": 2000000000000,
+        "bed_mm": 2,
+        "max_depth": 10,
+        "max_trials": 2047
+      }
+    },
+    "export_error_ng": 77217998476365,
+    "max_bed_error_mm": 31
+  },
+  "reference": {
+    "seconds": 0.27430035900033545,
+    "dt_ns": 62500000,
+    "adaptive": false,
+    "trials": 0,
+    "rejected": 0,
+    "accepted": 0,
+    "hash": "1309931516ec05dcdad3eabfc79b0d33e1a2b50f5989467a12d3488de64543b9",
+    "receipt_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "state": {
+      "config": {
+        "version": "M1d-grid-v1",
+        "elevation": {
+          "r0c0": -1000,
+          "r0c1": -1000,
+          "r0c2": 2000,
+          "r0c3": 3000,
+          "r0c4": 4000,
+          "r1c0": -1000,
+          "r1c1": 1000,
+          "r1c2": 2000,
+          "r1c3": 3000,
+          "r1c4": 4000,
+          "r2c0": 3000,
+          "r2c1": 2000,
+          "r2c2": -1000,
+          "r2c3": 2000,
+          "r2c4": 4000,
+          "r3c0": 4000,
+          "r3c1": 3000,
+          "r3c2": 2000,
+          "r3c3": 3000,
+          "r3c4": 5000,
+          "r4c0": 5000,
+          "r4c1": 4000,
+          "r4c2": 3000,
+          "r4c3": 4000,
+          "r4c4": 5000
+        },
+        "area_m2": 1,
+        "density_kg_m3": 1000,
+        "registry": {
+          "elevation_mm/r0c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r0c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r0c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r0c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r0c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "rain_in_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "runoff_out_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_in_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_out_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_level_mm": {
+            "owner": "CLM",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sediment_out_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          }
+        },
+        "active_modules": [
+          "CLM:prescribed-boundary-v1",
+          "HYD:surface-relaxation-v1",
+          "GEO:synthetic-sediment-v1"
+        ],
+        "max_step_ns": 1000000000,
+        "conductance_denominator_s": 8,
+        "solid_density_kg_m3": 1600,
+        "initial_thickness_mm": 500,
+        "entrainment_denominator": 10,
+        "suspension_denominator": 20
+      },
+      "config_hash": "5e8487140ac46f78d095aecb28a1f9b884f8cb1c25eca679275a4464f18c4f22",
+      "sea_level_mm": 0,
+      "sea": [
+        "r0c0",
+        "r0c1",
+        "r1c0"
+      ],
+      "water_ng": {
+        "r0c0": 1000000000000000,
+        "r0c1": 1000000000000000,
+        "r0c2": 2029342994057708,
+        "r0c3": 1760854641317251,
+        "r0c4": 949539273564611,
+        "r1c0": 1000000000000000,
+        "r1c1": 2019124706609210,
+        "r1c2": 2397526511572432,
+        "r1c3": 1860483844574988,
+        "r1c4": 971989581256747,
+        "r2c0": 1321083086928456,
+        "r2c1": 2456003958065326,
+        "r2c2": 5807292884127599,
+        "r2c3": 2954487038609032,
+        "r2c4": 990344060871184,
+        "r3c0": 804397731331755,
+        "r3c1": 1878588081648762,
+        "r3c2": 2957049993527205,
+        "r3c3": 1989060748057655,
+        "r3c4": 29438293486,
+        "r4c0": 30583889272,
+        "r4c1": 979174796299233,
+        "r4c2": 1992272202513557,
+        "r4c3": 998119295223651,
+        "r4c4": 35670502492
+      },
+      "initial_ng": 3000100000000000,
+      "rain_in_ng": 1100000000000,
+      "runoff_out_ng": 0,
+      "sea_in_ng": 57999900000000000,
+      "sea_out_ng": 20884268877158388,
+      "solver_tick": 5000000000,
+      "bed_solid_ng": {
+        "r0c0": 800000000000000,
+        "r0c1": 800000000000000,
+        "r0c2": 662782536168304,
+        "r0c3": 767044422179216,
+        "r0c4": 794433660830903,
+        "r1c0": 800000000000000,
+        "r1c1": 592851821244613,
+        "r1c2": 710259191626579,
+        "r1c3": 781149138879594,
+        "r1c4": 796872835054848,
+        "r2c0": 710097700491678,
+        "r2c1": 719254211465874,
+        "r2c2": 773566530524244,
+        "r2c3": 794161370901835,
+        "r2c4": 799028240050496,
+        "r3c0": 778075208253090,
+        "r3c1": 783626774288236,
+        "r3c2": 794485724607375,
+        "r3c3": 798781914430719,
+        "r3c4": 799997795778444,
+        "r4c0": 799997468114268,
+        "r4c1": 797684865141975,
+        "r4c2": 799145764444944,
+        "r4c3": 799805558305983,
+        "r4c4": 799998567050282
+      },
+      "suspended_ng": {
+        "r0c0": 0,
+        "r0c1": 0,
+        "r0c2": 101467149702885,
+        "r0c3": 30429727224256,
+        "r0c4": 5414173610131,
+        "r1c0": 0,
+        "r1c1": 100956235330460,
+        "r1c2": 76466700943229,
+        "r1c3": 17993982468114,
+        "r1c4": 3078327875237,
+        "r2c0": 66054154346422,
+        "r2c1": 70061253409602,
+        "r2c2": 25905137994877,
+        "r2c3": 5785522556903,
+        "r2c4": 967272860223,
+        "r3c0": 19421365204654,
+        "r3c1": 15725151445204,
+        "r3c2": 5465468278855,
+        "r3c3": 1214769001137,
+        "r3c4": 1471914674,
+        "r4c0": 1529194463,
+        "r4c1": 2288536048524,
+        "r4c2": 852434081582,
+        "r4c3": 194511226473,
+        "r4c4": 1130107873
+      },
+      "elevation_mm": {
+        "r0c0": -1000,
+        "r0c1": -1000,
+        "r0c2": 1914,
+        "r0c3": 2979,
+        "r0c4": 3996,
+        "r1c0": -1000,
+        "r1c1": 870,
+        "r1c2": 1943,
+        "r1c3": 2988,
+        "r1c4": 3998,
+        "r2c0": 2943,
+        "r2c1": 1949,
+        "r2c2": -1017,
+        "r2c3": 1996,
+        "r2c4": 3999,
+        "r3c0": 3986,
+        "r3c1": 2989,
+        "r3c2": 1996,
+        "r3c3": 2999,
+        "r3c4": 4999,
+        "r4c0": 4999,
+        "r4c1": 3998,
+        "r4c2": 2999,
+        "r4c3": 3999,
+        "r4c4": 4999
+      },
+      "initial_solid_ng": 20000000000000000,
+      "sediment_out_ng": 197152695340722,
+      "integration_policy": {
+        "id": "m1e-step-double-v1",
+        "water_ng": 5000000000000,
+        "suspended_ng": 2000000000000,
+        "bed_ng": 2000000000000,
+        "export_ng": 2000000000000,
+        "bed_mm": 2,
+        "max_depth": 10,
+        "max_trials": 2047
+      }
+    }
+  },
+  "adaptive": {
+    "seconds": 0.5055894370016176,
+    "dt_ns": 1000000000,
+    "adaptive": true,
+    "trials": 43,
+    "rejected": 19,
+    "accepted": 24,
+    "hash": "3eeb2b0ae0878a48607c949ee54ed134374ce49f429da972db9ba4e4008bf651",
+    "receipt_hash": "e85816ff68851b39cb50cfbfde8c4d534fb3e0be3dc6e691a4ce612808467887",
+    "state": {
+      "config": {
+        "version": "M1d-grid-v1",
+        "elevation": {
+          "r0c0": -1000,
+          "r0c1": -1000,
+          "r0c2": 2000,
+          "r0c3": 3000,
+          "r0c4": 4000,
+          "r1c0": -1000,
+          "r1c1": 1000,
+          "r1c2": 2000,
+          "r1c3": 3000,
+          "r1c4": 4000,
+          "r2c0": 3000,
+          "r2c1": 2000,
+          "r2c2": -1000,
+          "r2c3": 2000,
+          "r2c4": 4000,
+          "r3c0": 4000,
+          "r3c1": 3000,
+          "r3c2": 2000,
+          "r3c3": 3000,
+          "r3c4": 5000,
+          "r4c0": 5000,
+          "r4c1": 4000,
+          "r4c2": 3000,
+          "r4c3": 4000,
+          "r4c4": 5000
+        },
+        "area_m2": 1,
+        "density_kg_m3": 1000,
+        "registry": {
+          "elevation_mm/r0c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r0c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r0c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r0c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r0c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r0c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r0c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r0c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r1c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r1c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r1c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r1c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r2c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r2c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r2c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r2c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r3c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r3c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r3c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r3c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c0": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c0": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c0": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c1": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c1": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c1": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c2": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c2": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c2": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c3": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c3": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c3": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "elevation_mm/r4c4": {
+            "owner": "GEO",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_mask/r4c4": {
+            "owner": "MAP",
+            "unit": "bool",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "water_ng/r4c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "rain_rate_g_s/r4c4": {
+            "owner": "CLM",
+            "unit": "g/s",
+            "mutable": false,
+            "frame": "local-static"
+          },
+          "rain_in_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "runoff_out_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_in_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_out_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sea_level_mm": {
+            "owner": "CLM",
+            "unit": "mm",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r0c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r0c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r1c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r1c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r2c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r2c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r3c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r3c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c0": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c0": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c1": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c1": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c2": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c2": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c3": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c3": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "bed_solid_ng/r4c4": {
+            "owner": "GEO",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "suspended_ng/r4c4": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          },
+          "sediment_out_ng": {
+            "owner": "HYD",
+            "unit": "ng",
+            "mutable": true,
+            "frame": "local-static"
+          }
+        },
+        "active_modules": [
+          "CLM:prescribed-boundary-v1",
+          "HYD:surface-relaxation-v1",
+          "GEO:synthetic-sediment-v1"
+        ],
+        "max_step_ns": 1000000000,
+        "conductance_denominator_s": 8,
+        "solid_density_kg_m3": 1600,
+        "initial_thickness_mm": 500,
+        "entrainment_denominator": 10,
+        "suspension_denominator": 20
+      },
+      "config_hash": "5e8487140ac46f78d095aecb28a1f9b884f8cb1c25eca679275a4464f18c4f22",
+      "sea_level_mm": 0,
+      "sea": [
+        "r0c0",
+        "r0c1",
+        "r1c0"
+      ],
+      "water_ng": {
+        "r0c0": 1000000000000000,
+        "r0c1": 1000000000000000,
+        "r0c2": 2027050542128517,
+        "r0c3": 1760777188482187,
+        "r0c4": 950119855782022,
+        "r1c0": 1000000000000000,
+        "r1c1": 2014518557736483,
+        "r1c2": 2395364456977202,
+        "r1c3": 1860797859191661,
+        "r1c4": 972542615497791,
+        "r2c0": 1319695485860045,
+        "r2c1": 2454017685903414,
+        "r2c2": 5807444662501533,
+        "r2c3": 2955119480215059,
+        "r2c4": 990766923329684,
+        "r3c0": 804708371855686,
+        "r3c1": 1878992002419409,
+        "r3c2": 2957633583120991,
+        "r3c3": 1989482146659986,
+        "r3c4": 29160493311,
+        "r4c0": 30255775894,
+        "r4c1": 979604361872459,
+        "r4c2": 1992595131542997,
+        "r4c3": 998268621807960,
+        "r4c4": 35531814456
+      },
+      "initial_ng": 3000100000000000,
+      "rain_in_ng": 1100000000000,
+      "runoff_out_ng": 0,
+      "sea_in_ng": 57999900000000000,
+      "sea_out_ng": 20891505519031253,
+      "solver_tick": 5000000000,
+      "bed_solid_ng": {
+        "r0c0": 800000000000000,
+        "r0c1": 800000000000000,
+        "r0c2": 662392336861753,
+        "r0c3": 767125688517083,
+        "r0c4": 794502393737086,
+        "r1c0": 800000000000000,
+        "r1c1": 589959438405762,
+        "r1c2": 710249066917909,
+        "r1c3": 781285527774192,
+        "r1c4": 796942638614743,
+        "r2c0": 709825110299999,
+        "r2c1": 719237302682683,
+        "r2c2": 773728149166179,
+        "r2c3": 794279227624770,
+        "r2c4": 799070510640056,
+        "r3c0": 778125931406779,
+        "r3c1": 783756520157702,
+        "r3c2": 794596187593564,
+        "r3c3": 798833153824503,
+        "r3c4": 799997782667706,
+        "r4c0": 799997454305945,
+        "r4c1": 797738198587280,
+        "r4c2": 799183862682936,
+        "r4c3": 799820478830870,
+        "r4c4": 799998553181468
+      },
+      "suspended_ng": {
+        "r0c0": 0,
+        "r0c1": 0,
+        "r0c2": 101352527106425,
+        "r0c3": 30321484401646,
+        "r0c4": 5346284243101,
+        "r1c0": 0,
+        "r1c1": 100725927886824,
+        "r1c2": 76276318878105,
+        "r1c3": 17853301160822,
+        "r1c4": 3009558703798,
+        "r2c0": 65984774293002,
+        "r2c1": 69915413298402,
+        "r2c2": 25739168436965,
+        "r2c3": 5668444432578,
+        "r2c4": 925305087643,
+        "r3c0": 19346967673633,
+        "r3c1": 15593194844714,
+        "r3c2": 5355762667410,
+        "r3c3": 1163745885585,
+        "r3c4": 1458024665,
+        "r4c0": 1512788794,
+        "r4c1": 2235838663019,
+        "r4c2": 814441795492,
+        "r4c3": 179620427735,
+        "r4c4": 1136113776
+      },
+      "elevation_mm": {
+        "r0c0": -1000,
+        "r0c1": -1000,
+        "r0c2": 1913,
+        "r0c3": 2979,
+        "r0c4": 3996,
+        "r1c0": -1000,
+        "r1c1": 868,
+        "r1c2": 1943,
+        "r1c3": 2988,
+        "r1c4": 3998,
+        "r2c0": 2943,
+        "r2c1": 1949,
+        "r2c2": -1017,
+        "r2c3": 1996,
+        "r2c4": 3999,
+        "r3c0": 3986,
+        "r3c1": 2989,
+        "r3c2": 1996,
+        "r3c3": 2999,
+        "r3c4": 4999,
+        "r4c0": 4999,
+        "r4c1": 3998,
+        "r4c2": 2999,
+        "r4c3": 3999,
+        "r4c4": 4999
+      },
+      "initial_solid_ng": 20000000000000000,
+      "sediment_out_ng": 201542298704898,
+      "integration_policy": {
+        "id": "m1e-step-double-v1",
+        "water_ng": 5000000000000,
+        "suspended_ng": 2000000000000,
+        "bed_ng": 2000000000000,
+        "export_ng": 2000000000000,
+        "bed_mm": 2,
+        "max_depth": 10,
+        "max_trials": 2047
+      }
+    },
+    "export_error_ng": 4389603364176,
+    "max_bed_error_mm": 2
+  },
+  "paired_same_process": [
+    {
+      "False": {
+        "seconds": 0.48201216400047997,
+        "hash": "3eeb2b0ae0878a48607c949ee54ed134374ce49f429da972db9ba4e4008bf651",
+        "receipt_hash": "e85816ff68851b39cb50cfbfde8c4d534fb3e0be3dc6e691a4ce612808467887",
+        "trials": 43,
+        "rejected": 19,
+        "accepted": 24
+      },
+      "True": {
+        "seconds": 0.4152770410000812,
+        "hash": "3eeb2b0ae0878a48607c949ee54ed134374ce49f429da972db9ba4e4008bf651",
+        "receipt_hash": "e85816ff68851b39cb50cfbfde8c4d534fb3e0be3dc6e691a4ce612808467887",
+        "trials": 43,
+        "rejected": 19,
+        "accepted": 24
+      }
+    },
+    {
+      "True": {
+        "seconds": 0.4283333899984427,
+        "hash": "3eeb2b0ae0878a48607c949ee54ed134374ce49f429da972db9ba4e4008bf651",
+        "receipt_hash": "e85816ff68851b39cb50cfbfde8c4d534fb3e0be3dc6e691a4ce612808467887",
+        "trials": 43,
+        "rejected": 19,
+        "accepted": 24
+      },
+      "False": {
+        "seconds": 0.4680175790017529,
+        "hash": "3eeb2b0ae0878a48607c949ee54ed134374ce49f429da972db9ba4e4008bf651",
+        "receipt_hash": "e85816ff68851b39cb50cfbfde8c4d534fb3e0be3dc6e691a4ce612808467887",
+        "trials": 43,
+        "rejected": 19,
+        "accepted": 24
+      }
+    },
+    {
+      "False": {
+        "seconds": 0.47980231100154924,
+        "hash": "3eeb2b0ae0878a48607c949ee54ed134374ce49f429da972db9ba4e4008bf651",
+        "receipt_hash": "e85816ff68851b39cb50cfbfde8c4d534fb3e0be3dc6e691a4ce612808467887",
+        "trials": 43,
+        "rejected": 19,
+        "accepted": 24
+      },
+      "True": {
+        "seconds": 0.42195223700036877,
+        "hash": "3eeb2b0ae0878a48607c949ee54ed134374ce49f429da972db9ba4e4008bf651",
+        "receipt_hash": "e85816ff68851b39cb50cfbfde8c4d534fb3e0be3dc6e691a4ce612808467887",
+        "trials": 43,
+        "rejected": 19,
+        "accepted": 24
+      }
+    },
+    {
+      "True": {
+        "seconds": 0.43274764099987806,
+        "hash": "3eeb2b0ae0878a48607c949ee54ed134374ce49f429da972db9ba4e4008bf651",
+        "receipt_hash": "e85816ff68851b39cb50cfbfde8c4d534fb3e0be3dc6e691a4ce612808467887",
+        "trials": 43,
+        "rejected": 19,
+        "accepted": 24
+      },
+      "False": {
+        "seconds": 0.47498237200125004,
+        "hash": "3eeb2b0ae0878a48607c949ee54ed134374ce49f429da972db9ba4e4008bf651",
+        "receipt_hash": "e85816ff68851b39cb50cfbfde8c4d534fb3e0be3dc6e691a4ce612808467887",
+        "trials": 43,
+        "rejected": 19,
+        "accepted": 24
+      }
+    },
+    {
+      "False": {
+        "seconds": 0.4744504310001503,
+        "hash": "3eeb2b0ae0878a48607c949ee54ed134374ce49f429da972db9ba4e4008bf651",
+        "receipt_hash": "e85816ff68851b39cb50cfbfde8c4d534fb3e0be3dc6e691a4ce612808467887",
+        "trials": 43,
+        "rejected": 19,
+        "accepted": 24
+      },
+      "True": {
+        "seconds": 0.43431657499968424,
+        "hash": "3eeb2b0ae0878a48607c949ee54ed134374ce49f429da972db9ba4e4008bf651",
+        "receipt_hash": "e85816ff68851b39cb50cfbfde8c4d534fb3e0be3dc6e691a4ce612808467887",
+        "trials": 43,
+        "rejected": 19,
+        "accepted": 24
+      }
+    }
+  ],
+  "median_no_reuse_s": 0.47498237200125004,
+  "median_reuse_s": 0.4283333899984427,
+  "committed": {
+    "initial": {
+      "bed_solid_ng": {
+        "r0c0": 800000000000000,
+        "r0c1": 800000000000000,
+        "r0c2": 800000000000000,
+        "r0c3": 800000000000000,
+        "r0c4": 800000000000000,
+        "r1c0": 800000000000000,
+        "r1c1": 800000000000000,
+        "r1c2": 800000000000000,
+        "r1c3": 800000000000000,
+        "r1c4": 800000000000000,
+        "r2c0": 800000000000000,
+        "r2c1": 800000000000000,
+        "r2c2": 800000000000000,
+        "r2c3": 800000000000000,
+        "r2c4": 800000000000000,
+        "r3c0": 800000000000000,
+        "r3c1": 800000000000000,
+        "r3c2": 800000000000000,
+        "r3c3": 800000000000000,
+        "r3c4": 800000000000000,
+        "r4c0": 800000000000000,
+        "r4c1": 800000000000000,
+        "r4c2": 800000000000000,
+        "r4c3": 800000000000000,
+        "r4c4": 800000000000000
+      },
+      "config": {
+        "active_modules": [
+          "CLM:prescribed-boundary-v1",
+          "HYD:surface-relaxation-v1",
+          "GEO:synthetic-sediment-v1"
+        ],
+        "area_m2": 1,
+        "conductance_denominator_s": 8,
+        "density_kg_m3": 1000,
+        "elevation": {
+          "r0c0": -1000,
+          "r0c1": -1000,
+          "r0c2": 2000,
+          "r0c3": 3000,
+          "r0c4": 4000,
+          "r1c0": -1000,
+          "r1c1": 1000,
+          "r1c2": 2000,
+          "r1c3": 3000,
+          "r1c4": 4000,
+          "r2c0": 3000,
+          "r2c1": 2000,
+          "r2c2": -1000,
+          "r2c3": 2000,
+          "r2c4": 4000,
+          "r3c0": 4000,
+          "r3c1": 3000,
+          "r3c2": 2000,
+          "r3c3": 3000,
+          "r3c4": 5000,
+          "r4c0": 5000,
+          "r4c1": 4000,
+          "r4c2": 3000,
+          "r4c3": 4000,
+          "r4c4": 5000
+        },
+        "entrainment_denominator": 10,
+        "initial_thickness_mm": 500,
+        "max_step_ns": 1000000000,
+        "registry": {
+          "bed_solid_ng/r0c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r0c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r0c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r0c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r0c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r1c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r1c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r1c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r1c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r1c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r2c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r2c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r2c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r2c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r2c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r3c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r3c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r3c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r3c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r3c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r4c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r4c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r4c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r4c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r4c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "elevation_mm/r0c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r0c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r0c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r0c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r0c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r1c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r1c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r1c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r1c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r1c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r2c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r2c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r2c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r2c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r2c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r3c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r3c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r3c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r3c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r3c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r4c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r4c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r4c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r4c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r4c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "rain_in_ng": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "rain_rate_g_s/r0c0": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r0c1": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r0c2": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r0c3": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r0c4": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r1c0": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r1c1": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r1c2": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r1c3": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r1c4": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r2c0": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r2c1": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r2c2": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r2c3": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r2c4": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r3c0": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r3c1": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r3c2": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r3c3": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r3c4": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r4c0": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r4c1": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r4c2": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r4c3": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r4c4": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "runoff_out_ng": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "sea_in_ng": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "sea_level_mm": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "CLM",
+            "unit": "mm"
+          },
+          "sea_mask/r0c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r0c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r0c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r0c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r0c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r1c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r1c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r1c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r1c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r1c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r2c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r2c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r2c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r2c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r2c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r3c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r3c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r3c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r3c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r3c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r4c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r4c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r4c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r4c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r4c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_out_ng": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "sediment_out_ng": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r0c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r0c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r0c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r0c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r0c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r1c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r1c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r1c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r1c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r1c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r2c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r2c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r2c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r2c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r2c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r3c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r3c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r3c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r3c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r3c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r4c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r4c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r4c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r4c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r4c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r0c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r0c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r0c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r0c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r0c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r1c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r1c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r1c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r1c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r1c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r2c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r2c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r2c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r2c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r2c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r3c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r3c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r3c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r3c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r3c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r4c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r4c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r4c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r4c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r4c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          }
+        },
+        "solid_density_kg_m3": 1600,
+        "suspension_denominator": 20,
+        "version": "M1d-grid-v1"
+      },
+      "config_hash": "5e8487140ac46f78d095aecb28a1f9b884f8cb1c25eca679275a4464f18c4f22",
+      "elevation_mm": {
+        "r0c0": -1000,
+        "r0c1": -1000,
+        "r0c2": 2000,
+        "r0c3": 3000,
+        "r0c4": 4000,
+        "r1c0": -1000,
+        "r1c1": 1000,
+        "r1c2": 2000,
+        "r1c3": 3000,
+        "r1c4": 4000,
+        "r2c0": 3000,
+        "r2c1": 2000,
+        "r2c2": -1000,
+        "r2c3": 2000,
+        "r2c4": 4000,
+        "r3c0": 4000,
+        "r3c1": 3000,
+        "r3c2": 2000,
+        "r3c3": 3000,
+        "r3c4": 5000,
+        "r4c0": 5000,
+        "r4c1": 4000,
+        "r4c2": 3000,
+        "r4c3": 4000,
+        "r4c4": 5000
+      },
+      "initial_ng": 3000100000000000,
+      "initial_solid_ng": 20000000000000000,
+      "integration_policy": {
+        "bed_mm": 2,
+        "bed_ng": 2000000000000,
+        "export_ng": 2000000000000,
+        "id": "m1e-step-double-v1",
+        "max_depth": 10,
+        "max_trials": 2047,
+        "suspended_ng": 2000000000000,
+        "water_ng": 5000000000000
+      },
+      "rain_in_ng": 0,
+      "runoff_out_ng": 0,
+      "sea": [
+        "r0c0",
+        "r0c1",
+        "r1c0"
+      ],
+      "sea_in_ng": 57999900000000000,
+      "sea_level_mm": 0,
+      "sea_out_ng": 15000000000000000,
+      "sediment_out_ng": 0,
+      "solver_tick": 0,
+      "suspended_ng": {
+        "r0c0": 0,
+        "r0c1": 0,
+        "r0c2": 0,
+        "r0c3": 0,
+        "r0c4": 0,
+        "r1c0": 0,
+        "r1c1": 0,
+        "r1c2": 0,
+        "r1c3": 0,
+        "r1c4": 0,
+        "r2c0": 0,
+        "r2c1": 0,
+        "r2c2": 0,
+        "r2c3": 0,
+        "r2c4": 0,
+        "r3c0": 0,
+        "r3c1": 0,
+        "r3c2": 0,
+        "r3c3": 0,
+        "r3c4": 0,
+        "r4c0": 0,
+        "r4c1": 0,
+        "r4c2": 0,
+        "r4c3": 0,
+        "r4c4": 0
+      },
+      "water_ng": {
+        "r0c0": 1000000000000000,
+        "r0c1": 1000000000000000,
+        "r0c2": 3000000000000000,
+        "r0c3": 2000000000000000,
+        "r0c4": 1000000000000000,
+        "r1c0": 1000000000000000,
+        "r1c1": 4000000000000000,
+        "r1c2": 3000000000000000,
+        "r1c3": 2000000000000000,
+        "r1c4": 1000000000000000,
+        "r2c0": 2000000000000000,
+        "r2c1": 3000000000000000,
+        "r2c2": 6000000000000000,
+        "r2c3": 3000000000000000,
+        "r2c4": 1000000000000000,
+        "r3c0": 1000000000000000,
+        "r3c1": 2000000000000000,
+        "r3c2": 3000000000000000,
+        "r3c3": 2000000000000000,
+        "r3c4": 0,
+        "r4c0": 0,
+        "r4c1": 1000000000000000,
+        "r4c2": 2000000000000000,
+        "r4c3": 1000000000000000,
+        "r4c4": 0
+      }
+    },
+    "final": {
+      "bed_solid_ng": {
+        "r0c0": 800000000000000,
+        "r0c1": 800000000000000,
+        "r0c2": 662392336861753,
+        "r0c3": 767125688517083,
+        "r0c4": 794502393737086,
+        "r1c0": 800000000000000,
+        "r1c1": 589959438405762,
+        "r1c2": 710249066917909,
+        "r1c3": 781285527774192,
+        "r1c4": 796942638614743,
+        "r2c0": 709825110299999,
+        "r2c1": 719237302682683,
+        "r2c2": 773728149166179,
+        "r2c3": 794279227624770,
+        "r2c4": 799070510640056,
+        "r3c0": 778125931406779,
+        "r3c1": 783756520157702,
+        "r3c2": 794596187593564,
+        "r3c3": 798833153824503,
+        "r3c4": 799997782667706,
+        "r4c0": 799997454305945,
+        "r4c1": 797738198587280,
+        "r4c2": 799183862682936,
+        "r4c3": 799820478830870,
+        "r4c4": 799998553181468
+      },
+      "config": {
+        "active_modules": [
+          "CLM:prescribed-boundary-v1",
+          "HYD:surface-relaxation-v1",
+          "GEO:synthetic-sediment-v1"
+        ],
+        "area_m2": 1,
+        "conductance_denominator_s": 8,
+        "density_kg_m3": 1000,
+        "elevation": {
+          "r0c0": -1000,
+          "r0c1": -1000,
+          "r0c2": 2000,
+          "r0c3": 3000,
+          "r0c4": 4000,
+          "r1c0": -1000,
+          "r1c1": 1000,
+          "r1c2": 2000,
+          "r1c3": 3000,
+          "r1c4": 4000,
+          "r2c0": 3000,
+          "r2c1": 2000,
+          "r2c2": -1000,
+          "r2c3": 2000,
+          "r2c4": 4000,
+          "r3c0": 4000,
+          "r3c1": 3000,
+          "r3c2": 2000,
+          "r3c3": 3000,
+          "r3c4": 5000,
+          "r4c0": 5000,
+          "r4c1": 4000,
+          "r4c2": 3000,
+          "r4c3": 4000,
+          "r4c4": 5000
+        },
+        "entrainment_denominator": 10,
+        "initial_thickness_mm": 500,
+        "max_step_ns": 1000000000,
+        "registry": {
+          "bed_solid_ng/r0c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r0c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r0c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r0c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r0c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r1c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r1c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r1c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r1c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r1c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r2c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r2c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r2c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r2c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r2c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r3c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r3c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r3c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r3c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r3c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r4c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r4c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r4c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r4c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "bed_solid_ng/r4c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "ng"
+          },
+          "elevation_mm/r0c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r0c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r0c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r0c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r0c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r1c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r1c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r1c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r1c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r1c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r2c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r2c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r2c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r2c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r2c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r3c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r3c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r3c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r3c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r3c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r4c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r4c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r4c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r4c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "elevation_mm/r4c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "GEO",
+            "unit": "mm"
+          },
+          "rain_in_ng": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "rain_rate_g_s/r0c0": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r0c1": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r0c2": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r0c3": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r0c4": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r1c0": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r1c1": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r1c2": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r1c3": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r1c4": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r2c0": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r2c1": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r2c2": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r2c3": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r2c4": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r3c0": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r3c1": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r3c2": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r3c3": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r3c4": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r4c0": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r4c1": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r4c2": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r4c3": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "rain_rate_g_s/r4c4": {
+            "frame": "local-static",
+            "mutable": false,
+            "owner": "CLM",
+            "unit": "g/s"
+          },
+          "runoff_out_ng": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "sea_in_ng": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "sea_level_mm": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "CLM",
+            "unit": "mm"
+          },
+          "sea_mask/r0c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r0c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r0c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r0c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r0c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r1c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r1c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r1c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r1c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r1c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r2c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r2c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r2c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r2c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r2c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r3c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r3c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r3c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r3c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r3c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r4c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r4c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r4c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r4c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_mask/r4c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "MAP",
+            "unit": "bool"
+          },
+          "sea_out_ng": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "sediment_out_ng": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r0c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r0c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r0c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r0c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r0c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r1c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r1c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r1c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r1c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r1c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r2c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r2c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r2c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r2c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r2c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r3c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r3c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r3c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r3c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r3c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r4c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r4c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r4c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r4c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "suspended_ng/r4c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r0c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r0c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r0c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r0c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r0c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r1c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r1c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r1c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r1c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r1c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r2c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r2c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r2c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r2c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r2c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r3c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r3c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r3c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r3c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r3c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r4c0": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r4c1": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r4c2": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r4c3": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          },
+          "water_ng/r4c4": {
+            "frame": "local-static",
+            "mutable": true,
+            "owner": "HYD",
+            "unit": "ng"
+          }
+        },
+        "solid_density_kg_m3": 1600,
+        "suspension_denominator": 20,
+        "version": "M1d-grid-v1"
+      },
+      "config_hash": "5e8487140ac46f78d095aecb28a1f9b884f8cb1c25eca679275a4464f18c4f22",
+      "elevation_mm": {
+        "r0c0": -1000,
+        "r0c1": -1000,
+        "r0c2": 1913,
+        "r0c3": 2979,
+        "r0c4": 3996,
+        "r1c0": -1000,
+        "r1c1": 868,
+        "r1c2": 1943,
+        "r1c3": 2988,
+        "r1c4": 3998,
+        "r2c0": 2943,
+        "r2c1": 1949,
+        "r2c2": -1017,
+        "r2c3": 1996,
+        "r2c4": 3999,
+        "r3c0": 3986,
+        "r3c1": 2989,
+        "r3c2": 1996,
+        "r3c3": 2999,
+        "r3c4": 4999,
+        "r4c0": 4999,
+        "r4c1": 3998,
+        "r4c2": 2999,
+        "r4c3": 3999,
+        "r4c4": 4999
+      },
+      "initial_ng": 3000100000000000,
+      "initial_solid_ng": 20000000000000000,
+      "integration_policy": {
+        "bed_mm": 2,
+        "bed_ng": 2000000000000,
+        "export_ng": 2000000000000,
+        "id": "m1e-step-double-v1",
+        "max_depth": 10,
+        "max_trials": 2047,
+        "suspended_ng": 2000000000000,
+        "water_ng": 5000000000000
+      },
+      "rain_in_ng": 1100000000000,
+      "runoff_out_ng": 0,
+      "sea": [
+        "r0c0",
+        "r0c1",
+        "r1c0"
+      ],
+      "sea_in_ng": 57999900000000000,
+      "sea_level_mm": 0,
+      "sea_out_ng": 20891505519031253,
+      "sediment_out_ng": 201542298704898,
+      "solver_tick": 5000000000,
+      "suspended_ng": {
+        "r0c0": 0,
+        "r0c1": 0,
+        "r0c2": 101352527106425,
+        "r0c3": 30321484401646,
+        "r0c4": 5346284243101,
+        "r1c0": 0,
+        "r1c1": 100725927886824,
+        "r1c2": 76276318878105,
+        "r1c3": 17853301160822,
+        "r1c4": 3009558703798,
+        "r2c0": 65984774293002,
+        "r2c1": 69915413298402,
+        "r2c2": 25739168436965,
+        "r2c3": 5668444432578,
+        "r2c4": 925305087643,
+        "r3c0": 19346967673633,
+        "r3c1": 15593194844714,
+        "r3c2": 5355762667410,
+        "r3c3": 1163745885585,
+        "r3c4": 1458024665,
+        "r4c0": 1512788794,
+        "r4c1": 2235838663019,
+        "r4c2": 814441795492,
+        "r4c3": 179620427735,
+        "r4c4": 1136113776
+      },
+      "water_ng": {
+        "r0c0": 1000000000000000,
+        "r0c1": 1000000000000000,
+        "r0c2": 2027050542128517,
+        "r0c3": 1760777188482187,
+        "r0c4": 950119855782022,
+        "r1c0": 1000000000000000,
+        "r1c1": 2014518557736483,
+        "r1c2": 2395364456977202,
+        "r1c3": 1860797859191661,
+        "r1c4": 972542615497791,
+        "r2c0": 1319695485860045,
+        "r2c1": 2454017685903414,
+        "r2c2": 5807444662501533,
+        "r2c3": 2955119480215059,
+        "r2c4": 990766923329684,
+        "r3c0": 804708371855686,
+        "r3c1": 1878992002419409,
+        "r3c2": 2957633583120991,
+        "r3c3": 1989482146659986,
+        "r3c4": 29160493311,
+        "r4c0": 30255775894,
+        "r4c1": 979604361872459,
+        "r4c2": 1992595131542997,
+        "r4c3": 998268621807960,
+        "r4c4": 35531814456
+      }
+    },
+    "checkpoint": "ffdf99da8c356f04d76323e1c90e8824cd8b78ee94dcd74c92ad333f079009cb"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "version": "M1e-alpha1",
+  "baseline_sha256": "2204dce474cce916d3511bfae244a0ad4c90c1b3fafde7994b3e05c2c8a6db9f",
+  "prior_files_verified": 127,
+  "tests": {
+    "target": 13,
+    "full": 188,
+    "failed": 0
+  },
+  "formal_E": "NOT_RUN",
+  "formal_PLAY": "NOT_RUN",
+  "spatial_validation": "NOT_RUN",
+  "same_host": true,
+  "comparison": "evidence/M1e-comparison.json"
+}

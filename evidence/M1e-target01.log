@@ -1,0 +1,18 @@
+test_coast (test_m1e.Adaptive.test_coast) ... ok
+test_fail_closed_too_small (test_m1e.Adaptive.test_fail_closed_too_small) ... ok
+test_policy_tamper (test_m1e.Adaptive.test_policy_tamper) ... ok
+test_reference (test_m1e.Adaptive.test_reference) ... ok
+test_refinement (test_m1e.Adaptive.test_refinement) ... ok
+test_reuse_equivalent (test_m1e.Adaptive.test_reuse_equivalent) ... ok
+test_stationary_ocean (test_m1e.Adaptive.test_stationary_ocean) ... ok
+test_atomic_fail (test_m1e.WorldTests.test_atomic_fail) ... ok
+test_commit_replay (test_m1e.WorldTests.test_commit_replay) ... ok
+test_crash (test_m1e.WorldTests.test_crash) ... ok
+test_event_split (test_m1e.WorldTests.test_event_split) ... ok
+test_old_schema (test_m1e.WorldTests.test_old_schema) ... ok
+test_recover (test_m1e.WorldTests.test_recover) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 6.878s
+
+OK

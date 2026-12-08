@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="1000" height="560" fill="#f5f5ef"/>
+<g font-family="sans-serif" fill="#263a3b">
+<text x="35" y="42" font-size="25" font-weight="bold">Dynamic Earth Engine | M1e synthetic terrain</text>
+<text x="35" y="67" font-size="13">Verified committed states • imposed sea head 0 mm • 5 seconds • 1 m² cells</text>
+<text x="35" y="105" font-size="16" font-weight="bold">Initial state</text>
+<rect x="35" y="122" width="53" height="53" rx="2" fill="#3d819c"/><text x="61.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">-1000</text>
+<text x="61.5" y="161" text-anchor="middle" font-size="10">1000.0 kg</text>
+<rect x="90" y="122" width="53" height="53" rx="2" fill="#3d819c"/><text x="116.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">-1000</text>
+<text x="116.5" y="161" text-anchor="middle" font-size="10">1000.0 kg</text>
+<rect x="145" y="122" width="53" height="53" rx="2" fill="#92b8c6"/><text x="171.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">2000</text>
+<text x="171.5" y="161" text-anchor="middle" font-size="10">3000.0 kg</text>
+<rect x="200" y="122" width="53" height="53" rx="2" fill="#92b8c6"/><text x="226.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">3000</text>
+<text x="226.5" y="161" text-anchor="middle" font-size="10">2000.0 kg</text>
+<rect x="255" y="122" width="53" height="53" rx="2" fill="#92b8c6"/><text x="281.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">4000</text>
+<text x="281.5" y="161" text-anchor="middle" font-size="10">1000.0 kg</text>
+<rect x="35" y="177" width="53" height="53" rx="2" fill="#3d819c"/><text x="61.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">-1000</text>
+<text x="61.5" y="216" text-anchor="middle" font-size="10">1000.0 kg</text>
+<rect x="90" y="177" width="53" height="53" rx="2" fill="#92b8c6"/><text x="116.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">1000</text>
+<text x="116.5" y="216" text-anchor="middle" font-size="10">4000.0 kg</text>
+<rect x="145" y="177" width="53" height="53" rx="2" fill="#92b8c6"/><text x="171.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">2000</text>
+<text x="171.5" y="216" text-anchor="middle" font-size="10">3000.0 kg</text>
+<rect x="200" y="177" width="53" height="53" rx="2" fill="#92b8c6"/><text x="226.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">3000</text>
+<text x="226.5" y="216" text-anchor="middle" font-size="10">2000.0 kg</text>
+<rect x="255" y="177" width="53" height="53" rx="2" fill="#92b8c6"/><text x="281.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">4000</text>
+<text x="281.5" y="216" text-anchor="middle" font-size="10">1000.0 kg</text>
+<rect x="35" y="232" width="53" height="53" rx="2" fill="#92b8c6"/><text x="61.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">3000</text>
+<text x="61.5" y="271" text-anchor="middle" font-size="10">2000.0 kg</text>
+<rect x="90" y="232" width="53" height="53" rx="2" fill="#92b8c6"/><text x="116.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">2000</text>
+<text x="116.5" y="271" text-anchor="middle" font-size="10">3000.0 kg</text>
+<rect x="145" y="232" width="53" height="53" rx="2" fill="#92b8c6"/><text x="171.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">-1000</text>
+<text x="171.5" y="271" text-anchor="middle" font-size="10">6000.0 kg</text>
+<rect x="200" y="232" width="53" height="53" rx="2" fill="#92b8c6"/><text x="226.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">2000</text>
+<text x="226.5" y="271" text-anchor="middle" font-size="10">3000.0 kg</text>
+<rect x="255" y="232" width="53" height="53" rx="2" fill="#92b8c6"/><text x="281.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">4000</text>
+<text x="281.5" y="271" text-anchor="middle" font-size="10">1000.0 kg</text>
+<rect x="35" y="287" width="53" height="53" rx="2" fill="#92b8c6"/><text x="61.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">4000</text>
+<text x="61.5" y="326" text-anchor="middle" font-size="10">1000.0 kg</text>
+<rect x="90" y="287" width="53" height="53" rx="2" fill="#92b8c6"/><text x="116.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">3000</text>
+<text x="116.5" y="326" text-anchor="middle" font-size="10">2000.0 kg</text>
+<rect x="145" y="287" width="53" height="53" rx="2" fill="#92b8c6"/><text x="171.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">2000</text>
+<text x="171.5" y="326" text-anchor="middle" font-size="10">3000.0 kg</text>
+<rect x="200" y="287" width="53" height="53" rx="2" fill="#92b8c6"/><text x="226.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">3000</text>
+<text x="226.5" y="326" text-anchor="middle" font-size="10">2000.0 kg</text>
+<rect x="255" y="287" width="53" height="53" rx="2" fill="#a3ae88"/><text x="281.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">5000</text>
+<text x="281.5" y="326" text-anchor="middle" font-size="10">0.0 kg</text>
+<rect x="35" y="342" width="53" height="53" rx="2" fill="#a3ae88"/><text x="61.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">5000</text>
+<text x="61.5" y="381" text-anchor="middle" font-size="10">0.0 kg</text>
+<rect x="90" y="342" width="53" height="53" rx="2" fill="#92b8c6"/><text x="116.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">4000</text>
+<text x="116.5" y="381" text-anchor="middle" font-size="10">1000.0 kg</text>
+<rect x="145" y="342" width="53" height="53" rx="2" fill="#92b8c6"/><text x="171.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">3000</text>
+<text x="171.5" y="381" text-anchor="middle" font-size="10">2000.0 kg</text>
+<rect x="200" y="342" width="53" height="53" rx="2" fill="#92b8c6"/><text x="226.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">4000</text>
+<text x="226.5" y="381" text-anchor="middle" font-size="10">1000.0 kg</text>
+<rect x="255" y="342" width="53" height="53" rx="2" fill="#a3ae88"/><text x="281.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">5000</text>
+<text x="281.5" y="381" text-anchor="middle" font-size="10">0.0 kg</text>
+<text x="365" y="105" font-size="16" font-weight="bold">Final state</text>
+<rect x="365" y="122" width="53" height="53" rx="2" fill="#3d819c"/><text x="391.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">-1000</text>
+<text x="391.5" y="161" text-anchor="middle" font-size="10">1000.0 kg</text>
+<rect x="420" y="122" width="53" height="53" rx="2" fill="#3d819c"/><text x="446.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">-1000</text>
+<text x="446.5" y="161" text-anchor="middle" font-size="10">1000.0 kg</text>
+<rect x="475" y="122" width="53" height="53" rx="2" fill="#92b8c6"/><text x="501.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">1913</text>
+<text x="501.5" y="161" text-anchor="middle" font-size="10">2027.1 kg</text>
+<rect x="530" y="122" width="53" height="53" rx="2" fill="#92b8c6"/><text x="556.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">2979</text>
+<text x="556.5" y="161" text-anchor="middle" font-size="10">1760.8 kg</text>
+<rect x="585" y="122" width="53" height="53" rx="2" fill="#92b8c6"/><text x="611.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">3996</text>
+<text x="611.5" y="161" text-anchor="middle" font-size="10">950.1 kg</text>
+<rect x="365" y="177" width="53" height="53" rx="2" fill="#3d819c"/><text x="391.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">-1000</text>
+<text x="391.5" y="216" text-anchor="middle" font-size="10">1000.0 kg</text>
+<rect x="420" y="177" width="53" height="53" rx="2" fill="#92b8c6"/><text x="446.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">868</text>
+<text x="446.5" y="216" text-anchor="middle" font-size="10">2014.5 kg</text>
+<rect x="475" y="177" width="53" height="53" rx="2" fill="#92b8c6"/><text x="501.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">1943</text>
+<text x="501.5" y="216" text-anchor="middle" font-size="10">2395.4 kg</text>
+<rect x="530" y="177" width="53" height="53" rx="2" fill="#92b8c6"/><text x="556.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">2988</text>
+<text x="556.5" y="216" text-anchor="middle" font-size="10">1860.8 kg</text>
+<rect x="585" y="177" width="53" height="53" rx="2" fill="#92b8c6"/><text x="611.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">3998</text>
+<text x="611.5" y="216" text-anchor="middle" font-size="10">972.5 kg</text>
+<rect x="365" y="232" width="53" height="53" rx="2" fill="#92b8c6"/><text x="391.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">2943</text>
+<text x="391.5" y="271" text-anchor="middle" font-size="10">1319.7 kg</text>
+<rect x="420" y="232" width="53" height="53" rx="2" fill="#92b8c6"/><text x="446.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">1949</text>
+<text x="446.5" y="271" text-anchor="middle" font-size="10">2454.0 kg</text>
+<rect x="475" y="232" width="53" height="53" rx="2" fill="#92b8c6"/><text x="501.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">-1017</text>
+<text x="501.5" y="271" text-anchor="middle" font-size="10">5807.4 kg</text>
+<rect x="530" y="232" width="53" height="53" rx="2" fill="#92b8c6"/><text x="556.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">1996</text>
+<text x="556.5" y="271" text-anchor="middle" font-size="10">2955.1 kg</text>
+<rect x="585" y="232" width="53" height="53" rx="2" fill="#92b8c6"/><text x="611.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">3999</text>
+<text x="611.5" y="271" text-anchor="middle" font-size="10">990.8 kg</text>
+<rect x="365" y="287" width="53" height="53" rx="2" fill="#92b8c6"/><text x="391.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">3986</text>
+<text x="391.5" y="326" text-anchor="middle" font-size="10">804.7 kg</text>
+<rect x="420" y="287" width="53" height="53" rx="2" fill="#92b8c6"/><text x="446.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">2989</text>
+<text x="446.5" y="326" text-anchor="middle" font-size="10">1879.0 kg</text>
+<rect x="475" y="287" width="53" height="53" rx="2" fill="#92b8c6"/><text x="501.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">1996</text>
+<text x="501.5" y="326" text-anchor="middle" font-size="10">2957.6 kg</text>
+<rect x="530" y="287" width="53" height="53" rx="2" fill="#92b8c6"/><text x="556.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">2999</text>
+<text x="556.5" y="326" text-anchor="middle" font-size="10">1989.5 kg</text>
+<rect x="585" y="287" width="53" height="53" rx="2" fill="#c3d1b2"/><text x="611.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">4999</text>
+<text x="611.5" y="326" text-anchor="middle" font-size="10">0.0 kg</text>
+<rect x="365" y="342" width="53" height="53" rx="2" fill="#c3d1b2"/><text x="391.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">4999</text>
+<text x="391.5" y="381" text-anchor="middle" font-size="10">0.0 kg</text>
+<rect x="420" y="342" width="53" height="53" rx="2" fill="#92b8c6"/><text x="446.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">3998</text>
+<text x="446.5" y="381" text-anchor="middle" font-size="10">979.6 kg</text>
+<rect x="475" y="342" width="53" height="53" rx="2" fill="#92b8c6"/><text x="501.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">2999</text>
+<text x="501.5" y="381" text-anchor="middle" font-size="10">1992.6 kg</text>
+<rect x="530" y="342" width="53" height="53" rx="2" fill="#92b8c6"/><text x="556.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">3999</text>
+<text x="556.5" y="381" text-anchor="middle" font-size="10">998.3 kg</text>
+<rect x="585" y="342" width="53" height="53" rx="2" fill="#c3d1b2"/><text x="611.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">4999</text>
+<text x="611.5" y="381" text-anchor="middle" font-size="10">0.0 kg</text>
+<text x="695" y="105" font-size="16" font-weight="bold">Bed elevation change (mm)</text>
+<rect x="695" y="122" width="53" height="53" rx="2" fill="#e1e4dc"/><text x="721.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">+0</text>
+<rect x="750" y="122" width="53" height="53" rx="2" fill="#e1e4dc"/><text x="776.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">+0</text>
+<rect x="805" y="122" width="53" height="53" rx="2" fill="#bf775d"/><text x="831.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">-87</text>
+<rect x="860" y="122" width="53" height="53" rx="2" fill="#bf775d"/><text x="886.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">-21</text>
+<rect x="915" y="122" width="53" height="53" rx="2" fill="#bf775d"/><text x="941.5" y="144" text-anchor="middle" font-size="12" font-weight="bold">-4</text>
+<rect x="695" y="177" width="53" height="53" rx="2" fill="#e1e4dc"/><text x="721.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">+0</text>
+<rect x="750" y="177" width="53" height="53" rx="2" fill="#bf775d"/><text x="776.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">-132</text>
+<rect x="805" y="177" width="53" height="53" rx="2" fill="#bf775d"/><text x="831.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">-57</text>
+<rect x="860" y="177" width="53" height="53" rx="2" fill="#bf775d"/><text x="886.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">-12</text>
+<rect x="915" y="177" width="53" height="53" rx="2" fill="#bf775d"/><text x="941.5" y="199" text-anchor="middle" font-size="12" font-weight="bold">-2</text>
+<rect x="695" y="232" width="53" height="53" rx="2" fill="#bf775d"/><text x="721.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">-57</text>
+<rect x="750" y="232" width="53" height="53" rx="2" fill="#bf775d"/><text x="776.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">-51</text>
+<rect x="805" y="232" width="53" height="53" rx="2" fill="#bf775d"/><text x="831.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">-17</text>
+<rect x="860" y="232" width="53" height="53" rx="2" fill="#bf775d"/><text x="886.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">-4</text>
+<rect x="915" y="232" width="53" height="53" rx="2" fill="#bf775d"/><text x="941.5" y="254" text-anchor="middle" font-size="12" font-weight="bold">-1</text>
+<rect x="695" y="287" width="53" height="53" rx="2" fill="#bf775d"/><text x="721.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">-14</text>
+<rect x="750" y="287" width="53" height="53" rx="2" fill="#bf775d"/><text x="776.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">-11</text>
+<rect x="805" y="287" width="53" height="53" rx="2" fill="#bf775d"/><text x="831.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">-4</text>
+<rect x="860" y="287" width="53" height="53" rx="2" fill="#bf775d"/><text x="886.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">-1</text>
+<rect x="915" y="287" width="53" height="53" rx="2" fill="#bf775d"/><text x="941.5" y="309" text-anchor="middle" font-size="12" font-weight="bold">-1</text>
+<rect x="695" y="342" width="53" height="53" rx="2" fill="#bf775d"/><text x="721.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">-1</text>
+<rect x="750" y="342" width="53" height="53" rx="2" fill="#bf775d"/><text x="776.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">-2</text>
+<rect x="805" y="342" width="53" height="53" rx="2" fill="#bf775d"/><text x="831.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">-1</text>
+<rect x="860" y="342" width="53" height="53" rx="2" fill="#bf775d"/><text x="886.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">-1</text>
+<rect x="915" y="342" width="53" height="53" rx="2" fill="#bf775d"/><text x="941.5" y="364" text-anchor="middle" font-size="12" font-weight="bold">-1</text>
+<text x="35" y="425" font-size="13">Left/middle: elevation (mm), stored water (kg). Blue = connected sea; light blue = land water &gt;100 kg.</text>
+<text x="35" y="448" font-size="13">Right: orange = erosion, green = deposition, grey = unchanged quantized elevation.</text>
+<text x="35" y="480" font-size="12">Checkpoint: ffdf99da8c356f04d76323e1c90e8824cd8b78ee94dcd74c92ad333f079009cb</text>
+<text x="35" y="515" font-size="13">Synthetic forcing and transport law. Not a geographic reconstruction or validated erosion rate.</text>
+</g></svg>
