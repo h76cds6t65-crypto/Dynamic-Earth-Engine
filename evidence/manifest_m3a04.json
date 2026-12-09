@@ -1,0 +1,37 @@
+{
+  "M0_M1_M2": "OPEN",
+  "M1_original_failure_pct": 15.72,
+  "M3": "NOT_ADMITTED",
+  "activation": false,
+  "commands": [
+    "python -m unittest discover -s tests -p test_m3a_delegation.py -v",
+    "python -m tools.experiment_m3a04",
+    "python -m tools.test_m3a04 0 31"
+  ],
+  "formal_E": "NOT_RUN (331)",
+  "formal_PLAY": "NOT_RUN (13)",
+  "modules": 31,
+  "new_files": {
+    "docs/m3a03_README.md": "ff436fd8e1cb7b69cf80efacfbeb3512e5881ad676a2a46d490b97092132ca89",
+    "docs/m3a03_SHA256SUMS.txt": "aeffe5dd5d481a788814212a2ab499e8672a7be8547aa45d32593622f3840ea8",
+    "docs/m3a04_fixture.md": "90711b7a510b1c0ad4a1f635485ef561b1f63a40b210c85fb192fc72db9f2d96",
+    "docs/m3a04_gate_review.md": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb",
+    "evidence/M3a04-experiment.json": "d69cb1851fb65a0312908483caec6fd7a44a07b238a32885e883d65033a78238",
+    "evidence/M3a04-experiment.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/m3a04-regression-0.json": "e4ebb87ce9a1afdb9e867681a6a6a8687c73492014f6e53a739e175aed5a9238",
+    "evidence/m3a04-regression.log": "a946d69af43063aea82119bf2d6e91ccb6bbe41320625e9dab59323f4a1f92c6",
+    "evidence/m3a04-target-run01.log": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9",
+    "src/delegation.py": "673032fb7fd6b9ffab580d25b9f9e06b8563b0d0cb3f3de7aff6736966c58c94",
+    "src/m0_v19.py": "d963b1f8571242be7740b47a4f0bba2421410b8c7f47dd988261c71c0447804e",
+    "tests/test_m3a_delegation.py": "5b120dc5ec6c427cd9741c6bebb5759771ccd646296e2d6ed1fb907695038fc5",
+    "tools/experiment_m3a04.py": "0328c06f51d2ecd266c807651a61be3377e9b9b93a12d2f38a0bcdf89e30c4ac",
+    "tools/test_m3a04.py": "e03a9a515fb4655ed8f1ab38fba9877e3e56a7c22d5cfd88c7221adeb703daf0"
+  },
+  "new_tests": 18,
+  "parent_commit": "0688f76a7fce5c5d5def98f117e977a6f7d8ed2b",
+  "parent_zip_sha256": "dffdebe41ebe46f0e43291638ffe2ca9037b3eca4b10bc014ecd6587277bb472",
+  "runtime": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "spec_zip_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "sqlite": "3.46.1",
+  "tests": 507
+}
