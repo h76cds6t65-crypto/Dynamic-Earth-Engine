@@ -1,0 +1,107 @@
+{
+  "benchmark_ms": {
+    "repeated": [
+      22.94887,
+      27.510289,
+      30.238217,
+      28.988045,
+      36.384259
+    ],
+    "reuse": [
+      4.816737,
+      13.101196,
+      9.082894,
+      13.228158,
+      17.330388
+    ]
+  },
+  "checkpoint": "13d75de914e045079ab17a8a5a2cca4598124847f4fb3a4cbacb39dfc28e9c16",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "fingerprints": {
+    "checkpoints": "51e8dfe5e2d93d773f4359cdf8609470810223b5bb3407a6ddeb4cda18867e90",
+    "journal": "856c7de490730694997eca821e56fdc65108f3e36b3c272be9ca587e862fb463",
+    "outbox": "a86b2d233c9cf14a05480b322f516d9d461d04a7bfeb339877df91a3355c46b4",
+    "state": "649c16bbe3e7b87b46a74ca03e67ce3efafe3954220c4c8696fbb00228339a19"
+  },
+  "median_ms": {
+    "repeated": 28.988045,
+    "reuse": 13.101196
+  },
+  "observations": [
+    {
+      "changed_elevation_cells": 0,
+      "hash": "ea6afba907e7cfad9c4d71e7c0d68ef08246846de2de94c0e4aae54000effa94",
+      "label": "genesis",
+      "map_hash": "2eed63f083d0d39383d7d222066f1d87ea0c22d1bb6e697f9a3282cc7c6a6ebb",
+      "ocean_cells": 12,
+      "sediment_out_ng": "0",
+      "solid_residual_ng": 0,
+      "svg_hash": "a0c68dce17f83b8afccca261cb5b00d98eecb5045fee07f1d1ba5c36c1e2b7c5",
+      "tick": 0,
+      "version": 0,
+      "water_residual_ng": 0,
+      "wet_land_cells": 4
+    },
+    {
+      "changed_elevation_cells": 0,
+      "hash": "8dfee66073c5afd6d9df1ab96be52df98a3e54cdf00350af69438f60b0289b29",
+      "label": "1-sea_level",
+      "map_hash": "fad9ec26194c401fee0546ce24cffcd9a732245a41fe7e863342f9e9028a0160",
+      "ocean_cells": 40,
+      "sediment_out_ng": "0",
+      "solid_residual_ng": 0,
+      "svg_hash": "a3bb984e2c7c1ae0f4c126932c0ca15087d3b4f1dfbeb5b080644c3763fb0d0f",
+      "tick": 0,
+      "version": 1,
+      "water_residual_ng": 0,
+      "wet_land_cells": 0
+    },
+    {
+      "changed_elevation_cells": 41,
+      "hash": "374d0531cf7bc23acd05d084b241624b28f820003c8cee8bf9d97c3a45584c9c",
+      "label": "2-step",
+      "map_hash": "73ae7e58660fab2f685c10b9c47da10693da3fc0040aff195165a142fac4ea2b",
+      "ocean_cells": 40,
+      "sediment_out_ng": "6214123",
+      "solid_residual_ng": 0,
+      "svg_hash": "901f0432f9755392ad239b19909eda51cbdf254d569fca400375eb10cbc47a8e",
+      "tick": 250000000,
+      "version": 2,
+      "water_residual_ng": 0,
+      "wet_land_cells": 60
+    },
+    {
+      "changed_elevation_cells": 41,
+      "hash": "5346540be07dbe4f6cf112a61ea8e326a2d4b6a237b9f88f6be9becc688c5bfc",
+      "label": "3-sea_level",
+      "map_hash": "466b460c43917988c95ef8493ff31067b18ccec34fa18fa488fe48e27b370509",
+      "ocean_cells": 12,
+      "sediment_out_ng": "6214123",
+      "solid_residual_ng": 0,
+      "svg_hash": "1529b6b79dded5977f5c75ef60b4ca6693ca7b070b80980e0d858a0b1734650a",
+      "tick": 250000000,
+      "version": 3,
+      "water_residual_ng": 0,
+      "wet_land_cells": 88
+    },
+    {
+      "changed_elevation_cells": 79,
+      "hash": "649c16bbe3e7b87b46a74ca03e67ce3efafe3954220c4c8696fbb00228339a19",
+      "label": "4-step",
+      "map_hash": "2019ba960bc21d099d9449dcf3d3a52c39a299715b1201d729b1ba1a857897f0",
+      "ocean_cells": 12,
+      "sediment_out_ng": "990529022463",
+      "solid_residual_ng": 0,
+      "svg_hash": "109f36e758823fb2624262efc60c7ba58c22da22e24f5778a5806a067cc3706d",
+      "tick": 500000000,
+      "version": 4,
+      "water_residual_ng": 0,
+      "wet_land_cells": 88
+    }
+  ],
+  "read_only": true,
+  "reopen_exact": true
+}
