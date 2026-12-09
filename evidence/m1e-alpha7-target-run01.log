@@ -1,0 +1,14 @@
+test_geometry_conservation (test_m1e_transport_geometry.TransportGeometry.test_geometry_conservation) ... ok
+test_integer_balance (test_m1e_transport_geometry.TransportGeometry.test_integer_balance) ... ok
+test_invalid (test_m1e_transport_geometry.TransportGeometry.test_invalid) ... ok
+test_reference_convergence (test_m1e_transport_geometry.TransportGeometry.test_reference_convergence) ... ok
+test_ring_reference_random (test_m1e_transport_geometry.TransportGeometry.test_ring_reference_random) ... ok
+test_smooth_analytic (test_m1e_transport_geometry.TransportGeometry.test_smooth_analytic) ... ok
+test_stair_geometry (test_m1e_transport_geometry.TransportGeometry.test_stair_geometry) ... ok
+test_uniform (test_m1e_transport_geometry.TransportGeometry.test_uniform) ... ok
+test_zero_steps (test_m1e_transport_geometry.TransportGeometry.test_zero_steps) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.333s
+
+OK
