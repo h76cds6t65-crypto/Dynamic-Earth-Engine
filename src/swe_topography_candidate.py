@@ -32,7 +32,9 @@ class Result:
     max_abs_q: float
 
 
-def run(bed, depth, discharge, dx, duration, g=9.81, cfl=.4):
+def run(bed, depth, discharge, dx, duration, g=9.81, cfl=.4, *, boundary_kind="wall"):
+    if boundary_kind not in ("wall", "periodic"):
+        raise ValueError("boundary kind")
     n = len(bed)
     if not 2 <= n <= 2000 or len(depth)!=n or len(discharge)!=n:
         raise ValueError('grid shape')
@@ -46,17 +48,19 @@ def run(bed, depth, discharge, dx, duration, g=9.81, cfl=.4):
         dt=min(duration-t,cfl*dx/a) if a else duration-t
         if dt<=0 or t+dt==t or steps>=100000:
             raise ArithmeticError('step budget')
-        faces=[face((h[0],-q[0]),u[0],bed[0],bed[0],g)]
+        periodic = boundary_kind == "periodic"
+        seam = face(u[-1],u[0],bed[-1],bed[0],g) if periodic else None
+        faces=[seam if periodic else face((h[0],-q[0]),u[0],bed[0],bed[0],g)]
         faces.extend(face(u[i],u[i+1],bed[i],bed[i+1],g) for i in range(n-1))
-        faces.append(face(u[-1],(h[-1],-q[-1]),bed[-1],bed[-1],g))
-        if faces[0][0]!=0 or faces[-1][0]!=0:
+        faces.append(seam if periodic else face(u[-1],(h[-1],-q[-1]),bed[-1],bed[-1],g))
+        if not periodic and (faces[0][0]!=0 or faces[-1][0]!=0):
             raise ArithmeticError('wall mass flux')
         ratio=dt/dx
         h=tuple(h[i]+ratio*(faces[i][0]-faces[i+1][0]) for i in range(n))
         q=tuple(q[i]+ratio*(faces[i][2]-faces[i+1][1]) for i in range(n))
         for v in zip(h,q): physical(*v,g)
-        boundary.append(dt*(faces[0][2]-faces[-1][1]))
-        bed_force.append(dt*fsum(f[2]-f[1] for f in faces[1:-1]))
+        boundary.append(0. if periodic else dt*(faces[0][2]-faces[-1][1]))
+        bed_force.append(dt*fsum(f[2]-f[1] for f in (faces[:-1] if periodic else faces[1:-1])))
         low=min(low,min(h)); drift=max(drift,max(abs(a-b) for a,b in zip(h,initial_h))); peak=max(peak,max(map(abs,q)))
         t+=dt; steps+=1
     b, z = fsum(boundary), fsum(bed_force)
