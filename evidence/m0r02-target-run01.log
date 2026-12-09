@@ -1,0 +1,34 @@
+test_actual_fixture (test_m0r_owner.OwnerContract.test_actual_fixture) ... ok
+test_boundary_balance (test_m0r_owner.OwnerContract.test_boundary_balance) ... ok
+test_dependency_rejections (test_m0r_owner.OwnerContract.test_dependency_rejections) ... ok
+test_invalid_submission_shape (test_m0r_owner.OwnerContract.test_invalid_submission_shape) ... ok
+test_lease_version_interval_and_retry (test_m0r_owner.OwnerContract.test_lease_version_interval_and_retry) ... FAIL
+test_manifest_and_packet_envelope (test_m0r_owner.OwnerContract.test_manifest_and_packet_envelope) ... ok
+test_nonzero_version_interval (test_m0r_owner.OwnerContract.test_nonzero_version_interval) ... ok
+test_owner_conflict_atomic (test_m0r_owner.OwnerContract.test_owner_conflict_atomic) ... ok
+test_producer_identity_mismatch (test_m0r_owner.OwnerContract.test_producer_identity_mismatch) ... ok
+test_projection_non_authority (test_m0r_owner.OwnerContract.test_projection_non_authority) ... ok
+test_registry_coverage (test_m0r_owner.OwnerContract.test_registry_coverage) ... ok
+test_registry_duplicate (test_m0r_owner.OwnerContract.test_registry_duplicate) ... ok
+test_registry_missing_and_version (test_m0r_owner.OwnerContract.test_registry_missing_and_version) ... ok
+test_reservation_and_profile (test_m0r_owner.OwnerContract.test_reservation_and_profile) ... ok
+test_staged_read_rollback (test_m0r_owner.OwnerContract.test_staged_read_rollback) ... ok
+test_success_and_replay (test_m0r_owner.OwnerContract.test_success_and_replay) ... ok
+test_wrong_unit_frame_and_field (test_m0r_owner.OwnerContract.test_wrong_unit_frame_and_field) ... ok
+
+======================================================================
+FAIL: test_lease_version_interval_and_retry (test_m0r_owner.OwnerContract.test_lease_version_interval_and_retry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/engine_m0r02/tests/test_m0r_owner.py", line 60, in test_lease_version_interval_and_retry
+    ps=valid();ps[0][1]['interval']=[1,C];self.rejected(lambda:self.go(ps,start=1),'retry interval')
+                                          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/engine_m0r02/tests/test_m0r_owner.py", line 15, in rejected
+    if reason:self.assertIn(reason,str(cm.exception))
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'retry interval' not found in 'interval mismatch'
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.203s
+
+FAILED (failures=1)

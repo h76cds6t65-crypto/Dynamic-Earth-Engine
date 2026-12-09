@@ -1,0 +1,110 @@
+{
+  "fixture": {
+    "stock": {
+      "grain": {
+        "A": 11998,
+        "B": 8002
+      },
+      "water": {
+        "A": 69990,
+        "B": 30010
+      }
+    },
+    "equal_fingerprints": [
+      {
+        "state": "a3d40629d8d02ac25cf541c07c6503cbebba7a58a613e67f47e4abda61750ed9",
+        "journal": "3f4a66971f551f19329f225ea6dc45e9e28e75ca0ad0d0660ec867588153d8eb",
+        "outbox": "c4361eb63eafef0d0b0fe52596aea3b297fa4fc5e8db0831237098bf6defc0c7",
+        "checkpoints": "222154d19ca0bc37cafdc9785fd3e017e4d2a48cf05194433eb5c64bdfa01c9e"
+      },
+      {
+        "state": "a3d40629d8d02ac25cf541c07c6503cbebba7a58a613e67f47e4abda61750ed9",
+        "journal": "3f4a66971f551f19329f225ea6dc45e9e28e75ca0ad0d0660ec867588153d8eb",
+        "outbox": "c4361eb63eafef0d0b0fe52596aea3b297fa4fc5e8db0831237098bf6defc0c7",
+        "checkpoints": "222154d19ca0bc37cafdc9785fd3e017e4d2a48cf05194433eb5c64bdfa01c9e"
+      },
+      {
+        "state": "a3d40629d8d02ac25cf541c07c6503cbebba7a58a613e67f47e4abda61750ed9",
+        "journal": "3f4a66971f551f19329f225ea6dc45e9e28e75ca0ad0d0660ec867588153d8eb",
+        "outbox": "c4361eb63eafef0d0b0fe52596aea3b297fa4fc5e8db0831237098bf6defc0c7",
+        "checkpoints": "222154d19ca0bc37cafdc9785fd3e017e4d2a48cf05194433eb5c64bdfa01c9e"
+      }
+    ],
+    "receipt_hashes": [
+      "f88cc420b764fa1df0fe746bbc6efac2fd788493c3a22f604956b29de4115095",
+      "f88cc420b764fa1df0fe746bbc6efac2fd788493c3a22f604956b29de4115095",
+      "f88cc420b764fa1df0fe746bbc6efac2fd788493c3a22f604956b29de4115095"
+    ],
+    "source_sink": {
+      "stock": {
+        "grain": {
+          "A": 12000,
+          "B": 8000
+        },
+        "water": {
+          "A": 70005,
+          "B": 29998
+        }
+      },
+      "boundary": {
+        "grain": {
+          "in": 0,
+          "out": 0
+        },
+        "water": {
+          "in": 5,
+          "out": 2
+        }
+      },
+      "receipt_hash": "fd7d4c010abbb75d395c13e710bf28e0feb824ad6cac82563264d8471de78d84"
+    },
+    "negative_rejections": {
+      "schema": "world/schema",
+      "module": "producer mismatch",
+      "support": "spatial support",
+      "field_version": "field version",
+      "source_version": "source/target version",
+      "target_version": "source/target version",
+      "interval": "interval mismatch",
+      "hash": "payload hash",
+      "unit": "field ownership/unit/frame",
+      "frame": "field ownership/unit/frame",
+      "nonowner": "field ownership/unit/frame",
+      "cycle": "dependency cycle",
+      "unknown_dependency": "unknown dependency",
+      "unordered": "unordered field conflict",
+      "staged_read": "staged read precondition",
+      "noncoordinator": "coordinator required",
+      "reserved": "flux exceeds unreserved inventory"
+    }
+  },
+  "benchmark": {
+    "paths": 8,
+    "sweeps": 1000,
+    "raw_ms": [
+      [
+        2.576145,
+        2.789599,
+        2.626712,
+        2.778752,
+        2.746143
+      ],
+      [
+        1.425801,
+        1.100669,
+        1.145376,
+        1.248243,
+        1.0955
+      ]
+    ],
+    "median_ms": [
+      2.746143,
+      1.145376
+    ],
+    "reduction_pct": 58.291465520914244,
+    "output_hash": "5c6349346af806dfff28361c36d8a4041221f2b36767a813c55021bdbe158e4a"
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "formal": "NOT_RUN"
+}
