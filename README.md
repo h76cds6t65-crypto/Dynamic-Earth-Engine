@@ -201,3 +201,6 @@ See `docs/m0r29_fixture.md`, `docs/m0r29_gate_review.md`, `src/micro_world_map.p
 
 ## M0R-32-alpha1 — macro-validation policy and uniform-flow resistance reference
 See `MACRO_VALIDATION_PRINCIPLES.md`, `docs/m0r32_fixture.md`, `docs/m0r32_gate_review.md`, `src/uniform_flow_reference.py` and evidence. 70 selected tests pass, 12 bounded synthetic cases exact water ledger; rectangular Manning formula only, no matched observation, no runtime activation. Prior failures and formal gates preserved.
+
+# M0R-33-alpha1 — measured uniform-flow exploratory comparison
+2026-12-09. Read docs/m0r33_fixture.md and docs/m0r33_gate_review.md. `python -m tools.experiment_m0r33` uses 49 transcribed USGS run rows (12 calibration/12 same-facility evaluation/25 unsupported regime retained). Frozen n ~0.010048, evaluation normalized RMSE 8.174706% vs stipulated .015 baseline 51.125114%; illustrative screen only. No independent site, source binary, full uncertainty, transient physical validation or activation. 76 selected tests pass (6 new); raw evidence retained. Macro policy unchanged; original M1/M0R28 failures and formal gates retained.
