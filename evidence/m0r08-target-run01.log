@@ -1,0 +1,14 @@
+test_bad_ledger (test_m0r_coast_owners.CoastOwners.test_bad_ledger) ... ok
+test_both_profiles_and_adaptive (test_m0r_coast_owners.CoastOwners.test_both_profiles_and_adaptive) ... ok
+test_boundary_parity (test_m0r_coast_owners.CoastOwners.test_boundary_parity) ... ok
+test_db_rollback_after_stage (test_m0r_coast_owners.CoastOwners.test_db_rollback_after_stage) ... ok
+test_invalid_level (test_m0r_coast_owners.CoastOwners.test_invalid_level) ... ok
+test_legacy (test_m0r_coast_owners.CoastOwners.test_legacy) ... ok
+test_owner_contract (test_m0r_coast_owners.CoastOwners.test_owner_contract) ... ok
+test_wrong_map (test_m0r_coast_owners.CoastOwners.test_wrong_map) ... ok
+test_wrong_write_set (test_m0r_coast_owners.CoastOwners.test_wrong_write_set) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.433s
+
+OK

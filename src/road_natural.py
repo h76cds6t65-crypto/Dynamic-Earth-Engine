@@ -46,26 +46,32 @@ def verify(s,tick,*,cached=True):
     n.need(s['initial_solid_ng']==len(e)*500*g[-2]*8//5 and sum(s['bed_solid_ng'].values())+sum(sus.values())+out==s['initial_solid_ng'],'solid conservation')
     return g
 
-def change(s,tick,level):
-    g=verify(s,tick);n.need(type(level) is int and LOW<=level<=HIGH,'sea level range');x=deepcopy(s);r=reconcile(x,level,g);verify(x,tick);s.clear();s.update(x);return dict(status='APPLIED',module='CLM:prescribed-boundary-v1',tick=tick,level_mm=level,**r)
+def _reconcile(s,level,g,owned):
+    if owned:
+        from src.coast_owners import reconcile as owned_reconcile
+        return owned_reconcile(s,level,g)
+    return reconcile(s,level,g)
 
-def fixed_step(s,start,end,*,cached=True,paved=frozenset()):
+def change(s,tick,level,*,owned_coast=False):
+    g=verify(s,tick);n.need(type(level) is int and LOW<=level<=HIGH,'sea level range');x=deepcopy(s);r=_reconcile(x,level,g,owned_coast);verify(x,tick);s.clear();s.update(x);return dict(status='APPLIED',module='CLM:prescribed-boundary-v1',tick=tick,level_mm=level,**r)
+
+def fixed_step(s,start,end,*,cached=True,paved=frozenset(),owned_coast=False):
     g=verify(s,start,cached=cached);f=s['config'];dt=end-start;n.need(type(dt) is int and 0<dt<=g[-1],'spatial step cap');x=deepcopy(s);land=set(x['water_ng'])-set(x['sea'])
     rain,rem=divmod(10*dt*f['area_mm2'],10**6);before={k:n.bounded(v+(rain if k in land else 0)) for k,v in x['water_ng'].items()}
     w,ins,outs,moves,rounded=relax(x['elevation_mm'],before,x['sea'],dt,f['rows'],f['cols'],f['side_mm'],paved=paved)
     bed,sus,r=rate_sediment.transport(x['bed_solid_ng'],x['suspended_ng'],before,w,moves,x['sea'],side_mm=f['side_mm'],dt_ns=dt,faces=g[2]);x.update(water_ng=w,bed_solid_ng=bed,suspended_ng=sus,solver_tick=end)
     x['elevation_mm']=elevations(x,g)
     for k,v in [('rain_in_ng',rain*len(land)),('sea_in_ng',ins),('sea_out_ng',outs),('sediment_out_ng',r['sediment_out_ng'])]:x[k]=n.bounded(x[k]+v)
-    coast=reconcile(x,x['sea_level_mm'],g);verify(x,end,cached=cached);s.clear();s.update(x)
+    coast=_reconcile(x,x['sea_level_mm'],g,owned_coast);verify(x,end,cached=cached);s.clear();s.update(x)
     return dict(status='APPLIED',module='GEO:dimensioned-rate-v1',start=start,end=end,rain_ng=rain*len(land),rain_rounding_numerator=rem*len(land),rain_rounding_denominator=10**6,rounded_faces=rounded,transfers=moves,coast_reconciliation=coast,**r)
 
-def step(s,start,end,*,paved=frozenset()):
+def step(s,start,end,*,paved=frozenset(),owned_coast=False):
     g=verify(s,start);n.need(type(end-start) is int and 0<end-start<=g[-1],'spatial step cap');factor=s['config']['factor'];trials=0;accepted=[]
     def solve(x,a,b,depth,coarse=None):
         nonlocal trials
         trials+=1;n.need(trials<=old.POLICY['max_trials'],'adaptive trial budget');mid=(a+b)//2;n.need(a<mid<b,'adaptive minimum interval')
-        if coarse is None:coarse=deepcopy(x);fixed_step(coarse,a,b,paved=paved)
-        fine=deepcopy(x);r1=fixed_step(fine,a,mid,paved=paved);first=deepcopy(fine);r2=fixed_step(fine,mid,b,paved=paved);err=old.indicator(coarse,fine)
+        if coarse is None:coarse=deepcopy(x);fixed_step(coarse,a,b,paved=paved,owned_coast=owned_coast)
+        fine=deepcopy(x);r1=fixed_step(fine,a,mid,paved=paved,owned_coast=owned_coast);first=deepcopy(fine);r2=fixed_step(fine,mid,b,paved=paved,owned_coast=owned_coast);err=old.indicator(coarse,fine)
         if err['topology_equal'] and all(err[k]<=old.POLICY[k]//factor**2 for k in ('water_ng','suspended_ng','bed_ng')) and all(err[k]<=old.POLICY[k] for k in ('export_ng','bed_mm')):
             accepted.append(dict(start=a,end=b,indicator=err,substeps=[r1,r2]));return fine
         n.need(depth<old.POLICY['max_depth'],'adaptive tolerance unresolved');left=solve(x,a,mid,depth+1,first);return solve(left,mid,b,depth+1)

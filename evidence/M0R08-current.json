@@ -1,0 +1,120 @@
+{
+  "worlds": {
+    "civil": {
+      "events": [
+        {
+          "op": "sea_level",
+          "receipt": "4d9d0748f7ae9a92788aa43516d0c1f45a49614a03376643cade7387a5155319",
+          "state": "fb5377197de0f2fcd1f946cfc5a73e09ed311c4b375ae3ea1aaa3509264c5d9a"
+        },
+        {
+          "op": "step",
+          "receipt": "e1a3f3953ec466b33f18207a583f440ed8e87238887c1e98f85a217660122ca9",
+          "state": "990ac9fbda14ab5350fd96d858a42ca452a6bfca66105a7950289e9c10c98242"
+        },
+        {
+          "op": "sea_level",
+          "receipt": "4b69696ae3844f2fc0be27c3b1e53a864b55069cb81f5a41eac3d2604062c0d4",
+          "state": "40e894def363224e8950ce1f08e749d0946ac7c1a1846cf20e3c0e13742036bc"
+        },
+        {
+          "op": "step",
+          "receipt": "078418b562f551c7d45950e1a8dd0b585db008c9ccaea338340f7d0fc457e635",
+          "state": "be85f3ffce53bf305dafd220b7309bc06e1beb756bb167393a2375d840626623"
+        }
+      ],
+      "final": {
+        "state": "be85f3ffce53bf305dafd220b7309bc06e1beb756bb167393a2375d840626623",
+        "journal": "397449e85cbf70addc8bd1058c58700eb24773c5b8c35d9d57a0eec5ac0f930f",
+        "outbox": "a0b100c4a31609b0c972e9f3168093b55b0907fd2c34b56ed8ec110808201b43",
+        "checkpoints": "ce0b81f42013166a8a03b94b4c4de0534013bf0c5bc4f8b54437768da5376727"
+      }
+    },
+    "natural": {
+      "events": [
+        {
+          "op": "sea_level",
+          "receipt": "da7e2a82ec16e94170cccb111c76efc6f66847d5ac36ebf205dd37345d41615d",
+          "state": "2169f400dd9e315ccf9cdf7bbad52f36cd96e38f3a42a33b643704e51b532b6b"
+        },
+        {
+          "op": "step",
+          "receipt": "c9721b35139dc4e3a5b3a9d91837c2211c8b18e47a19025f909548aad0dbe155",
+          "state": "b16cd63580d676b69d5433a321bf18082c9a233e556d0f1c2d12602bc365ab0e"
+        },
+        {
+          "op": "sea_level",
+          "receipt": "cc7a849483e038c81bce772b28f34c58c98f146a982ab9edb361487495caaca6",
+          "state": "59c974d95e4b2777cf09aa857c4fa1900df05c48f9995ea67abe989c62a8377e"
+        },
+        {
+          "op": "step",
+          "receipt": "9201d24525a286b234f132b936a28fb1f8aef109e6eb0e1250f7a139d645b92f",
+          "state": "1e6a0ae58357a50219f3c1f6dc09223cecb92ca54f63380c31ca914566828414"
+        }
+      ],
+      "final": {
+        "state": "1e6a0ae58357a50219f3c1f6dc09223cecb92ca54f63380c31ca914566828414",
+        "journal": "85735476bf5e7201e3d56e67a477ea34a678a2e36965e595d87bc648bfa1f553",
+        "outbox": "fb752bce948d1b58b4c984c13d6ea58f64ce89a9f783425e561446046e2be2a6",
+        "checkpoints": "5238ae4a857f96849608c7f80d0b92eda0d1fd326b46cb345b20ae344af2fcd2"
+      }
+    }
+  },
+  "boundary": [
+    {
+      "factor": 1,
+      "level": 5000,
+      "state": "1276eea3e77fa5deb14a25e2ebd1a8570283a99762928afea119fc65cb2c4a6d",
+      "receipt": "01822d007ab2c531a01050e2a541caf85becc62a5d3af91d01d01b0141af0426"
+    },
+    {
+      "factor": 1,
+      "level": 0,
+      "state": "003ff58c0f6d35e16720fdab191bf6f65c9232c135311cd4ce1a0601914df8c2",
+      "receipt": "43d18fcfefcec5c0bf9c200695a1d4f38d62496fb13b227d49fbaf5fbb62afcc"
+    },
+    {
+      "factor": 1,
+      "level": -500,
+      "state": "35b22ab5350e69c0717635d3fce4eb049298bf9ae3d0a8e799be8550ec965e2d",
+      "receipt": "84ce6321e69dcf018a9b8e0d40d85c3beb3b8813545e234f69eadc098001127d"
+    },
+    {
+      "factor": 2,
+      "level": 5000,
+      "state": "85d6b33383e803eb98dde429b81af17b01ae0577efd3428e8e152f8e3404fcb3",
+      "receipt": "96be88b9a0053d10ff0d9b23dbb5cb8a38707d13f24a5e9a5adec6d27cf8cb8f"
+    },
+    {
+      "factor": 2,
+      "level": 0,
+      "state": "6e9c24d446beae714ef57328388e66fa31d13700edd7fa69ea515d76e7e72fef",
+      "receipt": "a4320960ba479ceda2aaea3a7f093aae349a2f5e0ba826b2d22fac04eb311c53"
+    },
+    {
+      "factor": 2,
+      "level": -500,
+      "state": "767603ce8bec2e9cec5a55695efca1867c730b59054a05aa0ba36748943a82d7",
+      "receipt": "84ce6321e69dcf018a9b8e0d40d85c3beb3b8813545e234f69eadc098001127d"
+    },
+    {
+      "factor": 4,
+      "level": 5000,
+      "state": "0e9077644f08232a9f9a1056ad864743a74e917e7a868117b1af4b2317ab6d6e",
+      "receipt": "ab8a2e03bc47372125a5d9a4d3647d72ac606fe217d12ed2b51a4055e8c034d0"
+    },
+    {
+      "factor": 4,
+      "level": 0,
+      "state": "29cb213fa1c6647fbdafe9a4149e2386d484263ff7991185bdc15983a833622c",
+      "receipt": "b828dce848efa71801a8d0ea76167812961a7314c56a2bc9d7b0742218c66af5"
+    },
+    {
+      "factor": 4,
+      "level": -500,
+      "state": "9ec43b3dc6a9e53b2accccc73e6877282b4e23bc693295ce2303af4417c22a37",
+      "receipt": "84ce6321e69dcf018a9b8e0d40d85c3beb3b8813545e234f69eadc098001127d"
+    }
+  ]
+}

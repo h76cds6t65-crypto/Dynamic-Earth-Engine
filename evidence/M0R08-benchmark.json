@@ -1,0 +1,40 @@
+{
+  "samples": [
+    {
+      "legacy_ms": 23.18256,
+      "initial_ms": 57.913677,
+      "owned_ms": 56.190239,
+      "equal_hash": "3aee3ec367fb72efdeba578946f2495e84846f8c07ad2398f3f44ef1035fd54a"
+    },
+    {
+      "owned_ms": 55.090264,
+      "initial_ms": 58.424307,
+      "legacy_ms": 19.624793,
+      "equal_hash": "3aee3ec367fb72efdeba578946f2495e84846f8c07ad2398f3f44ef1035fd54a"
+    },
+    {
+      "legacy_ms": 20.468458,
+      "initial_ms": 77.965376,
+      "owned_ms": 58.25983,
+      "equal_hash": "3aee3ec367fb72efdeba578946f2495e84846f8c07ad2398f3f44ef1035fd54a"
+    },
+    {
+      "owned_ms": 58.288983,
+      "initial_ms": 59.559099,
+      "legacy_ms": 20.106408,
+      "equal_hash": "3aee3ec367fb72efdeba578946f2495e84846f8c07ad2398f3f44ef1035fd54a"
+    },
+    {
+      "legacy_ms": 18.068872,
+      "initial_ms": 62.443778,
+      "owned_ms": 58.049863,
+      "equal_hash": "3aee3ec367fb72efdeba578946f2495e84846f8c07ad2398f3f44ef1035fd54a"
+    }
+  ],
+  "median_ms": {
+    "legacy": 20.106408,
+    "initial": 59.559099,
+    "owned": 58.049863
+  },
+  "scope": "40 reconciliations on 20x20; input copies and output hash outside timing; additional validation not equal computational workload"
+}

@@ -70,7 +70,7 @@ def invariant(s):
     natural.verify(s['natural'],s['tick']); land.verify(s['land'],s['natural'],s['tick']); villages.verify(s['civil'],s['natural'],s['tick'],s['trade'],s['land']); logistics.verify(s)
     for k,v in s['civil']['villages'].items():
         if logistics.jobs(s['trade'],k,s['tick']//villages.CYCLE*villages.CYCLE)>health.named_capacity(v['health']):fail('health named labor budget')
-def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land=False,_owned_population=False):
+def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land=False,_owned_population=False,_owned_coast=False):
     profile=prior['profile']; validate(actor,p,profile); s=json.loads(canonical(prior)); v=s['version']
     if p['expected_version']!=v or v>=MAX: fail('stale version')
     a=p['args']; op=p['op']; effects=[]
@@ -80,7 +80,7 @@ def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land
         if actor!='coordinator': fail('coordinator required')
         end=tick(a['to'])
         if end<=s['tick']: fail('non-forward clock')
-        effects.append(natural.step(s['natural'],s['tick'],end)); s['tick']=end
+        effects.append(natural.step(s['natural'],s['tick'],end,owned_coast=_owned_coast)); s['tick']=end
     elif op=='schedule':
         if 'reserve' in a: exact(a,('event_id','due','priority','move','reserve'))
         else: exact(a,('event_id','due','priority','move'))
@@ -134,7 +134,7 @@ def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land
     elif op=='sea_level':
         exact(a,('level_mm',))
         if actor!='coordinator': fail('coordinator required')
-        effects.append(natural.change(s['natural'],s['tick'],a['level_mm']))
+        effects.append(natural.change(s['natural'],s['tick'],a['level_mm'],owned_coast=_owned_coast))
     elif op=='step':
         exact(a,('to','proposals') if 'proposals' in a else ('to',))
         if actor!='coordinator': fail('coordinator required')
@@ -145,7 +145,7 @@ def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land
         if any(e['due']<end for _,e in due): fail('split at event boundary')
         villages.check_interval(s['civil'],s['tick'],end)
         logistics.check_interval(s,end)
-        effects.append(natural.step(s['natural'],s['tick'],end,paved=land.paved(s['land'])))
+        effects.append(natural.step(s['natural'],s['tick'],end,paved=land.paved(s['land']),owned_coast=_owned_coast))
         effects.extend(logistics.settle_due(s,end,owned_grain=_owned_grain))
         if end==s['civil']['next_tick']:
             effects.append(villages.cycle(s['civil'],s['natural'],end,s['trade'],s['land'],owned=_owned_irrigation,owned_land=_owned_land))
