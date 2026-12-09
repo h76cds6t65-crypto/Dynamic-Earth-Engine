@@ -34,11 +34,11 @@ def expected(c,n,tick,t,l,*,full=True):
     return (ec,en,t,el),receipt
 
 
-def publish(c,n,tick,t,l,*,full=False):
+def publish(c,n,tick,t,l,*,full=False,partition=None):
     need(type(tick) is int and tick==c['next_tick'],'CIV deadline')
     staged=deepcopy((c,n,t,l))
     sc,sn,st,sl=staged
-    got=v.cycle(sc,sn,tick,st,sl,owned=True,owned_land=True)
+    got=v.cycle(sc,sn,tick,st,sl,owned=True,owned_land=True,partition=partition)
     ref,receipt=expected(c,n,tick,t,l,full=full)
     need(canonical(staged)==canonical(ref) and canonical(got)==canonical(receipt),'CIV cycle publication mismatch')
     # The complete reference comparison has excluded writes to other domains.

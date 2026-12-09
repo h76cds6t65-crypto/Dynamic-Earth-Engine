@@ -137,7 +137,7 @@ def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land
         if end==s['civil']['next_tick']:
             if _owned_cycle:
                 from src import cycle_envelope
-                effects.append(cycle_envelope.publish(s['civil'],s['natural'],end,s['trade'],s['land']))
+                effects.append(cycle_envelope.publish(s['civil'],s['natural'],end,s['trade'],s['land'],partition=_partition))
             else:
                 effects.append(villages.cycle(s['civil'],s['natural'],end,s['trade'],s['land'],owned=_owned_irrigation,owned_land=_owned_land))
         if _owned_ledger:

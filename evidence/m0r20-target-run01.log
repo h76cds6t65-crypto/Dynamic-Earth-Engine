@@ -1,0 +1,12 @@
+test_active_worker (test_m0r_civil_partition.CivilPartition.test_active_worker) ... ok
+test_cases_exact (test_m0r_civil_partition.CivilPartition.test_cases_exact) ... ok
+test_default_no_worker (test_m0r_civil_partition.CivilPartition.test_default_no_worker) ... ok
+test_invalid_coverage_and_mutation (test_m0r_civil_partition.CivilPartition.test_invalid_coverage_and_mutation) ... ok
+test_no_mutable_inputs (test_m0r_civil_partition.CivilPartition.test_no_mutable_inputs) ... ok
+test_one_worker_no_pool (test_m0r_civil_partition.CivilPartition.test_one_worker_no_pool) ... ok
+test_persistent_failure_reopen (test_m0r_civil_partition.CivilPartition.test_persistent_failure_reopen) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.846s
+
+OK

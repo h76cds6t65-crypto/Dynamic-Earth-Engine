@@ -1,0 +1,14 @@
+test_active_and_serial_default (test_m0r_active_partition.ActivePartition.test_active_and_serial_default) ... ok
+test_legacy_not_partitioned (test_m0r_active_partition.ActivePartition.test_legacy_not_partitioned) ... ok
+test_one_worker_does_not_start_pool (test_m0r_active_partition.ActivePartition.test_one_worker_does_not_start_pool) ... ok
+test_partition_not_payload (test_m0r_active_partition.ActivePartition.test_partition_not_payload) ... ok
+test_partition_requires_owned_step (test_m0r_active_partition.ActivePartition.test_partition_requires_owned_step) ... ok
+test_policy_rejected (test_m0r_active_partition.ActivePartition.test_policy_rejected) ... ok
+test_worker_failure_rollback (test_m0r_active_partition.ActivePartition.test_worker_failure_rollback) ... ok
+test_world_cross_policy_civil (test_m0r_active_partition.ActivePartition.test_world_cross_policy_civil) ... ok
+test_world_cross_policy_natural (test_m0r_active_partition.ActivePartition.test_world_cross_policy_natural) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 14.828s
+
+OK
