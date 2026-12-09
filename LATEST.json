@@ -3,6 +3,74 @@
   "project": "Dynamic-Earth-Engine",
   "date": "2026-12-09",
   "latest_verified": {
+    "version": "M0R-34-alpha1",
+    "branch": "dev/m0r-34-alpha1",
+    "commit": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
+    "tree": "0b46b114f978cfd24c459d88e57774bd4cbb6e97",
+    "public_files": 1026,
+    "public_checksum_entries": 1025,
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R34_alpha1.zip",
+      "sha256": "e1cea81c6030f84b2dad68dcfdcea564abe6e303b5d3572ae4849598fccf9a20",
+      "bytes": 24828585,
+      "files": 1179,
+      "checksum_entries": 1178,
+      "location": "user file library /引擎; readback byte-identical",
+      "library_file_id": "libfile_4bfc50cbf5608191b40d0a03d4103949"
+    },
+    "source_guidance": {
+      "name": "Dynamic_Earth_Engine_v0.11.zip",
+      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+      "entry": "05_Continuation.md"
+    },
+    "local_regression": {
+      "passed": 83,
+      "modules": 9,
+      "new": 7,
+      "historical": 76,
+      "scope": "selected tests, not full suite"
+    },
+    "dynamic_candidate": {
+      "scope": "offline fixed-bed 1D rectangular continuity with inertia-free Manning closure and fixed ghost stages",
+      "distinct_runs": 9,
+      "duration_s": 0.25,
+      "uniform_exact": 3,
+      "water_residual_ng": 0,
+      "temporal_mae_m": [
+        6.76413307e-7,
+        1.226216263125e-7,
+        4.08344558125e-8
+      ],
+      "spatial_mae_m": [
+        0.0000187205916655,
+        0.00000652622651125
+      ],
+      "screen": "PASS_BOUNDED_SELF_CONVERGENCE",
+      "activation": "NOT_ACTIVATED",
+      "profile": "evidence/M0R34-profile.svg"
+    },
+    "observation_comparison": {
+      "status": "RANGE_DIAGNOSTIC_ONLY",
+      "source": "https://d-nb.info/1170766234/34",
+      "observed_L_s": [
+        12,
+        20
+      ],
+      "predicted_L_s": [
+        13.968512138082,
+        22.824644248462
+      ],
+      "frozen_n": 0.010047845002346532,
+      "paired": false,
+      "formal_L3": "NOT_RUN",
+      "L4": "NOT_RUN"
+    },
+    "gate_review": "docs/m0r34_gate_review.md",
+    "fixture": "docs/m0r34_fixture.md",
+    "development_direction": "DEVELOPMENT_DIRECTION.md",
+    "macro_validation": "MACRO_VALIDATION_PRINCIPLES.md"
+  },
+  "previous_verified": {
     "version": "M0R-33-alpha1",
     "branch": "dev/m0r-33-alpha1",
     "commit": "226b427e1d48145642914dd76d71e95edd99b612",
@@ -55,88 +123,15 @@
     "development_direction": "DEVELOPMENT_DIRECTION.md",
     "macro_validation": "MACRO_VALIDATION_PRINCIPLES.md"
   },
-  "previous_verified": {
-    "version": "M0R-32-alpha1",
-    "branch": "dev/m0r-32-alpha1",
-    "commit": "51a9080853c1c2a4de4b8f2583d760d5dd3b1d88",
-    "tree": "fd73b2fda84162cd338229decad4e807f2a7d271",
-    "public_files": 1008,
-    "public_checksum_entries": 1007,
-    "archive": {
-      "name": "Dynamic_Earth_Engine_M0R32_alpha1.zip",
-      "sha256": "a68e8461dc9600fd76c70e004c99b6daf294605bc850755cb730a2c7a7beb7b4",
-      "bytes": 24801881,
-      "files": 1161,
-      "checksum_entries": 1160,
-      "location": "user file library /引擎; readback byte-identical",
-      "library_file_id": "libfile_beb65105b3888191ad92078d5fc4127d"
-    },
-    "source_guidance": {
-      "name": "Dynamic_Earth_Engine_v0.11.zip",
-      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
-      "entry": "05_Continuation.md"
-    },
-    "local_regression": {
-      "passed": 70,
-      "modules": 7,
-      "new": 6,
-      "historical": 64,
-      "scope": "selected tests, not full suite"
-    },
-    "uniform_flow_reference": {
-      "scope": "offline rectangular Manning same-law numerical cross-check; fixed width 1m, length 16m, slope 0.0005, one closed bookkeeping step",
-      "cases": 12,
-      "dx_m": [
-        1,
-        0.5,
-        0.25
-      ],
-      "depth_m": [
-        0.16,
-        0.32
-      ],
-      "stipulated_roughness_n": [
-        0.015,
-        0.03
-      ],
-      "discharge_m3_s": [
-        0.05841769632,
-        0.02920884816,
-        0.160477620046592,
-        0.080238810023168
-      ],
-      "max_formula_error_ng": 0.76092529296875,
-      "water_residual_ng": 0,
-      "screen": "PASS_BOUNDED_FORMULA_ONLY",
-      "activation": "NOT_ACTIVATED"
-    },
-    "observation_comparison": {
-      "status": "NOT_RUN",
-      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7513162/",
-      "reason": "source reviewed through indexed excerpts, full page CAPTCHA, paired run-level depth/discharge/slope and uncertainty not acquired"
-    },
-    "benchmark": {
-      "direct_median_ms": 8.924476,
-      "composed_median_ms": 8.636074,
-      "warm_pairs": 5,
-      "evaluations_per_mode": 400,
-      "scope": "exact outputs; mixed results; no robust speedup"
-    },
-    "gate_review": "docs/m0r32_gate_review.md",
-    "fixture": "docs/m0r32_fixture.md",
-    "development_direction": "DEVELOPMENT_DIRECTION.md",
-    "macro_validation": "MACRO_VALIDATION_PRINCIPLES.md",
-    "policy_commit": "1d58b52c14150cb5b667cef405581a8ad0ac203d"
-  },
   "work_in_progress": null,
-  "next": "Independently verify original USGS source and acquire separate facility observations/uncertainty; dynamic conservative flux candidate plus read-only map/time tools under 60/30/10. Preserve original M1/M0R28 failures and dependent gates.",
+  "next": "Bounded 2D/variable-depth and dry-front stability diagnostic with independent transient benchmark; snapshot/time tools and separate-site paired data intake under 60/30/10. Preserve original M1/M0R28 failures and dependent gates.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
     "E299": "BLOCKED",
     "M1_original_convergence_error_percent": 15.72
   },
-  "limits": "Indexed PDF numeric intake only; source binary/screenshot and independent transcription unavailable, full uncertainty absent. Same-facility nonblinded split, exploratory fixed-n formula comparison only; no independent physical validation, dynamic coupling, activation, full regression, independent host or formal promotion. Original M1 15.7249% and M0R28 18.5102% FAIL retained. Changed/inherited public blobs checked, manifest exact, archive byte-identical.",
+  "limits": "Bounded self-convergence only; no inertial momentum, calibrated physical validation or new runtime/schema activation. Independent-site range not paired; original USGS A-10 numeric screenshot retry failed, independent transcription missing. L3/L4 NOT_RUN, no full regression, independent host or formal promotion. Original M1 15.7249% and M0R28 18.5102% FAIL retained. Changed/inherited public blobs checked, manifest exact, archive byte-identical.",
   "development_direction": {
     "date": "2026-12-09",
     "physical_core_percent": 60,
