@@ -1,0 +1,11 @@
+test_bad_grid (test_m0r_dem_raster.Raster.test_bad_grid) ... ok
+test_bounds_datum (test_m0r_dem_raster.Raster.test_bounds_datum) ... ok
+test_exact (test_m0r_dem_raster.Raster.test_exact) ... ok
+test_replay (test_m0r_dem_raster.Raster.test_replay) ... ok
+test_window (test_m0r_dem_raster.Raster.test_window) ... ok
+test_wrong_hash (test_m0r_dem_raster.Raster.test_wrong_hash) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.081s
+
+OK
