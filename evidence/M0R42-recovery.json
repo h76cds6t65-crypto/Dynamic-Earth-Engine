@@ -1,0 +1,884 @@
+{
+  "actual_milestones": [
+    [
+      3,
+      "A"
+    ],
+    [
+      6,
+      "A"
+    ],
+    [
+      8,
+      "B"
+    ]
+  ],
+  "external_total_g": 6000000,
+  "final_dry_g": 46000000,
+  "final_forest_m2": [
+    7000,
+    1000
+  ],
+  "initial": {
+    "cohorts": [
+      {
+        "area_m2": 2000,
+        "cell_id": "A",
+        "created_version": 0,
+        "dry_g": 0,
+        "established_periods": 0
+      },
+      {
+        "area_m2": 1000,
+        "cell_id": "B",
+        "created_version": 0,
+        "dry_g": 0,
+        "established_periods": 0
+      }
+    ],
+    "land": {
+      "cells": [
+        {
+          "area_m2": 10000,
+          "crop_m2": 4000,
+          "fallow_m2": 2000,
+          "forest_m2": 4000,
+          "id": "A",
+          "standing_g": 40000000
+        },
+        {
+          "area_m2": 10000,
+          "crop_m2": 9000,
+          "fallow_m2": 1000,
+          "forest_m2": 0,
+          "id": "B",
+          "standing_g": 0
+        }
+      ],
+      "slash_g": 0,
+      "version": 0,
+      "wood_g": 0,
+      "work_left": 1000
+    },
+    "period": 0
+  },
+  "original_milestone_expected": [
+    [
+      3,
+      "A"
+    ],
+    [
+      5,
+      "A"
+    ],
+    [
+      8,
+      "B"
+    ]
+  ],
+  "original_milestone_screen": "FAIL",
+  "replay_exact": true,
+  "steps": [
+    {
+      "dry_total_g": 41000000,
+      "receipt": {
+        "area_residual_m2": 0,
+        "cohorts": [
+          {
+            "area_m2": 2000,
+            "cell_id": "A",
+            "created_version": 0,
+            "established_periods": 1,
+            "graduated": false,
+            "growth_g": 1000000,
+            "stock_g": 1000000
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "established_periods": 0,
+            "graduated": false,
+            "growth_g": 0,
+            "stock_g": 0
+          }
+        ],
+        "dry_residual_g": 0,
+        "external_budget_g": {
+          "A": 1000000,
+          "B": 250000
+        },
+        "external_realized_g": {
+          "A": 1000000,
+          "B": 0
+        },
+        "graduated": {},
+        "period": 1,
+        "seed_access": [
+          "A"
+        ],
+        "unused_budget_g": {
+          "A": 0,
+          "B": 250000
+        },
+        "version_after": 1,
+        "version_before": 0,
+        "work_residual": 0
+      },
+      "state": {
+        "cohorts": [
+          {
+            "area_m2": 2000,
+            "cell_id": "A",
+            "created_version": 0,
+            "dry_g": 1000000,
+            "established_periods": 1
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "dry_g": 0,
+            "established_periods": 0
+          }
+        ],
+        "land": {
+          "cells": [
+            {
+              "area_m2": 10000,
+              "crop_m2": 4000,
+              "fallow_m2": 2000,
+              "forest_m2": 4000,
+              "id": "A",
+              "standing_g": 40000000
+            },
+            {
+              "area_m2": 10000,
+              "crop_m2": 9000,
+              "fallow_m2": 1000,
+              "forest_m2": 0,
+              "id": "B",
+              "standing_g": 0
+            }
+          ],
+          "slash_g": 0,
+          "version": 1,
+          "wood_g": 0,
+          "work_left": 1000
+        },
+        "period": 1
+      },
+      "totals": {
+        "area_m2": 20000,
+        "crop_m2": 13000,
+        "dry_total_g": 40000000,
+        "fallow_m2": 3000,
+        "forest_m2": 4000,
+        "slash_g": 0,
+        "standing_g": 40000000,
+        "wood_g": 0
+      }
+    },
+    {
+      "dry_total_g": 42000000,
+      "receipt": {
+        "abandonment": {
+          "area_m2": 1000,
+          "cell_id": "A",
+          "operation": "abandon",
+          "removed_g": 0,
+          "slash_g": 0,
+          "version_after": 3,
+          "version_before": 2,
+          "wood_g": 0,
+          "work_units": 1000
+        },
+        "area_residual_m2": 0,
+        "cohorts": [
+          {
+            "area_m2": 2000,
+            "cell_id": "A",
+            "created_version": 0,
+            "established_periods": 2,
+            "graduated": false,
+            "growth_g": 1000000,
+            "stock_g": 2000000
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "established_periods": 0,
+            "graduated": false,
+            "growth_g": 0,
+            "stock_g": 0
+          }
+        ],
+        "dry_residual_g": 0,
+        "external_budget_g": {
+          "A": 1000000,
+          "B": 250000
+        },
+        "external_realized_g": {
+          "A": 1000000,
+          "B": 0
+        },
+        "graduated": {},
+        "period": 2,
+        "seed_access": [
+          "A"
+        ],
+        "unused_budget_g": {
+          "A": 0,
+          "B": 250000
+        },
+        "version_after": 2,
+        "version_before": 1,
+        "work_residual": 0
+      },
+      "state": {
+        "cohorts": [
+          {
+            "area_m2": 2000,
+            "cell_id": "A",
+            "created_version": 0,
+            "dry_g": 2000000,
+            "established_periods": 2
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "A",
+            "created_version": 3,
+            "dry_g": 0,
+            "established_periods": 0
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "dry_g": 0,
+            "established_periods": 0
+          }
+        ],
+        "land": {
+          "cells": [
+            {
+              "area_m2": 10000,
+              "crop_m2": 3000,
+              "fallow_m2": 3000,
+              "forest_m2": 4000,
+              "id": "A",
+              "standing_g": 40000000
+            },
+            {
+              "area_m2": 10000,
+              "crop_m2": 9000,
+              "fallow_m2": 1000,
+              "forest_m2": 0,
+              "id": "B",
+              "standing_g": 0
+            }
+          ],
+          "slash_g": 0,
+          "version": 3,
+          "wood_g": 0,
+          "work_left": 0
+        },
+        "period": 2
+      },
+      "totals": {
+        "area_m2": 20000,
+        "crop_m2": 12000,
+        "dry_total_g": 40000000,
+        "fallow_m2": 4000,
+        "forest_m2": 4000,
+        "slash_g": 0,
+        "standing_g": 40000000,
+        "wood_g": 0
+      }
+    },
+    {
+      "dry_total_g": 43250000,
+      "receipt": {
+        "area_residual_m2": 0,
+        "cohorts": [
+          {
+            "area_m2": 2000,
+            "cell_id": "A",
+            "created_version": 0,
+            "established_periods": 3,
+            "graduated": true,
+            "growth_g": 1000000,
+            "stock_g": 3000000
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "A",
+            "created_version": 3,
+            "established_periods": 0,
+            "graduated": false,
+            "growth_g": 0,
+            "stock_g": 0
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "established_periods": 1,
+            "graduated": false,
+            "growth_g": 250000,
+            "stock_g": 250000
+          }
+        ],
+        "dry_residual_g": 0,
+        "external_budget_g": {
+          "A": 1000000,
+          "B": 250000
+        },
+        "external_realized_g": {
+          "A": 1000000,
+          "B": 250000
+        },
+        "graduated": {
+          "A": [
+            2000,
+            3000000
+          ]
+        },
+        "period": 3,
+        "seed_access": [
+          "A",
+          "B"
+        ],
+        "unused_budget_g": {
+          "A": 0,
+          "B": 0
+        },
+        "version_after": 4,
+        "version_before": 3,
+        "work_residual": 0
+      },
+      "state": {
+        "cohorts": [
+          {
+            "area_m2": 1000,
+            "cell_id": "A",
+            "created_version": 3,
+            "dry_g": 0,
+            "established_periods": 0
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "dry_g": 250000,
+            "established_periods": 1
+          }
+        ],
+        "land": {
+          "cells": [
+            {
+              "area_m2": 10000,
+              "crop_m2": 3000,
+              "fallow_m2": 1000,
+              "forest_m2": 6000,
+              "id": "A",
+              "standing_g": 43000000
+            },
+            {
+              "area_m2": 10000,
+              "crop_m2": 9000,
+              "fallow_m2": 1000,
+              "forest_m2": 0,
+              "id": "B",
+              "standing_g": 0
+            }
+          ],
+          "slash_g": 0,
+          "version": 4,
+          "wood_g": 0,
+          "work_left": 0
+        },
+        "period": 3
+      },
+      "totals": {
+        "area_m2": 20000,
+        "crop_m2": 12000,
+        "dry_total_g": 43000000,
+        "fallow_m2": 2000,
+        "forest_m2": 6000,
+        "slash_g": 0,
+        "standing_g": 43000000,
+        "wood_g": 0
+      }
+    },
+    {
+      "dry_total_g": 44000000,
+      "receipt": {
+        "area_residual_m2": 0,
+        "cohorts": [
+          {
+            "area_m2": 1000,
+            "cell_id": "A",
+            "created_version": 3,
+            "established_periods": 1,
+            "graduated": false,
+            "growth_g": 500000,
+            "stock_g": 500000
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "established_periods": 2,
+            "graduated": false,
+            "growth_g": 250000,
+            "stock_g": 500000
+          }
+        ],
+        "dry_residual_g": 0,
+        "external_budget_g": {
+          "A": 1000000,
+          "B": 250000
+        },
+        "external_realized_g": {
+          "A": 500000,
+          "B": 250000
+        },
+        "graduated": {},
+        "period": 4,
+        "seed_access": [
+          "A",
+          "B"
+        ],
+        "unused_budget_g": {
+          "A": 500000,
+          "B": 0
+        },
+        "version_after": 5,
+        "version_before": 4,
+        "work_residual": 0
+      },
+      "state": {
+        "cohorts": [
+          {
+            "area_m2": 1000,
+            "cell_id": "A",
+            "created_version": 3,
+            "dry_g": 500000,
+            "established_periods": 1
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "dry_g": 500000,
+            "established_periods": 2
+          }
+        ],
+        "land": {
+          "cells": [
+            {
+              "area_m2": 10000,
+              "crop_m2": 3000,
+              "fallow_m2": 1000,
+              "forest_m2": 6000,
+              "id": "A",
+              "standing_g": 43000000
+            },
+            {
+              "area_m2": 10000,
+              "crop_m2": 9000,
+              "fallow_m2": 1000,
+              "forest_m2": 0,
+              "id": "B",
+              "standing_g": 0
+            }
+          ],
+          "slash_g": 0,
+          "version": 5,
+          "wood_g": 0,
+          "work_left": 0
+        },
+        "period": 4
+      },
+      "totals": {
+        "area_m2": 20000,
+        "crop_m2": 12000,
+        "dry_total_g": 43000000,
+        "fallow_m2": 2000,
+        "forest_m2": 6000,
+        "slash_g": 0,
+        "standing_g": 43000000,
+        "wood_g": 0
+      }
+    },
+    {
+      "dry_total_g": 44750000,
+      "receipt": {
+        "area_residual_m2": 0,
+        "cohorts": [
+          {
+            "area_m2": 1000,
+            "cell_id": "A",
+            "created_version": 3,
+            "established_periods": 2,
+            "graduated": false,
+            "growth_g": 500000,
+            "stock_g": 1000000
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "established_periods": 3,
+            "graduated": false,
+            "growth_g": 250000,
+            "stock_g": 750000
+          }
+        ],
+        "dry_residual_g": 0,
+        "external_budget_g": {
+          "A": 1000000,
+          "B": 250000
+        },
+        "external_realized_g": {
+          "A": 500000,
+          "B": 250000
+        },
+        "graduated": {},
+        "period": 5,
+        "seed_access": [
+          "A",
+          "B"
+        ],
+        "unused_budget_g": {
+          "A": 500000,
+          "B": 0
+        },
+        "version_after": 6,
+        "version_before": 5,
+        "work_residual": 0
+      },
+      "state": {
+        "cohorts": [
+          {
+            "area_m2": 1000,
+            "cell_id": "A",
+            "created_version": 3,
+            "dry_g": 1000000,
+            "established_periods": 2
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "dry_g": 750000,
+            "established_periods": 3
+          }
+        ],
+        "land": {
+          "cells": [
+            {
+              "area_m2": 10000,
+              "crop_m2": 3000,
+              "fallow_m2": 1000,
+              "forest_m2": 6000,
+              "id": "A",
+              "standing_g": 43000000
+            },
+            {
+              "area_m2": 10000,
+              "crop_m2": 9000,
+              "fallow_m2": 1000,
+              "forest_m2": 0,
+              "id": "B",
+              "standing_g": 0
+            }
+          ],
+          "slash_g": 0,
+          "version": 6,
+          "wood_g": 0,
+          "work_left": 0
+        },
+        "period": 5
+      },
+      "totals": {
+        "area_m2": 20000,
+        "crop_m2": 12000,
+        "dry_total_g": 43000000,
+        "fallow_m2": 2000,
+        "forest_m2": 6000,
+        "slash_g": 0,
+        "standing_g": 43000000,
+        "wood_g": 0
+      }
+    },
+    {
+      "dry_total_g": 45500000,
+      "receipt": {
+        "area_residual_m2": 0,
+        "cohorts": [
+          {
+            "area_m2": 1000,
+            "cell_id": "A",
+            "created_version": 3,
+            "established_periods": 3,
+            "graduated": true,
+            "growth_g": 500000,
+            "stock_g": 1500000
+          },
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "established_periods": 4,
+            "graduated": false,
+            "growth_g": 250000,
+            "stock_g": 1000000
+          }
+        ],
+        "dry_residual_g": 0,
+        "external_budget_g": {
+          "A": 1000000,
+          "B": 250000
+        },
+        "external_realized_g": {
+          "A": 500000,
+          "B": 250000
+        },
+        "graduated": {
+          "A": [
+            1000,
+            1500000
+          ]
+        },
+        "period": 6,
+        "seed_access": [
+          "A",
+          "B"
+        ],
+        "unused_budget_g": {
+          "A": 500000,
+          "B": 0
+        },
+        "version_after": 7,
+        "version_before": 6,
+        "work_residual": 0
+      },
+      "state": {
+        "cohorts": [
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "dry_g": 1000000,
+            "established_periods": 4
+          }
+        ],
+        "land": {
+          "cells": [
+            {
+              "area_m2": 10000,
+              "crop_m2": 3000,
+              "fallow_m2": 0,
+              "forest_m2": 7000,
+              "id": "A",
+              "standing_g": 44500000
+            },
+            {
+              "area_m2": 10000,
+              "crop_m2": 9000,
+              "fallow_m2": 1000,
+              "forest_m2": 0,
+              "id": "B",
+              "standing_g": 0
+            }
+          ],
+          "slash_g": 0,
+          "version": 7,
+          "wood_g": 0,
+          "work_left": 0
+        },
+        "period": 6
+      },
+      "totals": {
+        "area_m2": 20000,
+        "crop_m2": 12000,
+        "dry_total_g": 44500000,
+        "fallow_m2": 1000,
+        "forest_m2": 7000,
+        "slash_g": 0,
+        "standing_g": 44500000,
+        "wood_g": 0
+      }
+    },
+    {
+      "dry_total_g": 45750000,
+      "receipt": {
+        "area_residual_m2": 0,
+        "cohorts": [
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "established_periods": 5,
+            "graduated": false,
+            "growth_g": 250000,
+            "stock_g": 1250000
+          }
+        ],
+        "dry_residual_g": 0,
+        "external_budget_g": {
+          "A": 1000000,
+          "B": 250000
+        },
+        "external_realized_g": {
+          "A": 0,
+          "B": 250000
+        },
+        "graduated": {},
+        "period": 7,
+        "seed_access": [
+          "A",
+          "B"
+        ],
+        "unused_budget_g": {
+          "A": 1000000,
+          "B": 0
+        },
+        "version_after": 8,
+        "version_before": 7,
+        "work_residual": 0
+      },
+      "state": {
+        "cohorts": [
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "dry_g": 1250000,
+            "established_periods": 5
+          }
+        ],
+        "land": {
+          "cells": [
+            {
+              "area_m2": 10000,
+              "crop_m2": 3000,
+              "fallow_m2": 0,
+              "forest_m2": 7000,
+              "id": "A",
+              "standing_g": 44500000
+            },
+            {
+              "area_m2": 10000,
+              "crop_m2": 9000,
+              "fallow_m2": 1000,
+              "forest_m2": 0,
+              "id": "B",
+              "standing_g": 0
+            }
+          ],
+          "slash_g": 0,
+          "version": 8,
+          "wood_g": 0,
+          "work_left": 0
+        },
+        "period": 7
+      },
+      "totals": {
+        "area_m2": 20000,
+        "crop_m2": 12000,
+        "dry_total_g": 44500000,
+        "fallow_m2": 1000,
+        "forest_m2": 7000,
+        "slash_g": 0,
+        "standing_g": 44500000,
+        "wood_g": 0
+      }
+    },
+    {
+      "dry_total_g": 46000000,
+      "receipt": {
+        "area_residual_m2": 0,
+        "cohorts": [
+          {
+            "area_m2": 1000,
+            "cell_id": "B",
+            "created_version": 0,
+            "established_periods": 6,
+            "graduated": true,
+            "growth_g": 250000,
+            "stock_g": 1500000
+          }
+        ],
+        "dry_residual_g": 0,
+        "external_budget_g": {
+          "A": 1000000,
+          "B": 250000
+        },
+        "external_realized_g": {
+          "A": 0,
+          "B": 250000
+        },
+        "graduated": {
+          "B": [
+            1000,
+            1500000
+          ]
+        },
+        "period": 8,
+        "seed_access": [
+          "A",
+          "B"
+        ],
+        "unused_budget_g": {
+          "A": 1000000,
+          "B": 0
+        },
+        "version_after": 9,
+        "version_before": 8,
+        "work_residual": 0
+      },
+      "state": {
+        "cohorts": [],
+        "land": {
+          "cells": [
+            {
+              "area_m2": 10000,
+              "crop_m2": 3000,
+              "fallow_m2": 0,
+              "forest_m2": 7000,
+              "id": "A",
+              "standing_g": 44500000
+            },
+            {
+              "area_m2": 10000,
+              "crop_m2": 9000,
+              "fallow_m2": 0,
+              "forest_m2": 1000,
+              "id": "B",
+              "standing_g": 1500000
+            }
+          ],
+          "slash_g": 0,
+          "version": 9,
+          "wood_g": 0,
+          "work_left": 0
+        },
+        "period": 8
+      },
+      "totals": {
+        "area_m2": 20000,
+        "crop_m2": 12000,
+        "dry_total_g": 46000000,
+        "fallow_m2": 0,
+        "forest_m2": 8000,
+        "slash_g": 0,
+        "standing_g": 46000000,
+        "wood_g": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+First execution: PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python tools/experiment_m0r42_recovery.py > evidence/M0R42-recovery.json
+Exit 1; final external total 6000000g, final dry total 46000000g and forest [7000,1000] passed prior assertions. The next assertion failed:
+assert [(x['receipt']['period'],k) for x in steps for k in x['receipt']['graduated']]==[(3,'A'),(5,'A'),(8,'B')]
+AssertionError
+Original expected milestone in preregistered protocol preserved. Cause: deterministic oldest-cohort priority exhausts A's entire 1000000g allowance at period 3. New A cohort first establishes period 4, gets 500000g each of periods 4/5/6, graduates at 6. This is an incorrect fixture prediction, not a changed scientific threshold. Preserve original expectation failure; independent arithmetic correction is post-hoc, not blinded validation. No model change.
