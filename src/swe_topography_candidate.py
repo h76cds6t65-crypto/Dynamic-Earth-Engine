@@ -4,14 +4,16 @@ from math import fsum, isfinite
 from src.swe_reference_candidate import physical, flux
 
 
+def reconstruct(state, z, top):
+    h, *q = state
+    a = max(0., h-(top-z))
+    return (a, *(v if a == h else v*a/h for v in q))
+
+
 def face(left, right, zl, zr, g):
     """Shared mass flux, two momentum fluxes including bed pressure correction."""
     top = max(zl, zr)
-    def reconstruct(state, z):
-        h, q = state
-        a = max(0., h-(top-z))
-        return a, q if a == h else q*a/h
-    l, r = reconstruct(left, zl), reconstruct(right, zr)
+    l, r = reconstruct(left, zl, top), reconstruct(right, zr, top)
     mass, momentum = flux(l, r, g)
     def pressure(h): return .5*g*h*h
     return mass, momentum+(pressure(left[0])-pressure(l[0])), momentum+(pressure(right[0])-pressure(r[0]))

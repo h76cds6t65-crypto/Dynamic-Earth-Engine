@@ -1,0 +1,36 @@
+test_invalid (test_m0r_w03_2d.TwoD.test_invalid) ... ok
+test_lake (test_m0r_w03_2d.TwoD.test_lake) ... ok
+test_oblique_flux (test_m0r_w03_2d.TwoD.test_oblique_flux) ... ok
+test_reduction (test_m0r_w03_2d.TwoD.test_reduction) ... ok
+test_rotation (test_m0r_w03_2d.TwoD.test_rotation) ... ok
+test_shear (test_m0r_w03_2d.TwoD.test_shear) ... FAIL
+test_all_dry (test_m0r_swe_topography.Topography.test_all_dry) ... ok
+test_dry_barrier (test_m0r_swe_topography.Topography.test_dry_barrier) ... ok
+test_dynamic_smoke (test_m0r_swe_topography.Topography.test_dynamic_smoke) ... ok
+test_flat_face_reuse (test_m0r_swe_topography.Topography.test_flat_face_reuse) ... ok
+test_invalid (test_m0r_swe_topography.Topography.test_invalid) ... ok
+test_replay (test_m0r_swe_topography.Topography.test_replay) ... ok
+test_wet_lake (test_m0r_swe_topography.Topography.test_wet_lake) ... ok
+test_bad_boundary (test_m0r_w02_moving.Moving.test_bad_boundary) ... ok
+test_preregistered_screen (test_m0r_w02_moving.Moving.test_preregistered_screen) ... ok
+test_seam_and_ledger (test_m0r_w02_moving.Moving.test_seam_and_ledger) ... ok
+test_uniform_periodic (test_m0r_w02_moving.Moving.test_uniform_periodic) ... ok
+
+======================================================================
+FAIL: test_shear (test_m0r_w03_2d.TwoD.test_shear)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/dee53/work/tests/test_m0r_w03_2d.py", line 41, in test_shear
+    self.assertEqual(experiment()['screen'],'PASS_BOUNDED')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'FAIL_BOUNDED' != 'PASS_BOUNDED'
+- FAIL_BOUNDED
+? ^ ^^
++ PASS_BOUNDED
+? ^ ^^
+
+
+----------------------------------------------------------------------
+Ran 17 tests in 2.069s
+
+FAILED (failures=1)
