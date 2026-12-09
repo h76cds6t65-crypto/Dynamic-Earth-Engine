@@ -135,3 +135,6 @@ E049 bounded active schema19 hydraulic face partition option (`World(path, parti
 
 ## M0R-11-alpha1 (2026-12-09)
 E281 bounded original historical archive resolver: 9 historical ZIPs / 234 historical members, 21 scoped mappings across I11-01–14, 105 denied variants, immutable verified snapshot reuse. 9 new +37 selected regression tests (46 current). Legacy and schema19 unchanged. See docs/m0r11_fixture.md, docs/m0r11_gate_review.md and evidence/M0R11-*.json. Formal gates unchanged. Permanent handoff remains the latest pointer.
+
+## M0R-12-alpha1 (2026-12-09)
+Bounded schema19 C09/C10 trade publication: staged contract/token/CIV grain deltas, expected receipts and conservation, including delegated actions. No new persisted cargo, schema or priority changes. 9 target +62 selected historical tests (71); 5 persistent sequences, 37 events exact against parent. Larger regression timed out, raw log retained. No-due fast path benchmark only. See docs/m0r12_fixture.md and gate review. Formal gates unchanged, permanent handoff retained.
