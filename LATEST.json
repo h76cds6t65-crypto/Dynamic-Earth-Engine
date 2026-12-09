@@ -3,6 +3,79 @@
   "project": "Dynamic-Earth-Engine",
   "date": "2026-12-09",
   "latest_verified": {
+    "version": "M0R-32-alpha1",
+    "branch": "dev/m0r-32-alpha1",
+    "commit": "51a9080853c1c2a4de4b8f2583d760d5dd3b1d88",
+    "tree": "fd73b2fda84162cd338229decad4e807f2a7d271",
+    "public_files": 1008,
+    "public_checksum_entries": 1007,
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R32_alpha1.zip",
+      "sha256": "a68e8461dc9600fd76c70e004c99b6daf294605bc850755cb730a2c7a7beb7b4",
+      "bytes": 24801881,
+      "files": 1161,
+      "checksum_entries": 1160,
+      "location": "user file library /引擎; readback byte-identical",
+      "library_file_id": "libfile_beb65105b3888191ad92078d5fc4127d"
+    },
+    "source_guidance": {
+      "name": "Dynamic_Earth_Engine_v0.11.zip",
+      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+      "entry": "05_Continuation.md"
+    },
+    "local_regression": {
+      "passed": 70,
+      "modules": 7,
+      "new": 6,
+      "historical": 64,
+      "scope": "selected tests, not full suite"
+    },
+    "uniform_flow_reference": {
+      "scope": "offline rectangular Manning same-law numerical cross-check; fixed width 1m, length 16m, slope 0.0005, one closed bookkeeping step",
+      "cases": 12,
+      "dx_m": [
+        1,
+        0.5,
+        0.25
+      ],
+      "depth_m": [
+        0.16,
+        0.32
+      ],
+      "stipulated_roughness_n": [
+        0.015,
+        0.03
+      ],
+      "discharge_m3_s": [
+        0.05841769632,
+        0.02920884816,
+        0.160477620046592,
+        0.080238810023168
+      ],
+      "max_formula_error_ng": 0.76092529296875,
+      "water_residual_ng": 0,
+      "screen": "PASS_BOUNDED_FORMULA_ONLY",
+      "activation": "NOT_ACTIVATED"
+    },
+    "observation_comparison": {
+      "status": "NOT_RUN",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7513162/",
+      "reason": "source reviewed through indexed excerpts, full page CAPTCHA, paired run-level depth/discharge/slope and uncertainty not acquired"
+    },
+    "benchmark": {
+      "direct_median_ms": 8.924476,
+      "composed_median_ms": 8.636074,
+      "warm_pairs": 5,
+      "evaluations_per_mode": 400,
+      "scope": "exact outputs; mixed results; no robust speedup"
+    },
+    "gate_review": "docs/m0r32_gate_review.md",
+    "fixture": "docs/m0r32_fixture.md",
+    "development_direction": "DEVELOPMENT_DIRECTION.md",
+    "macro_validation": "MACRO_VALIDATION_PRINCIPLES.md",
+    "policy_commit": "1d58b52c14150cb5b667cef405581a8ad0ac203d"
+  },
+  "previous_verified": {
     "version": "M0R-31-alpha1",
     "branch": "dev/m0r-31-alpha1",
     "commit": "62c2641ba0c22fa943806762343413643d134af0",
@@ -85,72 +158,15 @@
     "fixture": "docs/m0r31_fixture.md",
     "development_direction": "DEVELOPMENT_DIRECTION.md"
   },
-  "previous_verified": {
-    "version": "M0R-30-alpha1",
-    "branch": "dev/m0r-30-alpha1",
-    "commit": "be87309b119f7f960c31f46f4a840d660885d258",
-    "tree": "d8751424c7116f2dce7c36a53a51eae3fb42a338",
-    "public_files": 988,
-    "public_checksum_entries": 987,
-    "archive": {
-      "name": "Dynamic_Earth_Engine_M0R30_alpha1.zip",
-      "sha256": "2be00f5f4176b227c53c6bd6b6a855f67e70ce0d753edcbba0604728f98899ef",
-      "bytes": 24775965,
-      "files": 1141,
-      "checksum_entries": 1140,
-      "location": "user file library /引擎; readback byte-identical",
-      "library_file_id": "libfile_2a58b296efa08191ae6a08f9b059683d"
-    },
-    "source_guidance": {
-      "name": "Dynamic_Earth_Engine_v0.11.zip",
-      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
-      "entry": "05_Continuation.md"
-    },
-    "local_regression": {
-      "passed": 57,
-      "modules": 5,
-      "new": 7,
-      "historical": 50,
-      "scope": "selected tests, preliminary runs retained, not full suite"
-    },
-    "micro_world": {
-      "scope": "same deterministic synthetic 5x5m fixture, prescribed abrupt 2.5m sea-level forcing",
-      "duration_ns": 3000000000,
-      "commits": 14,
-      "positive_intervals": 12,
-      "accepted_substeps": 40,
-      "interval_face_observations": 1752,
-      "opposing_gross_face_observations": 196,
-      "changed_elevation_cells": 80,
-      "sediment_out_ng": "32231039492709",
-      "water_residual_ng": 0,
-      "solid_residual_ng": 0,
-      "reopen_exact": true,
-      "read_only": true,
-      "instantaneous_velocity": "UNAVAILABLE",
-      "maps": [
-        "evidence/M0R30-final.svg",
-        "evidence/M0R30-flux.svg"
-      ]
-    },
-    "observation_comparison": {
-      "status": "SOURCE_REVIEWED_NOT_RUN",
-      "source_register": "docs/m0r30_observation_plan.md",
-      "field_data_downloaded": false
-    },
-    "gate_review": "docs/m0r30_gate_review.md",
-    "fixture": "docs/m0r30_fixture.md",
-    "development_direction": "DEVELOPMENT_DIRECTION.md"
-  },
   "work_in_progress": null,
-  "next": "Simple nonvegetated uniform-flow measured geometry and uncertainty intake, bounded depth-sensitive friction/flux reference, then independent matched evaluation where supported; diagnostic time/map tools in parallel under 60/30/10. Retain M1/M0R28 failure and all dependent gates.",
+  "next": "Obtain paired simple nonvegetated observations with geometry/slope/uncertainty and preregister independent holdout/macro metrics; extend dynamic conservative flux and diagnostic map/time tools under 60/30/10. Preserve M1/M0R28 failure, M2/E299 and remaining gaps.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
     "E299": "BLOCKED",
     "M1_original_convergence_error_percent": 15.72
   },
-  "limits": "Measured data transcribed, matched compound vegetation validation NOT_SUPPORTED. Separate synthetic one-step rational fixed slope candidate only, not dynamic convergence or physical validation. No activation, runtime/schema change, calibration, full regression, independent host or formal promotion; original M1 15.7249% and M0R28 18.5102% FAIL retained. Changed/inherited public blobs checked, checksum exact, archive byte-identical.",
+  "limits": "Uniform-flow formula and one-step accounting only; no dynamic convergence or calibrated physical validation, paired field/lab data not obtained, L3/L4 NOT_RUN. Candidate NOT_ACTIVATED, no runtime/schema change, full regression, independent host or formal promotion. Original M1 15.7249% and M0R28 18.5102% FAIL retained. Public changed/inherited blobs verified, manifest exact, archive readback byte-identical.",
   "development_direction": {
     "date": "2026-12-09",
     "physical_core_percent": 60,
