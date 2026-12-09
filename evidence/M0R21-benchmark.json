@@ -1,0 +1,23 @@
+{
+  "samples_ms": {
+    "site": [
+      1722.740174,
+      1568.467351,
+      1689.509326,
+      1601.164362,
+      1488.724546
+    ],
+    "no_site": [
+      590.328298,
+      495.33628,
+      535.749737,
+      624.993672,
+      526.943272
+    ]
+  },
+  "median_ms": {
+    "site": 1601.164362,
+    "no_site": 535.749737
+  },
+  "scope": "fresh process launch plus small fixture; same host; not engine throughput"
+}

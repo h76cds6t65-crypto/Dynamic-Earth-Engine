@@ -1,0 +1,19 @@
+test_active_worker (test_m0r_civil_partition.CivilPartition.test_active_worker) ... ok
+test_cases_exact (test_m0r_civil_partition.CivilPartition.test_cases_exact) ... ok
+test_default_no_worker (test_m0r_civil_partition.CivilPartition.test_default_no_worker) ... ok
+test_invalid_coverage_and_mutation (test_m0r_civil_partition.CivilPartition.test_invalid_coverage_and_mutation) ... ok
+test_no_mutable_inputs (test_m0r_civil_partition.CivilPartition.test_no_mutable_inputs) ... ok
+test_one_worker_no_pool (test_m0r_civil_partition.CivilPartition.test_one_worker_no_pool) ... ok
+test_persistent_failure_reopen (test_m0r_civil_partition.CivilPartition.test_persistent_failure_reopen) ... ok
+test_all_registered_patterns_observed (test_m0r_state_inventory.StateInventory.test_all_registered_patterns_observed) ... ok
+test_delegation_args_discriminator (test_m0r_state_inventory.StateInventory.test_delegation_args_discriminator) ... ok
+test_dynamic_map_keys_are_structural (test_m0r_state_inventory.StateInventory.test_dynamic_map_keys_are_structural) ... ok
+test_profile_isolation (test_m0r_state_inventory.StateInventory.test_profile_isolation) ... ok
+test_profiles_and_exact_node_count (test_m0r_state_inventory.StateInventory.test_profiles_and_exact_node_count) ... ok
+test_registry_duplicate_or_missing_parent (test_m0r_state_inventory.StateInventory.test_registry_duplicate_or_missing_parent) ... ok
+test_unknown_missing_and_wrong_types (test_m0r_state_inventory.StateInventory.test_unknown_missing_and_wrong_types) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 7.646s
+
+OK

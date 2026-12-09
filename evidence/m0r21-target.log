@@ -1,0 +1,9 @@
+test_clean_serial_and_partition (test_lc07_reproduce.LC07.test_clean_serial_and_partition) ... ok
+test_low_memory (test_lc07_reproduce.LC07.test_low_memory) ... ok
+test_missing_source (test_lc07_reproduce.LC07.test_missing_source) ... ok
+test_missing_sqlite (test_lc07_reproduce.LC07.test_missing_sqlite) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.342s
+
+OK
