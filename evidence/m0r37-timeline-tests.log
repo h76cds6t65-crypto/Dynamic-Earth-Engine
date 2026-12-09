@@ -1,0 +1,27 @@
+test_bad_checkpoint (test_m0r_history_timeline.HistoryTimeline.test_bad_checkpoint) ... ok
+test_bad_journal (test_m0r_history_timeline.HistoryTimeline.test_bad_journal) ... ok
+test_bad_outbox (test_m0r_history_timeline.HistoryTimeline.test_bad_outbox) ... ok
+test_budget_and_active_transaction (test_m0r_history_timeline.HistoryTimeline.test_budget_and_active_transaction) ... ok
+test_detached_readonly (test_m0r_history_timeline.HistoryTimeline.test_detached_readonly) ... ok
+test_full_fixture (test_m0r_history_timeline.HistoryTimeline.test_full_fixture) ... ok
+test_range_and_types (test_m0r_history_timeline.HistoryTimeline.test_range_and_types) ... ok
+test_same_tick_and_gap (test_m0r_history_timeline.HistoryTimeline.test_same_tick_and_gap) ... ok
+test_baseline_constraints (test_m0r_micro_world_map.MicroWorldMap.test_baseline_constraints) ... ok
+test_civil_and_output_isolation (test_m0r_micro_world_map.MicroWorldMap.test_civil_and_output_isolation) ... ok
+test_exact_native_fields (test_m0r_micro_world_map.MicroWorldMap.test_exact_native_fields) ... ok
+test_identity_and_hash (test_m0r_micro_world_map.MicroWorldMap.test_identity_and_hash) ... ok
+test_invalid_stock_and_clock (test_m0r_micro_world_map.MicroWorldMap.test_invalid_stock_and_clock) ... ok
+test_persistent_sequence (test_m0r_micro_world_map.MicroWorldMap.test_persistent_sequence) ... ok
+test_render_fixed_legend_and_mixed_view_rejected (test_m0r_micro_world_map.MicroWorldMap.test_render_fixed_legend_and_mixed_view_rejected) ... ok
+test_bad_coverage (test_m0r_interval_flux.IntervalFlux.test_bad_coverage) ... ok
+test_bad_hash_and_version (test_m0r_interval_flux.IntervalFlux.test_bad_hash_and_version) ... ok
+test_bad_ledger (test_m0r_interval_flux.IntervalFlux.test_bad_ledger) ... ok
+test_bad_transfer (test_m0r_interval_flux.IntervalFlux.test_bad_transfer) ... ok
+test_exact_gross_and_units (test_m0r_interval_flux.IntervalFlux.test_exact_gross_and_units) ... ok
+test_extended_reopen_evidence (test_m0r_interval_flux.IntervalFlux.test_extended_reopen_evidence) ... ok
+test_svg_and_immutability (test_m0r_interval_flux.IntervalFlux.test_svg_and_immutability) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 21.900s
+
+OK

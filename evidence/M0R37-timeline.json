@@ -1,0 +1,143 @@
+{
+  "benchmark_pairs_ms": [
+    {
+      "indexed": 0.167093,
+      "linear": 1.004298
+    },
+    {
+      "indexed": 0.171213,
+      "linear": 1.022031
+    },
+    {
+      "indexed": 0.276414,
+      "linear": 0.719069
+    },
+    {
+      "indexed": 0.156448,
+      "linear": 0.923822
+    },
+    {
+      "indexed": 0.258738,
+      "linear": 0.930202
+    }
+  ],
+  "head_chain": "fa703775d8c89cdc45a90d9d6bfa27087de7996d8185fa8009f750c6ed68a4a1",
+  "index": [
+    {
+      "receipt_hash": null,
+      "state_hash": "ea6afba907e7cfad9c4d71e7c0d68ef08246846de2de94c0e4aae54000effa94",
+      "tick_ns": "0",
+      "version": 0
+    },
+    {
+      "receipt_hash": "5aefcfd8eeabb7562dc1257b2db261b7ce4c9357308a16be375b8f55cce80c42",
+      "state_hash": "8dfee66073c5afd6d9df1ab96be52df98a3e54cdf00350af69438f60b0289b29",
+      "tick_ns": "0",
+      "version": 1
+    },
+    {
+      "receipt_hash": "97379603abee171be19da365a3122e6cc69fa864844ed525eeb0110b35a80cd7",
+      "state_hash": "374d0531cf7bc23acd05d084b241624b28f820003c8cee8bf9d97c3a45584c9c",
+      "tick_ns": "250000000",
+      "version": 2
+    },
+    {
+      "receipt_hash": "16c4eded2029ed5d7a787666040e1a088dd11727db46e02ff0d72b0799f04f2a",
+      "state_hash": "0e1051302405762c9bd87de98ea2cc0b9856f03b72bd7fed3b7d71736b22b8ca",
+      "tick_ns": "500000000",
+      "version": 3
+    },
+    {
+      "receipt_hash": "78ad09c8a95dff74043e724a68b38369cb728c15e72234867460f37b3796f2ec",
+      "state_hash": "e136caa8981801a082c27d5abb75fd420d249ace7fe6b02cd61b5d396f04292d",
+      "tick_ns": "750000000",
+      "version": 4
+    },
+    {
+      "receipt_hash": "055ad8988e4baea6674bff0996fde2175b3719c4a145e7460154d719a6ac51c0",
+      "state_hash": "84b82fc6e07ca8b6ad6a6c9cf9cb7fe47f68a1b84793f36b069265a658690535",
+      "tick_ns": "1000000000",
+      "version": 5
+    },
+    {
+      "receipt_hash": "d8944d10cb7bb3457ad8a6b8ddf497379a2dcf2caed5f55033a9f69e58cb6f43",
+      "state_hash": "85d3ddc0c4415d18d3ca3c72222443701a9f3e9b7e981c709838fbfe12d61024",
+      "tick_ns": "1000000000",
+      "version": 6
+    },
+    {
+      "receipt_hash": "1b808c07c31908bcd809a66ac72d178c85c5c3b72cc4cd7eb300e59e72658d62",
+      "state_hash": "c37098b7076444b4e8a62010dadd4447f6a9af5d816eeb72c6708dc6fa6f8744",
+      "tick_ns": "1250000000",
+      "version": 7
+    },
+    {
+      "receipt_hash": "7942b71352b82ccd59426b6bbada64dccc724c7efc5c1e39169b9d889398ff86",
+      "state_hash": "bc184388ea9da828d962216b1f112f56416f898f61bb26db5ea27e44b6f2bc75",
+      "tick_ns": "1500000000",
+      "version": 8
+    },
+    {
+      "receipt_hash": "c49ca0d2682fa374e6ed3cf5aea6d5668cc176502ed3d85cd6e9c028d9f43d08",
+      "state_hash": "3578a7a34996669285db38d4e5f740e3d6c53fb2c2983f835ebd9b81d5ce0713",
+      "tick_ns": "1750000000",
+      "version": 9
+    },
+    {
+      "receipt_hash": "18720f012c2c343e7f8531e5d92e942ab1594a660e170079512d0aa9cd35a641",
+      "state_hash": "79d1f079870085dafc1eff97d7b8231a5b6be1b2c76785db8c70fa7845d490dd",
+      "tick_ns": "2000000000",
+      "version": 10
+    },
+    {
+      "receipt_hash": "049b5ea2cefbefbd69ac33041c08caf2aedc409345fca06b02955d14fab42a6f",
+      "state_hash": "08f3b7f87baa2c9ffcf4925fc70284ef22c98c44c6d06b9a001508a440aaf35f",
+      "tick_ns": "2250000000",
+      "version": 11
+    },
+    {
+      "receipt_hash": "8039322a8b40ea16b12045f977ec7358b989d95239b26733a54c1039f7348629",
+      "state_hash": "d6472e48c6dac85af59e34f3d5f9854df83c71aff74814ad44b7958899499a9e",
+      "tick_ns": "2500000000",
+      "version": 12
+    },
+    {
+      "receipt_hash": "53cfbc5d1a7f1c11a8c07a7498e21aab00ddf3240ddfa44acfcc1041ed9dc33b",
+      "state_hash": "b4f55913b3741a70f0ad4eba90dea23ac95cae38354b4d74fa9a9a08a2f68b73",
+      "tick_ns": "2750000000",
+      "version": 13
+    },
+    {
+      "receipt_hash": "b7f838d0e687ba2c51c8c6593bec352ea886da12c2add9c792e4a7f6be06c285",
+      "state_hash": "307fc9bb9f29855affdae39aba8e2e7db160a9b5dea62d2110dc61671d739fe5",
+      "tick_ns": "3000000000",
+      "version": 14
+    }
+  ],
+  "map_hash": "503a3060547b398366e67718cdc5867f70d1b5b4f1be47ce2b57aa8a39c8c477",
+  "medians_ms": {
+    "indexed": 0.171213,
+    "linear": 0.930202
+  },
+  "query_count": 1001,
+  "read_only": true,
+  "reopen_exact": true,
+  "same_tick_versions": [
+    [
+      0,
+      1
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "scope": "bounded privileged synthetic diagnostic only",
+  "selection": {
+    "0": 1,
+    "1000000000": 6,
+    "999999999": 4
+  },
+  "solid_residual_ng": 0,
+  "water_residual_ng": 0
+}
