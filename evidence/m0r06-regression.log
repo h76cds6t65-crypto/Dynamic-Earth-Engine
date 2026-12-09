@@ -1,0 +1,88 @@
+test_legacy_does_not_use_new_entries (test_m0r_land_population.OwnerTests.test_legacy_does_not_use_new_entries) ... ok
+test_map_budget_reject (test_m0r_land_population.OwnerTests.test_map_budget_reject) ... ok
+test_map_db_rollback (test_m0r_land_population.OwnerTests.test_map_db_rollback) ... ok
+test_map_postcheck_reject (test_m0r_land_population.OwnerTests.test_map_postcheck_reject) ... ok
+test_population_db_rollback (test_m0r_land_population.OwnerTests.test_population_db_rollback) ... ok
+test_population_overflow_no_partial_mutation (test_m0r_land_population.OwnerTests.test_population_overflow_no_partial_mutation) ... ok
+test_population_postcheck (test_m0r_land_population.OwnerTests.test_population_postcheck) ... ok
+test_real_sequences_and_entry_calls (test_m0r_land_population.OwnerTests.test_real_sequences_and_entry_calls) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.287s
+
+OK
+test_debit_credit (test_m0r_grain.GrainTests.test_debit_credit) ... ok
+test_delivery_rollback_after_owner_write (test_m0r_grain.GrainTests.test_delivery_rollback_after_owner_write) ... ok
+test_dispatch_rollback_after_owner_write (test_m0r_grain.GrainTests.test_dispatch_rollback_after_owner_write) ... ok
+test_hold_does_not_credit (test_m0r_grain.GrainTests.test_hold_does_not_credit) ... ok
+test_invalid_without_mutation (test_m0r_grain.GrainTests.test_invalid_without_mutation) ... ok
+test_legacy_entry_default (test_m0r_grain.GrainTests.test_legacy_entry_default) ... ok
+test_persistent_replay (test_m0r_grain.GrainTests.test_persistent_replay) ... ok
+test_routes (test_m0r_grain.GrainTests.test_routes) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 4.533s
+
+OK
+test_abundant (test_m0r_irrigation.Irrigation.test_abundant) ... ok
+test_detached_quote (test_m0r_irrigation.Irrigation.test_detached_quote) ... ok
+test_dry (test_m0r_irrigation.Irrigation.test_dry) ... ok
+test_flood (test_m0r_irrigation.Irrigation.test_flood) ... ok
+test_late_proposal_rollback (test_m0r_irrigation.Irrigation.test_late_proposal_rollback) ... ok
+test_legacy_db_replay (test_m0r_irrigation.Irrigation.test_legacy_db_replay) ... ok
+test_natural_profile_never_calls (test_m0r_irrigation.Irrigation.test_natural_profile_never_calls) ... ok
+test_overflow (test_m0r_irrigation.Irrigation.test_overflow) ... ok
+test_schema19_uses_hyd (test_m0r_irrigation.Irrigation.test_schema19_uses_hyd) ... ok
+test_shortage (test_m0r_irrigation.Irrigation.test_shortage) ... ok
+test_stale_and_forged (test_m0r_irrigation.Irrigation.test_stale_and_forged) ... ok
+test_subrecipe (test_m0r_irrigation.Irrigation.test_subrecipe) ... ok
+test_suspension_reserve (test_m0r_irrigation.Irrigation.test_suspension_reserve) ... ok
+test_wrong_amount (test_m0r_irrigation.Irrigation.test_wrong_amount) ... ok
+test_wrong_owner (test_m0r_irrigation.Irrigation.test_wrong_owner) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.377s
+
+OK
+test_actual_fixture (test_m0r_owner.OwnerContract.test_actual_fixture) ... ok
+test_boundary_balance (test_m0r_owner.OwnerContract.test_boundary_balance) ... ok
+test_dependency_rejections (test_m0r_owner.OwnerContract.test_dependency_rejections) ... ok
+test_invalid_submission_shape (test_m0r_owner.OwnerContract.test_invalid_submission_shape) ... ok
+test_lease_version_interval_and_retry (test_m0r_owner.OwnerContract.test_lease_version_interval_and_retry) ... ok
+test_manifest_and_packet_envelope (test_m0r_owner.OwnerContract.test_manifest_and_packet_envelope) ... ok
+test_nonzero_version_interval (test_m0r_owner.OwnerContract.test_nonzero_version_interval) ... ok
+test_owner_conflict_atomic (test_m0r_owner.OwnerContract.test_owner_conflict_atomic) ... ok
+test_producer_identity_mismatch (test_m0r_owner.OwnerContract.test_producer_identity_mismatch) ... ok
+test_projection_non_authority (test_m0r_owner.OwnerContract.test_projection_non_authority) ... ok
+test_registry_coverage (test_m0r_owner.OwnerContract.test_registry_coverage) ... ok
+test_registry_duplicate (test_m0r_owner.OwnerContract.test_registry_duplicate) ... ok
+test_registry_missing_and_version (test_m0r_owner.OwnerContract.test_registry_missing_and_version) ... ok
+test_reservation_and_profile (test_m0r_owner.OwnerContract.test_reservation_and_profile) ... ok
+test_staged_read_rollback (test_m0r_owner.OwnerContract.test_staged_read_rollback) ... ok
+test_success_and_replay (test_m0r_owner.OwnerContract.test_success_and_replay) ... ok
+test_wrong_unit_frame_and_field (test_m0r_owner.OwnerContract.test_wrong_unit_frame_and_field) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.460s
+
+OK
+test_candidate_tamper (test_m3c_admission.AdmissionTests.test_candidate_tamper) ... ok
+test_cli_blocked (test_m3c_admission.AdmissionTests.test_cli_blocked) ... ok
+test_cli_invalid (test_m3c_admission.AdmissionTests.test_cli_invalid) ... ok
+test_crosswalk_equal (test_m3c_admission.AdmissionTests.test_crosswalk_equal) ... ok
+test_missing_candidate (test_m3c_admission.AdmissionTests.test_missing_candidate) ... ok
+test_missing_original (test_m3c_admission.AdmissionTests.test_missing_original) ... ok
+test_no_promotions (test_m3c_admission.AdmissionTests.test_no_promotions) ... ok
+test_original_counts (test_m3c_admission.AdmissionTests.test_original_counts) ... ok
+test_original_register_tamper (test_m3c_admission.AdmissionTests.test_original_register_tamper) ... ok
+test_path_escape (test_m3c_admission.AdmissionTests.test_path_escape) ... ok
+test_read_only (test_m3c_admission.AdmissionTests.test_read_only) ... ok
+test_reference_missing (test_m3c_admission.AdmissionTests.test_reference_missing) ... ok
+test_reference_tamper (test_m3c_admission.AdmissionTests.test_reference_tamper) ... ok
+test_required (test_m3c_admission.AdmissionTests.test_required) ... ok
+test_unique_rejects_duplicate (test_m3c_admission.AdmissionTests.test_unique_rejects_duplicate) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.137s
+
+OK

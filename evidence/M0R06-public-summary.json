@@ -1,0 +1,735 @@
+{
+  "seed": 490281,
+  "comparisons": [
+    {
+      "operator": "face",
+      "size": 5,
+      "partitions": 1,
+      "workers": 1,
+      "digest": "ded8425ce09f43a00902aae4a232470c941548d15ed038fcd190b3cc35a36de7",
+      "transfers": 38
+    },
+    {
+      "operator": "face",
+      "size": 5,
+      "partitions": 1,
+      "workers": 2,
+      "digest": "ded8425ce09f43a00902aae4a232470c941548d15ed038fcd190b3cc35a36de7",
+      "transfers": 38
+    },
+    {
+      "operator": "face",
+      "size": 5,
+      "partitions": 1,
+      "workers": 4,
+      "digest": "ded8425ce09f43a00902aae4a232470c941548d15ed038fcd190b3cc35a36de7",
+      "transfers": 38
+    },
+    {
+      "operator": "face",
+      "size": 5,
+      "partitions": 2,
+      "workers": 1,
+      "digest": "ded8425ce09f43a00902aae4a232470c941548d15ed038fcd190b3cc35a36de7",
+      "transfers": 38
+    },
+    {
+      "operator": "face",
+      "size": 5,
+      "partitions": 2,
+      "workers": 2,
+      "digest": "ded8425ce09f43a00902aae4a232470c941548d15ed038fcd190b3cc35a36de7",
+      "transfers": 38
+    },
+    {
+      "operator": "face",
+      "size": 5,
+      "partitions": 2,
+      "workers": 4,
+      "digest": "ded8425ce09f43a00902aae4a232470c941548d15ed038fcd190b3cc35a36de7",
+      "transfers": 38
+    },
+    {
+      "operator": "face",
+      "size": 5,
+      "partitions": 3,
+      "workers": 1,
+      "digest": "ded8425ce09f43a00902aae4a232470c941548d15ed038fcd190b3cc35a36de7",
+      "transfers": 38
+    },
+    {
+      "operator": "face",
+      "size": 5,
+      "partitions": 3,
+      "workers": 2,
+      "digest": "ded8425ce09f43a00902aae4a232470c941548d15ed038fcd190b3cc35a36de7",
+      "transfers": 38
+    },
+    {
+      "operator": "face",
+      "size": 5,
+      "partitions": 3,
+      "workers": 4,
+      "digest": "ded8425ce09f43a00902aae4a232470c941548d15ed038fcd190b3cc35a36de7",
+      "transfers": 38
+    },
+    {
+      "operator": "face",
+      "size": 5,
+      "partitions": 7,
+      "workers": 1,
+      "digest": "ded8425ce09f43a00902aae4a232470c941548d15ed038fcd190b3cc35a36de7",
+      "transfers": 38
+    },
+    {
+      "operator": "face",
+      "size": 5,
+      "partitions": 7,
+      "workers": 2,
+      "digest": "ded8425ce09f43a00902aae4a232470c941548d15ed038fcd190b3cc35a36de7",
+      "transfers": 38
+    },
+    {
+      "operator": "face",
+      "size": 5,
+      "partitions": 7,
+      "workers": 4,
+      "digest": "ded8425ce09f43a00902aae4a232470c941548d15ed038fcd190b3cc35a36de7",
+      "transfers": 38
+    },
+    {
+      "operator": "face",
+      "size": 10,
+      "partitions": 1,
+      "workers": 1,
+      "digest": "8d721d32bbad55ba1c1b1c8c0ff4e0cb1ba6a42f890b5c5ef5dbd40634e82505",
+      "transfers": 164
+    },
+    {
+      "operator": "face",
+      "size": 10,
+      "partitions": 1,
+      "workers": 2,
+      "digest": "8d721d32bbad55ba1c1b1c8c0ff4e0cb1ba6a42f890b5c5ef5dbd40634e82505",
+      "transfers": 164
+    },
+    {
+      "operator": "face",
+      "size": 10,
+      "partitions": 1,
+      "workers": 4,
+      "digest": "8d721d32bbad55ba1c1b1c8c0ff4e0cb1ba6a42f890b5c5ef5dbd40634e82505",
+      "transfers": 164
+    },
+    {
+      "operator": "face",
+      "size": 10,
+      "partitions": 2,
+      "workers": 1,
+      "digest": "8d721d32bbad55ba1c1b1c8c0ff4e0cb1ba6a42f890b5c5ef5dbd40634e82505",
+      "transfers": 164
+    },
+    {
+      "operator": "face",
+      "size": 10,
+      "partitions": 2,
+      "workers": 2,
+      "digest": "8d721d32bbad55ba1c1b1c8c0ff4e0cb1ba6a42f890b5c5ef5dbd40634e82505",
+      "transfers": 164
+    },
+    {
+      "operator": "face",
+      "size": 10,
+      "partitions": 2,
+      "workers": 4,
+      "digest": "8d721d32bbad55ba1c1b1c8c0ff4e0cb1ba6a42f890b5c5ef5dbd40634e82505",
+      "transfers": 164
+    },
+    {
+      "operator": "face",
+      "size": 10,
+      "partitions": 3,
+      "workers": 1,
+      "digest": "8d721d32bbad55ba1c1b1c8c0ff4e0cb1ba6a42f890b5c5ef5dbd40634e82505",
+      "transfers": 164
+    },
+    {
+      "operator": "face",
+      "size": 10,
+      "partitions": 3,
+      "workers": 2,
+      "digest": "8d721d32bbad55ba1c1b1c8c0ff4e0cb1ba6a42f890b5c5ef5dbd40634e82505",
+      "transfers": 164
+    },
+    {
+      "operator": "face",
+      "size": 10,
+      "partitions": 3,
+      "workers": 4,
+      "digest": "8d721d32bbad55ba1c1b1c8c0ff4e0cb1ba6a42f890b5c5ef5dbd40634e82505",
+      "transfers": 164
+    },
+    {
+      "operator": "face",
+      "size": 10,
+      "partitions": 7,
+      "workers": 1,
+      "digest": "8d721d32bbad55ba1c1b1c8c0ff4e0cb1ba6a42f890b5c5ef5dbd40634e82505",
+      "transfers": 164
+    },
+    {
+      "operator": "face",
+      "size": 10,
+      "partitions": 7,
+      "workers": 2,
+      "digest": "8d721d32bbad55ba1c1b1c8c0ff4e0cb1ba6a42f890b5c5ef5dbd40634e82505",
+      "transfers": 164
+    },
+    {
+      "operator": "face",
+      "size": 10,
+      "partitions": 7,
+      "workers": 4,
+      "digest": "8d721d32bbad55ba1c1b1c8c0ff4e0cb1ba6a42f890b5c5ef5dbd40634e82505",
+      "transfers": 164
+    },
+    {
+      "operator": "face",
+      "size": 20,
+      "partitions": 1,
+      "workers": 1,
+      "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "transfers": 713
+    },
+    {
+      "operator": "face",
+      "size": 20,
+      "partitions": 1,
+      "workers": 2,
+      "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "transfers": 713
+    },
+    {
+      "operator": "face",
+      "size": 20,
+      "partitions": 1,
+      "workers": 4,
+      "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "transfers": 713
+    },
+    {
+      "operator": "face",
+      "size": 20,
+      "partitions": 2,
+      "workers": 1,
+      "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "transfers": 713
+    },
+    {
+      "operator": "face",
+      "size": 20,
+      "partitions": 2,
+      "workers": 2,
+      "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "transfers": 713
+    },
+    {
+      "operator": "face",
+      "size": 20,
+      "partitions": 2,
+      "workers": 4,
+      "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "transfers": 713
+    },
+    {
+      "operator": "face",
+      "size": 20,
+      "partitions": 3,
+      "workers": 1,
+      "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "transfers": 713
+    },
+    {
+      "operator": "face",
+      "size": 20,
+      "partitions": 3,
+      "workers": 2,
+      "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "transfers": 713
+    },
+    {
+      "operator": "face",
+      "size": 20,
+      "partitions": 3,
+      "workers": 4,
+      "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "transfers": 713
+    },
+    {
+      "operator": "face",
+      "size": 20,
+      "partitions": 7,
+      "workers": 1,
+      "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "transfers": 713
+    },
+    {
+      "operator": "face",
+      "size": 20,
+      "partitions": 7,
+      "workers": 2,
+      "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "transfers": 713
+    },
+    {
+      "operator": "face",
+      "size": 20,
+      "partitions": 7,
+      "workers": 4,
+      "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "transfers": 713
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 0,
+      "partitions": 1,
+      "workers": 1,
+      "digest": "a1f979397cdb8b001e65376883f49b8e35668e06232096732a64f3317556097b"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 0,
+      "partitions": 1,
+      "workers": 2,
+      "digest": "a1f979397cdb8b001e65376883f49b8e35668e06232096732a64f3317556097b"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 0,
+      "partitions": 1,
+      "workers": 4,
+      "digest": "a1f979397cdb8b001e65376883f49b8e35668e06232096732a64f3317556097b"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 0,
+      "partitions": 2,
+      "workers": 1,
+      "digest": "a1f979397cdb8b001e65376883f49b8e35668e06232096732a64f3317556097b"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 0,
+      "partitions": 2,
+      "workers": 2,
+      "digest": "a1f979397cdb8b001e65376883f49b8e35668e06232096732a64f3317556097b"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 0,
+      "partitions": 2,
+      "workers": 4,
+      "digest": "a1f979397cdb8b001e65376883f49b8e35668e06232096732a64f3317556097b"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 0,
+      "partitions": 3,
+      "workers": 1,
+      "digest": "a1f979397cdb8b001e65376883f49b8e35668e06232096732a64f3317556097b"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 0,
+      "partitions": 3,
+      "workers": 2,
+      "digest": "a1f979397cdb8b001e65376883f49b8e35668e06232096732a64f3317556097b"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 0,
+      "partitions": 3,
+      "workers": 4,
+      "digest": "a1f979397cdb8b001e65376883f49b8e35668e06232096732a64f3317556097b"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 0,
+      "partitions": 7,
+      "workers": 1,
+      "digest": "a1f979397cdb8b001e65376883f49b8e35668e06232096732a64f3317556097b"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 0,
+      "partitions": 7,
+      "workers": 2,
+      "digest": "a1f979397cdb8b001e65376883f49b8e35668e06232096732a64f3317556097b"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 0,
+      "partitions": 7,
+      "workers": 4,
+      "digest": "a1f979397cdb8b001e65376883f49b8e35668e06232096732a64f3317556097b"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 250000000,
+      "partitions": 1,
+      "workers": 1,
+      "digest": "b6fc9a67ef3346c539c084b1241a0ed7b7c401042317d2b33c0a19415104ff77"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 250000000,
+      "partitions": 1,
+      "workers": 2,
+      "digest": "b6fc9a67ef3346c539c084b1241a0ed7b7c401042317d2b33c0a19415104ff77"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 250000000,
+      "partitions": 1,
+      "workers": 4,
+      "digest": "b6fc9a67ef3346c539c084b1241a0ed7b7c401042317d2b33c0a19415104ff77"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 250000000,
+      "partitions": 2,
+      "workers": 1,
+      "digest": "b6fc9a67ef3346c539c084b1241a0ed7b7c401042317d2b33c0a19415104ff77"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 250000000,
+      "partitions": 2,
+      "workers": 2,
+      "digest": "b6fc9a67ef3346c539c084b1241a0ed7b7c401042317d2b33c0a19415104ff77"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 250000000,
+      "partitions": 2,
+      "workers": 4,
+      "digest": "b6fc9a67ef3346c539c084b1241a0ed7b7c401042317d2b33c0a19415104ff77"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 250000000,
+      "partitions": 3,
+      "workers": 1,
+      "digest": "b6fc9a67ef3346c539c084b1241a0ed7b7c401042317d2b33c0a19415104ff77"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 250000000,
+      "partitions": 3,
+      "workers": 2,
+      "digest": "b6fc9a67ef3346c539c084b1241a0ed7b7c401042317d2b33c0a19415104ff77"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 250000000,
+      "partitions": 3,
+      "workers": 4,
+      "digest": "b6fc9a67ef3346c539c084b1241a0ed7b7c401042317d2b33c0a19415104ff77"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 250000000,
+      "partitions": 7,
+      "workers": 1,
+      "digest": "b6fc9a67ef3346c539c084b1241a0ed7b7c401042317d2b33c0a19415104ff77"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 250000000,
+      "partitions": 7,
+      "workers": 2,
+      "digest": "b6fc9a67ef3346c539c084b1241a0ed7b7c401042317d2b33c0a19415104ff77"
+    },
+    {
+      "operator": "projection",
+      "profile": "civil",
+      "tick": 250000000,
+      "partitions": 7,
+      "workers": 4,
+      "digest": "b6fc9a67ef3346c539c084b1241a0ed7b7c401042317d2b33c0a19415104ff77"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 0,
+      "partitions": 1,
+      "workers": 1,
+      "digest": "f9d578d2695247c44019df16aadee462cc5db159f67ab7f91b3c9dd970c05ceb"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 0,
+      "partitions": 1,
+      "workers": 2,
+      "digest": "f9d578d2695247c44019df16aadee462cc5db159f67ab7f91b3c9dd970c05ceb"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 0,
+      "partitions": 1,
+      "workers": 4,
+      "digest": "f9d578d2695247c44019df16aadee462cc5db159f67ab7f91b3c9dd970c05ceb"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 0,
+      "partitions": 2,
+      "workers": 1,
+      "digest": "f9d578d2695247c44019df16aadee462cc5db159f67ab7f91b3c9dd970c05ceb"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 0,
+      "partitions": 2,
+      "workers": 2,
+      "digest": "f9d578d2695247c44019df16aadee462cc5db159f67ab7f91b3c9dd970c05ceb"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 0,
+      "partitions": 2,
+      "workers": 4,
+      "digest": "f9d578d2695247c44019df16aadee462cc5db159f67ab7f91b3c9dd970c05ceb"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 0,
+      "partitions": 3,
+      "workers": 1,
+      "digest": "f9d578d2695247c44019df16aadee462cc5db159f67ab7f91b3c9dd970c05ceb"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 0,
+      "partitions": 3,
+      "workers": 2,
+      "digest": "f9d578d2695247c44019df16aadee462cc5db159f67ab7f91b3c9dd970c05ceb"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 0,
+      "partitions": 3,
+      "workers": 4,
+      "digest": "f9d578d2695247c44019df16aadee462cc5db159f67ab7f91b3c9dd970c05ceb"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 0,
+      "partitions": 7,
+      "workers": 1,
+      "digest": "f9d578d2695247c44019df16aadee462cc5db159f67ab7f91b3c9dd970c05ceb"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 0,
+      "partitions": 7,
+      "workers": 2,
+      "digest": "f9d578d2695247c44019df16aadee462cc5db159f67ab7f91b3c9dd970c05ceb"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 0,
+      "partitions": 7,
+      "workers": 4,
+      "digest": "f9d578d2695247c44019df16aadee462cc5db159f67ab7f91b3c9dd970c05ceb"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 250000000,
+      "partitions": 1,
+      "workers": 1,
+      "digest": "d8d8f1538da9873428a9d12c8c0f0a40156243287c2320845e5d36b0f42a3edf"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 250000000,
+      "partitions": 1,
+      "workers": 2,
+      "digest": "d8d8f1538da9873428a9d12c8c0f0a40156243287c2320845e5d36b0f42a3edf"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 250000000,
+      "partitions": 1,
+      "workers": 4,
+      "digest": "d8d8f1538da9873428a9d12c8c0f0a40156243287c2320845e5d36b0f42a3edf"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 250000000,
+      "partitions": 2,
+      "workers": 1,
+      "digest": "d8d8f1538da9873428a9d12c8c0f0a40156243287c2320845e5d36b0f42a3edf"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 250000000,
+      "partitions": 2,
+      "workers": 2,
+      "digest": "d8d8f1538da9873428a9d12c8c0f0a40156243287c2320845e5d36b0f42a3edf"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 250000000,
+      "partitions": 2,
+      "workers": 4,
+      "digest": "d8d8f1538da9873428a9d12c8c0f0a40156243287c2320845e5d36b0f42a3edf"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 250000000,
+      "partitions": 3,
+      "workers": 1,
+      "digest": "d8d8f1538da9873428a9d12c8c0f0a40156243287c2320845e5d36b0f42a3edf"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 250000000,
+      "partitions": 3,
+      "workers": 2,
+      "digest": "d8d8f1538da9873428a9d12c8c0f0a40156243287c2320845e5d36b0f42a3edf"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 250000000,
+      "partitions": 3,
+      "workers": 4,
+      "digest": "d8d8f1538da9873428a9d12c8c0f0a40156243287c2320845e5d36b0f42a3edf"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 250000000,
+      "partitions": 7,
+      "workers": 1,
+      "digest": "d8d8f1538da9873428a9d12c8c0f0a40156243287c2320845e5d36b0f42a3edf"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 250000000,
+      "partitions": 7,
+      "workers": 2,
+      "digest": "d8d8f1538da9873428a9d12c8c0f0a40156243287c2320845e5d36b0f42a3edf"
+    },
+    {
+      "operator": "projection",
+      "profile": "natural",
+      "tick": 250000000,
+      "partitions": 7,
+      "workers": 4,
+      "digest": "d8d8f1538da9873428a9d12c8c0f0a40156243287c2320845e5d36b0f42a3edf"
+    }
+  ],
+  "precedence": [
+    {
+      "finding": "I11-01",
+      "topic": "reading_entry",
+      "old": "69_Post_v0.10_Gameplay_Research.md",
+      "current": "73_Current_Gameplay_Integration.md",
+      "decision": "73/78 are current gameplay reading entries; 69 remains historical; 65–68 still govern authority/science.",
+      "authority": "78_Integration_Findings_and_Implementation.md",
+      "old_sha256": "5f61572c8d216391961a7f4fdf6c4f24a076eee57e3f7a606ec513460ba754f8",
+      "current_sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85"
+    },
+    {
+      "finding": "I11-07",
+      "topic": "deployment_boundary",
+      "old": "07_Cloud_Development.md",
+      "current": "73_Current_Gameplay_Integration.md",
+      "decision": "M0–3 local core contracts first; remote optional, cloud development retained.",
+      "authority": "78_Integration_Findings_and_Implementation.md",
+      "old_sha256": "5beac9ff26d7716d635c46b917a3669cf8e0a6052b8d9be2c7d0580928bd9b84",
+      "current_sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85"
+    }
+  ],
+  "paired_ms": [
+    {
+      "serial": 1.213889,
+      "serial_digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "threaded": 3.129424,
+      "threaded_digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c"
+    },
+    {
+      "threaded": 2.24867,
+      "threaded_digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "serial": 1.321725,
+      "serial_digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c"
+    },
+    {
+      "serial": 1.116321,
+      "serial_digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "threaded": 2.422792,
+      "threaded_digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c"
+    },
+    {
+      "threaded": 2.53573,
+      "threaded_digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "serial": 1.092564,
+      "serial_digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c"
+    },
+    {
+      "serial": 1.088312,
+      "serial_digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+      "threaded": 5.42455,
+      "threaded_digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c"
+    }
+  ],
+  "median_ms": {
+    "serial": 1.116321,
+    "threaded": 2.53573
+  }
+}
