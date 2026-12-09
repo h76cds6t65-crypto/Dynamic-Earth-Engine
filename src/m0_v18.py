@@ -70,7 +70,7 @@ def invariant(s):
     natural.verify(s['natural'],s['tick']); land.verify(s['land'],s['natural'],s['tick']); villages.verify(s['civil'],s['natural'],s['tick'],s['trade'],s['land']); logistics.verify(s)
     for k,v in s['civil']['villages'].items():
         if logistics.jobs(s['trade'],k,s['tick']//villages.CYCLE*villages.CYCLE)>health.named_capacity(v['health']):fail('health named labor budget')
-def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land=False,_owned_population=False,_owned_coast=False,_owned_step=False,_partition=None):
+def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land=False,_owned_population=False,_owned_coast=False,_owned_step=False,_partition=None,_owned_trade=False):
     profile=prior['profile']; validate(actor,p,profile); s=json.loads(canonical(prior)); v=s['version']
     if p['expected_version']!=v or v>=MAX: fail('stale version')
     a=p['args']; op=p['op']; effects=[]
@@ -120,7 +120,10 @@ def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land
             if r and actor==logistics.ACTORS[r['seller']]:
                 k=r['seller']; start=s['tick']//villages.CYCLE*villages.CYCLE
                 if logistics.jobs(s['trade'],k,start)>=health.named_capacity(s['civil']['villages'][k]['health']):fail('health named labor budget')
-        effects.append(logistics.action(s,actor,op,a,owned_grain=_owned_grain))
+        if _owned_trade:
+            from src import trade_envelope
+            effects.append(trade_envelope.action(s,actor,op,a))
+        else:effects.append(logistics.action(s,actor,op,a,owned_grain=_owned_grain))
     elif op in ('build','cancel_build'):
         effects.append(land.action(s,actor,op,a))
     elif op in ('birth','death','migrate','mature'):
@@ -146,7 +149,10 @@ def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land
         villages.check_interval(s['civil'],s['tick'],end)
         logistics.check_interval(s,end)
         effects.append(natural.step(s['natural'],s['tick'],end,paved=land.paved(s['land']),owned_coast=_owned_coast,owned_step=_owned_step,partition=_partition))
-        effects.extend(logistics.settle_due(s,end,owned_grain=_owned_grain))
+        if _owned_trade:
+            from src import trade_envelope
+            effects.extend(trade_envelope.settle_due(s,end))
+        else:effects.extend(logistics.settle_due(s,end,owned_grain=_owned_grain))
         if end==s['civil']['next_tick']:
             effects.append(villages.cycle(s['civil'],s['natural'],end,s['trade'],s['land'],owned=_owned_irrigation,owned_land=_owned_land))
         if 'proposals' in a:
