@@ -1,0 +1,241 @@
+{
+  "area_residual_m2": 0,
+  "cases_passed": 200,
+  "conversion": {
+    "area_m2": 1000,
+    "cell_id": "p/0",
+    "operation": "clear",
+    "removed_g": 10000000,
+    "slash_g": 4000000,
+    "version_after": 2,
+    "version_before": 1,
+    "wood_g": 6000000,
+    "work_units": 2000
+  },
+  "dry_residual_g": 0,
+  "frames": [
+    {
+      "label": "parent",
+      "totals": {
+        "area_m2": 10000,
+        "crop_m2": 2500,
+        "dry_total_g": 60000000,
+        "fallow_m2": 1500,
+        "forest_m2": 6000,
+        "slash_g": 0,
+        "standing_g": 60000000,
+        "wood_g": 0
+      },
+      "world": {
+        "cells": [
+          {
+            "area_m2": 10000,
+            "crop_m2": 2500,
+            "fallow_m2": 1500,
+            "forest_m2": 6000,
+            "id": "p",
+            "standing_g": 60000000
+          }
+        ],
+        "slash_g": 0,
+        "version": 0,
+        "wood_g": 0,
+        "work_left": 5000
+      }
+    },
+    {
+      "label": "split",
+      "totals": {
+        "area_m2": 10000,
+        "crop_m2": 2500,
+        "dry_total_g": 60000000,
+        "fallow_m2": 1500,
+        "forest_m2": 6000,
+        "slash_g": 0,
+        "standing_g": 60000000,
+        "wood_g": 0
+      },
+      "world": {
+        "cells": [
+          {
+            "area_m2": 2500,
+            "crop_m2": 625,
+            "fallow_m2": 375,
+            "forest_m2": 1500,
+            "id": "p/0",
+            "standing_g": 15000000
+          },
+          {
+            "area_m2": 2500,
+            "crop_m2": 625,
+            "fallow_m2": 375,
+            "forest_m2": 1500,
+            "id": "p/1",
+            "standing_g": 15000000
+          },
+          {
+            "area_m2": 2500,
+            "crop_m2": 625,
+            "fallow_m2": 375,
+            "forest_m2": 1500,
+            "id": "p/2",
+            "standing_g": 15000000
+          },
+          {
+            "area_m2": 2500,
+            "crop_m2": 625,
+            "fallow_m2": 375,
+            "forest_m2": 1500,
+            "id": "p/3",
+            "standing_g": 15000000
+          }
+        ],
+        "slash_g": 0,
+        "version": 1,
+        "wood_g": 0,
+        "work_left": 5000
+      }
+    },
+    {
+      "label": "edited",
+      "totals": {
+        "area_m2": 10000,
+        "crop_m2": 3500,
+        "dry_total_g": 60000000,
+        "fallow_m2": 1500,
+        "forest_m2": 5000,
+        "slash_g": 4000000,
+        "standing_g": 50000000,
+        "wood_g": 6000000
+      },
+      "world": {
+        "cells": [
+          {
+            "area_m2": 2500,
+            "crop_m2": 1625,
+            "fallow_m2": 375,
+            "forest_m2": 500,
+            "id": "p/0",
+            "standing_g": 5000000
+          },
+          {
+            "area_m2": 2500,
+            "crop_m2": 625,
+            "fallow_m2": 375,
+            "forest_m2": 1500,
+            "id": "p/1",
+            "standing_g": 15000000
+          },
+          {
+            "area_m2": 2500,
+            "crop_m2": 625,
+            "fallow_m2": 375,
+            "forest_m2": 1500,
+            "id": "p/2",
+            "standing_g": 15000000
+          },
+          {
+            "area_m2": 2500,
+            "crop_m2": 625,
+            "fallow_m2": 375,
+            "forest_m2": 1500,
+            "id": "p/3",
+            "standing_g": 15000000
+          }
+        ],
+        "slash_g": 4000000,
+        "version": 2,
+        "wood_g": 6000000,
+        "work_left": 3000
+      }
+    },
+    {
+      "label": "merged",
+      "totals": {
+        "area_m2": 10000,
+        "crop_m2": 3500,
+        "dry_total_g": 60000000,
+        "fallow_m2": 1500,
+        "forest_m2": 5000,
+        "slash_g": 4000000,
+        "standing_g": 50000000,
+        "wood_g": 6000000
+      },
+      "world": {
+        "cells": [
+          {
+            "area_m2": 10000,
+            "crop_m2": 3500,
+            "fallow_m2": 1500,
+            "forest_m2": 5000,
+            "id": "p",
+            "standing_g": 50000000
+          }
+        ],
+        "slash_g": 4000000,
+        "version": 3,
+        "wood_g": 6000000,
+        "work_left": 3000
+      }
+    }
+  ],
+  "merge_receipt": {
+    "allocation": "synthetic; not observed geometry",
+    "children_before_merge": [
+      {
+        "area_m2": 2500,
+        "crop_m2": 1625,
+        "fallow_m2": 375,
+        "forest_m2": 500,
+        "id": "p/0",
+        "standing_g": 5000000
+      },
+      {
+        "area_m2": 2500,
+        "crop_m2": 625,
+        "fallow_m2": 375,
+        "forest_m2": 1500,
+        "id": "p/1",
+        "standing_g": 15000000
+      },
+      {
+        "area_m2": 2500,
+        "crop_m2": 625,
+        "fallow_m2": 375,
+        "forest_m2": 1500,
+        "id": "p/2",
+        "standing_g": 15000000
+      },
+      {
+        "area_m2": 2500,
+        "crop_m2": 625,
+        "fallow_m2": 375,
+        "forest_m2": 1500,
+        "id": "p/3",
+        "standing_g": 15000000
+      }
+    ],
+    "modified": true,
+    "parent_after": {
+      "area_m2": 10000,
+      "crop_m2": 3500,
+      "fallow_m2": 1500,
+      "forest_m2": 5000,
+      "id": "p",
+      "standing_g": 50000000
+    },
+    "parent_before": {
+      "area_m2": 10000,
+      "crop_m2": 2500,
+      "fallow_m2": 1500,
+      "forest_m2": 6000,
+      "id": "p",
+      "standing_g": 60000000
+    },
+    "version_after": 3,
+    "version_before": 2
+  },
+  "rejected_merge": "spatial detail loss requires acknowledgement",
+  "scope": "synthetic allocation, not observed geometry or formal AMR",
+  "seed": 401
+}

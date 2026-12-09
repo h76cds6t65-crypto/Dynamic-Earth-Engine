@@ -1,0 +1,20 @@
+test_bad_lineage (test_m0r_land_refinement.Refinement.test_bad_lineage) ... ok
+test_edit_and_loss (test_m0r_land_refinement.Refinement.test_edit_and_loss) ... ok
+test_invalid (test_m0r_land_refinement.Refinement.test_invalid) ... ok
+test_nested (test_m0r_land_refinement.Refinement.test_nested) ... ok
+test_seeded_exact (test_m0r_land_refinement.Refinement.test_seeded_exact) ... ok
+test_unrelated_cells_shared (test_m0r_land_refinement.Refinement.test_unrelated_cells_shared) ... ok
+test_zero_forest (test_m0r_land_refinement.Refinement.test_zero_forest) ... ok
+test_abandon_no_instant_forest (test_m0r_land_cover.LandCover.test_abandon_no_instant_forest) ... ok
+test_exact_area_and_mass_every_transition (test_m0r_land_cover.LandCover.test_exact_area_and_mass_every_transition) ... ok
+test_input_immutable (test_m0r_land_cover.LandCover.test_input_immutable) ... ok
+test_invalid_state (test_m0r_land_cover.LandCover.test_invalid_state) ... ok
+test_manual_totals_replay (test_m0r_land_cover.LandCover.test_manual_totals_replay) ... ok
+test_reject_atomic (test_m0r_land_cover.LandCover.test_reject_atomic) ... ok
+test_rounding_and_depletion (test_m0r_land_cover.LandCover.test_rounding_and_depletion) ... ok
+test_unchanged_cells_shared (test_m0r_land_cover.LandCover.test_unchanged_cells_shared) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.055s
+
+OK
