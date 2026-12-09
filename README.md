@@ -180,3 +180,6 @@ Offline `src/flux_refinement_reference.py` SSPRK2 signed integer flux candidate;
 
 ## M0R-25-alpha1 — bounded boundary reconstruction and sediment splitting
 See `docs/m0r25_gate_review.md`, `docs/m0r25_fixture.md`, `src/boundary_split_reference.py`, `tools/experiment_m0r25.py` and raw evidence. Quadratic boundary improves all four synthetic grids but nonmonotone export error fails the preregistered screen; do not activate. Synthetic symmetric sediment splitting passes bounded reference with 0.00175814% finest export error and zero solid residual. 64 selected tests pass; no formal promotion, no runtime/schema change. Original coupled M1 15.7249% failure remains. See remote handoff for latest publication.
+
+## M0R-26-alpha1 — fixed-dt and variable finite-bed reference
+Offline diagnostic only: 16 flat wet cases at common dt, abrupt quadratic nonmonotone export failure retained; three other bounded screens pass. Synthetic variable-rate finite-bed split meets 1% independent matrix-reference screen with exact integer balance. 70 selected tests pass. No candidate activated. Original coupled 15.7249% failure retained. See `docs/m0r26_gate_review.md` and `docs/m0r26_fixture.md`; remote handoff authoritative.
