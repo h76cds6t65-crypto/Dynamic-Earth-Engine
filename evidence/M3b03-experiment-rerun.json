@@ -1,0 +1,149 @@
+{
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "source_hash": "5bf40fb23adf2df93f4c3e176ff7ec3eebdc9173de001e0d7b2e4818c13ed3e2",
+  "locale_keys": 49,
+  "scenarios": {
+    "river_valley_tutorial": {
+      "en": {
+        "state_hash": "e9fe1439dd4df922b5a5989b9e764483ca747639371df750db8dccbb3bf605de",
+        "journal_hash": "39625a126fec62b2300ac61141585150ce729b331fac75d385b5052f1e8e6943",
+        "tick_ns": 750000000,
+        "events": 7,
+        "result": "COMPLETE",
+        "public_hash": "db87ed217730eb587597500c51a054006ed21c6bae893b0409d65c9629b311e2",
+        "display_hash": "f5db2b9ef47d84a3d99e7e6ccc7660a8152719cdf2c88265e45e5c77cbfbc829",
+        "sample_messages": [
+          {
+            "key": "content.river-valley.title",
+            "source": "en",
+            "text": "Two villages: field and trade"
+          },
+          {
+            "key": "content.river-valley.step1",
+            "source": "en",
+            "text": "Inspect Alice's own land."
+          },
+          {
+            "key": "ui.observed",
+            "source": "en",
+            "text": "Public view / operation details"
+          }
+        ]
+      },
+      "zh-Hant": {
+        "state_hash": "e9fe1439dd4df922b5a5989b9e764483ca747639371df750db8dccbb3bf605de",
+        "journal_hash": "39625a126fec62b2300ac61141585150ce729b331fac75d385b5052f1e8e6943",
+        "tick_ns": 750000000,
+        "events": 7,
+        "result": "COMPLETE",
+        "public_hash": "db87ed217730eb587597500c51a054006ed21c6bae893b0409d65c9629b311e2",
+        "display_hash": "7995ccc4ae986d633a6165e44f89739252eeb9fe62ded5507c063cd9e94eee62",
+        "sample_messages": [
+          {
+            "key": "content.river-valley.title",
+            "source": "zh-Hant",
+            "text": "雙村河谷：農田與交易"
+          },
+          {
+            "key": "content.river-valley.step1",
+            "source": "zh-Hant",
+            "text": "查看 Alice 自己的土地。"
+          },
+          {
+            "key": "ui.observed",
+            "source": "zh-Hant",
+            "text": "公開或已授權的觀察與操作資訊"
+          }
+        ]
+      }
+    },
+    "natural_observation": {
+      "en": {
+        "state_hash": "d133713b8d726b91a097e2f0739c1154981188b4b1760d93424a2267df4a80db",
+        "journal_hash": "c5dbb893f3ecb11d56467cd4e0f3f03a8e742db36e2bdc19e53ff32bda91278c",
+        "tick_ns": 250000000,
+        "events": 1,
+        "result": "COMPLETE",
+        "public_hash": "1bf85c49074d9e3cf1f15bea7b134a2e245fb8cd619d14a521ffb2797e9ca030",
+        "display_hash": "90189e32df89634d99daf29cecd76fb823b9cf13e8a134eae0feda90d7598aac",
+        "sample_messages": [
+          {
+            "key": "content.natural-clock.title",
+            "source": "en",
+            "text": "Observe an uninhabited world"
+          },
+          {
+            "key": "content.natural-clock.step1",
+            "source": "en",
+            "text": "Observe the public clock."
+          },
+          {
+            "key": "ui.observed",
+            "source": "en",
+            "text": "Public view / operation details"
+          }
+        ]
+      },
+      "zh-Hant": {
+        "state_hash": "d133713b8d726b91a097e2f0739c1154981188b4b1760d93424a2267df4a80db",
+        "journal_hash": "c5dbb893f3ecb11d56467cd4e0f3f03a8e742db36e2bdc19e53ff32bda91278c",
+        "tick_ns": 250000000,
+        "events": 1,
+        "result": "COMPLETE",
+        "public_hash": "1bf85c49074d9e3cf1f15bea7b134a2e245fb8cd619d14a521ffb2797e9ca030",
+        "display_hash": "98d8551da0a3bafd0ffe7aedab655499d2a44bbd4a8945f39c1a40f4ccb471d3",
+        "sample_messages": [
+          {
+            "key": "content.natural-clock.title",
+            "source": "zh-Hant",
+            "text": "觀察無人居住的世界"
+          },
+          {
+            "key": "content.natural-clock.step1",
+            "source": "zh-Hant",
+            "text": "查看公開世界時鐘。"
+          },
+          {
+            "key": "ui.observed",
+            "source": "zh-Hant",
+            "text": "公開或已授權的觀察與操作資訊"
+          }
+        ]
+      }
+    }
+  },
+  "benchmark": {
+    "iterations": 1000,
+    "pairs": [
+      {
+        "reference_ms": 169.030407,
+        "reuse_ms": 2.706682,
+        "output_hash": "3f6cf31bf9c366645f2551aaefc27c538c91df47e03897cb789de961ba14a91f"
+      },
+      {
+        "reference_ms": 167.126185,
+        "reuse_ms": 2.637198,
+        "output_hash": "3f6cf31bf9c366645f2551aaefc27c538c91df47e03897cb789de961ba14a91f"
+      },
+      {
+        "reference_ms": 165.064782,
+        "reuse_ms": 2.699132,
+        "output_hash": "3f6cf31bf9c366645f2551aaefc27c538c91df47e03897cb789de961ba14a91f"
+      },
+      {
+        "reference_ms": 164.871071,
+        "reuse_ms": 2.655256,
+        "output_hash": "3f6cf31bf9c366645f2551aaefc27c538c91df47e03897cb789de961ba14a91f"
+      },
+      {
+        "reference_ms": 162.857768,
+        "reuse_ms": 2.667224,
+        "output_hash": "3f6cf31bf9c366645f2551aaefc27c538c91df47e03897cb789de961ba14a91f"
+      }
+    ],
+    "reference_median_ms": 165.064782,
+    "reuse_median_ms": 2.667224,
+    "reduction_pct": 98.38413502402955
+  }
+}

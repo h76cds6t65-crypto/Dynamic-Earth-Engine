@@ -1,0 +1,21 @@
+test_atomic_activation (test_m3b_localization.LocalizationTests.test_atomic_activation) ... ok
+test_civil_equivalence (test_m3b_localization.LocalizationTests.test_civil_equivalence) ... ok
+test_coverage (test_m3b_localization.LocalizationTests.test_coverage) ... ok
+test_failed_switch_retains_language (test_m3b_localization.LocalizationTests.test_failed_switch_retains_language) ... ok
+test_fallback (test_m3b_localization.LocalizationTests.test_fallback) ... ok
+test_immutable (test_m3b_localization.LocalizationTests.test_immutable) ... ok
+test_invalid_data (test_m3b_localization.LocalizationTests.test_invalid_data) ... ok
+test_invalid_templates (test_m3b_localization.LocalizationTests.test_invalid_templates) ... ok
+test_local_state_and_journal (test_m3b_localization.LocalizationTests.test_local_state_and_journal) ... ok
+test_natural_equivalence (test_m3b_localization.LocalizationTests.test_natural_equivalence) ... ok
+test_no_world_dependency (test_m3b_localization.LocalizationTests.test_no_world_dependency) ... ok
+test_private_output (test_m3b_localization.LocalizationTests.test_private_output) ... ok
+test_revision_binding (test_m3b_localization.LocalizationTests.test_revision_binding) ... ok
+test_switch_pending_tutorial (test_m3b_localization.LocalizationTests.test_switch_pending_tutorial) ... ok
+test_typed_placeholders (test_m3b_localization.LocalizationTests.test_typed_placeholders) ... ok
+test_unknown_fields_keys_stale (test_m3b_localization.LocalizationTests.test_unknown_fields_keys_stale) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.212s
+
+OK

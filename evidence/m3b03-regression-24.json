@@ -1,0 +1,68 @@
+[
+  {
+    "module": "tests/test_m2e_road.py",
+    "exit": 0,
+    "count": 18,
+    "wall_s": 4.463462233999962
+  },
+  {
+    "module": "tests/test_m2f_profiles.py",
+    "exit": 0,
+    "count": 12,
+    "wall_s": 3.1783748600000763
+  },
+  {
+    "module": "tests/test_m3a_access.py",
+    "exit": 0,
+    "count": 13,
+    "wall_s": 1.0221650640005464
+  },
+  {
+    "module": "tests/test_m3a_delegation.py",
+    "exit": 0,
+    "count": 18,
+    "wall_s": 4.149830241000018
+  },
+  {
+    "module": "tests/test_m3a_intents.py",
+    "exit": 0,
+    "count": 15,
+    "wall_s": 2.8056317529999433
+  },
+  {
+    "module": "tests/test_m3a_local_play.py",
+    "exit": 0,
+    "count": 19,
+    "wall_s": 2.0219099709993316
+  },
+  {
+    "module": "tests/test_m3a_roles.py",
+    "exit": 0,
+    "count": 12,
+    "wall_s": 1.0459150260003298
+  },
+  {
+    "module": "tests/test_m3b_editor.py",
+    "exit": 0,
+    "count": 14,
+    "wall_s": 2.0066005599992423
+  },
+  {
+    "module": "tests/test_m3b_localization.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 1.9651176669995039
+  },
+  {
+    "module": "tests/test_m3b_scenario.py",
+    "exit": 0,
+    "count": 17,
+    "wall_s": 1.545271397999386
+  },
+  {
+    "module": "tests/test_recovery.py",
+    "exit": 0,
+    "count": 4,
+    "wall_s": 0.7076114729998153
+  }
+]
