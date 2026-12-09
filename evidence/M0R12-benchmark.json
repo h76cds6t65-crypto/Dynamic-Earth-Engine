@@ -1,0 +1,31 @@
+{
+  "scope": "33 contracts, no deadline due, 1000 calls per sample",
+  "samples_ms": [
+    {
+      "False": 157.461577,
+      "True": 6.39908
+    },
+    {
+      "True": 4.590122,
+      "False": 156.017707
+    },
+    {
+      "False": 171.309662,
+      "True": 4.149175
+    },
+    {
+      "True": 3.813716,
+      "False": 195.209647
+    },
+    {
+      "False": 176.286315,
+      "True": 4.344241
+    }
+  ],
+  "median_ms": {
+    "False": 171.309662,
+    "True": 4.344241
+  },
+  "equal_output": true,
+  "state_hash": "52186e3b49bf4320932830fca6b2738d467f1144b16df089e1c26a1940f8e527"
+}
