@@ -1,0 +1,12 @@
+test_edited_same_age (test_m0r_cohort_refinement.CohortRefinement.test_edited_same_age) ... ok
+test_insufficient_and_invalid (test_m0r_cohort_refinement.CohortRefinement.test_insufficient_and_invalid) ... ok
+test_manual (test_m0r_cohort_refinement.CohortRefinement.test_manual) ... ok
+test_nested (test_m0r_cohort_refinement.CohortRefinement.test_nested) ... ok
+test_seeded (test_m0r_cohort_refinement.CohortRefinement.test_seeded) ... ok
+test_unequal_age_reject (test_m0r_cohort_refinement.CohortRefinement.test_unequal_age_reject) ... ok
+test_unrelated_and_zero_fallow (test_m0r_cohort_refinement.CohortRefinement.test_unrelated_and_zero_fallow) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.073s
+
+OK
