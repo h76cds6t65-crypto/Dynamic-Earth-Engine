@@ -1,0 +1,30 @@
+{
+  "scope": "64 pending rows; 100 permission publications; five warm alternating pairs; same staging/validation except expected snapshot",
+  "samples_ms": [
+    {
+      "deep": 178.059511,
+      "shallow": 80.881001
+    },
+    {
+      "shallow": 74.822887,
+      "deep": 111.075348
+    },
+    {
+      "deep": 112.763452,
+      "shallow": 71.523294
+    },
+    {
+      "shallow": 74.893973,
+      "deep": 119.995756
+    },
+    {
+      "deep": 109.773471,
+      "shallow": 71.312324
+    }
+  ],
+  "median_ms": {
+    "deep": 112.763452,
+    "shallow": 74.822887
+  },
+  "equal_digest": "c2ca5094e649940772898ba5338817c3fad1f7aaae49464f66318a4d3895598b"
+}

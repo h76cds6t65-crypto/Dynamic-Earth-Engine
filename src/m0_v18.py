@@ -70,7 +70,7 @@ def invariant(s):
     natural.verify(s['natural'],s['tick']); land.verify(s['land'],s['natural'],s['tick']); villages.verify(s['civil'],s['natural'],s['tick'],s['trade'],s['land']); logistics.verify(s)
     for k,v in s['civil']['villages'].items():
         if logistics.jobs(s['trade'],k,s['tick']//villages.CYCLE*villages.CYCLE)>health.named_capacity(v['health']):fail('health named labor budget')
-def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land=False,_owned_population=False,_owned_coast=False,_owned_step=False,_partition=None,_owned_trade=False,_owned_ledger=False):
+def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land=False,_owned_population=False,_owned_coast=False,_owned_step=False,_partition=None,_owned_trade=False,_owned_ledger=False,_owned_direct=False):
     profile=prior['profile']; validate(actor,p,profile); s=json.loads(canonical(prior)); v=s['version']
     if p['expected_version']!=v or v>=MAX: fail('stale version')
     a=p['args']; op=p['op']; effects=[]
@@ -81,33 +81,11 @@ def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land
         end=tick(a['to'])
         if end<=s['tick']: fail('non-forward clock')
         effects.append(natural.step(s['natural'],s['tick'],end,owned_coast=_owned_coast,owned_step=_owned_step,partition=_partition)); s['tick']=end
-    elif op=='schedule':
-        if 'reserve' in a: exact(a,('event_id','due','priority','move','reserve'))
-        else: exact(a,('event_id','due','priority','move'))
-        reserve=a.get('reserve',False)
-        if type(reserve) is not bool: fail('reservation type')
-        e=label(a['event_id']);
-        if len(e)>100: fail('event label length')
-        due=tick(a['due']); priority=integer(a['priority'],0,100)
-        authorize(s,actor,a['move'])
-        if due<=s['tick']: fail('past or same tick')
-        # Event identity includes monotonically increasing schedule version, not reused display label.
-        eid=f'{v+1}:{e}'
-        if len(s['pending'])>=MAX_PENDING: fail('pending budget')
-        m=a['move']
-        if reserve and available(s,m['kind'],m['source'])<m['amount']: fail('insufficient unreserved stock')
-        s['pending'][eid]=dict(actor=actor,due=due,priority=priority,seq=v+1,move=m,reserved=reserve)
-        effects.append(dict(event_id=eid,status='SCHEDULED'))
-    elif op=='cancel':
-        exact(a,('event_id',)); eid=label(a['event_id']); e=s['pending'].get(eid)
-        if not e or (actor!=e['actor'] and actor!='admin'): fail('cancel authorization or missing')
-        del s['pending'][eid]; effects.append(dict(event_id=eid,status='CANCELLED'))
-    elif op=='permission':
-        exact(a,('subject','kind','allow'))
-        if actor!='admin': fail('admin required')
-        label(a['subject']); label(a['kind'])
-        if a['subject'] not in s['permissions'] or a['kind'] not in REGISTRY or type(a['allow']) is not bool: fail('permission arguments')
-        kinds=set(s['permissions'][a['subject']]); (kinds.add if a['allow'] else kinds.discard)(a['kind']); s['permissions'][a['subject']]=sorted(kinds)
+    elif op in ('schedule','cancel','permission'):
+        from src import direct_ledger,m0_v18
+        if _owned_direct:
+            effects.extend(direct_ledger.publish(s,actor,op,a,m0_v18))
+        else:effects.extend(direct_ledger.kernel(s,actor,op,a,m0_v18))
     elif op=='rotate':
         exact(a,());
         if actor!='admin' or s['generation']>=MAX: fail('lease admin or limit')

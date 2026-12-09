@@ -1,0 +1,175 @@
+{
+  "cancel_reuse": {
+    "events": [
+      {
+        "op": "schedule",
+        "receipt": "6310c193b50f38da9e96d04ef4176ab4dd9f5edd17d4c14007575d32fd6ccb97",
+        "state": "f47a947ccd7255d16947bf2729bbb246582a8d3c1ceb2276e2905068ec4e5ae8"
+      },
+      {
+        "op": "cancel",
+        "rejected": "cancel authorization or missing"
+      },
+      {
+        "op": "cancel",
+        "receipt": "65c773ef0900769edb6898d77faa1e6aa4d0b9975a48b1bffd5bea23f1f3ead2",
+        "state": "b6bbece3748f4a800ac63c72cf6583d36a3fe7ed31a531d5a27cae5b3dceedd1"
+      },
+      {
+        "op": "schedule",
+        "receipt": "11d7057b2b2d2d5352d1d3cdc2973caa5c051a5e171ccb01fa5cb3d662be7c5d",
+        "state": "a0757825a2e75b479a03bb8d3ce095407190a0077dc8c1d1048c3ce509a6c519"
+      },
+      {
+        "op": "cancel",
+        "rejected": "cancel authorization or missing"
+      },
+      {
+        "op": "cancel",
+        "receipt": "d105248aff4b25e70f456d6a14702130e01a8ca6a14ffa5b7afb9f09e9f644f2",
+        "state": "20a619dc6c1cbf80b840791c73b7d209610b0b4e1a83d6dc0daedc117e9d8093"
+      }
+    ],
+    "final": {
+      "checkpoints": "dda12f1b4b7f918aa52fa473b35dcc3f191efd0b78c0273ec0c6589ca2104d3b",
+      "journal": "2cc1fb30e83de577377d35185aaa948bbd552f08297f790be3adee1a322209cf",
+      "outbox": "6fbe162d981b8c8ea32ccbad290a3db5d9bd708bc2474ea79a4ff34a933334a2",
+      "state": "20a619dc6c1cbf80b840791c73b7d209610b0b4e1a83d6dc0daedc117e9d8093"
+    }
+  },
+  "noops": {
+    "events": [
+      {
+        "op": "permission",
+        "receipt": "5c49e7fc5eb492a16de5a1de6c952000e269a18fb45dd079e9cee2fb9eb25de4",
+        "state": "697b2758b28a392a358a73513cfe0bfc997a186d132c1a0a10501afa42560963"
+      },
+      {
+        "op": "permission",
+        "receipt": "c52a074bb4cb97de458cc72f808f833cfc381fb28c880841cfe0fb01abb250cf",
+        "state": "5582b1429d600a1c3b3f1319ec0d02c82dab7e5bc4f1581b2e7391082b3d8c54"
+      },
+      {
+        "op": "permission",
+        "receipt": "bdc4c2ec52151b1e444631f138749c212f3318e518d6100c4cfa6d5aa2caa03a",
+        "state": "6e299aeaee2233e9821586c541207db4dc06592e1514315de854e618cc7bb0eb"
+      },
+      {
+        "op": "permission",
+        "rejected": "permission arguments"
+      },
+      {
+        "op": "permission",
+        "rejected": "permission arguments"
+      },
+      {
+        "op": "permission",
+        "receipt": "1ca39b5322f17211f836ce43ea4eeb30d440da735df92b517acc66fe11055c43",
+        "state": "20a619dc6c1cbf80b840791c73b7d209610b0b4e1a83d6dc0daedc117e9d8093"
+      }
+    ],
+    "final": {
+      "checkpoints": "e2423b60501bb657b806bb530e3348458d7e1bae1a5d3d278dbe6bb40348fedb",
+      "journal": "c43b81b986a38800a8735bc4c3faa5936e720e7b8b6d355ae9d64038ed5168f4",
+      "outbox": "e0da02b0fef0ee81f599a2315bea1e7a01adb374d4ee4b0bfaba0f3d07598c1d",
+      "state": "20a619dc6c1cbf80b840791c73b7d209610b0b4e1a83d6dc0daedc117e9d8093"
+    }
+  },
+  "reserve": {
+    "events": [
+      {
+        "op": "schedule",
+        "receipt": "801d7428da7283ba3324d735ee095ae19d4a83d8d74f76356fcead728a8c1eec",
+        "state": "4855a0afcac43784fac99b127e6eb8ceb963ada281286b32a8436244b3744ed0"
+      },
+      {
+        "op": "schedule",
+        "rejected": "insufficient unreserved stock"
+      },
+      {
+        "op": "permission",
+        "rejected": "admin required"
+      },
+      {
+        "op": "cancel",
+        "receipt": "31745a1ae38e01ea60bf803e813f69e968e493da55a6b8f4f66e797d46cf4a53",
+        "state": "b6bbece3748f4a800ac63c72cf6583d36a3fe7ed31a531d5a27cae5b3dceedd1"
+      },
+      {
+        "op": "schedule",
+        "receipt": "9ff702df28d16a5596d971f4cb2514eacabf74db506f560f5fe65e357c80293d",
+        "state": "19dd3e04817f56ee987f124c5be26615eb2025c2cdbec57dfbbd1e7f4db48f13"
+      },
+      {
+        "op": "step",
+        "receipt": "b1904a7a4c6eeffb540fefd4f8a3e04f81cd08ecfee05473f4bc089e55e72a4e",
+        "state": "4a6c8e00b1aba12ecc32977e56834fff6be2a9d164ac7955fd997c6059bb9b7b"
+      }
+    ],
+    "final": {
+      "checkpoints": "2e2c3bde91b196b86c95eb87c6c645069607416e3bf54b22bd0e042960c24511",
+      "journal": "21f7057595347bb4e40e450c96af2b108b95374ce682dea4591880ebbfa8d171",
+      "outbox": "01380e4b0fa896c2ef4eeb3f6e37903a68c3485086e1307f562ed7593e72ec0d",
+      "state": "4a6c8e00b1aba12ecc32977e56834fff6be2a9d164ac7955fd997c6059bb9b7b"
+    }
+  },
+  "revoke_restore": {
+    "events": [
+      {
+        "op": "schedule",
+        "receipt": "3d5fa30b01b7caf10401a66700e81a62499ef297fd342957d6fba95049ca1971",
+        "state": "f47a947ccd7255d16947bf2729bbb246582a8d3c1ceb2276e2905068ec4e5ae8"
+      },
+      {
+        "op": "permission",
+        "receipt": "7805b8ef27ceaf5f16d78c37e49c6845df2698eaeb7706cfad32dbad2c439566",
+        "state": "65ced05f50dd5bc761e20111a0adb1696540cb0d8387991ea5178d4cf8a5fef7"
+      },
+      {
+        "op": "schedule",
+        "rejected": "authorization"
+      },
+      {
+        "op": "permission",
+        "receipt": "8ced8acd52f6afc2375f7124100c198c4f4bfb0e0fe360fa324de3491770e1ea",
+        "state": "d0d6490220a9d4de032b0c01d91b328d2442a3a08e3f41a8e73749cefb68db39"
+      },
+      {
+        "op": "step",
+        "receipt": "af56dcbb354b86d245baaac20e24a8b29f19719813b51c11d546c8e03f727aa3",
+        "state": "2bce382f5eab938a9154257ec4093038d09575c11e1ef888cfcb700d79add40c"
+      }
+    ],
+    "final": {
+      "checkpoints": "b70b99d22a09fa79b77d81bb778585b8acbc54d687b232cc5eb6b679fe0a0647",
+      "journal": "0c26df620c335d10bb2b35d73badd6c426acb6cf9a542602435c0cc9ebd0aefd",
+      "outbox": "e3b1bc17b0216ba0ab89b2b099dbc8c9e99bc0144f0b59ddf67e01ebae22131f",
+      "state": "2bce382f5eab938a9154257ec4093038d09575c11e1ef888cfcb700d79add40c"
+    }
+  },
+  "revoked_due": {
+    "events": [
+      {
+        "op": "schedule",
+        "receipt": "a95f955d6b330302089bdf3640b8fc2b0e3ecaf7324ebe937a3cfd7170da67f7",
+        "state": "f47a947ccd7255d16947bf2729bbb246582a8d3c1ceb2276e2905068ec4e5ae8"
+      },
+      {
+        "op": "permission",
+        "receipt": "504f856eded5ce9521231e410b2334ffea62a1b8cb123f877e81bbfe4df102d3",
+        "state": "65ced05f50dd5bc761e20111a0adb1696540cb0d8387991ea5178d4cf8a5fef7"
+      },
+      {
+        "op": "step",
+        "receipt": "370debf93e6db16919ee800c209cd82ee1ebdf8e164e7a0e312dcda8dfa42396",
+        "state": "0f5e3afe52b98ef86748038de13751c1f23cb15de5602480dfb8832bd1d9db1a"
+      }
+    ],
+    "final": {
+      "checkpoints": "3a3372f2f2d1b1cb5d55e969d7143f9a575bd85aaa6485045f36a01ddf20ae83",
+      "journal": "a4a9d67bd25ccf89888c4d006d71cd96b5c51d866bcd1fc10885253b34239670",
+      "outbox": "2ae2bec9257eb57557408828f003aa7f177cf1098e3e9fa0dc05a452577027a6",
+      "state": "0f5e3afe52b98ef86748038de13751c1f23cb15de5602480dfb8832bd1d9db1a"
+    }
+  }
+}

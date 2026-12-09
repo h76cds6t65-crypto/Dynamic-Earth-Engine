@@ -144,3 +144,6 @@ Schema19 bounded abstract ledger proposal + due-transfer publication; stage and 
 
 ## M0R-13-alpha1 (2026-12-09)
 Bounded active schema19 abstract ledger proposal and scheduled-transfer envelope. Separate intermediate and final receipt/state validation, conservation and reservation checks; no-work fast path; legacy defaults retained. First failed injected pending-row case retained, repaired intermediate validation. Final 9 target +42 selected regression tests (51), 4 persistent sequences /11 committed +1 rejected event exact against parent. See docs/m0r13_fixture.md, gate review and evidence. Formal gates unchanged; permanent handoff retained.
+
+## M0R-14-alpha1 (2026-12-09)
+Bounded schema19 direct schedule/cancel/permission envelope, legacy kernel semantics unchanged. Stage/reconstruct/validate all abstract ledger fields and receipts, publish only allowed pending/permission maps. 9 target +53 selected historical tests (62); 5 persistent cases, 19 committed and 7 rejected events exact against parent. Narrow reference snapshot optimization only. No complete registry, hostile-code isolation, full regression, independent host or formal gate promotion. See docs/m0r14_fixture.md, gate review and evidence. Permanent handoff retained.

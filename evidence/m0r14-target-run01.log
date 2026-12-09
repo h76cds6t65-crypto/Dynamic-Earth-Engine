@@ -1,0 +1,14 @@
+test_cancel_permission (test_m0r_direct_ledger.DirectLedger.test_cancel_permission) ... ok
+test_fault_cancel_and_permission (test_m0r_direct_ledger.DirectLedger.test_fault_cancel_and_permission) ... ok
+test_faults (test_m0r_direct_ledger.DirectLedger.test_faults) ... ok
+test_input_and_reserve (test_m0r_direct_ledger.DirectLedger.test_input_and_reserve) ... ok
+test_natural_disabled (test_m0r_direct_ledger.DirectLedger.test_natural_disabled) ... ok
+test_parity (test_m0r_direct_ledger.DirectLedger.test_parity) ... ok
+test_pending_budget (test_m0r_direct_ledger.DirectLedger.test_pending_budget) ... ok
+test_reference_copy_equivalence (test_m0r_direct_ledger.DirectLedger.test_reference_copy_equivalence) ... ok
+test_world_rollback_retry_reopen (test_m0r_direct_ledger.DirectLedger.test_world_rollback_retry_reopen) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.326s
+
+OK
