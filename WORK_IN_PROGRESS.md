@@ -150,3 +150,9 @@ Parent M0R49 40718a8685780387499940b77be3cf8c0ab8b7d8; verified M0R34 unchanged.
 
 
 2026-12-10 使用者確認避免重複開發及恢復水流研究：見 REUSE_AND_WATER_RESUMPTION.md。先盤點既有證據，從 M0R36 W01 有限通過接續 W02 非平坦河床靜水平衡；歷史暫緩紀錄保留，此次同意僅解除研究暫緩，不代表正式啟用。真實 DEM 下載另行安排。
+
+
+---
+
+# M0R51 — W02 bounded nonflat-bed SWE equilibrium WIP
+Parent M0R50 0946ed4b023b291bfe7341926801fbf8dedcda47; verified M0R34 unchanged. User-approved reuse and water resumption policy in handoff f11ad38877760690985a152e5c66a8c5c84ad651; preserve previous deferral history. Both archive outer SHA and 1178+143 internal hashes match, guidance exact; 05/06/73/78/79 reviewed. Reuse unchanged M0R36 physical/flux and archived W01 evidence; new terrain extension only. Audusse et al. 2004 DOI 10.1137/S1064827503431090. Preregistered hydrostatic reconstruction, side-specific bed pressure corrections, common mass flux, reflecting walls, CFL .4. 10s equilibrium fully wet 351 steps and partial dry 272 steps: max depth change zero; max |hu| 4.565446014603785e-16m2/s, partial exactly zero; all dry exact. Dynamic smoke .2s 7 steps wets downstream; max absolute volume and momentum residual 5.551115123125783e-17 in per-width units. No independent moving accuracy or convergence, 2D, friction, integer-ng bridge, empirical L3/L4 or runtime. 7 new +5 directly related historical tests 12/12, not cumulative with 107, no unrelated regression. Replay JSON byte-identical. Library supplement150 internal hashes, byte-identical readback; remote1176 blobs/1175 manifest paths exact, seven new blobs match local/readback, no deletions or inherited changes except manifest. Actual DEM BLOCKED_NETWORK, user will arrange separately. M0R35 failures, M0R42 milestone FAIL, M1 15.7249%, M0R28 18.5102% FAIL,331 E/13 PLAY NOT_RUN,44 open/E299 BLOCKED retained. Next W02 moving-water independent reference/convergence, then W03; no repeated development. No main, force push, paid compute or measured speedup.
