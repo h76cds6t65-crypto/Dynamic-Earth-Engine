@@ -1,0 +1,512 @@
+{
+  "sequence": [
+    {
+      "event": "initial",
+      "tick": 0,
+      "version": 0,
+      "villages": {
+        "A": {
+          "population": 3,
+          "adults": 3,
+          "dependents": 0,
+          "health": [
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "next_work": 6,
+          "grain_g": 12,
+          "consumed_g": 0,
+          "shortage_g": 0,
+          "harvest_g": 0,
+          "ledger": {
+            "births": 0,
+            "deaths": 0,
+            "inbound": 0,
+            "outbound": 0,
+            "person_cycles": 0,
+            "adult_cycles": 0
+          }
+        },
+        "B": {
+          "population": 4,
+          "adults": 4,
+          "dependents": 0,
+          "health": [
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          "next_work": 8,
+          "grain_g": 4,
+          "consumed_g": 0,
+          "shortage_g": 0,
+          "harvest_g": 0,
+          "ledger": {
+            "births": 0,
+            "deaths": 0,
+            "inbound": 0,
+            "outbound": 0,
+            "person_cycles": 0,
+            "adult_cycles": 0
+          }
+        }
+      },
+      "state_hash": "c63d2fd54815cfb048765efce1027e4093bcb20f7651223115d8cac5aef6bdd9",
+      "invariants": "PASS"
+    },
+    {
+      "event": "birth",
+      "tick": 0,
+      "version": 1,
+      "villages": {
+        "A": {
+          "population": 5,
+          "adults": 3,
+          "dependents": 2,
+          "health": [
+            0,
+            0,
+            2,
+            0,
+            3
+          ],
+          "next_work": 6,
+          "grain_g": 12,
+          "consumed_g": 0,
+          "shortage_g": 0,
+          "harvest_g": 0,
+          "ledger": {
+            "adult_cycles": 0,
+            "births": 2,
+            "deaths": 0,
+            "inbound": 0,
+            "outbound": 0,
+            "person_cycles": 0
+          }
+        },
+        "B": {
+          "population": 4,
+          "adults": 4,
+          "dependents": 0,
+          "health": [
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          "next_work": 8,
+          "grain_g": 4,
+          "consumed_g": 0,
+          "shortage_g": 0,
+          "harvest_g": 0,
+          "ledger": {
+            "adult_cycles": 0,
+            "births": 0,
+            "deaths": 0,
+            "inbound": 0,
+            "outbound": 0,
+            "person_cycles": 0
+          }
+        }
+      },
+      "state_hash": "2494a9972d7ad6cb66989b0c5d1b944b3790b6b25af2f20d9927c4bdad17a3dc",
+      "invariants": "PASS"
+    },
+    {
+      "event": "step",
+      "tick": 250000000,
+      "version": 2,
+      "villages": {
+        "A": {
+          "population": 5,
+          "adults": 3,
+          "dependents": 2,
+          "health": [
+            0,
+            0,
+            0,
+            2,
+            3
+          ],
+          "next_work": 6,
+          "grain_g": 11,
+          "consumed_g": 5,
+          "shortage_g": 0,
+          "harvest_g": 4,
+          "ledger": {
+            "adult_cycles": 3,
+            "births": 2,
+            "deaths": 0,
+            "inbound": 0,
+            "outbound": 0,
+            "person_cycles": 5
+          }
+        },
+        "B": {
+          "population": 4,
+          "adults": 4,
+          "dependents": 0,
+          "health": [
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          "next_work": 8,
+          "grain_g": 5,
+          "consumed_g": 4,
+          "shortage_g": 0,
+          "harvest_g": 5,
+          "ledger": {
+            "adult_cycles": 4,
+            "births": 0,
+            "deaths": 0,
+            "inbound": 0,
+            "outbound": 0,
+            "person_cycles": 4
+          }
+        }
+      },
+      "state_hash": "a32e3b8613d1bf84322eaaa67529b66bd488ae53ed607a6305e988b38edaf176",
+      "invariants": "PASS"
+    },
+    {
+      "event": "migrate",
+      "tick": 250000000,
+      "version": 3,
+      "villages": {
+        "A": {
+          "population": 4,
+          "adults": 3,
+          "dependents": 1,
+          "health": [
+            0,
+            0,
+            0,
+            1,
+            3
+          ],
+          "next_work": 6,
+          "grain_g": 11,
+          "consumed_g": 5,
+          "shortage_g": 0,
+          "harvest_g": 4,
+          "ledger": {
+            "adult_cycles": 3,
+            "births": 2,
+            "deaths": 0,
+            "inbound": 0,
+            "outbound": 1,
+            "person_cycles": 5
+          }
+        },
+        "B": {
+          "population": 5,
+          "adults": 4,
+          "dependents": 1,
+          "health": [
+            0,
+            0,
+            0,
+            1,
+            4
+          ],
+          "next_work": 8,
+          "grain_g": 5,
+          "consumed_g": 4,
+          "shortage_g": 0,
+          "harvest_g": 5,
+          "ledger": {
+            "adult_cycles": 4,
+            "births": 0,
+            "deaths": 0,
+            "inbound": 1,
+            "outbound": 0,
+            "person_cycles": 4
+          }
+        }
+      },
+      "state_hash": "4e70c56f0794cc41d674e3e3ca1c6f8cc832a7b18ea57a3cc860944fd38d2343",
+      "invariants": "PASS"
+    },
+    {
+      "event": "death",
+      "tick": 250000000,
+      "version": 4,
+      "villages": {
+        "A": {
+          "population": 3,
+          "adults": 2,
+          "dependents": 1,
+          "health": [
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "next_work": 4,
+          "grain_g": 11,
+          "consumed_g": 5,
+          "shortage_g": 0,
+          "harvest_g": 4,
+          "ledger": {
+            "adult_cycles": 3,
+            "births": 2,
+            "deaths": 1,
+            "inbound": 0,
+            "outbound": 1,
+            "person_cycles": 5
+          }
+        },
+        "B": {
+          "population": 5,
+          "adults": 4,
+          "dependents": 1,
+          "health": [
+            0,
+            0,
+            0,
+            1,
+            4
+          ],
+          "next_work": 8,
+          "grain_g": 5,
+          "consumed_g": 4,
+          "shortage_g": 0,
+          "harvest_g": 5,
+          "ledger": {
+            "adult_cycles": 4,
+            "births": 0,
+            "deaths": 0,
+            "inbound": 1,
+            "outbound": 0,
+            "person_cycles": 4
+          }
+        }
+      },
+      "state_hash": "c87aceb43423cfc3114e732c6eabb6fc47cf014baacfc501594078b3145e173e",
+      "invariants": "PASS"
+    },
+    {
+      "event": "step",
+      "tick": 500000000,
+      "version": 5,
+      "villages": {
+        "A": {
+          "population": 3,
+          "adults": 2,
+          "dependents": 1,
+          "health": [
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "next_work": 4,
+          "grain_g": 9,
+          "consumed_g": 8,
+          "shortage_g": 0,
+          "harvest_g": 5,
+          "ledger": {
+            "adult_cycles": 5,
+            "births": 2,
+            "deaths": 1,
+            "inbound": 0,
+            "outbound": 1,
+            "person_cycles": 8
+          }
+        },
+        "B": {
+          "population": 5,
+          "adults": 4,
+          "dependents": 1,
+          "health": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "next_work": 8,
+          "grain_g": 2,
+          "consumed_g": 9,
+          "shortage_g": 0,
+          "harvest_g": 7,
+          "ledger": {
+            "adult_cycles": 8,
+            "births": 0,
+            "deaths": 0,
+            "inbound": 1,
+            "outbound": 0,
+            "person_cycles": 9
+          }
+        }
+      },
+      "state_hash": "a19d32898f8c68588616bfd797565c439bdcfaef4536fcdf0dedb8023235625a",
+      "invariants": "PASS"
+    },
+    {
+      "event": "mature",
+      "tick": 500000000,
+      "version": 6,
+      "villages": {
+        "A": {
+          "population": 3,
+          "adults": 2,
+          "dependents": 1,
+          "health": [
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "next_work": 4,
+          "grain_g": 9,
+          "consumed_g": 8,
+          "shortage_g": 0,
+          "harvest_g": 5,
+          "ledger": {
+            "adult_cycles": 5,
+            "births": 2,
+            "deaths": 1,
+            "inbound": 0,
+            "outbound": 1,
+            "person_cycles": 8
+          }
+        },
+        "B": {
+          "population": 5,
+          "adults": 5,
+          "dependents": 0,
+          "health": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "next_work": 10,
+          "grain_g": 2,
+          "consumed_g": 9,
+          "shortage_g": 0,
+          "harvest_g": 7,
+          "ledger": {
+            "adult_cycles": 8,
+            "births": 0,
+            "deaths": 0,
+            "inbound": 1,
+            "outbound": 0,
+            "person_cycles": 9
+          }
+        }
+      },
+      "state_hash": "af802817e20d602941c58f004f8ae10f0d17d2c649786a07ad3113abc1cb1e45",
+      "invariants": "PASS"
+    },
+    {
+      "event": "step",
+      "tick": 750000000,
+      "version": 7,
+      "villages": {
+        "A": {
+          "population": 3,
+          "adults": 2,
+          "dependents": 1,
+          "health": [
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "next_work": 4,
+          "grain_g": 6,
+          "consumed_g": 11,
+          "shortage_g": 0,
+          "harvest_g": 5,
+          "ledger": {
+            "adult_cycles": 7,
+            "births": 2,
+            "deaths": 1,
+            "inbound": 0,
+            "outbound": 1,
+            "person_cycles": 11
+          }
+        },
+        "B": {
+          "population": 5,
+          "adults": 5,
+          "dependents": 0,
+          "health": [
+            0,
+            0,
+            0,
+            2,
+            3
+          ],
+          "next_work": 10,
+          "grain_g": 0,
+          "consumed_g": 12,
+          "shortage_g": 2,
+          "harvest_g": 8,
+          "ledger": {
+            "adult_cycles": 13,
+            "births": 0,
+            "deaths": 0,
+            "inbound": 1,
+            "outbound": 0,
+            "person_cycles": 14
+          }
+        }
+      },
+      "state_hash": "082efff4110f26247f637391930be6e2ca211f8c2b0daaea54e3f3dbccc011e3",
+      "invariants": "PASS"
+    }
+  ],
+  "benchmark": {
+    "population": 10000,
+    "calls_per_trial": 100,
+    "pairs": [
+      {
+        "reference": 0.19326996200015856,
+        "aggregate": 0.0003102689997831476,
+        "digest": "126124a074328675f5a50792bbe354b5eeec88428619da06cc2ca64905e2153c"
+      },
+      {
+        "aggregate": 0.00027116199998999946,
+        "reference": 0.190288380000311,
+        "digest": "126124a074328675f5a50792bbe354b5eeec88428619da06cc2ca64905e2153c"
+      },
+      {
+        "reference": 0.19400266199954785,
+        "aggregate": 0.00031917299929773435,
+        "digest": "126124a074328675f5a50792bbe354b5eeec88428619da06cc2ca64905e2153c"
+      },
+      {
+        "aggregate": 0.0002952169998025056,
+        "reference": 0.1860238079998453,
+        "digest": "126124a074328675f5a50792bbe354b5eeec88428619da06cc2ca64905e2153c"
+      },
+      {
+        "reference": 0.1873926139996911,
+        "aggregate": 0.00027376500020181993,
+        "digest": "126124a074328675f5a50792bbe354b5eeec88428619da06cc2ca64905e2153c"
+      }
+    ],
+    "median_seconds": {
+      "reference": 0.190288380000311,
+      "aggregate": 0.0002952169998025056
+    },
+    "scope": "same-process isolated helper; expanded list reference, not prior engine or whole-world baseline"
+  }
+}
