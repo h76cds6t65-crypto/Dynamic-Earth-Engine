@@ -65,7 +65,28 @@
     "gate_review": "docs/m0r10_gate_review.md",
     "fixture": "docs/m0r10_fixture.md"
   },
-  "work_in_progress": null,
+  "work_in_progress": {
+    "version": "M0R-12-alpha1",
+    "status": "VERIFIED_OFFLINE_PUBLICATION_BLOCKED",
+    "parent_commit": "8a12226fda2ef006b63fee09dd4e4f18ec937dcf",
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R12_alpha1.zip",
+      "sha256": "f474f840e79b7a86b4c04b7ae69811dd1c223d1b9bc6959a43d4d0e42186f68a",
+      "bytes": 23636653,
+      "files": 882,
+      "location": "user file library"
+    },
+    "public_transfer": "m0r12_public_transfer.txt (user file library)",
+    "local_regression": {
+      "passed": 71,
+      "new": 9,
+      "historical": 62,
+      "scope": "selected completed batches; larger batch timed out"
+    },
+    "parent_current_equal_events": 37,
+    "publication_error": "GitHub returned tree 41f639561b119ac4e54c7032a63a18a35985cb1d twice; commit and tree readback returned HTTP 422, tree not found. Do not trust this tree. 22 changed blob creation responses matched; no completed development commit verified.",
+    "resume": "Recover archive and validate all 881 inner checksums. Read docs/m0r12_gate_review.md. Retry publication with parent M0R-11, preserve parent source and public checksum scope; verify tree/commit/branch before promoting latest_verified."
+  },
   "next": "Remaining owner/envelope and wider E049 civil/runtime partition gaps, LC07 independent environment, deep-time/frame mapping, then M1/M2. Retain E281 separate archive/F01–15 and original blockers.",
   "formal": {
     "E_NOT_RUN": 331,
