@@ -1,0 +1,56 @@
+{
+  "fixed_step_samples_ms": [
+    {
+      "legacy": 349.099179,
+      "cached": 366.235244
+    },
+    {
+      "cached": 371.645354,
+      "legacy": 335.356946
+    },
+    {
+      "legacy": 353.989106,
+      "cached": 392.159158
+    },
+    {
+      "cached": 395.931803,
+      "legacy": 358.719087
+    },
+    {
+      "legacy": 353.048569,
+      "cached": 386.043462
+    }
+  ],
+  "contract_samples_ms": [
+    {
+      "False": 202.191126,
+      "True": 144.88406
+    },
+    {
+      "True": 145.406454,
+      "False": 197.596812
+    },
+    {
+      "False": 208.501509,
+      "True": 154.889967
+    },
+    {
+      "True": 154.063461,
+      "False": 206.166393
+    },
+    {
+      "False": 209.4835,
+      "True": 150.803879
+    }
+  ],
+  "fixed_step_median_ms": {
+    "legacy": 353.048569,
+    "cached": 386.043462
+  },
+  "contract_median_ms": {
+    "False": 206.166393,
+    "True": 150.803879
+  },
+  "equal_output": true,
+  "scope": "30 fixed steps at 20x20; 300 contract validations, no full-engine claim"
+}

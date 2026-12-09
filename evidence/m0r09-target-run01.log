@@ -1,0 +1,14 @@
+test_adaptive_parity (test_m0r_step_owners.StepOwners.test_adaptive_parity) ... ok
+test_bad_contract (test_m0r_step_owners.StepOwners.test_bad_contract) ... ok
+test_clock (test_m0r_step_owners.StepOwners.test_clock) ... ok
+test_db_rollback (test_m0r_step_owners.StepOwners.test_db_rollback) ... ok
+test_fixed_parity (test_m0r_step_owners.StepOwners.test_fixed_parity) ... ok
+test_schema18_legacy (test_m0r_step_owners.StepOwners.test_schema18_legacy) ... ok
+test_solid_receipt (test_m0r_step_owners.StepOwners.test_solid_receipt) ... ok
+test_unauthorized_receipt (test_m0r_step_owners.StepOwners.test_unauthorized_receipt) ... ok
+test_water_ledger (test_m0r_step_owners.StepOwners.test_water_ledger) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.531s
+
+OK

@@ -126,3 +126,6 @@ Isolated exact synthetic deep-time and rational frame reference `src/deep_frame_
 
 ### M0R-08-alpha1 (2026-12-09)
 Schema19 staged coast reconciliation CLM/MAP/HYD, unchanged physics and receipts. `src/coast_owners.py`; 9 new +56 selected historical tests, 8 parent/current persistent event and 9 boundary case fingerprints exactly equal. `python -m unittest discover -s tests -p test_m0r_coast_owners.py -v`; `python -m tools.experiment_m0r08`; `python -m tools.benchmark_m0r08`. Candidate checks have overhead; immutable contract path cache measured, not a full engine speedup. See docs/m0r08_gate_review.md. Formal E/PLAY NOT_RUN, E299 BLOCKED, M1 failure retained.
+
+### M0R-09-alpha1 (2026-12-09)
+Schema19 opts into bounded staged fixed-step ownership for CLM rain read, HYD water/suspended/ledger, GEO bed/elevation, coordinator solver clock. Legacy defaults remain, unchanged formulas and receipts. 9 new +65 selected historical tests pass; 18 step and 8 persistent event parent comparisons exact. Contract-path cache faster in local paired microbenchmark; fixed-step overhead increases versus old path. See docs/m0r09_fixture.md and docs/m0r09_gate_review.md. Full regression/independent host not run; all formal E/PLAY NOT_RUN, E299 BLOCKED, M1 failure retained.
