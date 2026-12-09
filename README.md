@@ -132,3 +132,6 @@ Schema19 opts into bounded staged fixed-step ownership for CLM rain read, HYD wa
 
 ### M0R-10-alpha1 (2026-12-09)
 E049 bounded active schema19 hydraulic face partition option (`World(path, partition=(7,4))`); default serial, canonical receipts, unchanged command/schema, other physical and civil operations remain serial. 9 new +75 selected historical tests, 180 fixed/adaptive comparisons and 10 persistent world comparisons (75 event fingerprints) exact. Worker error rollback, cross-policy reopen and recovery. Single worker avoids pool; multiworker slower in local probe. See docs/m0r10_fixture.md and docs/m0r10_gate_review.md. Full regression and independent host not run; no formal gate promotion. Permanent handoff applies.
+
+## M0R-11-alpha1 (2026-12-09)
+E281 bounded original historical archive resolver: 9 historical ZIPs / 234 historical members, 21 scoped mappings across I11-01–14, 105 denied variants, immutable verified snapshot reuse. 9 new +37 selected regression tests (46 current). Legacy and schema19 unchanged. See docs/m0r11_fixture.md, docs/m0r11_gate_review.md and evidence/M0R11-*.json. Formal gates unchanged. Permanent handoff remains the latest pointer.

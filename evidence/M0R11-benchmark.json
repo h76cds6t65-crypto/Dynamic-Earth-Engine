@@ -1,0 +1,30 @@
+{
+  "scope": "21 decisions per batch, five alternating warm pairs; includes snapshot verification in both modes; immutable guide at fixed hash",
+  "samples_ms": [
+    {
+      "fresh_per_request": 2596.585514,
+      "snapshot": 108.357402
+    },
+    {
+      "snapshot": 123.641586,
+      "fresh_per_request": 1704.257643
+    },
+    {
+      "fresh_per_request": 1490.656425,
+      "snapshot": 70.593806
+    },
+    {
+      "snapshot": 72.419186,
+      "fresh_per_request": 1482.746533
+    },
+    {
+      "fresh_per_request": 1584.202039,
+      "snapshot": 72.242499
+    }
+  ],
+  "median_ms": {
+    "fresh_per_request": 1584.202039,
+    "snapshot": 72.419186
+  },
+  "equal_output": true
+}

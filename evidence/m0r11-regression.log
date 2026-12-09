@@ -1,0 +1,45 @@
+test_faces_exact (test_m0r_partition_precedence.PartitionTests.test_faces_exact) ... ok
+test_input_error (test_m0r_partition_precedence.PartitionTests.test_input_error) ... ok
+test_invalid_partition (test_m0r_partition_precedence.PartitionTests.test_invalid_partition) ... ok
+test_projection_exact (test_m0r_partition_precedence.PartitionTests.test_projection_exact) ... ok
+test_known_originals (test_m0r_partition_precedence.PrecedenceTests.test_known_originals) ... ok
+test_missing (test_m0r_partition_precedence.PrecedenceTests.test_missing) ... ok
+test_reverse_pair (test_m0r_partition_precedence.PrecedenceTests.test_reverse_pair) ... ok
+test_tampered (test_m0r_partition_precedence.PrecedenceTests.test_tampered) ... ok
+test_unknown_topic (test_m0r_partition_precedence.PrecedenceTests.test_unknown_topic) ... ok
+test_all_pair_inverse_composition (test_m0r_deep_frame.DeepFrameTests.test_all_pair_inverse_composition) ... ok
+test_analytic_velocity (test_m0r_deep_frame.DeepFrameTests.test_analytic_velocity) ... ok
+test_billion_year_order_reopen (test_m0r_deep_frame.DeepFrameTests.test_billion_year_order_reopen) ... ok
+test_boundaries (test_m0r_deep_frame.DeepFrameTests.test_boundaries) ... ok
+test_clock_reject (test_m0r_deep_frame.DeepFrameTests.test_clock_reject) ... ok
+test_cosmic_centimetre (test_m0r_deep_frame.DeepFrameTests.test_cosmic_centimetre) ... ok
+test_invalid_graph (test_m0r_deep_frame.DeepFrameTests.test_invalid_graph) ... ok
+test_rational_rotation (test_m0r_deep_frame.DeepFrameTests.test_rational_rotation) ... ok
+test_snapshot_mismatch_and_immutability (test_m0r_deep_frame.DeepFrameTests.test_snapshot_mismatch_and_immutability) ... ok
+test_sql_rejects_invalid_encodings (test_m0r_deep_frame.DeepFrameTests.test_sql_rejects_invalid_encodings) ... ok
+test_active_and_serial_default (test_m0r_active_partition.ActivePartition.test_active_and_serial_default) ... /usr/lib/python3.13/copy.py:221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f091d4a3e20>
+  for key, value in x.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_legacy_not_partitioned (test_m0r_active_partition.ActivePartition.test_legacy_not_partitioned) ... ok
+test_one_worker_does_not_start_pool (test_m0r_active_partition.ActivePartition.test_one_worker_does_not_start_pool) ... ok
+test_partition_not_payload (test_m0r_active_partition.ActivePartition.test_partition_not_payload) ... ok
+test_partition_requires_owned_step (test_m0r_active_partition.ActivePartition.test_partition_requires_owned_step) ... ok
+test_policy_rejected (test_m0r_active_partition.ActivePartition.test_policy_rejected) ... ok
+test_worker_failure_rollback (test_m0r_active_partition.ActivePartition.test_worker_failure_rollback) ... ok
+test_world_cross_policy_civil (test_m0r_active_partition.ActivePartition.test_world_cross_policy_civil) ... ok
+test_world_cross_policy_natural (test_m0r_active_partition.ActivePartition.test_world_cross_policy_natural) ... ok
+test_adaptive_parity (test_m0r_step_owners.StepOwners.test_adaptive_parity) ... ok
+test_bad_contract (test_m0r_step_owners.StepOwners.test_bad_contract) ... ok
+test_clock (test_m0r_step_owners.StepOwners.test_clock) ... ok
+test_db_rollback (test_m0r_step_owners.StepOwners.test_db_rollback) ... ok
+test_fixed_parity (test_m0r_step_owners.StepOwners.test_fixed_parity) ... ok
+test_schema18_legacy (test_m0r_step_owners.StepOwners.test_schema18_legacy) ... ok
+test_solid_receipt (test_m0r_step_owners.StepOwners.test_solid_receipt) ... ok
+test_unauthorized_receipt (test_m0r_step_owners.StepOwners.test_unauthorized_receipt) ... ok
+test_water_ledger (test_m0r_step_owners.StepOwners.test_water_ledger) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 14.019s
+
+OK

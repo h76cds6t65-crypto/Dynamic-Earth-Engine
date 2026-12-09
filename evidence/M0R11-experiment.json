@@ -1,0 +1,1466 @@
+{
+  "inventory": [
+    [
+      "r1",
+      5,
+      "054fc4ab98438dde43a8f1c8a8d34707a979c51286203abdacda42e9926cb9a1"
+    ],
+    [
+      "r2",
+      8,
+      "948cb3e2c9785052c8d13e613e87c63af4198fd57cfffd7dfe1fa7484330d4eb"
+    ],
+    [
+      "r3",
+      14,
+      "ef51e13f0aca73b2ca4ef7c81a9df27ff77997ea0f58553061e63c02183b94fa"
+    ],
+    [
+      "r4",
+      20,
+      "3955d336f083784fbab49b11bccfe02bed2a93dc8c42465ac4bc7c16385ec96c"
+    ],
+    [
+      "r5",
+      26,
+      "9630f06c5c91412248a15a9ffd73af322dcf357299fac23a78291d2b6adaa011"
+    ],
+    [
+      "r6",
+      31,
+      "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+    ],
+    [
+      "v0.01",
+      6,
+      "26221f49acc6a9a7d6e992156908cc54a55de82a94565fcb86b8e9a463072b43"
+    ],
+    [
+      "v0.02",
+      9,
+      "8983e1a5fa8730572465399aaf36c6bda40627e140f750a16279c430d2eb0d34"
+    ],
+    [
+      "v0.10",
+      115,
+      "36cf0fa04cef28662de459760123c5c4693100147fdcd5bf21db774faebcd562"
+    ],
+    [
+      "v0.11",
+      171,
+      "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+    ]
+  ],
+  "cases": [
+    {
+      "key": [
+        "I11-01",
+        "r1",
+        "README.md",
+        "73_Current_Gameplay_Integration.md",
+        "reading_entry"
+      ],
+      "result": {
+        "finding": "I11-01",
+        "topic": "reading_entry",
+        "old": {
+          "version": "r1",
+          "path": "README.md",
+          "sha256": "1a9d9f07abd77290e86ebdced8d95edf42c485b69455da732c5a2fbf6ea9b8b6",
+          "archive_sha256": "054fc4ab98438dde43a8f1c8a8d34707a979c51286203abdacda42e9926cb9a1"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-01",
+        "r2",
+        "README.md",
+        "73_Current_Gameplay_Integration.md",
+        "reading_entry"
+      ],
+      "result": {
+        "finding": "I11-01",
+        "topic": "reading_entry",
+        "old": {
+          "version": "r2",
+          "path": "README.md",
+          "sha256": "aa7ca28cd52c37b438e4422ac86700dde6e42f63e9237a042d51770ca9eaadbc",
+          "archive_sha256": "948cb3e2c9785052c8d13e613e87c63af4198fd57cfffd7dfe1fa7484330d4eb"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-01",
+        "r3",
+        "README.md",
+        "73_Current_Gameplay_Integration.md",
+        "reading_entry"
+      ],
+      "result": {
+        "finding": "I11-01",
+        "topic": "reading_entry",
+        "old": {
+          "version": "r3",
+          "path": "README.md",
+          "sha256": "e6749389f5d950f3a24cd7fbbe4a9948cf30f34aff4944e1656e34cccc07ba17",
+          "archive_sha256": "ef51e13f0aca73b2ca4ef7c81a9df27ff77997ea0f58553061e63c02183b94fa"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-01",
+        "r4",
+        "README.md",
+        "73_Current_Gameplay_Integration.md",
+        "reading_entry"
+      ],
+      "result": {
+        "finding": "I11-01",
+        "topic": "reading_entry",
+        "old": {
+          "version": "r4",
+          "path": "README.md",
+          "sha256": "cd283566535ae06982d2c4913e95cafef82e9de39ea5488862e7bcdf561250ea",
+          "archive_sha256": "3955d336f083784fbab49b11bccfe02bed2a93dc8c42465ac4bc7c16385ec96c"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-01",
+        "r5",
+        "README.md",
+        "73_Current_Gameplay_Integration.md",
+        "reading_entry"
+      ],
+      "result": {
+        "finding": "I11-01",
+        "topic": "reading_entry",
+        "old": {
+          "version": "r5",
+          "path": "README.md",
+          "sha256": "1a42222b8a05b052aa35459a702f011d5607ff1bcd56e1299872b281d79caf11",
+          "archive_sha256": "9630f06c5c91412248a15a9ffd73af322dcf357299fac23a78291d2b6adaa011"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-01",
+        "r6",
+        "README.md",
+        "73_Current_Gameplay_Integration.md",
+        "reading_entry"
+      ],
+      "result": {
+        "finding": "I11-01",
+        "topic": "reading_entry",
+        "old": {
+          "version": "r6",
+          "path": "README.md",
+          "sha256": "2036541bd4005d97dd0ceaaacd4cb0baa5d9dd6bc208b5aa22880ff4f3bd854d",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-01",
+        "v0.10",
+        "69_Post_v0.10_Gameplay_Research.md",
+        "73_Current_Gameplay_Integration.md",
+        "reading_entry"
+      ],
+      "result": {
+        "finding": "I11-01",
+        "topic": "reading_entry",
+        "old": {
+          "version": "v0.10",
+          "path": "69_Post_v0.10_Gameplay_Research.md",
+          "sha256": "5f61572c8d216391961a7f4fdf6c4f24a076eee57e3f7a606ec513460ba754f8",
+          "archive_sha256": "36cf0fa04cef28662de459760123c5c4693100147fdcd5bf21db774faebcd562"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-02",
+        "r6",
+        "05_Common_Gameplay_Capabilities.md",
+        "73_Current_Gameplay_Integration.md",
+        "classification"
+      ],
+      "result": {
+        "finding": "I11-02",
+        "topic": "classification",
+        "old": {
+          "version": "r6",
+          "path": "05_Common_Gameplay_Capabilities.md",
+          "sha256": "a1fa11b75fd66d5cc0aa972297854ac5aa3fae566d233060ce1d502d80c9b334",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-03",
+        "r6",
+        "02_Person_and_Multiscale_Participation.md",
+        "73_Current_Gameplay_Integration.md",
+        "population"
+      ],
+      "result": {
+        "finding": "I11-03",
+        "topic": "population",
+        "old": {
+          "version": "r6",
+          "path": "02_Person_and_Multiscale_Participation.md",
+          "sha256": "5ddd6785a515caae0a42b8c9cb5edfe4b7c46ac0e739cdd9b4479edb107ee9dd",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-04",
+        "r6",
+        "13_Interface_Time_Delegation_and_Accessibility.md",
+        "73_Current_Gameplay_Integration.md",
+        "knowledge_authority"
+      ],
+      "result": {
+        "finding": "I11-04",
+        "topic": "knowledge_authority",
+        "old": {
+          "version": "r6",
+          "path": "13_Interface_Time_Delegation_and_Accessibility.md",
+          "sha256": "f73995975c73defa6ed350e7550821b5662ec4852f550fcdcd26c8ea3b207346",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-05",
+        "r6",
+        "06_God_Mode_and_World_Intervention.md",
+        "73_Current_Gameplay_Integration.md",
+        "intervention"
+      ],
+      "result": {
+        "finding": "I11-05",
+        "topic": "intervention",
+        "old": {
+          "version": "r6",
+          "path": "06_God_Mode_and_World_Intervention.md",
+          "sha256": "dfdc726b8d6b9b89ea9289c5ff169758436384e66ef4847ab34fbe674b7d1e76",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-06",
+        "r6",
+        "13_Interface_Time_Delegation_and_Accessibility.md",
+        "73_Current_Gameplay_Integration.md",
+        "clock"
+      ],
+      "result": {
+        "finding": "I11-06",
+        "topic": "clock",
+        "old": {
+          "version": "r6",
+          "path": "13_Interface_Time_Delegation_and_Accessibility.md",
+          "sha256": "f73995975c73defa6ed350e7550821b5662ec4852f550fcdcd26c8ea3b207346",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-07",
+        "r6",
+        "16_Architecture_Clarification.md",
+        "73_Current_Gameplay_Integration.md",
+        "deployment_boundary"
+      ],
+      "result": {
+        "finding": "I11-07",
+        "topic": "deployment_boundary",
+        "old": {
+          "version": "r6",
+          "path": "16_Architecture_Clarification.md",
+          "sha256": "6e561645aa060e1d131c358f19d96abf5639c9d05d0352aad1d5599256aeb168",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-07",
+        "v0.10",
+        "07_Cloud_Development.md",
+        "73_Current_Gameplay_Integration.md",
+        "deployment_boundary"
+      ],
+      "result": {
+        "finding": "I11-07",
+        "topic": "deployment_boundary",
+        "old": {
+          "version": "v0.10",
+          "path": "07_Cloud_Development.md",
+          "sha256": "5beac9ff26d7716d635c46b917a3669cf8e0a6052b8d9be2c7d0580928bd9b84",
+          "archive_sha256": "36cf0fa04cef28662de459760123c5c4693100147fdcd5bf21db774faebcd562"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-08",
+        "r6",
+        "21_Localization_and_One_Click_Packages.md",
+        "73_Current_Gameplay_Integration.md",
+        "localization"
+      ],
+      "result": {
+        "finding": "I11-08",
+        "topic": "localization",
+        "old": {
+          "version": "r6",
+          "path": "21_Localization_and_One_Click_Packages.md",
+          "sha256": "554206e8bcda939213258b9d2156fd1b85252bfa887e6da0bb5c9068ecd737d4",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "73_Current_Gameplay_Integration.md",
+          "sha256": "7f5e09849440f857a274296232101e2eb72d8cc3e747a50c030c625786ef9d85",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-09",
+        "r6",
+        "04_Reverse_Gameplay_Coverage_Audit.md",
+        "78_Integration_Findings_and_Implementation.md",
+        "coverage_scope"
+      ],
+      "result": {
+        "finding": "I11-09",
+        "topic": "coverage_scope",
+        "old": {
+          "version": "r6",
+          "path": "04_Reverse_Gameplay_Coverage_Audit.md",
+          "sha256": "5fd3f900a7905e02b89233ae4db1d09b815889c2962307bc422a39ea13a8bbcb",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-10",
+        "r6",
+        "08_Cross_Era_Evolution_and_Gameplay_Loops.md",
+        "78_Integration_Findings_and_Implementation.md",
+        "ledger_boundary"
+      ],
+      "result": {
+        "finding": "I11-10",
+        "topic": "ledger_boundary",
+        "old": {
+          "version": "r6",
+          "path": "08_Cross_Era_Evolution_and_Gameplay_Loops.md",
+          "sha256": "15b36b30cd4fbdf040defff45f4eb3f9c0970030d4a844ac36ba60aa739ae6d6",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-11",
+        "r6",
+        "19_R5_Integration_Readiness_and_Optimization.md",
+        "78_Integration_Findings_and_Implementation.md",
+        "prototype_scope"
+      ],
+      "result": {
+        "finding": "I11-11",
+        "topic": "prototype_scope",
+        "old": {
+          "version": "r6",
+          "path": "19_R5_Integration_Readiness_and_Optimization.md",
+          "sha256": "c0e8386149eee33e3d2cf405f6f66752b549a54f6c99445c987b88308e45be40",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-12",
+        "r6",
+        "24_Localization_and_Readiness_Validation.csv",
+        "78_Integration_Findings_and_Implementation.md",
+        "validation_scope"
+      ],
+      "result": {
+        "finding": "I11-12",
+        "topic": "validation_scope",
+        "old": {
+          "version": "r6",
+          "path": "24_Localization_and_Readiness_Validation.csv",
+          "sha256": "d7777c540e1f84f4f1abc157b4e851bcc1cd2e610cfc576f27f2b0ed3cbcb737",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-13",
+        "r6",
+        "10_R3_Research_Status_and_Optimization.md",
+        "78_Integration_Findings_and_Implementation.md",
+        "optimization_gate"
+      ],
+      "result": {
+        "finding": "I11-13",
+        "topic": "optimization_gate",
+        "old": {
+          "version": "r6",
+          "path": "10_R3_Research_Status_and_Optimization.md",
+          "sha256": "bb661cc2193dc1a3fda81c927e3b00cd6cb3223a05e78e54c495dabe4f62b966",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    },
+    {
+      "key": [
+        "I11-14",
+        "r6",
+        "17_Second_Gameplay_Coverage_Audit.md",
+        "78_Integration_Findings_and_Implementation.md",
+        "registry_scope"
+      ],
+      "result": {
+        "finding": "I11-14",
+        "topic": "registry_scope",
+        "old": {
+          "version": "r6",
+          "path": "17_Second_Gameplay_Coverage_Audit.md",
+          "sha256": "9e26b59d0d599ed4bc1baf49b4f31f5b08d4adf3fe47bd941a373bba1c737491",
+          "archive_sha256": "4615c1f4a93f6772cc5d817f8ca37479a185a66724da16d08eafb6422fb3c8de"
+        },
+        "current": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "authority": {
+          "version": "v0.11",
+          "path": "78_Integration_Findings_and_Implementation.md",
+          "sha256": "282199920e034b797468e7fadb39ac58c5bc11e84416e3a619b99fa31cb011c7",
+          "archive_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99"
+        },
+        "scope": "listed clarification only; no general scientific or runtime override"
+      }
+    }
+  ],
+  "rejected": [
+    [
+      "I11-01",
+      "r1",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry!"
+    ],
+    [
+      "I11-01",
+      "r1",
+      "73_Current_Gameplay_Integration.md",
+      "README.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.01",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.11",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "F99",
+      "r1",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "r2",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry!"
+    ],
+    [
+      "I11-01",
+      "r2",
+      "73_Current_Gameplay_Integration.md",
+      "README.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.01",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.11",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "F99",
+      "r2",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "r3",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry!"
+    ],
+    [
+      "I11-01",
+      "r3",
+      "73_Current_Gameplay_Integration.md",
+      "README.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.01",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.11",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "F99",
+      "r3",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "r4",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry!"
+    ],
+    [
+      "I11-01",
+      "r4",
+      "73_Current_Gameplay_Integration.md",
+      "README.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.01",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.11",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "F99",
+      "r4",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "r5",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry!"
+    ],
+    [
+      "I11-01",
+      "r5",
+      "73_Current_Gameplay_Integration.md",
+      "README.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.01",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.11",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "F99",
+      "r5",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "r6",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry!"
+    ],
+    [
+      "I11-01",
+      "r6",
+      "73_Current_Gameplay_Integration.md",
+      "README.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.01",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.11",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "F99",
+      "r6",
+      "README.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.10",
+      "69_Post_v0.10_Gameplay_Research.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry!"
+    ],
+    [
+      "I11-01",
+      "v0.10",
+      "73_Current_Gameplay_Integration.md",
+      "69_Post_v0.10_Gameplay_Research.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.01",
+      "69_Post_v0.10_Gameplay_Research.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-01",
+      "v0.11",
+      "69_Post_v0.10_Gameplay_Research.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "F99",
+      "v0.10",
+      "69_Post_v0.10_Gameplay_Research.md",
+      "73_Current_Gameplay_Integration.md",
+      "reading_entry"
+    ],
+    [
+      "I11-02",
+      "r6",
+      "05_Common_Gameplay_Capabilities.md",
+      "73_Current_Gameplay_Integration.md",
+      "classification!"
+    ],
+    [
+      "I11-02",
+      "r6",
+      "73_Current_Gameplay_Integration.md",
+      "05_Common_Gameplay_Capabilities.md",
+      "classification"
+    ],
+    [
+      "I11-02",
+      "v0.01",
+      "05_Common_Gameplay_Capabilities.md",
+      "73_Current_Gameplay_Integration.md",
+      "classification"
+    ],
+    [
+      "I11-02",
+      "v0.11",
+      "05_Common_Gameplay_Capabilities.md",
+      "73_Current_Gameplay_Integration.md",
+      "classification"
+    ],
+    [
+      "F99",
+      "r6",
+      "05_Common_Gameplay_Capabilities.md",
+      "73_Current_Gameplay_Integration.md",
+      "classification"
+    ],
+    [
+      "I11-03",
+      "r6",
+      "02_Person_and_Multiscale_Participation.md",
+      "73_Current_Gameplay_Integration.md",
+      "population!"
+    ],
+    [
+      "I11-03",
+      "r6",
+      "73_Current_Gameplay_Integration.md",
+      "02_Person_and_Multiscale_Participation.md",
+      "population"
+    ],
+    [
+      "I11-03",
+      "v0.01",
+      "02_Person_and_Multiscale_Participation.md",
+      "73_Current_Gameplay_Integration.md",
+      "population"
+    ],
+    [
+      "I11-03",
+      "v0.11",
+      "02_Person_and_Multiscale_Participation.md",
+      "73_Current_Gameplay_Integration.md",
+      "population"
+    ],
+    [
+      "F99",
+      "r6",
+      "02_Person_and_Multiscale_Participation.md",
+      "73_Current_Gameplay_Integration.md",
+      "population"
+    ],
+    [
+      "I11-04",
+      "r6",
+      "13_Interface_Time_Delegation_and_Accessibility.md",
+      "73_Current_Gameplay_Integration.md",
+      "knowledge_authority!"
+    ],
+    [
+      "I11-04",
+      "r6",
+      "73_Current_Gameplay_Integration.md",
+      "13_Interface_Time_Delegation_and_Accessibility.md",
+      "knowledge_authority"
+    ],
+    [
+      "I11-04",
+      "v0.01",
+      "13_Interface_Time_Delegation_and_Accessibility.md",
+      "73_Current_Gameplay_Integration.md",
+      "knowledge_authority"
+    ],
+    [
+      "I11-04",
+      "v0.11",
+      "13_Interface_Time_Delegation_and_Accessibility.md",
+      "73_Current_Gameplay_Integration.md",
+      "knowledge_authority"
+    ],
+    [
+      "F99",
+      "r6",
+      "13_Interface_Time_Delegation_and_Accessibility.md",
+      "73_Current_Gameplay_Integration.md",
+      "knowledge_authority"
+    ],
+    [
+      "I11-05",
+      "r6",
+      "06_God_Mode_and_World_Intervention.md",
+      "73_Current_Gameplay_Integration.md",
+      "intervention!"
+    ],
+    [
+      "I11-05",
+      "r6",
+      "73_Current_Gameplay_Integration.md",
+      "06_God_Mode_and_World_Intervention.md",
+      "intervention"
+    ],
+    [
+      "I11-05",
+      "v0.01",
+      "06_God_Mode_and_World_Intervention.md",
+      "73_Current_Gameplay_Integration.md",
+      "intervention"
+    ],
+    [
+      "I11-05",
+      "v0.11",
+      "06_God_Mode_and_World_Intervention.md",
+      "73_Current_Gameplay_Integration.md",
+      "intervention"
+    ],
+    [
+      "F99",
+      "r6",
+      "06_God_Mode_and_World_Intervention.md",
+      "73_Current_Gameplay_Integration.md",
+      "intervention"
+    ],
+    [
+      "I11-06",
+      "r6",
+      "13_Interface_Time_Delegation_and_Accessibility.md",
+      "73_Current_Gameplay_Integration.md",
+      "clock!"
+    ],
+    [
+      "I11-06",
+      "r6",
+      "73_Current_Gameplay_Integration.md",
+      "13_Interface_Time_Delegation_and_Accessibility.md",
+      "clock"
+    ],
+    [
+      "I11-06",
+      "v0.01",
+      "13_Interface_Time_Delegation_and_Accessibility.md",
+      "73_Current_Gameplay_Integration.md",
+      "clock"
+    ],
+    [
+      "I11-06",
+      "v0.11",
+      "13_Interface_Time_Delegation_and_Accessibility.md",
+      "73_Current_Gameplay_Integration.md",
+      "clock"
+    ],
+    [
+      "F99",
+      "r6",
+      "13_Interface_Time_Delegation_and_Accessibility.md",
+      "73_Current_Gameplay_Integration.md",
+      "clock"
+    ],
+    [
+      "I11-07",
+      "r6",
+      "16_Architecture_Clarification.md",
+      "73_Current_Gameplay_Integration.md",
+      "deployment_boundary!"
+    ],
+    [
+      "I11-07",
+      "r6",
+      "73_Current_Gameplay_Integration.md",
+      "16_Architecture_Clarification.md",
+      "deployment_boundary"
+    ],
+    [
+      "I11-07",
+      "v0.01",
+      "16_Architecture_Clarification.md",
+      "73_Current_Gameplay_Integration.md",
+      "deployment_boundary"
+    ],
+    [
+      "I11-07",
+      "v0.11",
+      "16_Architecture_Clarification.md",
+      "73_Current_Gameplay_Integration.md",
+      "deployment_boundary"
+    ],
+    [
+      "F99",
+      "r6",
+      "16_Architecture_Clarification.md",
+      "73_Current_Gameplay_Integration.md",
+      "deployment_boundary"
+    ],
+    [
+      "I11-07",
+      "v0.10",
+      "07_Cloud_Development.md",
+      "73_Current_Gameplay_Integration.md",
+      "deployment_boundary!"
+    ],
+    [
+      "I11-07",
+      "v0.10",
+      "73_Current_Gameplay_Integration.md",
+      "07_Cloud_Development.md",
+      "deployment_boundary"
+    ],
+    [
+      "I11-07",
+      "v0.01",
+      "07_Cloud_Development.md",
+      "73_Current_Gameplay_Integration.md",
+      "deployment_boundary"
+    ],
+    [
+      "I11-07",
+      "v0.11",
+      "07_Cloud_Development.md",
+      "73_Current_Gameplay_Integration.md",
+      "deployment_boundary"
+    ],
+    [
+      "F99",
+      "v0.10",
+      "07_Cloud_Development.md",
+      "73_Current_Gameplay_Integration.md",
+      "deployment_boundary"
+    ],
+    [
+      "I11-08",
+      "r6",
+      "21_Localization_and_One_Click_Packages.md",
+      "73_Current_Gameplay_Integration.md",
+      "localization!"
+    ],
+    [
+      "I11-08",
+      "r6",
+      "73_Current_Gameplay_Integration.md",
+      "21_Localization_and_One_Click_Packages.md",
+      "localization"
+    ],
+    [
+      "I11-08",
+      "v0.01",
+      "21_Localization_and_One_Click_Packages.md",
+      "73_Current_Gameplay_Integration.md",
+      "localization"
+    ],
+    [
+      "I11-08",
+      "v0.11",
+      "21_Localization_and_One_Click_Packages.md",
+      "73_Current_Gameplay_Integration.md",
+      "localization"
+    ],
+    [
+      "F99",
+      "r6",
+      "21_Localization_and_One_Click_Packages.md",
+      "73_Current_Gameplay_Integration.md",
+      "localization"
+    ],
+    [
+      "I11-09",
+      "r6",
+      "04_Reverse_Gameplay_Coverage_Audit.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "coverage_scope!"
+    ],
+    [
+      "I11-09",
+      "r6",
+      "78_Integration_Findings_and_Implementation.md",
+      "04_Reverse_Gameplay_Coverage_Audit.md",
+      "coverage_scope"
+    ],
+    [
+      "I11-09",
+      "v0.01",
+      "04_Reverse_Gameplay_Coverage_Audit.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "coverage_scope"
+    ],
+    [
+      "I11-09",
+      "v0.11",
+      "04_Reverse_Gameplay_Coverage_Audit.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "coverage_scope"
+    ],
+    [
+      "F99",
+      "r6",
+      "04_Reverse_Gameplay_Coverage_Audit.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "coverage_scope"
+    ],
+    [
+      "I11-10",
+      "r6",
+      "08_Cross_Era_Evolution_and_Gameplay_Loops.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "ledger_boundary!"
+    ],
+    [
+      "I11-10",
+      "r6",
+      "78_Integration_Findings_and_Implementation.md",
+      "08_Cross_Era_Evolution_and_Gameplay_Loops.md",
+      "ledger_boundary"
+    ],
+    [
+      "I11-10",
+      "v0.01",
+      "08_Cross_Era_Evolution_and_Gameplay_Loops.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "ledger_boundary"
+    ],
+    [
+      "I11-10",
+      "v0.11",
+      "08_Cross_Era_Evolution_and_Gameplay_Loops.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "ledger_boundary"
+    ],
+    [
+      "F99",
+      "r6",
+      "08_Cross_Era_Evolution_and_Gameplay_Loops.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "ledger_boundary"
+    ],
+    [
+      "I11-11",
+      "r6",
+      "19_R5_Integration_Readiness_and_Optimization.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "prototype_scope!"
+    ],
+    [
+      "I11-11",
+      "r6",
+      "78_Integration_Findings_and_Implementation.md",
+      "19_R5_Integration_Readiness_and_Optimization.md",
+      "prototype_scope"
+    ],
+    [
+      "I11-11",
+      "v0.01",
+      "19_R5_Integration_Readiness_and_Optimization.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "prototype_scope"
+    ],
+    [
+      "I11-11",
+      "v0.11",
+      "19_R5_Integration_Readiness_and_Optimization.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "prototype_scope"
+    ],
+    [
+      "F99",
+      "r6",
+      "19_R5_Integration_Readiness_and_Optimization.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "prototype_scope"
+    ],
+    [
+      "I11-12",
+      "r6",
+      "24_Localization_and_Readiness_Validation.csv",
+      "78_Integration_Findings_and_Implementation.md",
+      "validation_scope!"
+    ],
+    [
+      "I11-12",
+      "r6",
+      "78_Integration_Findings_and_Implementation.md",
+      "24_Localization_and_Readiness_Validation.csv",
+      "validation_scope"
+    ],
+    [
+      "I11-12",
+      "v0.01",
+      "24_Localization_and_Readiness_Validation.csv",
+      "78_Integration_Findings_and_Implementation.md",
+      "validation_scope"
+    ],
+    [
+      "I11-12",
+      "v0.11",
+      "24_Localization_and_Readiness_Validation.csv",
+      "78_Integration_Findings_and_Implementation.md",
+      "validation_scope"
+    ],
+    [
+      "F99",
+      "r6",
+      "24_Localization_and_Readiness_Validation.csv",
+      "78_Integration_Findings_and_Implementation.md",
+      "validation_scope"
+    ],
+    [
+      "I11-13",
+      "r6",
+      "10_R3_Research_Status_and_Optimization.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "optimization_gate!"
+    ],
+    [
+      "I11-13",
+      "r6",
+      "78_Integration_Findings_and_Implementation.md",
+      "10_R3_Research_Status_and_Optimization.md",
+      "optimization_gate"
+    ],
+    [
+      "I11-13",
+      "v0.01",
+      "10_R3_Research_Status_and_Optimization.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "optimization_gate"
+    ],
+    [
+      "I11-13",
+      "v0.11",
+      "10_R3_Research_Status_and_Optimization.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "optimization_gate"
+    ],
+    [
+      "F99",
+      "r6",
+      "10_R3_Research_Status_and_Optimization.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "optimization_gate"
+    ],
+    [
+      "I11-14",
+      "r6",
+      "17_Second_Gameplay_Coverage_Audit.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "registry_scope!"
+    ],
+    [
+      "I11-14",
+      "r6",
+      "78_Integration_Findings_and_Implementation.md",
+      "17_Second_Gameplay_Coverage_Audit.md",
+      "registry_scope"
+    ],
+    [
+      "I11-14",
+      "v0.01",
+      "17_Second_Gameplay_Coverage_Audit.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "registry_scope"
+    ],
+    [
+      "I11-14",
+      "v0.11",
+      "17_Second_Gameplay_Coverage_Audit.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "registry_scope"
+    ],
+    [
+      "F99",
+      "r6",
+      "17_Second_Gameplay_Coverage_Audit.md",
+      "78_Integration_Findings_and_Implementation.md",
+      "registry_scope"
+    ]
+  ],
+  "scope": "verified historical archive snapshot; listed clarifications only; no formal gate promotion"
+}

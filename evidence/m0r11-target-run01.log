@@ -1,0 +1,14 @@
+test_all_scoped_rules (test_m0r_historical_precedence.HistoricalPrecedenceTests.test_all_scoped_rules) ... ok
+test_bad_manifest_and_duplicate_member (test_m0r_historical_precedence.HistoricalPrecedenceTests.test_bad_manifest_and_duplicate_member) ... ok
+test_changed_file_requires_new_load (test_m0r_historical_precedence.HistoricalPrecedenceTests.test_changed_file_requires_new_load) ... ok
+test_independent_originals_all_versions (test_m0r_historical_precedence.HistoricalPrecedenceTests.test_independent_originals_all_versions) ... ok
+test_inventory_and_pins (test_m0r_historical_precedence.HistoricalPrecedenceTests.test_inventory_and_pins) ... ok
+test_legacy_unchanged (test_m0r_historical_precedence.HistoricalPrecedenceTests.test_legacy_unchanged) ... ok
+test_reject_invalid_source (test_m0r_historical_precedence.HistoricalPrecedenceTests.test_reject_invalid_source) ... ok
+test_reject_unknown_reversed_versions_and_topic (test_m0r_historical_precedence.HistoricalPrecedenceTests.test_reject_unknown_reversed_versions_and_topic) ... ok
+test_snapshot_immutable (test_m0r_historical_precedence.HistoricalPrecedenceTests.test_snapshot_immutable) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.272s
+
+OK
