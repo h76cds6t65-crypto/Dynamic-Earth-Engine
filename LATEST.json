@@ -3,6 +3,51 @@
   "project": "Dynamic-Earth-Engine",
   "date": "2026-12-09",
   "latest_verified": {
+    "version": "M0R-21-alpha1",
+    "branch": "dev/m0r-21-alpha1",
+    "commit": "85ae7ce2795522da375a2e238ef8129ebce9545a",
+    "tree": "06ddf46a37449fa622fe791ff058f5978eaeaf1c",
+    "public_files": 901,
+    "public_checksum_entries": 900,
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R21_alpha1.zip",
+      "sha256": "1aab1136c39c3f1dcfbcd1687a2a9283c3d58ee83ddcf22e1ea2d22574551966",
+      "bytes": 24174016,
+      "files": 1045,
+      "checksum_entries": 1044,
+      "location": "user file library /引擎; readback byte-identical",
+      "library_file_id": "libfile_fe36fbe39c3c8191bbf56607655f7bec"
+    },
+    "source_guidance": {
+      "name": "Dynamic_Earth_Engine_v0.11.zip",
+      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+      "entry": "05_Continuation.md"
+    },
+    "local_regression": {
+      "passed": 18,
+      "modules": 3,
+      "new": 4,
+      "historical": 14,
+      "scope": "selected local tests; not full suite"
+    },
+    "lc07": {
+      "same_host_exact_process_results": 4,
+      "canonical_result_sha256": "7e0d6e4d1caeff29255400917e736c73908b0052a490a04156d1e5f1e7d88094",
+      "address_space_cap_mib": 256,
+      "python_network_guard": "PASS_BOUNDED",
+      "os_network_namespace": "BLOCKED_PERMISSION",
+      "independent_host": "NOT_RUN",
+      "missing_sqlite": "INJECTED_ONLY"
+    },
+    "benchmark": {
+      "site_median_ms": 1601.164362,
+      "no_site_median_ms": 535.749737,
+      "scope": "fresh process plus fixture; five alternating pairs; not engine throughput"
+    },
+    "gate_review": "docs/m0r21_gate_review.md",
+    "fixture": "docs/m0r21_fixture.md"
+  },
+  "previous_verified": {
     "version": "M0R-20-alpha1",
     "branch": "dev/m0r-20-alpha1",
     "commit": "8f3c7b08bd52ee9be32ecb338ad34e8dd8cbc621",
@@ -40,59 +85,13 @@
     "gate_review": "docs/m0r20_gate_review.md",
     "fixture": "docs/m0r20_fixture.md"
   },
-  "previous_verified": {
-    "version": "M0R-19-alpha1",
-    "branch": "dev/m0r-19-alpha1",
-    "commit": "9b498090be90dbc800132d52dac92619ec65503b",
-    "tree": "f081d149ee1a6472ed8e928828d13beb8b343b6c",
-    "public_files": 874,
-    "public_checksum_entries": 873,
-    "archive": {
-      "name": "Dynamic_Earth_Engine_M0R19_alpha1.zip",
-      "sha256": "847d5ecc39582e790df3cacbc54f97e30c8ad677af351e026ed06b5ef3732cff",
-      "bytes": 24142836,
-      "files": 1018,
-      "checksum_entries": 1017,
-      "location": "user file library /引擎; downloaded readback matched local bytes; full guidance and evidence retained",
-      "library_file_id": "libfile_9bda86278dc48191b16da2ed02a1a58e"
-    },
-    "source_guidance": {
-      "name": "Dynamic_Earth_Engine_v0.11.zip",
-      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
-      "entry": "05_Continuation.md"
-    },
-    "local_regression": {
-      "passed": 97,
-      "modules": 10,
-      "new": 7,
-      "historical": 90,
-      "scope": "final target plus nine selected historical modules; preliminary target preserved; full regression not rerun"
-    },
-    "registry_node_rules": 194,
-    "registry_patterns_observed": 194,
-    "snapshot_observations_including_repeats": 128,
-    "concrete_nodes_observed": 479910,
-    "world_cases_equal": 6,
-    "parent_current_equal_events": 28,
-    "rejected_events_equal": 3,
-    "nested_delegated_receipts_equal": 5,
-    "audit_benchmark": {
-      "rebuild_median_ms": 4.769218216666666,
-      "compiled_median_ms": 3.82354335,
-      "reduction_percent": 19.828718748114316,
-      "scope": "warm audit only; not runtime throughput"
-    },
-    "gate_review": "docs/m0r19_gate_review.md",
-    "fixture": "docs/m0r19_fixture.md",
-    "registry": "docs/m0r19_nested_registry.csv"
-  },
   "work_in_progress": null,
-  "next": "LC07 independent environment, then deep-time/frame mapping and M1/M2 in dependency order; retain wider E049/E281 and semantic/writer/metadata gaps.",
+  "next": "LC07 independent reproduction and OS-level offline when available; then bounded deep-time/frame mapping and M1/M2 in dependency order. Retain unresolved LC07, E049/E281 and semantic/writer/metadata gaps.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
     "E299": "BLOCKED",
     "M1_original_convergence_error_percent": 15.72
   },
-  "limits": "Bounded active post-allocation CIV village proposals only; shared allocation and commits serial, no full regression, independent host, distributed writer or formal promotion. Interrupted regression retained. Public 19 changed blobs and all inherited blobs checked; checksum text exact; full archive readback byte-identical."
+  "limits": "Same-host LC07 subset only; no independent machine, cross-version, actual missing dependency distribution, OS-level offline, LC03 install interruption, full regression or formal gate promotion. Public 15 changed blobs and all inherited blobs verified, checksum text exact, full archive readback byte-identical."
 }
