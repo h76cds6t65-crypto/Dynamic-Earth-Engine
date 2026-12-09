@@ -65,7 +65,7 @@ def due_rows(plans,end,reference=False):
     if reference:return [x for x in sorted(rows) if x[0]<=end]
     return sorted(x for x in rows if x[0]<=end)
 
-def execute(s,key,i,*,owned_grain=False):
+def execute(s,key,i,*,owned_grain=False,owned_trade=False):
     r=s['delegations'][key];a=r['actions'][i];p,k,op,args=r['principal'],r['village'],a['op'],a['args']
     effect=dict(plan_id=key,index=i,principal=p,op=op,tick=s['tick'])
     try:
@@ -77,7 +77,7 @@ def execute(s,key,i,*,owned_grain=False):
         owner={x:v for x,v in s.items() if x!='delegations'}; aa=dict(args)
         if op=='build':aa['village']=k
         if op=='offer':aa['seller']=k
-        after,receipt=base.apply(p,base.command('delegated',owner['version'],op,**aa),owner,_owned_grain=owned_grain)
+        after,receipt=base.apply(p,base.command('delegated',owner['version'],op,**aa),owner,_owned_grain=owned_grain,_owned_trade=owned_trade)
     except Rejected:
         a['status']='FAILED';a['result']='OWNER_UNAVAILABLE';return s,dict(effect,status='FAILED',reason='OWNER_UNAVAILABLE')
     # Internal application is part of the current outer step, not a second journal event.
