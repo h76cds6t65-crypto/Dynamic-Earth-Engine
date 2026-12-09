@@ -1,0 +1,6 @@
+# Dynamic Earth Engine — 開發接續入口
+固定公開入口：https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/handoff
+本 ZIP 內的快照不是永遠最新；先讀 handoff 分支的 LATEST.json，再讀 WORK_IN_PROGRESS.md。不要依分支名稱大小、聊天時間或文件名稱猜最新版本。若連線失敗，使用最後已核對的完整 ZIP，清楚標明離線與落後風險。
+原始規格：guidance/Dynamic_Earth_Engine_v0.11.zip（SHA256 2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99）；完整原始 ZIP 保留，先閱讀 05_Continuation.md、README、73/78、75/76/77/79 及 OPT01–10，按本階段回讀相關科學規格。不要用本摘要取代規格。公開版本可能只含程式及公開證據；原規格 ZIP 與完整證據另在使用者檔案庫。
+恢復順序：1. 核對固定入口記載的完整 Git SHA；2. 找到同版本 ZIP 及外部 SHA256，核對內部 SHA256SUMS.txt；3. 讀 gate review、fixture、raw logs、尚未完成的工作；4. 在乾淨副本補測/接續，不改歷史；5. 每個安全小節點先保存可復現源碼、命令、狀態與原始輸出，再提交版本、讀回核對，最後原子更新 handoff 指標。不得將未測試、未發布或不完整結果冒充完成。無法找回的未持久化內容只能重做最小缺段。
+本專案獨立於自成之境，不改 main 或其他 repo，不啟用付費算力。原 331 E、13 PLAY NOT_RUN；E299 BLOCKED，M1 15.72% 未通過。SHA256 證明內容一致而不是科學驗收或身分簽名。

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "project": "Dynamic-Earth-Engine",
+  "date": "2026-12-09",
+  "latest_verified": {
+    "version": "M0R-05-alpha1",
+    "branch": "dev/m0r-05-alpha1",
+    "commit": "b0bc16c8f6a6e3b6d1f95d54c68bb69102afe332",
+    "tree": "5e81e361f3f6eec34a2ab01469e7c2f3663d6f2b",
+    "public_files": 630,
+    "public_checksum_entries": 629,
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R05_alpha1.zip",
+      "sha256": "10bfaa14c760779a8a38632ec8b54741a39a6030108d8a591ea23a54f028963b",
+      "bytes": 23139532,
+      "files": 771,
+      "location": "user file library; full evidence and original guidance are not all in the public tree"
+    },
+    "source_guidance": {
+      "name": "Dynamic_Earth_Engine_v0.11.zip",
+      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+      "entry": "05_Continuation.md"
+    },
+    "local_regression": {
+      "passed": 649,
+      "modules": 41,
+      "scope": "same-host separate module runs",
+      "new": 8
+    },
+    "parent_current_events_equal": 16,
+    "gate_review": "docs/m0r05_gate_review.md",
+    "fixture": "docs/m0r05_fixture.md"
+  },
+  "previous_verified": {
+    "version": "M0R-04-alpha1",
+    "commit": "a0a53625636116ae9346fdc4d5f806da13165e59",
+    "archive": "Dynamic_Earth_Engine_M0R04_alpha1.zip",
+    "archive_sha256": "7068294a7a595ba27f192cf0f0105bf7a9a79a5c1f109e177a0502e5201b13c2",
+    "completed_regression": 641
+  },
+  "work_in_progress": null,
+  "next": "E049/E281 bounded partition equivalence and event precedence candidates; preregister fixtures and retain original blockers",
+  "formal": {
+    "E_NOT_RUN": 331,
+    "PLAY_NOT_RUN": 13,
+    "E299": "BLOCKED",
+    "M1_original_convergence_error_percent": 15.72
+  },
+  "limits": "No independent environment or formal gate promotion; not full scientific validation. Public and full archive checksums have different scopes."
+}
