@@ -1,0 +1,20 @@
+test_candidate_tamper (test_m3c_admission.AdmissionTests.test_candidate_tamper) ... ok
+test_cli_blocked (test_m3c_admission.AdmissionTests.test_cli_blocked) ... ok
+test_cli_invalid (test_m3c_admission.AdmissionTests.test_cli_invalid) ... ok
+test_crosswalk_equal (test_m3c_admission.AdmissionTests.test_crosswalk_equal) ... ok
+test_missing_candidate (test_m3c_admission.AdmissionTests.test_missing_candidate) ... ok
+test_missing_original (test_m3c_admission.AdmissionTests.test_missing_original) ... ok
+test_no_promotions (test_m3c_admission.AdmissionTests.test_no_promotions) ... ok
+test_original_counts (test_m3c_admission.AdmissionTests.test_original_counts) ... ok
+test_original_register_tamper (test_m3c_admission.AdmissionTests.test_original_register_tamper) ... ok
+test_path_escape (test_m3c_admission.AdmissionTests.test_path_escape) ... ok
+test_read_only (test_m3c_admission.AdmissionTests.test_read_only) ... ok
+test_reference_missing (test_m3c_admission.AdmissionTests.test_reference_missing) ... ok
+test_reference_tamper (test_m3c_admission.AdmissionTests.test_reference_tamper) ... ok
+test_required (test_m3c_admission.AdmissionTests.test_required) ... ok
+test_unique_rejects_duplicate (test_m3c_admission.AdmissionTests.test_unique_rejects_duplicate) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.145s
+
+OK

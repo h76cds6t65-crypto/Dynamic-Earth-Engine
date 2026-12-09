@@ -1,0 +1,2274 @@
+{
+  "admission": "BLOCKED",
+  "formal_E": {
+    "NOT_RUN": 331
+  },
+  "formal_PLAY": {
+    "NOT_RUN": 13
+  },
+  "draft_subcases": {
+    "engineering": 65,
+    "PLAY": 23
+  },
+  "candidate_rows": 70,
+  "verified_reference_files": 25,
+  "required_counts": {
+    "M0": 14,
+    "M1": 11,
+    "M2": 17
+  },
+  "required_additional": [
+    "LC07",
+    "E299"
+  ],
+  "open_prerequisites": [
+    "E009",
+    "E010",
+    "E041",
+    "E046",
+    "E047",
+    "E048",
+    "E049",
+    "E088",
+    "E281",
+    "E282",
+    "E283",
+    "E284",
+    "E290",
+    "E291",
+    "E002",
+    "E003",
+    "E004",
+    "E005",
+    "E006",
+    "E013",
+    "E014",
+    "E015",
+    "E016",
+    "E017",
+    "E018",
+    "E028",
+    "E029",
+    "E030",
+    "E031",
+    "E032",
+    "E033",
+    "E034",
+    "E035",
+    "E036",
+    "E037",
+    "E038",
+    "E039",
+    "E040",
+    "E119",
+    "E173",
+    "E174",
+    "E304",
+    "LC07",
+    "E299"
+  ],
+  "known_blockers": [
+    "M0/M1/M2 formal gates OPEN",
+    "M1 coupled coastal candidate 15.72% exceeds 10%",
+    "E299 evaluation and admission not approved",
+    "No human PLAY runs"
+  ],
+  "families": [
+    {
+      "id": "E001",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E002",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E003",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E004",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": []
+    },
+    {
+      "id": "E005",
+      "formal": "NOT_RUN",
+      "disposition": "BLOCKED_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E006",
+      "formal": "NOT_RUN",
+      "disposition": "BLOCKED_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E007",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E008",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E009",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E010",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E011",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E012",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E013",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": []
+    },
+    {
+      "id": "E014",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": []
+    },
+    {
+      "id": "E015",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": []
+    },
+    {
+      "id": "E016",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E017",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E018",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E019",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E020",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E021",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E022",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E023",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E024",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E025",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E026",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E027",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E028",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E029",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E030",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": []
+    },
+    {
+      "id": "E031",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E032",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": []
+    },
+    {
+      "id": "E033",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": []
+    },
+    {
+      "id": "E034",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E035",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E036",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": []
+    },
+    {
+      "id": "E037",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E038",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E039",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E040",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E041",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E042",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E043",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E044",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E045",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E046",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E047",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E048",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E049",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E050",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E051",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E052",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E053",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E054",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E055",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E056",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E057",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E058",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E059",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E060",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E061",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E062",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E063",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E064",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E065",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E066",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E067",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E068",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E069",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E070",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E071",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E072",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E073",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E074",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E075",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E076",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E077",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E078",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E079",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E080",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E081",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E082",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E083",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E084",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E085",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E086",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E087",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E088",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E089",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E090",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E091",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E092",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E093",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E094",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E095",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E096",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E097",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E098",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E099",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E100",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E101",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E102",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E103",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E104",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E105",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E106",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E107",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E108",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E109",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E110",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E111",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E112",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E113",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E114",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E115",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E116",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E117",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E118",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E119",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E120",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E121",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E122",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E123",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E124",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E125",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E126",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E127",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E128",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E129",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E130",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E131",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E132",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E133",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E134",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E135",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E136",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E137",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E138",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E139",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E140",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E141",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E142",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E143",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E144",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E145",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E146",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E147",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E148",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E149",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E150",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E151",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E152",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E153",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E154",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E155",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E156",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E157",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E158",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E159",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E160",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E161",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E162",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E163",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E164",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E165",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E166",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E167",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E168",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E169",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E170",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E171",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E172",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E173",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E174",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E175",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E176",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E177",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E178",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E179",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E180",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E181",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E182",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E183",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E184",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E185",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E186",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E187",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E188",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E189",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E190",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E191",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E192",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E193",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E194",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E195",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E196",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E197",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E198",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E199",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E200",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E201",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E202",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E203",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E204",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E205",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E206",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E207",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E208",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E209",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E210",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E211",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E212",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E213",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E214",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E215",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E216",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E217",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E218",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E219",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E220",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E221",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E222",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E223",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E224",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E225",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E226",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E227",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E228",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E229",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E230",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E231",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E232",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E233",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E234",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E235",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E236",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E237",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E238",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E239",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E240",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E241",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E242",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E243",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E244",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E245",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E246",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E247",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E248",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E249",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E250",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E251",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E252",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E253",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E254",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E255",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E256",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E257",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E258",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E259",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E260",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E261",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E262",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E263",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E264",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E265",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E266",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E267",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E268",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E269",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E270",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E271",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E272",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E273",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E274",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E275",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E276",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E277",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E278",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E279",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E280",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E281",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": []
+    },
+    {
+      "id": "E282",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E283",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": []
+    },
+    {
+      "id": "E284",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": []
+    },
+    {
+      "id": "E285",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E286",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E287",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E288",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E289",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E290",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E291",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E292",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E293",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E294",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E295",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E296",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E297",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E298",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E299",
+      "formal": "NOT_RUN",
+      "disposition": "BLOCKED_LOCAL",
+      "draft_subcases": []
+    },
+    {
+      "id": "E300",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": []
+    },
+    {
+      "id": "E301",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": [
+        "MP01",
+        "MP04",
+        "RX01",
+        "UX01"
+      ]
+    },
+    {
+      "id": "E302",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": [
+        "MP02",
+        "MP03",
+        "MP05",
+        "CV05",
+        "UX05"
+      ]
+    },
+    {
+      "id": "E303",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": [
+        "MP06",
+        "RX04",
+        "UX03",
+        "UX08",
+        "FC04"
+      ]
+    },
+    {
+      "id": "E304",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": [
+        "RX02",
+        "FC02"
+      ]
+    },
+    {
+      "id": "E305",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "RX03",
+        "FC07"
+      ]
+    },
+    {
+      "id": "E306",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "RX05",
+        "RX06",
+        "RX07",
+        "RX09"
+      ]
+    },
+    {
+      "id": "E307",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "RX08"
+      ]
+    },
+    {
+      "id": "E308",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": [
+        "RX10",
+        "UX06"
+      ]
+    },
+    {
+      "id": "E309",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": [
+        "CV01",
+        "CV02",
+        "CV03",
+        "UX02",
+        "UX07"
+      ]
+    },
+    {
+      "id": "E310",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": [
+        "CV06",
+        "CV07"
+      ]
+    },
+    {
+      "id": "E311",
+      "formal": "NOT_RUN",
+      "disposition": "MISSING",
+      "draft_subcases": [
+        "CV08",
+        "CV09",
+        "FC01"
+      ]
+    },
+    {
+      "id": "E312",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "CV10",
+        "CV11"
+      ]
+    },
+    {
+      "id": "E313",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "CV12",
+        "CV13",
+        "FC05"
+      ]
+    },
+    {
+      "id": "E314",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": [
+        "UX04"
+      ]
+    },
+    {
+      "id": "E315",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "FC03"
+      ]
+    },
+    {
+      "id": "E316",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "FC06"
+      ]
+    },
+    {
+      "id": "E317",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": [
+        "FC08",
+        "LC02"
+      ]
+    },
+    {
+      "id": "E318",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": [
+        "FC10",
+        "LC06"
+      ]
+    },
+    {
+      "id": "E319",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": [
+        "FC09",
+        "LC04",
+        "LC10"
+      ]
+    },
+    {
+      "id": "E320",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": [
+        "LC01"
+      ]
+    },
+    {
+      "id": "E321",
+      "formal": "NOT_RUN",
+      "disposition": "PARTIAL_LOCAL",
+      "draft_subcases": [
+        "LC03",
+        "LC07"
+      ]
+    },
+    {
+      "id": "E322",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "LC08"
+      ]
+    },
+    {
+      "id": "E323",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "LC09"
+      ]
+    },
+    {
+      "id": "E324",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "MP08",
+        "RX12",
+        "UX15"
+      ]
+    },
+    {
+      "id": "E325",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "CV04"
+      ]
+    },
+    {
+      "id": "E326",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "CV16"
+      ]
+    },
+    {
+      "id": "E327",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "UX16"
+      ]
+    },
+    {
+      "id": "E328",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "FC11"
+      ]
+    },
+    {
+      "id": "E329",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "FC12"
+      ]
+    },
+    {
+      "id": "E330",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "LC11"
+      ]
+    },
+    {
+      "id": "E331",
+      "formal": "NOT_RUN",
+      "disposition": "UNREVIEWED",
+      "draft_subcases": [
+        "LC12"
+      ]
+    },
+    {
+      "id": "PLAY01",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "PLAY01",
+        "UX09"
+      ]
+    },
+    {
+      "id": "PLAY02",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "PLAY02"
+      ]
+    },
+    {
+      "id": "PLAY03",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "PLAY03",
+        "CV15",
+        "UX10"
+      ]
+    },
+    {
+      "id": "PLAY04",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "PLAY04"
+      ]
+    },
+    {
+      "id": "PLAY05",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "PLAY05",
+        "CV14"
+      ]
+    },
+    {
+      "id": "PLAY06",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "PLAY06"
+      ]
+    },
+    {
+      "id": "PLAY07",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "PLAY07"
+      ]
+    },
+    {
+      "id": "PLAY08",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "PLAY08",
+        "UX12"
+      ]
+    },
+    {
+      "id": "PLAY09",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "PLAY09"
+      ]
+    },
+    {
+      "id": "PLAY10",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "PLAY10",
+        "UX11"
+      ]
+    },
+    {
+      "id": "PLAY11",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "PLAY11",
+        "UX14"
+      ]
+    },
+    {
+      "id": "PLAY12",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "PLAY12",
+        "MP07",
+        "RX11"
+      ]
+    },
+    {
+      "id": "PLAY13",
+      "formal": "NOT_RUN",
+      "disposition": "HUMAN_NOT_RUN",
+      "draft_subcases": [
+        "UX13",
+        "LC05"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "audit": {
+    "admission": "BLOCKED",
+    "formal_E": {
+      "NOT_RUN": 331
+    },
+    "formal_PLAY": {
+      "NOT_RUN": 13
+    },
+    "draft_subcases": {
+      "engineering": 65,
+      "PLAY": 23
+    },
+    "candidate_rows": 70,
+    "verified_reference_files": 25,
+    "required_counts": {
+      "M0": 14,
+      "M1": 11,
+      "M2": 17
+    },
+    "required_additional": [
+      "LC07",
+      "E299"
+    ],
+    "open_prerequisites": [
+      "E009",
+      "E010",
+      "E041",
+      "E046",
+      "E047",
+      "E048",
+      "E049",
+      "E088",
+      "E281",
+      "E282",
+      "E283",
+      "E284",
+      "E290",
+      "E291",
+      "E002",
+      "E003",
+      "E004",
+      "E005",
+      "E006",
+      "E013",
+      "E014",
+      "E015",
+      "E016",
+      "E017",
+      "E018",
+      "E028",
+      "E029",
+      "E030",
+      "E031",
+      "E032",
+      "E033",
+      "E034",
+      "E035",
+      "E036",
+      "E037",
+      "E038",
+      "E039",
+      "E040",
+      "E119",
+      "E173",
+      "E174",
+      "E304",
+      "LC07",
+      "E299"
+    ],
+    "known_blockers": [
+      "M0/M1/M2 formal gates OPEN",
+      "M1 coupled coastal candidate 15.72% exceeds 10%",
+      "E299 evaluation and admission not approved",
+      "No human PLAY runs"
+    ]
+  },
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "iterations_per_trial": 100,
+  "family_count": 344,
+  "draft_count": 88,
+  "samples": [
+    {
+      "scan_ms": 86.38998,
+      "indexed_ms": 3.383329
+    },
+    {
+      "indexed_ms": 3.159082,
+      "scan_ms": 85.347598
+    },
+    {
+      "scan_ms": 83.401865,
+      "indexed_ms": 3.424902
+    },
+    {
+      "indexed_ms": 3.192922,
+      "scan_ms": 83.364309
+    },
+    {
+      "scan_ms": 82.488919,
+      "indexed_ms": 3.658284
+    }
+  ],
+  "hashes": [
+    {
+      "scan": "7e06c0c5b939b5ff8d7f680acec5b4beb089bf407427f25d012139579955c431",
+      "indexed": "7e06c0c5b939b5ff8d7f680acec5b4beb089bf407427f25d012139579955c431"
+    },
+    {
+      "indexed": "7e06c0c5b939b5ff8d7f680acec5b4beb089bf407427f25d012139579955c431",
+      "scan": "7e06c0c5b939b5ff8d7f680acec5b4beb089bf407427f25d012139579955c431"
+    },
+    {
+      "scan": "7e06c0c5b939b5ff8d7f680acec5b4beb089bf407427f25d012139579955c431",
+      "indexed": "7e06c0c5b939b5ff8d7f680acec5b4beb089bf407427f25d012139579955c431"
+    },
+    {
+      "indexed": "7e06c0c5b939b5ff8d7f680acec5b4beb089bf407427f25d012139579955c431",
+      "scan": "7e06c0c5b939b5ff8d7f680acec5b4beb089bf407427f25d012139579955c431"
+    },
+    {
+      "scan": "7e06c0c5b939b5ff8d7f680acec5b4beb089bf407427f25d012139579955c431",
+      "indexed": "7e06c0c5b939b5ff8d7f680acec5b4beb089bf407427f25d012139579955c431"
+    }
+  ],
+  "median_ms": {
+    "scan": 83.401865,
+    "indexed": 3.383329
+  },
+  "reduction_percent": 95.9433413149694,
+  "scope": "warm preloaded crosswalk only; no cold/RSS/full-engine measurement or human test"
+}

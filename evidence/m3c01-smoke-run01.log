@@ -1,0 +1,2 @@
+Initial CLI smoke: exit 1; digest mismatch: validation/v0.11/77_Independent_Playtest_Register.csv
+Cause: pinned hash transcription omitted f395. Corrected from original bytes; no register change.

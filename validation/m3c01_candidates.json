@@ -1,0 +1,1046 @@
+{
+  "E009": {
+    "stage": "M0",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Re-register exact current schema19 fixture, lease/process interruption and durable receipt runs; independent clean host and formal owner signoff remain.",
+    "references": [
+      {
+        "path": "docs/alpha5_gate_review.md",
+        "sha256": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a"
+      },
+      {
+        "path": "evidence/M0-alpha5-clean01.log",
+        "sha256": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec"
+      },
+      {
+        "path": "docs/m3a04_gate_review.md",
+        "sha256": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb"
+      },
+      {
+        "path": "evidence/m3a04-target-run01.log",
+        "sha256": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9"
+      }
+    ]
+  },
+  "E010": {
+    "stage": "M0",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Re-register exact current schema19 fixture, lease/process interruption and durable receipt runs; independent clean host and formal owner signoff remain.",
+    "references": [
+      {
+        "path": "docs/alpha5_gate_review.md",
+        "sha256": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a"
+      },
+      {
+        "path": "evidence/M0-alpha5-clean01.log",
+        "sha256": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec"
+      },
+      {
+        "path": "docs/m3a04_gate_review.md",
+        "sha256": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb"
+      },
+      {
+        "path": "evidence/m3a04-target-run01.log",
+        "sha256": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9"
+      }
+    ]
+  },
+  "E290": {
+    "stage": "M0",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Re-register exact current schema19 fixture, lease/process interruption and durable receipt runs; independent clean host and formal owner signoff remain.",
+    "references": [
+      {
+        "path": "docs/alpha5_gate_review.md",
+        "sha256": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a"
+      },
+      {
+        "path": "evidence/M0-alpha5-clean01.log",
+        "sha256": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec"
+      },
+      {
+        "path": "docs/m3a04_gate_review.md",
+        "sha256": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb"
+      },
+      {
+        "path": "evidence/m3a04-target-run01.log",
+        "sha256": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9"
+      }
+    ]
+  },
+  "E291": {
+    "stage": "M0",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Re-register exact current schema19 fixture, lease/process interruption and durable receipt runs; independent clean host and formal owner signoff remain.",
+    "references": [
+      {
+        "path": "docs/alpha5_gate_review.md",
+        "sha256": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a"
+      },
+      {
+        "path": "evidence/M0-alpha5-clean01.log",
+        "sha256": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec"
+      },
+      {
+        "path": "docs/m3a04_gate_review.md",
+        "sha256": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb"
+      },
+      {
+        "path": "evidence/m3a04-target-run01.log",
+        "sha256": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9"
+      }
+    ]
+  },
+  "E041": {
+    "stage": "M0",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Built-in registry only; competing module claims, arbitrary unit/version/dependency/frame refusal and full registry incomplete.",
+    "references": [
+      {
+        "path": "docs/alpha5_gate_review.md",
+        "sha256": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a"
+      },
+      {
+        "path": "evidence/M0-alpha5-clean01.log",
+        "sha256": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec"
+      }
+    ]
+  },
+  "E046": {
+    "stage": "M0",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Built-in registry only; competing module claims, arbitrary unit/version/dependency/frame refusal and full registry incomplete.",
+    "references": [
+      {
+        "path": "docs/alpha5_gate_review.md",
+        "sha256": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a"
+      },
+      {
+        "path": "evidence/M0-alpha5-clean01.log",
+        "sha256": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec"
+      }
+    ]
+  },
+  "E282": {
+    "stage": "M0",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Built-in registry only; competing module claims, arbitrary unit/version/dependency/frame refusal and full registry incomplete.",
+    "references": [
+      {
+        "path": "docs/alpha5_gate_review.md",
+        "sha256": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a"
+      },
+      {
+        "path": "evidence/M0-alpha5-clean01.log",
+        "sha256": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec"
+      }
+    ]
+  },
+  "E047": {
+    "stage": "M0",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Current cross-module closure exists locally; original all-ledger fixture with current schema and registered tolerance required.",
+    "references": [
+      {
+        "path": "docs/alpha5_gate_review.md",
+        "sha256": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a"
+      },
+      {
+        "path": "evidence/M0-alpha5-clean01.log",
+        "sha256": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec"
+      },
+      {
+        "path": "docs/m2f_gate_review.md",
+        "sha256": "7b2a600c9dc0d9dc5beb9998a71b92373aaf51ec5c2682a5885aae45f8679aa7"
+      },
+      {
+        "path": "evidence/M2f-experiment.json",
+        "sha256": "3bd546ae087602a0ec74d809bfa8b657d2c098e2eb0160cacec1d1896a688f8b"
+      },
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      }
+    ]
+  },
+  "E048": {
+    "stage": "M0",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Fixed coordinator ordering; arbitrary cycle detection, delay/iteration contract and rollback suite missing.",
+    "references": [
+      {
+        "path": "docs/alpha5_gate_review.md",
+        "sha256": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a"
+      },
+      {
+        "path": "evidence/M0-alpha5-clean01.log",
+        "sha256": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec"
+      }
+    ]
+  },
+  "E049": {
+    "stage": "M0",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Different thread/partition configurations and preregistered comparison not run.",
+    "references": [
+      {
+        "path": "docs/alpha5_gate_review.md",
+        "sha256": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a"
+      },
+      {
+        "path": "evidence/M0-alpha5-clean01.log",
+        "sha256": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec"
+      }
+    ]
+  },
+  "E088": {
+    "stage": "M0",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Original 100-tonne/130-tonne contention fixture not run; bounded reserve tests are not equivalent.",
+    "references": [
+      {
+        "path": "docs/alpha5_gate_review.md",
+        "sha256": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a"
+      },
+      {
+        "path": "evidence/M0-alpha5-clean01.log",
+        "sha256": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec"
+      }
+    ]
+  },
+  "E281": {
+    "stage": "M0",
+    "disposition": "MISSING",
+    "remaining": "Historical specs preserved, executable conflicting-spec admission test not run.",
+    "references": []
+  },
+  "E283": {
+    "stage": "M0",
+    "disposition": "MISSING",
+    "remaining": "Deep-time and moving/rotating frame original precision fixtures absent.",
+    "references": []
+  },
+  "E284": {
+    "stage": "M0",
+    "disposition": "MISSING",
+    "remaining": "Deep-time and moving/rotating frame original precision fixtures absent.",
+    "references": []
+  },
+  "E002": {
+    "stage": "M1",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Local connectivity/sea-level tests; repeat original conditions on pinned current solver and register geometry/threshold.",
+    "references": [
+      {
+        "path": "docs/m1b_gate_review.md",
+        "sha256": "b0039161f8d4db37c06d7bf9c377f5b267bd11a57a584b2eb433d62ecb8bfe8f"
+      },
+      {
+        "path": "evidence/M1b-coast-sequence.json",
+        "sha256": "c59c8b281689be224c4910f9b35372f79b64cfce900cfa20f5bdb702e104b541"
+      }
+    ]
+  },
+  "E003": {
+    "stage": "M1",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Local connectivity/sea-level tests; repeat original conditions on pinned current solver and register geometry/threshold.",
+    "references": [
+      {
+        "path": "docs/m1b_gate_review.md",
+        "sha256": "b0039161f8d4db37c06d7bf9c377f5b267bd11a57a584b2eb433d62ecb8bfe8f"
+      },
+      {
+        "path": "evidence/M1b-coast-sequence.json",
+        "sha256": "c59c8b281689be224c4910f9b35372f79b64cfce900cfa20f5bdb702e104b541"
+      }
+    ]
+  },
+  "E004": {
+    "stage": "M1",
+    "disposition": "MISSING",
+    "remaining": "Original ellipsoid area, ECEF/ENU high latitude/date line, six-face sphere topology and sphere/plane reprojection not implemented.",
+    "references": []
+  },
+  "E013": {
+    "stage": "M1",
+    "disposition": "MISSING",
+    "remaining": "Original ellipsoid area, ECEF/ENU high latitude/date line, six-face sphere topology and sphere/plane reprojection not implemented.",
+    "references": []
+  },
+  "E014": {
+    "stage": "M1",
+    "disposition": "MISSING",
+    "remaining": "Original ellipsoid area, ECEF/ENU high latitude/date line, six-face sphere topology and sphere/plane reprojection not implemented.",
+    "references": []
+  },
+  "E015": {
+    "stage": "M1",
+    "disposition": "MISSING",
+    "remaining": "Original ellipsoid area, ECEF/ENU high latitude/date line, six-face sphere topology and sphere/plane reprojection not implemented.",
+    "references": []
+  },
+  "E005": {
+    "stage": "M1",
+    "disposition": "BLOCKED_LOCAL",
+    "remaining": "Local water/solid ledgers and slope tests; active coupled physical reference not validated. Original coastal candidate 15.72% > 10% remains failed; do not activate.",
+    "references": [
+      {
+        "path": "docs/m1e_alpha4_gate_review.md",
+        "sha256": "64e2c6b86eee3eb14454a2214065bf4d308e0c701dce7cae01aed5c87a99ea86"
+      },
+      {
+        "path": "evidence/M1e-alpha4-comparison-run02.json",
+        "sha256": "977fb706de96e7564773cdb8aeb28c973046f60be44997c4687e32db48f6140f"
+      },
+      {
+        "path": "docs/m1e_alpha9_gate_review.md",
+        "sha256": "a8f62aee616221f30d7c9a6432c2d3d26649f9af3965c76c5e4180c539d960c1"
+      },
+      {
+        "path": "evidence/M1e-alpha9-experiment.json",
+        "sha256": "5f760559d204574f4e8b8466fbdc0946bb8f68c33b19861af8a9b05b56471672"
+      }
+    ]
+  },
+  "E006": {
+    "stage": "M1",
+    "disposition": "BLOCKED_LOCAL",
+    "remaining": "Local water/solid ledgers and slope tests; active coupled physical reference not validated. Original coastal candidate 15.72% > 10% remains failed; do not activate.",
+    "references": [
+      {
+        "path": "docs/m1e_alpha4_gate_review.md",
+        "sha256": "64e2c6b86eee3eb14454a2214065bf4d308e0c701dce7cae01aed5c87a99ea86"
+      },
+      {
+        "path": "evidence/M1e-alpha4-comparison-run02.json",
+        "sha256": "977fb706de96e7564773cdb8aeb28c973046f60be44997c4687e32db48f6140f"
+      },
+      {
+        "path": "docs/m1e_alpha9_gate_review.md",
+        "sha256": "a8f62aee616221f30d7c9a6432c2d3d26649f9af3965c76c5e4180c539d960c1"
+      },
+      {
+        "path": "evidence/M1e-alpha9-experiment.json",
+        "sha256": "5f760559d204574f4e8b8466fbdc0946bb8f68c33b19861af8a9b05b56471672"
+      }
+    ]
+  },
+  "E016": {
+    "stage": "M1",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Read-only scope changes checked; formal different camera-path fixture absent.",
+    "references": [
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      }
+    ]
+  },
+  "E017": {
+    "stage": "M1",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Isolated refinement/tracer experiments not active AMR; water/sediment/carbon, coarse-fine time flux synchronization not implemented.",
+    "references": [
+      {
+        "path": "docs/m1e_alpha4_gate_review.md",
+        "sha256": "64e2c6b86eee3eb14454a2214065bf4d308e0c701dce7cae01aed5c87a99ea86"
+      },
+      {
+        "path": "evidence/M1e-alpha4-comparison-run02.json",
+        "sha256": "977fb706de96e7564773cdb8aeb28c973046f60be44997c4687e32db48f6140f"
+      },
+      {
+        "path": "docs/m1e_alpha9_gate_review.md",
+        "sha256": "a8f62aee616221f30d7c9a6432c2d3d26649f9af3965c76c5e4180c539d960c1"
+      },
+      {
+        "path": "evidence/M1e-alpha9-experiment.json",
+        "sha256": "5f760559d204574f4e8b8466fbdc0946bb8f68c33b19861af8a9b05b56471672"
+      }
+    ]
+  },
+  "E018": {
+    "stage": "M1",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Isolated refinement/tracer experiments not active AMR; water/sediment/carbon, coarse-fine time flux synchronization not implemented.",
+    "references": [
+      {
+        "path": "docs/m1e_alpha4_gate_review.md",
+        "sha256": "64e2c6b86eee3eb14454a2214065bf4d308e0c701dce7cae01aed5c87a99ea86"
+      },
+      {
+        "path": "evidence/M1e-alpha4-comparison-run02.json",
+        "sha256": "977fb706de96e7564773cdb8aeb28c973046f60be44997c4687e32db48f6140f"
+      },
+      {
+        "path": "docs/m1e_alpha9_gate_review.md",
+        "sha256": "a8f62aee616221f30d7c9a6432c2d3d26649f9af3965c76c5e4180c539d960c1"
+      },
+      {
+        "path": "evidence/M1e-alpha9-experiment.json",
+        "sha256": "5f760559d204574f4e8b8466fbdc0946bb8f68c33b19861af8a9b05b56471672"
+      }
+    ]
+  },
+  "E028": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Local cover partition; original effective area across general overlap and AMR not validated.",
+    "references": [
+      {
+        "path": "docs/m2f_gate_review.md",
+        "sha256": "7b2a600c9dc0d9dc5beb9998a71b92373aaf51ec5c2682a5885aae45f8679aa7"
+      },
+      {
+        "path": "evidence/M2f-experiment.json",
+        "sha256": "3bd546ae087602a0ec74d809bfa8b657d2c098e2eb0160cacec1d1896a688f8b"
+      }
+    ]
+  },
+  "E029": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Construction budget/reserve tests local; preregister original reclamation fixture and repeat current owner.",
+    "references": [
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      }
+    ]
+  },
+  "E030": {
+    "stage": "M2",
+    "disposition": "MISSING",
+    "remaining": "Biomass/carbon, abandonment/recovery, soil/nutrient model absent.",
+    "references": []
+  },
+  "E032": {
+    "stage": "M2",
+    "disposition": "MISSING",
+    "remaining": "Biomass/carbon, abandonment/recovery, soil/nutrient model absent.",
+    "references": []
+  },
+  "E033": {
+    "stage": "M2",
+    "disposition": "MISSING",
+    "remaining": "Biomass/carbon, abandonment/recovery, soil/nutrient model absent.",
+    "references": []
+  },
+  "E031": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Fixture irrigation, grain, road/flood feedback; calibration and full material/ecosystem exchanges absent.",
+    "references": [
+      {
+        "path": "docs/m2f_gate_review.md",
+        "sha256": "7b2a600c9dc0d9dc5beb9998a71b92373aaf51ec5c2682a5885aae45f8679aa7"
+      },
+      {
+        "path": "evidence/M2f-experiment.json",
+        "sha256": "3bd546ae087602a0ec74d809bfa8b657d2c098e2eb0160cacec1d1896a688f8b"
+      }
+    ]
+  },
+  "E034": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Fixture irrigation, grain, road/flood feedback; calibration and full material/ecosystem exchanges absent.",
+    "references": [
+      {
+        "path": "docs/m2f_gate_review.md",
+        "sha256": "7b2a600c9dc0d9dc5beb9998a71b92373aaf51ec5c2682a5885aae45f8679aa7"
+      },
+      {
+        "path": "evidence/M2f-experiment.json",
+        "sha256": "3bd546ae087602a0ec74d809bfa8b657d2c098e2eb0160cacec1d1896a688f8b"
+      }
+    ]
+  },
+  "E038": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Fixture irrigation, grain, road/flood feedback; calibration and full material/ecosystem exchanges absent.",
+    "references": [
+      {
+        "path": "docs/m2f_gate_review.md",
+        "sha256": "7b2a600c9dc0d9dc5beb9998a71b92373aaf51ec5c2682a5885aae45f8679aa7"
+      },
+      {
+        "path": "evidence/M2f-experiment.json",
+        "sha256": "3bd546ae087602a0ec74d809bfa8b657d2c098e2eb0160cacec1d1896a688f8b"
+      }
+    ]
+  },
+  "E035": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Cohort and named resident accounting; complete original P0/no individual object configuration and life history missing.",
+    "references": [
+      {
+        "path": "docs/m2c_alpha2_gate_review.md",
+        "sha256": "eb51d63e877dc54418449580c9b777fe4d24b2513fd743f1e98d522d965e3031"
+      },
+      {
+        "path": "evidence/M2c-alpha2-experiment.json",
+        "sha256": "15454150eaa27c3d8d9660b51a05fc4f241b80477ebff98e1038ef0b7cd3a29f"
+      },
+      {
+        "path": "docs/m3a01_gate_review.md",
+        "sha256": "3456fab256286f42ba0e08d0f4d47820854ed8c59738ddfe5159dd7b79d104da"
+      }
+    ]
+  },
+  "E036": {
+    "stage": "M2",
+    "disposition": "MISSING",
+    "remaining": "Conservative land subdivision with population/resource provenance absent.",
+    "references": []
+  },
+  "E037": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Read-only map and natural profile tested; multi-scale renderer and independent research/game configuration equivalence absent.",
+    "references": [
+      {
+        "path": "docs/m2f_gate_review.md",
+        "sha256": "7b2a600c9dc0d9dc5beb9998a71b92373aaf51ec5c2682a5885aae45f8679aa7"
+      },
+      {
+        "path": "evidence/M2f-experiment.json",
+        "sha256": "3bd546ae087602a0ec74d809bfa8b657d2c098e2eb0160cacec1d1896a688f8b"
+      },
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      }
+    ]
+  },
+  "E039": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Read-only map and natural profile tested; multi-scale renderer and independent research/game configuration equivalence absent.",
+    "references": [
+      {
+        "path": "docs/m2f_gate_review.md",
+        "sha256": "7b2a600c9dc0d9dc5beb9998a71b92373aaf51ec5c2682a5885aae45f8679aa7"
+      },
+      {
+        "path": "evidence/M2f-experiment.json",
+        "sha256": "3bd546ae087602a0ec74d809bfa8b657d2c098e2eb0160cacec1d1896a688f8b"
+      },
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      }
+    ]
+  },
+  "E040": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Read-only map and natural profile tested; multi-scale renderer and independent research/game configuration equivalence absent.",
+    "references": [
+      {
+        "path": "docs/m2f_gate_review.md",
+        "sha256": "7b2a600c9dc0d9dc5beb9998a71b92373aaf51ec5c2682a5885aae45f8679aa7"
+      },
+      {
+        "path": "evidence/M2f-experiment.json",
+        "sha256": "3bd546ae087602a0ec74d809bfa8b657d2c098e2eb0160cacec1d1896a688f8b"
+      },
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      }
+    ]
+  },
+  "E119": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Original 10-person 240-hour multi-activity contention fixture absent.",
+    "references": [
+      {
+        "path": "docs/m3a04_gate_review.md",
+        "sha256": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb"
+      },
+      {
+        "path": "evidence/m3a04-target-run01.log",
+        "sha256": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9"
+      }
+    ]
+  },
+  "E173": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Coupled river-valley lacks soil, levee and full flood/famine/covenant closure; formal original fixture not run.",
+    "references": [
+      {
+        "path": "docs/m2f_gate_review.md",
+        "sha256": "7b2a600c9dc0d9dc5beb9998a71b92373aaf51ec5c2682a5885aae45f8679aa7"
+      },
+      {
+        "path": "evidence/M2f-experiment.json",
+        "sha256": "3bd546ae087602a0ec74d809bfa8b657d2c098e2eb0160cacec1d1896a688f8b"
+      },
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      },
+      {
+        "path": "docs/m3a04_gate_review.md",
+        "sha256": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb"
+      },
+      {
+        "path": "evidence/m3a04-target-run01.log",
+        "sha256": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9"
+      }
+    ]
+  },
+  "E174": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Replay and scoped projections; original multi-rate/thread/mode/RSS comparison absent.",
+    "references": [
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      },
+      {
+        "path": "docs/m3b03_gate_review.md",
+        "sha256": "1f70ca988c38b32d239ada56d70383c7a1ba6f64dc013357b07e4da67d760c30"
+      },
+      {
+        "path": "evidence/M3b03-experiment-rerun.json",
+        "sha256": "10ae79673d19055676ef781f26bf77696139d19518ac2642222e7dee9a187d2e"
+      }
+    ]
+  },
+  "E304": {
+    "stage": "M2",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Road hold and grain delivery exist; unique object/container lifecycle, finite general reroute and all RX02/FC02 conditions missing.",
+    "references": [
+      {
+        "path": "docs/m2e_gate_review.md",
+        "sha256": "eaf82c28221e7c94d982386f484c097e66c65c6f11bbb5374ffeb7ea244bc047"
+      },
+      {
+        "path": "evidence/M2e-experiment.json",
+        "sha256": "4840017b5a66db759212fb751f7b53307db66aff4ec796170067603834d518c7"
+      }
+    ]
+  },
+  "E299": {
+    "stage": "M3c",
+    "disposition": "BLOCKED_LOCAL",
+    "remaining": "M0/M1/M2 not admitted; E299 protocol thresholds/owner not locked, no paired player/no-player trial or human evidence.",
+    "references": [
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      },
+      {
+        "path": "docs/m3b02_gate_review.md",
+        "sha256": "a49d1f1d1e0cd41715a54d6e3f61d1cf05e4a4d7beb3805b991f68fe87648ebe"
+      },
+      {
+        "path": "evidence/M3b02-experiment.json",
+        "sha256": "23f80d6ea4c8858904b33b09e72811705d4bbc314bcebf24cd61105fcb67901c"
+      },
+      {
+        "path": "docs/m3b03_gate_review.md",
+        "sha256": "1f70ca988c38b32d239ada56d70383c7a1ba6f64dc013357b07e4da67d760c30"
+      },
+      {
+        "path": "evidence/M3b03-experiment-rerun.json",
+        "sha256": "10ae79673d19055676ef781f26bf77696139d19518ac2642222e7dee9a187d2e"
+      }
+    ]
+  },
+  "LC07": {
+    "stage": "M0",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Historical same-host clean venv only; current version independent clean environment, low-spec/diagnostic/no-network acceptance incomplete.",
+    "references": [
+      {
+        "path": "docs/alpha5_gate_review.md",
+        "sha256": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a"
+      },
+      {
+        "path": "evidence/M0-alpha5-clean01.log",
+        "sha256": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec"
+      }
+    ]
+  },
+  "E301": {
+    "stage": "M3",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Local roles, grants, previews, clock and bounded delegation; cross-scale identity, actual offices, delayed/contradictory notices and full original cases absent.",
+    "references": [
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      },
+      {
+        "path": "docs/m3a04_gate_review.md",
+        "sha256": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb"
+      },
+      {
+        "path": "evidence/m3a04-target-run01.log",
+        "sha256": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9"
+      }
+    ]
+  },
+  "E302": {
+    "stage": "M3",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Local roles, grants, previews, clock and bounded delegation; cross-scale identity, actual offices, delayed/contradictory notices and full original cases absent.",
+    "references": [
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      },
+      {
+        "path": "docs/m3a04_gate_review.md",
+        "sha256": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb"
+      },
+      {
+        "path": "evidence/m3a04-target-run01.log",
+        "sha256": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9"
+      }
+    ]
+  },
+  "E303": {
+    "stage": "M3",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Local roles, grants, previews, clock and bounded delegation; cross-scale identity, actual offices, delayed/contradictory notices and full original cases absent.",
+    "references": [
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      },
+      {
+        "path": "docs/m3a04_gate_review.md",
+        "sha256": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb"
+      },
+      {
+        "path": "evidence/m3a04-target-run01.log",
+        "sha256": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9"
+      }
+    ]
+  },
+  "E308": {
+    "stage": "M3",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Local roles, grants, previews, clock and bounded delegation; cross-scale identity, actual offices, delayed/contradictory notices and full original cases absent.",
+    "references": [
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      },
+      {
+        "path": "docs/m3a04_gate_review.md",
+        "sha256": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb"
+      },
+      {
+        "path": "evidence/m3a04-target-run01.log",
+        "sha256": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9"
+      }
+    ]
+  },
+  "E314": {
+    "stage": "M3",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Local roles, grants, previews, clock and bounded delegation; cross-scale identity, actual offices, delayed/contradictory notices and full original cases absent.",
+    "references": [
+      {
+        "path": "docs/m3a05_gate_review.md",
+        "sha256": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5"
+      },
+      {
+        "path": "evidence/M3a05-experiment.json",
+        "sha256": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b"
+      },
+      {
+        "path": "docs/m3a04_gate_review.md",
+        "sha256": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb"
+      },
+      {
+        "path": "evidence/m3a04-target-run01.log",
+        "sha256": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9"
+      }
+    ]
+  },
+  "E309": {
+    "stage": "M3",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Historical isolated sea-level branch only; resurrection, ordinary role after edit, difficulty and multi-client conditions absent.",
+    "references": [
+      {
+        "path": "docs/m3b01_gate_review.md",
+        "sha256": "619e3c405a23ea7312f9d9c1657134d5b85a85ee168c731e1551f7bbd1b377ad"
+      },
+      {
+        "path": "evidence/M3b01-experiment.json",
+        "sha256": "784b530eb34d1066563a7e1e95bd5794e64d8aa11f5db83f257cd61e9a322a58"
+      }
+    ]
+  },
+  "E310": {
+    "stage": "M3",
+    "disposition": "MISSING",
+    "remaining": "No full legal decision/covenant/appeal procedure or shared-river treaty; original fixture missing.",
+    "references": []
+  },
+  "E311": {
+    "stage": "M3",
+    "disposition": "MISSING",
+    "remaining": "No full legal decision/covenant/appeal procedure or shared-river treaty; original fixture missing.",
+    "references": []
+  },
+  "E317": {
+    "stage": "M3",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Offline validated packs and bilingual presentation; dependency graph, upgrade/signing/installation/hostile sandbox/world-language model and exact original subcases remain.",
+    "references": [
+      {
+        "path": "docs/m3b02_gate_review.md",
+        "sha256": "a49d1f1d1e0cd41715a54d6e3f61d1cf05e4a4d7beb3805b991f68fe87648ebe"
+      },
+      {
+        "path": "evidence/M3b02-experiment.json",
+        "sha256": "23f80d6ea4c8858904b33b09e72811705d4bbc314bcebf24cd61105fcb67901c"
+      },
+      {
+        "path": "docs/m3b03_gate_review.md",
+        "sha256": "1f70ca988c38b32d239ada56d70383c7a1ba6f64dc013357b07e4da67d760c30"
+      },
+      {
+        "path": "evidence/M3b03-experiment-rerun.json",
+        "sha256": "10ae79673d19055676ef781f26bf77696139d19518ac2642222e7dee9a187d2e"
+      }
+    ]
+  },
+  "E318": {
+    "stage": "M3",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Offline validated packs and bilingual presentation; dependency graph, upgrade/signing/installation/hostile sandbox/world-language model and exact original subcases remain.",
+    "references": [
+      {
+        "path": "docs/m3b02_gate_review.md",
+        "sha256": "a49d1f1d1e0cd41715a54d6e3f61d1cf05e4a4d7beb3805b991f68fe87648ebe"
+      },
+      {
+        "path": "evidence/M3b02-experiment.json",
+        "sha256": "23f80d6ea4c8858904b33b09e72811705d4bbc314bcebf24cd61105fcb67901c"
+      },
+      {
+        "path": "docs/m3b03_gate_review.md",
+        "sha256": "1f70ca988c38b32d239ada56d70383c7a1ba6f64dc013357b07e4da67d760c30"
+      },
+      {
+        "path": "evidence/M3b03-experiment-rerun.json",
+        "sha256": "10ae79673d19055676ef781f26bf77696139d19518ac2642222e7dee9a187d2e"
+      }
+    ]
+  },
+  "E319": {
+    "stage": "M3",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Offline validated packs and bilingual presentation; dependency graph, upgrade/signing/installation/hostile sandbox/world-language model and exact original subcases remain.",
+    "references": [
+      {
+        "path": "docs/m3b02_gate_review.md",
+        "sha256": "a49d1f1d1e0cd41715a54d6e3f61d1cf05e4a4d7beb3805b991f68fe87648ebe"
+      },
+      {
+        "path": "evidence/M3b02-experiment.json",
+        "sha256": "23f80d6ea4c8858904b33b09e72811705d4bbc314bcebf24cd61105fcb67901c"
+      },
+      {
+        "path": "docs/m3b03_gate_review.md",
+        "sha256": "1f70ca988c38b32d239ada56d70383c7a1ba6f64dc013357b07e4da67d760c30"
+      },
+      {
+        "path": "evidence/M3b03-experiment-rerun.json",
+        "sha256": "10ae79673d19055676ef781f26bf77696139d19518ac2642222e7dee9a187d2e"
+      }
+    ]
+  },
+  "E320": {
+    "stage": "M3",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Offline validated packs and bilingual presentation; dependency graph, upgrade/signing/installation/hostile sandbox/world-language model and exact original subcases remain.",
+    "references": [
+      {
+        "path": "docs/m3b02_gate_review.md",
+        "sha256": "a49d1f1d1e0cd41715a54d6e3f61d1cf05e4a4d7beb3805b991f68fe87648ebe"
+      },
+      {
+        "path": "evidence/M3b02-experiment.json",
+        "sha256": "23f80d6ea4c8858904b33b09e72811705d4bbc314bcebf24cd61105fcb67901c"
+      },
+      {
+        "path": "docs/m3b03_gate_review.md",
+        "sha256": "1f70ca988c38b32d239ada56d70383c7a1ba6f64dc013357b07e4da67d760c30"
+      },
+      {
+        "path": "evidence/M3b03-experiment-rerun.json",
+        "sha256": "10ae79673d19055676ef781f26bf77696139d19518ac2642222e7dee9a187d2e"
+      }
+    ]
+  },
+  "E321": {
+    "stage": "M3",
+    "disposition": "PARTIAL_LOCAL",
+    "remaining": "Offline validated packs and bilingual presentation; dependency graph, upgrade/signing/installation/hostile sandbox/world-language model and exact original subcases remain.",
+    "references": [
+      {
+        "path": "docs/m3b02_gate_review.md",
+        "sha256": "a49d1f1d1e0cd41715a54d6e3f61d1cf05e4a4d7beb3805b991f68fe87648ebe"
+      },
+      {
+        "path": "evidence/M3b02-experiment.json",
+        "sha256": "23f80d6ea4c8858904b33b09e72811705d4bbc314bcebf24cd61105fcb67901c"
+      },
+      {
+        "path": "docs/m3b03_gate_review.md",
+        "sha256": "1f70ca988c38b32d239ada56d70383c7a1ba6f64dc013357b07e4da67d760c30"
+      },
+      {
+        "path": "evidence/M3b03-experiment-rerun.json",
+        "sha256": "10ae79673d19055676ef781f26bf77696139d19518ac2642222e7dee9a187d2e"
+      }
+    ]
+  },
+  "PLAY01": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "human onboarding comprehension; no human data, no approved threshold.",
+    "references": []
+  },
+  "PLAY02": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "human goal comprehension; no human data, no approved threshold.",
+    "references": []
+  },
+  "PLAY03": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "at least two viable lawful strategies in same flood/famine fixture; no human data, no approved threshold.",
+    "references": []
+  },
+  "PLAY04": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "human short/long consequence comprehension; no human data, no approved threshold.",
+    "references": []
+  },
+  "PLAY05": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "human failure explanation; no human data, no approved threshold.",
+    "references": []
+  },
+  "PLAY06": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "identity/history continuity experience; no human data, no approved threshold.",
+    "references": []
+  },
+  "PLAY07": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "regional strategy variation; no human data, no approved threshold.",
+    "references": []
+  },
+  "PLAY08": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "counterbalanced manual/delegation operation counts; no human data, no approved threshold.",
+    "references": []
+  },
+  "PLAY09": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "notification burden and deadlines; no human data, no approved threshold.",
+    "references": []
+  },
+  "PLAY10": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "failure recovery alternatives; no human data, no approved threshold.",
+    "references": []
+  },
+  "PLAY11": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "later depth; no human data, no approved threshold.",
+    "references": []
+  },
+  "PLAY12": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "replay willingness and reasons; no human data, no approved threshold.",
+    "references": []
+  },
+  "PLAY13": {
+    "stage": "M3c",
+    "disposition": "HUMAN_NOT_RUN",
+    "remaining": "human bilingual and keyboard/CJK/RTL accessibility; no human data, no approved threshold.",
+    "references": []
+  }
+}
