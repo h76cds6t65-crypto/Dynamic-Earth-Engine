@@ -367,7 +367,7 @@
       "scope": "timestamp lookup only, bounded synthetic workload; not replay/render or solver acceleration"
     }
   },
-  "next": "Independent separate-site matched observation intake or time/terrain diagnostic tools under 60/30/10; revisit mature hydrodynamic methods only with new benchmark/method per BLOCKER_ROTATION_POLICY.md and SCIENTIFIC_MODEL_REUSE.md. Preserve M0R35 failures, M0R36 nonadopted reference, M0R34 verified pointer and all formal gates.",
+  "next": "Terrain and spatial diagnostics using archived snapshots, then non-water physical and time/map tools under 60/30/10. Water solver work paused per user; no bypass of existing gates.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
@@ -400,6 +400,11 @@
       "status": "USER_REQUESTED_POLICY",
       "date": "2026-12-09",
       "scope": "review after three substantive failed attempts; defer without bypassing dependencies; evidence-based revisit"
+    },
+    "water_research": {
+      "status": "DEFERRED_USER_REQUEST",
+      "date": "2026-12-09",
+      "scope": "2026-12-09 使用者明確指示先不做水流，暫緩水流求解器、方向/乾濕/收斂修正及其新實驗；保留全部失敗和依賴，轉往不受阻斷的地形、地圖、時間與其他物理模組。水流回訪須有新證據且取得使用者重新同意；歷史既有快照可唯讀診斷，不啟動新水流模擬。"
     }
   }
 }
