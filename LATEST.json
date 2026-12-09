@@ -10,11 +10,11 @@
     "public_files": 758,
     "public_checksum_entries": 757,
     "archive": {
-      "name": "Dynamic_Earth_Engine_M0R13_alpha1.zip",
-      "sha256": "73081da18f4237ea4a9da83a0ef55bbdd38ecfbbc77f48c1b57632c2d57c2e10",
-      "bytes": 23712710,
+      "name": "Dynamic_Earth_Engine_M0R13_alpha1(1).zip",
+      "sha256": "32288d97552ad3a3153c6dc165cad08909db523431fd10c94b620ada1f58fa3d",
+      "bytes": 23712995,
       "files": 901,
-      "location": "user file library; full guidance and evidence retained"
+      "location": "user file library; duplicate-safe name; exact verified archive"
     },
     "source_guidance": {
       "name": "Dynamic_Earth_Engine_v0.11.zip",
@@ -23,14 +23,16 @@
     },
     "local_regression": {
       "passed": 51,
+      "modules": 5,
       "new": 9,
       "historical": 42,
       "scope": "final target +4 selected historical modules; initial target failure retained; full regression not rerun"
     },
-    "parent_current_equal_events": 18,
-    "world_cases_equal": 6,
+    "parent_current_equal_events": 11,
+    "world_cases_equal": 4,
     "gate_review": "docs/m0r13_gate_review.md",
-    "fixture": "docs/m0r13_fixture.md"
+    "fixture": "docs/m0r13_fixture.md",
+    "rejected_events_equal": 1
   },
   "previous_verified": {
     "version": "M0R-12-alpha1",
@@ -64,12 +66,12 @@
     "publication_recovery": "Original create_commit HTTP 422 retained in handoff history; 26 sequential contents commits reproduced exact 739-path tree; all blob identities equal."
   },
   "work_in_progress": null,
-  "next": "Remaining owner/envelope (schedule/cancel/permission and civil land/health cycle), E049 wider civil partition scope, LC07 independent environment, deep-time/frame mapping, then M1/M2; preserve E281 gaps.",
+  "next": "Bounded direct schedule/cancel/permission and remaining owner/envelope gaps, wider E049 civil partition, LC07 independent environment, deep-time/frame mapping, then M1/M2. Retain E281 gaps and original blockers.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
     "E299": "BLOCKED",
     "M1_original_convergence_error_percent": 15.72
   },
-  "limits": "Trusted local staged abstract ledger, no authenticated capability isolation, complete registry, independent scientific verification, full regression, independent host or formal gate promotion."
+  "limits": "Trusted local staged abstract ledger; no physical stock mapping, full registry, direct schedule/cancel/permission envelope, full regression, independent host or formal gate promotion."
 }
