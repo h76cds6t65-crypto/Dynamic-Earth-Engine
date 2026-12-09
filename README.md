@@ -204,3 +204,5 @@ See `MACRO_VALIDATION_PRINCIPLES.md`, `docs/m0r32_fixture.md`, `docs/m0r32_gate_
 
 # M0R-33-alpha1 — measured uniform-flow exploratory comparison
 2026-12-09. Read docs/m0r33_fixture.md and docs/m0r33_gate_review.md. `python -m tools.experiment_m0r33` uses 49 transcribed USGS run rows (12 calibration/12 same-facility evaluation/25 unsupported regime retained). Frozen n ~0.010048, evaluation normalized RMSE 8.174706% vs stipulated .015 baseline 51.125114%; illustrative screen only. No independent site, source binary, full uncertainty, transient physical validation or activation. 76 selected tests pass (6 new); raw evidence retained. Macro policy unchanged; original M1/M0R28 failures and formal gates retained.
+
+M0R-34-alpha1: offline dynamic 1D Manning continuity, bounded self-convergence and unpaired independent-site range diagnostic; see docs/m0r34_gate_review.md. No activation or gate promotion.
