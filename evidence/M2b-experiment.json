@@ -1,0 +1,1271 @@
+{
+  "scenarios": [
+    {
+      "mode": "baseline",
+      "history": [
+        {
+          "op": "step",
+          "tick_ns": 250000000,
+          "status": null,
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 13,
+              "harvest_g": 4,
+              "consumed_g": 3,
+              "shortage_g": 0,
+              "work_ns": 400000000
+            },
+            "B": {
+              "grain_g": 5,
+              "harvest_g": 5,
+              "consumed_g": 4,
+              "shortage_g": 0,
+              "work_ns": 500000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "ad65019b09c86534e88a6c9e7dd43265b33cd7c90b67fb9443cd6e34479ebb7b"
+        },
+        {
+          "op": "step",
+          "tick_ns": 500000000,
+          "status": null,
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 11,
+              "harvest_g": 5,
+              "consumed_g": 6,
+              "shortage_g": 0,
+              "work_ns": 500000000
+            },
+            "B": {
+              "grain_g": 3,
+              "harvest_g": 7,
+              "consumed_g": 8,
+              "shortage_g": 0,
+              "work_ns": 700000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "2f3a6ccf95b91da54d23fe6d15759138e571424b90a741df9c6cd3cb0ec99a19"
+        },
+        {
+          "op": "step",
+          "tick_ns": 750000000,
+          "status": null,
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 8,
+              "harvest_g": 5,
+              "consumed_g": 9,
+              "shortage_g": 0,
+              "work_ns": 500000000
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 8,
+              "consumed_g": 12,
+              "shortage_g": 0,
+              "work_ns": 800000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "692b1a136572b31c12bb43d6f8b84ff9acfbaf11e376209c3c5571b8bfdac838"
+        },
+        {
+          "op": "step",
+          "tick_ns": 1000000000,
+          "status": null,
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 5,
+              "harvest_g": 5,
+              "consumed_g": 12,
+              "shortage_g": 0,
+              "work_ns": 500000000
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 9,
+              "consumed_g": 13,
+              "shortage_g": 3,
+              "work_ns": 900000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "ecf0e5e11d93d1757afe6c9e37860794dab3b6e809b84b8e74e556a30e28abe3"
+        },
+        {
+          "op": "step",
+          "tick_ns": 1250000000,
+          "status": null,
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 2,
+              "harvest_g": 5,
+              "consumed_g": 15,
+              "shortage_g": 0,
+              "work_ns": 500000000
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 10,
+              "consumed_g": 14,
+              "shortage_g": 6,
+              "work_ns": 1000000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "f439509976ab93636db272db9d3deaaeca1abb650bcf3b8e204f92bb65624ecc"
+        },
+        {
+          "op": "step",
+          "tick_ns": 1500000000,
+          "status": null,
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 0,
+              "harvest_g": 5,
+              "consumed_g": 17,
+              "shortage_g": 1,
+              "work_ns": 500000000
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 10,
+              "consumed_g": 14,
+              "shortage_g": 10,
+              "work_ns": 1000000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "24703405c6095597b0d224d1860fe7d20508ff99961fd8b88ea26bf9ec290b2d"
+        },
+        {
+          "op": "step",
+          "tick_ns": 1750000000,
+          "status": null,
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 0,
+              "harvest_g": 5,
+              "consumed_g": 17,
+              "shortage_g": 4,
+              "work_ns": 500000000
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 11,
+              "consumed_g": 15,
+              "shortage_g": 13,
+              "work_ns": 1100000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "57c31d7fada1d30a858675879d1656d927cb1eb77ff038c4879c77d1d72e898a"
+        },
+        {
+          "op": "step",
+          "tick_ns": 2000000000,
+          "status": null,
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 0,
+              "harvest_g": 5,
+              "consumed_g": 17,
+              "shortage_g": 7,
+              "work_ns": 500000000
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 12,
+              "consumed_g": 16,
+              "shortage_g": 16,
+              "work_ns": 1200000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "5e44d5320b8455803c84add53a1f28345e90669e8d487e4f3314061d0dd7de7b"
+        }
+      ],
+      "checkpoint": "df7467321ee5d13bb132c9ff2ef3cd333ec166dc0b8e7ef13f09904998b2907d"
+    },
+    {
+      "mode": "trade",
+      "history": [
+        {
+          "op": "offer",
+          "tick_ns": 0,
+          "status": "OFFERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 4,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 12,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "grain_g": 4,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "bfd3fc1a1bbfd313593bec83952c5396bc022c2a4b790c56f1e339eec8c513db"
+        },
+        {
+          "op": "accept",
+          "tick_ns": 0,
+          "status": "ACCEPTED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 4,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 3
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 12,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "grain_g": 4,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "a0e39fb1bdefe0efd368797c31a03137ada0a2a206b42a22b87c45976b665a11"
+        },
+        {
+          "op": "dispatch",
+          "tick_ns": 0,
+          "status": "IN_TRANSIT",
+          "cargo_g": 4,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 3
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 8,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "grain_g": 4,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "174dd96b2a274ab6314f8dc45f2ae773c79592c3fcb986735fc1df75e7bfff90"
+        },
+        {
+          "op": "step",
+          "tick_ns": 250000000,
+          "status": "IN_TRANSIT",
+          "cargo_g": 4,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 3
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 8,
+              "harvest_g": 3,
+              "consumed_g": 3,
+              "shortage_g": 0,
+              "work_ns": 300000000
+            },
+            "B": {
+              "grain_g": 6,
+              "harvest_g": 6,
+              "consumed_g": 4,
+              "shortage_g": 0,
+              "work_ns": 600000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "10543f2e83881d258de383883d22458591e90b74063ca8b13ef39c6fd86f4ba6"
+        },
+        {
+          "op": "step",
+          "tick_ns": 500000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 6,
+              "harvest_g": 4,
+              "consumed_g": 6,
+              "shortage_g": 0,
+              "work_ns": 400000000
+            },
+            "B": {
+              "grain_g": 8,
+              "harvest_g": 8,
+              "consumed_g": 8,
+              "shortage_g": 0,
+              "work_ns": 800000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "5d89c1d4da4209ef877eb03ce32696cfd1482fe1a32e8c8dc8c366ea4b020635"
+        },
+        {
+          "op": "step",
+          "tick_ns": 750000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 3,
+              "harvest_g": 4,
+              "consumed_g": 9,
+              "shortage_g": 0,
+              "work_ns": 400000000
+            },
+            "B": {
+              "grain_g": 5,
+              "harvest_g": 9,
+              "consumed_g": 12,
+              "shortage_g": 0,
+              "work_ns": 900000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "0bf9026be9e9dc409b9455d9e1e884faec8d6a0690fe80ebdf98893b844b3b32"
+        },
+        {
+          "op": "step",
+          "tick_ns": 1000000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 0,
+              "harvest_g": 4,
+              "consumed_g": 12,
+              "shortage_g": 0,
+              "work_ns": 400000000
+            },
+            "B": {
+              "grain_g": 2,
+              "harvest_g": 10,
+              "consumed_g": 16,
+              "shortage_g": 0,
+              "work_ns": 1000000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "bc0e3ba95e77835ae32c9c6c4ba44bf9e7893028b8c6819a479bef6874792430"
+        },
+        {
+          "op": "step",
+          "tick_ns": 1250000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 0,
+              "harvest_g": 4,
+              "consumed_g": 12,
+              "shortage_g": 3,
+              "work_ns": 400000000
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 11,
+              "consumed_g": 19,
+              "shortage_g": 1,
+              "work_ns": 1100000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "05592efb088069e7986af8e2e8255677affed28ff8aadba6861723340c244798"
+        },
+        {
+          "op": "step",
+          "tick_ns": 1500000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 0,
+              "harvest_g": 4,
+              "consumed_g": 12,
+              "shortage_g": 6,
+              "work_ns": 400000000
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 11,
+              "consumed_g": 19,
+              "shortage_g": 5,
+              "work_ns": 1100000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "3a2da916408037897c623784278e35d2301a99b7e9e43675a884b2ce0e4e4430"
+        },
+        {
+          "op": "step",
+          "tick_ns": 1750000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 0,
+              "harvest_g": 4,
+              "consumed_g": 12,
+              "shortage_g": 9,
+              "work_ns": 400000000
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 12,
+              "consumed_g": 20,
+              "shortage_g": 8,
+              "work_ns": 1200000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "eb6e75661c22f5bcd7db3c1d927157e8ccd959e6450a16ac596eb9646b7174c9"
+        },
+        {
+          "op": "step",
+          "tick_ns": 2000000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 0,
+              "harvest_g": 4,
+              "consumed_g": 12,
+              "shortage_g": 12,
+              "work_ns": 400000000
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 13,
+              "consumed_g": 21,
+              "shortage_g": 11,
+              "work_ns": 1300000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "4bfb7639900163179cd9d76336d2d694bf12a5c999a30b7b1028710e0e9b485f"
+        }
+      ],
+      "checkpoint": "4d3daac057579aeb38f73a7c00a614cf0c1d7832a76ff0c8094514e24f351c72"
+    },
+    {
+      "mode": "flood_hold",
+      "history": [
+        {
+          "op": "offer",
+          "tick_ns": 0,
+          "status": "OFFERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 4,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 12,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "grain_g": 4,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "bfd3fc1a1bbfd313593bec83952c5396bc022c2a4b790c56f1e339eec8c513db"
+        },
+        {
+          "op": "accept",
+          "tick_ns": 0,
+          "status": "ACCEPTED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 4,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 3
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 12,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "grain_g": 4,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "a0e39fb1bdefe0efd368797c31a03137ada0a2a206b42a22b87c45976b665a11"
+        },
+        {
+          "op": "dispatch",
+          "tick_ns": 0,
+          "status": "IN_TRANSIT",
+          "cargo_g": 4,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 3
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 8,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "grain_g": 4,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "174dd96b2a274ab6314f8dc45f2ae773c79592c3fcb986735fc1df75e7bfff90"
+        },
+        {
+          "op": "sea_level",
+          "tick_ns": 0,
+          "status": "IN_TRANSIT",
+          "cargo_g": 4,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 3
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 8,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "grain_g": 4,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "ad2da4021c609e378eb0f5d0b9a6fcf7c2e27284780befae74c75bac25775eaa"
+        },
+        {
+          "op": "step",
+          "tick_ns": 250000000,
+          "status": "IN_TRANSIT",
+          "cargo_g": 4,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 3
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 5,
+              "harvest_g": 0,
+              "consumed_g": 3,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 0,
+              "work_ns": 0
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "27adb4e5f85bd02c380351a52f7caffdd20c5bb79eee9353ea54d396ba6a8e16"
+        },
+        {
+          "op": "step",
+          "tick_ns": 500000000,
+          "status": "HELD",
+          "cargo_g": 4,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 3
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 2,
+              "harvest_g": 0,
+              "consumed_g": 6,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 4,
+              "work_ns": 0
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "7e5f099833cc4f2c31007709ff195b7e8ea37d9c083ec51defc6f6dbd59de5de"
+        },
+        {
+          "op": "sea_level",
+          "tick_ns": 500000000,
+          "status": "HELD",
+          "cargo_g": 4,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 3
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "villages": {
+            "A": {
+              "grain_g": 2,
+              "harvest_g": 0,
+              "consumed_g": 6,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 4,
+              "work_ns": 0
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "3467d3b4975bfc3aa6c392319fc4dcd9e5c1276bb0aaea3579155810152816ec"
+        },
+        {
+          "op": "step",
+          "tick_ns": 750000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 5,
+              "harvest_g": 6,
+              "consumed_g": 9,
+              "shortage_g": 0,
+              "work_ns": 600000000
+            },
+            "B": {
+              "grain_g": 8,
+              "harvest_g": 8,
+              "consumed_g": 8,
+              "shortage_g": 4,
+              "work_ns": 800000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "853dca44b73469ae6a0aecdccb198bf1f9162cb94a54c4f1d237e9160fa1c9bc"
+        },
+        {
+          "op": "step",
+          "tick_ns": 1000000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 8,
+              "harvest_g": 12,
+              "consumed_g": 12,
+              "shortage_g": 0,
+              "work_ns": 1200000000
+            },
+            "B": {
+              "grain_g": 12,
+              "harvest_g": 16,
+              "consumed_g": 12,
+              "shortage_g": 4,
+              "work_ns": 1600000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "ac38d31a91510018090395a440fde883bb17ad6ac5edd9d37480d3bd7424a291"
+        },
+        {
+          "op": "step",
+          "tick_ns": 1250000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 11,
+              "harvest_g": 18,
+              "consumed_g": 15,
+              "shortage_g": 0,
+              "work_ns": 1800000000
+            },
+            "B": {
+              "grain_g": 16,
+              "harvest_g": 24,
+              "consumed_g": 16,
+              "shortage_g": 4,
+              "work_ns": 2400000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "bd4f28681fef2188eb11ac365f81da514b5036efcbad31ecd7a62340bbe6f59c"
+        },
+        {
+          "op": "step",
+          "tick_ns": 1500000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 14,
+              "harvest_g": 24,
+              "consumed_g": 18,
+              "shortage_g": 0,
+              "work_ns": 2400000000
+            },
+            "B": {
+              "grain_g": 20,
+              "harvest_g": 32,
+              "consumed_g": 20,
+              "shortage_g": 4,
+              "work_ns": 3200000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "40ce645c3a33b3319da1d3f731f8ba6ad11b3f408595bbcbe0fb849d1b4507e1"
+        },
+        {
+          "op": "step",
+          "tick_ns": 1750000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 17,
+              "harvest_g": 30,
+              "consumed_g": 21,
+              "shortage_g": 0,
+              "work_ns": 3000000000
+            },
+            "B": {
+              "grain_g": 24,
+              "harvest_g": 40,
+              "consumed_g": 24,
+              "shortage_g": 4,
+              "work_ns": 4000000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "0ef4c9c1a8fb3632d2605534be9e4db8bec036432630e7973da7e96bbbd70043"
+        },
+        {
+          "op": "step",
+          "tick_ns": 2000000000,
+          "status": "DELIVERED",
+          "cargo_g": 0,
+          "reserved_g": {
+            "A": 0,
+            "B": 0
+          },
+          "reserved_tokens": {
+            "A": 0,
+            "B": 0
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "villages": {
+            "A": {
+              "grain_g": 20,
+              "harvest_g": 36,
+              "consumed_g": 24,
+              "shortage_g": 0,
+              "work_ns": 3600000000
+            },
+            "B": {
+              "grain_g": 28,
+              "harvest_g": 48,
+              "consumed_g": 28,
+              "shortage_g": 4,
+              "work_ns": 4800000000
+            }
+          },
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "5de6bc8483ef7eb336acbe32fb9e4ff4e51a1cc7987cce6d8d0c116b07fcf119"
+        }
+      ],
+      "checkpoint": "e2a98fe07c97fcb33bf839f845fdcf723dc3f71c17f67ffe0b571bfb6cdb99c1"
+    }
+  ],
+  "benchmark": {
+    "workload": "64 synthetic contract summary rows, not an executable world; 2000 calls per run",
+    "pairs": [
+      {
+        "reference": 0.068301794,
+        "one_pass": 0.029230067
+      },
+      {
+        "one_pass": 0.029354953,
+        "reference": 0.064277394
+      },
+      {
+        "reference": 0.064647752,
+        "one_pass": 0.028937966
+      },
+      {
+        "one_pass": 0.029608206,
+        "reference": 0.063839979
+      },
+      {
+        "reference": 0.063666882,
+        "one_pass": 0.029173985
+      }
+    ],
+    "median": {
+      "reference": 0.064277394,
+      "one_pass": 0.029230067
+    },
+    "result_hash": "9475180ab5f2a7ab654f05365520c42e652b123ab773e9299c522146ddda4a43",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "scope": "same-process isolated helper; not fresh process, peak memory or whole-world timing"
+  }
+}

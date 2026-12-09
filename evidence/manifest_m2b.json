@@ -1,0 +1,50 @@
+{
+  "version": "M2b-alpha1",
+  "schema": 13,
+  "prior_archive_sha256": "2365dfc00feae9b03e8993eb1ed88b0e163e8a5edf1de7e358cf8b2b4f435220",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "tests": {
+    "target01": 24,
+    "full_run_incomplete_ok_lines": 273,
+    "part1": 147,
+    "part2": 117,
+    "target02": 28,
+    "final_total": 292
+  },
+  "formal_E": "NOT_RUN",
+  "formal_PLAY": "NOT_RUN",
+  "benchmark": {
+    "workload": "64 synthetic contract summary rows, not an executable world; 2000 calls per run",
+    "pairs": [
+      {
+        "reference": 0.068301794,
+        "one_pass": 0.029230067
+      },
+      {
+        "one_pass": 0.029354953,
+        "reference": 0.064277394
+      },
+      {
+        "reference": 0.064647752,
+        "one_pass": 0.028937966
+      },
+      {
+        "one_pass": 0.029608206,
+        "reference": 0.063839979
+      },
+      {
+        "reference": 0.063666882,
+        "one_pass": 0.029173985
+      }
+    ],
+    "median": {
+      "reference": 0.064277394,
+      "one_pass": 0.029230067
+    },
+    "result_hash": "9475180ab5f2a7ab654f05365520c42e652b123ab773e9299c522146ddda4a43",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "scope": "same-process isolated helper; not fresh process, peak memory or whole-world timing"
+  }
+}

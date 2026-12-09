@@ -1,0 +1,56 @@
+"""Bounded synthetic two-settlement economy; not agronomic or demographic calibration."""
+from src import village_natural as hyd
+from src.natural import need,bounded
+from src.m0 import digest
+from src import logistics as trade
+CYCLE=250_000_000
+WORK=100_000_000
+WATER=2_000_000_000  # ng, 2 g
+FOOD=1  # g dry grain per crop unit and per person per cycle
+INTAKE='r2c2'
+# fixed initial membership; named residents are a subset, not additional people.
+SPEC={'A':(3,'alice','r2c2',12),'B':(4,'bob','r2c3',4)}
+
+def genesis():
+    return dict(next_tick=CYCLE,cycles=0,villages={k:dict(population=p,named=[actor],plot=plot,grain_g=food,harvest_g=0,consumed_g=0,shortage_g=0,work_ns=0,irrigation_ng=0) for k,(p,actor,plot,food) in SPEC.items()})
+
+def verify(c,n,tick,t):
+    need(type(c['cycles']) is int and c['cycles']==tick//CYCLE and c['next_tick']==(c['cycles']+1)*CYCLE,'civil clock mismatch')
+    need(set(c['villages'])==set(SPEC),'settlement registry')
+    for k,(p,actor,plot,initial) in SPEC.items():
+        v=c['villages'][k];need(v['population']==p and v['named']==[actor] and len(v['named'])<=p and v['plot']==plot,'population/plot registry')
+        for f in ('grain_g','harvest_g','consumed_g','shortage_g','work_ns','irrigation_ng'):bounded(v[f])
+        need(v['grain_g']==initial+v['harvest_g']-v['consumed_g']+trade.net_grain(t,k),'grain ledger')
+        need(v['consumed_g']+v['shortage_g']==p*FOOD*c['cycles'],'food demand ledger')
+        need(v['work_ns']==v['harvest_g']*WORK//FOOD and v['work_ns']<=p*CYCLE*c['cycles'],'labor ledger')
+        need(v['irrigation_ng']==v['harvest_g']*WATER//FOOD,'irrigation recipe')
+    need(sum(v['irrigation_ng'] for v in c['villages'].values())==n['irrigation_out_ng'],'cross-domain water ledger')
+
+def check_interval(c,start,end):
+    need(c['next_tick']==(start//CYCLE+1)*CYCLE and start<end<=c['next_tick'],'split at civil boundary')
+
+def allocate(demand,capacity):
+    total=sum(demand.values());capacity=min(total,capacity)
+    if not total:return dict.fromkeys(demand,0)
+    result={k:capacity*v//total for k,v in demand.items()}
+    for k in sorted(demand,key=lambda k:(-(capacity*demand[k]%total),k))[:capacity-sum(result.values())]:result[k]+=1
+    return result
+
+def cycle(c,n,tick,t):
+    need(tick==c['next_tick'],'civil deadline')
+    hyd.verify(n,tick)
+    # prior civil tick verification; natural time has already advanced to deadline.
+    verify(c,n,tick-1,t)
+    sea=set(n['sea']);stock=n['water_ng'][INTAKE]
+    available=0 if INTAKE in sea else max(0,stock-int(bool(n['suspended_ng'][INTAKE])))
+    demand={k:(0 if v['plot'] in sea else v['population']*(CYCLE//WORK)-trade.jobs(t,k,tick-CYCLE)) for k,v in c['villages'].items()}
+    shares=allocate(demand,available//WATER);used=sum(shares.values())*WATER
+    n['water_ng'][INTAKE]-=used;n['irrigation_out_ng']=bounded(n['irrigation_out_ng']+used)
+    rows={}
+    for k,v in c['villages'].items():
+        harvested=shares[k]*FOOD;required=v['population']*FOOD;served=min(required,v['grain_g']+harvested-trade.reserved_grain(t,k))
+        v['grain_g']+=harvested-served;v['harvest_g']+=harvested;v['consumed_g']+=served;v['shortage_g']+=required-served;v['work_ns']+=shares[k]*WORK;v['irrigation_ng']+=shares[k]*WATER
+        rows[k]=dict(harvest_g=harvested,consumed_g=served,shortage_g=required-served,work_ns=shares[k]*WORK,irrigation_ng=shares[k]*WATER,plot_flooded=v['plot'] in sea)
+    c['cycles']+=1;c['next_tick']+=CYCLE
+    hyd.verify(n,tick);verify(c,n,tick,t)
+    return dict(status='APPLIED',module='C01/C04/C05/C06:synthetic-cycle-v1',tick=tick,water_sink_ng=used,dry_biomass_source_g=sum(shares.values())*FOOD,food_sink_g=sum(x['consumed_g'] for x in rows.values()),intake_flooded=INTAKE in sea,villages=rows,state_hash=digest(c))
