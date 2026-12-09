@@ -1,0 +1,14 @@
+test_constant (test_m1e_reconstruction.Reconstruction.test_constant) ... ok
+test_coupled (test_m1e_reconstruction.Reconstruction.test_coupled) ... ok
+test_legacy (test_m1e_reconstruction.Reconstruction.test_legacy) ... ok
+test_parent_means (test_m1e_reconstruction.Reconstruction.test_parent_means) ... ok
+test_planar (test_m1e_reconstruction.Reconstruction.test_planar) ... ok
+test_reference (test_m1e_reconstruction.Reconstruction.test_reference) ... ok
+test_rest (test_m1e_reconstruction.Reconstruction.test_rest) ... ok
+test_weight (test_m1e_reconstruction.Reconstruction.test_weight) ... ok
+test_weighted_flux (test_m1e_reconstruction.Reconstruction.test_weighted_flux) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.096s
+
+OK

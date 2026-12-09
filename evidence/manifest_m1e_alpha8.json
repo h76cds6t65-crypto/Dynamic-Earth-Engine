@@ -1,0 +1,22 @@
+{
+  "parent": "c22e5a4eb1e1948b447d3e640131576f3ca20a15",
+  "parent_zip_sha256": "0ce9d1899e8133e741940f28400bf87f328fe66b91b8319e6c27880797f498c7",
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "fixture": "docs/m1e_alpha8_fixture.md",
+  "target_run01": "8/9 FAIL",
+  "target_run02": "9/9 PASS",
+  "regression": "441/441 same-host",
+  "commands": [
+    "python -m tools.experiment_shore_reconstruction",
+    "python -m unittest discover -s tests -p test_m1e_reconstruction.py -v"
+  ],
+  "formal": "NOT_RUN",
+  "candidate": "REJECTED_SCREEN",
+  "sources": {
+    "src/shore_reconstruction.py": "5b4c130f0b5b7e491e398f20023183e975aa38eb4f3b4d733713c6cd723e65c7",
+    "tools/experiment_shore_reconstruction.py": "35ae4fef0c7730c10dbc65f430544e3a522d1b3782b106469f0647280483bcd9",
+    "tests/test_m1e_reconstruction.py": "37f980feb06e861d580ba35a62eee5bc47f5f4f97f090de583e8fefb775c4072",
+    "docs/m1e_alpha8_fixture.md": "5f1af399d5ec1f0e67719288ea6f573bbc55fb06a654f710bda42b77b159eaab"
+  }
+}

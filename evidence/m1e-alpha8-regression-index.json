@@ -1,0 +1,132 @@
+[
+  {
+    "module": "test_alpha2.py",
+    "exit": 0,
+    "count": 16
+  },
+  {
+    "module": "test_alpha3.py",
+    "exit": 0,
+    "count": 23
+  },
+  {
+    "module": "test_alpha4.py",
+    "exit": 0,
+    "count": 29
+  },
+  {
+    "module": "test_alpha5.py",
+    "exit": 0,
+    "count": 17
+  },
+  {
+    "module": "test_m0.py",
+    "exit": 0,
+    "count": 16
+  },
+  {
+    "module": "test_m1b.py",
+    "exit": 0,
+    "count": 14
+  },
+  {
+    "module": "test_m1c_surface.py",
+    "exit": 0,
+    "count": 14
+  },
+  {
+    "module": "test_m1c_world.py",
+    "exit": 0,
+    "count": 18
+  },
+  {
+    "module": "test_m1d_sediment.py",
+    "exit": 0,
+    "count": 10
+  },
+  {
+    "module": "test_m1d_world.py",
+    "exit": 0,
+    "count": 14
+  },
+  {
+    "module": "test_m1e.py",
+    "exit": 0,
+    "count": 13
+  },
+  {
+    "module": "test_m1e_coastal.py",
+    "exit": 0,
+    "count": 20
+  },
+  {
+    "module": "test_m1e_rate.py",
+    "exit": 0,
+    "count": 16
+  },
+  {
+    "module": "test_m1e_reconstruction.py",
+    "exit": 0,
+    "count": 9
+  },
+  {
+    "module": "test_m1e_refinement.py",
+    "exit": 0,
+    "count": 15
+  },
+  {
+    "module": "test_m1e_spatial.py",
+    "exit": 0,
+    "count": 19
+  },
+  {
+    "module": "test_m1e_transport_geometry.py",
+    "exit": 0,
+    "count": 9
+  },
+  {
+    "module": "test_m1e_wetdry.py",
+    "exit": 0,
+    "count": 10
+  },
+  {
+    "module": "test_m2a_villages.py",
+    "exit": 0,
+    "count": 21
+  },
+  {
+    "module": "test_m2b_logistics.py",
+    "exit": 0,
+    "count": 28
+  },
+  {
+    "module": "test_m2c_demography.py",
+    "exit": 0,
+    "count": 23
+  },
+  {
+    "module": "test_m2c_health.py",
+    "exit": 0,
+    "count": 24
+  },
+  {
+    "module": "test_m2d_land.py",
+    "exit": 0,
+    "count": 29
+  },
+  {
+    "module": "test_m2e_road.py",
+    "exit": 0,
+    "count": 18
+  },
+  {
+    "module": "test_m2f_profiles.py",
+    "exit": 0,
+    "count": 12
+  },
+  {
+    "module": "test_recovery.py",
+    "exit": 0,
+    "count": 4
+  }
+]
