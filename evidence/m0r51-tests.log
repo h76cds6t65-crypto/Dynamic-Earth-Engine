@@ -1,0 +1,17 @@
+test_all_dry (test_m0r_swe_topography.Topography.test_all_dry) ... ok
+test_dry_barrier (test_m0r_swe_topography.Topography.test_dry_barrier) ... ok
+test_dynamic_smoke (test_m0r_swe_topography.Topography.test_dynamic_smoke) ... ok
+test_flat_face_reuse (test_m0r_swe_topography.Topography.test_flat_face_reuse) ... ok
+test_invalid (test_m0r_swe_topography.Topography.test_invalid) ... ok
+test_replay (test_m0r_swe_topography.Topography.test_replay) ... ok
+test_wet_lake (test_m0r_swe_topography.Topography.test_wet_lake) ... ok
+test_equal_state_flux (test_m0r_swe_reference.ReferenceTests.test_equal_state_flux) ... ok
+test_immutable_bound_candidate (test_m0r_swe_reference.ReferenceTests.test_immutable_bound_candidate) ... ok
+test_invalid_inputs (test_m0r_swe_reference.ReferenceTests.test_invalid_inputs) ... ok
+test_mesh_screen (test_m0r_swe_reference.ReferenceTests.test_mesh_screen) ... ok
+test_reference_integrals (test_m0r_swe_reference.ReferenceTests.test_reference_integrals) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.168s
+
+OK
