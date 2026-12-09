@@ -1,0 +1,21 @@
+test_crash (test_m1e_rate.Integration.test_crash) ... ok
+test_event_boundary (test_m1e_rate.Integration.test_event_boundary) ... ok
+test_no_migration (test_m1e_rate.Integration.test_no_migration) ... ok
+test_recover (test_m1e_rate.Integration.test_recover) ... ok
+test_replay (test_m1e_rate.Integration.test_replay) ... ok
+test_adaptive (test_m1e_rate.Rate.test_adaptive) ... ok
+test_bad_balance (test_m1e_rate.Rate.test_bad_balance) ... ok
+test_bed_limited (test_m1e_rate.Rate.test_bed_limited) ... ok
+test_cache_equal (test_m1e_rate.Rate.test_cache_equal) ... ok
+test_dry_deposit (test_m1e_rate.Rate.test_dry_deposit) ... ok
+test_invalid_face (test_m1e_rate.Rate.test_invalid_face) ... ok
+test_manufactured_rate (test_m1e_rate.Rate.test_manufactured_rate) ... ok
+test_random (test_m1e_rate.Rate.test_random) ... ok
+test_settling_analytic (test_m1e_rate.Rate.test_settling_analytic) ... ok
+test_step_cap_atomic (test_m1e_rate.Rate.test_step_cap_atomic) ... ok
+test_tamper (test_m1e_rate.Rate.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.959s
+
+OK

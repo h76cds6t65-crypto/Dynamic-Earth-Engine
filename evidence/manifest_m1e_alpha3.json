@@ -1,0 +1,30 @@
+{
+  "version": "M1e-alpha3",
+  "prior_archive_sha256": "4fc4e3d031798e5029a372afada97b4a2ddf5639d61066179e8fd81008c8c7c3",
+  "prior_files_verified": 156,
+  "prior_root_copies": [
+    "docs/m1e_alpha2_README.md",
+    "docs/m1e_alpha2_SHA256SUMS.txt"
+  ],
+  "v011_baseline_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "tests": {
+    "target": 16,
+    "full": 223,
+    "failed": 0,
+    "full_seconds": 26.562
+  },
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "sqlite": "3.46.1",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "manufactured": "PASS",
+  "coupled_spatial": "FAIL: preregistered criterion",
+  "formal_E": "NOT_RUN",
+  "formal_PLAY": "NOT_RUN",
+  "full_M0_M1": "OPEN",
+  "M2": "NOT_ADMITTED",
+  "comparison": "evidence/M1e-alpha3-comparison.json",
+  "diagnostic": "evidence/M1e-alpha3-diagnostic.json",
+  "same_host": true
+}

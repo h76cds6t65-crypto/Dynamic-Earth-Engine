@@ -1,0 +1,72 @@
+{
+  "legacy": [
+    {
+      "factor": 1,
+      "eroded_ng": 166242883633594,
+      "deposited_ng": 0,
+      "advective_export_ng": 18385344694258,
+      "coast_export_ng": 0,
+      "sea_in_ng": 0,
+      "sea_out_ng": 1511550372834201,
+      "sediment_out_ng": 18385344694258,
+      "final_ocean_cells": 3
+    },
+    {
+      "factor": 2,
+      "eroded_ng": 343719288437425,
+      "deposited_ng": 29027557606594,
+      "advective_export_ng": 73282647533019,
+      "coast_export_ng": 0,
+      "sea_in_ng": 0,
+      "sea_out_ng": 2541706653649457,
+      "sediment_out_ng": 73282647533019,
+      "final_ocean_cells": 12
+    },
+    {
+      "factor": 4,
+      "eroded_ng": 711397894193613,
+      "deposited_ng": 278514080399556,
+      "advective_export_ng": 156318978837172,
+      "coast_export_ng": 0,
+      "sea_in_ng": 0,
+      "sea_out_ng": 3570884650607476,
+      "sediment_out_ng": 156318978837172,
+      "final_ocean_cells": 48
+    }
+  ],
+  "candidate": [
+    {
+      "factor": 1,
+      "eroded_ng": 166242883633594,
+      "deposited_ng": 335423843854,
+      "advective_export_ng": 18371141569777,
+      "coast_export_ng": 0,
+      "sea_in_ng": 0,
+      "sea_out_ng": 1511550372834201,
+      "sediment_out_ng": 18371141569777,
+      "final_ocean_cells": 3
+    },
+    {
+      "factor": 2,
+      "eroded_ng": 170453333274319,
+      "deposited_ng": 310148979513,
+      "advective_export_ng": 38950410911762,
+      "coast_export_ng": 0,
+      "sea_in_ng": 0,
+      "sea_out_ng": 2539016516762278,
+      "sediment_out_ng": 38950410911762,
+      "final_ocean_cells": 12
+    },
+    {
+      "factor": 4,
+      "eroded_ng": 174850488483812,
+      "deposited_ng": 317158908068,
+      "advective_export_ng": 69565046744371,
+      "coast_export_ng": 0,
+      "sea_in_ng": 0,
+      "sea_out_ng": 3557814194956682,
+      "sediment_out_ng": 69565046744371,
+      "final_ocean_cells": 48
+    }
+  ]
+}

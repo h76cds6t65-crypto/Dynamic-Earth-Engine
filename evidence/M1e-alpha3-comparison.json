@@ -1,0 +1,465 @@
+{
+  "uniform": [
+    {
+      "factor": 1,
+      "dt_ns": 250000000,
+      "eroded_ng": 625000000000,
+      "expected_ng": 625000000000,
+      "rate_kg_s": 2.5,
+      "residual_ng": 0
+    },
+    {
+      "factor": 2,
+      "dt_ns": 62500000,
+      "eroded_ng": 156250000000,
+      "expected_ng": 156250000000,
+      "rate_kg_s": 2.5,
+      "residual_ng": 0
+    },
+    {
+      "factor": 4,
+      "dt_ns": 15625000,
+      "eroded_ng": 39062500000,
+      "expected_ng": 39062500000,
+      "rate_kg_s": 2.5,
+      "residual_ng": 0
+    }
+  ],
+  "settling": [
+    {
+      "factor": 1,
+      "dt_ns": 250000000,
+      "suspended_ng": 22592197265625,
+      "analytical_ng": 22620935450898.99,
+      "error_kg": 0.028738185273988283,
+      "residual_ng": 0
+    },
+    {
+      "factor": 2,
+      "dt_ns": 62500000,
+      "suspended_ng": 22613837929800,
+      "analytical_ng": 22620935450898.99,
+      "error_kg": 0.007097521098988281,
+      "residual_ng": 0
+    },
+    {
+      "factor": 4,
+      "dt_ns": 15625000,
+      "suspended_ng": 22619166430400,
+      "analytical_ng": 22620935450898.99,
+      "error_kg": 0.0017690204989882813,
+      "residual_ng": 0
+    }
+  ],
+  "legacy": [
+    {
+      "factor": 1,
+      "cells": 25,
+      "steps": 4,
+      "dt_ns": 250000000,
+      "seconds": 0.004191276000028665,
+      "water_ng": 44488669627165799,
+      "sediment_export_ng": 18385344694258,
+      "mean_abs_bed_mm": 4.64,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "state_hash": "dfd528bac700b662db27f0b81aff36a3bfed553ebc6cda8512dd4bf1fc693b76"
+    },
+    {
+      "factor": 2,
+      "cells": 100,
+      "steps": 16,
+      "dt_ns": 62500000,
+      "seconds": 0.06444725500000459,
+      "water_ng": 43458513346350543,
+      "sediment_export_ng": 73282647533019,
+      "mean_abs_bed_mm": 8.6,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "state_hash": "1a12e6d2338d9ddb42b6caf82bef4b5490bfeb96bc9e1a7d55316d1874f85bc2"
+    },
+    {
+      "factor": 4,
+      "cells": 400,
+      "steps": 64,
+      "dt_ns": 15625000,
+      "seconds": 1.0614038960000016,
+      "water_ng": 42429335349392524,
+      "sediment_export_ng": 156318978837172,
+      "mean_abs_bed_mm": 11.545,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "state_hash": "bf85a56e5241b5f647b3ed6aca88d5b50109af33e18f8e98343f5a6ee170a43c"
+    }
+  ],
+  "candidate": [
+    {
+      "factor": 1,
+      "cells": 25,
+      "steps": 4,
+      "dt_ns": 250000000,
+      "seconds": 0.0029561469999634937,
+      "water_ng": 44488669627165799,
+      "sediment_export_ng": 18371141569777,
+      "mean_abs_bed_mm": 4.64,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "state_hash": "c07a174eccde91f3e148e54d7c0fe252b6f42b5cb88b4b5e1feb115c7dbb68d1",
+      "receipt_hash": "13b557a5853ece1a3a07b6a1653d8570cc97f7188b6a29944092cb2464a25019"
+    },
+    {
+      "factor": 2,
+      "cells": 100,
+      "steps": 16,
+      "dt_ns": 62500000,
+      "seconds": 0.04751916700001857,
+      "water_ng": 43461203483237722,
+      "sediment_export_ng": 38950410911762,
+      "mean_abs_bed_mm": 4.97,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "state_hash": "155b45b9309bda93193010df42c820eaec4b5365b12238965583e8469afebe6b",
+      "receipt_hash": "8fdd6eb1d5e4d6dde5a41adb46aa94e6522658d155dda15a14dbbcfd7926b4ca"
+    },
+    {
+      "factor": 4,
+      "cells": 400,
+      "steps": 64,
+      "dt_ns": 15625000,
+      "seconds": 0.844518540000081,
+      "water_ng": 42442405805043318,
+      "sediment_export_ng": 69565046744371,
+      "mean_abs_bed_mm": 5.12,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "state_hash": "8a1a90536e859bbd02446dcd35dd8dc80581f4b7e56c977404cf0b6d63e8b196",
+      "receipt_hash": "6212354023d9c8c03214e3f4f40731e3218bb5e3d4b85231bd69cdf24f1b4498"
+    }
+  ],
+  "diagnostic_convergence_pass": false,
+  "finest_pair_relative_difference": 0.44008646964772213,
+  "same_process": [
+    {
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.13376910799991037,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b"
+      },
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.10852502700004152,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b"
+      }
+    },
+    {
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.07713000000001102,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b"
+      },
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.1200882850000653,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b"
+      }
+    },
+    {
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.13715299799991953,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b"
+      },
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.09129448299995602,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b"
+      }
+    },
+    {
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.10155607100000452,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b"
+      },
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.1520400489999929,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b"
+      }
+    },
+    {
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.12716523900007815,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b"
+      },
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.08111071399991943,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b"
+      }
+    }
+  ],
+  "fresh_process": [
+    {
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.1850919739999881,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b",
+        "wall_s": 1.2526738529999193
+      },
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.21915182600002936,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b",
+        "wall_s": 0.9741254010000375
+      }
+    },
+    {
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.14172325800007002,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b",
+        "wall_s": 1.015199723999899
+      },
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.17890593799995713,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b",
+        "wall_s": 1.2174784649999992
+      }
+    },
+    {
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.17538196600003175,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b",
+        "wall_s": 0.9688452699999743
+      },
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.13982882599998447,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b",
+        "wall_s": 0.8574226740000768
+      }
+    },
+    {
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.11940763799998422,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b",
+        "wall_s": 0.8579461520000677
+      },
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.16750069700003678,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b",
+        "wall_s": 0.8618359829999918
+      }
+    },
+    {
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.1661168649999354,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b",
+        "wall_s": 0.9478350219999356
+      },
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "steps": 8,
+        "dt_ns": 15625000,
+        "seconds": 0.15770083400002477,
+        "water_ng": 45276595986074334,
+        "sediment_export_ng": 2787596304669,
+        "mean_abs_bed_mm": 0.805,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "state_hash": "b8cfb9404b8a24038896ce60a9893dd884682d63f01944ef96cfb73fc252f7d7",
+        "receipt_hash": "bef174260f6092cc9a60acbc2c3a8ab6104ad3f6dc12fd158f8fe0c8a9fa569b",
+        "wall_s": 0.984114298999998
+      }
+    }
+  ],
+  "medians": {
+    "True": {
+      "same_process": 0.09129448299995602,
+      "fresh_process_wall": 0.9741254010000375
+    },
+    "False": {
+      "same_process": 0.13376910799991037,
+      "fresh_process_wall": 0.9688452699999743
+    }
+  }
+}
