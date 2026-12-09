@@ -1,0 +1,49 @@
+test_budget (test_m0r_due_envelope.DueEnvelope.test_budget) ... ok
+test_earlier_receipt_mutation (test_m0r_due_envelope.DueEnvelope.test_earlier_receipt_mutation) ... ok
+test_empty (test_m0r_due_envelope.DueEnvelope.test_empty) ... ok
+test_faults (test_m0r_due_envelope.DueEnvelope.test_faults) ... ok
+test_invalid_rows (test_m0r_due_envelope.DueEnvelope.test_invalid_rows) ... ok
+test_order_conflict (test_m0r_due_envelope.DueEnvelope.test_order_conflict) ... ok
+test_reference_copy (test_m0r_due_envelope.DueEnvelope.test_reference_copy) ... ok
+test_second_failure (test_m0r_due_envelope.DueEnvelope.test_second_failure) ... ok
+test_world_rollback_retry_reopen (test_m0r_due_envelope.DueEnvelope.test_world_rollback_retry_reopen) ... ok
+test_legacy_does_not_use_new_entries (test_m0r_land_population.OwnerTests.test_legacy_does_not_use_new_entries) ... ok
+test_map_budget_reject (test_m0r_land_population.OwnerTests.test_map_budget_reject) ... ok
+test_map_db_rollback (test_m0r_land_population.OwnerTests.test_map_db_rollback) ... ok
+test_map_postcheck_reject (test_m0r_land_population.OwnerTests.test_map_postcheck_reject) ... ok
+test_population_db_rollback (test_m0r_land_population.OwnerTests.test_population_db_rollback) ... ok
+test_population_overflow_no_partial_mutation (test_m0r_land_population.OwnerTests.test_population_overflow_no_partial_mutation) ... ok
+test_population_postcheck (test_m0r_land_population.OwnerTests.test_population_postcheck) ... ok
+test_real_sequences_and_entry_calls (test_m0r_land_population.OwnerTests.test_real_sequences_and_entry_calls) ... ok
+test_build_and_budget (test_m3a_delegation.DelegationTests.test_build_and_budget) ... ok
+test_crash_before_after (test_m3a_delegation.DelegationTests.test_crash_before_after) ... ok
+test_due_order_equivalence (test_m3a_delegation.DelegationTests.test_due_order_equivalence) ... ok
+test_foreign_revoke_and_rotation (test_m3a_delegation.DelegationTests.test_foreign_revoke_and_rotation) ... ok
+test_gross_budget_and_no_retry (test_m3a_delegation.DelegationTests.test_gross_budget_and_no_retry) ... ok
+test_no_event_equivalence (test_m3a_delegation.DelegationTests.test_no_event_equivalence) ... ok
+test_order_and_owner_conflict (test_m3a_delegation.DelegationTests.test_order_and_owner_conflict) ... ok
+test_outbox (test_m3a_delegation.DelegationTests.test_outbox) ... ok
+test_owner_equivalent (test_m3a_delegation.DelegationTests.test_owner_equivalent) ... ok
+test_reject_unauthorized_and_malformed (test_m3a_delegation.DelegationTests.test_reject_unauthorized_and_malformed) ... ok
+test_reopen_checkpoint_recover (test_m3a_delegation.DelegationTests.test_reopen_checkpoint_recover) ... ok
+test_revoke_before_due (test_m3a_delegation.DelegationTests.test_revoke_before_due) ... ok
+test_revoke_preserves_committed_build (test_m3a_delegation.DelegationTests.test_revoke_preserves_committed_build) ... ok
+test_rollback (test_m3a_delegation.DelegationTests.test_rollback) ... ok
+test_schema_and_natural (test_m3a_delegation.DelegationTests.test_schema_and_natural) ... ok
+test_split_and_repeat (test_m3a_delegation.DelegationTests.test_split_and_repeat) ... ok
+test_tamper (test_m3a_delegation.DelegationTests.test_tamper) ... ok
+test_trade_and_inflight_revocation (test_m3a_delegation.DelegationTests.test_trade_and_inflight_revocation) ... ok
+test_action_and_deadline_parity (test_m0r_trade_envelope.TradeEnvelope.test_action_and_deadline_parity) ... ok
+test_action_faults_no_partial (test_m0r_trade_envelope.TradeEnvelope.test_action_faults_no_partial) ... ok
+test_fast_no_due (test_m0r_trade_envelope.TradeEnvelope.test_fast_no_due) ... ok
+test_legacy_default (test_m0r_trade_envelope.TradeEnvelope.test_legacy_default) ... ok
+test_multi_delivery (test_m0r_trade_envelope.TradeEnvelope.test_multi_delivery) ... ok
+test_multi_fault_no_partial (test_m0r_trade_envelope.TradeEnvelope.test_multi_fault_no_partial) ... ok
+test_settlement_receipt_and_token_fault (test_m0r_trade_envelope.TradeEnvelope.test_settlement_receipt_and_token_fault) ... ok
+test_withdraw_expire (test_m0r_trade_envelope.TradeEnvelope.test_withdraw_expire) ... ok
+test_world_fault_retry (test_m0r_trade_envelope.TradeEnvelope.test_world_fault_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 9.682s
+
+OK

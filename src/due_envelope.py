@@ -25,7 +25,7 @@ def reference(s,key,i,*,copy_all=False):
         if op=='build': aa['village']=k
         if op=='offer': aa['seller']=k
         owner={x:v for x,v in q.items() if x!='delegations'}
-        after,receipt=base.apply(p,base.command('delegated',q['version'],op,**aa),owner,_owned_grain=True,_owned_trade=True)
+        after,receipt=base.apply(p,base.command('delegated',q['version'],op,**aa),owner,_owned_grain=True,_owned_trade=True,_owned_land_action=True)
     except Rejected:
         return failed('OWNER_UNAVAILABLE')
     after['version']=s['version']; after['delegations']=plans
@@ -46,7 +46,7 @@ def publish(s,rows,*,copy_all=False):
     ref=s
     for _,key,i in rows:
         ref,receipt=reference(ref,key,i,copy_all=copy_all)
-        staged,e=d.execute(staged,key,i,owned_grain=True,owned_trade=True)
+        staged,e=d.execute(staged,key,i,owned_grain=True,owned_trade=True,owned_land_action=True)
         if canonical(staged)!=canonical(ref) or canonical(e)!=canonical(receipt):
             base.fail('due envelope publication mismatch')
         effects.append(e); receipts.append(receipt)

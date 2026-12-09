@@ -1,0 +1,15 @@
+test_arg_isolation (test_m0r_land_envelope.MapAction.test_arg_isolation) ... ok
+test_bad_authority_duplicate_flood (test_m0r_land_envelope.MapAction.test_bad_authority_duplicate_flood) ... ok
+test_delegated_route (test_m0r_land_envelope.MapAction.test_delegated_route) ... ok
+test_faults (test_m0r_land_envelope.MapAction.test_faults) ... ok
+test_legacy_route (test_m0r_land_envelope.MapAction.test_legacy_route) ... ok
+test_midcycle (test_m0r_land_envelope.MapAction.test_midcycle) ... ok
+test_parity (test_m0r_land_envelope.MapAction.test_parity) ... ok
+test_persistent_rollback (test_m0r_land_envelope.MapAction.test_persistent_rollback) ... ok
+test_reference_copy (test_m0r_land_envelope.MapAction.test_reference_copy) ... ok
+test_registry_inventory (test_m0r_land_envelope.MapAction.test_registry_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.261s
+
+OK

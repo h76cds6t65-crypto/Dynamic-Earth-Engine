@@ -1,0 +1,30 @@
+{
+  "scope": "49 projects, 50 cancellation operations including isolated input copies, 5 alternating pairs",
+  "samples_ms": [
+    {
+      "full": 177.650061,
+      "narrow": 162.5282
+    },
+    {
+      "narrow": 178.304367,
+      "full": 174.82073
+    },
+    {
+      "full": 177.14303,
+      "narrow": 235.272741
+    },
+    {
+      "narrow": 179.765384,
+      "full": 178.225985
+    },
+    {
+      "full": 173.134023,
+      "narrow": 163.500671
+    }
+  ],
+  "median_ms": {
+    "full": 177.14303,
+    "narrow": 178.304367
+  },
+  "digest": "960a7728236ac4a31605989cba4b45829c20948e804169b602f0b6b6c359af0c"
+}

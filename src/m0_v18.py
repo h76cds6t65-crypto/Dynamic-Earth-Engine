@@ -70,7 +70,7 @@ def invariant(s):
     natural.verify(s['natural'],s['tick']); land.verify(s['land'],s['natural'],s['tick']); villages.verify(s['civil'],s['natural'],s['tick'],s['trade'],s['land']); logistics.verify(s)
     for k,v in s['civil']['villages'].items():
         if logistics.jobs(s['trade'],k,s['tick']//villages.CYCLE*villages.CYCLE)>health.named_capacity(v['health']):fail('health named labor budget')
-def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land=False,_owned_population=False,_owned_coast=False,_owned_step=False,_partition=None,_owned_trade=False,_owned_ledger=False,_owned_direct=False):
+def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land=False,_owned_population=False,_owned_coast=False,_owned_step=False,_partition=None,_owned_trade=False,_owned_ledger=False,_owned_direct=False,_owned_land_action=False):
     profile=prior['profile']; validate(actor,p,profile); s=json.loads(canonical(prior)); v=s['version']
     if p['expected_version']!=v or v>=MAX: fail('stale version')
     a=p['args']; op=p['op']; effects=[]
@@ -103,7 +103,10 @@ def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land
             effects.append(trade_envelope.action(s,actor,op,a))
         else:effects.append(logistics.action(s,actor,op,a,owned_grain=_owned_grain))
     elif op in ('build','cancel_build'):
-        effects.append(land.action(s,actor,op,a))
+        if _owned_land_action:
+            from src import land_envelope
+            effects.append(land_envelope.publish(s,actor,op,a))
+        else:effects.append(land.action(s,actor,op,a))
     elif op in ('birth','death','migrate','mature'):
         if op=='migrate' and actor=='coordinator':
             dest=a.get('destination');q=a.get('count')
