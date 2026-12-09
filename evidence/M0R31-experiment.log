@@ -1,0 +1,69 @@
+{
+  "scope": "measured intake plus separate synthetic one-step fully wet strip; not matched physical validation",
+  "python": "3.13.5",
+  "observation_sha256": "eab768027d54bdb1154e6bd8ed9c676ed167d3b954e3737c75bb9c2de47f8989",
+  "observations": {
+    "status": "NOT_SUPPORTED_MATCHED_VALIDATION",
+    "reason": "compound cross section and vegetation resistance not represented; uncertainty not imported",
+    "cases": [
+      {
+        "case": 1,
+        "observations": 9,
+        "depth_endpoints_m": [
+          0.17,
+          0.289
+        ],
+        "discharge_endpoints_m3_s": [
+          0.018,
+          0.046
+        ],
+        "discharge_ratio": 2.5555555555555554,
+        "depth_ratio": 1.7
+      },
+      {
+        "case": 2,
+        "observations": 10,
+        "depth_endpoints_m": [
+          0.209,
+          0.284
+        ],
+        "discharge_endpoints_m3_s": [
+          0.039,
+          0.059
+        ],
+        "discharge_ratio": 1.5128205128205128,
+        "depth_ratio": 1.3588516746411483
+      }
+    ]
+  },
+  "synthetic_reference_unit_width_m2_s": 6.25e-05,
+  "dt_ns": 3906250,
+  "benchmark": {
+    "pairs": [
+      {
+        "uncached_ms": 25.012755,
+        "cached_ms": 26.358288
+      },
+      {
+        "cached_ms": 24.122638,
+        "uncached_ms": 24.127595
+      },
+      {
+        "uncached_ms": 26.537263,
+        "cached_ms": 25.113989
+      },
+      {
+        "cached_ms": 24.834914,
+        "uncached_ms": 25.381111
+      },
+      {
+        "uncached_ms": 23.775875,
+        "cached_ms": 26.320001
+      }
+    ],
+    "uncached_median_ms": 25.012755,
+    "cached_median_ms": 25.113989,
+    "repetitions_per_mode": 100,
+    "exact": true
+  }
+}

@@ -195,3 +195,6 @@ See `docs/m0r29_fixture.md`, `docs/m0r29_gate_review.md`, `src/micro_world_map.p
 
 ## M0R-30-alpha1 — extended diagnostic evolution and interval water flux
 3-second synthetic natural fixture, 14 committed commands, 12 intervals, 40 accepted substeps, exact conservation and replay/reopen, read-only mass-rate arrows. 57 selected tests pass; no instantaneous velocity or real-world validation. See `docs/m0r30_gate_review.md`, `docs/m0r30_fixture.md`, `docs/m0r30_observation_plan.md`, `src/interval_flux_map.py`, `tools/experiment_m0r30.py`, `evidence/M0R30-flux.svg`. Prior failures and gates remain. Remote handoff authoritative.
+
+## M0R-31-alpha1 — measured intake and low-gradient spatial diagnostic
+19 measured HESS Table A1 pairs, CC BY 4.0 provenance; matched validation NOT_SUPPORTED. Separate one-step synthetic 16m strip identifies integer-mm gradient quantization and depth-insensitive linear head law; rational candidate bounded numerical reference passes, NOT_ACTIVATED. 64 selected tests pass. See `docs/m0r31_gate_review.md`, `docs/m0r31_fixture.md`, `content/observations/hess2020_a1.md`, `evidence/M0R31-observations.svg`. Prior failures and formal gates unchanged.
