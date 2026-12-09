@@ -1,0 +1,43 @@
+{
+  "M0_M1_M2": "OPEN",
+  "M1_original_failure_pct": 15.72,
+  "activation": false,
+  "formal_E": "NOT_RUN (331)",
+  "formal_PLAY": "NOT_RUN (13)",
+  "new_evidence": {
+    "evidence/M3a03-experiment.json": "5f7ed0c7118bc6d19afa5b4d1369f388864bf99c5b3a52486d69ed7bc2e3776e",
+    "evidence/M3a03-experiment.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/m3a03-regression-0.json": "6c6e4f43f79f107f6f4cfd8bc14eec22d4784bab094404d1495cfeda72fde13e",
+    "evidence/m3a03-regression-10.json": "88d666aed3b391b903c5e9edbdda2b5eea5283f1d7f1043eef3165548cc4154e",
+    "evidence/m3a03-regression-20.json": "327822898b5313f466708706e9d69b3241289dedfce17213e7ef103844101a49",
+    "evidence/m3a03-regression.log": "65ac0e816f7423f97474d96cc86502cc7983942e447297233444ef939bec5602",
+    "evidence/m3a03-target-run01.log": "8cc0ccc764ea213ccda7bd0981d1e6eb9ee8e6079012bd3c51f53f029edd74ac"
+  },
+  "new_sources": {
+    "docs/m3a02_README.md": "c8f5b982ea10c8fc9ca6178ed32492178b37df9b5c8b0d6f5e1626d54570f862",
+    "docs/m3a02_SHA256SUMS.txt": "014486de9df9128e20acd382cbdc7ebb156d0dfe545b7e508f8182c809b91fb2",
+    "docs/m3a03_fixture.md": "3c1c1d36fcdf93c479d8911b534e17aa9850832a28bce2582acd9c2351bb81c7",
+    "docs/m3a03_gate_review.md": "0de146599aab89a866a0a5863193d9a3ecb6d60dc08457b2998cd579fd320be4",
+    "src/player_intents.py": "3fc2b53b6a2850bf2c75c73d36344b816fa9ad03cdb52d967c3044f0764db723",
+    "tests/test_m3a_intents.py": "2f4518d0c34beff5a928f1adb28af983074234eb858bc114e03130d68599751b",
+    "tools/experiment_m3a_intents.py": "54e8aadef119d37eee0caa7f63bbed8a137f07fac82b63012733224439af2c5a",
+    "tools/test_m3a03.py": "b73bbb6e319771dac7de2eb0cfcf6d00d704bd82281fa2304bd2270e6f985fe5"
+  },
+  "parent_commit": "62891d4906ac3690ae3d2f8b09b735993ff87425",
+  "parent_zip_sha256": "6a9d049d575f194b6814df390fb78ec338060339397f4e39f25b7519ddb13a91",
+  "runtime": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "spec_zip_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "sqlite": "3.46.1",
+  "tests": {
+    "groups": [
+      171,
+      140,
+      178
+    ],
+    "historical": 474,
+    "independent_host": false,
+    "new": 15,
+    "total": 489
+  },
+  "version": "M3a-03-alpha1"
+}

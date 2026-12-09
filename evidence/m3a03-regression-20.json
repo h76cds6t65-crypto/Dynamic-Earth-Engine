@@ -1,0 +1,62 @@
+[
+  {
+    "module": "tests/test_m2b_logistics.py",
+    "exit": 0,
+    "count": 28,
+    "wall_s": 7.087964414999988
+  },
+  {
+    "module": "tests/test_m2c_demography.py",
+    "exit": 0,
+    "count": 23,
+    "wall_s": 4.142407600999832
+  },
+  {
+    "module": "tests/test_m2c_health.py",
+    "exit": 0,
+    "count": 24,
+    "wall_s": 7.100555633000113
+  },
+  {
+    "module": "tests/test_m2d_land.py",
+    "exit": 0,
+    "count": 29,
+    "wall_s": 4.906380225999783
+  },
+  {
+    "module": "tests/test_m2e_road.py",
+    "exit": 0,
+    "count": 18,
+    "wall_s": 4.98432299399974
+  },
+  {
+    "module": "tests/test_m2f_profiles.py",
+    "exit": 0,
+    "count": 12,
+    "wall_s": 3.4761349549999068
+  },
+  {
+    "module": "tests/test_m3a_access.py",
+    "exit": 0,
+    "count": 13,
+    "wall_s": 1.084125321999636
+  },
+  {
+    "module": "tests/test_m3a_intents.py",
+    "exit": 0,
+    "count": 15,
+    "wall_s": 2.803932922000058
+  },
+  {
+    "module": "tests/test_m3a_roles.py",
+    "exit": 0,
+    "count": 12,
+    "wall_s": 1.0686585469993588
+  },
+  {
+    "module": "tests/test_recovery.py",
+    "exit": 0,
+    "count": 4,
+    "wall_s": 0.8968867639996461
+  }
+]

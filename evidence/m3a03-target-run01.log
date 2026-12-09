@@ -1,0 +1,20 @@
+test_build_cancel (test_m3a_intents.IntentTests.test_build_cancel) ... ok
+test_crash_before_after (test_m3a_intents.IntentTests.test_crash_before_after) ... ok
+test_foreign_eviction (test_m3a_intents.IntentTests.test_foreign_eviction) ... ok
+test_owner_equivalence_and_namespace (test_m3a_intents.IntentTests.test_owner_equivalence_and_namespace) ... ok
+test_owner_feasibility (test_m3a_intents.IntentTests.test_owner_feasibility) ... ok
+test_permission_and_fields (test_m3a_intents.IntentTests.test_permission_and_fields) ... ok
+test_preview_readonly (test_m3a_intents.IntentTests.test_preview_readonly) ... ok
+test_reopen_duplicate (test_m3a_intents.IntentTests.test_reopen_duplicate) ... ok
+test_repeat_conflict (test_m3a_intents.IntentTests.test_repeat_conflict) ... ok
+test_revoke_expiry_rotate (test_m3a_intents.IntentTests.test_revoke_expiry_rotate) ... ok
+test_rollback_after_write (test_m3a_intents.IntentTests.test_rollback_after_write) ... ok
+test_stale (test_m3a_intents.IntentTests.test_stale) ... ok
+test_target_equivalence (test_m3a_intents.IntentTests.test_target_equivalence) ... ok
+test_trade_delivery (test_m3a_intents.IntentTests.test_trade_delivery) ... ok
+test_withdraw (test_m3a_intents.IntentTests.test_withdraw) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.039s
+
+OK

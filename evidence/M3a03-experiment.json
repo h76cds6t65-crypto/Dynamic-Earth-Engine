@@ -1,0 +1,64 @@
+{
+  "checks_per_trial": 1000,
+  "committed_events": 256,
+  "contracts": 64,
+  "direct_median_ms": 1.177847,
+  "duplicate_submissions": 256,
+  "limitations": "trusted local single host; same committed snapshot warm authority check only; excludes owner apply, database reads, memory and network",
+  "pairs": [
+    {
+      "direct": {
+        "digest": "ac38751140192b3009a5dca99e8cf0850d7b0fb79196ae2e11f0a87d948c0b9b",
+        "ms": 1.322925
+      },
+      "reference": {
+        "digest": "ac38751140192b3009a5dca99e8cf0850d7b0fb79196ae2e11f0a87d948c0b9b",
+        "ms": 18.066856
+      }
+    },
+    {
+      "direct": {
+        "digest": "ac38751140192b3009a5dca99e8cf0850d7b0fb79196ae2e11f0a87d948c0b9b",
+        "ms": 1.177847
+      },
+      "reference": {
+        "digest": "ac38751140192b3009a5dca99e8cf0850d7b0fb79196ae2e11f0a87d948c0b9b",
+        "ms": 18.480026
+      }
+    },
+    {
+      "direct": {
+        "digest": "ac38751140192b3009a5dca99e8cf0850d7b0fb79196ae2e11f0a87d948c0b9b",
+        "ms": 1.131608
+      },
+      "reference": {
+        "digest": "ac38751140192b3009a5dca99e8cf0850d7b0fb79196ae2e11f0a87d948c0b9b",
+        "ms": 18.830402
+      }
+    },
+    {
+      "direct": {
+        "digest": "ac38751140192b3009a5dca99e8cf0850d7b0fb79196ae2e11f0a87d948c0b9b",
+        "ms": 1.078488
+      },
+      "reference": {
+        "digest": "ac38751140192b3009a5dca99e8cf0850d7b0fb79196ae2e11f0a87d948c0b9b",
+        "ms": 18.656211
+      }
+    },
+    {
+      "direct": {
+        "digest": "ac38751140192b3009a5dca99e8cf0850d7b0fb79196ae2e11f0a87d948c0b9b",
+        "ms": 1.20657
+      },
+      "reference": {
+        "digest": "ac38751140192b3009a5dca99e8cf0850d7b0fb79196ae2e11f0a87d948c0b9b",
+        "ms": 18.183421
+      }
+    }
+  ],
+  "projects": 64,
+  "reduction_pct": 93.62637801483613,
+  "reference_median_ms": 18.480026,
+  "world_digest_before_after": "0696d0053bbd035f306a09f5994e545675195b4c10bd8dcc921d22a6470793a3"
+}
