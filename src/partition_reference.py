@@ -4,6 +4,14 @@ from src import natural as n, world_projection as view
 from src.spatial import cached_geometry
 
 
+def policy(value):
+    if value is None: return None
+    n.need(type(value) is tuple and len(value)==2, "partition policy")
+    partitions,workers=value
+    n.need(type(partitions) is int and 1 <= partitions <= 64, "partition count")
+    n.need(type(workers) is int and 1 <= workers <= 16, "worker count")
+    return value
+
 def chunks(items, partitions, workers):
     n.need(type(partitions) is int and 1 <= partitions <= 64, 'partition count')
     n.need(type(workers) is int and 1 <= workers <= 16, 'worker count')
@@ -11,7 +19,9 @@ def chunks(items, partitions, workers):
 
 
 def gather(items, partitions, workers, fn):
-    batches = chunks(items, partitions, workers)
+    batches = [batch for batch in chunks(items, partitions, workers) if batch]
+    if workers == 1:
+        return [row for batch in reversed(batches) for row in fn(batch)]
     with ThreadPoolExecutor(max_workers=workers) as pool:
         jobs = [pool.submit(fn, batch) for batch in reversed(batches)]
         return [row for job in as_completed(jobs) for row in job.result()]

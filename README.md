@@ -129,3 +129,6 @@ Schema19 staged coast reconciliation CLM/MAP/HYD, unchanged physics and receipts
 
 ### M0R-09-alpha1 (2026-12-09)
 Schema19 opts into bounded staged fixed-step ownership for CLM rain read, HYD water/suspended/ledger, GEO bed/elevation, coordinator solver clock. Legacy defaults remain, unchanged formulas and receipts. 9 new +65 selected historical tests pass; 18 step and 8 persistent event parent comparisons exact. Contract-path cache faster in local paired microbenchmark; fixed-step overhead increases versus old path. See docs/m0r09_fixture.md and docs/m0r09_gate_review.md. Full regression/independent host not run; all formal E/PLAY NOT_RUN, E299 BLOCKED, M1 failure retained.
+
+### M0R-10-alpha1 (2026-12-09)
+E049 bounded active schema19 hydraulic face partition option (`World(path, partition=(7,4))`); default serial, canonical receipts, unchanged command/schema, other physical and civil operations remain serial. 9 new +75 selected historical tests, 180 fixed/adaptive comparisons and 10 persistent world comparisons (75 event fingerprints) exact. Worker error rollback, cross-policy reopen and recovery. Single worker avoids pool; multiworker slower in local probe. See docs/m0r10_fixture.md and docs/m0r10_gate_review.md. Full regression and independent host not run; no formal gate promotion. Permanent handoff applies.

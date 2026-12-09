@@ -1,6 +1,6 @@
 """M2a isolated copy of morphology_rate with explicit irrigation sink ledger."""
 from copy import deepcopy
-from functools import lru_cache
+from functools import lru_cache, partial
 from src import natural as n, adaptive as old, rate_sediment
 from src.spatial import NS,LOW,HIGH,cached_geometry,geometry,ocean_mask,initial_water,reconcile
 from src.m0 import digest
@@ -55,11 +55,15 @@ def _reconcile(s,level,g,owned):
 def change(s,tick,level,*,owned_coast=False):
     g=verify(s,tick);n.need(type(level) is int and LOW<=level<=HIGH,'sea level range');x=deepcopy(s);r=_reconcile(x,level,g,owned_coast);verify(x,tick);s.clear();s.update(x);return dict(status='APPLIED',module='CLM:prescribed-boundary-v1',tick=tick,level_mm=level,**r)
 
-def fixed_step(s,start,end,*,cached=True,paved=frozenset(),owned_coast=False,owned_step=False):
+def fixed_step(s,start,end,*,cached=True,paved=frozenset(),owned_coast=False,owned_step=False,partition=None):
+    from src.partition_reference import policy, relax as partition_relax
+    partition=policy(partition)
+    n.need(partition is None or owned_step,'partition requires owned step')
+    face_solver=relax if partition is None else partial(partition_relax,partitions=partition[0],workers=partition[1])
     g=verify(s,start,cached=cached);f=s['config'];dt=end-start;n.need(type(dt) is int and 0<dt<=g[-1],'spatial step cap');x=deepcopy(s);land=set(x['water_ng'])-set(x['sea'])
     if owned_step:
         from src.step_owners import publish
-        rain_total,rounding_total,rounded,moves,r=publish(x,start,end,g,relax,elevations,paved=paved,cached=cached)
+        rain_total,rounding_total,rounded,moves,r=publish(x,start,end,g,face_solver,elevations,paved=paved,cached=cached)
     else:
         rain,rem=divmod(10*dt*f['area_mm2'],10**6);before={k:n.bounded(v+(rain if k in land else 0)) for k,v in x['water_ng'].items()}
         w,ins,outs,moves,rounded=relax(x['elevation_mm'],before,x['sea'],dt,f['rows'],f['cols'],f['side_mm'],paved=paved)
@@ -70,13 +74,16 @@ def fixed_step(s,start,end,*,cached=True,paved=frozenset(),owned_coast=False,own
     coast=_reconcile(x,x['sea_level_mm'],g,owned_coast);verify(x,end,cached=cached);s.clear();s.update(x)
     return dict(status='APPLIED',module='GEO:dimensioned-rate-v1',start=start,end=end,rain_ng=rain_total,rain_rounding_numerator=rounding_total,rain_rounding_denominator=10**6,rounded_faces=rounded,transfers=moves,coast_reconciliation=coast,**r)
 
-def step(s,start,end,*,paved=frozenset(),owned_coast=False,owned_step=False):
+def step(s,start,end,*,paved=frozenset(),owned_coast=False,owned_step=False,partition=None):
+    from src.partition_reference import policy
+    partition=policy(partition)
+    n.need(partition is None or owned_step,'partition requires owned step')
     g=verify(s,start);n.need(type(end-start) is int and 0<end-start<=g[-1],'spatial step cap');factor=s['config']['factor'];trials=0;accepted=[]
     def solve(x,a,b,depth,coarse=None):
         nonlocal trials
         trials+=1;n.need(trials<=old.POLICY['max_trials'],'adaptive trial budget');mid=(a+b)//2;n.need(a<mid<b,'adaptive minimum interval')
-        if coarse is None:coarse=deepcopy(x);fixed_step(coarse,a,b,paved=paved,owned_coast=owned_coast,owned_step=owned_step)
-        fine=deepcopy(x);r1=fixed_step(fine,a,mid,paved=paved,owned_coast=owned_coast,owned_step=owned_step);first=deepcopy(fine);r2=fixed_step(fine,mid,b,paved=paved,owned_coast=owned_coast,owned_step=owned_step);err=old.indicator(coarse,fine)
+        if coarse is None:coarse=deepcopy(x);fixed_step(coarse,a,b,paved=paved,owned_coast=owned_coast,owned_step=owned_step,partition=partition)
+        fine=deepcopy(x);r1=fixed_step(fine,a,mid,paved=paved,owned_coast=owned_coast,owned_step=owned_step,partition=partition);first=deepcopy(fine);r2=fixed_step(fine,mid,b,paved=paved,owned_coast=owned_coast,owned_step=owned_step,partition=partition);err=old.indicator(coarse,fine)
         if err['topology_equal'] and all(err[k]<=old.POLICY[k]//factor**2 for k in ('water_ng','suspended_ng','bed_ng')) and all(err[k]<=old.POLICY[k] for k in ('export_ng','bed_mm')):
             accepted.append(dict(start=a,end=b,indicator=err,substeps=[r1,r2]));return fine
         n.need(depth<old.POLICY['max_depth'],'adaptive tolerance unresolved');left=solve(x,a,mid,depth+1,first);return solve(left,mid,b,depth+1)

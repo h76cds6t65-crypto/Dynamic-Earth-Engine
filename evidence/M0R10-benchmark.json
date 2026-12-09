@@ -1,0 +1,42 @@
+{
+  "scope": "20x20 seeded hydraulic face operator, 30 calls per sample, five alternating warm samples",
+  "digest": "181d32dffbbd8c96a9072c87e27fe5de3d670f9820a579414c3c02a8f112b07c",
+  "samples_ms": [
+    {
+      "serial": 36.872005,
+      "parent_7x1": 54.617728,
+      "current_7x1": 42.64207,
+      "current_7x4": 69.039397
+    },
+    {
+      "current_7x4": 73.098433,
+      "current_7x1": 34.451786,
+      "parent_7x1": 54.838038,
+      "serial": 35.52336
+    },
+    {
+      "serial": 37.005527,
+      "parent_7x1": 54.508745,
+      "current_7x1": 35.413523,
+      "current_7x4": 70.705631
+    },
+    {
+      "current_7x4": 74.830043,
+      "current_7x1": 33.340433,
+      "parent_7x1": 53.803568,
+      "serial": 34.481784
+    },
+    {
+      "serial": 33.459173,
+      "parent_7x1": 149.472654,
+      "current_7x1": 46.341622,
+      "current_7x4": 76.768703
+    }
+  ],
+  "median_ms": {
+    "serial": 35.52336,
+    "parent_7x1": 54.617728,
+    "current_7x1": 35.413523,
+    "current_7x4": 73.098433
+  }
+}

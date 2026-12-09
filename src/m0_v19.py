@@ -4,6 +4,7 @@ from src.m0 import canonical,digest,Rejected,MAX
 from src.m0_v2 import connect,tx
 from src.spacetime import Frames,Frame
 from src import m0_v18 as base, delegation as d
+from src.partition_reference import policy
 ZERO=base.ZERO
 FRAME=base.FRAME
 fail=base.fail
@@ -21,7 +22,8 @@ def validate(actor,p,profile):
     if p['key'].startswith(('player:','delegated:')):fail('reserved namespace')
 def invariant(s):
     base.invariant({k:v for k,v in s.items() if k!='delegations'});d.verify(s)
-def apply(actor,p,prior):
+def apply(actor,p,prior,*,partition=None):
+    partition=policy(partition)
     profile=prior['profile'];validate(actor,p,profile);s=json.loads(canonical(prior));v=s['version'];op=p['op'];a=p['args']
     if p['expected_version']!=v or v>=MAX:fail('stale version')
     if op=='delegate':effects=[d.create(s,actor,a)];s['version']=v+1
@@ -33,7 +35,7 @@ def apply(actor,p,prior):
             end=base.tick(a.get('to'));due=d.due_rows(s['delegations'],end)
             if any(x[0]<end for x in due):fail('split at delegation boundary')
         owner={k:x for k,x in s.items() if k!='delegations'}
-        after,r=base.apply(actor,dict(p,**base.identity(profile)),owner,_owned_irrigation=True,_owned_grain=True,_owned_land=True,_owned_population=True,_owned_coast=True,_owned_step=True);effects=r['effects'];after['delegations']=s['delegations'];s=after
+        after,r=base.apply(actor,dict(p,**base.identity(profile)),owner,_owned_irrigation=True,_owned_grain=True,_owned_land=True,_owned_population=True,_owned_coast=True,_owned_step=True,_partition=partition);effects=r['effects'];after['delegations']=s['delegations'];s=after
         if op=='rotate':
             for k in sorted(s['delegations']):
                 if any(a['status']=='PENDING' for a in s['delegations'][k]['actions']):effects.append(d.revoke(s,'admin',k))
@@ -41,7 +43,8 @@ def apply(actor,p,prior):
     invariant(s)
     return s,dict(identity(profile),actor=actor,key=p['key'],payload_hash=digest(p),version=s['version'],tick=s['tick'],effects=effects,state_hash=digest(s))
 
-def replay(db,profile):
+def replay(db,profile,*,partition=None):
+    partition=policy(partition)
     s=genesis(profile); prev=ZERO
     cps={v:(raw,chain,h) for v,raw,chain,h in db.execute('SELECT version,state,chain,hash FROM checkpoint19')}
     def check():
@@ -49,7 +52,7 @@ def replay(db,profile):
         if v in cps and cps.pop(v)!=(canonical(s),prev,digest([s,prev])): fail('checkpoint mismatch')
     check()
     for v,actor,key,payload,receipt,chain in db.execute('SELECT version,actor,key,payload,receipt,chain FROM journal19 ORDER BY version'):
-        p=json.loads(payload); s,r=apply(actor,p,s)
+        p=json.loads(payload); s,r=apply(actor,p,s,partition=partition)
         expected=digest([prev,actor,p,r]);
         if v!=s['version'] or key!=p['key'] or payload!=canonical(p) or receipt!=canonical(r) or chain!=expected: fail('journal mismatch')
         prev=chain; check()
@@ -58,7 +61,8 @@ def replay(db,profile):
     return s,prev
 
 class World:
-    def __init__(self,path,*,profile='civil'):
+    def __init__(self,path,*,profile='civil',partition=None):
+        self.partition=policy(partition)
         self.identity=identity(profile); self.profile=profile
         self.db=connect(path)
         try:
@@ -79,12 +83,12 @@ class World:
         with tx(self.db): return json.loads(self._row()[0])
     def verify(self):
         with tx(self.db):
-            s,h=replay(self.db,self.profile); raw,chain,_=self._row()
+            s,h=replay(self.db,self.profile,partition=self.partition); raw,chain,_=self._row()
             if raw!=canonical(s) or h!=chain: fail('state mismatch')
             return s
     def checkpoint(self):
         with tx(self.db):
-            s,chain=replay(self.db,self.profile); raw,h,_=self._row()
+            s,chain=replay(self.db,self.profile,partition=self.partition); raw,h,_=self._row()
             if raw!=canonical(s) or h!=chain: fail('state mismatch')
             v=s['version']; h=digest([s,chain]); old=self.db.execute('SELECT state,chain,hash FROM checkpoint19 WHERE version=?',(v,)).fetchone()
             if old and old!=(raw,chain,h): fail('checkpoint mismatch')
@@ -99,7 +103,7 @@ class World:
             if old:
                 if old[0]!=canonical(p): fail('idempotency conflict')
                 return json.loads(old[1])
-            s,r=apply(actor,p,prior); h=digest([prev,actor,p,r]); v=s['version']; rr=canonical(r)
+            s,r=apply(actor,p,prior,partition=self.partition); h=digest([prev,actor,p,r]); v=s['version']; rr=canonical(r)
             self.db.execute('INSERT INTO journal19 VALUES(?,?,?,?,?,?)',(v,actor,p['key'],canonical(p),rr,h))
             self.db.execute('UPDATE state19 SET state=?,chain=? WHERE id=1',(canonical(s),h))
             self.db.execute('INSERT INTO outbox19(version,receipt) VALUES(?,?)',(v,rr))
