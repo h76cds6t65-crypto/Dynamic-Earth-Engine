@@ -3,6 +3,69 @@
   "project": "Dynamic-Earth-Engine",
   "date": "2026-12-09",
   "latest_verified": {
+    "version": "M0R-28-alpha1",
+    "branch": "dev/m0r-28-alpha1",
+    "commit": "1b3a2c5e5b9c34aa244ae240556c4747986e23b2",
+    "tree": "f8ea7199dbd7b01f09d7350c09f01034c714cddc",
+    "public_files": 960,
+    "public_checksum_entries": 959,
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R28_alpha1.zip",
+      "sha256": "594ffe23c963561671c463d26d870343ff3f2df1c7b4424f094088553bcbf580",
+      "bytes": 24259691,
+      "files": 1105,
+      "checksum_entries": 1104,
+      "location": "user file library /引擎; readback byte-identical",
+      "library_file_id": "libfile_2a0d4109797481919863b9f64995ed8c"
+    },
+    "source_guidance": {
+      "name": "Dynamic_Earth_Engine_v0.11.zip",
+      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+      "entry": "05_Continuation.md"
+    },
+    "local_regression": {
+      "passed": 83,
+      "modules": 9,
+      "new": 6,
+      "historical": 77,
+      "scope": "selected tests, not full suite"
+    },
+    "coupled_candidate": {
+      "scope": "offline original abrupt coastal fixture, same rates, multi-grid approximate symmetric split",
+      "historical_exact_reruns": 3,
+      "resolutions_mm": [
+        1000,
+        500,
+        250,
+        125
+      ],
+      "sediment_export_kg": [
+        54.020704402397,
+        103.406527204731,
+        126.894988937539,
+        123.015426037182
+      ],
+      "relative_500_to_250_percent": 18.510157043608412,
+      "original_screen": "FAIL",
+      "fine_pair_percent": 3.153720655476481,
+      "half_step_factor4_export_kg": 126.306790139498,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "activation": "NOT_ACTIVATED"
+    },
+    "benchmark": {
+      "uncached_median_ms": 40.297473999999056,
+      "cached_median_ms": 28.807570999560994,
+      "warm_pairs": 5,
+      "scope": "eight-step factor4 candidate, combined existing geometry and candidate face caches; exact hashes"
+    },
+    "gate_review": "docs/m0r28_gate_review.md",
+    "fixture": "docs/m0r28_fixture.md",
+    "map_inventory": "docs/m0r28_map_inventory.md",
+    "map_historical_svg_replay": "EXACT",
+    "development_direction": "DEVELOPMENT_DIRECTION.md"
+  },
+  "previous_verified": {
     "version": "M0R-27-alpha1",
     "branch": "dev/m0r-27-alpha1",
     "commit": "bcba2093e49bfc4c645e12644853182951966af1",
@@ -51,82 +114,15 @@
     "fixture": "docs/m0r27_fixture.md",
     "development_direction": "DEVELOPMENT_DIRECTION.md"
   },
-  "previous_verified": {
-    "version": "M0R-26-alpha1",
-    "branch": "dev/m0r-26-alpha1",
-    "commit": "0f3870a4a883860061dbd0f51ab8e9ef4eafd59e",
-    "tree": "b64b1453ab02e4958047aae26d59dbd99e96941e",
-    "public_files": 941,
-    "public_checksum_entries": 940,
-    "archive": {
-      "name": "Dynamic_Earth_Engine_M0R26_alpha1.zip",
-      "sha256": "26f899752fee6c09b0275643b90a3e567dea98afca5cf11ebd70ca94d465a822",
-      "bytes": 24231463,
-      "files": 1085,
-      "checksum_entries": 1084,
-      "location": "user file library /引擎; readback byte-identical",
-      "library_file_id": "libfile_a0e7f7089e388191a23b3d53c5b074f9"
-    },
-    "source_guidance": {
-      "name": "Dynamic_Earth_Engine_v0.11.zip",
-      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
-      "entry": "05_Continuation.md"
-    },
-    "local_regression": {
-      "passed": 70,
-      "modules": 7,
-      "new": 6,
-      "historical": 64,
-      "scope": "selected tests; diagnostic failure retained, not full suite"
-    },
-    "fixed_dt_boundary": {
-      "dt_s": 0.00390625,
-      "cases": 16,
-      "resolutions_mm": [
-        1000,
-        500,
-        250,
-        125
-      ],
-      "abrupt_quadratic_signed_export_error_percent": [
-        -23.124807,
-        -0.049876,
-        0.877908,
-        0.248936
-      ],
-      "screen": "FAIL_NONMONOTONE_EXPORT",
-      "other_screens": "PASS_BOUNDED",
-      "water_residual_ng": 0,
-      "activation": "NOT_ACTIVATED"
-    },
-    "finite_bed_split": {
-      "scope": "stipulated piecewise-rate synthetic finite-bed matrix reference; not runtime erosion law",
-      "finest_dt_s": 0.03125,
-      "bed_relative_error_percent": 0.009885,
-      "suspension_relative_error_percent": 0.004878,
-      "export_relative_error_percent": 0.00366,
-      "solid_residual_ng": 0,
-      "screen": "PASS_BOUNDED",
-      "activation": "NOT_ACTIVATED"
-    },
-    "benchmark": {
-      "uncached_median_ms": 0.16087853,
-      "cached_median_ms": 0.05316498,
-      "warm_pairs": 5,
-      "scope": "100 runs/mode; exact outputs"
-    },
-    "gate_review": "docs/m0r26_gate_review.md",
-    "fixture": "docs/m0r26_fixture.md"
-  },
   "work_in_progress": null,
-  "next": "Bounded original M1 coupled convergence attempt, then small synthetic diagnostic map track with physical core work in parallel (60/30/10 user-confirmed guidance); no dependent M2 admission until applicable gates pass. Retain LC07/E049/E281 and remaining gaps.",
+  "next": "Active schema19 snapshot-only micro-world diagnostic map adapter, then diagnostic evolution/reopen and physical core work in parallel under user-confirmed 60/30/10. Retain original M1 failure and dependent M2/E299 admission, LC07/E049/E281 and remaining gaps.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
     "E299": "BLOCKED",
     "M1_original_convergence_error_percent": 15.72
   },
-  "limits": "Original coupled 15.7249% >10% remains FAIL; quadratic boundary failure retained. Variable-depth candidate passes single-donor prescribed-flow reference only; no multi-grid, wet/dry, feedback, calibration, runtime/schema change, full regression, independent host or formal promotion. Changed/inherited public blobs checked, checksum text exact, archive readback byte-identical.",
+  "limits": "Original coupled 15.7249% >10% remains FAIL; new approximate multi-cell splitting worsens 500→250mm to 18.5102%, NOT_ACTIVATED. Historical renderer replay only, no new micro-world yet. No calibration, runtime/schema change, full regression, independent host or formal promotion. Changed/inherited public blobs checked, checksum text exact, archive readback byte-identical.",
   "development_direction": {
     "date": "2026-12-09",
     "physical_core_percent": 60,
