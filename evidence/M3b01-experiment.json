@@ -1,0 +1,65 @@
+{
+  "parent_version": 4,
+  "parent_tick": 1000000000,
+  "fork_version": 2,
+  "fork_tick": 500000000,
+  "branch_version": 5,
+  "branch_tick": 750000000,
+  "parent_bytes_unchanged": true,
+  "reopen_equal": true,
+  "duplicate_equal": true,
+  "rise": {
+    "source": "prescribed_external_ocean",
+    "water_in_ng": 1500000000000000,
+    "water_out_ng": 0,
+    "solid_out_ng": 0,
+    "old_level_mm": 0,
+    "new_level_mm": 500
+  },
+  "fall": {
+    "source": "prescribed_external_ocean",
+    "water_in_ng": 0,
+    "water_out_ng": 1500000000000000,
+    "solid_out_ng": 0,
+    "old_level_mm": 500,
+    "new_level_mm": 0
+  },
+  "step_provenance": "EDITED_BRANCH_EVOLUTION",
+  "timings": [
+    {
+      "reference_ns": 644967890,
+      "reference_hash": "ff900c6ee8cd85f4d40287f9e04544d02cc0e88a7032995240e81c5ece1c05b9",
+      "optimized_ns": 157021398,
+      "optimized_hash": "ff900c6ee8cd85f4d40287f9e04544d02cc0e88a7032995240e81c5ece1c05b9"
+    },
+    {
+      "optimized_ns": 124291817,
+      "optimized_hash": "ff900c6ee8cd85f4d40287f9e04544d02cc0e88a7032995240e81c5ece1c05b9",
+      "reference_ns": 663223650,
+      "reference_hash": "ff900c6ee8cd85f4d40287f9e04544d02cc0e88a7032995240e81c5ece1c05b9"
+    },
+    {
+      "reference_ns": 645687320,
+      "reference_hash": "ff900c6ee8cd85f4d40287f9e04544d02cc0e88a7032995240e81c5ece1c05b9",
+      "optimized_ns": 126489947,
+      "optimized_hash": "ff900c6ee8cd85f4d40287f9e04544d02cc0e88a7032995240e81c5ece1c05b9"
+    },
+    {
+      "optimized_ns": 130330653,
+      "optimized_hash": "ff900c6ee8cd85f4d40287f9e04544d02cc0e88a7032995240e81c5ece1c05b9",
+      "reference_ns": 691319124,
+      "reference_hash": "ff900c6ee8cd85f4d40287f9e04544d02cc0e88a7032995240e81c5ece1c05b9"
+    },
+    {
+      "reference_ns": 656436209,
+      "reference_hash": "ff900c6ee8cd85f4d40287f9e04544d02cc0e88a7032995240e81c5ece1c05b9",
+      "optimized_ns": 125821623,
+      "optimized_hash": "ff900c6ee8cd85f4d40287f9e04544d02cc0e88a7032995240e81c5ece1c05b9"
+    }
+  ],
+  "medians": {
+    "reference_ns": 656436209,
+    "optimized_ns": 126489947
+  },
+  "improvement": 0.8073080898558416
+}

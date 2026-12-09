@@ -1,0 +1,28 @@
+test_bounds (test_m3b_editor.EditorTests.test_bounds) ... ok
+test_duplicate_and_conflict (test_m3b_editor.EditorTests.test_duplicate_and_conflict) ... ok
+test_natural_profile (test_m3b_editor.EditorTests.test_natural_profile) ... ok
+test_no_overwrite_or_alias (test_m3b_editor.EditorTests.test_no_overwrite_or_alias) ... ok
+test_no_schema_cross_open (test_m3b_editor.EditorTests.test_no_schema_cross_open) ... ok
+test_nonzero_prefix (test_m3b_editor.EditorTests.test_nonzero_prefix) ... ok
+test_parent_prefix_tampering (test_m3b_editor.EditorTests.test_parent_prefix_tampering) ... ok
+test_parent_unchanged_and_past_fork (test_m3b_editor.EditorTests.test_parent_unchanged_and_past_fork) ... ok
+test_pending_inherited_and_no_skip (test_m3b_editor.EditorTests.test_pending_inherited_and_no_skip) ... FAIL
+test_preview_and_sources (test_m3b_editor.EditorTests.test_preview_and_sources) ... ok
+test_preview_many_equivalence (test_m3b_editor.EditorTests.test_preview_many_equivalence) ... ok
+test_reopen_and_tampering (test_m3b_editor.EditorTests.test_reopen_and_tampering) ... ok
+test_stale_invalid_and_ordinary_operations (test_m3b_editor.EditorTests.test_stale_invalid_and_ordinary_operations) ... ok
+test_unique_branch_and_foreign_intent (test_m3b_editor.EditorTests.test_unique_branch_and_foreign_intent) ... ok
+
+======================================================================
+FAIL: test_pending_inherited_and_no_skip (test_m3b_editor.EditorTests.test_pending_inherited_and_no_skip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/engine_m3b01/tests/test_m3b_editor.py", line 52, in test_pending_inherited_and_no_skip
+    b.commit(self.p(b,'step','step',125000000));self.assertEqual(b.verify()['stock']['water'],{'A':69999,'B':30001});self.assertIn('mid',self.w.verify()['pending'])
+                                                                                                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'mid' not found in {'1:mid': {'actor': 'alice', 'due': 125000000, 'priority': 1, 'seq': 1, 'move': {'amount': 1, 'destination': 'B', 'frame': 'local-static', 'kind': 'water', 'owner': 'HYD', 'source': 'A', 'unit': 'g'}, 'reserved': False}}
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.226s
+
+FAILED (failures=1)

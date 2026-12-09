@@ -1,0 +1,19 @@
+test_bounds (test_m3b_editor.EditorTests.test_bounds) ... ok
+test_duplicate_and_conflict (test_m3b_editor.EditorTests.test_duplicate_and_conflict) ... ok
+test_natural_profile (test_m3b_editor.EditorTests.test_natural_profile) ... ok
+test_no_overwrite_or_alias (test_m3b_editor.EditorTests.test_no_overwrite_or_alias) ... ok
+test_no_schema_cross_open (test_m3b_editor.EditorTests.test_no_schema_cross_open) ... ok
+test_nonzero_prefix (test_m3b_editor.EditorTests.test_nonzero_prefix) ... ok
+test_parent_prefix_tampering (test_m3b_editor.EditorTests.test_parent_prefix_tampering) ... ok
+test_parent_unchanged_and_past_fork (test_m3b_editor.EditorTests.test_parent_unchanged_and_past_fork) ... ok
+test_pending_inherited_and_no_skip (test_m3b_editor.EditorTests.test_pending_inherited_and_no_skip) ... ok
+test_preview_and_sources (test_m3b_editor.EditorTests.test_preview_and_sources) ... ok
+test_preview_many_equivalence (test_m3b_editor.EditorTests.test_preview_many_equivalence) ... ok
+test_reopen_and_tampering (test_m3b_editor.EditorTests.test_reopen_and_tampering) ... ok
+test_stale_invalid_and_ordinary_operations (test_m3b_editor.EditorTests.test_stale_invalid_and_ordinary_operations) ... ok
+test_unique_branch_and_foreign_intent (test_m3b_editor.EditorTests.test_unique_branch_and_foreign_intent) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.235s
+
+OK

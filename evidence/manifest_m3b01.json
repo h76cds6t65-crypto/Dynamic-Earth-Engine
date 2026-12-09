@@ -1,0 +1,29 @@
+{
+  "version": "M3b-01-alpha1",
+  "date": "2026-12-09",
+  "parent_commit": "004d9ceeba251fad08346f08ae7450fb84e99f5f",
+  "parent_zip_sha256": "48a19f397f3aa78a6957c04a963aa898de95b49eca3cfb93fa47ed46e3e44621",
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "formal_E": "NOT_RUN",
+  "formal_PLAY": "NOT_RUN",
+  "local_tests": 540,
+  "modules": 33,
+  "target_tests": 14,
+  "source_sha256": {
+    "src/editor_branch.py": "7639721fe04a36e6fb65216b98a2beb4c15b15a86d4bcb36cc2249fbab97f671",
+    "tests/test_m3b_editor.py": "11982093914f5cce5cba45180593017c033a64405fba9e2c1233da033d8d792e",
+    "historical/m3b01-run01/test_m3b_editor.py": "f813cabf7c88ad51bd3d49b68dfd3d4e1d5e899bc89b0ce368ce0428fe22e2d3",
+    "tools/experiment_m3b01.py": "218cf7976764e07ed83489c20417336a1220ef9b192d36c5d7a83b01a0071c88",
+    "tools/test_m3b01.py": "d4553366d776d98303955e6b3d71a62ebee67c16bf928de933bdbd708fe61b05"
+  },
+  "evidence_sha256": {
+    "evidence/M3b01-experiment-concurrent.json": "6fb199a0c5b7b2c53a25ced03bcfb25164ea9a13d9fb77aea44ded5a6895360e",
+    "evidence/M3b01-experiment.json": "784b530eb34d1066563a7e1e95bd5794e64d8aa11f5db83f257cd61e9a322a58",
+    "evidence/M3b01-experiment.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/m3b01-regression-0.json": "4ed403ecd32e82111ef62644e560ebb1816a9e69aa78272048712b6446589f78",
+    "evidence/m3b01-regression.log": "99baf3fd7bfec8011a726533865ee9d2fc6bf55ff67305217d7302c40c07e500",
+    "evidence/m3b01-target-run01.log": "07c32b23e307d7a4f80a4ebb5f817fc272d5edd2cfdd0fc54bbe469f43ff24eb",
+    "evidence/m3b01-target-run02.log": "b0da0aff03949890122b38a87e3ed37cd478758c1e12ec70232b97f8ca455aad"
+  }
+}
