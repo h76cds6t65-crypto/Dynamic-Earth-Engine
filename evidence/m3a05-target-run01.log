@@ -1,0 +1,24 @@
+test_boundary_and_no_skip (test_m3a_local_play.LocalPlayTests.test_boundary_and_no_skip) ... ok
+test_bounded_advance (test_m3a_local_play.LocalPlayTests.test_bounded_advance) ... ok
+test_console_malformed_and_limits (test_m3a_local_play.LocalPlayTests.test_console_malformed_and_limits) ... ok
+test_cross_principal_denial (test_m3a_local_play.LocalPlayTests.test_cross_principal_denial) ... ok
+test_delegate_revoke (test_m3a_local_play.LocalPlayTests.test_delegate_revoke) ... ok
+test_delegation_explicit_host_confirmation (test_m3a_local_play.LocalPlayTests.test_delegation_explicit_host_confirmation) ... ok
+test_duplicate_conflicting_payload (test_m3a_local_play.LocalPlayTests.test_duplicate_conflicting_payload) ... ok
+test_duplicate_key_across_admin_and_person (test_m3a_local_play.LocalPlayTests.test_duplicate_key_across_admin_and_person) ... ok
+test_grant_expiry_and_rotation (test_m3a_local_play.LocalPlayTests.test_grant_expiry_and_rotation) ... ok
+test_manual_and_replay (test_m3a_local_play.LocalPlayTests.test_manual_and_replay) ... ok
+test_map_optimization (test_m3a_local_play.LocalPlayTests.test_map_optimization) ... ok
+test_natural_observer (test_m3a_local_play.LocalPlayTests.test_natural_observer) ... ok
+test_observation_noninterference (test_m3a_local_play.LocalPlayTests.test_observation_noninterference) ... ok
+test_reopen_and_idempotency (test_m3a_local_play.LocalPlayTests.test_reopen_and_idempotency) ... ok
+test_scope_and_observer (test_m3a_local_play.LocalPlayTests.test_scope_and_observer) ... ok
+test_script_actual_console (test_m3a_local_play.LocalPlayTests.test_script_actual_console) ... ok
+test_stale_and_forged_preview (test_m3a_local_play.LocalPlayTests.test_stale_and_forged_preview) ... ok
+test_step_blocked_partial_commit (test_m3a_local_play.LocalPlayTests.test_step_blocked_partial_commit) ... ok
+test_trade_across_roles (test_m3a_local_play.LocalPlayTests.test_trade_across_roles) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.081s
+
+OK

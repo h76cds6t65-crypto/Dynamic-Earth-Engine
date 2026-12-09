@@ -1,0 +1,733 @@
+{
+  "benchmark": {
+    "indexed_median_ms": 19.276555,
+    "pairs": [
+      {
+        "indexed": {
+          "digest": "6f17450f2b725ced80afab18e1a13f26d236e7c3de56be092b27268ba30dc724",
+          "ms": 19.26674
+        },
+        "reference": {
+          "digest": "6f17450f2b725ced80afab18e1a13f26d236e7c3de56be092b27268ba30dc724",
+          "ms": 35.471179
+        }
+      },
+      {
+        "indexed": {
+          "digest": "6f17450f2b725ced80afab18e1a13f26d236e7c3de56be092b27268ba30dc724",
+          "ms": 23.630998
+        },
+        "reference": {
+          "digest": "6f17450f2b725ced80afab18e1a13f26d236e7c3de56be092b27268ba30dc724",
+          "ms": 36.189722
+        }
+      },
+      {
+        "indexed": {
+          "digest": "6f17450f2b725ced80afab18e1a13f26d236e7c3de56be092b27268ba30dc724",
+          "ms": 19.03509
+        },
+        "reference": {
+          "digest": "6f17450f2b725ced80afab18e1a13f26d236e7c3de56be092b27268ba30dc724",
+          "ms": 40.593164
+        }
+      },
+      {
+        "indexed": {
+          "digest": "6f17450f2b725ced80afab18e1a13f26d236e7c3de56be092b27268ba30dc724",
+          "ms": 19.276555
+        },
+        "reference": {
+          "digest": "6f17450f2b725ced80afab18e1a13f26d236e7c3de56be092b27268ba30dc724",
+          "ms": 35.484989
+        }
+      },
+      {
+        "indexed": {
+          "digest": "6f17450f2b725ced80afab18e1a13f26d236e7c3de56be092b27268ba30dc724",
+          "ms": 20.415675
+        },
+        "reference": {
+          "digest": "6f17450f2b725ced80afab18e1a13f26d236e7c3de56be092b27268ba30dc724",
+          "ms": 37.071384
+        }
+      }
+    ],
+    "reduction_percent": 46.73472484812125,
+    "reference_median_ms": 36.189722,
+    "workload": "1000 render calls alternating nine actual scoped views, 100 cells"
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "sqlite": "3.46.1"
+  },
+  "final": {
+    "delegation": "APPLIED",
+    "projects": {
+      "farm": "COMPLETE",
+      "road": "COMPLETE"
+    },
+    "reopen_equal": true,
+    "state_hash": "45fa30f8de827e01db7499425176836609d824bca2aa10a6593444cece6be1e2",
+    "tick_ns": 500000000,
+    "tokens": {
+      "A": 23,
+      "B": 17
+    },
+    "trade": "DELIVERED",
+    "version": 7
+  },
+  "initial_hash": "6f316adff9a3d848c838099b6d7bece834cd336301afe028034068916aff1bdb",
+  "records": [
+    {
+      "command": "host select alice",
+      "output": {
+        "authority_targets": {},
+        "can_submit_intents": false,
+        "cells": [
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 1000,
+            "id": "r2c2",
+            "ocean": false,
+            "owner": "A",
+            "use": "farm",
+            "water_ng": 25000000000
+          },
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 2000,
+            "id": "r2c4",
+            "ocean": false,
+            "owner": "A",
+            "use": "house",
+            "water_ng": 0
+          },
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 1000,
+            "id": "r3c2",
+            "ocean": false,
+            "owner": "A",
+            "use": "vacant",
+            "water_ng": 25000000000
+          },
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 2000,
+            "id": "r3c4",
+            "ocean": false,
+            "owner": "A",
+            "use": "vacant",
+            "water_ng": 0
+          }
+        ],
+        "contracts": {},
+        "knowledge": "own-person-and-registered-parcels",
+        "map": "    0 1 2 3 4 5 6 7 8 9\n 0  ? ? ? ? ? ? ? ? ? ?\n 1  ? ? ? ? ? ? ? ? ? ?\n 2  ? ? F ? H ? ? ? ? ?\n 3  ? ? . ? . ? ? ? ? ?\n 4  ? ? ? ? ? ? ? ? ? ?\n 5  ? ? ? ? ? ? ? ? ? ?\n 6  ? ? ? ? ? ? ? ? ? ?\n 7  ? ? ? ? ? ? ? ? ? ?\n 8  ? ? ? ? ? ? ? ? ? ?\n 9  ? ? ? ? ? ? ? ? ? ?\n? unknown; ~ sea; F farm; H house; R road; . vacant; - unregistered",
+        "mode": "person",
+        "person": {
+          "id": "alice",
+          "labor_slots": 2,
+          "membership": "A",
+          "nutrition_level": 4
+        },
+        "plans": {},
+        "profile": "civil",
+        "projects": {},
+        "scope": "village",
+        "tick_ns": 0,
+        "village_resources": null
+      },
+      "state_hash": "6f316adff9a3d848c838099b6d7bece834cd336301afe028034068916aff1bdb",
+      "tick_ns": 0,
+      "version": 0
+    },
+    {
+      "command": "host grant",
+      "output": {
+        "expires_ns": 250000000,
+        "status": "AUTHORIZED"
+      },
+      "state_hash": "6f316adff9a3d848c838099b6d7bece834cd336301afe028034068916aff1bdb",
+      "tick_ns": 0,
+      "version": 0
+    },
+    {
+      "command": "map",
+      "output": "    0 1 2 3 4 5 6 7 8 9\n 0  ? ? ? ? ? ? ? ? ? ?\n 1  ? ? ? ? ? ? ? ? ? ?\n 2  ? ? F ? H ? ? ? ? ?\n 3  ? ? . ? . ? ? ? ? ?\n 4  ? ? ? ? ? ? ? ? ? ?\n 5  ? ? ? ? ? ? ? ? ? ?\n 6  ? ? ? ? ? ? ? ? ? ?\n 7  ? ? ? ? ? ? ? ? ? ?\n 8  ? ? ? ? ? ? ? ? ? ?\n 9  ? ? ? ? ? ? ? ? ? ?\n? unknown; ~ sea; F farm; H house; R road; . vacant; - unregistered",
+      "state_hash": "6f316adff9a3d848c838099b6d7bece834cd336301afe028034068916aff1bdb",
+      "tick_ns": 0,
+      "version": 0
+    },
+    {
+      "command": "preview farm build {\"project_id\": \"farm\", \"plot\": \"r3c4\", \"kind\": \"farm\"}",
+      "output": {
+        "args": {
+          "kind": "farm",
+          "plot": "r3c4",
+          "project_id": "farm"
+        },
+        "confirmation": "confirm",
+        "key": "farm",
+        "op": "build",
+        "status": "READY"
+      },
+      "state_hash": "6f316adff9a3d848c838099b6d7bece834cd336301afe028034068916aff1bdb",
+      "tick_ns": 0,
+      "version": 0
+    },
+    {
+      "command": "confirm farm",
+      "output": {
+        "key": "farm",
+        "object_id": "farm",
+        "op": "build",
+        "status": "ACTIVE",
+        "tick_ns": 0
+      },
+      "state_hash": "710659ead16c65ff9636f8be64a3ee766a9f04f060241abd29d6a8ce878d537c",
+      "tick_ns": 0,
+      "version": 1
+    },
+    {
+      "command": "confirm farm",
+      "output": {
+        "key": "farm",
+        "object_id": "farm",
+        "op": "build",
+        "status": "ACTIVE",
+        "tick_ns": 0
+      },
+      "state_hash": "710659ead16c65ff9636f8be64a3ee766a9f04f060241abd29d6a8ce878d537c",
+      "tick_ns": 0,
+      "version": 1
+    },
+    {
+      "command": "preview roads delegate {\"plan_id\": \"roads\", \"expires\": 750000000, \"budget\": {\"material_g\": 2, \"grain_offer_g\": 0, \"tokens\": 0, \"cargo_g\": 0, \"work_slots\": 2}, \"actions\": [{\"due\": 250000000, \"op\": \"build\", \"args\": {\"project_id\": \"road\", \"plot\": \"r3c2\", \"kind\": \"road\"}}]}",
+      "output": {
+        "args": {
+          "actions": [
+            {
+              "args": {
+                "kind": "road",
+                "plot": "r3c2",
+                "project_id": "road"
+              },
+              "due": 250000000,
+              "op": "build"
+            }
+          ],
+          "budget": {
+            "cargo_g": 0,
+            "grain_offer_g": 0,
+            "material_g": 2,
+            "tokens": 0,
+            "work_slots": 2
+          },
+          "expires": 750000000,
+          "plan_id": "roads"
+        },
+        "confirmation": "host confirm",
+        "key": "roads",
+        "op": "delegate",
+        "status": "READY"
+      },
+      "state_hash": "710659ead16c65ff9636f8be64a3ee766a9f04f060241abd29d6a8ce878d537c",
+      "tick_ns": 0,
+      "version": 1
+    },
+    {
+      "command": "host confirm roads",
+      "output": {
+        "key": "roads",
+        "object_id": "roads",
+        "op": "delegate",
+        "status": "SCHEDULED",
+        "tick_ns": 0
+      },
+      "state_hash": "b777b59d0da94afcce34e71280e7a5a654bba3ffcf084e30d20811ecc469117e",
+      "tick_ns": 0,
+      "version": 2
+    },
+    {
+      "command": "preview sale offer {\"contract_id\": \"sale\", \"buyer\": \"B\", \"grain_g\": 2, \"price\": 3, \"expiry\": 1000000000}",
+      "output": {
+        "args": {
+          "buyer": "B",
+          "contract_id": "sale",
+          "expiry": 1000000000,
+          "grain_g": 2,
+          "price": 3
+        },
+        "confirmation": "confirm",
+        "key": "sale",
+        "op": "offer",
+        "status": "READY"
+      },
+      "state_hash": "b777b59d0da94afcce34e71280e7a5a654bba3ffcf084e30d20811ecc469117e",
+      "tick_ns": 0,
+      "version": 2
+    },
+    {
+      "command": "confirm sale",
+      "output": {
+        "key": "sale",
+        "object_id": "sale",
+        "op": "offer",
+        "status": "OFFERED",
+        "tick_ns": 0
+      },
+      "state_hash": "bf4b431cb630b351ff73c2b4b16925484ae266b36b5d0fddc0d9d786d80de57b",
+      "tick_ns": 0,
+      "version": 3
+    },
+    {
+      "command": "host select bob",
+      "output": {
+        "authority_targets": {},
+        "can_submit_intents": false,
+        "cells": [
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 1000,
+            "id": "r2c3",
+            "ocean": false,
+            "owner": "B",
+            "use": "farm",
+            "water_ng": 25000000000
+          },
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 2000,
+            "id": "r2c5",
+            "ocean": false,
+            "owner": "B",
+            "use": "house",
+            "water_ng": 0
+          },
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 1000,
+            "id": "r3c3",
+            "ocean": false,
+            "owner": "B",
+            "use": "vacant",
+            "water_ng": 25000000000
+          },
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 2000,
+            "id": "r3c5",
+            "ocean": false,
+            "owner": "B",
+            "use": "vacant",
+            "water_ng": 0
+          }
+        ],
+        "contracts": {
+          "sale": {
+            "buyer": "B",
+            "depart": null,
+            "due": null,
+            "expiry": 1000000000,
+            "grain_g": 2,
+            "price": 3,
+            "seller": "A",
+            "status": "OFFERED"
+          }
+        },
+        "knowledge": "own-person-and-registered-parcels",
+        "map": "    0 1 2 3 4 5 6 7 8 9\n 0  ? ? ? ? ? ? ? ? ? ?\n 1  ? ? ? ? ? ? ? ? ? ?\n 2  ? ? ? F ? H ? ? ? ?\n 3  ? ? ? . ? . ? ? ? ?\n 4  ? ? ? ? ? ? ? ? ? ?\n 5  ? ? ? ? ? ? ? ? ? ?\n 6  ? ? ? ? ? ? ? ? ? ?\n 7  ? ? ? ? ? ? ? ? ? ?\n 8  ? ? ? ? ? ? ? ? ? ?\n 9  ? ? ? ? ? ? ? ? ? ?\n? unknown; ~ sea; F farm; H house; R road; . vacant; - unregistered",
+        "mode": "person",
+        "person": {
+          "id": "bob",
+          "labor_slots": 2,
+          "membership": "B",
+          "nutrition_level": 4
+        },
+        "plans": {},
+        "profile": "civil",
+        "projects": {},
+        "scope": "village",
+        "tick_ns": 0,
+        "village_resources": null
+      },
+      "state_hash": "bf4b431cb630b351ff73c2b4b16925484ae266b36b5d0fddc0d9d786d80de57b",
+      "tick_ns": 0,
+      "version": 3
+    },
+    {
+      "command": "host grant",
+      "output": {
+        "expires_ns": 250000000,
+        "status": "AUTHORIZED"
+      },
+      "state_hash": "bf4b431cb630b351ff73c2b4b16925484ae266b36b5d0fddc0d9d786d80de57b",
+      "tick_ns": 0,
+      "version": 3
+    },
+    {
+      "command": "receipt farm",
+      "output": {
+        "status": "UNAVAILABLE"
+      },
+      "state_hash": "bf4b431cb630b351ff73c2b4b16925484ae266b36b5d0fddc0d9d786d80de57b",
+      "tick_ns": 0,
+      "version": 3
+    },
+    {
+      "command": "preview accept accept {\"contract_id\": \"sale\"}",
+      "output": {
+        "args": {
+          "contract_id": "sale"
+        },
+        "confirmation": "confirm",
+        "key": "accept",
+        "op": "accept",
+        "status": "READY"
+      },
+      "state_hash": "bf4b431cb630b351ff73c2b4b16925484ae266b36b5d0fddc0d9d786d80de57b",
+      "tick_ns": 0,
+      "version": 3
+    },
+    {
+      "command": "confirm accept",
+      "output": {
+        "key": "accept",
+        "object_id": "sale",
+        "op": "accept",
+        "status": "ACCEPTED",
+        "tick_ns": 0
+      },
+      "state_hash": "9a0a35cdbef8ca193ef6f8e92d79df880d13966b36ac3fc14f895dc9193a8c5f",
+      "tick_ns": 0,
+      "version": 4
+    },
+    {
+      "command": "host select alice",
+      "output": {
+        "authority_targets": {},
+        "can_submit_intents": false,
+        "cells": [
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 1000,
+            "id": "r2c2",
+            "ocean": false,
+            "owner": "A",
+            "use": "farm",
+            "water_ng": 25000000000
+          },
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 2000,
+            "id": "r2c4",
+            "ocean": false,
+            "owner": "A",
+            "use": "house",
+            "water_ng": 0
+          },
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 1000,
+            "id": "r3c2",
+            "ocean": false,
+            "owner": "A",
+            "use": "vacant",
+            "water_ng": 25000000000
+          },
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 2000,
+            "id": "r3c4",
+            "ocean": false,
+            "owner": "A",
+            "use": "vacant",
+            "water_ng": 0
+          }
+        ],
+        "contracts": {
+          "sale": {
+            "buyer": "B",
+            "depart": null,
+            "due": null,
+            "expiry": 1000000000,
+            "grain_g": 2,
+            "price": 3,
+            "seller": "A",
+            "status": "ACCEPTED"
+          }
+        },
+        "knowledge": "own-person-and-registered-parcels",
+        "map": "    0 1 2 3 4 5 6 7 8 9\n 0  ? ? ? ? ? ? ? ? ? ?\n 1  ? ? ? ? ? ? ? ? ? ?\n 2  ? ? F ? H ? ? ? ? ?\n 3  ? ? . ? . ? ? ? ? ?\n 4  ? ? ? ? ? ? ? ? ? ?\n 5  ? ? ? ? ? ? ? ? ? ?\n 6  ? ? ? ? ? ? ? ? ? ?\n 7  ? ? ? ? ? ? ? ? ? ?\n 8  ? ? ? ? ? ? ? ? ? ?\n 9  ? ? ? ? ? ? ? ? ? ?\n? unknown; ~ sea; F farm; H house; R road; . vacant; - unregistered",
+        "mode": "person",
+        "person": {
+          "id": "alice",
+          "labor_slots": 2,
+          "membership": "A",
+          "nutrition_level": 4
+        },
+        "plans": {
+          "roads": {
+            "actions": [
+              {
+                "args": {
+                  "kind": "road",
+                  "plot": "r3c2",
+                  "project_id": "road"
+                },
+                "charge": {
+                  "cargo_g": 0,
+                  "grain_offer_g": 0,
+                  "material_g": 0,
+                  "tokens": 0,
+                  "work_slots": 0
+                },
+                "due": 250000000,
+                "op": "build",
+                "result": null,
+                "status": "PENDING"
+              }
+            ],
+            "budget": {
+              "cargo_g": 0,
+              "grain_offer_g": 0,
+              "material_g": 2,
+              "tokens": 0,
+              "work_slots": 2
+            },
+            "created": 0,
+            "expires": 750000000,
+            "spent": {
+              "cargo_g": 0,
+              "grain_offer_g": 0,
+              "material_g": 0,
+              "tokens": 0,
+              "work_slots": 0
+            }
+          }
+        },
+        "profile": "civil",
+        "projects": {
+          "farm": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": null,
+            "kind": "farm",
+            "plot": "r3c4",
+            "status": "ACTIVE",
+            "village": "A",
+            "work": 0
+          }
+        },
+        "scope": "village",
+        "tick_ns": 0,
+        "village_resources": null
+      },
+      "state_hash": "9a0a35cdbef8ca193ef6f8e92d79df880d13966b36ac3fc14f895dc9193a8c5f",
+      "tick_ns": 0,
+      "version": 4
+    },
+    {
+      "command": "host grant",
+      "output": {
+        "expires_ns": 250000000,
+        "status": "AUTHORIZED"
+      },
+      "state_hash": "9a0a35cdbef8ca193ef6f8e92d79df880d13966b36ac3fc14f895dc9193a8c5f",
+      "tick_ns": 0,
+      "version": 4
+    },
+    {
+      "command": "preview dispatch dispatch {\"contract_id\": \"sale\"}",
+      "output": {
+        "args": {
+          "contract_id": "sale"
+        },
+        "confirmation": "confirm",
+        "key": "dispatch",
+        "op": "dispatch",
+        "status": "READY"
+      },
+      "state_hash": "9a0a35cdbef8ca193ef6f8e92d79df880d13966b36ac3fc14f895dc9193a8c5f",
+      "tick_ns": 0,
+      "version": 4
+    },
+    {
+      "command": "confirm dispatch",
+      "output": {
+        "key": "dispatch",
+        "object_id": "sale",
+        "op": "dispatch",
+        "status": "IN_TRANSIT",
+        "tick_ns": 0
+      },
+      "state_hash": "83cb211134c5f77398dedd552d1a80a0b17bee6f991e27d09e7d7bdba0887719",
+      "tick_ns": 0,
+      "version": 5
+    },
+    {
+      "command": "host advance 500000000",
+      "output": {
+        "status": "REACHED",
+        "tick_ns": 500000000
+      },
+      "state_hash": "45fa30f8de827e01db7499425176836609d824bca2aa10a6593444cece6be1e2",
+      "tick_ns": 500000000,
+      "version": 7
+    },
+    {
+      "command": "look",
+      "output": {
+        "authority_targets": {},
+        "can_submit_intents": false,
+        "cells": [
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 999,
+            "id": "r2c2",
+            "ocean": false,
+            "owner": "A",
+            "use": "farm",
+            "water_ng": 466392518
+          },
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 1999,
+            "id": "r2c4",
+            "ocean": false,
+            "owner": "A",
+            "use": "house",
+            "water_ng": 922908785
+          },
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 999,
+            "id": "r3c2",
+            "ocean": false,
+            "owner": "A",
+            "use": "road",
+            "water_ng": 18372112275
+          },
+          {
+            "area_mm2": 250000,
+            "elevation_mm": 1999,
+            "id": "r3c4",
+            "ocean": false,
+            "owner": "A",
+            "use": "farm",
+            "water_ng": 1096735001
+          }
+        ],
+        "contracts": {
+          "sale": {
+            "buyer": "B",
+            "depart": 0,
+            "due": 500000000,
+            "expiry": 1000000000,
+            "grain_g": 2,
+            "price": 3,
+            "seller": "A",
+            "status": "DELIVERED"
+          }
+        },
+        "knowledge": "own-person-and-registered-parcels",
+        "map": "    0 1 2 3 4 5 6 7 8 9\n 0  ? ? ? ? ? ? ? ? ? ?\n 1  ? ? ? ? ? ? ? ? ? ?\n 2  ? ? F ? H ? ? ? ? ?\n 3  ? ? R ? F ? ? ? ? ?\n 4  ? ? ? ? ? ? ? ? ? ?\n 5  ? ? ? ? ? ? ? ? ? ?\n 6  ? ? ? ? ? ? ? ? ? ?\n 7  ? ? ? ? ? ? ? ? ? ?\n 8  ? ? ? ? ? ? ? ? ? ?\n 9  ? ? ? ? ? ? ? ? ? ?\n? unknown; ~ sea; F farm; H house; R road; . vacant; - unregistered",
+        "mode": "person",
+        "person": {
+          "id": "alice",
+          "labor_slots": 2,
+          "membership": "A",
+          "nutrition_level": 4
+        },
+        "plans": {
+          "roads": {
+            "actions": [
+              {
+                "args": {
+                  "kind": "road",
+                  "plot": "r3c2",
+                  "project_id": "road"
+                },
+                "charge": {
+                  "cargo_g": 0,
+                  "grain_offer_g": 0,
+                  "material_g": 2,
+                  "tokens": 0,
+                  "work_slots": 2
+                },
+                "due": 250000000,
+                "op": "build",
+                "result": "ACTIVE",
+                "status": "APPLIED"
+              }
+            ],
+            "budget": {
+              "cargo_g": 0,
+              "grain_offer_g": 0,
+              "material_g": 2,
+              "tokens": 0,
+              "work_slots": 2
+            },
+            "created": 0,
+            "expires": 750000000,
+            "spent": {
+              "cargo_g": 0,
+              "grain_offer_g": 0,
+              "material_g": 2,
+              "tokens": 0,
+              "work_slots": 2
+            }
+          }
+        },
+        "profile": "civil",
+        "projects": {
+          "farm": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 250000000,
+            "kind": "farm",
+            "plot": "r3c4",
+            "status": "COMPLETE",
+            "village": "A",
+            "work": 2
+          },
+          "road": {
+            "created": 250000000,
+            "expiry": 1250000000,
+            "finished": 500000000,
+            "kind": "road",
+            "plot": "r3c2",
+            "status": "COMPLETE",
+            "village": "A",
+            "work": 2
+          }
+        },
+        "scope": "village",
+        "tick_ns": 500000000,
+        "village_resources": null
+      },
+      "state_hash": "45fa30f8de827e01db7499425176836609d824bca2aa10a6593444cece6be1e2",
+      "tick_ns": 500000000,
+      "version": 7
+    },
+    {
+      "command": "map",
+      "output": "    0 1 2 3 4 5 6 7 8 9\n 0  ? ? ? ? ? ? ? ? ? ?\n 1  ? ? ? ? ? ? ? ? ? ?\n 2  ? ? F ? H ? ? ? ? ?\n 3  ? ? R ? F ? ? ? ? ?\n 4  ? ? ? ? ? ? ? ? ? ?\n 5  ? ? ? ? ? ? ? ? ? ?\n 6  ? ? ? ? ? ? ? ? ? ?\n 7  ? ? ? ? ? ? ? ? ? ?\n 8  ? ? ? ? ? ? ? ? ? ?\n 9  ? ? ? ? ? ? ? ? ? ?\n? unknown; ~ sea; F farm; H house; R road; . vacant; - unregistered",
+      "state_hash": "45fa30f8de827e01db7499425176836609d824bca2aa10a6593444cece6be1e2",
+      "tick_ns": 500000000,
+      "version": 7
+    },
+    {
+      "command": "host checkpoint",
+      "output": {
+        "status": "SAVED"
+      },
+      "state_hash": "45fa30f8de827e01db7499425176836609d824bca2aa10a6593444cece6be1e2",
+      "tick_ns": 500000000,
+      "version": 7
+    }
+  ]
+}

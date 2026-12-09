@@ -1,0 +1,35 @@
+{
+  "version": "M3a-05-alpha1",
+  "date": "2026-12-09",
+  "parent_commit": "173ac215e60034a3a3b6c42b24ab2351d50cb711",
+  "parent_zip_sha256": "ce9832971f7ca797bfea5291689f9dd77a1c720b94227d6cc10175fcbef6586d",
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "formal_E": "NOT_RUN",
+  "formal_PLAY": "NOT_RUN",
+  "local_tests": 526,
+  "modules": 32,
+  "target_tests": 19,
+  "source_sha256": {
+    "historical/m3a05-run01/local_play.py": "34aca36cf444a7189adfae979b8c9b36214c613bff35375d6532b5cfa71f3952",
+    "src/local_play.py": "f1cc2ecbd896b7ca5d7c611d18e894afa5505212ac89801111d2e2213193a81a",
+    "tests/test_m3a_local_play.py": "cd3c335c599aaf48d40fdd0039e5385fbcaab32567820f442a1de74aba84f4ce",
+    "tools/experiment_m3a05.py": "48fa9d415c4ea57a9a91da8bedda36fc8b3f58c996cac614b3591bf1fa9b4e63",
+    "tools/play_local.py": "97e4ae89cbcb4174e2d88d9bfd4bcd8b3b29a81a330ec608ae7a5f8f83e9346c",
+    "tools/test_m3a05.py": "7685f801cc595c49cd153d5e18cd6ad89835b6fb79b6bc6ca7d397cc02ff5560"
+  },
+  "commands": [
+    "python -m unittest discover -s tests -p test_m3a_local_play.py -v",
+    "python -m tools.experiment_m3a05",
+    "python -m tools.test_m3a05 0 32"
+  ],
+  "evidence_sha256": {
+    "evidence/M3a05-experiment.json": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b",
+    "evidence/M3a05-experiment.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/m3a05-regression-0.json": "76599037894053b582476a6e9721bab8d97c31f66b11f081388900de89ad6b91",
+    "evidence/m3a05-regression.log": "0e5a25b69d3b5ff3fe0ab2a66b20ee53a7b567ce2c74eedbd157a6fbedb555b6",
+    "evidence/m3a05-smoke-run01.log": "3799f54968f8ece756e1a2fabf25d4edab11ac7c8a89864cdf3f4834f2e63665",
+    "evidence/m3a05-target-run01.log": "e615ba39a8ee9cabd706384466863bc940040093d7337f18120bc4a33493f04a"
+  },
+  "limitations": "Trusted local prototype; no formal admission or independent CI. M1 baseline failure remains."
+}
