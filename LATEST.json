@@ -158,6 +158,12 @@
     "tools_percent": 10,
     "scope": "guidance for work allocation, not measured hours or scientific gates",
     "path": "DEVELOPMENT_DIRECTION.md",
-    "real_world_comparison": "User confirmed: compare real conditions before realism claims; separate calibration and independent validation, preserve provenance/uncertainty/domain and failures."
+    "real_world_comparison": "User confirmed: compare real conditions before realism claims; separate calibration and independent validation, preserve provenance/uncertainty/domain and failures.",
+    "macro_validation": {
+      "path": "MACRO_VALIDATION_PRINCIPLES.md",
+      "date": "2026-12-09",
+      "status": "USER_CONFIRMED_POLICY",
+      "scope": "four-layer validation; preregistered quality/domain screening; separate calibration and holdout; macro distribution and extremes; no gate bypass"
+    }
   }
 }
