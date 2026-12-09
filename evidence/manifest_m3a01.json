@@ -1,0 +1,191 @@
+{
+  "version": "M3a-01-alpha1",
+  "parent_commit": "4723faab3beb384343d8bb36a82f106df809786c",
+  "parent_sha256": "3e67b1f41979041f26cd132488e6ee37ce50f78615b83050b5da752d302600a7",
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "local_tests": 461,
+  "target_tests": 12,
+  "modules": [
+    {
+      "module": "tests/test_alpha2.py",
+      "exit": 0,
+      "count": 16,
+      "wall_s": 3.0699419839997972
+    },
+    {
+      "module": "tests/test_alpha3.py",
+      "exit": 0,
+      "count": 23,
+      "wall_s": 4.160610780000297
+    },
+    {
+      "module": "tests/test_alpha4.py",
+      "exit": 0,
+      "count": 29,
+      "wall_s": 3.5093491180000456
+    },
+    {
+      "module": "tests/test_alpha5.py",
+      "exit": 0,
+      "count": 17,
+      "wall_s": 2.9565833090000524
+    },
+    {
+      "module": "tests/test_m0.py",
+      "exit": 0,
+      "count": 16,
+      "wall_s": 2.7327556120003464
+    },
+    {
+      "module": "tests/test_m1b.py",
+      "exit": 0,
+      "count": 14,
+      "wall_s": 2.621022832000108
+    },
+    {
+      "module": "tests/test_m1c_surface.py",
+      "exit": 0,
+      "count": 14,
+      "wall_s": 1.0276137040000322
+    },
+    {
+      "module": "tests/test_m1c_world.py",
+      "exit": 0,
+      "count": 18,
+      "wall_s": 4.462798038000074
+    },
+    {
+      "module": "tests/test_m1d_sediment.py",
+      "exit": 0,
+      "count": 10,
+      "wall_s": 1.032132083000306
+    },
+    {
+      "module": "tests/test_m1d_world.py",
+      "exit": 0,
+      "count": 14,
+      "wall_s": 4.210635995999837
+    },
+    {
+      "module": "tests/test_m1e.py",
+      "exit": 0,
+      "count": 13,
+      "wall_s": 6.983752466000169
+    },
+    {
+      "module": "tests/test_m1e_coastal.py",
+      "exit": 0,
+      "count": 20,
+      "wall_s": 2.0493292060000385
+    },
+    {
+      "module": "tests/test_m1e_rate.py",
+      "exit": 0,
+      "count": 16,
+      "wall_s": 4.853301153000302
+    },
+    {
+      "module": "tests/test_m1e_reconstruction.py",
+      "exit": 0,
+      "count": 9,
+      "wall_s": 1.2249216940003862
+    },
+    {
+      "module": "tests/test_m1e_refinement.py",
+      "exit": 0,
+      "count": 15,
+      "wall_s": 1.7477200719999928
+    },
+    {
+      "module": "tests/test_m1e_sediment_replay.py",
+      "exit": 0,
+      "count": 8,
+      "wall_s": 0.8913980379998065
+    },
+    {
+      "module": "tests/test_m1e_spatial.py",
+      "exit": 0,
+      "count": 19,
+      "wall_s": 4.306989408999925
+    },
+    {
+      "module": "tests/test_m1e_transport_geometry.py",
+      "exit": 0,
+      "count": 9,
+      "wall_s": 1.1694314979999945
+    },
+    {
+      "module": "tests/test_m1e_wetdry.py",
+      "exit": 0,
+      "count": 10,
+      "wall_s": 3.2676176780000787
+    },
+    {
+      "module": "tests/test_m2a_villages.py",
+      "exit": 0,
+      "count": 21,
+      "wall_s": 4.857711827000003
+    },
+    {
+      "module": "tests/test_m2b_logistics.py",
+      "exit": 0,
+      "count": 28,
+      "wall_s": 7.076154773000326
+    },
+    {
+      "module": "tests/test_m2c_demography.py",
+      "exit": 0,
+      "count": 23,
+      "wall_s": 4.213535007999781
+    },
+    {
+      "module": "tests/test_m2c_health.py",
+      "exit": 0,
+      "count": 24,
+      "wall_s": 7.41621938399976
+    },
+    {
+      "module": "tests/test_m2d_land.py",
+      "exit": 0,
+      "count": 29,
+      "wall_s": 4.551169797000057
+    },
+    {
+      "module": "tests/test_m2e_road.py",
+      "exit": 0,
+      "count": 18,
+      "wall_s": 4.834488303999933
+    },
+    {
+      "module": "tests/test_m2f_profiles.py",
+      "exit": 0,
+      "count": 12,
+      "wall_s": 3.162540474999787
+    },
+    {
+      "module": "tests/test_m3a_roles.py",
+      "exit": 0,
+      "count": 12,
+      "wall_s": 1.2059564159999354
+    },
+    {
+      "module": "tests/test_recovery.py",
+      "exit": 0,
+      "count": 4,
+      "wall_s": 0.8896745689999079
+    }
+  ],
+  "formal": "NOT_RUN",
+  "gate": "OPEN",
+  "active_runtime": "schema18 unchanged",
+  "experiment": "evidence/M3a01-experiment.json",
+  "commands": [
+    "python -m unittest discover -s tests -p test_m3a_roles.py -v",
+    "python -m tools.experiment_m3a_roles",
+    "python -m tools.test_m3a01 0 9",
+    "python -m tools.test_m3a01 9 19",
+    "python -m tools.test_m3a01 19 28"
+  ]
+}

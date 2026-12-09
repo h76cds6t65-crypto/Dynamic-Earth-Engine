@@ -1,0 +1,56 @@
+[
+  {
+    "module": "tests/test_alpha2.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 3.0699419839997972
+  },
+  {
+    "module": "tests/test_alpha3.py",
+    "exit": 0,
+    "count": 23,
+    "wall_s": 4.160610780000297
+  },
+  {
+    "module": "tests/test_alpha4.py",
+    "exit": 0,
+    "count": 29,
+    "wall_s": 3.5093491180000456
+  },
+  {
+    "module": "tests/test_alpha5.py",
+    "exit": 0,
+    "count": 17,
+    "wall_s": 2.9565833090000524
+  },
+  {
+    "module": "tests/test_m0.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 2.7327556120003464
+  },
+  {
+    "module": "tests/test_m1b.py",
+    "exit": 0,
+    "count": 14,
+    "wall_s": 2.621022832000108
+  },
+  {
+    "module": "tests/test_m1c_surface.py",
+    "exit": 0,
+    "count": 14,
+    "wall_s": 1.0276137040000322
+  },
+  {
+    "module": "tests/test_m1c_world.py",
+    "exit": 0,
+    "count": 18,
+    "wall_s": 4.462798038000074
+  },
+  {
+    "module": "tests/test_m1d_sediment.py",
+    "exit": 0,
+    "count": 10,
+    "wall_s": 1.032132083000306
+  }
+]

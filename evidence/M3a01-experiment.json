@@ -1,0 +1,104 @@
+{
+  "cells": 100,
+  "environment": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "median_ns": {
+    "indexed": 3182971,
+    "reference": 69642350
+  },
+  "observer": {
+    "can_submit_intents": false,
+    "cells": [],
+    "knowledge": "public-clock-only",
+    "mode": "observer",
+    "person": null,
+    "profile": "civil",
+    "scope": "overview",
+    "tick_ns": 0
+  },
+  "output_hashes": [
+    "230a89fdca1b728fd9e6172f63304d688febf7d27a070cf03a4c043804f0f153",
+    "230a89fdca1b728fd9e6172f63304d688febf7d27a070cf03a4c043804f0f153",
+    "230a89fdca1b728fd9e6172f63304d688febf7d27a070cf03a4c043804f0f153",
+    "230a89fdca1b728fd9e6172f63304d688febf7d27a070cf03a4c043804f0f153",
+    "230a89fdca1b728fd9e6172f63304d688febf7d27a070cf03a4c043804f0f153",
+    "230a89fdca1b728fd9e6172f63304d688febf7d27a070cf03a4c043804f0f153",
+    "230a89fdca1b728fd9e6172f63304d688febf7d27a070cf03a4c043804f0f153",
+    "230a89fdca1b728fd9e6172f63304d688febf7d27a070cf03a4c043804f0f153",
+    "230a89fdca1b728fd9e6172f63304d688febf7d27a070cf03a4c043804f0f153",
+    "230a89fdca1b728fd9e6172f63304d688febf7d27a070cf03a4c043804f0f153"
+  ],
+  "person": {
+    "can_submit_intents": false,
+    "cells": [
+      {
+        "area_mm2": 250000,
+        "elevation_mm": 1000,
+        "id": "r2c2",
+        "ocean": false,
+        "owner": "A",
+        "use": "farm",
+        "water_ng": 25000000000
+      },
+      {
+        "area_mm2": 250000,
+        "elevation_mm": 2000,
+        "id": "r2c4",
+        "ocean": false,
+        "owner": "A",
+        "use": "house",
+        "water_ng": 0
+      },
+      {
+        "area_mm2": 250000,
+        "elevation_mm": 1000,
+        "id": "r3c2",
+        "ocean": false,
+        "owner": "A",
+        "use": "vacant",
+        "water_ng": 25000000000
+      },
+      {
+        "area_mm2": 250000,
+        "elevation_mm": 2000,
+        "id": "r3c4",
+        "ocean": false,
+        "owner": "A",
+        "use": "vacant",
+        "water_ng": 0
+      }
+    ],
+    "knowledge": "own-person-and-registered-parcels",
+    "mode": "person",
+    "person": {
+      "id": "alice",
+      "labor_slots": 2,
+      "membership": "A",
+      "nutrition_level": 4
+    },
+    "profile": "civil",
+    "scope": "overview",
+    "tick_ns": 0
+  },
+  "python": "3.13.5",
+  "reduction_percent": 95.42954682028967,
+  "repetitions": 1000,
+  "scope": "local synthetic read-only; no auth/intent or scientific admission",
+  "times_ns": {
+    "indexed": [
+      3182971,
+      3098430,
+      3206469,
+      3212258,
+      3182571
+    ],
+    "reference": [
+      69735966,
+      69642350,
+      74344381,
+      68391109,
+      68619777
+    ]
+  },
+  "unchanged_world_hash": "1bc6c6ee105447bdaeed7fbe67c227dd79fb7ad6391e3cf819de09ed1ff36f6e",
+  "visible_cells": 4
+}
