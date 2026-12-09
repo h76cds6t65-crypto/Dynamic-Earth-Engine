@@ -3,6 +3,77 @@
   "project": "Dynamic-Earth-Engine",
   "date": "2026-12-09",
   "latest_verified": {
+    "version": "M0R-29-alpha1",
+    "branch": "dev/m0r-29-alpha1",
+    "commit": "94fb4ea778f7eaa4d9d5b3cff7a142bf33c51359",
+    "tree": "b8651b183f435a8ca98e8cec2d2bcdd923e44b29",
+    "public_files": 973,
+    "public_checksum_entries": 972,
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R29_alpha1.zip",
+      "sha256": "d42bf82afe6cbf476cc0c0942e10d61587d93419b0943fbea18f60e04f7c313c",
+      "bytes": 24478824,
+      "files": 1125,
+      "checksum_entries": 1124,
+      "location": "user file library /引擎; readback byte-identical",
+      "library_file_id": "libfile_63b1f54503e48191add90d0ab2a4dbe4"
+    },
+    "source_guidance": {
+      "name": "Dynamic_Earth_Engine_v0.11.zip",
+      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+      "entry": "05_Continuation.md"
+    },
+    "local_regression": {
+      "passed": 56,
+      "modules": 5,
+      "new": 7,
+      "historical": 49,
+      "scope": "selected tests; preliminary results retained; not full suite"
+    },
+    "micro_world": {
+      "scope": "existing deterministic 5m x 5m synthetic natural fixture, privileged snapshot diagnostics",
+      "rows": 10,
+      "cols": 10,
+      "side_mm": 500,
+      "layers": 6,
+      "committed_snapshots": 5,
+      "exact_cell_observations": 500,
+      "ocean_cells": [
+        12,
+        40,
+        40,
+        12,
+        12
+      ],
+      "changed_elevation_cells": [
+        0,
+        0,
+        41,
+        41,
+        79
+      ],
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "reopen_exact": true,
+      "read_only": true,
+      "instantaneous_flux": "UNAVAILABLE",
+      "maps": [
+        "evidence/M0R29-initial.svg",
+        "evidence/M0R29-flood.svg",
+        "evidence/M0R29-final.svg"
+      ]
+    },
+    "benchmark": {
+      "repeated_median_ms": 21.347921,
+      "reused_median_ms": 4.927625,
+      "warm_pairs": 5,
+      "scope": "six repeated projections vs shared verified projection, exact SVG; not solver throughput"
+    },
+    "gate_review": "docs/m0r29_gate_review.md",
+    "fixture": "docs/m0r29_fixture.md",
+    "development_direction": "DEVELOPMENT_DIRECTION.md"
+  },
+  "previous_verified": {
     "version": "M0R-28-alpha1",
     "branch": "dev/m0r-28-alpha1",
     "commit": "1b3a2c5e5b9c34aa244ae240556c4747986e23b2",
@@ -65,64 +136,15 @@
     "map_historical_svg_replay": "EXACT",
     "development_direction": "DEVELOPMENT_DIRECTION.md"
   },
-  "previous_verified": {
-    "version": "M0R-27-alpha1",
-    "branch": "dev/m0r-27-alpha1",
-    "commit": "bcba2093e49bfc4c645e12644853182951966af1",
-    "tree": "62c2b531a5d0decde1829b044a52aee2ff9a7c3e",
-    "public_files": 950,
-    "public_checksum_entries": 949,
-    "archive": {
-      "name": "Dynamic_Earth_Engine_M0R27_alpha1.zip",
-      "sha256": "9625039cd70606f1f25abc38dd1e9dd1be97fb0cc5d0e05cd54f2c30b77027b2",
-      "bytes": 24247847,
-      "files": 1095,
-      "checksum_entries": 1094,
-      "location": "user file library /引擎; readback byte-identical",
-      "library_file_id": "libfile_4f9881fe6a488191924bcb2ce501197c"
-    },
-    "source_guidance": {
-      "name": "Dynamic_Earth_Engine_v0.11.zip",
-      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
-      "entry": "05_Continuation.md"
-    },
-    "local_regression": {
-      "passed": 77,
-      "modules": 8,
-      "new": 7,
-      "historical": 70,
-      "scope": "selected tests, not full suite"
-    },
-    "variable_depth_rate": {
-      "scope": "single wet donor prescribed variable outflow, actual rate_sediment baseline and same rate constants, independent analytic ODE",
-      "finest_dt_s": 0.03125,
-      "baseline_export_error_percent": 4.546005242026994,
-      "candidate_export_error_percent": 0.018636038471747007,
-      "candidate_suspension_error_percent": 0.00207158877360588,
-      "water_residual_ng": 0,
-      "solid_residual_ng": 0,
-      "screen": "PASS_BOUNDED",
-      "activation": "NOT_ACTIVATED"
-    },
-    "benchmark": {
-      "uncached_median_ms": 1.40629515,
-      "cached_median_ms": 0.06415485,
-      "warm_pairs": 5,
-      "scope": "20 fixed fixture runs/mode; exact outputs"
-    },
-    "gate_review": "docs/m0r27_gate_review.md",
-    "fixture": "docs/m0r27_fixture.md",
-    "development_direction": "DEVELOPMENT_DIRECTION.md"
-  },
   "work_in_progress": null,
-  "next": "Active schema19 snapshot-only micro-world diagnostic map adapter, then diagnostic evolution/reopen and physical core work in parallel under user-confirmed 60/30/10. Retain original M1 failure and dependent M2/E299 admission, LC07/E049/E281 and remaining gaps.",
+  "next": "Bounded longer diagnostic evolution/reopen and receipt-derived interval flux visualization; M1 spatial convergence work in parallel under 60/30/10 guidance. Retain original M1 failure, M0R28 candidate failure, dependent M2/E299 admission, LC07/E049/E281 and remaining gaps.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
     "E299": "BLOCKED",
     "M1_original_convergence_error_percent": 15.72
   },
-  "limits": "Original coupled 15.7249% >10% remains FAIL; new approximate multi-cell splitting worsens 500→250mm to 18.5102%, NOT_ACTIVATED. Historical renderer replay only, no new micro-world yet. No calibration, runtime/schema change, full regression, independent host or formal promotion. Changed/inherited public blobs checked, checksum text exact, archive readback byte-identical.",
+  "limits": "Synthetic existing small fixture only; not real Earth, large map, instantaneous flow, player authorization, calibrated physical validation or full regression. Original 15.7249% and M0R28 candidate 18.5102% FAIL retained, candidate NOT_ACTIVATED. No runtime/schema change or formal promotion. Changed/inherited public blobs checked, checksum text exact, archive readback byte-identical.",
   "development_direction": {
     "date": "2026-12-09",
     "physical_core_percent": 60,
