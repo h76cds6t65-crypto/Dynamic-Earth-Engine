@@ -1026,7 +1026,7 @@
     "replay_byte_identical": true,
     "water_research": "DEFERRED_USER_REQUEST"
   },
-  "next": "Original v0.11 non-water stabilization: while actual DEM acquisition is BLOCKED_NETWORK, build static geometry/terrain adapters and bounded cross-module stability tests on explicitly synthetic inputs. Return to actual ETOPO file acquisition and independent metadata/accuracy verification when network access and provenance permit; exact source and retry command in evidence/m0r50-acquisition.txt. Preserve persistent authority and cohort gaps, M0R42 milestone FAIL, formal M1/M2 dependencies and all failure evidence. Review preserved M0R35/36 with user before resumption; water remains DEFERRED_USER_REQUEST, no water experiments or regression until explicit approval.",
+  "next": "W02 offline nonflat-bed well-balanced SWE, reuse existing M0R36 flux and evidence; preregister new fixtures, selected affected regression; retain actual DEM BLOCKED_NETWORK and all prior failures.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
@@ -1061,9 +1061,19 @@
       "scope": "review after three substantive failed attempts; defer without bypassing dependencies; evidence-based revisit"
     },
     "water_research": {
-      "status": "DEFERRED_USER_REQUEST",
-      "date": "2026-12-09",
-      "scope": "2026-12-09 使用者明確指示先不做水流，暫緩水流求解器、方向/乾濕/收斂修正及其新實驗；保留全部失敗和依賴，轉往不受阻斷的地形、地圖、時間與其他物理模組。水流回訪須有新證據且取得使用者重新同意；歷史既有快照可唯讀診斷，不啟動新水流模擬。"
+      "status": "RESUMED_USER_APPROVED_W02",
+      "date": "2026-12-10",
+      "scope": "Offline W02 nonflat-bed well-balanced SWE, reuse M0R36; no runtime activation or gate bypass.",
+      "previous": {
+        "status": "DEFERRED_USER_REQUEST",
+        "date": "2026-12-09",
+        "scope": "2026-12-09 使用者明確指示先不做水流，暫緩水流求解器、方向/乾濕/收斂修正及其新實驗；保留全部失敗和依賴，轉往不受阻斷的地形、地圖、時間與其他物理模組。水流回訪須有新證據且取得使用者重新同意；歷史既有快照可唯讀診斷，不啟動新水流模擬。"
+      }
+    },
+    "reuse_policy": {
+      "path": "REUSE_AND_WATER_RESUMPTION.md",
+      "status": "USER_CONFIRMED_POLICY",
+      "date": "2026-12-10"
     }
   }
 }
