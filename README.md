@@ -183,3 +183,6 @@ See `docs/m0r25_gate_review.md`, `docs/m0r25_fixture.md`, `src/boundary_split_re
 
 ## M0R-26-alpha1 — fixed-dt and variable finite-bed reference
 Offline diagnostic only: 16 flat wet cases at common dt, abrupt quadratic nonmonotone export failure retained; three other bounded screens pass. Synthetic variable-rate finite-bed split meets 1% independent matrix-reference screen with exact integer balance. 70 selected tests pass. No candidate activated. Original coupled 15.7249% failure retained. See `docs/m0r26_gate_review.md` and `docs/m0r26_fixture.md`; remote handoff authoritative.
+
+## M0R-27-alpha1 — prescribed variable-depth actual rate-law screen
+See docs/m0r27_fixture.md, docs/m0r27_gate_review.md, evidence/M0R27-experiment.json and DEVELOPMENT_DIRECTION.md. 77 selected tests pass; single wet donor candidate bounded analytic screen passes, NOT_ACTIVATED. Original coupled failure and all formal gates retained. User-confirmed spiral development: 60% physical core, 30% micro-world/map, 10% tools; next original coupled convergence attempt then diagnostic map track without bypassing dependency gates. No runtime/schema changes.
