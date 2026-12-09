@@ -1,0 +1,30 @@
+{
+  "scope": "32 plans, 50 revocations including no-ops; five alternating warm pairs; same staging and checks",
+  "samples_ms": [
+    {
+      "deep": 319.047182,
+      "narrow": 220.821673
+    },
+    {
+      "narrow": 209.817346,
+      "deep": 325.966591
+    },
+    {
+      "deep": 418.738393,
+      "narrow": 279.813852
+    },
+    {
+      "narrow": 271.139601,
+      "deep": 428.449152
+    },
+    {
+      "deep": 573.190452,
+      "narrow": 341.107716
+    }
+  ],
+  "median_ms": {
+    "deep": 418.738393,
+    "narrow": 271.139601
+  },
+  "equal_digest": "bcd6a3b8dee9f7f87cf7254e67e3306c611d32c5e29675c29d6e11f6d887fe06"
+}

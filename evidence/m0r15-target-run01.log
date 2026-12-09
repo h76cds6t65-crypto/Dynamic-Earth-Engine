@@ -1,0 +1,14 @@
+test_faults (test_m0r_lease_envelope.LeaseEnvelope.test_faults) ... ok
+test_invalid (test_m0r_lease_envelope.LeaseEnvelope.test_invalid) ... ok
+test_limits_and_natural (test_m0r_lease_envelope.LeaseEnvelope.test_limits_and_natural) ... ok
+test_parity (test_m0r_lease_envelope.LeaseEnvelope.test_parity) ... ok
+test_reference_copy (test_m0r_lease_envelope.LeaseEnvelope.test_reference_copy) ... ok
+test_rotation_order (test_m0r_lease_envelope.LeaseEnvelope.test_rotation_order) ... ok
+test_second_revoke_failure (test_m0r_lease_envelope.LeaseEnvelope.test_second_revoke_failure) ... ok
+test_terminal_preserved (test_m0r_lease_envelope.LeaseEnvelope.test_terminal_preserved) ... ok
+test_world_lease_rollback_retry (test_m0r_lease_envelope.LeaseEnvelope.test_world_lease_rollback_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.826s
+
+OK

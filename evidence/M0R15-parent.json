@@ -1,0 +1,164 @@
+{
+  "invalid": {
+    "events": [
+      {
+        "op": "delegate",
+        "rejected": "delegation unavailable"
+      },
+      {
+        "op": "delegate",
+        "receipt": "35b7970dabb60c22d46e672bd0766c157ba94e633bcdebce4755b0ebee176314",
+        "state": "379a2577926ac827fdb33874c81fc79deeceea313bfd86750b0af13f8e540990"
+      },
+      {
+        "op": "delegate",
+        "rejected": "delegation unavailable"
+      },
+      {
+        "op": "revoke_delegate",
+        "rejected": "delegation unavailable"
+      },
+      {
+        "op": "rotate",
+        "rejected": "fields"
+      },
+      {
+        "op": "rotate",
+        "receipt": "5539942074d03c850ee324cc4e67d8bfbc18de41ce7a29a64297faba7ea3f9cc",
+        "state": "279c85bbad99334518052b98e33d14342447f4007aff10b9df312d1705c9bb5c"
+      },
+      {
+        "op": "rotate",
+        "receipt": "a359c94e95ae2ff19ddcec96d842532872f2a62e8925ba6be6dc5e954d2e2e24",
+        "state": "04bf0bac0b761bad178371d55c526ca0ba299922208f7a58150f0da7d292119d"
+      }
+    ],
+    "final": {
+      "checkpoints": "ae95dd5fc37ca3b4b3657d2ec4a198dacc53c324c080aa59d50b515fa4505a21",
+      "journal": "9c9131f50ed3dbbdf4f138d5c4ea8bef8718ccbb130bb06e61dc90130bd1f815",
+      "outbox": "aa1bbfce4023286d6ae363e7a470e337197127c896ae13f9cd40261a52232eb3",
+      "state": "04bf0bac0b761bad178371d55c526ca0ba299922208f7a58150f0da7d292119d"
+    }
+  },
+  "natural": {
+    "events": [
+      {
+        "op": "delegate",
+        "rejected": "delegation unavailable"
+      },
+      {
+        "op": "rotate",
+        "receipt": "0c019419b11d905837fdf106eaed4679fa6da9600a451718162cbcf655ad060b",
+        "state": "b93aa828915c2972c39a2d147a3a3e4e6b9dc0dca0bcc01071fa1e1c98ab737f"
+      },
+      {
+        "op": "step",
+        "receipt": "f41b9bcd8a2b4c47771baa8bda6f7316226ca7271f825d0d1fd89008f14ef8af",
+        "state": "84aa78a2e19ef5b55b68949938ead71f7930672ce4989b958781bf667a3b15ed"
+      },
+      {
+        "op": "rotate",
+        "receipt": "c6da277e65ce146abb44954b70350791540163b0e7ed8cd9065f4b4781bc5932",
+        "state": "df7c31c8ed13bb1bf68a6410b08c0787757ef5c49369566dbb561e80d9d9e333"
+      }
+    ],
+    "final": {
+      "checkpoints": "891b9581e5bfabeca4a9b87a520c747bf60a50d56ebcb4eeadb133dd3dbbf534",
+      "journal": "588232b3935288e8f61b0e923fd7db503b0d9864c0fadcc801ffbb027d18096a",
+      "outbox": "0a12f50cc49fbfe86ef840fdf3481e8c8b32b03f18e7b450ccff5d7cb1030f7b",
+      "state": "df7c31c8ed13bb1bf68a6410b08c0787757ef5c49369566dbb561e80d9d9e333"
+    }
+  },
+  "revoke": {
+    "events": [
+      {
+        "op": "delegate",
+        "receipt": "f3308fe9f0a7dfa1c2d3f33306c6b9b9239da7b3af1fb789194efe28006645c4",
+        "state": "7e8ae673a2ccd834fa11b57a136dee1ac9e2fc7da28999b1d0e3bc86926571ac"
+      },
+      {
+        "op": "revoke_delegate",
+        "rejected": "delegation unavailable"
+      },
+      {
+        "op": "step",
+        "receipt": "a80226dc29b0f89146985ebc9aec7eb2edbf9a78693c82f1ac192ac19bd32def",
+        "state": "b74c3d2c74ff70d7c5e7d171c0e9a1e2cb655cb328018367e3e479813f2f3aa5"
+      },
+      {
+        "op": "revoke_delegate",
+        "receipt": "5374c04df84548eb934903cb6a6e54fc4d27e064acba47a6df1a5a287263be20",
+        "state": "2a11c97cef78a999973f589933adf104d30b77ff4b491b6aa18786f087d10194"
+      },
+      {
+        "op": "revoke_delegate",
+        "receipt": "44e05f19343241a08b7eb7784cb5b1cf30064d48cfa72e8603d724937b56aace",
+        "state": "73e058b9302186c9ff8cbe41b45492f40a7eb80da9ff9301ba511c6facf17ed7"
+      },
+      {
+        "op": "rotate",
+        "receipt": "e7d9be1a2ec60387a54cbd2ad87763550cf870f47eccd9f6bf5473a20b532047",
+        "state": "ac8a79c88a2bf5ae698a64cb94698e8f65abf8c55888af031f81def0f8d1e2c9"
+      },
+      {
+        "op": "step",
+        "receipt": "dc7c5251fc3c96f6a03046b3b1b393254d5988edb523e2e59e8e86871cc27ce1",
+        "state": "d1d5c378e8d6cfc1ee9b813a3ad2bd0bc3aeec9c2ad8222a9afcbf51973bfeaa"
+      }
+    ],
+    "final": {
+      "checkpoints": "14b36dd74373a0a7f8e4be80f052e15a0910f7e09855c0f62a91c11095925e55",
+      "journal": "b6f88cefe0d6f4a39484e8c76b0f6df459cddf9ebc55ecfac6fbb1336a2e2842",
+      "outbox": "f9ad1b91023bb4f75f681daf4342e0c60d169e85b014f5f38ea67025a9b37299",
+      "state": "d1d5c378e8d6cfc1ee9b813a3ad2bd0bc3aeec9c2ad8222a9afcbf51973bfeaa"
+    }
+  },
+  "rotation": {
+    "events": [
+      {
+        "op": "delegate",
+        "receipt": "33b8bd56bc41a38063cc5ead0b429d4667fb18b296c5c99a57a6ba66dda27a78",
+        "state": "02c9678bff551e8563b7c519f4310f2ed03dd1b8ea9f6f1ae5c7aa72b9a59fd2"
+      },
+      {
+        "op": "delegate",
+        "receipt": "82dbf0f46b1eddf70117e6e2209aacb7f871365b90caa0ccc6592c466e5f6ec5",
+        "state": "a9980562630687a02218c49d4d4bb4ec485e4111d8ad36bf013ef68dace25874"
+      },
+      {
+        "op": "rotate",
+        "rejected": "lease admin or limit"
+      },
+      {
+        "op": "rotate",
+        "receipt": "fae9e393b6dd9533390c56a3d2f3079450cc870174fe54b9c0ad693bf7db9cd1",
+        "state": "ea90187655364ba993fd2e93252b8fc2251639a7b41e022843e31e395ce09f06"
+      },
+      {
+        "op": "rotate",
+        "rejected": "stale lease"
+      },
+      {
+        "op": "step",
+        "receipt": "34e7eb6450823bfffac3f341c724bafed1746b58765894426244e0914f887d55",
+        "state": "554fca582caa93f92ab50add3ab700a1df2f7a5d5bce21129e667dcc19f83497"
+      },
+      {
+        "op": "delegate",
+        "receipt": "331e4713599b1c4c3c533e5a2ef6215dad38839c49c196f80fe99222f216ae2f",
+        "state": "a747ce0dca1ad4ba543b8f1524128f3a726ae3e53ee971e39b67e9d54aa64d0a"
+      },
+      {
+        "op": "step",
+        "receipt": "ddc0d32b7fd2695d7d912a08e7534cd4fb938928fa65ab83695389f31e764513",
+        "state": "15e538dcfe9896b6a795670eac7cffdb96943c82fb55ded2b61e41756df6e625"
+      }
+    ],
+    "final": {
+      "checkpoints": "04b9be120e299ba84a50dc4687089c01932b20774db1a02ce8541dcea9a9906b",
+      "journal": "1f7ab9b0e3b351a6def848f944ca05e6a915bd4dd3229b18ff7d0b1784e80dc8",
+      "outbox": "8b480eb9f461fdc9e0f48882086c8109a0eec627efb1cec04716f5f8f62c1b88",
+      "state": "15e538dcfe9896b6a795670eac7cffdb96943c82fb55ded2b61e41756df6e625"
+    }
+  }
+}

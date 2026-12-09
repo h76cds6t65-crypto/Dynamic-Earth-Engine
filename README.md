@@ -147,3 +147,6 @@ Bounded active schema19 abstract ledger proposal and scheduled-transfer envelope
 
 ## M0R-14-alpha1 (2026-12-09)
 Bounded schema19 direct schedule/cancel/permission envelope, legacy kernel semantics unchanged. Stage/reconstruct/validate all abstract ledger fields and receipts, publish only allowed pending/permission maps. 9 target +53 selected historical tests (62); 5 persistent cases, 19 committed and 7 rejected events exact against parent. Narrow reference snapshot optimization only. No complete registry, hostile-code isolation, full regression, independent host or formal gate promotion. See docs/m0r14_fixture.md, gate review and evidence. Permanent handoff retained.
+
+## M0R-15-alpha1
+Bounded schema19 direct delegation creation/revocation and generation rotation publication; exact state/receipt comparison against independent expected delta; unchanged due action execution and legacy lease semantics. 9 new +45 historical tests passed, 4 persistent sequences (18 committed, 8 rejected) exact against parent. See docs/m0r15_fixture.md and docs/m0r15_gate_review.md. Formal gates remain unchanged. Use remote handoff/LATEST.json to identify the published version.

@@ -26,9 +26,9 @@ def apply(actor,p,prior,*,partition=None):
     partition=policy(partition)
     profile=prior['profile'];validate(actor,p,profile);s=json.loads(canonical(prior));v=s['version'];op=p['op'];a=p['args']
     if p['expected_version']!=v or v>=MAX:fail('stale version')
-    if op=='delegate':effects=[d.create(s,actor,a)];s['version']=v+1
-    elif op=='revoke_delegate':
-        base.exact(a,('plan_id',));effects=[d.revoke(s,actor,a['plan_id'])];s['version']=v+1
+    if op in ('delegate','revoke_delegate','rotate'):
+        from src import lease_envelope
+        s,effects=lease_envelope.publish(s,actor,p)
     else:
         due=[]
         if op=='step':
@@ -36,9 +36,6 @@ def apply(actor,p,prior,*,partition=None):
             if any(x[0]<end for x in due):fail('split at delegation boundary')
         owner={k:x for k,x in s.items() if k!='delegations'}
         after,r=base.apply(actor,dict(p,**base.identity(profile)),owner,_owned_irrigation=True,_owned_grain=True,_owned_land=True,_owned_population=True,_owned_coast=True,_owned_step=True,_partition=partition,_owned_trade=True,_owned_ledger=True,_owned_direct=True);effects=r['effects'];after['delegations']=s['delegations'];s=after
-        if op=='rotate':
-            for k in sorted(s['delegations']):
-                if any(a['status']=='PENDING' for a in s['delegations'][k]['actions']):effects.append(d.revoke(s,'admin',k))
         for _,key,i in due:s,e=d.execute(s,key,i,owned_grain=True,owned_trade=True);effects.append(e)
     invariant(s)
     return s,dict(identity(profile),actor=actor,key=p['key'],payload_hash=digest(p),version=s['version'],tick=s['tick'],effects=effects,state_hash=digest(s))
