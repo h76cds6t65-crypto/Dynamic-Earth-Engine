@@ -1,0 +1,307 @@
+{
+  "baseline": [
+    {
+      "factor": 1,
+      "divisor": 4,
+      "steps": 4,
+      "side_mm": 1000,
+      "dt_ns": 250000000,
+      "water_out_kg": 2812.865940513608,
+      "sediment_out_kg": 65.736230969114,
+      "gross_erosion_kg": 310.406797544937,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "seconds": 0.0012385979998725816,
+      "state_hash": "26d4874518757d345da93e1e901e791349ad4ad13bd8901721ea541007324727",
+      "receipt_hash": "f60884ddd47c93cc00ea40bf43d31ce55247db674bb430afeb05c52235ebc8b4",
+      "archived_exact": true
+    },
+    {
+      "factor": 2,
+      "divisor": 4,
+      "steps": 16,
+      "side_mm": 500,
+      "dt_ns": 62500000,
+      "water_out_kg": 4096.464146690463,
+      "sediment_out_kg": 107.766397529105,
+      "gross_erosion_kg": 278.910004237666,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "seconds": 0.024291810999784502,
+      "state_hash": "812d781f68d839ad1fd1cd8c2978d71f3efc1917924a4de1c71ee7fa49017316",
+      "receipt_hash": "cc881eb431f9f8a028b694b3c08af2f51a7c5f05bf200a150259c0d31c6a0850",
+      "archived_exact": true
+    },
+    {
+      "factor": 4,
+      "divisor": 4,
+      "steps": 64,
+      "side_mm": 250,
+      "dt_ns": 15625000,
+      "water_out_kg": 4762.083473402394,
+      "sediment_out_kg": 127.874548313755,
+      "gross_erosion_kg": 240.081729997144,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "seconds": 0.34467417799987743,
+      "state_hash": "f02027f4efaa366f8b439360651401d773e900a5235e0e946d3c487a5f99002b",
+      "receipt_hash": "8c172c037943e2bafc6b4197e4584c8a1b5f6c993075dc1a9388ccdc4c57d083",
+      "archived_exact": true
+    }
+  ],
+  "candidate": [
+    {
+      "factor": 1,
+      "divisor": 4,
+      "steps": 4,
+      "side_mm": 1000,
+      "dt_ns": 250000000,
+      "water_out_kg": 2812.865940513608,
+      "sediment_out_kg": 54.020704402397,
+      "gross_erosion_kg": 310.413047544937,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "seconds": 0.0013991739997436525,
+      "state_hash": "de868b0ecf9687c2b703e79689757e8d161a90001abaf9753f94d62d8042e77c",
+      "receipt_hash": "5866040e890cefc6d1c01509bd0c3b5f332b8368ccaa851956f935430cee3320"
+    },
+    {
+      "factor": 2,
+      "divisor": 4,
+      "steps": 16,
+      "side_mm": 500,
+      "dt_ns": 62500000,
+      "water_out_kg": 4096.464146690785,
+      "sediment_out_kg": 103.406527204731,
+      "gross_erosion_kg": 278.910090977426,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "seconds": 0.023171012000602786,
+      "state_hash": "3038567d5e17a7e21d10c03e6a1a42ce8ddd1cb92c98270481925983fe8211e0",
+      "receipt_hash": "f48cf2d098ee33ab9c8c24dd6fd0b4094146e58e3eb15473cea089077305948c"
+    },
+    {
+      "factor": 4,
+      "divisor": 4,
+      "steps": 64,
+      "side_mm": 250,
+      "dt_ns": 15625000,
+      "water_out_kg": 4762.083473404255,
+      "sediment_out_kg": 126.894988937539,
+      "gross_erosion_kg": 240.08214044945,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "seconds": 0.4064850149998165,
+      "state_hash": "a1b3d24791031971cf64ec03dc597e1d07ed57a662f5827b032866e61ea6cf77",
+      "receipt_hash": "e1af488b3d7e53af345e1d43a5c8f865fef3ca5a1a021593b7097a7367db0e8d"
+    },
+    {
+      "factor": 8,
+      "divisor": 4,
+      "steps": 256,
+      "side_mm": 125,
+      "dt_ns": 3906250,
+      "water_out_kg": 4976.230599543483,
+      "sediment_out_kg": 123.015426037182,
+      "gross_erosion_kg": 212.83060881763,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "seconds": 7.1292117599996345,
+      "state_hash": "9d97dabde1cbe50f1cc104b772dcb4bc8205c3839f11338ef93414b29f9d5b13",
+      "receipt_hash": "0d0c9524407b56ed55d0ab0ee30a245100b16f16023f371a5b670b075c0dffd2"
+    }
+  ],
+  "half_step": {
+    "factor": 4,
+    "divisor": 8,
+    "steps": 128,
+    "side_mm": 250,
+    "dt_ns": 7812500,
+    "water_out_kg": 4756.817827665186,
+    "sediment_out_kg": 126.306790139498,
+    "gross_erosion_kg": 240.061468131864,
+    "water_residual_ng": 0,
+    "solid_residual_ng": 0,
+    "seconds": 0.8616929729996627,
+    "state_hash": "e08b5fce861db6bb0b43b1c6bd2f1b7608f19779b4f47f4f0e4dded4796e1a9c",
+    "receipt_hash": "9233601a1a00017ddc3abc8ed2cdfa975474ff71c1ca54c2bd768979d4f7b33a"
+  },
+  "absolute_differences_kg": [
+    49.385822802334005,
+    23.48846173280799,
+    3.8795629003570014
+  ],
+  "relative_differences": [
+    0.47758902786239715,
+    0.18510157043608413,
+    0.03153720655476481
+  ],
+  "original_screen": false,
+  "fine_screen": true,
+  "pairs": [
+    {
+      "False": {
+        "factor": 4,
+        "divisor": 4,
+        "steps": 8,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "water_out_kg": 1294.127556927691,
+        "sediment_out_kg": 8.498810675571,
+        "gross_erosion_kg": 36.94985339422,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "seconds": 0.04017220700006874,
+        "state_hash": "a2b15481d47042cb929fd83613cf740500f0f7cb910b259db85286cc10448545",
+        "receipt_hash": "a5b394c232fe20e7b8a29fd79946287cb61f242952f4d720eac08c8a1ae0be1a"
+      },
+      "True": {
+        "factor": 4,
+        "divisor": 4,
+        "steps": 8,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "water_out_kg": 1294.127556927691,
+        "sediment_out_kg": 8.498810675571,
+        "gross_erosion_kg": 36.94985339422,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "seconds": 0.025522270999317698,
+        "state_hash": "a2b15481d47042cb929fd83613cf740500f0f7cb910b259db85286cc10448545",
+        "receipt_hash": "a5b394c232fe20e7b8a29fd79946287cb61f242952f4d720eac08c8a1ae0be1a"
+      }
+    },
+    {
+      "True": {
+        "factor": 4,
+        "divisor": 4,
+        "steps": 8,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "water_out_kg": 1294.127556927691,
+        "sediment_out_kg": 8.498810675571,
+        "gross_erosion_kg": 36.94985339422,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "seconds": 0.028499910999926215,
+        "state_hash": "a2b15481d47042cb929fd83613cf740500f0f7cb910b259db85286cc10448545",
+        "receipt_hash": "a5b394c232fe20e7b8a29fd79946287cb61f242952f4d720eac08c8a1ae0be1a"
+      },
+      "False": {
+        "factor": 4,
+        "divisor": 4,
+        "steps": 8,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "water_out_kg": 1294.127556927691,
+        "sediment_out_kg": 8.498810675571,
+        "gross_erosion_kg": 36.94985339422,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "seconds": 0.04587187799916137,
+        "state_hash": "a2b15481d47042cb929fd83613cf740500f0f7cb910b259db85286cc10448545",
+        "receipt_hash": "a5b394c232fe20e7b8a29fd79946287cb61f242952f4d720eac08c8a1ae0be1a"
+      }
+    },
+    {
+      "False": {
+        "factor": 4,
+        "divisor": 4,
+        "steps": 8,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "water_out_kg": 1294.127556927691,
+        "sediment_out_kg": 8.498810675571,
+        "gross_erosion_kg": 36.94985339422,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "seconds": 0.03932799500034889,
+        "state_hash": "a2b15481d47042cb929fd83613cf740500f0f7cb910b259db85286cc10448545",
+        "receipt_hash": "a5b394c232fe20e7b8a29fd79946287cb61f242952f4d720eac08c8a1ae0be1a"
+      },
+      "True": {
+        "factor": 4,
+        "divisor": 4,
+        "steps": 8,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "water_out_kg": 1294.127556927691,
+        "sediment_out_kg": 8.498810675571,
+        "gross_erosion_kg": 36.94985339422,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "seconds": 0.028807570999560994,
+        "state_hash": "a2b15481d47042cb929fd83613cf740500f0f7cb910b259db85286cc10448545",
+        "receipt_hash": "a5b394c232fe20e7b8a29fd79946287cb61f242952f4d720eac08c8a1ae0be1a"
+      }
+    },
+    {
+      "True": {
+        "factor": 4,
+        "divisor": 4,
+        "steps": 8,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "water_out_kg": 1294.127556927691,
+        "sediment_out_kg": 8.498810675571,
+        "gross_erosion_kg": 36.94985339422,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "seconds": 0.030060256999604462,
+        "state_hash": "a2b15481d47042cb929fd83613cf740500f0f7cb910b259db85286cc10448545",
+        "receipt_hash": "a5b394c232fe20e7b8a29fd79946287cb61f242952f4d720eac08c8a1ae0be1a"
+      },
+      "False": {
+        "factor": 4,
+        "divisor": 4,
+        "steps": 8,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "water_out_kg": 1294.127556927691,
+        "sediment_out_kg": 8.498810675571,
+        "gross_erosion_kg": 36.94985339422,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "seconds": 0.040297473999999056,
+        "state_hash": "a2b15481d47042cb929fd83613cf740500f0f7cb910b259db85286cc10448545",
+        "receipt_hash": "a5b394c232fe20e7b8a29fd79946287cb61f242952f4d720eac08c8a1ae0be1a"
+      }
+    },
+    {
+      "False": {
+        "factor": 4,
+        "divisor": 4,
+        "steps": 8,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "water_out_kg": 1294.127556927691,
+        "sediment_out_kg": 8.498810675571,
+        "gross_erosion_kg": 36.94985339422,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "seconds": 0.04044353400058753,
+        "state_hash": "a2b15481d47042cb929fd83613cf740500f0f7cb910b259db85286cc10448545",
+        "receipt_hash": "a5b394c232fe20e7b8a29fd79946287cb61f242952f4d720eac08c8a1ae0be1a"
+      },
+      "True": {
+        "factor": 4,
+        "divisor": 4,
+        "steps": 8,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "water_out_kg": 1294.127556927691,
+        "sediment_out_kg": 8.498810675571,
+        "gross_erosion_kg": 36.94985339422,
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "seconds": 0.03071799900044425,
+        "state_hash": "a2b15481d47042cb929fd83613cf740500f0f7cb910b259db85286cc10448545",
+        "receipt_hash": "a5b394c232fe20e7b8a29fd79946287cb61f242952f4d720eac08c8a1ae0be1a"
+      }
+    }
+  ],
+  "medians_s": {
+    "False": 0.040297473999999056,
+    "True": 0.028807570999560994
+  }
+}
