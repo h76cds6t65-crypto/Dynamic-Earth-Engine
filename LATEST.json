@@ -3,6 +3,36 @@
   "project": "Dynamic-Earth-Engine",
   "date": "2026-12-09",
   "latest_verified": {
+    "version": "M0R-06-alpha1",
+    "branch": "dev/m0r-06-alpha1",
+    "commit": "4433a6d507936adafb357381373d9f3854ab9318",
+    "tree": "11285c4fa66dc04888e4a737b0272d67e4e16ffd",
+    "public_files": 641,
+    "public_checksum_entries": 640,
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R06_alpha1.zip",
+      "sha256": "98ec022d0f305856e1614682e0b480c41d9593f02a651a4a3aef5d2cbb15b413",
+      "bytes": 23204777,
+      "files": 784,
+      "location": "user file library; full original guidance and raw evidence retained in archive"
+    },
+    "source_guidance": {
+      "name": "Dynamic_Earth_Engine_v0.11.zip",
+      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+      "entry": "05_Continuation.md"
+    },
+    "local_regression": {
+      "passed": 72,
+      "modules": 6,
+      "new": 9,
+      "scope": "9 new +63 selected historical tests; previous 649 full run not repeated"
+    },
+    "partition_comparisons_equal": 84,
+    "precedence_rules": 2,
+    "gate_review": "docs/m0r06_gate_review.md",
+    "fixture": "docs/m0r06_fixture.md"
+  },
+  "previous_verified": {
     "version": "M0R-05-alpha1",
     "branch": "dev/m0r-05-alpha1",
     "commit": "b0bc16c8f6a6e3b6d1f95d54c68bb69102afe332",
@@ -31,20 +61,13 @@
     "gate_review": "docs/m0r05_gate_review.md",
     "fixture": "docs/m0r05_fixture.md"
   },
-  "previous_verified": {
-    "version": "M0R-04-alpha1",
-    "commit": "a0a53625636116ae9346fdc4d5f806da13165e59",
-    "archive": "Dynamic_Earth_Engine_M0R04_alpha1.zip",
-    "archive_sha256": "7068294a7a595ba27f192cf0f0105bf7a9a79a5c1f109e177a0502e5201b13c2",
-    "completed_regression": 641
-  },
   "work_in_progress": null,
-  "next": "E049/E281 bounded partition equivalence and event precedence candidates; preregister fixtures and retain original blockers",
+  "next": "E283/E284 bounded deep-time/frame candidates, then remaining E049/E281 and owner/coupling gaps, LC07, M1/M2. Retain original blockers.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
     "E299": "BLOCKED",
     "M1_original_convergence_error_percent": 15.72
   },
-  "limits": "No independent environment or formal gate promotion; not full scientific validation. Public and full archive checksums have different scopes."
+  "limits": "No independent environment, full current regression, parallel runtime activation, formal gate promotion, or full scientific validation. Original guidance required for full replay; public and full archive checksums have different scopes."
 }
