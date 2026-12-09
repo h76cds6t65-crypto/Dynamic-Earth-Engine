@@ -1,0 +1,47 @@
+test_actual_fixture (test_m0r_owner.OwnerContract.test_actual_fixture) ... ok
+test_boundary_balance (test_m0r_owner.OwnerContract.test_boundary_balance) ... ok
+test_dependency_rejections (test_m0r_owner.OwnerContract.test_dependency_rejections) ... ok
+test_invalid_submission_shape (test_m0r_owner.OwnerContract.test_invalid_submission_shape) ... ok
+test_lease_version_interval_and_retry (test_m0r_owner.OwnerContract.test_lease_version_interval_and_retry) ... ok
+test_manifest_and_packet_envelope (test_m0r_owner.OwnerContract.test_manifest_and_packet_envelope) ... ok
+test_nonzero_version_interval (test_m0r_owner.OwnerContract.test_nonzero_version_interval) ... ok
+test_owner_conflict_atomic (test_m0r_owner.OwnerContract.test_owner_conflict_atomic) ... ok
+test_producer_identity_mismatch (test_m0r_owner.OwnerContract.test_producer_identity_mismatch) ... ok
+test_projection_non_authority (test_m0r_owner.OwnerContract.test_projection_non_authority) ... ok
+test_registry_coverage (test_m0r_owner.OwnerContract.test_registry_coverage) ... ok
+test_registry_duplicate (test_m0r_owner.OwnerContract.test_registry_duplicate) ... ok
+test_registry_missing_and_version (test_m0r_owner.OwnerContract.test_registry_missing_and_version) ... ok
+test_reservation_and_profile (test_m0r_owner.OwnerContract.test_reservation_and_profile) ... ok
+test_staged_read_rollback (test_m0r_owner.OwnerContract.test_staged_read_rollback) ... ok
+test_success_and_replay (test_m0r_owner.OwnerContract.test_success_and_replay) ... ok
+test_wrong_unit_frame_and_field (test_m0r_owner.OwnerContract.test_wrong_unit_frame_and_field) ... ok
+test_action_and_deadline_parity (test_m0r_trade_envelope.TradeEnvelope.test_action_and_deadline_parity) ... ok
+test_action_faults_no_partial (test_m0r_trade_envelope.TradeEnvelope.test_action_faults_no_partial) ... ok
+test_fast_no_due (test_m0r_trade_envelope.TradeEnvelope.test_fast_no_due) ... ok
+test_legacy_default (test_m0r_trade_envelope.TradeEnvelope.test_legacy_default) ... ok
+test_multi_delivery (test_m0r_trade_envelope.TradeEnvelope.test_multi_delivery) ... ok
+test_multi_fault_no_partial (test_m0r_trade_envelope.TradeEnvelope.test_multi_fault_no_partial) ... ok
+test_settlement_receipt_and_token_fault (test_m0r_trade_envelope.TradeEnvelope.test_settlement_receipt_and_token_fault) ... ok
+test_withdraw_expire (test_m0r_trade_envelope.TradeEnvelope.test_withdraw_expire) ... ok
+test_world_fault_retry (test_m0r_trade_envelope.TradeEnvelope.test_world_fault_retry) ... ok
+test_debit_credit (test_m0r_grain.GrainTests.test_debit_credit) ... ok
+test_delivery_rollback_after_owner_write (test_m0r_grain.GrainTests.test_delivery_rollback_after_owner_write) ... ok
+test_dispatch_rollback_after_owner_write (test_m0r_grain.GrainTests.test_dispatch_rollback_after_owner_write) ... ok
+test_hold_does_not_credit (test_m0r_grain.GrainTests.test_hold_does_not_credit) ... ok
+test_invalid_without_mutation (test_m0r_grain.GrainTests.test_invalid_without_mutation) ... ok
+test_legacy_entry_default (test_m0r_grain.GrainTests.test_legacy_entry_default) ... ok
+test_persistent_replay (test_m0r_grain.GrainTests.test_persistent_replay) ... ok
+test_routes (test_m0r_grain.GrainTests.test_routes) ... ok
+test_legacy_does_not_use_new_entries (test_m0r_land_population.OwnerTests.test_legacy_does_not_use_new_entries) ... ok
+test_map_budget_reject (test_m0r_land_population.OwnerTests.test_map_budget_reject) ... ok
+test_map_db_rollback (test_m0r_land_population.OwnerTests.test_map_db_rollback) ... ok
+test_map_postcheck_reject (test_m0r_land_population.OwnerTests.test_map_postcheck_reject) ... ok
+test_population_db_rollback (test_m0r_land_population.OwnerTests.test_population_db_rollback) ... ok
+test_population_overflow_no_partial_mutation (test_m0r_land_population.OwnerTests.test_population_overflow_no_partial_mutation) ... ok
+test_population_postcheck (test_m0r_land_population.OwnerTests.test_population_postcheck) ... ok
+test_real_sequences_and_entry_calls (test_m0r_land_population.OwnerTests.test_real_sequences_and_entry_calls) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 9.118s
+
+OK

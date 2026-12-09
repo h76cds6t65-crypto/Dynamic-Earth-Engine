@@ -1,0 +1,14 @@
+test_bad_due_receipt (test_m0r_ledger_envelope.LedgerEnvelope.test_bad_due_receipt) ... ok
+test_boundary (test_m0r_ledger_envelope.LedgerEnvelope.test_boundary) ... ok
+test_empty_fast_and_invalid (test_m0r_ledger_envelope.LedgerEnvelope.test_empty_fast_and_invalid) ... ok
+test_parity_legacy (test_m0r_ledger_envelope.LedgerEnvelope.test_parity_legacy) ... ok
+test_proposal_faults (test_m0r_ledger_envelope.LedgerEnvelope.test_proposal_faults) ... ok
+test_reservation_rollback (test_m0r_ledger_envelope.LedgerEnvelope.test_reservation_rollback) ... ok
+test_revoked_due (test_m0r_ledger_envelope.LedgerEnvelope.test_revoked_due) ... ok
+test_second_due_fault (test_m0r_ledger_envelope.LedgerEnvelope.test_second_due_fault) ... ok
+test_world_fault_retry_reopen (test_m0r_ledger_envelope.LedgerEnvelope.test_world_fault_retry_reopen) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.377s
+
+OK

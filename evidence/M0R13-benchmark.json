@@ -1,0 +1,30 @@
+{
+  "scope": "1000 no-proposal/no-due operations; five alternating samples; not full engine",
+  "samples_ms": [
+    {
+      "False": 47.913896,
+      "True": 0.109312
+    },
+    {
+      "True": 0.116995,
+      "False": 49.944428
+    },
+    {
+      "False": 47.540871,
+      "True": 0.106127
+    },
+    {
+      "True": 0.104915,
+      "False": 46.959968
+    },
+    {
+      "False": 47.628025,
+      "True": 0.105218
+    }
+  ],
+  "median_ms": {
+    "False": 47.628025,
+    "True": 0.106127
+  },
+  "state_hash": "1bc6c6ee105447bdaeed7fbe67c227dd79fb7ad6391e3cf819de09ed1ff36f6e"
+}

@@ -1,0 +1,35 @@
+test_bad_due_receipt (test_m0r_ledger_envelope.LedgerEnvelope.test_bad_due_receipt) ... ok
+test_boundary (test_m0r_ledger_envelope.LedgerEnvelope.test_boundary) ... ok
+test_empty_fast_and_invalid (test_m0r_ledger_envelope.LedgerEnvelope.test_empty_fast_and_invalid) ... ok
+test_parity_legacy (test_m0r_ledger_envelope.LedgerEnvelope.test_parity_legacy) ... ok
+test_proposal_faults (test_m0r_ledger_envelope.LedgerEnvelope.test_proposal_faults) ... 
+  test_proposal_faults (test_m0r_ledger_envelope.LedgerEnvelope.test_proposal_faults) (mode='pending') ... FAIL
+test_proposal_faults (test_m0r_ledger_envelope.LedgerEnvelope.test_proposal_faults) ... FAIL
+test_reservation_rollback (test_m0r_ledger_envelope.LedgerEnvelope.test_reservation_rollback) ... ok
+test_revoked_due (test_m0r_ledger_envelope.LedgerEnvelope.test_revoked_due) ... ok
+test_second_due_fault (test_m0r_ledger_envelope.LedgerEnvelope.test_second_due_fault) ... ok
+test_world_fault_retry_reopen (test_m0r_ledger_envelope.LedgerEnvelope.test_world_fault_retry_reopen) ... ok
+
+======================================================================
+FAIL: test_proposal_faults (test_m0r_ledger_envelope.LedgerEnvelope.test_proposal_faults) (mode='pending')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/m0r13/tests/test_m0r_ledger_envelope.py", line 43, in test_proposal_faults
+    with self.subTest(mode=mode),patch.object(c,'apply_flux',side_effect=fault),self.assertRaises(Rejected):e.publish(s,[transfer('w')],due(s),C,b,has_proposals=True)
+                                                                                ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+AssertionError: Rejected not raised
+
+======================================================================
+FAIL: test_proposal_faults (test_m0r_ledger_envelope.LedgerEnvelope.test_proposal_faults)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/m0r13/tests/test_m0r_ledger_envelope.py", line 44, in test_proposal_faults
+    self.assertEqual(s,before)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+AssertionError: {'bou[67931 chars]g': {}, 'permissions': {'alice': ['grain', 'wa[212 chars]': 1} != {'bou[67931 chars]g': {'1:0': {'actor': 'alice', 'due': 25000000[427 chars]': 1}
+Diff is 221366 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.424s
+
+FAILED (failures=2)

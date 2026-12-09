@@ -1,0 +1,100 @@
+{
+  "boundary": {
+    "events": [
+      {
+        "op": "step",
+        "receipt": "2e095250de59d4b4b848d3c85b3016b6aa84140a03a1aa18a08543d64b5a289b",
+        "state": "6e3f5430c0477a496438aec4970a8c6f7ffd797198d856462f1c24b394c9e375"
+      },
+      {
+        "op": "step",
+        "receipt": "f4f55dc6b011b1625627b90077ff347bf4876d2da820fab4d234ce7046c72187",
+        "state": "de120a46742094a2b57a0622bc7dbe1ff00f5da4f434dac69f1ff1d61378c4e6"
+      }
+    ],
+    "final": {
+      "checkpoints": "c8fe39cdcba93cb15f0ee5e3ee46ddbc88cf545a9c40af21884247a58faec610",
+      "journal": "33bc40aede305a31eabecd51c1791527b7c507d1f1ef247590e56193f603df4a",
+      "outbox": "f59afba18bea990ca887bcea94b06929ee4971472e2a4662301901c9fbf53c31",
+      "state": "de120a46742094a2b57a0622bc7dbe1ff00f5da4f434dac69f1ff1d61378c4e6"
+    }
+  },
+  "mixed": {
+    "events": [
+      {
+        "op": "schedule",
+        "receipt": "ad24122232ded0005a583ed273659b47e56f94b6643ebe70af2a7d739856f84f",
+        "state": "048995f3e4c506d33242f5eb04c835fcbc7e64a77410e21d07ce8e64f59f59dc"
+      },
+      {
+        "op": "schedule",
+        "receipt": "3f4b3a9963c6ddd14178c4ca7ef88f1e917cdd856032e2e14e7f812ef1e6a2c3",
+        "state": "d8ed21f589dfcc944f7a9be7317e49d5b8de15510b0baa23dbe5ed5de820f4eb"
+      },
+      {
+        "op": "step",
+        "receipt": "44fe2b0edcac14d1b96af02d9be78f0b4c14514789feb9304f7eac2efe61ce43",
+        "state": "861005ff85665d89ffa4a717cc1498cbbf00632da3c6162d7cc5abba8e8faf0d"
+      }
+    ],
+    "final": {
+      "checkpoints": "edcec0a3d120dfc78bc3865061b7de91d39e228ed0bc44160b6e6eb93f2a1c2f",
+      "journal": "4127b8e4cfd08103b2867faf228691c923040792c594aa5234255e84ed6825b3",
+      "outbox": "ba73f575800cbc05974707a696d812df43b2d0eb26ae4d06dcc5a380649941b0",
+      "state": "861005ff85665d89ffa4a717cc1498cbbf00632da3c6162d7cc5abba8e8faf0d"
+    }
+  },
+  "reservation": {
+    "events": [
+      {
+        "op": "schedule",
+        "receipt": "4add2bdf039ccd44700ec74e29471f674fd296dcdfebc079f1a1b10af14e35bc",
+        "state": "4855a0afcac43784fac99b127e6eb8ceb963ada281286b32a8436244b3744ed0"
+      },
+      {
+        "rejected": "flux exceeds unreserved inventory"
+      },
+      {
+        "op": "cancel",
+        "receipt": "9aba9a9855213a56a2663c42696fc2c9f500c81eb1403e3b23d8e5a45158c892",
+        "state": "b6bbece3748f4a800ac63c72cf6583d36a3fe7ed31a531d5a27cae5b3dceedd1"
+      },
+      {
+        "op": "step",
+        "receipt": "e1026e24646e2a0f633a80cf6b1be314740a7b6eb40155c0c5d4623e74c18003",
+        "state": "8aca272b08307edfcae30b8a09bffc294079d0347ea65fddddc42bf49ed35fb1"
+      }
+    ],
+    "final": {
+      "checkpoints": "733bac02ab603cede52937e3d47d822469cf24dba94d7a140ee219b40a08b859",
+      "journal": "927e405c633d54bb8c8f2bacfdb051de89f8b244029eb79c81fbe605b0256030",
+      "outbox": "affecff21615698d944d78d45c0a7ee8e510f8d28a56c6de6a2912bffaa856f9",
+      "state": "8aca272b08307edfcae30b8a09bffc294079d0347ea65fddddc42bf49ed35fb1"
+    }
+  },
+  "revoked": {
+    "events": [
+      {
+        "op": "schedule",
+        "receipt": "7051475179f046bbf1362821047d3fd0e4e8e73f24d52af16899aee56626575d",
+        "state": "f47a947ccd7255d16947bf2729bbb246582a8d3c1ceb2276e2905068ec4e5ae8"
+      },
+      {
+        "op": "permission",
+        "receipt": "f7c4802ffceb1aa8f66a7bc8036e0c25270d3a1110a6208cd2c519bf9f08050a",
+        "state": "65ced05f50dd5bc761e20111a0adb1696540cb0d8387991ea5178d4cf8a5fef7"
+      },
+      {
+        "op": "step",
+        "receipt": "e4f5a1fe201ea0c65ea2f61c10a746f2b4c133a0284d3f6434d7d69c0ef838c1",
+        "state": "0f5e3afe52b98ef86748038de13751c1f23cb15de5602480dfb8832bd1d9db1a"
+      }
+    ],
+    "final": {
+      "checkpoints": "9b189873ab47bada1e070ae363fbb91581a096918b044d571411594eebb33af0",
+      "journal": "25e600d022a85877b0449f289aedf6d7331493b3f35c43526d242e690bc4c660",
+      "outbox": "0d0ab933f85bde03af4158f55d0ca1b38dadabfd0f35df49a85a2b934f9f829c",
+      "state": "0f5e3afe52b98ef86748038de13751c1f23cb15de5602480dfb8832bd1d9db1a"
+    }
+  }
+}

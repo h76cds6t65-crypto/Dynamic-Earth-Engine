@@ -138,3 +138,9 @@ E281 bounded original historical archive resolver: 9 historical ZIPs / 234 histo
 
 ## M0R-12-alpha1 (2026-12-09)
 Bounded schema19 C09/C10 trade publication: staged contract/token/CIV grain deltas, expected receipts and conservation, including delegated actions. No new persisted cargo, schema or priority changes. 9 target +62 selected historical tests (71); 5 persistent sequences, 37 events exact against parent. Larger regression timed out, raw log retained. No-due fast path benchmark only. See docs/m0r12_fixture.md and gate review. Formal gates unchanged, permanent handoff retained.
+
+## M0R-13-alpha1 (2026-12-09)
+Schema19 bounded abstract ledger proposal + due-transfer publication; stage and independently reconcile visible receipt/state at both phase boundaries; no schema/priority/formula change. First fault test exposed erased pending-row mutation, preserved failure and fixed intermediate check. 9 target +42 selected historical tests (51); six persistent sequences /18 events exact against parent. No-work fast path benchmark only, not faster than legacy claim. M0R12 publication recovered exact tree. See docs/m0r13_fixture.md and docs/m0r13_gate_review.md. Formal gates unchanged; permanent handoff.
+
+## M0R-13-alpha1 (2026-12-09)
+Bounded active schema19 abstract ledger proposal and scheduled-transfer envelope. Separate intermediate and final receipt/state validation, conservation and reservation checks; no-work fast path; legacy defaults retained. First failed injected pending-row case retained, repaired intermediate validation. Final 9 target +42 selected regression tests (51), 4 persistent sequences /11 committed +1 rejected event exact against parent. See docs/m0r13_fixture.md, gate review and evidence. Formal gates unchanged; permanent handoff retained.
