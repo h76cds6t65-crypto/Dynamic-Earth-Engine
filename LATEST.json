@@ -3,6 +3,41 @@
   "project": "Dynamic-Earth-Engine",
   "date": "2026-12-09",
   "latest_verified": {
+    "version": "M0R-17-alpha1",
+    "branch": "dev/m0r-17-alpha1",
+    "commit": "36cf46f147196155a54a69684380bf6707ac9062",
+    "tree": "6aa9f45bc5d2648366c2e3e3ce8eb7be5f25d698",
+    "public_files": 834,
+    "public_checksum_entries": 833,
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R17_alpha1.zip",
+      "sha256": "bd4a26c4f0dee590378f65f591a2a32e80a06a17008012fce4ea0d6b9dd06948",
+      "bytes": 24022739,
+      "files": 977,
+      "location": "user file library; full guidance and evidence retained"
+    },
+    "source_guidance": {
+      "name": "Dynamic_Earth_Engine_v0.11.zip",
+      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+      "entry": "05_Continuation.md"
+    },
+    "local_regression": {
+      "passed": 54,
+      "modules": 5,
+      "new": 10,
+      "historical": 44,
+      "scope": "final target plus 4 selected historical modules; preliminary runs not double-counted; full regression not rerun"
+    },
+    "registry_field_groups": 45,
+    "world_cases_equal": 5,
+    "parent_current_equal_events": 18,
+    "rejected_events_equal": 4,
+    "nested_delegated_receipts_equal": 4,
+    "gate_review": "docs/m0r17_gate_review.md",
+    "fixture": "docs/m0r17_fixture.md",
+    "registry": "docs/m0r17_registry.csv"
+  },
+  "previous_verified": {
     "version": "M0R-16-alpha1",
     "branch": "dev/m0r-16-alpha1",
     "commit": "72c0ca365b01c5ecd493c6c0999cfaf7c7f5495e",
@@ -35,45 +70,13 @@
     "gate_review": "docs/m0r16_gate_review.md",
     "fixture": "docs/m0r16_fixture.md"
   },
-  "previous_verified": {
-    "version": "M0R-15-alpha1",
-    "branch": "dev/m0r-15-alpha1",
-    "commit": "6bcdda4ceb22101f98a996fd0fdf0e92bedb9791",
-    "tree": "f64273e9aaff4065502c8d223561fba269a6cbdd",
-    "public_files": 792,
-    "public_checksum_entries": 791,
-    "archive": {
-      "name": "Dynamic_Earth_Engine_M0R15_alpha1.zip",
-      "sha256": "5771e6cf881bc6beaa885acdcb22dff95348407a25e0edb585784146990ec66e",
-      "bytes": 23859165,
-      "files": 935,
-      "location": "user file library; full guidance and evidence retained"
-    },
-    "source_guidance": {
-      "name": "Dynamic_Earth_Engine_v0.11.zip",
-      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
-      "entry": "05_Continuation.md"
-    },
-    "local_regression": {
-      "passed": 54,
-      "modules": 5,
-      "new": 9,
-      "historical": 45,
-      "scope": "target plus 4 selected historical modules; smoke repeated subset not double-counted; full regression not rerun"
-    },
-    "world_cases_equal": 4,
-    "parent_current_equal_events": 18,
-    "rejected_events_equal": 8,
-    "gate_review": "docs/m0r15_gate_review.md",
-    "fixture": "docs/m0r15_fixture.md"
-  },
   "work_in_progress": null,
-  "next": "Remaining owner/registry audit, then E049 civil/runtime partition, LC07 independent environment, deep-time/frame mapping, M1/M2 in dependency order; retain E281 gaps.",
+  "next": "CIV cycle ownership staging and nested registry audit, then wider E049 civil/runtime partition, LC07 independent environment, deep-time/frame mapping, M1/M2 in dependency order; retain E281 gaps.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
     "E299": "BLOCKED",
     "M1_original_convergence_error_percent": 15.72
   },
-  "limits": "Trusted local staged due delegation orchestration; shared owner and authority/charge implementation; material validation overhead, no authenticated capability isolation, complete owner registry, full regression, independent host or formal gate promotion."
+  "limits": "Trusted local staged MAP direct action, grouped inventory only; CIV cycle and nested registration remain open. No stable narrow reference speedup; full reference copy default. No authenticated isolation, full regression, independent host or formal gate promotion."
 }
