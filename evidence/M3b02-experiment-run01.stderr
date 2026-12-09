@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/data/engine_m3b02/tools/experiment_m3b02.py", line 32, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/engine_m3b02/tools/experiment_m3b02.py", line 20, in main
+    main=Path(tmp)/'main.db';w=rt.World(main);w.checkpoint();w.close();before=hashlib.sha256(main.read_bytes()).hexdigest();civil=trial(p);natural=trial(n);after=hashlib.sha256(main.read_bytes()).hexdigest();assert before==after
+                                                                                                                                                   ~~~~~^^^
+  File "/mnt/data/engine_m3b02/tools/experiment_m3b02.py", line 15, in trial
+    s=t.world.verify();return dict(steps=out,tick_ns=s['tick'],version=s['version'],state_hash=digest(s),profile=s['profile'],tokens=s['trade']['tokens'],projects={k:v['status'] for k,v in s['land']['projects'].items()},contracts={k:v['status'] for k,v in s['trade']['contracts'].items()})
+                                                                                                                                     ~~~~~~~~~~^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable

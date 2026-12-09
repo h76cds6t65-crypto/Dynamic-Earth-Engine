@@ -1,0 +1,1 @@
+{"schema":1,"id":"natural-clock","title":"Observe an uninhabited world","profile":"natural","steps":[{"kind":"observe","text":"Observe the public clock.","person":"observer","scope":"overview"},{"kind":"clock","text":"Advance the natural simulation.","delta_ns":250000000},{"kind":"observe","text":"Observe the updated clock.","person":"observer","scope":"overview"}]}

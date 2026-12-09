@@ -1,0 +1,120 @@
+{
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "civil": {
+    "steps": [
+      {
+        "kind": "observe",
+        "status": "OBSERVED"
+      },
+      {
+        "kind": "action",
+        "status": "ACTIVE"
+      },
+      {
+        "kind": "clock",
+        "status": "REACHED"
+      },
+      {
+        "kind": "goal",
+        "status": "GOAL_MET"
+      },
+      {
+        "kind": "action",
+        "status": "OFFERED"
+      },
+      {
+        "kind": "action",
+        "status": "ACCEPTED"
+      },
+      {
+        "kind": "action",
+        "status": "IN_TRANSIT"
+      },
+      {
+        "kind": "clock",
+        "status": "REACHED"
+      },
+      {
+        "kind": "clock",
+        "status": "REACHED"
+      },
+      {
+        "kind": "goal",
+        "status": "GOAL_MET"
+      }
+    ],
+    "tick_ns": 750000000,
+    "version": 7,
+    "state_hash": "e9fe1439dd4df922b5a5989b9e764483ca747639371df750db8dccbb3bf605de",
+    "profile": "civil",
+    "tokens": {
+      "A": 23,
+      "B": 17
+    },
+    "projects": {
+      "lesson-farm": "COMPLETE"
+    },
+    "contracts": {
+      "lesson-trade": "DELIVERED"
+    }
+  },
+  "natural": {
+    "steps": [
+      {
+        "kind": "observe",
+        "status": "OBSERVED"
+      },
+      {
+        "kind": "clock",
+        "status": "REACHED"
+      },
+      {
+        "kind": "observe",
+        "status": "OBSERVED"
+      }
+    ],
+    "tick_ns": 250000000,
+    "version": 1,
+    "state_hash": "d133713b8d726b91a097e2f0739c1154981188b4b1760d93424a2267df4a80db",
+    "profile": "natural",
+    "tokens": {},
+    "projects": {},
+    "contracts": {}
+  },
+  "main_before": "0cb6f7e11592d8850f356274da935cbfb6db3787bbe6918fed110c5b6fe3d54a",
+  "main_after": "0cb6f7e11592d8850f356274da935cbfb6db3787bbe6918fed110c5b6fe3d54a",
+  "benchmark": {
+    "iterations": 1000,
+    "pairs": [
+      {
+        "reference_ms": 223.186246,
+        "reuse_ms": 25.569431,
+        "hash": "ed37c0e345c62c27aca2f682f46b0768a15c4ab80ab32b030251a4682f3666f9"
+      },
+      {
+        "reference_ms": 225.523429,
+        "reuse_ms": 26.72199,
+        "hash": "ed37c0e345c62c27aca2f682f46b0768a15c4ab80ab32b030251a4682f3666f9"
+      },
+      {
+        "reference_ms": 244.641191,
+        "reuse_ms": 26.34778,
+        "hash": "ed37c0e345c62c27aca2f682f46b0768a15c4ab80ab32b030251a4682f3666f9"
+      },
+      {
+        "reference_ms": 223.21914,
+        "reuse_ms": 26.445531,
+        "hash": "ed37c0e345c62c27aca2f682f46b0768a15c4ab80ab32b030251a4682f3666f9"
+      },
+      {
+        "reference_ms": 224.528118,
+        "reuse_ms": 26.787898,
+        "hash": "ed37c0e345c62c27aca2f682f46b0768a15c4ab80ab32b030251a4682f3666f9"
+      }
+    ],
+    "reference_median_ms": 224.528118,
+    "reuse_median_ms": 26.445531,
+    "reduction_pct": 88.2217286478124
+  }
+}

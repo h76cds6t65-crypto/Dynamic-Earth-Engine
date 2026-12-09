@@ -1,0 +1,22 @@
+test_allowlist (test_m3b_scenario.ScenarioTests.test_allowlist) ... ok
+test_bad_bytes (test_m3b_scenario.ScenarioTests.test_bad_bytes) ... ok
+test_canonical_digest (test_m3b_scenario.ScenarioTests.test_canonical_digest) ... ok
+test_cli (test_m3b_scenario.ScenarioTests.test_cli) ... ok
+test_clock_partial_no_retry (test_m3b_scenario.ScenarioTests.test_clock_partial_no_retry) ... ok
+test_explicit_confirmation (test_m3b_scenario.ScenarioTests.test_explicit_confirmation) ... ok
+test_full_tutorial (test_m3b_scenario.ScenarioTests.test_full_tutorial) ... ok
+test_goal_and_observe_read_only (test_m3b_scenario.ScenarioTests.test_goal_and_observe_read_only) ... ok
+test_goal_privacy (test_m3b_scenario.ScenarioTests.test_goal_privacy) ... ok
+test_immutable_pack_and_current (test_m3b_scenario.ScenarioTests.test_immutable_pack_and_current) ... ok
+test_import_no_world (test_m3b_scenario.ScenarioTests.test_import_no_world) ... ok
+test_isolation_and_cleanup (test_m3b_scenario.ScenarioTests.test_isolation_and_cleanup) ... ok
+test_limits_and_type (test_m3b_scenario.ScenarioTests.test_limits_and_type) ... ok
+test_natural (test_m3b_scenario.ScenarioTests.test_natural) ... ok
+test_natural_rejects_person (test_m3b_scenario.ScenarioTests.test_natural_rejects_person) ... ok
+test_unavailable_action_does_not_advance (test_m3b_scenario.ScenarioTests.test_unavailable_action_does_not_advance) ... ok
+test_unknown_fields (test_m3b_scenario.ScenarioTests.test_unknown_fields) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.877s
+
+OK
