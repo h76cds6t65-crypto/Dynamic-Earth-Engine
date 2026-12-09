@@ -1,0 +1,369 @@
+{
+  "analytic": [
+    {
+      "factor": 1,
+      "cells": 25,
+      "side_mm": 1000,
+      "dt_ns": 250000000,
+      "steps": 8,
+      "error_mm": 0.1659547642897404,
+      "water_residual_ng": 0,
+      "state_hash": "ea3ca077e1b1d836baf6dcba02ea0996520cff4d5620aae6096369330e3926a6",
+      "receipt_hash": "1bb48d16fe2f47253cac229370a425964279b1b8b3f8a5a2e1990ace5b83aa40",
+      "seconds": 0.00055325900001435
+    },
+    {
+      "factor": 2,
+      "cells": 100,
+      "side_mm": 500,
+      "dt_ns": 62500000,
+      "steps": 32,
+      "error_mm": 0.042062837628697745,
+      "water_residual_ng": 0,
+      "state_hash": "7e3ddeefc9da4741f948a56865f133889f50ea1901dbebd6f7cf1692441362a7",
+      "receipt_hash": "dd226bad1c9d3e49fb593450cf1840ca068503cf5e105a7ec5ad513b8116b720",
+      "seconds": 0.005972390000010819
+    },
+    {
+      "factor": 4,
+      "cells": 400,
+      "side_mm": 250,
+      "dt_ns": 15625000,
+      "steps": 128,
+      "error_mm": 0.010551480874776416,
+      "water_residual_ng": 0,
+      "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+      "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+      "seconds": 0.0947268509999617
+    }
+  ],
+  "morphology": [
+    {
+      "factor": 1,
+      "cells": 25,
+      "steps": 4,
+      "dt_ns": 250000000,
+      "seconds": 0.004111795999961032,
+      "water_ng": 44488669627165799,
+      "sediment_export_ng": 18385344694258,
+      "mean_abs_bed_mm": 4.64,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "state_hash": "dfd528bac700b662db27f0b81aff36a3bfed553ebc6cda8512dd4bf1fc693b76"
+    },
+    {
+      "factor": 2,
+      "cells": 100,
+      "steps": 16,
+      "dt_ns": 62500000,
+      "seconds": 0.059922380999978486,
+      "water_ng": 43458513346350543,
+      "sediment_export_ng": 73282647533019,
+      "mean_abs_bed_mm": 8.6,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "state_hash": "1a12e6d2338d9ddb42b6caf82bef4b5490bfeb96bc9e1a7d55316d1874f85bc2"
+    },
+    {
+      "factor": 4,
+      "cells": 400,
+      "steps": 64,
+      "dt_ns": 15625000,
+      "seconds": 1.0161563949999959,
+      "water_ng": 42429335349392524,
+      "sediment_export_ng": 156318978837172,
+      "mean_abs_bed_mm": 11.545,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "state_hash": "bf85a56e5241b5f647b3ed6aca88d5b50109af33e18f8e98343f5a6ee170a43c"
+    }
+  ],
+  "same_process": [
+    {
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.1608272909999755
+      },
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.09495658599996659
+      }
+    },
+    {
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.09805466400001706
+      },
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.16555729600003133
+      }
+    },
+    {
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.1656550700000139
+      },
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.09809755700001688
+      }
+    },
+    {
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.09934990200002858
+      },
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.16494992999997748
+      }
+    },
+    {
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.16782204999998385
+      },
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.1006937129999983
+      }
+    }
+  ],
+  "fresh_process": [
+    {
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.15286433799997212,
+        "wall_s": 0.9884434340000325
+      },
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.09481146199999557,
+        "wall_s": 0.7301156249999963
+      }
+    },
+    {
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.10213006399999358,
+        "wall_s": 0.808296528000028
+      },
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.16292269999996734,
+        "wall_s": 0.8533819620000145
+      }
+    },
+    {
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.16512227499998744,
+        "wall_s": 0.9694177439999976
+      },
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.09787739300003295,
+        "wall_s": 0.7859163009999861
+      }
+    },
+    {
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.09649357699998973,
+        "wall_s": 0.7380026199999747
+      },
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.16827236699998593,
+        "wall_s": 0.8390529129999891
+      }
+    },
+    {
+      "False": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.15969134499999882,
+        "wall_s": 0.8664493779999702
+      },
+      "True": {
+        "factor": 4,
+        "cells": 400,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "steps": 128,
+        "error_mm": 0.010551480874776416,
+        "water_residual_ng": 0,
+        "state_hash": "d43ed85bdc08ab24afea6c5bf3cbe35b217be3c5eae5af96ae0441fb56f28bb3",
+        "receipt_hash": "cd22e0cb9a006b38842fd4257c5d163d0f3d74e62620e2d552442098b05e8233",
+        "seconds": 0.09697309000000587,
+        "wall_s": 0.7572970950000126
+      }
+    }
+  ],
+  "medians": {
+    "True": {
+      "same_process": 0.09809755700001688,
+      "fresh_process_wall": 0.7572970950000126
+    },
+    "False": {
+      "same_process": 0.16555729600003133,
+      "fresh_process_wall": 0.8664493779999702
+    }
+  },
+  "spatial_orders": [
+    1.9801719623622924,
+    1.995100688053744
+  ]
+}

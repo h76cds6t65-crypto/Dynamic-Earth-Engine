@@ -1,0 +1,27 @@
+{
+  "version": "M1e-alpha2",
+  "prior_archive_sha256": "dc675ec31c7c8dfe83955b94c1809be9b7c4417ab09ad80be64d42ad6f4d4d15",
+  "prior_files_verified": 142,
+  "prior_README_and_manifest_preserved_in": "docs/m1e_README.md and docs/m1e_SHA256SUMS.txt",
+  "v011_baseline_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "tests": {
+    "target": 19,
+    "full": 207,
+    "failed": 0,
+    "full_seconds": 21.998
+  },
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "sqlite": "3.46.1",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "analytical": "PASS: smooth closed flat diffusion fixture, combined spatial/time refinement",
+  "morphology": "UNRESOLVED: spatial sensitivity; not convergence",
+  "formal_E": "NOT_RUN",
+  "formal_PLAY": "NOT_RUN",
+  "full_M0_M1": "OPEN",
+  "M2": "NOT_ADMITTED",
+  "comparison": "evidence/M1e-alpha2-comparison.json",
+  "timing": "5 paired repeats same process and 5 paired fresh process; exact state/receipt equality; no OS cache flush, RSS or p95 gate",
+  "same_host": true
+}
