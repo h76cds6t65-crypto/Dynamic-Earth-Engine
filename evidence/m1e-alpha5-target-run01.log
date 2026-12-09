@@ -1,0 +1,20 @@
+test_fine_cache_exact_random_and_balance (test_m1e_refinement.FineCoast.test_fine_cache_exact_random_and_balance) ... ok
+test_fine_coupled_cache_equivalence (test_m1e_refinement.FineCoast.test_fine_coupled_cache_equivalence) ... ok
+test_fine_grid_extent (test_m1e_refinement.FineCoast.test_fine_grid_extent) ... ok
+test_fine_sill_and_dry (test_m1e_refinement.FineCoast.test_fine_sill_and_dry) ... ok
+test_geometry_legacy_exact (test_m1e_refinement.FineCoast.test_geometry_legacy_exact) ... ok
+test_invalid_extent_and_timestep (test_m1e_refinement.FineCoast.test_invalid_extent_and_timestep) ... ok
+test_invalid_flux_receipt (test_m1e_refinement.FineCoast.test_invalid_flux_receipt) ... ok
+test_legacy_flux_and_transport (test_m1e_refinement.FineCoast.test_legacy_flux_and_transport) ... ok
+test_original_three_resolution_diagnostic (test_m1e_refinement.FineCoast.test_original_three_resolution_diagnostic) ... ok
+test_dry_and_full (test_m1e_refinement.Ramp.test_dry_and_full) ... ok
+test_general_exact_grid_invariance (test_m1e_refinement.Ramp.test_general_exact_grid_invariance) ... ok
+test_invalid_geometry_and_float (test_m1e_refinement.Ramp.test_invalid_geometry_and_float) ... ok
+test_non_aligned_centre_bias (test_m1e_refinement.Ramp.test_non_aligned_centre_bias) ... ok
+test_partial_wet_cell (test_m1e_refinement.Ramp.test_partial_wet_cell) ... ok
+test_tide_cycle_sources_sinks (test_m1e_refinement.Ramp.test_tide_cycle_sources_sinks) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.836s
+
+OK

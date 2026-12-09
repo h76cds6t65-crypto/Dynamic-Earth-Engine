@@ -1,0 +1,169 @@
+{
+  "version": "M1e-alpha5 on M2f-alpha1",
+  "schema": 18,
+  "prior_zip_sha256": "29b286a862244bd129486cf0f3a5d75ee7a5c2bb810954d40def82ea516ac85f",
+  "prior_members": 308,
+  "public_parent": "5f05aa9b83930818bdc6e168bb116724bbd36adc",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "target": 15,
+  "regression_total": 413,
+  "module_count": 23,
+  "module_logs": {
+    "m1e-alpha5-regression-test_alpha2.log": {
+      "tests": 16,
+      "seconds": 3.089,
+      "sha256": "9e4a9f19024442a7504c44f6438cfdd8005273938483ce85ed45035ecba77bb9",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_alpha3.log": {
+      "tests": 23,
+      "seconds": 4.751,
+      "sha256": "c27a3836eb6626d4681267c4265885eb9cfe4cbdfe9172d2f873b7f912081818",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_alpha4.log": {
+      "tests": 29,
+      "seconds": 3.192,
+      "sha256": "75b7c3c3dce8869c017d0658cdab309508bfc4cc2de1d2792dc2e6f7567fa50f",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_alpha5.log": {
+      "tests": 17,
+      "seconds": 2.308,
+      "sha256": "9792750f563a741c103f06383ed9539bc550b2d8c3804a4e3107618162dba061",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m0.log": {
+      "tests": 16,
+      "seconds": 1.787,
+      "sha256": "63a3b2e177d9883335d9065eab4b75e41924568ac8c7b770e8115844ed59dbf1",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m1b.log": {
+      "tests": 14,
+      "seconds": 2.302,
+      "sha256": "4055e37bf16645595721003c9a40bd72a56a1efa939d07b9e3d2132c517e96d5",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m1c_surface.log": {
+      "tests": 14,
+      "seconds": 0.022,
+      "sha256": "cccef7ac63541327b38e78efe2d4a2866bab7c48e455d469cb8bee21f427dd4b",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m1c_world.log": {
+      "tests": 18,
+      "seconds": 5.019,
+      "sha256": "9f1b680057f99bad408b57f8a81199365937f3591f786a4ef238b00b3612c38c",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m1d_sediment.log": {
+      "tests": 10,
+      "seconds": 0.019,
+      "sha256": "47ba8252c433a98a1e8967b145230cb4f760876bbaa0f57fe854760e6b384c60",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m1d_world.log": {
+      "tests": 14,
+      "seconds": 4.088,
+      "sha256": "328ab245493c6d6e0a2ef63554e881127a80c1e684d47f20906cd1c7d4e2fd2e",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m1e.log": {
+      "tests": 13,
+      "seconds": 7.737,
+      "sha256": "b4cce7e93b43fdcf43479a954662fd0fc26b539ca06443aead8c2c3f5e71fdb1",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m1e_coastal.log": {
+      "tests": 20,
+      "seconds": 1.156,
+      "sha256": "e0a4ab6a6a999e105aa3a6d8df07b2d6420803ed6d1f456cbbafaa5142daa7e6",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m1e_rate.log": {
+      "tests": 16,
+      "seconds": 4.797,
+      "sha256": "3590a40b9e6c5de442e43e343111d9c7c3443e32f3a69acc0c4019989f02abf1",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m1e_refinement.log": {
+      "tests": 15,
+      "seconds": 1.424,
+      "sha256": "c65ef901e7364f22a2454550721ae0306690ec0be6d07bf0d57db4dbface7837",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m1e_spatial.log": {
+      "tests": 19,
+      "seconds": 5.846,
+      "sha256": "87b86c0ae396e225685e9c9c4eaf6fb1fc2144b7908fca2b9d17710eacff281f",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m2a_villages.log": {
+      "tests": 21,
+      "seconds": 5.012,
+      "sha256": "1a9ad70a0274c34baa9d361e65f4a254cb6bd034c688b19bcc48661b2a34206e",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m2b_logistics.log": {
+      "tests": 28,
+      "seconds": 9.643,
+      "sha256": "9c4a585656e49209345fc51b89553e80bf65376068908e585670967cefa0a916",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m2c_demography.log": {
+      "tests": 23,
+      "seconds": 5.585,
+      "sha256": "7020d92dbb8b830405a2884c8729cea3f9a3b49798ff5fd02c446f1357cf6545",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m2c_health.log": {
+      "tests": 24,
+      "seconds": 8.065,
+      "sha256": "85ca28884e8ecda5479baf7bb2d4e56df37f38284ea523392a2811a81d71ca7b",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m2d_land.log": {
+      "tests": 29,
+      "seconds": 5.946,
+      "sha256": "4f77079ae15695eb0f9017bc7ad914d141f7e502021f596d9776f3853da2f872",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m2e_road.log": {
+      "tests": 18,
+      "seconds": 5.673,
+      "sha256": "237748c2ad6e6864b448b881901b9ea42a70efa16d1583eddfb170f0ce7c7b4e",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_m2f_profiles.log": {
+      "tests": 12,
+      "seconds": 3.987,
+      "sha256": "b8eb7497c46e12ec6a61c4031138fe350462538f05e1cbd65e4320ff70887451",
+      "exit_code": 0
+    },
+    "m1e-alpha5-regression-test_recovery.log": {
+      "tests": 4,
+      "seconds": 0.093,
+      "sha256": "01855c339362e4f37054b11d2f266a4bd16d42e8f6e80e4b8721981839742d67",
+      "exit_code": 0
+    }
+  },
+  "formal_E": "331 NOT_RUN",
+  "formal_PLAY": "13 NOT_RUN",
+  "new_files_sha256": {
+    "docs/m1e_alpha5_fixture.md": "4d1b2f16cd79f95212b8e5ba7eae286db3c10ff0513e8dd3d1a8611ce29b214c",
+    "docs/m1e_alpha5_gate_review.md": "6e7950ec52d8fcb936818b83db2c3ed1ec2a9aab8de51850fa090e3f9521d072",
+    "docs/m2f_README.md": "f54eee468b78a32a4ad5eeb16273418a9530663c96130dee2d57404b138fb104",
+    "docs/m2f_SHA256SUMS.txt": "32cc1dec6dc32eaa926b4b8dc6f2808ecf22a1734fa0836bba5b75f763d7bbb2",
+    "evidence/M1e-alpha5-experiment-run01.json": "219cfe483d111494d94ac39ab9e50822414dd43dcbf2fea65522218f1244c8de",
+    "evidence/M1e-alpha5-experiment-run01.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/m1e-alpha5-regression-all.log": "4a9cb12f2acc68b1465722bae97fbaf8f3ba81a63f6133209f08274ce72f1ad5",
+    "evidence/m1e-alpha5-target-run01.log": "3c6514ca92bc8bc45ac429bbfe199fea8e08675147bd57e518672dcddff614c0",
+    "src/coastal_refinement.py": "f3bdfb01756858b4bc75cac3db58bb597bfa6550199adf1d577a478e760c1723",
+    "src/shore_geometry.py": "52cde70c7f7edad9f9475ae95f02f17c4ce1a4728f63c0d9b8db67a7d01f2473",
+    "tests/test_m1e_refinement.py": "86563c620264db43cb4f45378b2e224411bc6b48a0b0868ed80cdc5f642fc4a7",
+    "tools/experiment_coastal_refinement.py": "426df2bc311926a4c078a4afa1ccea3a442e834c2259c91a2e7c37b56ffa1e63"
+  }
+}
