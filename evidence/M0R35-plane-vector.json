@@ -1,0 +1,96 @@
+{
+  "rows": [
+    {
+      "gradient": [
+        "1/1000",
+        "0"
+      ],
+      "old_mag_error_percent": -1.2629119972018543e-09,
+      "old_angle_error_deg": 0.0,
+      "new_mag_error_percent": -1.2629119972018543e-09,
+      "new_angle_error_deg": 0.0,
+      "mass_ng": [
+        24270688557,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "gradient": [
+        "1/250",
+        "3/1000"
+      ],
+      "old_mag_error_percent": 18.321595660009994,
+      "old_angle_error_deg": 4.0234970030140005,
+      "new_mag_error_percent": -2.3284929540068333e-09,
+      "new_angle_error_deg": -2.1114487935847137e-10,
+      "mass_ng": [
+        43416727579,
+        32562545684
+      ],
+      "passed": true
+    },
+    {
+      "gradient": [
+        "1/1000",
+        "1/1000"
+      ],
+      "old_mag_error_percent": 18.92071149877024,
+      "old_angle_error_deg": 0.0,
+      "new_mag_error_percent": -2.8340330082698983e-09,
+      "new_angle_error_deg": 0.0,
+      "mass_ng": [
+        20409135003,
+        20409135003
+      ],
+      "passed": true
+    },
+    {
+      "gradient": [
+        "3/1000",
+        "1/250"
+      ],
+      "old_mag_error_percent": 18.321595660009994,
+      "old_angle_error_deg": -4.023497003014029,
+      "new_mag_error_percent": -2.3284929540068333e-09,
+      "new_angle_error_deg": 2.1114487935847137e-10,
+      "mass_ng": [
+        32562545684,
+        43416727579
+      ],
+      "passed": true
+    },
+    {
+      "gradient": [
+        "0",
+        "1/1000"
+      ],
+      "old_mag_error_percent": -1.2629119972018543e-09,
+      "old_angle_error_deg": 0.0,
+      "new_mag_error_percent": -1.2629119972018543e-09,
+      "new_angle_error_deg": 0.0,
+      "mass_ng": [
+        0,
+        24270688557
+      ],
+      "passed": true
+    },
+    {
+      "gradient": [
+        "-1/250",
+        "-3/1000"
+      ],
+      "old_mag_error_percent": 18.321595660009994,
+      "old_angle_error_deg": 4.0234970030140005,
+      "new_mag_error_percent": -2.3284929540068333e-09,
+      "new_angle_error_deg": -2.1114487935847137e-10,
+      "mass_ng": [
+        -43416727579,
+        -32562545684
+      ],
+      "passed": true
+    }
+  ],
+  "screen": true,
+  "scope": "plane formula only"
+}
