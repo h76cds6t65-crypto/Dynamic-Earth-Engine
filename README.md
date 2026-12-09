@@ -192,3 +192,6 @@ M0R-28-alpha1: original 1/2/4 coupled baselines exact; offline multi-grid symmet
 
 ## M0R-29-alpha1 — first active schema19 diagnostic micro-world map
 See `docs/m0r29_fixture.md`, `docs/m0r29_gate_review.md`, `src/micro_world_map.py`, `tools/experiment_m0r29.py` and `evidence/M0R29-initial.svg`, `evidence/M0R29-flood.svg`, `evidence/M0R29-final.svg`. Existing 5x5m / 100-cell world, five committed snapshots, six fixed-bin layers, exact native fields, both ledgers zero, replay/reopen/read-only checks. 56 selected tests pass. Original M1 failure retained; no formal promotion or runtime/schema change. Raw snapshots/receipts and numeric map data in full archive. Next longer diagnostic evolution and receipt-derived interval flux, physical core work in parallel per DEVELOPMENT_DIRECTION.md. Remote handoff authoritative.
+
+## M0R-30-alpha1 — extended diagnostic evolution and interval water flux
+3-second synthetic natural fixture, 14 committed commands, 12 intervals, 40 accepted substeps, exact conservation and replay/reopen, read-only mass-rate arrows. 57 selected tests pass; no instantaneous velocity or real-world validation. See `docs/m0r30_gate_review.md`, `docs/m0r30_fixture.md`, `docs/m0r30_observation_plan.md`, `src/interval_flux_map.py`, `tools/experiment_m0r30.py`, `evidence/M0R30-flux.svg`. Prior failures and gates remain. Remote handoff authoritative.

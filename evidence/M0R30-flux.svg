@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="650" viewBox="0 0 720 650">
+<rect width="720" height="650" fill="#f7f9fa"/>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7z" fill="#17678a"/></marker></defs>
+<g font-family="sans-serif" fill="#243447">
+<text x="24" y="30" font-size="19" font-weight="bold">Synthetic interval water mass transfers</text>
+<text x="24" y="52" font-size="13">2750000000 to 3000000000 ns | 5 x 5 m | 0.5 m cells</text>
+<text x="24" y="72" font-size="10">Receipt hash: b7f838d0e687ba2c51c8c6593bec352ea886da12c2add9c792e4a7f6be06c285</text>
+<text x="24" y="88" font-size="10">End snapshot: 307fc9bb9f29855affdae39aba8e2e7db160a9b5dea62d2110dc61671d739fe5</text>
+<path d="M24 110h440 M24 110v440" stroke="#c4d0d5" fill="none"/>
+<path d="M24 154h440 M68 110v440" stroke="#c4d0d5" fill="none"/>
+<path d="M24 198h440 M112 110v440" stroke="#c4d0d5" fill="none"/>
+<path d="M24 242h440 M156 110v440" stroke="#c4d0d5" fill="none"/>
+<path d="M24 286h440 M200 110v440" stroke="#c4d0d5" fill="none"/>
+<path d="M24 330h440 M244 110v440" stroke="#c4d0d5" fill="none"/>
+<path d="M24 374h440 M288 110v440" stroke="#c4d0d5" fill="none"/>
+<path d="M24 418h440 M332 110v440" stroke="#c4d0d5" fill="none"/>
+<path d="M24 462h440 M376 110v440" stroke="#c4d0d5" fill="none"/>
+<path d="M24 506h440 M420 110v440" stroke="#c4d0d5" fill="none"/>
+<path d="M24 550h440 M464 110v440" stroke="#c4d0d5" fill="none"/>
+<path d="M211 132 L189 132" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M255 132 L233 132" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M222 165 L222 143" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M299 132 L277 132" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M266 165 L266 143" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M343 132 L321 132" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M310 165 L310 143" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M387 132 L365 132" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M354 143 L354 165" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M431 132 L409 132" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M398 165 L398 143" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M442 165 L442 143" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M134 209 L134 187" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M211 176 L189 176" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M178 209 L178 187" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M255 176 L233 176" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M222 209 L222 187" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M299 176 L277 176" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M266 209 L266 187" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M343 176 L321 176" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M310 187 L310 209" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M387 176 L365 176" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M354 209 L354 187" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M431 176 L409 176" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M398 209 L398 187" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M442 187 L442 209" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M123 220 L101 220" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M167 220 L145 220" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M134 253 L134 231" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M211 220 L189 220" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M178 253 L178 231" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M255 220 L233 220" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M222 253 L222 231" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M299 220 L277 220" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M266 253 L266 231" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M343 220 L321 220" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M310 231 L310 253" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M387 220 L365 220" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M354 231 L354 253" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M431 220 L409 220" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M398 253 L398 231" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M442 231 L442 253" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M46 297 L46 275" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M123 264 L101 264" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M90 297 L90 275" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M167 264 L145 264" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M134 297 L134 275" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M211 264 L189 264" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M178 297 L178 275" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M255 264 L233 264" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M222 297 L222 275" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M299 264 L277 264" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M266 297 L266 275" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M343 264 L321 264" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M310 275 L310 297" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M387 264 L365 264" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M354 275 L354 297" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M431 264 L409 264" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M398 275 L398 297" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M442 297 L442 275" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M57 308 L79 308" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M46 341 L46 319" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M101 308 L123 308" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M90 341 L90 319" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M167 308 L145 308" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M134 341 L134 319" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M211 308 L189 308" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M178 341 L178 319" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M255 308 L233 308" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M222 341 L222 319" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M299 308 L277 308" stroke="#17678a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<path d="M266 341 L266 319" stroke="#17678a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<path d="M343 308 L321 308" stroke="#17678a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<path d="M310 341 L310 319" stroke="#17678a" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M387 308 L365 308" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M354 341 L354 319" stroke="#17678a" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M431 308 L409 308" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M398 341 L398 319" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M442 341 L442 319" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M57 352 L79 352" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M46 385 L46 363" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M101 352 L123 352" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M90 385 L90 363" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M167 352 L145 352" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M134 385 L134 363" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M211 352 L189 352" stroke="#17678a" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M178 385 L178 363" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M255 352 L233 352" stroke="#17678a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<path d="M222 385 L222 363" stroke="#17678a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<path d="M299 352 L277 352" stroke="#17678a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<path d="M266 385 L266 363" stroke="#17678a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<path d="M343 352 L321 352" stroke="#17678a" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M310 385 L310 363" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M387 352 L365 352" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M354 385 L354 363" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M431 352 L409 352" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M398 385 L398 363" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M442 385 L442 363" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M57 396 L79 396" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M46 429 L46 407" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M101 396 L123 396" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M90 429 L90 407" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M145 396 L167 396" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M134 429 L134 407" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M189 396 L211 396" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M178 429 L178 407" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M255 396 L233 396" stroke="#17678a" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M222 429 L222 407" stroke="#17678a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<path d="M299 396 L277 396" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M266 429 L266 407" stroke="#17678a" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M343 396 L321 396" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M310 429 L310 407" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M387 396 L365 396" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M354 429 L354 407" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M431 396 L409 396" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M398 429 L398 407" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M442 429 L442 407" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M57 440 L79 440" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M46 473 L46 451" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M101 440 L123 440" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M90 473 L90 451" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M145 440 L167 440" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M134 473 L134 451" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M189 440 L211 440" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M178 473 L178 451" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M255 440 L233 440" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M222 473 L222 451" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M299 440 L277 440" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M266 473 L266 451" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M343 440 L321 440" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M310 473 L310 451" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M387 440 L365 440" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M354 473 L354 451" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M431 440 L409 440" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M398 473 L398 451" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M442 473 L442 451" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M57 484 L79 484" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M46 517 L46 495" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M101 484 L123 484" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M90 517 L90 495" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M145 484 L167 484" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M134 517 L134 495" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M189 484 L211 484" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M178 517 L178 495" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M255 484 L233 484" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M222 517 L222 495" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M299 484 L277 484" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M266 517 L266 495" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M343 484 L321 484" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M310 517 L310 495" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M387 484 L365 484" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M354 517 L354 495" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M431 484 L409 484" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M398 517 L398 495" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M442 517 L442 495" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M57 528 L79 528" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M101 528 L123 528" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M145 528 L167 528" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M189 528 L211 528" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M255 528 L233 528" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M299 528 L277 528" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M343 528 L321 528" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M387 528 L365 528" stroke="#17678a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M431 528 L409 528" stroke="#17678a" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<text x="484" y="130" font-size="13" font-weight="bold">Mean net kg/s</text>
+<path d="M486 155h30" stroke="#17678a" stroke-width="1"/><text x="525" y="159" font-size="12">0 to 0.001</text>
+<path d="M486 182h30" stroke="#17678a" stroke-width="2"/><text x="525" y="186" font-size="12">0.001 to 0.01</text>
+<path d="M486 209h30" stroke="#17678a" stroke-width="3"/><text x="525" y="213" font-size="12">0.01 to 0.1</text>
+<path d="M486 236h30" stroke="#17678a" stroke-width="4"/><text x="525" y="240" font-size="12">0.1 to 1</text>
+<path d="M486 263h30" stroke="#17678a" stroke-width="5"/><text x="525" y="267" font-size="12">greater than 1</text>
+<text x="24" y="580" font-size="13">Net arrows only; opposing gross transfers retained in JSON.</text>
+<text x="24" y="602" font-size="13">Coast resets are separate ledger entries, not directional faces.</text>
+<text x="24" y="624" font-size="13">No instantaneous velocity; synthetic diagnostic; M1 convergence FAIL.</text>
+</g></svg>
