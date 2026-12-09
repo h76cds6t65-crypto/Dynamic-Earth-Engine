@@ -3,6 +3,52 @@
   "project": "Dynamic-Earth-Engine",
   "date": "2026-12-09",
   "latest_verified": {
+    "version": "M0R-19-alpha1",
+    "branch": "dev/m0r-19-alpha1",
+    "commit": "9b498090be90dbc800132d52dac92619ec65503b",
+    "tree": "f081d149ee1a6472ed8e928828d13beb8b343b6c",
+    "public_files": 874,
+    "public_checksum_entries": 873,
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R19_alpha1.zip",
+      "sha256": "847d5ecc39582e790df3cacbc54f97e30c8ad677af351e026ed06b5ef3732cff",
+      "bytes": 24142836,
+      "files": 1018,
+      "checksum_entries": 1017,
+      "location": "user file library /引擎; downloaded readback matched local bytes; full guidance and evidence retained",
+      "library_file_id": "libfile_9bda86278dc48191b16da2ed02a1a58e"
+    },
+    "source_guidance": {
+      "name": "Dynamic_Earth_Engine_v0.11.zip",
+      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+      "entry": "05_Continuation.md"
+    },
+    "local_regression": {
+      "passed": 97,
+      "modules": 10,
+      "new": 7,
+      "historical": 90,
+      "scope": "final target plus nine selected historical modules; preliminary target preserved; full regression not rerun"
+    },
+    "registry_node_rules": 194,
+    "registry_patterns_observed": 194,
+    "snapshot_observations_including_repeats": 128,
+    "concrete_nodes_observed": 479910,
+    "world_cases_equal": 6,
+    "parent_current_equal_events": 28,
+    "rejected_events_equal": 3,
+    "nested_delegated_receipts_equal": 5,
+    "audit_benchmark": {
+      "rebuild_median_ms": 4.769218216666666,
+      "compiled_median_ms": 3.82354335,
+      "reduction_percent": 19.828718748114316,
+      "scope": "warm audit only; not runtime throughput"
+    },
+    "gate_review": "docs/m0r19_gate_review.md",
+    "fixture": "docs/m0r19_fixture.md",
+    "registry": "docs/m0r19_nested_registry.csv"
+  },
+  "previous_verified": {
     "version": "M0R-18-alpha1",
     "branch": "dev/m0r-18-alpha1",
     "commit": "c3a13ffb5973fb480515a0ac78b64417d7eb88c6",
@@ -38,48 +84,13 @@
     "fixture": "docs/m0r18_fixture.md",
     "registry": "docs/m0r18_registry.csv"
   },
-  "previous_verified": {
-    "version": "M0R-17-alpha1",
-    "branch": "dev/m0r-17-alpha1",
-    "commit": "36cf46f147196155a54a69684380bf6707ac9062",
-    "tree": "6aa9f45bc5d2648366c2e3e3ce8eb7be5f25d698",
-    "public_files": 834,
-    "public_checksum_entries": 833,
-    "archive": {
-      "name": "Dynamic_Earth_Engine_M0R17_alpha1.zip",
-      "sha256": "bd4a26c4f0dee590378f65f591a2a32e80a06a17008012fce4ea0d6b9dd06948",
-      "bytes": 24022739,
-      "files": 977,
-      "location": "user file library; full guidance and evidence retained"
-    },
-    "source_guidance": {
-      "name": "Dynamic_Earth_Engine_v0.11.zip",
-      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
-      "entry": "05_Continuation.md"
-    },
-    "local_regression": {
-      "passed": 54,
-      "modules": 5,
-      "new": 10,
-      "historical": 44,
-      "scope": "final target plus 4 selected historical modules; preliminary runs not double-counted; full regression not rerun"
-    },
-    "registry_field_groups": 45,
-    "world_cases_equal": 5,
-    "parent_current_equal_events": 18,
-    "rejected_events_equal": 4,
-    "nested_delegated_receipts_equal": 4,
-    "gate_review": "docs/m0r17_gate_review.md",
-    "fixture": "docs/m0r17_fixture.md",
-    "registry": "docs/m0r17_registry.csv"
-  },
   "work_in_progress": null,
-  "next": "Remaining nested field inventory (contract/project/delegation/abstract and natural registry), then E049 civil/runtime partition, LC07 independent environment, deep-time/frame mapping, M1/M2 in dependency order; retain E281 gaps.",
+  "next": "E049 civil/runtime partition, LC07 independent environment, deep-time/frame mapping, M1/M2 in dependency order; retain E281 gaps and outstanding semantic/writer/metadata field-contract coverage.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
     "E299": "BLOCKED",
     "M1_original_convergence_error_percent": 15.72
   },
-  "limits": "Trusted local staged CIV deadline transaction; shared underlying owner kernels, no independent science, authenticated isolation or full registry. Narrow reference copy faster locally than full copy, still slower than legacy. Inherited grain spy failure reproduced and repaired with original evidence preserved. No full regression, independent host or formal gate promotion."
+  "limits": "Offline structural audit of schema19 persisted snapshots; candidate owners/units, not semantic or runtime authorization enforcement, no receipt/outbox/SQLite metadata inventory or independent scientific validation. Full regression and independent host not run. No formal gate promotion. Public tree readback verified inherited blobs and 15 changed-file blob hashes; public checksum text exact; full archive readback verified."
 }
