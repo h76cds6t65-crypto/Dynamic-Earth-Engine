@@ -3,6 +3,36 @@
   "project": "Dynamic-Earth-Engine",
   "date": "2026-12-09",
   "latest_verified": {
+    "version": "M0R-13-alpha1",
+    "branch": "dev/m0r-13-alpha1",
+    "commit": "38d04aa3a87c646d2ad3b4f707f25331f3e51379",
+    "tree": "455ee12dc00343de6f3def9ad0f8d859aea5d62b",
+    "public_files": 758,
+    "public_checksum_entries": 757,
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R13_alpha1.zip",
+      "sha256": "73081da18f4237ea4a9da83a0ef55bbdd38ecfbbc77f48c1b57632c2d57c2e10",
+      "bytes": 23712710,
+      "files": 901,
+      "location": "user file library; full guidance and evidence retained"
+    },
+    "source_guidance": {
+      "name": "Dynamic_Earth_Engine_v0.11.zip",
+      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+      "entry": "05_Continuation.md"
+    },
+    "local_regression": {
+      "passed": 51,
+      "new": 9,
+      "historical": 42,
+      "scope": "final target +4 selected historical modules; initial target failure retained; full regression not rerun"
+    },
+    "parent_current_equal_events": 18,
+    "world_cases_equal": 6,
+    "gate_review": "docs/m0r13_gate_review.md",
+    "fixture": "docs/m0r13_fixture.md"
+  },
+  "previous_verified": {
     "version": "M0R-12-alpha1",
     "branch": "dev/m0r-12-alpha1",
     "commit": "80d1edbab1f28091b9bfe38ec4e40a9d3055aa3d",
@@ -33,45 +63,13 @@
     "fixture": "docs/m0r12_fixture.md",
     "publication_recovery": "Original create_commit HTTP 422 retained in handoff history; 26 sequential contents commits reproduced exact 739-path tree; all blob identities equal."
   },
-  "previous_verified": {
-    "version": "M0R-11-alpha1",
-    "branch": "dev/m0r-11-alpha1",
-    "commit": "8a12226fda2ef006b63fee09dd4e4f18ec937dcf",
-    "tree": "196bde175cb1224515c7d9f3d92164028f42a6db",
-    "public_files": 719,
-    "public_checksum_entries": 718,
-    "archive": {
-      "name": "Dynamic_Earth_Engine_M0R11_alpha1.zip",
-      "sha256": "a13ddc46194abb1950bbf0f3afc516d752818ffd333931168fa335763e00f0ee",
-      "bytes": 23555016,
-      "files": 862,
-      "location": "user file library; full guidance and evidence retained"
-    },
-    "source_guidance": {
-      "name": "Dynamic_Earth_Engine_v0.11.zip",
-      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
-      "entry": "05_Continuation.md"
-    },
-    "local_regression": {
-      "passed": 46,
-      "modules": 5,
-      "new": 9,
-      "scope": "9 target +37 selected historical; full regression not rerun"
-    },
-    "historical_archives": 9,
-    "historical_members": 234,
-    "scoped_rules": 21,
-    "rejected_variants": 105,
-    "gate_review": "docs/m0r11_gate_review.md",
-    "fixture": "docs/m0r11_fixture.md"
-  },
   "work_in_progress": null,
-  "next": "Abstract ledger proposal/scheduled transfer envelope, remaining owner/envelope and E049 civil partition scope; LC07, deep-time/frame mapping, M1/M2 in dependency order; preserve E281 gaps.",
+  "next": "Remaining owner/envelope (schedule/cancel/permission and civil land/health cycle), E049 wider civil partition scope, LC07 independent environment, deep-time/frame mapping, then M1/M2; preserve E281 gaps.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
     "E299": "BLOCKED",
     "M1_original_convergence_error_percent": 15.72
   },
-  "limits": "Trusted local staged trade envelope; no full regression, independent host, authenticated capability isolation or formal gate promotion."
+  "limits": "Trusted local staged abstract ledger, no authenticated capability isolation, complete registry, independent scientific verification, full regression, independent host or formal gate promotion."
 }
