@@ -1,0 +1,12 @@
+test_boundary_uniform (test_m0r_dynamic_manning.DynamicManningTests.test_boundary_uniform) ... ok
+test_dry_sill (test_m0r_dynamic_manning.DynamicManningTests.test_dry_sill) ... ok
+test_invalid (test_m0r_dynamic_manning.DynamicManningTests.test_invalid) ... ok
+test_lake_rest (test_m0r_dynamic_manning.DynamicManningTests.test_lake_rest) ... ok
+test_reject_overdraw (test_m0r_dynamic_manning.DynamicManningTests.test_reject_overdraw) ... ok
+test_replay_and_render (test_m0r_dynamic_manning.DynamicManningTests.test_replay_and_render) ... ok
+test_reverse_and_exact_balance (test_m0r_dynamic_manning.DynamicManningTests.test_reverse_and_exact_balance) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.095s
+
+OK
