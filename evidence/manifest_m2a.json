@@ -1,0 +1,35 @@
+{
+  "prior_zip_sha256": "995b0983ae62c410f3968e78a408c0f882ab095800ab522c22c7f4a66ee2482b",
+  "prior_count_verified": 186,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux",
+  "runs": [
+    {
+      "log": "M2a-target01.log",
+      "tests": 19,
+      "seconds": 2.597
+    },
+    {
+      "log": "M2a-run01.log",
+      "tests": 262,
+      "seconds": 27.939
+    },
+    {
+      "log": "M2a-target02.log",
+      "tests": 21,
+      "seconds": 2.825
+    },
+    {
+      "log": "M2a-run02.log",
+      "tests": 264,
+      "seconds": 27.439
+    }
+  ],
+  "status": "LOCAL_PILOT_ONLY; formal E/PLAY NOT_RUN",
+  "m1_coastal_gate": "FAILED_UNCHANGED",
+  "commands": [
+    "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s tests -v",
+    "PYTHONDONTWRITEBYTECODE=1 python -m tools.experiment_m2a"
+  ]
+}

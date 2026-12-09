@@ -1,0 +1,1088 @@
+{
+  "baseline": {
+    "checkpoint": "aad127a822ee517ae0bf82c844e6a61c88bf2d02f97fd468e6bb85152b116da0",
+    "final_state_hash": "2de5e9f8f85a86d51f27a6aa40488ec20653b1c941c8b5d0f1e675027103f60e",
+    "flood": false,
+    "rows": [
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 1,
+        "grain_residual_g": 0,
+        "intake_water_ng": 1853515626,
+        "receipt": {
+          "dry_biomass_source_g": 9,
+          "food_sink_g": 7,
+          "intake_flooded": false,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "25563394e963c050d21ccba57ea48b76371b83da7b4be22a261c3546b505f6db",
+          "status": "APPLIED",
+          "tick": 250000000,
+          "villages": {
+            "A": {
+              "consumed_g": 3,
+              "harvest_g": 4,
+              "irrigation_ng": 8000000000,
+              "plot_flooded": false,
+              "shortage_g": 0,
+              "work_ns": 400000000
+            },
+            "B": {
+              "consumed_g": 4,
+              "harvest_g": 5,
+              "irrigation_ng": 10000000000,
+              "plot_flooded": false,
+              "shortage_g": 0,
+              "work_ns": 500000000
+            }
+          },
+          "water_sink_ng": 18000000000
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 250000000,
+        "villages": {
+          "A": {
+            "consumed_g": 3,
+            "grain_g": 13,
+            "harvest_g": 4,
+            "irrigation_ng": 8000000000,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 0,
+            "work_ns": 400000000
+          },
+          "B": {
+            "consumed_g": 4,
+            "grain_g": 5,
+            "harvest_g": 5,
+            "irrigation_ng": 10000000000,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 0,
+            "work_ns": 500000000
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 2,
+        "grain_residual_g": 0,
+        "intake_water_ng": 466392518,
+        "receipt": {
+          "dry_biomass_source_g": 3,
+          "food_sink_g": 7,
+          "intake_flooded": false,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "2cc34d78eb67a461383798b2847ebddf01c2236d66e09a95f34b3fa03ea41bc9",
+          "status": "APPLIED",
+          "tick": 500000000,
+          "villages": {
+            "A": {
+              "consumed_g": 3,
+              "harvest_g": 1,
+              "irrigation_ng": 2000000000,
+              "plot_flooded": false,
+              "shortage_g": 0,
+              "work_ns": 100000000
+            },
+            "B": {
+              "consumed_g": 4,
+              "harvest_g": 2,
+              "irrigation_ng": 4000000000,
+              "plot_flooded": false,
+              "shortage_g": 0,
+              "work_ns": 200000000
+            }
+          },
+          "water_sink_ng": 6000000000
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 500000000,
+        "villages": {
+          "A": {
+            "consumed_g": 6,
+            "grain_g": 11,
+            "harvest_g": 5,
+            "irrigation_ng": 10000000000,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 0,
+            "work_ns": 500000000
+          },
+          "B": {
+            "consumed_g": 8,
+            "grain_g": 3,
+            "harvest_g": 7,
+            "irrigation_ng": 14000000000,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 0,
+            "work_ns": 700000000
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 3,
+        "grain_residual_g": 0,
+        "intake_water_ng": 483594301,
+        "receipt": {
+          "dry_biomass_source_g": 1,
+          "food_sink_g": 7,
+          "intake_flooded": false,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "778055ff205e8fcc9a13827370099a29ae7a3b6e6ca22554386813862098742d",
+          "status": "APPLIED",
+          "tick": 750000000,
+          "villages": {
+            "A": {
+              "consumed_g": 3,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": false,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 4,
+              "harvest_g": 1,
+              "irrigation_ng": 2000000000,
+              "plot_flooded": false,
+              "shortage_g": 0,
+              "work_ns": 100000000
+            }
+          },
+          "water_sink_ng": 2000000000
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 750000000,
+        "villages": {
+          "A": {
+            "consumed_g": 9,
+            "grain_g": 8,
+            "harvest_g": 5,
+            "irrigation_ng": 10000000000,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 0,
+            "work_ns": 500000000
+          },
+          "B": {
+            "consumed_g": 12,
+            "grain_g": 0,
+            "harvest_g": 8,
+            "irrigation_ng": 16000000000,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 0,
+            "work_ns": 800000000
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 4,
+        "grain_residual_g": 0,
+        "intake_water_ng": 337503542,
+        "receipt": {
+          "dry_biomass_source_g": 1,
+          "food_sink_g": 4,
+          "intake_flooded": false,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "aeab7db819b64bd8730db5844fec7e515d2b7945674516066579571190183198",
+          "status": "APPLIED",
+          "tick": 1000000000,
+          "villages": {
+            "A": {
+              "consumed_g": 3,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": false,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 1,
+              "harvest_g": 1,
+              "irrigation_ng": 2000000000,
+              "plot_flooded": false,
+              "shortage_g": 3,
+              "work_ns": 100000000
+            }
+          },
+          "water_sink_ng": 2000000000
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 1000000000,
+        "villages": {
+          "A": {
+            "consumed_g": 12,
+            "grain_g": 5,
+            "harvest_g": 5,
+            "irrigation_ng": 10000000000,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 0,
+            "work_ns": 500000000
+          },
+          "B": {
+            "consumed_g": 13,
+            "grain_g": 0,
+            "harvest_g": 9,
+            "irrigation_ng": 18000000000,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 3,
+            "work_ns": 900000000
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 5,
+        "grain_residual_g": 0,
+        "intake_water_ng": 143425903,
+        "receipt": {
+          "dry_biomass_source_g": 1,
+          "food_sink_g": 4,
+          "intake_flooded": false,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "d05ed1e2ec800284fccbf52607f85cbe345f8424fb86f6ba9435eacc3d1c11e7",
+          "status": "APPLIED",
+          "tick": 1250000000,
+          "villages": {
+            "A": {
+              "consumed_g": 3,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": false,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 1,
+              "harvest_g": 1,
+              "irrigation_ng": 2000000000,
+              "plot_flooded": false,
+              "shortage_g": 3,
+              "work_ns": 100000000
+            }
+          },
+          "water_sink_ng": 2000000000
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 1250000000,
+        "villages": {
+          "A": {
+            "consumed_g": 15,
+            "grain_g": 2,
+            "harvest_g": 5,
+            "irrigation_ng": 10000000000,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 0,
+            "work_ns": 500000000
+          },
+          "B": {
+            "consumed_g": 14,
+            "grain_g": 0,
+            "harvest_g": 10,
+            "irrigation_ng": 20000000000,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 6,
+            "work_ns": 1000000000
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 6,
+        "grain_residual_g": 0,
+        "intake_water_ng": 1950912460,
+        "receipt": {
+          "dry_biomass_source_g": 0,
+          "food_sink_g": 2,
+          "intake_flooded": false,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "3eefb05751926dbcd613bc68507c47817e7ae3558556b6f21764ac9afdbde5d6",
+          "status": "APPLIED",
+          "tick": 1500000000,
+          "villages": {
+            "A": {
+              "consumed_g": 2,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": false,
+              "shortage_g": 1,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": false,
+              "shortage_g": 4,
+              "work_ns": 0
+            }
+          },
+          "water_sink_ng": 0
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 1500000000,
+        "villages": {
+          "A": {
+            "consumed_g": 17,
+            "grain_g": 0,
+            "harvest_g": 5,
+            "irrigation_ng": 10000000000,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 1,
+            "work_ns": 500000000
+          },
+          "B": {
+            "consumed_g": 14,
+            "grain_g": 0,
+            "harvest_g": 10,
+            "irrigation_ng": 20000000000,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 10,
+            "work_ns": 1000000000
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 7,
+        "grain_residual_g": 0,
+        "intake_water_ng": 1395905124,
+        "receipt": {
+          "dry_biomass_source_g": 1,
+          "food_sink_g": 1,
+          "intake_flooded": false,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "bbe86549d19c98790d8a020b93c6b9649daffd5203f8a338fc5cf4f3b976fdc2",
+          "status": "APPLIED",
+          "tick": 1750000000,
+          "villages": {
+            "A": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": false,
+              "shortage_g": 3,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 1,
+              "harvest_g": 1,
+              "irrigation_ng": 2000000000,
+              "plot_flooded": false,
+              "shortage_g": 3,
+              "work_ns": 100000000
+            }
+          },
+          "water_sink_ng": 2000000000
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 1750000000,
+        "villages": {
+          "A": {
+            "consumed_g": 17,
+            "grain_g": 0,
+            "harvest_g": 5,
+            "irrigation_ng": 10000000000,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 4,
+            "work_ns": 500000000
+          },
+          "B": {
+            "consumed_g": 15,
+            "grain_g": 0,
+            "harvest_g": 11,
+            "irrigation_ng": 22000000000,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 13,
+            "work_ns": 1100000000
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 8,
+        "grain_residual_g": 0,
+        "intake_water_ng": 1017316522,
+        "receipt": {
+          "dry_biomass_source_g": 1,
+          "food_sink_g": 1,
+          "intake_flooded": false,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "c1cffdef2aa3426fd81f32c50029c082570b70be0e9948468658f58c9fbd1092",
+          "status": "APPLIED",
+          "tick": 2000000000,
+          "villages": {
+            "A": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": false,
+              "shortage_g": 3,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 1,
+              "harvest_g": 1,
+              "irrigation_ng": 2000000000,
+              "plot_flooded": false,
+              "shortage_g": 3,
+              "work_ns": 100000000
+            }
+          },
+          "water_sink_ng": 2000000000
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 2000000000,
+        "villages": {
+          "A": {
+            "consumed_g": 17,
+            "grain_g": 0,
+            "harvest_g": 5,
+            "irrigation_ng": 10000000000,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 7,
+            "work_ns": 500000000
+          },
+          "B": {
+            "consumed_g": 16,
+            "grain_g": 0,
+            "harvest_g": 12,
+            "irrigation_ng": 24000000000,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 16,
+            "work_ns": 1200000000
+          }
+        },
+        "water_residual_ng": 0
+      }
+    ]
+  },
+  "flood": {
+    "checkpoint": "4d0d0803ebf776b68402f99258e2b708574f5f51c30ba035871f0bc2829fd1e4",
+    "final_state_hash": "06808d7a3a207bb0108cd3c216e41068a051b46e13112f6665e1ab2a8bcbf06e",
+    "flood": true,
+    "rows": [
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 1,
+        "grain_residual_g": 0,
+        "intake_water_ng": 1000000000000000,
+        "receipt": {
+          "dry_biomass_source_g": 0,
+          "food_sink_g": 7,
+          "intake_flooded": true,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "baa7a44add622479e0f8c41c971851fa7741a438f9a1b95ad07ebdecd8361bd1",
+          "status": "APPLIED",
+          "tick": 250000000,
+          "villages": {
+            "A": {
+              "consumed_g": 3,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 4,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 0,
+              "work_ns": 0
+            }
+          },
+          "water_sink_ng": 0
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 250000000,
+        "villages": {
+          "A": {
+            "consumed_g": 3,
+            "grain_g": 9,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 0,
+            "work_ns": 0
+          },
+          "B": {
+            "consumed_g": 4,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 0,
+            "work_ns": 0
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 2,
+        "grain_residual_g": 0,
+        "intake_water_ng": 1000000000000000,
+        "receipt": {
+          "dry_biomass_source_g": 0,
+          "food_sink_g": 3,
+          "intake_flooded": true,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "c2bb6ae0da93945417e8b0d0e1ed8aa4089e74ca5433e11a1c634d218908a0aa",
+          "status": "APPLIED",
+          "tick": 500000000,
+          "villages": {
+            "A": {
+              "consumed_g": 3,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 4,
+              "work_ns": 0
+            }
+          },
+          "water_sink_ng": 0
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 500000000,
+        "villages": {
+          "A": {
+            "consumed_g": 6,
+            "grain_g": 6,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 0,
+            "work_ns": 0
+          },
+          "B": {
+            "consumed_g": 4,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 4,
+            "work_ns": 0
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 3,
+        "grain_residual_g": 0,
+        "intake_water_ng": 1000000000000000,
+        "receipt": {
+          "dry_biomass_source_g": 0,
+          "food_sink_g": 3,
+          "intake_flooded": true,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "a57a76fb9fedddda6dc3400c3d524634a5e4624a39a461a369f73401057504b6",
+          "status": "APPLIED",
+          "tick": 750000000,
+          "villages": {
+            "A": {
+              "consumed_g": 3,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 4,
+              "work_ns": 0
+            }
+          },
+          "water_sink_ng": 0
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 750000000,
+        "villages": {
+          "A": {
+            "consumed_g": 9,
+            "grain_g": 3,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 0,
+            "work_ns": 0
+          },
+          "B": {
+            "consumed_g": 4,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 8,
+            "work_ns": 0
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 4,
+        "grain_residual_g": 0,
+        "intake_water_ng": 1000000000000000,
+        "receipt": {
+          "dry_biomass_source_g": 0,
+          "food_sink_g": 3,
+          "intake_flooded": true,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "f9b3c6c71efa06afc7061a1cac9f02cd7f45dfe52eb41f3c93d7a717bfdd52b5",
+          "status": "APPLIED",
+          "tick": 1000000000,
+          "villages": {
+            "A": {
+              "consumed_g": 3,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 0,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 4,
+              "work_ns": 0
+            }
+          },
+          "water_sink_ng": 0
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 1000000000,
+        "villages": {
+          "A": {
+            "consumed_g": 12,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 0,
+            "work_ns": 0
+          },
+          "B": {
+            "consumed_g": 4,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 12,
+            "work_ns": 0
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 5,
+        "grain_residual_g": 0,
+        "intake_water_ng": 1000000000000000,
+        "receipt": {
+          "dry_biomass_source_g": 0,
+          "food_sink_g": 0,
+          "intake_flooded": true,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "b7640c41f59e5c54fddc789f44e76003288873cd72e4e74e064f0a74e983b172",
+          "status": "APPLIED",
+          "tick": 1250000000,
+          "villages": {
+            "A": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 3,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 4,
+              "work_ns": 0
+            }
+          },
+          "water_sink_ng": 0
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 1250000000,
+        "villages": {
+          "A": {
+            "consumed_g": 12,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 3,
+            "work_ns": 0
+          },
+          "B": {
+            "consumed_g": 4,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 16,
+            "work_ns": 0
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 6,
+        "grain_residual_g": 0,
+        "intake_water_ng": 1000000000000000,
+        "receipt": {
+          "dry_biomass_source_g": 0,
+          "food_sink_g": 0,
+          "intake_flooded": true,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "ae75e43e1ce13b6a944ae78d8a005ff58b9bf168070626c25f53605d2b8ec7c1",
+          "status": "APPLIED",
+          "tick": 1500000000,
+          "villages": {
+            "A": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 3,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 4,
+              "work_ns": 0
+            }
+          },
+          "water_sink_ng": 0
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 1500000000,
+        "villages": {
+          "A": {
+            "consumed_g": 12,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 6,
+            "work_ns": 0
+          },
+          "B": {
+            "consumed_g": 4,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 20,
+            "work_ns": 0
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 7,
+        "grain_residual_g": 0,
+        "intake_water_ng": 1000000000000000,
+        "receipt": {
+          "dry_biomass_source_g": 0,
+          "food_sink_g": 0,
+          "intake_flooded": true,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "a746850b0f65bfad83283fdba00d1326baabf701f40d28545257643186b188e8",
+          "status": "APPLIED",
+          "tick": 1750000000,
+          "villages": {
+            "A": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 3,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 4,
+              "work_ns": 0
+            }
+          },
+          "water_sink_ng": 0
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 1750000000,
+        "villages": {
+          "A": {
+            "consumed_g": 12,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 9,
+            "work_ns": 0
+          },
+          "B": {
+            "consumed_g": 4,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 24,
+            "work_ns": 0
+          }
+        },
+        "water_residual_ng": 0
+      },
+      {
+        "accepted_physics_substeps": 2,
+        "adaptive_trials": 1,
+        "civil_updates": 1,
+        "cycle": 8,
+        "grain_residual_g": 0,
+        "intake_water_ng": 1000000000000000,
+        "receipt": {
+          "dry_biomass_source_g": 0,
+          "food_sink_g": 0,
+          "intake_flooded": true,
+          "module": "C01/C04/C05/C06:synthetic-cycle-v1",
+          "state_hash": "67f084dae51259f426f11c95bb545e5b3b06620aba614dc9c79de69cb96d76b2",
+          "status": "APPLIED",
+          "tick": 2000000000,
+          "villages": {
+            "A": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 3,
+              "work_ns": 0
+            },
+            "B": {
+              "consumed_g": 0,
+              "harvest_g": 0,
+              "irrigation_ng": 0,
+              "plot_flooded": true,
+              "shortage_g": 4,
+              "work_ns": 0
+            }
+          },
+          "water_sink_ng": 0
+        },
+        "solid_residual_ng": 0,
+        "tick_ns": 2000000000,
+        "villages": {
+          "A": {
+            "consumed_g": 12,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "alice"
+            ],
+            "plot": "r2c2",
+            "population": 3,
+            "shortage_g": 12,
+            "work_ns": 0
+          },
+          "B": {
+            "consumed_g": 4,
+            "grain_g": 0,
+            "harvest_g": 0,
+            "irrigation_ng": 0,
+            "named": [
+              "bob"
+            ],
+            "plot": "r2c3",
+            "population": 4,
+            "shortage_g": 28,
+            "work_ns": 0
+          }
+        },
+        "water_residual_ng": 0
+      }
+    ]
+  }
+}

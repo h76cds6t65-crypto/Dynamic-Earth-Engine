@@ -1,0 +1,26 @@
+test_cross_domain_tamper (test_m2a_villages.Allocation.test_cross_domain_tamper) ... ok
+test_ledger_tamper (test_m2a_villages.Allocation.test_ledger_tamper) ... ok
+test_proportional (test_m2a_villages.Allocation.test_proportional) ... ok
+test_random (test_m2a_villages.Allocation.test_random) ... ok
+test_subset (test_m2a_villages.Allocation.test_subset) ... ok
+test_tamper (test_m2a_villages.Allocation.test_tamper) ... ok
+test_tie (test_m2a_villages.Allocation.test_tie) ... ok
+test_zero (test_m2a_villages.Allocation.test_zero) ... ok
+test_crash (test_m2a_villages.Integration.test_crash) ... ok
+test_deterministic_independent_world (test_m2a_villages.Integration.test_deterministic_independent_world) ... ok
+test_due_event_split (test_m2a_villages.Integration.test_due_event_split) ... ok
+test_first_harvest (test_m2a_villages.Integration.test_first_harvest) ... ok
+test_flood (test_m2a_villages.Integration.test_flood) ... ok
+test_late_invalid_proposal_rolls_back_civil (test_m2a_villages.Integration.test_late_invalid_proposal_rolls_back_civil) ... ok
+test_multirate (test_m2a_villages.Integration.test_multirate) ... ok
+test_no_migration (test_m2a_villages.Integration.test_no_migration) ... ok
+test_no_skip (test_m2a_villages.Integration.test_no_skip) ... ok
+test_permissions (test_m2a_villages.Integration.test_permissions) ... ok
+test_recover (test_m2a_villages.Integration.test_recover) ... ok
+test_replay_idempotency (test_m2a_villages.Integration.test_replay_idempotency) ... ok
+test_shortage_and_conservation (test_m2a_villages.Integration.test_shortage_and_conservation) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 2.825s
+
+OK
