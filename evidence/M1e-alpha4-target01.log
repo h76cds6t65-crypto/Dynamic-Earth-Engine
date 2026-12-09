@@ -1,0 +1,24 @@
+test_abrupt_legacy_preserved (test_m1e_coastal.Coastal.test_abrupt_legacy_preserved) ... ok
+test_donor_bound_random_and_cache (test_m1e_coastal.Coastal.test_donor_bound_random_and_cache) ... ok
+test_face_weight_and_reservoir (test_m1e_coastal.Coastal.test_face_weight_and_reservoir) ... ok
+test_invalid_geometry_and_step (test_m1e_coastal.Coastal.test_invalid_geometry_and_step) ... ok
+test_negative_water (test_m1e_coastal.Coastal.test_negative_water) ... ok
+test_passive_reference (test_m1e_coastal.Coastal.test_passive_reference) ... ok
+test_sill (test_m1e_coastal.Coastal.test_sill) ... ok
+test_smooth_boundary_reference (test_m1e_coastal.Coastal.test_smooth_boundary_reference) ... ok
+test_steady_linear_reference (test_m1e_coastal.Coastal.test_steady_linear_reference) ... ok
+test_bad_water_receipt (test_m1e_coastal.Tracer.test_bad_water_receipt) ... ok
+test_clean_inlet (test_m1e_coastal.Tracer.test_clean_inlet) ... ok
+test_dry (test_m1e_coastal.Tracer.test_dry) ... ok
+test_duplicate (test_m1e_coastal.Tracer.test_duplicate) ... ok
+test_export (test_m1e_coastal.Tracer.test_export) ... ok
+test_internal_and_order (test_m1e_coastal.Tracer.test_internal_and_order) ... ok
+test_invalid_edge (test_m1e_coastal.Tracer.test_invalid_edge) ... ok
+test_mode (test_m1e_coastal.Tracer.test_mode) ... ok
+test_negative (test_m1e_coastal.Tracer.test_negative) ... ok
+test_overdraw (test_m1e_coastal.Tracer.test_overdraw) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.560s
+
+OK
