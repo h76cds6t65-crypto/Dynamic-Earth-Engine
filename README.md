@@ -198,3 +198,6 @@ See `docs/m0r29_fixture.md`, `docs/m0r29_gate_review.md`, `src/micro_world_map.p
 
 ## M0R-31-alpha1 — measured intake and low-gradient spatial diagnostic
 19 measured HESS Table A1 pairs, CC BY 4.0 provenance; matched validation NOT_SUPPORTED. Separate one-step synthetic 16m strip identifies integer-mm gradient quantization and depth-insensitive linear head law; rational candidate bounded numerical reference passes, NOT_ACTIVATED. 64 selected tests pass. See `docs/m0r31_gate_review.md`, `docs/m0r31_fixture.md`, `content/observations/hess2020_a1.md`, `evidence/M0R31-observations.svg`. Prior failures and formal gates unchanged.
+
+## M0R-32-alpha1 — macro-validation policy and uniform-flow resistance reference
+See `MACRO_VALIDATION_PRINCIPLES.md`, `docs/m0r32_fixture.md`, `docs/m0r32_gate_review.md`, `src/uniform_flow_reference.py` and evidence. 70 selected tests pass, 12 bounded synthetic cases exact water ledger; rectangular Manning formula only, no matched observation, no runtime activation. Prior failures and formal gates preserved.
