@@ -3,6 +3,73 @@
   "project": "Dynamic-Earth-Engine",
   "date": "2026-12-09",
   "latest_verified": {
+    "version": "M0R-24-alpha1",
+    "branch": "dev/m0r-24-alpha1",
+    "commit": "e48640a12dfd6894bca809f24f920acc5290b8b1",
+    "tree": "ef905925934849fc6ad247eadbb00e13aae11554",
+    "public_files": 925,
+    "public_checksum_entries": 924,
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R24_alpha1.zip",
+      "sha256": "2d2ec30335652faec9606a1971edade96f27ff9f58eefb34b4c35759123a8f5d",
+      "bytes": 24209944,
+      "files": 1069,
+      "checksum_entries": 1068,
+      "location": "user file library /引擎; readback byte-identical",
+      "library_file_id": "libfile_35a6f3b0a06081918be87f78ba0758f7"
+    },
+    "source_guidance": {
+      "name": "Dynamic_Earth_Engine_v0.11.zip",
+      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+      "entry": "05_Continuation.md"
+    },
+    "local_regression": {
+      "passed": 57,
+      "modules": 5,
+      "new": 7,
+      "historical": 50,
+      "scope": "selected local tests, not full suite"
+    },
+    "flux_candidate": {
+      "resolutions_mm": [
+        1000,
+        500,
+        250,
+        125
+      ],
+      "relative_export_errors_percent": [
+        44.325828478694454,
+        15.594960033540413,
+        3.308118160865839,
+        0.790890319181304
+      ],
+      "temporal_export_differences_kg_per_m": [
+        0.007841668772016419,
+        0.001835038731996974,
+        0.00036408559998335477
+      ],
+      "water_residual_ng": 0,
+      "activation": "NOT_ACTIVATED",
+      "reason": "worse than legacy Euler total analytic export error and RMSE at corresponding dt"
+    },
+    "entrainment_reference": {
+      "scope": "synthetic fixed flow analytic ODE using stipulated rate law, no calibration",
+      "finest_dt_s": 0.03125,
+      "export_relative_error_percent": 3.2390705363981724,
+      "suspension_relative_error_percent": 0.17977160549362434,
+      "solid_residual_ng": 0,
+      "screen": "PASS_BOUNDED"
+    },
+    "benchmark": {
+      "uncached_median_ms": 2.337416,
+      "cached_median_ms": 2.227544,
+      "warm_pairs": 5,
+      "scope": "factor4 candidate only; exact outputs"
+    },
+    "gate_review": "docs/m0r24_gate_review.md",
+    "fixture": "docs/m0r24_fixture.md"
+  },
+  "previous_verified": {
     "version": "M0R-23-alpha1",
     "branch": "dev/m0r-23-alpha1",
     "commit": "6800fd32ce2156a35b0b875f407ae4c72a171f66",
@@ -67,58 +134,13 @@
     "gate_review": "docs/m0r23_gate_review.md",
     "fixture": "docs/m0r23_fixture.md"
   },
-  "previous_verified": {
-    "version": "M0R-22-alpha1",
-    "branch": "dev/m0r-22-alpha1",
-    "commit": "c02e540775644fe042b39e0e213763b58152dfc7",
-    "tree": "8b5b60d549fb33428f5922a2d4b53dec7dc38720",
-    "public_files": 909,
-    "public_checksum_entries": 908,
-    "archive": {
-      "name": "Dynamic_Earth_Engine_M0R22_alpha1.zip",
-      "sha256": "d368fa85c639fdcbb02af52f23b391986cd0045e49152a36c7f221b1e2487143",
-      "bytes": 24186039,
-      "files": 1053,
-      "checksum_entries": 1052,
-      "location": "user file library /引擎; readback byte-identical",
-      "library_file_id": "libfile_375c053f4b788191a390ab1268aa62e6"
-    },
-    "source_guidance": {
-      "name": "Dynamic_Earth_Engine_v0.11.zip",
-      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
-      "entry": "05_Continuation.md"
-    },
-    "local_regression": {
-      "passed": 39,
-      "modules": 3,
-      "new": 10,
-      "historical": 29,
-      "scope": "selected local tests; initial 9 retained but not counted twice; not full suite"
-    },
-    "frame_mapping": {
-      "local_roundtrips": 42,
-      "max_component_error_m": 4.539515430224128e-10,
-      "tolerance_m": 1e-7,
-      "scope": "synthetic static nominal WGS84 geometry only"
-    },
-    "benchmark": {
-      "segments": 256,
-      "roundtrips_per_run": 4096,
-      "warm_pairs": 5,
-      "linear_median_ms": 53.876321,
-      "indexed_median_ms": 19.329451,
-      "scope": "synthetic time mapping only; not engine throughput"
-    },
-    "gate_review": "docs/m0r22_gate_review.md",
-    "fixture": "docs/m0r22_fixture.md"
-  },
   "work_in_progress": null,
-  "next": "M1 bounded conservative flux refinement with explicit space/time separation and independent entrainment reference; M2 dependent integration remains gated. LC07 independent reproduction when available; retain E049/E281, semantic/writer/metadata and remaining time/frame gaps.",
+  "next": "M1 boundary spatial discretization and entrainment temporal splitting with preregistered independent screens, then original coupled convergence before M2 dependent integration. Retain LC07 independent host/OS isolation, E049/E281, semantic/writer/metadata and remaining time/frame gaps.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
     "E299": "BLOCKED",
     "M1_original_convergence_error_percent": 15.72
   },
-  "limits": "Original coupled 15.7249% >10% still FAIL; independent flat wet reference only, no calibrated entrainment, causal proof, solver activation, schema change, full regression, independent host or formal gate promotion. Public 10 changed blobs and inherited blobs verified, checksum text exact, full archive readback byte-identical."
+  "limits": "Original coupled 15.7249% >10% remains FAIL. SSPRK2 candidate not activated; synthetic flat wet and prescribed-flow rate references only, no field calibration, wet/dry or morphology validation, runtime/schema change, full regression or formal promotion. Public changed/inherited blobs verified, checksum text exact, full archive readback byte-identical."
 }
