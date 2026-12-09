@@ -125,883 +125,928 @@
   },
   "work_in_progress": {
     "status": "WIP_NOT_PROMOTED",
-    "version": "M0R-53-W03",
-    "branch": "wip/m0r-53-w03",
-    "commit": "b012d9ed6c70a299e24420ff976caa702c375b4e",
-    "tree": "c764b77de710a56cac82ff6bf0795b07349e21aa",
+    "version": "M0R-54-W03-high",
+    "branch": "wip/m0r-54-w03-high",
+    "commit": "17e695c84d67694e18c7bd99831b2d0ffe68294e",
+    "tree": "bb44ad2e7cee7f82fd4622ab7aef8ec0437393cb",
     "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
     "previous_wip": {
       "status": "WIP_NOT_PROMOTED",
-      "version": "M0R-52-W02-moving",
-      "branch": "wip/m0r-52-w02-moving",
-      "commit": "fb99c9a7bdaacc13e61af374edecd36dbf476684",
-      "tree": "81e0b270fe4c7c6933912d6dda311d224c557d98",
+      "version": "M0R-53-W03",
+      "branch": "wip/m0r-53-w03",
+      "commit": "b012d9ed6c70a299e24420ff976caa702c375b4e",
+      "tree": "c764b77de710a56cac82ff6bf0795b07349e21aa",
       "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
       "previous_wip": {
         "status": "WIP_NOT_PROMOTED",
-        "version": "M0R-51-W02",
-        "branch": "wip/m0r-51-w02",
-        "commit": "dec448e86f39ffa4eb1e86a4ed7d151b50cc679f",
-        "tree": "3ced70b639c96e591d41fc025fbaa5ad0b2f3e8a",
+        "version": "M0R-52-W02-moving",
+        "branch": "wip/m0r-52-w02-moving",
+        "commit": "fb99c9a7bdaacc13e61af374edecd36dbf476684",
+        "tree": "81e0b270fe4c7c6933912d6dda311d224c557d98",
         "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
         "previous_wip": {
           "status": "WIP_NOT_PROMOTED",
-          "version": "M0R-50-raster",
-          "branch": "wip/m0r-50-raster",
-          "commit": "0946ed4b023b291bfe7341926801fbf8dedcda47",
-          "tree": "63364f134f738180dfac4a0c357d3d09b78b7758",
+          "version": "M0R-51-W02",
+          "branch": "wip/m0r-51-w02",
+          "commit": "dec448e86f39ffa4eb1e86a4ed7d151b50cc679f",
+          "tree": "3ced70b639c96e591d41fc025fbaa5ad0b2f3e8a",
           "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
           "previous_wip": {
             "status": "WIP_NOT_PROMOTED",
-            "version": "M0R-49-dem",
-            "branch": "wip/m0r-49-dem",
-            "commit": "40718a8685780387499940b77be3cf8c0ab8b7d8",
-            "tree": "38e0629c20944aa486f6972be149612ab143f7ac",
+            "version": "M0R-50-raster",
+            "branch": "wip/m0r-50-raster",
+            "commit": "0946ed4b023b291bfe7341926801fbf8dedcda47",
+            "tree": "63364f134f738180dfac4a0c357d3d09b78b7758",
             "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
             "previous_wip": {
               "status": "WIP_NOT_PROMOTED",
-              "version": "M0R-48-cohort",
-              "branch": "wip/m0r-48-cohort",
-              "commit": "9fee00e59d5458bd5623f338810d7a41a545926c",
-              "tree": "5e5b2a1de811762b4384ca3c18431d6274646f54",
+              "version": "M0R-49-dem",
+              "branch": "wip/m0r-49-dem",
+              "commit": "40718a8685780387499940b77be3cf8c0ab8b7d8",
+              "tree": "38e0629c20944aa486f6972be149612ab143f7ac",
               "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
               "previous_wip": {
                 "status": "WIP_NOT_PROMOTED",
-                "version": "M0R-47-persistence",
-                "branch": "wip/m0r-47-persistence",
-                "commit": "325edab9fe57dd52ca02d3ed1bc16c9878794bac",
-                "tree": "9021cde33453938e5e08fd46dbf0eef1d21d8547",
+                "version": "M0R-48-cohort",
+                "branch": "wip/m0r-48-cohort",
+                "commit": "9fee00e59d5458bd5623f338810d7a41a545926c",
+                "tree": "5e5b2a1de811762b4384ca3c18431d6274646f54",
                 "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                 "previous_wip": {
                   "status": "WIP_NOT_PROMOTED",
-                  "version": "M0R-46-coupling",
-                  "branch": "wip/m0r-46-coupling",
-                  "commit": "62777a333ba16c29a4261e6addba27b152e3e30a",
-                  "tree": "4a65da7197073fa0d192d80954b2d2d2eb11f6bf",
+                  "version": "M0R-47-persistence",
+                  "branch": "wip/m0r-47-persistence",
+                  "commit": "325edab9fe57dd52ca02d3ed1bc16c9878794bac",
+                  "tree": "9021cde33453938e5e08fd46dbf0eef1d21d8547",
                   "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                   "previous_wip": {
                     "status": "WIP_NOT_PROMOTED",
-                    "version": "M0R-45-trade",
-                    "branch": "wip/m0r-45-trade",
-                    "commit": "c8c3a98d70371fdb51697ea03dba7d01230fb8d0",
-                    "tree": "92d8fa61cea72a0d0862e4a941ffbf4f907bf0c8",
+                    "version": "M0R-46-coupling",
+                    "branch": "wip/m0r-46-coupling",
+                    "commit": "62777a333ba16c29a4261e6addba27b152e3e30a",
+                    "tree": "4a65da7197073fa0d192d80954b2d2d2eb11f6bf",
                     "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                     "previous_wip": {
                       "status": "WIP_NOT_PROMOTED",
-                      "version": "M0R-44-population",
-                      "branch": "wip/m0r-44-population",
-                      "commit": "30883de45ff7c2fac2bc3a3d055d6eca5772bc06",
-                      "tree": "589f8e4b25fff11d6266044ed6eeff4d8c48aecd",
+                      "version": "M0R-45-trade",
+                      "branch": "wip/m0r-45-trade",
+                      "commit": "c8c3a98d70371fdb51697ea03dba7d01230fb8d0",
+                      "tree": "92d8fa61cea72a0d0862e4a941ffbf4f907bf0c8",
                       "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                       "previous_wip": {
                         "status": "WIP_NOT_PROMOTED",
-                        "version": "M0R-43-lineage",
-                        "branch": "wip/m0r-43-lineage",
-                        "commit": "9b9fcba394e660a710b95e09cb0cfae2781e055d",
-                        "tree": "e81c765a929d81b08b1aeba9b10bf2a478fa7e59",
+                        "version": "M0R-44-population",
+                        "branch": "wip/m0r-44-population",
+                        "commit": "30883de45ff7c2fac2bc3a3d055d6eca5772bc06",
+                        "tree": "589f8e4b25fff11d6266044ed6eeff4d8c48aecd",
                         "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                         "previous_wip": {
                           "status": "WIP_NOT_PROMOTED",
-                          "version": "M0R-42-recovery",
-                          "branch": "wip/m0r-42-recovery",
-                          "commit": "d47cda9d4a8a6a62365e53df7db5eb0999885aab",
-                          "tree": "af2148c22aebcd17334af2820a83e00a7c1e1018",
+                          "version": "M0R-43-lineage",
+                          "branch": "wip/m0r-43-lineage",
+                          "commit": "9b9fcba394e660a710b95e09cb0cfae2781e055d",
+                          "tree": "e81c765a929d81b08b1aeba9b10bf2a478fa7e59",
                           "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                           "previous_wip": {
                             "status": "WIP_NOT_PROMOTED",
-                            "version": "M0R-41-food",
-                            "branch": "wip/m0r-41-food",
-                            "commit": "cc2ced233396b63447c91c5921d36c3290734a81",
-                            "tree": "de4fd46f945c51441ca883ec86d4f17716c7e74b",
+                            "version": "M0R-42-recovery",
+                            "branch": "wip/m0r-42-recovery",
+                            "commit": "d47cda9d4a8a6a62365e53df7db5eb0999885aab",
+                            "tree": "af2148c22aebcd17334af2820a83e00a7c1e1018",
                             "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                             "previous_wip": {
                               "status": "WIP_NOT_PROMOTED",
-                              "version": "M0R-40-land-refinement",
-                              "branch": "wip/m0r-40-land-refinement",
-                              "commit": "a3e99ea9cccfc9d74a892b4751ea6a4ba8296068",
-                              "tree": "613db30dbc2ea7207f9b30452bb0b001d005702b",
+                              "version": "M0R-41-food",
+                              "branch": "wip/m0r-41-food",
+                              "commit": "cc2ced233396b63447c91c5921d36c3290734a81",
+                              "tree": "de4fd46f945c51441ca883ec86d4f17716c7e74b",
                               "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                               "previous_wip": {
                                 "status": "WIP_NOT_PROMOTED",
-                                "version": "M0R-39-land",
-                                "branch": "wip/m0r-39-land",
-                                "commit": "7b10f6ef93b06fb0605141025fe2d915c98166bc",
-                                "tree": "65a8688d4e67ff973da2f2308a4a569278ec70a5",
+                                "version": "M0R-40-land-refinement",
+                                "branch": "wip/m0r-40-land-refinement",
+                                "commit": "a3e99ea9cccfc9d74a892b4751ea6a4ba8296068",
+                                "tree": "613db30dbc2ea7207f9b30452bb0b001d005702b",
                                 "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                                 "previous_wip": {
                                   "status": "WIP_NOT_PROMOTED",
-                                  "version": "M0R-38-terrain",
-                                  "branch": "wip/m0r-38-terrain",
-                                  "commit": "38a9a5996d134c3184ee56df16c265f255d15f03",
-                                  "tree": "a7f186d555686a748e65c74df8ddcc5bb237dbfc",
+                                  "version": "M0R-39-land",
+                                  "branch": "wip/m0r-39-land",
+                                  "commit": "7b10f6ef93b06fb0605141025fe2d915c98166bc",
+                                  "tree": "65a8688d4e67ff973da2f2308a4a569278ec70a5",
                                   "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                                   "previous_wip": {
                                     "status": "WIP_NOT_PROMOTED",
-                                    "version": "M0R-37-history",
-                                    "branch": "wip/m0r-37-history",
-                                    "commit": "c9764963294190b0c838cabc85da9ebf2ae876b2",
-                                    "tree": "f51d8505321b20bf0cf6a3178ac1967fe693cfef",
+                                    "version": "M0R-38-terrain",
+                                    "branch": "wip/m0r-38-terrain",
+                                    "commit": "38a9a5996d134c3184ee56df16c265f255d15f03",
+                                    "tree": "a7f186d555686a748e65c74df8ddcc5bb237dbfc",
                                     "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                                     "previous_wip": {
                                       "status": "WIP_NOT_PROMOTED",
-                                      "version": "M0R-36-reference",
-                                      "branch": "wip/m0r-36-reference",
-                                      "commit": "f7315faad0220609f6da8967b4dda8ab86e49e4e",
-                                      "tree": "ef081a33458bb19e5bcbcfab176325fa5155f9c0",
+                                      "version": "M0R-37-history",
+                                      "branch": "wip/m0r-37-history",
+                                      "commit": "c9764963294190b0c838cabc85da9ebf2ae876b2",
+                                      "tree": "f51d8505321b20bf0cf6a3178ac1967fe693cfef",
                                       "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                                       "previous_wip": {
                                         "status": "WIP_NOT_PROMOTED",
-                                        "version": "M0R-35-rotation",
-                                        "branch": "wip/m0r-35-rotation",
-                                        "commit": "6b4b1abc0793207699077bdd32ecfeb9bda960ca",
-                                        "tree": "6d5bbfa6015b24ce7d17d2640f97353726a9ffb9",
+                                        "version": "M0R-36-reference",
+                                        "branch": "wip/m0r-36-reference",
+                                        "commit": "f7315faad0220609f6da8967b4dda8ab86e49e4e",
+                                        "tree": "ef081a33458bb19e5bcbcfab176325fa5155f9c0",
                                         "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                                         "previous_wip": {
                                           "status": "WIP_NOT_PROMOTED",
-                                          "version": "M0R-35-sensitivity",
-                                          "branch": "wip/m0r-35-sensitivity",
-                                          "commit": "57d96bad340e1d5a85ffbdf2bcfea7596fb6cbb0",
-                                          "tree": "72c285431a5ace2d8fd74cb89b2688dd56e652df",
+                                          "version": "M0R-35-rotation",
+                                          "branch": "wip/m0r-35-rotation",
+                                          "commit": "6b4b1abc0793207699077bdd32ecfeb9bda960ca",
+                                          "tree": "6d5bbfa6015b24ce7d17d2640f97353726a9ffb9",
                                           "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                                           "previous_wip": {
                                             "status": "WIP_NOT_PROMOTED",
-                                            "version": "M0R-35-preflight",
-                                            "branch": "wip/m0r-35-preflight",
-                                            "commit": "1696aa0335a70e88b11b045c1bc5ed2575a05232",
-                                            "tree": "fa880e7aa8417beb14fac66447f076dbb6b8d448",
+                                            "version": "M0R-35-sensitivity",
+                                            "branch": "wip/m0r-35-sensitivity",
+                                            "commit": "57d96bad340e1d5a85ffbdf2bcfea7596fb6cbb0",
+                                            "tree": "72c285431a5ace2d8fd74cb89b2688dd56e652df",
                                             "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
-                                            "public_files": 1031,
-                                            "public_checksum_entries": 1030,
-                                            "archive": {
-                                              "name": "M0R35_periodic_preflight_WIP.zip",
-                                              "sha256": "b9b1abbe77f4f59485f2e67310ef064f3c52a3253d314d1b7e744670ea000ee7",
-                                              "bytes": 10003,
-                                              "files": 8,
-                                              "checksum_entries": 7,
-                                              "library_file_id": "libfile_ee9c939921c881918ae26d3d99d6eadf",
-                                              "location": "user file library /引擎; byte-identical readback; supplemental WIP only, requires M0R34 verified parent for full repository"
+                                            "previous_wip": {
+                                              "status": "WIP_NOT_PROMOTED",
+                                              "version": "M0R-35-preflight",
+                                              "branch": "wip/m0r-35-preflight",
+                                              "commit": "1696aa0335a70e88b11b045c1bc5ed2575a05232",
+                                              "tree": "fa880e7aa8417beb14fac66447f076dbb6b8d448",
+                                              "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
+                                              "public_files": 1031,
+                                              "public_checksum_entries": 1030,
+                                              "archive": {
+                                                "name": "M0R35_periodic_preflight_WIP.zip",
+                                                "sha256": "b9b1abbe77f4f59485f2e67310ef064f3c52a3253d314d1b7e744670ea000ee7",
+                                                "bytes": 10003,
+                                                "files": 8,
+                                                "checksum_entries": 7,
+                                                "library_file_id": "libfile_ee9c939921c881918ae26d3d99d6eadf",
+                                                "location": "user file library /引擎; byte-identical readback; supplemental WIP only, requires M0R34 verified parent for full repository"
+                                              },
+                                              "protocol": "docs/m0r35_preflight_protocol.md",
+                                              "review": "docs/m0r35_preflight_review.md",
+                                              "result": "evidence/M0R35-preflight.json",
+                                              "screen": "FAIL_BOUNDED_NONMONOTONE",
+                                              "normalized_rmse": [
+                                                0.001187721464661026,
+                                                0.00004345765713606369,
+                                                0.00024654227036131774
+                                              ],
+                                              "water_residual_ng": 0
                                             },
-                                            "protocol": "docs/m0r35_preflight_protocol.md",
-                                            "review": "docs/m0r35_preflight_review.md",
-                                            "result": "evidence/M0R35-preflight.json",
-                                            "screen": "FAIL_BOUNDED_NONMONOTONE",
-                                            "normalized_rmse": [
-                                              0.001187721464661026,
-                                              0.00004345765713606369,
-                                              0.00024654227036131774
+                                            "public_files": 1040,
+                                            "public_checksum_entries": 1039,
+                                            "archive": {
+                                              "name": "M0R35_sensitivity_WIP2.zip",
+                                              "sha256": "891f90959437ceab21b1710390dade7b48248ae8be68390d9769bdeb78775752",
+                                              "bytes": 22433,
+                                              "files": 15,
+                                              "checksum_entries": 14,
+                                              "library_file_id": "libfile_70bfbb2c1e708191ab19bdb774c7011d",
+                                              "location": "user file library /引擎; byte-identical readback; supplemental WIP includes prior preflight changes; requires verified M0R34 parent"
+                                            },
+                                            "protocol": "docs/m0r35_sensitivity_protocol.md",
+                                            "review": "docs/m0r35_sensitivity_review.md",
+                                            "result": "evidence/M0R35-sensitivity.json",
+                                            "screen": "FAIL_BOUNDED_NONMONOTONE_RETAINED",
+                                            "normalized_continuum_rmse_dt_1_8192": [
+                                              0.0012794443834657867,
+                                              0.00005730385826864956,
+                                              0.00015458869882114694
                                             ],
-                                            "water_residual_ng": 0
+                                            "sheet": {
+                                              "scope": "axis-aligned wide-sheet fixed-bed closed candidate, no momentum or field validation",
+                                              "grid": [
+                                                8,
+                                                8
+                                              ],
+                                              "side_m": 4,
+                                              "duration_s": 0.125,
+                                              "positive_cells": [
+                                                4,
+                                                40
+                                              ],
+                                              "water_residual_ng": 0,
+                                              "map": "evidence/M0R35-sheet-front.svg"
+                                            },
+                                            "local_regression": {
+                                              "passed": 27,
+                                              "new": 8,
+                                              "historical": 19,
+                                              "modules": 4,
+                                              "scope": "selected, not full suite"
+                                            }
                                           },
-                                          "public_files": 1040,
-                                          "public_checksum_entries": 1039,
+                                          "public_files": 1052,
+                                          "public_checksum_entries": 1051,
                                           "archive": {
-                                            "name": "M0R35_sensitivity_WIP2.zip",
-                                            "sha256": "891f90959437ceab21b1710390dade7b48248ae8be68390d9769bdeb78775752",
-                                            "bytes": 22433,
-                                            "files": 15,
-                                            "checksum_entries": 14,
-                                            "library_file_id": "libfile_70bfbb2c1e708191ab19bdb774c7011d",
-                                            "location": "user file library /引擎; byte-identical readback; supplemental WIP includes prior preflight changes; requires verified M0R34 parent"
+                                            "name": "M0R35_rotation_WIP3.zip",
+                                            "sha256": "fc7e36eb06697b9460abc42a31c712866795bd9e3873caa0741ae8cae44c976c",
+                                            "bytes": 39083,
+                                            "files": 27,
+                                            "checksum_entries": 26,
+                                            "library_file_id": "libfile_ce0f4420e6708191b27057f0a559bfbd",
+                                            "location": "user file library /引擎/M0R35_rotation_WIP3(1).zip; byte-identical readback; duplicate-safe recovery copy; cumulative supplemental WIP requires verified M0R34 parent"
                                           },
-                                          "protocol": "docs/m0r35_sensitivity_protocol.md",
-                                          "review": "docs/m0r35_sensitivity_review.md",
-                                          "result": "evidence/M0R35-sensitivity.json",
-                                          "screen": "FAIL_BOUNDED_NONMONOTONE_RETAINED",
-                                          "normalized_continuum_rmse_dt_1_8192": [
-                                            0.0012794443834657867,
-                                            0.00005730385826864956,
-                                            0.00015458869882114694
-                                          ],
-                                          "sheet": {
-                                            "scope": "axis-aligned wide-sheet fixed-bed closed candidate, no momentum or field validation",
-                                            "grid": [
-                                              8,
-                                              8
+                                          "protocol": "docs/m0r35_rotation_protocol.md",
+                                          "review": "docs/m0r35_rotation_review.md",
+                                          "result": "evidence/M0R35-rotation.json",
+                                          "screen": "AXIS_DIRECTION_AND_DRY_FRONT_NONMONOTONE_FAIL_RETAINED",
+                                          "direction": {
+                                            "axis_nonaxial_magnitude_error_percent": [
+                                              18.32159566,
+                                              18.9207115
                                             ],
-                                            "side_m": 4,
-                                            "duration_s": 0.125,
-                                            "positive_cells": [
-                                              4,
-                                              40
+                                            "screen": "FAIL",
+                                            "plane_vector_cases_passed": 6,
+                                            "plane_vector_scope": "local planar formula only; no dynamic reconstruction",
+                                            "activation": "NOT_ACTIVATED"
+                                          },
+                                          "dry_front": {
+                                            "scope": "self-similar weak solution of original axis law, quadrature cell averages",
+                                            "dx_m": [
+                                              1,
+                                              0.5,
+                                              0.25
+                                            ],
+                                            "normalized_l1": [
+                                              0.0279900333,
+                                              0.0374504637,
+                                              0.0373375965
                                             ],
                                             "water_residual_ng": 0,
-                                            "map": "evidence/M0R35-sheet-front.svg"
+                                            "screen": "FAIL_NONMONOTONE",
+                                            "map": "evidence/M0R35-dry-front.svg"
                                           },
                                           "local_regression": {
-                                            "passed": 27,
-                                            "new": 8,
-                                            "historical": 19,
-                                            "modules": 4,
-                                            "scope": "selected, not full suite"
+                                            "passed": 34,
+                                            "new": 7,
+                                            "historical": 27,
+                                            "modules": 5,
+                                            "recovery_rerun_passed": 34,
+                                            "scope": "selected tests, no double count, not full suite"
                                           }
                                         },
-                                        "public_files": 1052,
-                                        "public_checksum_entries": 1051,
+                                        "public_files": 1059,
+                                        "public_checksum_entries": 1058,
                                         "archive": {
-                                          "name": "M0R35_rotation_WIP3.zip",
-                                          "sha256": "fc7e36eb06697b9460abc42a31c712866795bd9e3873caa0741ae8cae44c976c",
-                                          "bytes": 39083,
-                                          "files": 27,
-                                          "checksum_entries": 26,
-                                          "library_file_id": "libfile_ce0f4420e6708191b27057f0a559bfbd",
-                                          "location": "user file library /引擎/M0R35_rotation_WIP3(1).zip; byte-identical readback; duplicate-safe recovery copy; cumulative supplemental WIP requires verified M0R34 parent"
+                                          "name": "M0R36_reference_WIP.zip",
+                                          "sha256": "a9f7e6f896a226b393da6e32ee5568499116c41cc0cbf904da01f53701bbf96c",
+                                          "bytes": 66079,
+                                          "files": 34,
+                                          "checksum_entries": 33,
+                                          "library_file_id": "libfile_c7684d5bbce0819185fc1984561ca251",
+                                          "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                                         },
-                                        "protocol": "docs/m0r35_rotation_protocol.md",
-                                        "review": "docs/m0r35_rotation_review.md",
-                                        "result": "evidence/M0R35-rotation.json",
-                                        "screen": "AXIS_DIRECTION_AND_DRY_FRONT_NONMONOTONE_FAIL_RETAINED",
-                                        "direction": {
-                                          "axis_nonaxial_magnitude_error_percent": [
-                                            18.32159566,
-                                            18.9207115
-                                          ],
-                                          "screen": "FAIL",
-                                          "plane_vector_cases_passed": 6,
-                                          "plane_vector_scope": "local planar formula only; no dynamic reconstruction",
-                                          "activation": "NOT_ACTIVATED"
-                                        },
-                                        "dry_front": {
-                                          "scope": "self-similar weak solution of original axis law, quadrature cell averages",
-                                          "dx_m": [
-                                            1,
-                                            0.5,
-                                            0.25
-                                          ],
-                                          "normalized_l1": [
-                                            0.0279900333,
-                                            0.0374504637,
-                                            0.0373375965
-                                          ],
-                                          "water_residual_ng": 0,
-                                          "screen": "FAIL_NONMONOTONE",
-                                          "map": "evidence/M0R35-dry-front.svg"
-                                        },
+                                        "protocol": "docs/m0r36_reference_protocol.md",
+                                        "review": "docs/m0r36_reference_review.md",
+                                        "result": "evidence/M0R36-reference.json",
+                                        "screen": "PASS_BOUNDED_ANALYTIC_REFERENCE_NOT_ADOPTED",
+                                        "scope": "independently implemented first-order Rusanov 1D flat-bed frictionless SWE vs analytic Ritter case, no external solver run",
+                                        "cells": [
+                                          100,
+                                          200,
+                                          400
+                                        ],
+                                        "depth_l1": [
+                                          0.028544477988732928,
+                                          0.019815366201373787,
+                                          0.012804580850445042
+                                        ],
+                                        "discharge_l1": [
+                                          0.15029176655160642,
+                                          0.1084987432480351,
+                                          0.07300381243261998
+                                        ],
+                                        "volume_residual_m2": [
+                                          0,
+                                          0,
+                                          0
+                                        ],
+                                        "momentum_residual_max_m3_s": 1.0842021724855044e-19,
                                         "local_regression": {
-                                          "passed": 34,
-                                          "new": 7,
-                                          "historical": 27,
-                                          "modules": 5,
-                                          "recovery_rerun_passed": 34,
-                                          "scope": "selected tests, no double count, not full suite"
-                                        }
+                                          "passed": 24,
+                                          "new": 5,
+                                          "historical": 19,
+                                          "modules": 4
+                                        },
+                                        "replay_exact": true
                                       },
-                                      "public_files": 1059,
-                                      "public_checksum_entries": 1058,
+                                      "public_files": 1068,
+                                      "public_checksum_entries": 1067,
                                       "archive": {
-                                        "name": "M0R36_reference_WIP.zip",
-                                        "sha256": "a9f7e6f896a226b393da6e32ee5568499116c41cc0cbf904da01f53701bbf96c",
-                                        "bytes": 66079,
-                                        "files": 34,
-                                        "checksum_entries": 33,
-                                        "library_file_id": "libfile_c7684d5bbce0819185fc1984561ca251",
+                                        "name": "M0R37_history_WIP.zip",
+                                        "sha256": "887fb4caa8d3e1769c7d761468d6296544a8b606d10d611eb4643f4b578c6b78",
+                                        "bytes": 78876,
+                                        "files": 43,
+                                        "checksum_entries": 42,
+                                        "library_file_id": "libfile_bb0f45f0aef081918319cc131c526a43",
                                         "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                                       },
-                                      "protocol": "docs/m0r36_reference_protocol.md",
-                                      "review": "docs/m0r36_reference_review.md",
-                                      "result": "evidence/M0R36-reference.json",
-                                      "screen": "PASS_BOUNDED_ANALYTIC_REFERENCE_NOT_ADOPTED",
-                                      "scope": "independently implemented first-order Rusanov 1D flat-bed frictionless SWE vs analytic Ritter case, no external solver run",
-                                      "cells": [
-                                        100,
-                                        200,
-                                        400
+                                      "protocol": "docs/m0r37_timeline_protocol.md",
+                                      "review": "docs/m0r37_timeline_review.md",
+                                      "result": "evidence/M0R37-timeline.json",
+                                      "screen": "PASS_BOUNDED_PRIVILEGED_HISTORY",
+                                      "scope": "natural schema19 consistent read transaction, journal replay, detached committed snapshots, not authoritative time control or player API",
+                                      "commits": 14,
+                                      "snapshots": 15,
+                                      "duration_ns": 3000000000,
+                                      "same_tick_versions": [
+                                        [
+                                          0,
+                                          1
+                                        ],
+                                        [
+                                          5,
+                                          6
+                                        ]
                                       ],
-                                      "depth_l1": [
-                                        0.028544477988732928,
-                                        0.019815366201373787,
-                                        0.012804580850445042
-                                      ],
-                                      "discharge_l1": [
-                                        0.15029176655160642,
-                                        0.1084987432480351,
-                                        0.07300381243261998
-                                      ],
-                                      "volume_residual_m2": [
-                                        0,
-                                        0,
-                                        0
-                                      ],
-                                      "momentum_residual_max_m3_s": 1.0842021724855044e-19,
+                                      "water_residual_ng": 0,
+                                      "solid_residual_ng": 0,
+                                      "reopen_exact": true,
+                                      "read_only": true,
+                                      "command_limit": 128,
+                                      "map": "evidence/M0R37-history.svg",
                                       "local_regression": {
-                                        "passed": 24,
-                                        "new": 5,
-                                        "historical": 19,
-                                        "modules": 4
+                                        "passed": 22,
+                                        "new": 8,
+                                        "historical": 14,
+                                        "modules": 3
                                       },
-                                      "replay_exact": true
+                                      "benchmark": {
+                                        "warm_pairs": 5,
+                                        "queries_per_mode": 1001,
+                                        "linear_median_ms": 0.930202,
+                                        "indexed_median_ms": 0.171213,
+                                        "scope": "timestamp lookup only, bounded synthetic workload; not replay/render or solver acceleration"
+                                      }
                                     },
-                                    "public_files": 1068,
-                                    "public_checksum_entries": 1067,
+                                    "public_files": 1076,
+                                    "public_checksum_entries": 1075,
                                     "archive": {
-                                      "name": "M0R37_history_WIP.zip",
-                                      "sha256": "887fb4caa8d3e1769c7d761468d6296544a8b606d10d611eb4643f4b578c6b78",
-                                      "bytes": 78876,
-                                      "files": 43,
-                                      "checksum_entries": 42,
-                                      "library_file_id": "libfile_bb0f45f0aef081918319cc131c526a43",
+                                      "name": "M0R38_terrain_WIP.zip",
+                                      "sha256": "47fb76bfcd295582504bd554b267d1d8d946e62afced4529414829b0ca011993",
+                                      "bytes": 92114,
+                                      "files": 51,
+                                      "checksum_entries": 50,
+                                      "library_file_id": "libfile_7d2552429c6481918fd32616ce3e47ab",
                                       "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                                     },
-                                    "protocol": "docs/m0r37_timeline_protocol.md",
-                                    "review": "docs/m0r37_timeline_review.md",
-                                    "result": "evidence/M0R37-timeline.json",
-                                    "screen": "PASS_BOUNDED_PRIVILEGED_HISTORY",
-                                    "scope": "natural schema19 consistent read transaction, journal replay, detached committed snapshots, not authoritative time control or player API",
-                                    "commits": 14,
-                                    "snapshots": 15,
-                                    "duration_ns": 3000000000,
-                                    "same_tick_versions": [
-                                      [
-                                        0,
-                                        1
-                                      ],
-                                      [
-                                        5,
-                                        6
-                                      ]
+                                    "protocol": "docs/m0r38_terrain_protocol.md",
+                                    "review": "docs/m0r38_terrain_review.md",
+                                    "result": "evidence/M0R38-terrain.json",
+                                    "screen": "PASS_BOUNDED_READ_ONLY_TERRAIN",
+                                    "scope": "archived schema19 v0/v14, equal square local-static grid, no new runtime steps or water research",
+                                    "cells": 100,
+                                    "display_blocks": 25,
+                                    "side_mm": 500,
+                                    "slope_bins_initial": [
+                                      15,
+                                      0,
+                                      0,
+                                      29,
+                                      27,
+                                      29
                                     ],
-                                    "water_residual_ng": 0,
-                                    "solid_residual_ng": 0,
-                                    "reopen_exact": true,
+                                    "slope_bins_final": [
+                                      13,
+                                      2,
+                                      0,
+                                      18,
+                                      37,
+                                      30
+                                    ],
+                                    "mean_elevation_mm": [
+                                      2560,
+                                      2557.08
+                                    ],
+                                    "changed_cells": 80,
+                                    "minimum_delta_mm": -50,
+                                    "max_lod_error_mm": [
+                                      0,
+                                      19.25
+                                    ],
+                                    "area_weighted_elevation_integral_exact": true,
                                     "read_only": true,
-                                    "command_limit": 128,
-                                    "map": "evidence/M0R37-history.svg",
+                                    "physical_AMR": false,
+                                    "real_DEM": false,
                                     "local_regression": {
-                                      "passed": 22,
-                                      "new": 8,
-                                      "historical": 14,
-                                      "modules": 3
+                                      "passed": 17,
+                                      "new": 7,
+                                      "historical": 10,
+                                      "modules": 2
                                     },
-                                    "benchmark": {
-                                      "warm_pairs": 5,
-                                      "queries_per_mode": 1001,
-                                      "linear_median_ms": 0.930202,
-                                      "indexed_median_ms": 0.171213,
-                                      "scope": "timestamp lookup only, bounded synthetic workload; not replay/render or solver acceleration"
-                                    }
+                                    "map": "evidence/M0R38-terrain.svg"
                                   },
-                                  "public_files": 1076,
-                                  "public_checksum_entries": 1075,
+                                  "public_files": 1085,
+                                  "public_checksum_entries": 1084,
                                   "archive": {
-                                    "name": "M0R38_terrain_WIP.zip",
-                                    "sha256": "47fb76bfcd295582504bd554b267d1d8d946e62afced4529414829b0ca011993",
-                                    "bytes": 92114,
-                                    "files": 51,
-                                    "checksum_entries": 50,
-                                    "library_file_id": "libfile_7d2552429c6481918fd32616ce3e47ab",
+                                    "name": "M0R39_land_WIP.zip",
+                                    "sha256": "f5362a6de0ee1e7dd108ba03c794fa7dc473d21ef17823e69d6eaba9ab5f9261",
+                                    "bytes": 103198,
+                                    "files": 60,
+                                    "checksum_entries": 59,
+                                    "library_file_id": "libfile_c2e197ce3b08819181177e4b86e5f63f",
                                     "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                                   },
-                                  "protocol": "docs/m0r38_terrain_protocol.md",
-                                  "review": "docs/m0r38_terrain_review.md",
-                                  "result": "evidence/M0R38-terrain.json",
-                                  "screen": "PASS_BOUNDED_READ_ONLY_TERRAIN",
-                                  "scope": "archived schema19 v0/v14, equal square local-static grid, no new runtime steps or water research",
-                                  "cells": 100,
-                                  "display_blocks": 25,
-                                  "side_mm": 500,
-                                  "slope_bins_initial": [
-                                    15,
-                                    0,
-                                    0,
-                                    29,
-                                    27,
-                                    29
+                                  "protocol": "docs/m0r39_land_protocol.md",
+                                  "review": "docs/m0r39_land_review.md",
+                                  "result": "evidence/M0R39-land.json",
+                                  "screen": "PASS_BOUNDED_OFFLINE_LAND_LEDGER",
+                                  "scope": "synthetic 4x4 1ha cells, prescribed requests, not calendar years; no authority/runtime activation",
+                                  "area_m2": 160000,
+                                  "accepted_requests": 5,
+                                  "rejected_extra_request": "work budget",
+                                  "initial_cover_m2": [
+                                    120000,
+                                    40000,
+                                    0
                                   ],
-                                  "slope_bins_final": [
-                                    13,
-                                    2,
-                                    0,
-                                    18,
-                                    37,
-                                    30
+                                  "final_cover_m2": [
+                                    95000,
+                                    62500,
+                                    2500
                                   ],
-                                  "mean_elevation_mm": [
-                                    2560,
-                                    2557.08
+                                  "cover_order": [
+                                    "forest",
+                                    "crop",
+                                    "fallow"
                                   ],
-                                  "changed_cells": 80,
-                                  "minimum_delta_mm": -50,
-                                  "max_lod_error_mm": [
-                                    0,
-                                    19.25
+                                  "initial_dry_g": 1200000000,
+                                  "final_dry_g": [
+                                    950000000,
+                                    150000000,
+                                    100000000
                                   ],
-                                  "area_weighted_elevation_integral_exact": true,
-                                  "read_only": true,
-                                  "physical_AMR": false,
-                                  "real_DEM": false,
+                                  "dry_order": [
+                                    "standing",
+                                    "wood",
+                                    "slash"
+                                  ],
+                                  "area_residual_m2": 0,
+                                  "dry_mass_residual_g": 0,
+                                  "work_units": 52500,
+                                  "replay_exact": true,
                                   "local_regression": {
-                                    "passed": 17,
-                                    "new": 7,
-                                    "historical": 10,
-                                    "modules": 2
+                                    "passed": 23,
+                                    "new": 8,
+                                    "historical": 15,
+                                    "scope": "corrected selected non-water suite; initial broad suite 34 passed but mistakenly ran historical water cases; logs preserved, no double count"
                                   },
-                                  "map": "evidence/M0R38-terrain.svg"
+                                  "map": "evidence/M0R39-land.svg"
                                 },
-                                "public_files": 1085,
-                                "public_checksum_entries": 1084,
+                                "public_files": 1092,
+                                "public_checksum_entries": 1091,
                                 "archive": {
-                                  "name": "M0R39_land_WIP.zip",
-                                  "sha256": "f5362a6de0ee1e7dd108ba03c794fa7dc473d21ef17823e69d6eaba9ab5f9261",
-                                  "bytes": 103198,
-                                  "files": 60,
-                                  "checksum_entries": 59,
-                                  "library_file_id": "libfile_c2e197ce3b08819181177e4b86e5f63f",
+                                  "name": "M0R40_land_refinement_WIP.zip",
+                                  "sha256": "e80cc435d638a5240e18c34bf8d4ac08f09d334253c0b25cf64001738258418b",
+                                  "bytes": 111066,
+                                  "files": 67,
+                                  "checksum_entries": 66,
+                                  "library_file_id": "libfile_9628daf2fa448191add22bd3a510b2d5",
                                   "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                                 },
-                                "protocol": "docs/m0r39_land_protocol.md",
-                                "review": "docs/m0r39_land_review.md",
-                                "result": "evidence/M0R39-land.json",
-                                "screen": "PASS_BOUNDED_OFFLINE_LAND_LEDGER",
-                                "scope": "synthetic 4x4 1ha cells, prescribed requests, not calendar years; no authority/runtime activation",
-                                "area_m2": 160000,
-                                "accepted_requests": 5,
-                                "rejected_extra_request": "work budget",
-                                "initial_cover_m2": [
-                                  120000,
-                                  40000,
-                                  0
-                                ],
-                                "final_cover_m2": [
-                                  95000,
-                                  62500,
-                                  2500
-                                ],
-                                "cover_order": [
-                                  "forest",
-                                  "crop",
-                                  "fallow"
-                                ],
-                                "initial_dry_g": 1200000000,
-                                "final_dry_g": [
-                                  950000000,
-                                  150000000,
-                                  100000000
-                                ],
-                                "dry_order": [
-                                  "standing",
-                                  "wood",
-                                  "slash"
-                                ],
+                                "protocol": "docs/m0r40_land_refinement_protocol.md",
+                                "review": "docs/m0r40_land_refinement_review.md",
+                                "result": "evidence/M0R40-refinement.json",
+                                "screen": "PASS_BOUNDED_OFFLINE_LAND_SUBDIVISION",
+                                "scope": "M2 independent preparation, synthetic equal-area children; no formal M2 admission or physical AMR",
+                                "seed": 401,
+                                "distinct_seeded_cases": 200,
+                                "local_regression": {
+                                  "passed": 15,
+                                  "new": 7,
+                                  "historical": 8,
+                                  "modules": 2,
+                                  "scope": "non-water selected tests only; same 200 cases rerun, not double counted"
+                                },
                                 "area_residual_m2": 0,
                                 "dry_mass_residual_g": 0,
-                                "work_units": 52500,
-                                "replay_exact": true,
-                                "local_regression": {
-                                  "passed": 23,
-                                  "new": 8,
-                                  "historical": 15,
-                                  "scope": "corrected selected non-water suite; initial broad suite 34 passed but mistakenly ran historical water cases; logs preserved, no double count"
-                                },
-                                "map": "evidence/M0R39-land.svg"
+                                "roundtrip_exact_except_version": true,
+                                "edited_merge_requires_acknowledgement": true,
+                                "authenticated_lineage": false
                               },
-                              "public_files": 1092,
-                              "public_checksum_entries": 1091,
+                              "public_files": 1099,
+                              "public_checksum_entries": 1098,
                               "archive": {
-                                "name": "M0R40_land_refinement_WIP.zip",
-                                "sha256": "e80cc435d638a5240e18c34bf8d4ac08f09d334253c0b25cf64001738258418b",
-                                "bytes": 111066,
-                                "files": 67,
-                                "checksum_entries": 66,
-                                "library_file_id": "libfile_9628daf2fa448191add22bd3a510b2d5",
+                                "name": "M0R41_food_WIP.zip",
+                                "sha256": "d9146ac9ef29b57803b325c06d2ffa49c87cafc265f1d665107eff1df1114e38",
+                                "bytes": 120035,
+                                "files": 74,
+                                "checksum_entries": 73,
+                                "library_file_id": "libfile_f8b1091f3a788191bfac57dbc2d8f502",
                                 "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                               },
-                              "protocol": "docs/m0r40_land_refinement_protocol.md",
-                              "review": "docs/m0r40_land_refinement_review.md",
-                              "result": "evidence/M0R40-refinement.json",
-                              "screen": "PASS_BOUNDED_OFFLINE_LAND_SUBDIVISION",
-                              "scope": "M2 independent preparation, synthetic equal-area children; no formal M2 admission or physical AMR",
-                              "seed": 401,
-                              "distinct_seeded_cases": 200,
-                              "local_regression": {
-                                "passed": 15,
-                                "new": 7,
-                                "historical": 8,
-                                "modules": 2,
-                                "scope": "non-water selected tests only; same 200 cases rerun, not double counted"
-                              },
+                              "protocol": "docs/m0r41_food_protocol.md",
+                              "review": "docs/m0r41_food_review.md",
+                              "result": "evidence/M0R41-food.json",
+                              "screen": "PASS_BOUNDED_NON_WATER_FOOD_LEDGER",
+                              "scope": "M2 independent offline two villages, four synthetic seasons, explicit external harvest ceilings, not agronomic or demographic validation",
+                              "transitions": 8,
                               "area_residual_m2": 0,
-                              "dry_mass_residual_g": 0,
-                              "roundtrip_exact_except_version": true,
-                              "edited_merge_requires_acknowledgement": true,
-                              "authenticated_lineage": false
+                              "forest_dry_residual_g": 0,
+                              "grain_residual_g": 0,
+                              "work_residual": 0,
+                              "demand_residual_g": 0,
+                              "crop_initial_m2": [
+                                4000,
+                                2000
+                              ],
+                              "crop_final_m2": [
+                                6000,
+                                9600
+                              ],
+                              "shortage_total_g": [
+                                0,
+                                1100000
+                              ],
+                              "grain_final_g": [
+                                1250000,
+                                800000
+                              ],
+                              "replay_exact": true,
+                              "local_regression": {
+                                "passed": 26,
+                                "new": 11,
+                                "historical": 15,
+                                "modules": 3,
+                                "scope": "non-water selected tests only; initial 24 included in final 26, not double counted"
+                              }
                             },
-                            "public_files": 1099,
-                            "public_checksum_entries": 1098,
+                            "public_files": 1108,
+                            "public_checksum_entries": 1107,
                             "archive": {
-                              "name": "M0R41_food_WIP.zip",
-                              "sha256": "d9146ac9ef29b57803b325c06d2ffa49c87cafc265f1d665107eff1df1114e38",
-                              "bytes": 120035,
-                              "files": 74,
-                              "checksum_entries": 73,
-                              "library_file_id": "libfile_f8b1091f3a788191bfac57dbc2d8f502",
+                              "name": "M0R42_recovery_WIP.zip",
+                              "sha256": "5775c9cde83bf6288ccbd87c0382525068b88f9a37122c1d997e25ccd98343f0",
+                              "bytes": 132099,
+                              "files": 83,
+                              "checksum_entries": 82,
+                              "library_file_id": "libfile_f626b00263d4819198cabeb346ab91e8",
                               "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                             },
-                            "protocol": "docs/m0r41_food_protocol.md",
-                            "review": "docs/m0r41_food_review.md",
-                            "result": "evidence/M0R41-food.json",
-                            "screen": "PASS_BOUNDED_NON_WATER_FOOD_LEDGER",
-                            "scope": "M2 independent offline two villages, four synthetic seasons, explicit external harvest ceilings, not agronomic or demographic validation",
-                            "transitions": 8,
+                            "protocol": "docs/m0r42_recovery_protocol.md",
+                            "review": "docs/m0r42_recovery_review.md",
+                            "result": "evidence/M0R42-recovery.json",
+                            "screen": "FAIL_INITIAL_MILESTONE_EXPECTATION_PASS_ACCOUNTING_AND_POSTHOC_ARITHMETIC",
+                            "scope": "M2 independent offline ECO09 synthetic cohort establishment, external dry biomass and seed availability; not calibrated succession",
+                            "periods": 8,
+                            "original_milestones": [
+                              [
+                                3,
+                                "A"
+                              ],
+                              [
+                                5,
+                                "A"
+                              ],
+                              [
+                                8,
+                                "B"
+                              ]
+                            ],
+                            "actual_milestones": [
+                              [
+                                3,
+                                "A"
+                              ],
+                              [
+                                6,
+                                "A"
+                              ],
+                              [
+                                8,
+                                "B"
+                              ]
+                            ],
+                            "first_failure": "evidence/m0r42-first-run-failure.log",
+                            "area_m2": 20000,
+                            "forest_initial_m2": 4000,
+                            "forest_final_m2": 8000,
+                            "dry_initial_g": 40000000,
+                            "dry_external_realized_g": 6000000,
+                            "dry_final_g": 46000000,
                             "area_residual_m2": 0,
-                            "forest_dry_residual_g": 0,
-                            "grain_residual_g": 0,
+                            "dry_residual_g": 0,
                             "work_residual": 0,
-                            "demand_residual_g": 0,
-                            "crop_initial_m2": [
-                              4000,
-                              2000
-                            ],
-                            "crop_final_m2": [
-                              6000,
-                              9600
-                            ],
-                            "shortage_total_g": [
-                              0,
-                              1100000
-                            ],
-                            "grain_final_g": [
-                              1250000,
-                              800000
-                            ],
                             "replay_exact": true,
                             "local_regression": {
-                              "passed": 26,
-                              "new": 11,
-                              "historical": 15,
-                              "modules": 3,
-                              "scope": "non-water selected tests only; initial 24 included in final 26, not double counted"
+                              "passed": 36,
+                              "new": 10,
+                              "historical": 26,
+                              "modules": 4,
+                              "scope": "selected non-water tests; initial fixture expectation failure retained"
                             }
                           },
-                          "public_files": 1108,
-                          "public_checksum_entries": 1107,
+                          "public_files": 1113,
+                          "public_checksum_entries": 1112,
                           "archive": {
-                            "name": "M0R42_recovery_WIP.zip",
-                            "sha256": "5775c9cde83bf6288ccbd87c0382525068b88f9a37122c1d997e25ccd98343f0",
-                            "bytes": 132099,
-                            "files": 83,
-                            "checksum_entries": 82,
-                            "library_file_id": "libfile_f626b00263d4819198cabeb346ab91e8",
+                            "name": "M0R43_lineage_WIP.zip",
+                            "sha256": "0ec8921a81859574b19292c86e77b8aed2b34fd970b34b7c4216de6ea5d7e813",
+                            "bytes": 138352,
+                            "files": 88,
+                            "checksum_entries": 87,
+                            "library_file_id": "libfile_8b73dd6348d4819191d077609f9b7f23",
                             "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                           },
-                          "protocol": "docs/m0r42_recovery_protocol.md",
-                          "review": "docs/m0r42_recovery_review.md",
-                          "result": "evidence/M0R42-recovery.json",
-                          "screen": "FAIL_INITIAL_MILESTONE_EXPECTATION_PASS_ACCOUNTING_AND_POSTHOC_ARITHMETIC",
-                          "scope": "M2 independent offline ECO09 synthetic cohort establishment, external dry biomass and seed availability; not calibrated succession",
-                          "periods": 8,
-                          "original_milestones": [
-                            [
-                              3,
-                              "A"
-                            ],
-                            [
-                              5,
-                              "A"
-                            ],
-                            [
-                              8,
-                              "B"
-                            ]
-                          ],
-                          "actual_milestones": [
-                            [
-                              3,
-                              "A"
-                            ],
-                            [
-                              6,
-                              "A"
-                            ],
-                            [
-                              8,
-                              "B"
-                            ]
-                          ],
-                          "first_failure": "evidence/m0r42-first-run-failure.log",
-                          "area_m2": 20000,
-                          "forest_initial_m2": 4000,
-                          "forest_final_m2": 8000,
-                          "dry_initial_g": 40000000,
-                          "dry_external_realized_g": 6000000,
-                          "dry_final_g": 46000000,
-                          "area_residual_m2": 0,
-                          "dry_residual_g": 0,
-                          "work_residual": 0,
-                          "replay_exact": true,
+                          "protocol": "docs/m0r43_lineage_protocol.md",
+                          "review": "docs/m0r43_lineage_review.md",
+                          "result": "evidence/m0r43-tests.log",
+                          "screen": "PASS_BOUNDED_OFFLINE_LINEAGE",
+                          "scope": "single-process trusted host HMAC checkpoint and in-memory compare-and-swap; no durable authority, player authorization, cohort subdivision or activation",
                           "local_regression": {
-                            "passed": 36,
-                            "new": 10,
-                            "historical": 26,
-                            "modules": 4,
-                            "scope": "selected non-water tests; initial fixture expectation failure retained"
-                          }
+                            "passed": 42,
+                            "new": 6,
+                            "historical": 36,
+                            "modules": 5,
+                            "scope": "selected non-water modules only"
+                          },
+                          "water_research": "DEFERRED_USER_REQUEST"
                         },
-                        "public_files": 1113,
-                        "public_checksum_entries": 1112,
+                        "public_files": 1120,
+                        "public_checksum_entries": 1119,
                         "archive": {
-                          "name": "M0R43_lineage_WIP.zip",
-                          "sha256": "0ec8921a81859574b19292c86e77b8aed2b34fd970b34b7c4216de6ea5d7e813",
-                          "bytes": 138352,
-                          "files": 88,
-                          "checksum_entries": 87,
-                          "library_file_id": "libfile_8b73dd6348d4819191d077609f9b7f23",
+                          "name": "M0R44_population_WIP.zip",
+                          "sha256": "39f863240436bc7231495abe2885146b053560a48f92f282f260553544b4748f",
+                          "bytes": 145863,
+                          "files": 95,
+                          "checksum_entries": 94,
+                          "library_file_id": "libfile_8bbbd843f1f881919b2cb92348008aef",
                           "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                         },
-                        "protocol": "docs/m0r43_lineage_protocol.md",
-                        "review": "docs/m0r43_lineage_review.md",
-                        "result": "evidence/m0r43-tests.log",
-                        "screen": "PASS_BOUNDED_OFFLINE_LINEAGE",
-                        "scope": "single-process trusted host HMAC checkpoint and in-memory compare-and-swap; no durable authority, player authorization, cohort subdivision or activation",
+                        "protocol": "docs/m0r44_population_protocol.md",
+                        "review": "docs/m0r44_population_review.md",
+                        "result": "evidence/M0R44-population.json",
+                        "screen": "PASS_BOUNDED_OFFLINE_POPULATION_FOOD",
+                        "scope": "prescribed demographic events and integer equal per-person ration; no empirical demographics, runtime authority or trade",
                         "local_regression": {
-                          "passed": 42,
+                          "passed": 48,
                           "new": 6,
-                          "historical": 36,
-                          "modules": 5,
+                          "historical": 42,
+                          "modules": 6,
                           "scope": "selected non-water modules only"
                         },
+                        "enumerated_allocation_cases": 2275,
+                        "population_initial": [
+                          10,
+                          12
+                        ],
+                        "population_final": [
+                          10,
+                          13
+                        ],
+                        "adult_initial": [
+                          4,
+                          5
+                        ],
+                        "adult_final": [
+                          3,
+                          7
+                        ],
+                        "shortage_g": [
+                          0,
+                          700000
+                        ],
+                        "replay_byte_identical": true,
                         "water_research": "DEFERRED_USER_REQUEST"
                       },
-                      "public_files": 1120,
-                      "public_checksum_entries": 1119,
+                      "public_files": 1127,
+                      "public_checksum_entries": 1126,
                       "archive": {
-                        "name": "M0R44_population_WIP.zip",
-                        "sha256": "39f863240436bc7231495abe2885146b053560a48f92f282f260553544b4748f",
-                        "bytes": 145863,
-                        "files": 95,
-                        "checksum_entries": 94,
-                        "library_file_id": "libfile_8bbbd843f1f881919b2cb92348008aef",
+                        "name": "M0R45_trade_WIP.zip",
+                        "sha256": "c7e21a3eb062a1acb14774d76c6ee0d4c2568e975173f111b11a068486f1a22f",
+                        "bytes": 152219,
+                        "files": 102,
+                        "checksum_entries": 101,
+                        "library_file_id": "libfile_092a3c7cd8e4819187d74aacea7ab825",
                         "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                       },
-                      "protocol": "docs/m0r44_population_protocol.md",
-                      "review": "docs/m0r44_population_review.md",
-                      "result": "evidence/M0R44-population.json",
-                      "screen": "PASS_BOUNDED_OFFLINE_POPULATION_FOOD",
-                      "scope": "prescribed demographic events and integer equal per-person ration; no empirical demographics, runtime authority or trade",
+                      "protocol": "docs/m0r45_trade_protocol.md",
+                      "review": "docs/m0r45_trade_review.md",
+                      "result": "evidence/M0R45-trade.json",
+                      "screen": "PASS_BOUNDED_OFFLINE_TRANSPORT_LEDGER",
+                      "scope": "synthetic lossless grain dispatch/transit/delivery, abstract tick and explicit work/capacity; no authority, real logistics or seasonal coupling",
                       "local_regression": {
-                        "passed": 48,
+                        "passed": 54,
                         "new": 6,
-                        "historical": 42,
-                        "modules": 6,
+                        "historical": 48,
+                        "modules": 7,
                         "scope": "selected non-water modules only"
                       },
-                      "enumerated_allocation_cases": 2275,
-                      "population_initial": [
-                        10,
-                        12
-                      ],
-                      "population_final": [
-                        10,
-                        13
-                      ],
-                      "adult_initial": [
-                        4,
-                        5
-                      ],
-                      "adult_final": [
-                        3,
-                        7
-                      ],
-                      "shortage_g": [
-                        0,
-                        700000
+                      "snapshots": 7,
+                      "initial_grain_g": 500000,
+                      "final_grain_g": 500000,
+                      "max_residual_g": 0,
+                      "shipments": 3,
+                      "arrival_ticks": [
+                        2,
+                        3
                       ],
                       "replay_byte_identical": true,
                       "water_research": "DEFERRED_USER_REQUEST"
                     },
-                    "public_files": 1127,
-                    "public_checksum_entries": 1126,
+                    "public_files": 1135,
+                    "public_checksum_entries": 1134,
                     "archive": {
-                      "name": "M0R45_trade_WIP.zip",
-                      "sha256": "c7e21a3eb062a1acb14774d76c6ee0d4c2568e975173f111b11a068486f1a22f",
-                      "bytes": 152219,
-                      "files": 102,
-                      "checksum_entries": 101,
-                      "library_file_id": "libfile_092a3c7cd8e4819187d74aacea7ab825",
+                      "name": "M0R46_coupling_WIP.zip",
+                      "sha256": "52f7bc73f89ad31da8403f5e50ce2dc13cf81ed8e0dd66dfbd932c740c1c9f8f",
+                      "bytes": 161900,
+                      "files": 110,
+                      "checksum_entries": 109,
+                      "library_file_id": "libfile_96af3241075481919785df7e15a51013",
                       "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                     },
-                    "protocol": "docs/m0r45_trade_protocol.md",
-                    "review": "docs/m0r45_trade_review.md",
-                    "result": "evidence/M0R45-trade.json",
-                    "screen": "PASS_BOUNDED_OFFLINE_TRANSPORT_LEDGER",
-                    "scope": "synthetic lossless grain dispatch/transit/delivery, abstract tick and explicit work/capacity; no authority, real logistics or seasonal coupling",
+                    "protocol": "docs/m0r46_coupling_protocol.md",
+                    "review": "docs/m0r46_coupling_review.md",
+                    "result": "evidence/M0R46-coupling.json",
+                    "screen": "PASS_BOUNDED_OFFLINE_NON_WATER_COUPLING",
+                    "scope": "two synthetic villages three artificial seasons with prescribed events/dispatch, shared work and grain accounting; not empirical or authoritative runtime",
                     "local_regression": {
-                      "passed": 54,
-                      "new": 6,
-                      "historical": 48,
-                      "modules": 7,
-                      "scope": "selected non-water modules only"
+                      "passed": 61,
+                      "new": 7,
+                      "historical": 54,
+                      "modules": 8,
+                      "scope": "selected non-water modules only; initial 60 pass retained, not double counted"
                     },
-                    "snapshots": 7,
-                    "initial_grain_g": 500000,
-                    "final_grain_g": 500000,
-                    "max_residual_g": 0,
-                    "shipments": 3,
-                    "arrival_ticks": [
-                      2,
-                      3
-                    ],
+                    "trade": {
+                      "shipment_g": 300000,
+                      "arrival_end_season": 2,
+                      "shortage_B_g": [
+                        700000,
+                        800000,
+                        500000
+                      ],
+                      "control_shortage_B_g": [
+                        700000,
+                        800000,
+                        800000
+                      ],
+                      "first_work_A": [
+                        6000,
+                        4000,
+                        1700,
+                        300
+                      ],
+                      "first_work_order": [
+                        "supply",
+                        "harvest",
+                        "clearing",
+                        "transport"
+                      ],
+                      "grain_residual_g": 0
+                    },
                     "replay_byte_identical": true,
                     "water_research": "DEFERRED_USER_REQUEST"
                   },
-                  "public_files": 1135,
-                  "public_checksum_entries": 1134,
+                  "public_files": 1144,
+                  "public_checksum_entries": 1143,
                   "archive": {
-                    "name": "M0R46_coupling_WIP.zip",
-                    "sha256": "52f7bc73f89ad31da8403f5e50ce2dc13cf81ed8e0dd66dfbd932c740c1c9f8f",
-                    "bytes": 161900,
-                    "files": 110,
-                    "checksum_entries": 109,
-                    "library_file_id": "libfile_96af3241075481919785df7e15a51013",
+                    "name": "M0R47_persistence_WIP.zip",
+                    "sha256": "ba28597996e18b1656f1b32552960da70ab66e70fc4b3c70af268abe013e38b2",
+                    "bytes": 175728,
+                    "files": 119,
+                    "checksum_entries": 118,
+                    "library_file_id": "libfile_72b65991ebd08191b016b09de255c119",
                     "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                   },
-                  "protocol": "docs/m0r46_coupling_protocol.md",
-                  "review": "docs/m0r46_coupling_review.md",
-                  "result": "evidence/M0R46-coupling.json",
-                  "screen": "PASS_BOUNDED_OFFLINE_NON_WATER_COUPLING",
-                  "scope": "two synthetic villages three artificial seasons with prescribed events/dispatch, shared work and grain accounting; not empirical or authoritative runtime",
+                  "protocol": "docs/m0r47_persistence_protocol.md",
+                  "review": "docs/m0r47_persistence_review.md",
+                  "result": "evidence/M0R47-store.json",
+                  "screen": "PASS_BOUNDED_OFFLINE_PERSISTENCE",
+                  "scope": "trusted host SQLite journal; atomic season commits and authenticated full replay, not player authorization or authoritative runtime",
                   "local_regression": {
-                    "passed": 61,
-                    "new": 7,
-                    "historical": 54,
-                    "modules": 8,
-                    "scope": "selected non-water modules only; initial 60 pass retained, not double counted"
+                    "passed": 70,
+                    "new": 9,
+                    "historical": 61,
+                    "modules": 9,
+                    "scope": "selected non-water modules only; first 68-test run one error retained, second passed with test connection warnings retained; final 70 pass"
                   },
-                  "trade": {
-                    "shipment_g": 300000,
-                    "arrival_end_season": 2,
-                    "shortage_B_g": [
-                      700000,
-                      800000,
-                      500000
+                  "persistence": {
+                    "reopened_each_season": true,
+                    "pure_replay_equal": true,
+                    "old_command_receipt_equal": true,
+                    "grain_residual_g": [
+                      0,
+                      0,
+                      0
                     ],
-                    "control_shortage_B_g": [
-                      700000,
-                      800000,
-                      800000
-                    ],
-                    "first_work_A": [
-                      6000,
-                      4000,
-                      1700,
-                      300
-                    ],
-                    "first_work_order": [
-                      "supply",
-                      "harvest",
-                      "clearing",
-                      "transport"
-                    ],
-                    "grain_residual_g": 0
+                    "process_exit_before_and_after_commit_tested": true,
+                    "external_head_pin_required_for_rollback_detection": true,
+                    "production_season_cap": 128,
+                    "cap_boundary_test_injected": 2
                   },
                   "replay_byte_identical": true,
                   "water_research": "DEFERRED_USER_REQUEST"
                 },
-                "public_files": 1144,
-                "public_checksum_entries": 1143,
+                "public_files": 1152,
+                "public_checksum_entries": 1151,
                 "archive": {
-                  "name": "M0R47_persistence_WIP.zip",
-                  "sha256": "ba28597996e18b1656f1b32552960da70ab66e70fc4b3c70af268abe013e38b2",
-                  "bytes": 175728,
-                  "files": 119,
-                  "checksum_entries": 118,
-                  "library_file_id": "libfile_72b65991ebd08191b016b09de255c119",
+                  "name": "M0R48_cohort_WIP.zip",
+                  "sha256": "b0d459fa602b38eb889f7b56ced1d2090edc9fc90fe0a8012fbeb8593b740a12",
+                  "bytes": 184758,
+                  "files": 127,
+                  "checksum_entries": 126,
+                  "library_file_id": "libfile_5306f6a51e148191894a91f217f3d463",
                   "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
                 },
-                "protocol": "docs/m0r47_persistence_protocol.md",
-                "review": "docs/m0r47_persistence_review.md",
-                "result": "evidence/M0R47-store.json",
-                "screen": "PASS_BOUNDED_OFFLINE_PERSISTENCE",
-                "scope": "trusted host SQLite journal; atomic season commits and authenticated full replay, not player authorization or authoritative runtime",
+                "protocol": "docs/m0r48_cohort_protocol.md",
+                "review": "docs/m0r48_cohort_review.md",
+                "result": "evidence/M0R48-cohort.json",
+                "screen": "PASS_BOUNDED_OFFLINE_COHORT_SUBDIVISION",
+                "scope": "synthetic equal-area cells and conservative cohort age/stock inventory; no actual geography, runtime, physical AMR or growth equivalence",
                 "local_regression": {
-                  "passed": 70,
-                  "new": 9,
-                  "historical": 61,
-                  "modules": 9,
-                  "scope": "selected non-water modules only; first 68-test run one error retained, second passed with test connection warnings retained; final 70 pass"
+                  "passed": 77,
+                  "new": 7,
+                  "historical": 70,
+                  "modules": 10,
+                  "scope": "selected non-water modules only; first target 7/7 preserved"
                 },
-                "persistence": {
-                  "reopened_each_season": true,
-                  "pure_replay_equal": true,
-                  "old_command_receipt_equal": true,
-                  "grain_residual_g": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "process_exit_before_and_after_commit_tested": true,
-                  "external_head_pin_required_for_rollback_detection": true,
-                  "production_season_cap": 128,
-                  "cap_boundary_test_injected": 2
+                "cohort": {
+                  "seed": 480,
+                  "distinct_seeded_cases": 200,
+                  "area_residual_m2": 0,
+                  "dry_residual_g": 0,
+                  "age_inventory_equal": true,
+                  "roundtrip_exact_except_version": true,
+                  "unequal_age_merge_rejected": true,
+                  "edited_merge_acknowledgement_required": true
                 },
                 "replay_byte_identical": true,
                 "water_research": "DEFERRED_USER_REQUEST"
               },
-              "public_files": 1152,
-              "public_checksum_entries": 1151,
+              "public_files": 1160,
+              "public_checksum_entries": 1159,
               "archive": {
-                "name": "M0R48_cohort_WIP.zip",
-                "sha256": "b0d459fa602b38eb889f7b56ced1d2090edc9fc90fe0a8012fbeb8593b740a12",
-                "bytes": 184758,
-                "files": 127,
-                "checksum_entries": 126,
-                "library_file_id": "libfile_5306f6a51e148191894a91f217f3d463",
+                "name": "M0R49_dem_WIP.zip",
+                "sha256": "7f57629bb45b879f74c931dafd4dc356eda22b9becf068c37d88ff10ac142cbf",
+                "bytes": 193425,
+                "files": 135,
+                "checksum_entries": 134,
+                "library_file_id": "libfile_859e8e6d40048191bee7b9a6aa88458f",
                 "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
               },
-              "protocol": "docs/m0r48_cohort_protocol.md",
-              "review": "docs/m0r48_cohort_review.md",
-              "result": "evidence/M0R48-cohort.json",
-              "screen": "PASS_BOUNDED_OFFLINE_COHORT_SUBDIVISION",
-              "scope": "synthetic equal-area cells and conservative cohort age/stock inventory; no actual geography, runtime, physical AMR or growth equivalence",
+              "protocol": "docs/m0r49_dem_protocol.md",
+              "review": "docs/m0r49_dem_review.md",
+              "result": "evidence/M0R49-dem.json",
+              "screen": "PASS_BOUNDED_SYNTHETIC_DEM_INTAKE",
+              "scope": "normalized synthetic CSV, explicit datum and NoData, exact angular centers; NOAA product metadata reviewed only; no actual tile",
               "local_regression": {
-                "passed": 77,
+                "passed": 101,
                 "new": 7,
-                "historical": 70,
-                "modules": 10,
-                "scope": "selected non-water modules only; first target 7/7 preserved"
+                "historical": 94,
+                "modules": 13,
+                "scope": "selected non-water tests; 77 prior round plus 17 historical static coordinate/terrain"
               },
-              "cohort": {
-                "seed": 480,
-                "distinct_seeded_cases": 200,
-                "area_residual_m2": 0,
-                "dry_residual_g": 0,
-                "age_inventory_equal": true,
-                "roundtrip_exact_except_version": true,
-                "unequal_age_merge_rejected": true,
-                "edited_merge_acknowledgement_required": true
+              "dem": {
+                "dataset": "NOAA ETOPO 2022",
+                "doi": "10.25921/fd45-gt74",
+                "resolution_arcsec": 15,
+                "datum": "EGM2008",
+                "horizontal": "WGS84",
+                "license": "CC0-1.0",
+                "actual_tile": "NOT_DOWNLOADED",
+                "synthetic_valid": 5,
+                "synthetic_missing": 1,
+                "synthetic_mean_mm": 1400
               },
               "replay_byte_identical": true,
               "water_research": "DEFERRED_USER_REQUEST"
             },
-            "public_files": 1160,
-            "public_checksum_entries": 1159,
+            "public_files": 1169,
+            "public_checksum_entries": 1168,
             "archive": {
-              "name": "M0R49_dem_WIP.zip",
-              "sha256": "7f57629bb45b879f74c931dafd4dc356eda22b9becf068c37d88ff10ac142cbf",
-              "bytes": 193425,
-              "files": 135,
-              "checksum_entries": 134,
-              "library_file_id": "libfile_859e8e6d40048191bee7b9a6aa88458f",
+              "name": "M0R50_raster_WIP.zip",
+              "sha256": "6a56580f275bfb832b263c991df465e3c1941691a01a52cfffdf2980388e2f6f",
+              "bytes": 202813,
+              "files": 144,
+              "checksum_entries": 143,
+              "library_file_id": "libfile_9f106771362c8191924af9eba33a9429",
               "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
             },
-            "protocol": "docs/m0r49_dem_protocol.md",
-            "review": "docs/m0r49_dem_review.md",
-            "result": "evidence/M0R49-dem.json",
-            "screen": "PASS_BOUNDED_SYNTHETIC_DEM_INTAKE",
-            "scope": "normalized synthetic CSV, explicit datum and NoData, exact angular centers; NOAA product metadata reviewed only; no actual tile",
+            "protocol": "docs/m0r50_raster_protocol.md",
+            "review": "docs/m0r50_raster_review.md",
+            "result": "evidence/M0R50-raster.json",
+            "screen": "PASS_BOUNDED_SYNTHETIC_GEOTIFF_ADAPTER",
+            "scope": "trusted synthetic TIFF raw hash, bounded window, strict metadata; real DEM acquisition blocked",
             "local_regression": {
-              "passed": 101,
-              "new": 7,
-              "historical": 94,
-              "modules": 13,
-              "scope": "selected non-water tests; 77 prior round plus 17 historical static coordinate/terrain"
+              "passed": 107,
+              "new": 6,
+              "historical": 101,
+              "modules": 14,
+              "scope": "selected non-water tests only"
             },
             "dem": {
-              "dataset": "NOAA ETOPO 2022",
-              "doi": "10.25921/fd45-gt74",
-              "resolution_arcsec": 15,
-              "datum": "EGM2008",
-              "horizontal": "WGS84",
-              "license": "CC0-1.0",
-              "actual_tile": "NOT_DOWNLOADED",
+              "dataset": "NOAA ETOPO 2022 v1",
+              "actual_acquisition": "BLOCKED_NETWORK",
+              "actual_file_hash": "NOT_RUN",
+              "per_file_metadata": "NOT_RUN",
+              "independent_accuracy": "NOT_RUN",
+              "acquisition_log": "evidence/m0r50-acquisition.txt",
+              "decoder": "Rasterio 1.5.0 / GDAL 3.12.1",
               "synthetic_valid": 5,
               "synthetic_missing": 1,
               "synthetic_mean_mm": 1400
@@ -1009,202 +1054,220 @@
             "replay_byte_identical": true,
             "water_research": "DEFERRED_USER_REQUEST"
           },
-          "public_files": 1169,
-          "public_checksum_entries": 1168,
+          "public_files": 1176,
+          "public_checksum_entries": 1175,
           "archive": {
-            "name": "M0R50_raster_WIP.zip",
-            "sha256": "6a56580f275bfb832b263c991df465e3c1941691a01a52cfffdf2980388e2f6f",
-            "bytes": 202813,
-            "files": 144,
-            "checksum_entries": 143,
-            "library_file_id": "libfile_9f106771362c8191924af9eba33a9429",
+            "name": "M0R51_W02_WIP.zip",
+            "sha256": "2da17e7bd1b6ae11d34b874f2edc7c7d335e0fe7038fd1c33164369e517ef360",
+            "bytes": 209160,
+            "files": 151,
+            "checksum_entries": 150,
+            "library_file_id": "libfile_1a0b5a9323c48191a85faf9568a8fd00",
             "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
           },
-          "protocol": "docs/m0r50_raster_protocol.md",
-          "review": "docs/m0r50_raster_review.md",
-          "result": "evidence/M0R50-raster.json",
-          "screen": "PASS_BOUNDED_SYNTHETIC_GEOTIFF_ADAPTER",
-          "scope": "trusted synthetic TIFF raw hash, bounded window, strict metadata; real DEM acquisition blocked",
+          "protocol": "docs/m0r51_w02_protocol.md",
+          "review": "docs/m0r51_w02_review.md",
+          "result": "evidence/M0R51-w02.json",
+          "screen": "PASS_BOUNDED_W02_STATIC_EQUILIBRIUM",
+          "scope": "1D fixed-bed hydrostatic reconstruction reusing M0R36 flux, 3 equilibrium fixtures and moving-water smoke test only",
           "local_regression": {
-            "passed": 107,
-            "new": 6,
-            "historical": 101,
-            "modules": 14,
-            "scope": "selected non-water tests only"
+            "passed": 12,
+            "new": 7,
+            "historical": 5,
+            "modules": 2,
+            "scope": "only new and directly affected historical SWE tests; not full regression or additive with previous 107"
           },
-          "dem": {
-            "dataset": "NOAA ETOPO 2022 v1",
-            "actual_acquisition": "BLOCKED_NETWORK",
-            "actual_file_hash": "NOT_RUN",
-            "per_file_metadata": "NOT_RUN",
-            "independent_accuracy": "NOT_RUN",
-            "acquisition_log": "evidence/m0r50-acquisition.txt",
-            "decoder": "Rasterio 1.5.0 / GDAL 3.12.1",
-            "synthetic_valid": 5,
-            "synthetic_missing": 1,
-            "synthetic_mean_mm": 1400
-          },
-          "replay_byte_identical": true,
-          "water_research": "DEFERRED_USER_REQUEST"
+          "water_research": "RESUMED_USER_APPROVED_W02",
+          "w02": {
+            "wet_steps": 351,
+            "partial_steps": 272,
+            "all_dry_steps": 1,
+            "equilibrium_duration_s": 10,
+            "max_depth_drift_m": 0,
+            "max_equilibrium_abs_q_m2_s": 4.565446014603785e-16,
+            "max_volume_residual_m2": 5.551115123125783e-17,
+            "max_momentum_residual_m3_s": 5.551115123125783e-17,
+            "moving_accuracy": "NOT_RUN",
+            "replay_byte_identical": true
+          }
         },
-        "public_files": 1176,
-        "public_checksum_entries": 1175,
+        "public_files": 1182,
+        "public_checksum_entries": 1181,
         "archive": {
-          "name": "M0R51_W02_WIP.zip",
-          "sha256": "2da17e7bd1b6ae11d34b874f2edc7c7d335e0fe7038fd1c33164369e517ef360",
-          "bytes": 209160,
-          "files": 151,
-          "checksum_entries": 150,
-          "library_file_id": "libfile_1a0b5a9323c48191a85faf9568a8fd00",
+          "name": "M0R52_W02_moving_WIP.zip",
+          "sha256": "e41ac57f3c39d53166d040f1e64093051707207ad20fafd6a75c0c1b45d46da4",
+          "bytes": 237884,
+          "files": 159,
+          "checksum_entries": 158,
+          "library_file_id": "libfile_dd21dc3ab5708191b6519827c9f7f3c9",
           "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
         },
-        "protocol": "docs/m0r51_w02_protocol.md",
-        "review": "docs/m0r51_w02_review.md",
-        "result": "evidence/M0R51-w02.json",
-        "screen": "PASS_BOUNDED_W02_STATIC_EQUILIBRIUM",
-        "scope": "1D fixed-bed hydrostatic reconstruction reusing M0R36 flux, 3 equilibrium fixtures and moving-water smoke test only",
+        "protocol": "docs/m0r52_w02_moving_protocol.md",
+        "review": "docs/m0r52_w02_moving_review.md",
+        "result": "evidence/M0R52-moving-summary.json",
+        "raw_result": {
+          "path": "evidence/M0R52-moving.json",
+          "sha256": "78f190b2b2fe350e90e7f9e150b9e55d053a7f3d5fc22cd753ccab7b19fe510e",
+          "location": "cumulative archive"
+        },
+        "screen": "PASS_BOUNDED_W02_MOVING_EQUILIBRIUM",
+        "scope": "1D smooth fully wet periodic frictionless moving equilibrium, linked CFL/space refinement only; reuse M0R51 face and M0R36 flux",
         "local_regression": {
-          "passed": 12,
-          "new": 7,
-          "historical": 5,
+          "passed": 11,
+          "new": 4,
+          "historical": 7,
           "modules": 2,
-          "scope": "only new and directly affected historical SWE tests; not full regression or additive with previous 107"
+          "scope": "selected directly affected tests, not cumulative with prior rounds"
         },
         "water_research": "RESUMED_USER_APPROVED_W02",
-        "w02": {
-          "wet_steps": 351,
-          "partial_steps": 272,
-          "all_dry_steps": 1,
-          "equilibrium_duration_s": 10,
-          "max_depth_drift_m": 0,
-          "max_equilibrium_abs_q_m2_s": 4.565446014603785e-16,
-          "max_volume_residual_m2": 5.551115123125783e-17,
-          "max_momentum_residual_m3_s": 5.551115123125783e-17,
-          "moving_accuracy": "NOT_RUN",
-          "replay_byte_identical": true
+        "w02_moving": {
+          "cells": [
+            50,
+            100,
+            200
+          ],
+          "duration_s": 2,
+          "subcritical_depth_l1": [
+            0.0014518715017740713,
+            0.0007555299001179927,
+            0.0003860701128416505
+          ],
+          "subcritical_q_l1": [
+            0.005534115826097474,
+            0.003035684114900969,
+            0.0015857108736777592
+          ],
+          "supercritical_depth_l1": [
+            0.04249059843936674,
+            0.023135692391506348,
+            0.01213621974678823
+          ],
+          "supercritical_q_l1": [
+            0.019717356860121053,
+            0.010743336842316877,
+            0.005651567615619254
+          ],
+          "max_volume_residual_m2": 0,
+          "max_momentum_residual_m3_s": 7.389922007661198e-16,
+          "replay_byte_identical": true,
+          "transient_accuracy": "NOT_RUN",
+          "independent_time_convergence": "NOT_RUN"
         }
       },
-      "public_files": 1182,
-      "public_checksum_entries": 1181,
+      "public_files": 1191,
+      "public_checksum_entries": 1190,
       "archive": {
-        "name": "M0R52_W02_moving_WIP.zip",
-        "sha256": "e41ac57f3c39d53166d040f1e64093051707207ad20fafd6a75c0c1b45d46da4",
-        "bytes": 237884,
-        "files": 159,
-        "checksum_entries": 158,
-        "library_file_id": "libfile_dd21dc3ab5708191b6519827c9f7f3c9",
+        "name": "M0R53_W03_WIP.zip",
+        "sha256": "bda57fb0a6d9eaa52966badef1833487deb41f5df9ebda9494883fcde63475a6",
+        "bytes": 246411,
+        "files": 168,
+        "checksum_entries": 167,
+        "library_file_id": "libfile_1325dab731d08191a6e229a01ce9970b",
         "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
       },
-      "protocol": "docs/m0r52_w02_moving_protocol.md",
-      "review": "docs/m0r52_w02_moving_review.md",
-      "result": "evidence/M0R52-moving-summary.json",
-      "raw_result": {
-        "path": "evidence/M0R52-moving.json",
-        "sha256": "78f190b2b2fe350e90e7f9e150b9e55d053a7f3d5fc22cd753ccab7b19fe510e",
-        "location": "cumulative archive"
-      },
-      "screen": "PASS_BOUNDED_W02_MOVING_EQUILIBRIUM",
-      "scope": "1D smooth fully wet periodic frictionless moving equilibrium, linked CFL/space refinement only; reuse M0R51 face and M0R36 flux",
+      "protocol": "docs/m0r53_w03_protocol.md",
+      "review": "docs/m0r53_w03_review.md",
+      "result": "evidence/M0R53-w03.json",
+      "diagnostic": "evidence/M0R53-shear-diagnostic.json",
+      "screen": "FAIL_BOUNDED_W03_OBLIQUE_SHEAR_ACCURACY",
+      "scope": "2D first-order periodic fixed-bed SWE; analytic flux, discrete 1D reduction, 90-degree rotation and wet equilibrium pass; oblique shear fails prespecified accuracy",
       "local_regression": {
-        "passed": 11,
-        "new": 4,
-        "historical": 7,
-        "modules": 2,
-        "scope": "selected directly affected tests, not cumulative with prior rounds"
+        "passed": 16,
+        "failed": 1,
+        "new_passed": 5,
+        "new_failed": 1,
+        "historical_passed": 11,
+        "modules": 3,
+        "scope": "directly affected tests only; failed exit retained"
       },
-      "water_research": "RESUMED_USER_APPROVED_W02",
-      "w02_moving": {
-        "cells": [
-          50,
-          100,
-          200
+      "water_research": "RESUMED_USER_APPROVED",
+      "w03": {
+        "grid_side": [
+          16,
+          32,
+          64
         ],
-        "duration_s": 2,
-        "subcritical_depth_l1": [
-          0.0014518715017740713,
-          0.0007555299001179927,
-          0.0003860701128416505
+        "duration_s": 0.1,
+        "vector_l1": [
+          0.07193947226040896,
+          0.05101187660911619,
+          0.029681270020594144
         ],
-        "subcritical_q_l1": [
-          0.005534115826097474,
-          0.003035684114900969,
-          0.0015857108736777592
+        "finest_limit": 0.02,
+        "depth_mae_m": [
+          0.0005730906803071271,
+          0.00023108029853791817,
+          0.00007284991731129227
         ],
-        "supercritical_depth_l1": [
-          0.04249059843936674,
-          0.023135692391506348,
-          0.01213621974678823
+        "max_volume_residual_m3": 0,
+        "max_momentum_residual_m4_s": 0,
+        "projection_retained": [
+          0.3391460200508711,
+          0.5836345513929161,
+          0.7646755519456049
         ],
-        "supercritical_q_l1": [
-          0.019717356860121053,
-          0.010743336842316877,
-          0.005651567615619254
-        ],
-        "max_volume_residual_m2": 0,
-        "max_momentum_residual_m3_s": 7.389922007661198e-16,
+        "diagnostic_status": "POST_HOC",
         "replay_byte_identical": true,
-        "transient_accuracy": "NOT_RUN",
-        "independent_time_convergence": "NOT_RUN"
+        "attempt": 1
       }
     },
-    "public_files": 1191,
-    "public_checksum_entries": 1190,
+    "public_files": 1199,
+    "public_checksum_entries": 1198,
     "archive": {
-      "name": "M0R53_W03_WIP.zip",
-      "sha256": "bda57fb0a6d9eaa52966badef1833487deb41f5df9ebda9494883fcde63475a6",
-      "bytes": 246411,
-      "files": 168,
-      "checksum_entries": 167,
-      "library_file_id": "libfile_1325dab731d08191a6e229a01ce9970b",
+      "name": "M0R54_W03_high_WIP.zip",
+      "sha256": "76dade0acf5f3df8ad1b1bfc14bcfc85c151cc2f1c7d151a2c9595c430aeeee0",
+      "bytes": 251784,
+      "files": 176,
+      "checksum_entries": 175,
+      "library_file_id": "libfile_a17e6a7d5a108191aeab989ff39b2232",
       "location": "user file library /引擎; byte-identical readback; cumulative supplemental WIP requires verified M0R34 parent"
     },
-    "protocol": "docs/m0r53_w03_protocol.md",
-    "review": "docs/m0r53_w03_review.md",
-    "result": "evidence/M0R53-w03.json",
-    "diagnostic": "evidence/M0R53-shear-diagnostic.json",
-    "screen": "FAIL_BOUNDED_W03_OBLIQUE_SHEAR_ACCURACY",
-    "scope": "2D first-order periodic fixed-bed SWE; analytic flux, discrete 1D reduction, 90-degree rotation and wet equilibrium pass; oblique shear fails prespecified accuracy",
+    "protocol": "docs/m0r54_w03_protocol.md",
+    "review": "docs/m0r54_w03_review.md",
+    "result": "evidence/M0R54-w03.json",
+    "screen": "PASS_BOUNDED_W03_FLAT_WET_OBLIQUE_SHEAR",
+    "scope": "strictly wet flat-bed periodic 2D SWE; unchanged shear gate passed by MC MUSCL with SSP-RK2; nonflat and dry fronts not supported by new variants",
     "local_regression": {
-      "passed": 16,
-      "failed": 1,
-      "new_passed": 5,
-      "new_failed": 1,
-      "historical_passed": 11,
-      "modules": 3,
-      "scope": "directly affected tests only; failed exit retained"
+      "passed": 21,
+      "new": 5,
+      "historical": 16,
+      "scope": "selected affected passing historical tests; initial 20/21 comparator failure retained, serialization-only fix; prior first-order shear FAIL evaluated in new comparison"
     },
     "water_research": "RESUMED_USER_APPROVED",
     "w03": {
+      "attempt": 2,
       "grid_side": [
         16,
         32,
         64
       ],
       "duration_s": 0.1,
-      "vector_l1": [
+      "finest_limit": 0.02,
+      "first_vector_l1": [
         0.07193947226040896,
         0.05101187660911619,
         0.029681270020594144
       ],
-      "finest_limit": 0.02,
-      "depth_mae_m": [
-        0.0005730906803071271,
-        0.00023108029853791817,
-        0.00007284991731129227
+      "primary_vector_l1": [
+        0.043691539799238406,
+        0.009066157264109549,
+        0.0013151695646659318
       ],
+      "finest_muscl_only": 0.001353593742620571,
+      "finest_rk2_only": 0.029379923460460634,
+      "primary_finest_depth_mae_m": 0.00006500430327887477,
       "max_volume_residual_m3": 0,
       "max_momentum_residual_m4_s": 0,
-      "projection_retained": [
-        0.3391460200508711,
-        0.5836345513929161,
-        0.7646755519456049
-      ],
-      "diagnostic_status": "POST_HOC",
-      "replay_byte_identical": true,
-      "attempt": 1
+      "finest_face_evals": {
+        "first": 98304,
+        "muscl": 98304,
+        "rk2": 196608,
+        "muscl_rk2": 196608
+      },
+      "replay_byte_identical": true
     }
   },
-  "next": "W03 follow-up, substantive attempt 2: reuse M0R53 flux and identical preregistered oblique shear fixture/gate; bounded fully wet flat-bed MUSCL spatial reconstruction and SSP-RK2 time update comparison, preserving failed first-order baseline. If supported, separately verify nonflat well-balance and positivity before W04; no tolerance changes, no automatic gate promotion. Retain W02 transient/time gaps, actual DEM BLOCKED_NETWORK (user arranges), M0R35 distinct failures, M0R42 FAIL, M1/M0R28 FAIL, formal M1/M2/L3/L4 dependencies, integer-ng bridge and all gaps. After three substantive failed attempts evaluate blocker rotation. Follow REUSE_AND_WATER_RESUMPTION.md; no runtime activation.",
+  "next": "W03 follow-up: extend the existing higher-order candidate to nonflat fully wet hydrostatic well-balance and stage positivity with preregistered independent tests, retaining M0R54 flat-bed result and first-order M0R53 FAIL. Then W04 dry/wet fronts and separate time/space convergence; no arbitrary-angle invariance, performance or runtime claim. Retain W02 transient/time gaps, actual DEM BLOCKED_NETWORK (user arranges), M0R35 distinct failures, M0R42 FAIL, M1/M0R28 FAIL, formal M1/M2/L3/L4 dependencies, integer-ng bridge and all gaps. Follow REUSE_AND_WATER_RESUMPTION.md; no runtime activation.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
