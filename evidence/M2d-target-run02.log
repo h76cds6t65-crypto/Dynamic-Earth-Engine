@@ -1,0 +1,34 @@
+test_birth_overcrowding (test_m2d_land.Construction.test_birth_overcrowding) ... ok
+test_cancel_authority (test_m2d_land.Construction.test_cancel_authority) ... ok
+test_cancel_complete (test_m2d_land.Construction.test_cancel_complete) ... ok
+test_cancel_release (test_m2d_land.Construction.test_cancel_release) ... ok
+test_completion (test_m2d_land.Construction.test_completion) ... ok
+test_crash_step (test_m2d_land.Construction.test_crash_step) ... ok
+test_duplicate_id (test_m2d_land.Construction.test_duplicate_id) ... ok
+test_duplicate_plot (test_m2d_land.Construction.test_duplicate_plot) ... ok
+test_expiry_releases (test_m2d_land.Construction.test_expiry_releases) ... ok
+test_farm_feedback (test_m2d_land.Construction.test_farm_feedback) ... ok
+test_flood_completed (test_m2d_land.Construction.test_flood_completed) ... ok
+test_flood_pause_recover (test_m2d_land.Construction.test_flood_pause_recover) ... ok
+test_flood_start (test_m2d_land.Construction.test_flood_start) ... ok
+test_idempotent (test_m2d_land.Construction.test_idempotent) ... ok
+test_initial_plot (test_m2d_land.Construction.test_initial_plot) ... ok
+test_invalid_recipe (test_m2d_land.Construction.test_invalid_recipe) ... ok
+test_midcycle (test_m2d_land.Construction.test_midcycle) ... ok
+test_migration_capacity (test_m2d_land.Construction.test_migration_capacity) ... ok
+test_no_event_equivalence (test_m2d_land.Construction.test_no_event_equivalence) ... ok
+test_registry_tamper (test_m2d_land.Construction.test_registry_tamper) ... ok
+test_replay_recovery (test_m2d_land.Construction.test_replay_recovery) ... ok
+test_reserve_not_consumed (test_m2d_land.Construction.test_reserve_not_consumed) ... ok
+test_rollback (test_m2d_land.Construction.test_rollback) ... ok
+test_schema (test_m2d_land.Construction.test_schema) ... ok
+test_trade_and_construction (test_m2d_land.Construction.test_trade_and_construction) ... ok
+test_work_tamper (test_m2d_land.Construction.test_work_tamper) ... ok
+test_wrong_actor (test_m2d_land.Construction.test_wrong_actor) ... ok
+test_wrong_plot (test_m2d_land.Construction.test_wrong_plot) ... ok
+test_100_seeded (test_m2d_land.Summary.test_100_seeded) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 3.196s
+
+OK

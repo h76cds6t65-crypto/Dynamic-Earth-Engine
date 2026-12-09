@@ -1,0 +1,33 @@
+{
+  "prior_zip_sha256": "3645a03bcdaf2cac01edee70a41848542f81f8102ab8afa72060f856383edd7b",
+  "schema": 16,
+  "source_and_evidence": {
+    "docs/m2d_fixture.md": "8d79fb6d6f4a051e7a097edaf4a268307528939870d8e226aa90e9b7beb91ce7",
+    "docs/m2d_gate_review.md": "00bc8d1163aeb68a0d2ad0170a451f8b3d6c0a37bb70ed20fabb2ab08a195933",
+    "evidence/M2d-experiment.json": "40db7fa446418d7c4f0f7dfd2f34a84d5472897c6022ed17ebd495311f426179",
+    "evidence/M2d-regression-a.log": "e47d5c8447939dfc0cfc85ce9cc269d596d42a9bc1fdb8ec951762abe16cb8c1",
+    "evidence/M2d-regression-b.log": "dd74078603c8e5e9562f08a6d8bed18f6e82c15d96fe8868fb9a20c472d061f2",
+    "evidence/M2d-regression-c.log": "e86f7113f87197125ac021ab7e3a049e1b52b43bd172831a3e7a3237e73a9500",
+    "evidence/M2d-target-run01.log": "31e8248d45fe2f66b3088a348ed9e256196b0ceb3cd7a1bc6829284642eadab2",
+    "evidence/M2d-target-run02.log": "fc38b7a6957d9f0d63fd6a915aa96ea42d24f675b181ae5f66bc8d6e66389303",
+    "src/land.py": "4cd0638e5dbb6fa961009533ec25c13c15e36008caf5fe88751a2beb5ebf4415",
+    "src/land_villages.py": "29f8dbb844e0b83715548940c4e1ea0b7a7abb9ad71dbecea636ba5425bf2dc4",
+    "src/m0_v16.py": "7ab0aad48fe37d0033e2d7d5d764540374cc897908cbd018298851f9d5995760",
+    "tests/test_m2d_land.py": "55a3f2845939d4e663e96eb86accbeeacec3a67f830d70efa29ddb02294d5d8a",
+    "tools/experiment_m2d.py": "7f16bd02bec6f766ce01d9f98477d044a6bf342f3379dbf8d500f3daf7006940",
+    "tools/test_m2d.py": "1eb2280441598dc3f59f8d0f5a3aeb1b32187d09135f825bcd6c7b70aa66927c"
+  },
+  "status": "LOCAL_PARTIAL_IMPLEMENTATION",
+  "tests": {
+    "formal_e": "NOT_RUN",
+    "formal_play": "NOT_RUN",
+    "historical_groups": [
+      171,
+      89,
+      79
+    ],
+    "new": 29,
+    "total": 368
+  },
+  "version": "M2d-alpha1"
+}

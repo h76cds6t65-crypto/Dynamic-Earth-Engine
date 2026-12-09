@@ -1,0 +1,1777 @@
+{
+  "benchmark": {
+    "calls_per_trial": 2000,
+    "medians": {
+      "reference": 0.026887096,
+      "single_pass": 0.021531743
+    },
+    "projects": 64,
+    "trials": [
+      {
+        "reference": {
+          "digest": "803de101c17f4ab5654819fac2e052f31eb1240d562946f42bbd7ad8c1e0f9c8",
+          "seconds": 0.028169815
+        },
+        "single_pass": {
+          "digest": "803de101c17f4ab5654819fac2e052f31eb1240d562946f42bbd7ad8c1e0f9c8",
+          "seconds": 0.021297236
+        }
+      },
+      {
+        "reference": {
+          "digest": "803de101c17f4ab5654819fac2e052f31eb1240d562946f42bbd7ad8c1e0f9c8",
+          "seconds": 0.026567933
+        },
+        "single_pass": {
+          "digest": "803de101c17f4ab5654819fac2e052f31eb1240d562946f42bbd7ad8c1e0f9c8",
+          "seconds": 0.021371346
+        }
+      },
+      {
+        "reference": {
+          "digest": "803de101c17f4ab5654819fac2e052f31eb1240d562946f42bbd7ad8c1e0f9c8",
+          "seconds": 0.026887096
+        },
+        "single_pass": {
+          "digest": "803de101c17f4ab5654819fac2e052f31eb1240d562946f42bbd7ad8c1e0f9c8",
+          "seconds": 0.021531743
+        }
+      },
+      {
+        "reference": {
+          "digest": "803de101c17f4ab5654819fac2e052f31eb1240d562946f42bbd7ad8c1e0f9c8",
+          "seconds": 0.026624777
+        },
+        "single_pass": {
+          "digest": "803de101c17f4ab5654819fac2e052f31eb1240d562946f42bbd7ad8c1e0f9c8",
+          "seconds": 0.021866558
+        }
+      },
+      {
+        "reference": {
+          "digest": "803de101c17f4ab5654819fac2e052f31eb1240d562946f42bbd7ad8c1e0f9c8",
+          "seconds": 0.028149686
+        },
+        "single_pass": {
+          "digest": "803de101c17f4ab5654819fac2e052f31eb1240d562946f42bbd7ad8c1e0f9c8",
+          "seconds": 0.022073275
+        }
+      }
+    ]
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "sqlite": "3.46.1"
+  },
+  "scenarios": {
+    "expiry": [
+      {
+        "actor": "alice",
+        "args": {
+          "kind": "house",
+          "plot": "r3c4",
+          "project_id": "h",
+          "village": "A"
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 4,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "build",
+        "population": {
+          "A": 3,
+          "B": 4
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": null,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "ACTIVE",
+            "village": "A",
+            "work": 0
+          }
+        },
+        "receipt_hash": "6fdfda570b830dc4117e630f9e227325b5ff5661d675d079622dc0cfdd1bef7a",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "27f35ef92d5cdbf214c6726b5b9e6f7bfa50b60265b326f93ae9a43055f44744",
+        "tick": 0,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "level_mm": 5000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 4,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "sea_level",
+        "population": {
+          "A": 3,
+          "B": 4
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": null,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "ACTIVE",
+            "village": "A",
+            "work": 0
+          }
+        },
+        "receipt_hash": "130aba3a08c573f5fae55f42df0bf123360e61536784dc7e9995abd7eea0576e",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "00533b9a749b0dedf76cdfe1fac92c8014b9f0b5b465580ea65928a89f5bc41d",
+        "tick": 0,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 250000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 4,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 3,
+          "B": 4
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": null,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "ACTIVE",
+            "village": "A",
+            "work": 0
+          }
+        },
+        "receipt_hash": "311cf969b98e652f76a5babdaf04a7cd2f5ac348822d56e5c40e921d82c69471",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "4231ea97143179c32e53bf8c37d1c403b7fcc56d21a622d481bad70c916f43f3",
+        "tick": 250000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 500000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 4,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 3,
+          "B": 4
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": null,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "ACTIVE",
+            "village": "A",
+            "work": 0
+          }
+        },
+        "receipt_hash": "0a8de4ecf53230e57032968c0debc7acaffbcb020f63e36186cd4e9ce86002ff",
+        "shortage_g": {
+          "A": 0,
+          "B": 4
+        },
+        "solid_error_ng": 0,
+        "state_hash": "3589f5cc6d82590ef4943f7bdf6c05d4e07ff2cb6452f7762f6a7170d1542bb3",
+        "tick": 500000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 750000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 4,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 3,
+          "B": 4
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": null,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "ACTIVE",
+            "village": "A",
+            "work": 0
+          }
+        },
+        "receipt_hash": "d05c4de2a7050a415fbdc65c6cfed79970597b9cb0203a9e6b16e684d20ac22c",
+        "shortage_g": {
+          "A": 0,
+          "B": 8
+        },
+        "solid_error_ng": 0,
+        "state_hash": "0c6cb298c574fd9f569037b3a72f7166c625741ea77a0619468a2b8bad68da95",
+        "tick": 750000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 1000000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 3,
+          "B": 4
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 1000000000,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "EXPIRED",
+            "village": "A",
+            "work": 0
+          }
+        },
+        "receipt_hash": "70e41b567f1e1f9d80d3af8c4350bc0300b9967ece246b1852aa9499312db5e8",
+        "shortage_g": {
+          "A": 0,
+          "B": 12
+        },
+        "solid_error_ng": 0,
+        "state_hash": "2ee6f688cd08366e157911fb8c9227a0dbfc6d2ba686a18961c42f086f4e2502",
+        "tick": 1000000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "level_mm": 0
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "sea_level",
+        "population": {
+          "A": 3,
+          "B": 4
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 1000000000,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "EXPIRED",
+            "village": "A",
+            "work": 0
+          }
+        },
+        "receipt_hash": "7b091658bbe85214c13a53ed3f7ff65c8c8bd33df814bec51a80a562c6ab9af6",
+        "shortage_g": {
+          "A": 0,
+          "B": 12
+        },
+        "solid_error_ng": 0,
+        "state_hash": "936b797c8e721aae94476346b9c19f6bd8f0dad047c3ab242e21f5a79a704d14",
+        "tick": 1000000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "alice",
+        "args": {
+          "kind": "house",
+          "plot": "r3c4",
+          "project_id": "h2",
+          "village": "A"
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 4,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "build",
+        "population": {
+          "A": 3,
+          "B": 4
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 1000000000,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "EXPIRED",
+            "village": "A",
+            "work": 0
+          },
+          "h2": {
+            "created": 1000000000,
+            "expiry": 2000000000,
+            "finished": null,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "ACTIVE",
+            "village": "A",
+            "work": 0
+          }
+        },
+        "receipt_hash": "0ad42f509431c9716a970bbdfcbe7d6e03f29c69526147746d549614eb8464a9",
+        "shortage_g": {
+          "A": 0,
+          "B": 12
+        },
+        "solid_error_ng": 0,
+        "state_hash": "9df321a2928828855b53bd7d5996714f0b39d7322c8c72a6f00ac1c531691a5e",
+        "tick": 1000000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      }
+    ],
+    "farm_baseline": [
+      {
+        "actor": "coordinator",
+        "args": {
+          "count": 4,
+          "village": "A"
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "birth",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {},
+        "receipt_hash": "6cd2fe9a69bb045a38295ffdb195ff9b345642865da55528cf68f2de258fb4d1",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "31402d02605aa44a119b26a334c794b22764c52782d58ef5b02543e7d708b92a",
+        "tick": 0,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "cohort": "dependent",
+          "count": 4,
+          "level": 2,
+          "village": "A"
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "mature",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {},
+        "receipt_hash": "516319307e3a432ceaceceac2d38fc85adca71377b1e5f388d7b01d95a985a69",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "088694b00d73526111fb6bd6fe472b2604f9b09ff017f9d8d12ff3046481a117",
+        "tick": 0,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "level_mm": 5000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "sea_level",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {},
+        "receipt_hash": "a7176349c1b4564aadc3b81a9015779d3ee7d6814b5df0355ddfc8808bd997ed",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "a1ec890ea78b18c7c4b06c1b9f1edcf59bcbf9a70ecc0558b26c90bbe70392e2",
+        "tick": 0,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "level_mm": 0
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "sea_level",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {},
+        "receipt_hash": "71dc8ebcf165f6e2fee0d13eb67cd89414368bfef1a0a3548a6ff2a0087ff437",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "52f052d4f6edb7447b89110ab830433f9391f272b12e39a5156347970ebbcf46",
+        "tick": 0,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 250000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 8,
+          "B": 8
+        },
+        "irrigation_out_ng": 32000000000,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {},
+        "receipt_hash": "5da9d8a20aef4451f18889a196f495dc463371648a2fc73ce2cdae1b210aa9d7",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "19f669d504204b55da4e35ab40612b254884bc40c783a0b4e8ffa5ff495b077c",
+        "tick": 250000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 500000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 16,
+          "B": 16
+        },
+        "irrigation_out_ng": 64000000000,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {},
+        "receipt_hash": "77ef5ea68aca6fd6b6796ca033b306259b604b08dbf999d3a7cfca67ada02c9b",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "53c93b38009b3258e22ecac3e7bc0a4fb6e98bb5419a028b50e1f4440391d8c8",
+        "tick": 500000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 750000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 24,
+          "B": 24
+        },
+        "irrigation_out_ng": 96000000000,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {},
+        "receipt_hash": "3c7b0b43eeae85ea594482f24828c10736514beb475681ca136746c73c6fc8ad",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "7b33e06112d8b400d543f5311ee25d8c6bc51bcd69f63bfedf6061e412ab9633",
+        "tick": 750000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 1000000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 32,
+          "B": 32
+        },
+        "irrigation_out_ng": 128000000000,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {},
+        "receipt_hash": "dee50dabc60f6b71bf968e27eff320425e88f5be0cc0338620a488fb0edc038d",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "2c38cb99a0c86b16947485bd57456104f1a322627096c0321c51d10332222cd2",
+        "tick": 1000000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      }
+    ],
+    "farm_expanded": [
+      {
+        "actor": "coordinator",
+        "args": {
+          "count": 4,
+          "village": "A"
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "birth",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {},
+        "receipt_hash": "6cd2fe9a69bb045a38295ffdb195ff9b345642865da55528cf68f2de258fb4d1",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "31402d02605aa44a119b26a334c794b22764c52782d58ef5b02543e7d708b92a",
+        "tick": 0,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "cohort": "dependent",
+          "count": 4,
+          "level": 2,
+          "village": "A"
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "mature",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {},
+        "receipt_hash": "516319307e3a432ceaceceac2d38fc85adca71377b1e5f388d7b01d95a985a69",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "088694b00d73526111fb6bd6fe472b2604f9b09ff017f9d8d12ff3046481a117",
+        "tick": 0,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "level_mm": 5000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "sea_level",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {},
+        "receipt_hash": "a7176349c1b4564aadc3b81a9015779d3ee7d6814b5df0355ddfc8808bd997ed",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "a1ec890ea78b18c7c4b06c1b9f1edcf59bcbf9a70ecc0558b26c90bbe70392e2",
+        "tick": 0,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "level_mm": 0
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "sea_level",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {},
+        "receipt_hash": "71dc8ebcf165f6e2fee0d13eb67cd89414368bfef1a0a3548a6ff2a0087ff437",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "52f052d4f6edb7447b89110ab830433f9391f272b12e39a5156347970ebbcf46",
+        "tick": 0,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "alice",
+        "args": {
+          "kind": "farm",
+          "plot": "r3c2",
+          "project_id": "f",
+          "village": "A"
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 2,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "build",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {
+          "f": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": null,
+            "kind": "farm",
+            "plot": "r3c2",
+            "status": "ACTIVE",
+            "village": "A",
+            "work": 0
+          }
+        },
+        "receipt_hash": "cede4c57d86eac2420ab02ce8555c0e501ee72b75bb47cd58d029a0d8eba45e6",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "b46aac827d58996529399038ff706da422a2d42f1cc4cf61f99ff1aa269f4f01",
+        "tick": 0,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 250000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 8,
+          "B": 8
+        },
+        "irrigation_out_ng": 32000000000,
+        "land": {
+          "A": {
+            "built_g": 2,
+            "farm_slots": 16,
+            "housing": 3,
+            "material_stock_g": 10,
+            "reserved_g": 0,
+            "work_slots": 2
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {
+          "f": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 250000000,
+            "kind": "farm",
+            "plot": "r3c2",
+            "status": "COMPLETE",
+            "village": "A",
+            "work": 2
+          }
+        },
+        "receipt_hash": "af1e8c6de03d770829b5a5a4dd9914e770d41b674e1a350650c0a8bc6ce68318",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "84d3206dc946bf0884949053fb8bc885906edf738db0e7dd1f27896d1cd44dbb",
+        "tick": 250000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 500000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 22,
+          "B": 16
+        },
+        "irrigation_out_ng": 76000000000,
+        "land": {
+          "A": {
+            "built_g": 2,
+            "farm_slots": 16,
+            "housing": 3,
+            "material_stock_g": 10,
+            "reserved_g": 0,
+            "work_slots": 2
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {
+          "f": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 250000000,
+            "kind": "farm",
+            "plot": "r3c2",
+            "status": "COMPLETE",
+            "village": "A",
+            "work": 2
+          }
+        },
+        "receipt_hash": "bad1af222082935b1bffb014533be24921bebba11cd6b1737dee97c5dab2f429",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "2d51cefc48558713918f6753eb8e235293d79d8d7a03e2f2308315f4821dc65f",
+        "tick": 500000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 750000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 36,
+          "B": 24
+        },
+        "irrigation_out_ng": 120000000000,
+        "land": {
+          "A": {
+            "built_g": 2,
+            "farm_slots": 16,
+            "housing": 3,
+            "material_stock_g": 10,
+            "reserved_g": 0,
+            "work_slots": 2
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {
+          "f": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 250000000,
+            "kind": "farm",
+            "plot": "r3c2",
+            "status": "COMPLETE",
+            "village": "A",
+            "work": 2
+          }
+        },
+        "receipt_hash": "bd3e67334b4bb3cb5d873b34d9664daa07d680ba2eee820eaba8fa5278844957",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "8b025db444d9d1acedf318aff4b332d8a7edbd065cdc6c69af6c765446148493",
+        "tick": 750000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 1000000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 50,
+          "B": 32
+        },
+        "irrigation_out_ng": 164000000000,
+        "land": {
+          "A": {
+            "built_g": 2,
+            "farm_slots": 16,
+            "housing": 3,
+            "material_stock_g": 10,
+            "reserved_g": 0,
+            "work_slots": 2
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 7,
+          "B": 4
+        },
+        "projects": {
+          "f": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 250000000,
+            "kind": "farm",
+            "plot": "r3c2",
+            "status": "COMPLETE",
+            "village": "A",
+            "work": 2
+          }
+        },
+        "receipt_hash": "8044e78b3e4e5c7b6a5147ec6d89694545f053fe74262232881c7ab739928abb",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "73e5eee631f91ee044548ec62eea31d35ebebaceb0c6a49cb3824680ada8b276",
+        "tick": 1000000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      }
+    ],
+    "housing": [
+      {
+        "actor": "alice",
+        "args": {
+          "kind": "house",
+          "plot": "r3c4",
+          "project_id": "h",
+          "village": "A"
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 0,
+          "B": 0
+        },
+        "irrigation_out_ng": 0,
+        "land": {
+          "A": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 3,
+            "material_stock_g": 12,
+            "reserved_g": 4,
+            "work_slots": 0
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "build",
+        "population": {
+          "A": 3,
+          "B": 4
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": null,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "ACTIVE",
+            "village": "A",
+            "work": 0
+          }
+        },
+        "receipt_hash": "6fdfda570b830dc4117e630f9e227325b5ff5661d675d079622dc0cfdd1bef7a",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "27f35ef92d5cdbf214c6726b5b9e6f7bfa50b60265b326f93ae9a43055f44744",
+        "tick": 0,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 250000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 2,
+          "B": 7
+        },
+        "irrigation_out_ng": 18000000000,
+        "land": {
+          "A": {
+            "built_g": 4,
+            "farm_slots": 8,
+            "housing": 5,
+            "material_stock_g": 8,
+            "reserved_g": 0,
+            "work_slots": 4
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 3,
+          "B": 4
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 250000000,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "COMPLETE",
+            "village": "A",
+            "work": 4
+          }
+        },
+        "receipt_hash": "d25b92cc00353c5f37a10cc190b9371e1dfc1100d565ecc7746a76109dbd696b",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "2a82aace706fd185554387706b1670643ff663a7136a426e87850689a7cf4928",
+        "tick": 250000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "cohort": "adult",
+          "count": 1,
+          "destination": "A",
+          "level": 4,
+          "village": "B"
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 2,
+          "B": 7
+        },
+        "irrigation_out_ng": 18000000000,
+        "land": {
+          "A": {
+            "built_g": 4,
+            "farm_slots": 8,
+            "housing": 5,
+            "material_stock_g": 8,
+            "reserved_g": 0,
+            "work_slots": 4
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "migrate",
+        "population": {
+          "A": 4,
+          "B": 3
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 250000000,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "COMPLETE",
+            "village": "A",
+            "work": 4
+          }
+        },
+        "receipt_hash": "609fad3d4250003f07ef8cae2e570958c8d3bd6692f011fba812792cc0e8a016",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "a90ae42f7c16bd34c958ea08f5d7e2b863ebf133b368421ad64c390564542b21",
+        "tick": 250000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "level_mm": 5000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 2,
+          "B": 7
+        },
+        "irrigation_out_ng": 18000000000,
+        "land": {
+          "A": {
+            "built_g": 4,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 8,
+            "reserved_g": 0,
+            "work_slots": 4
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "sea_level",
+        "population": {
+          "A": 4,
+          "B": 3
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 250000000,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "COMPLETE",
+            "village": "A",
+            "work": 4
+          }
+        },
+        "receipt_hash": "ce71d29a11167a8846117bc23118a3a5e82fb059aafa6ab546f017e638afc2d5",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "fe8a7c3cd6c2acf5e72ca03c1c1795ef790b2743dfbecbc3021fd1a95fda6172",
+        "tick": 250000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "to": 500000000
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 2,
+          "B": 7
+        },
+        "irrigation_out_ng": 18000000000,
+        "land": {
+          "A": {
+            "built_g": 4,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 8,
+            "reserved_g": 0,
+            "work_slots": 4
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 0,
+            "housing": 0,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "step",
+        "population": {
+          "A": 4,
+          "B": 3
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 250000000,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "COMPLETE",
+            "village": "A",
+            "work": 4
+          }
+        },
+        "receipt_hash": "925274b8710b1e20e0114cc39d29b0b988bf2cd9ec15cec0ea5128f1984800f1",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "68317da025f3ac8bb52e388c5af87a6527f33370ba14596f23bc73d01badbfba",
+        "tick": 500000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      },
+      {
+        "actor": "coordinator",
+        "args": {
+          "level_mm": 0
+        },
+        "grain_error_g": 0,
+        "harvest_g": {
+          "A": 2,
+          "B": 7
+        },
+        "irrigation_out_ng": 18000000000,
+        "land": {
+          "A": {
+            "built_g": 4,
+            "farm_slots": 8,
+            "housing": 5,
+            "material_stock_g": 8,
+            "reserved_g": 0,
+            "work_slots": 4
+          },
+          "B": {
+            "built_g": 0,
+            "farm_slots": 8,
+            "housing": 4,
+            "material_stock_g": 12,
+            "reserved_g": 0,
+            "work_slots": 0
+          }
+        },
+        "material_error_g": 0,
+        "op": "sea_level",
+        "population": {
+          "A": 4,
+          "B": 3
+        },
+        "projects": {
+          "h": {
+            "created": 0,
+            "expiry": 1000000000,
+            "finished": 250000000,
+            "kind": "house",
+            "plot": "r3c4",
+            "status": "COMPLETE",
+            "village": "A",
+            "work": 4
+          }
+        },
+        "receipt_hash": "3718e159c41b82a39a301d632e5dee4bf0ef6493c745dec2218972b46a151077",
+        "shortage_g": {
+          "A": 0,
+          "B": 0
+        },
+        "solid_error_ng": 0,
+        "state_hash": "1a99850c4e8883a7d1379fd12358ea90f113b8e0f645935b3eb014e4688bc5ee",
+        "tick": 500000000,
+        "token_error": 0,
+        "water_error_ng": 0
+      }
+    ]
+  }
+}
