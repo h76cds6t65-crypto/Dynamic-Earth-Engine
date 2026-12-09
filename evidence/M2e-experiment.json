@@ -1,0 +1,200 @@
+{
+  "base": {
+    "road": false,
+    "travel_ns": 500000000,
+    "status_at_cycle_2": "IN_TRANSIT",
+    "final": "DELIVERED",
+    "paired_hydrology": {
+      "changed_cells": 9,
+      "water_l1_difference_ng": 4791683197,
+      "max_abs_difference_ng": 2915212630,
+      "unpaved_hash": "30485972c33623b478ac53f5aeec7b85fee9e2f74bee5c8ceb2345ae10fb2f81",
+      "paved_hash": "300d79e56b06772eca5d99c3ccab72f41f45d0f8b3955d7818cab1c486321634"
+    },
+    "records": [
+      {
+        "op": "step",
+        "tick": 250000000,
+        "state_hash": "af8c67412f849bbd2e42e39b8fb9c3f6b80bca296b676e14b5b013494c3151ac",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      },
+      {
+        "op": "offer",
+        "tick": 250000000,
+        "state_hash": "2ece57eac4e7d6580745320b41eb61622a540f69091cd665f402adf46b76962c",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      },
+      {
+        "op": "accept",
+        "tick": 250000000,
+        "state_hash": "a0e3ca0cc3fdb615ae11adaab45effa209885ebbfc76238793d0f35772743d97",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      },
+      {
+        "op": "dispatch",
+        "tick": 250000000,
+        "state_hash": "60a08a8c0d129172c3f2a65c5362249e86958c3c6c7e55c849cf9638b49d768c",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      },
+      {
+        "op": "step",
+        "tick": 500000000,
+        "state_hash": "2e519c9ac6d60cde6b40f7b178c75ddd95deacf9eaadd31e9f5ec998b8de6646",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      },
+      {
+        "op": "step",
+        "tick": 750000000,
+        "state_hash": "c3e8ce14cd8f608b9c3ded490c8721199a363f26fdd84e5c101bd82735338fdf",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      }
+    ]
+  },
+  "road": {
+    "road": true,
+    "travel_ns": 250000000,
+    "status_at_cycle_2": "DELIVERED",
+    "final": "DELIVERED",
+    "paired_hydrology": {
+      "changed_cells": 9,
+      "water_l1_difference_ng": 4791683197,
+      "max_abs_difference_ng": 2915212630,
+      "unpaved_hash": "30485972c33623b478ac53f5aeec7b85fee9e2f74bee5c8ceb2345ae10fb2f81",
+      "paved_hash": "300d79e56b06772eca5d99c3ccab72f41f45d0f8b3955d7818cab1c486321634"
+    },
+    "records": [
+      {
+        "op": "build",
+        "tick": 0,
+        "state_hash": "40e5c41256916220f702feff646ffafbbb597de9301972f7931bccdc3bd09d4d",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      },
+      {
+        "op": "build",
+        "tick": 0,
+        "state_hash": "fd424fb0923f41d9eaa97b25ebf9d4eb0b72943e4a6a421f5f0d964345c8aa3d",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      },
+      {
+        "op": "step",
+        "tick": 250000000,
+        "state_hash": "8a2c91041d375608a194aa2c3ce6b9268322ed1a0c83a3c98f3aa077931dd38c",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      },
+      {
+        "op": "offer",
+        "tick": 250000000,
+        "state_hash": "e8689cc7658595acefddaa07e51efab6e5922e397aa743e47a79bf336c4a2bb0",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      },
+      {
+        "op": "accept",
+        "tick": 250000000,
+        "state_hash": "50f8ca3851fb04930fac5864bc84f979b11971602b4d89db881f6326092d8c9e",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      },
+      {
+        "op": "dispatch",
+        "tick": 250000000,
+        "state_hash": "e0bbb8eeaeb980042a9d3dfccb8f4d2f668968412cab6feda4485ac0b79447a2",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      },
+      {
+        "op": "step",
+        "tick": 500000000,
+        "state_hash": "64f28a97660df171539afada2f66a80e9beae56a0a184c054ae119b0c4cef286",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      },
+      {
+        "op": "step",
+        "tick": 750000000,
+        "state_hash": "dd5a37764ad6625f1ef256f45cd2c43dfe7572eb3132e4bd45b104808e1b0e12",
+        "balances": {
+          "water_ng": 0,
+          "solid_ng": 0,
+          "material_g": 0,
+          "grain_g": 0,
+          "tokens": 0
+        }
+      }
+    ]
+  }
+}

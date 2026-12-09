@@ -1,0 +1,23 @@
+test_face_half (test_m2e_road.Hydraulic.test_face_half) ... ok
+test_invalid_map (test_m2e_road.Hydraulic.test_invalid_map) ... ok
+test_no_road_exact (test_m2e_road.Hydraulic.test_no_road_exact) ... ok
+test_cancel_no_paving (test_m2e_road.Roads.test_cancel_no_paving) ... ok
+test_crash (test_m2e_road.Roads.test_crash) ... ok
+test_flood_hold_recover (test_m2e_road.Roads.test_flood_hold_recover) ... ok
+test_half_corridor (test_m2e_road.Roads.test_half_corridor) ... ok
+test_no_event_equivalence (test_m2e_road.Roads.test_no_event_equivalence) ... ok
+test_recovery (test_m2e_road.Roads.test_recovery) ... ok
+test_reserved_no_effect (test_m2e_road.Roads.test_reserved_no_effect) ... ok
+test_road_delivery (test_m2e_road.Roads.test_road_delivery) ... ok
+test_road_map_feedback_next_step (test_m2e_road.Roads.test_road_map_feedback_next_step) ... ok
+test_road_material_labor (test_m2e_road.Roads.test_road_material_labor) ... ok
+test_rollback (test_m2e_road.Roads.test_rollback) ... ok
+test_route_tamper (test_m2e_road.Roads.test_route_tamper) ... ok
+test_schema (test_m2e_road.Roads.test_schema) ... ok
+test_unbuilt (test_m2e_road.Roads.test_unbuilt) ... ok
+test_wrong_plot (test_m2e_road.Roads.test_wrong_plot) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 2.944s
+
+OK

@@ -1,0 +1,39 @@
+{
+  "version": "M2e-alpha1",
+  "schema": 17,
+  "prior_zip_sha256": "2d018de404978814c36491eb36f6ff122bf6fe543ee14148833f8d640ff250bb",
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "target_run01": {
+    "passed": 17,
+    "errors": 1
+  },
+  "target_run02": {
+    "passed": 18,
+    "errors": 0
+  },
+  "regression_groups": [
+    171,
+    89,
+    108
+  ],
+  "total_final": 386,
+  "formal_E": "331 NOT_RUN",
+  "formal_PLAY": "13 NOT_RUN",
+  "files": {
+    "docs/m2e_gate_review.md": "eaf82c28221e7c94d982386f484c097e66c65c6f11bbb5374ffeb7ea244bc047",
+    "evidence/M2e-experiment.json": "4840017b5a66db759212fb751f7b53307db66aff4ec796170067603834d518c7",
+    "evidence/m2e-regression-1.log": "7e64fc29538b4e82cbf9ab7d9e44a8df9e470a907589bf262a6888ccc503a555",
+    "evidence/m2e-regression-2.log": "ac1279a016250466eba66ad183791608ec03f9619828908136f5c4fdcbffac81",
+    "evidence/m2e-regression-3.log": "11ba2b42e71f065bb88601e35d8e2acf490b973845ab84fada0ed0f1bd6a9604",
+    "evidence/m2e-target-run01.log": "890241a16e98ccc7e500855d79de9bc0b64e8b8fb20563ea2c9f7da1133f91bf",
+    "evidence/m2e-target-run02.log": "16e07e1ccb59f7d5a9e9350d3668d21596928e7fd0cffacdaa8dfa218ae4d92d",
+    "src/m0_v17.py": "f7db9f2654a3346e903673c87d1327cefdacce22cf781d907efd6a5ea43f9009",
+    "src/road_land.py": "1847e2a0014508015f7a53a44aad70a426ddd43869b030982dfaafd391683e94",
+    "src/road_logistics.py": "967e547fe2ae17aa4d4869046e9cd555435a3f642bd5f8a05a840cf6fd003c3f",
+    "src/road_natural.py": "7a3494c96e81e1eb9e31344dae1d1799db207e2d89531f300855ebc3946c8740",
+    "src/road_villages.py": "0b5626de9d13ab9e6af9256ac6d5bf1c5d667ab4fb88bd08f34f9032a8b2ccde",
+    "tests/test_m2e_road.py": "74dc31ad6476b47f4069d6608ada28385ac96b1815af40902ff49e72eb116114",
+    "tools/experiment_m2e.py": "1d45d21b2269fd537e508c7fa75a911c733c325473765628a03264304cd962ae"
+  }
+}
