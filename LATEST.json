@@ -286,6 +286,12 @@
       "date": "2026-12-09",
       "status": "USER_CONFIRMED_POLICY",
       "scope": "autonomous authority; mature science and licensed references; versioned offline comparison; multi-cost solvers subject to conservation, applicability and independent validation"
+    },
+    "blocker_rotation": {
+      "path": "BLOCKER_ROTATION_POLICY.md",
+      "status": "USER_REQUESTED_POLICY",
+      "date": "2026-12-09",
+      "scope": "review after three substantive failed attempts; defer without bypassing dependencies; evidence-based revisit"
     }
   }
 }

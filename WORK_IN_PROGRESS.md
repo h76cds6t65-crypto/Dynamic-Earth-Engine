@@ -35,3 +35,6 @@ Recovery: all 34 selected tests rerun successfully; cumulative WIP3 checksum ver
 # 2026-12-09 使用者確認的研究策略更新
 詳見 SCIENTIFIC_MODEL_REUSE.md。First evaluate mature hydrodynamic methods, versions/licenses and reproducible benchmarks (ANUGA/HEC-RAS/SWASHES/hydrostatic reconstruction); build bounded offline comparison adapter with equation/domain-matched independent reference. Preserve pinned M0R35 rotation WIP, then choose conservative vector reconstruction or suitable mature shallow-water candidate on evidence. Continue snapshot/time tools and paired separate-site observations under 60/30/10. No promotion/gate bypass.
 本次政策提交不新增物理測試或變更已驗證/WIP 指標。
+
+
+2026-12-09 新增難題暫緩機制 BLOCKER_ROTATION_POLICY.md。現 WIP 及已驗證指標保持；下一步成熟方法盤點與離線比較介面，並行未阻斷工作。
