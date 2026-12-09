@@ -1,0 +1,28 @@
+test_100_equivalence (test_m2c_demography.Aggregation.test_100_equivalence) ... ok
+test_adult_migration_work (test_m2c_demography.WorldTests.test_adult_migration_work) ... ok
+test_authority (test_m2c_demography.WorldTests.test_authority) ... ok
+test_birth_dependent (test_m2c_demography.WorldTests.test_birth_dependent) ... ok
+test_cohort_underflow (test_m2c_demography.WorldTests.test_cohort_underflow) ... ok
+test_crash (test_m2c_demography.WorldTests.test_crash) ... ok
+test_death (test_m2c_demography.WorldTests.test_death) ... ok
+test_dependent_death (test_m2c_demography.WorldTests.test_dependent_death) ... ok
+test_dependent_food (test_m2c_demography.WorldTests.test_dependent_food) ... ok
+test_idempotency (test_m2c_demography.WorldTests.test_idempotency) ... ok
+test_late_rollback (test_m2c_demography.WorldTests.test_late_rollback) ... ok
+test_mature (test_m2c_demography.WorldTests.test_mature) ... ok
+test_midcycle (test_m2c_demography.WorldTests.test_midcycle) ... ok
+test_migration (test_m2c_demography.WorldTests.test_migration) ... ok
+test_migration_flood (test_m2c_demography.WorldTests.test_migration_flood) ... ok
+test_migration_preserves_health (test_m2c_demography.WorldTests.test_migration_preserves_health) ... ok
+test_named_protected (test_m2c_demography.WorldTests.test_named_protected) ... ok
+test_no_event_equivalence (test_m2c_demography.WorldTests.test_no_event_equivalence) ... ok
+test_population_tamper (test_m2c_demography.WorldTests.test_population_tamper) ... ok
+test_quantity (test_m2c_demography.WorldTests.test_quantity) ... ok
+test_replay (test_m2c_demography.WorldTests.test_replay) ... ok
+test_schema (test_m2c_demography.WorldTests.test_schema) ... ok
+test_trade_after_migration (test_m2c_demography.WorldTests.test_trade_after_migration) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 4.192s
+
+OK

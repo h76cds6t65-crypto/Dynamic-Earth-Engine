@@ -1,0 +1,17 @@
+test_area_and_build (test_m2f_profiles.Profiles.test_area_and_build) ... ok
+test_civil_old_equivalence (test_m2f_profiles.Profiles.test_civil_old_equivalence) ... ok
+test_crash (test_m2f_profiles.Profiles.test_crash) ... ok
+test_disabled_actions (test_m2f_profiles.Profiles.test_disabled_actions) ... ok
+test_ghost_state (test_m2f_profiles.Profiles.test_ghost_state) ... ok
+test_idempotency (test_m2f_profiles.Profiles.test_idempotency) ... ok
+test_natural_map (test_m2f_profiles.Profiles.test_natural_map) ... ok
+test_natural_reference (test_m2f_profiles.Profiles.test_natural_reference) ... ok
+test_observe_no_mutation (test_m2f_profiles.Profiles.test_observe_no_mutation) ... ok
+test_outbox_isolation (test_m2f_profiles.Profiles.test_outbox_isolation) ... ok
+test_profile_identity_replay (test_m2f_profiles.Profiles.test_profile_identity_replay) ... ok
+test_schema (test_m2f_profiles.Profiles.test_schema) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.160s
+
+OK

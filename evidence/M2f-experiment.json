@@ -1,0 +1,85 @@
+{
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "records": [
+    {
+      "cycle": 1,
+      "civil_irrigation_ng": 18000000000,
+      "natural_irrigation_ng": 0,
+      "natural_reference_equal": true,
+      "civil_area_mm2": 25000000,
+      "civil_road_area_mm2": 500000,
+      "civil_wet_road_mm2": 0,
+      "natural_area_mm2": 25000000,
+      "civil_state_hash": "1c4bb538800ec1fce08c46c92e62d9e1e9207201e38eb6c545269b523e212c79",
+      "natural_state_hash": "84b7c9baf51be848f8946ed715f65e991cdd67ff739063205ad9bab8a67efa15"
+    },
+    {
+      "cycle": 2,
+      "civil_irrigation_ng": 22000000000,
+      "natural_irrigation_ng": 0,
+      "natural_reference_equal": true,
+      "civil_area_mm2": 25000000,
+      "civil_road_area_mm2": 500000,
+      "civil_wet_road_mm2": 0,
+      "natural_area_mm2": 25000000,
+      "civil_state_hash": "964f9c5abdfe6f67863a308614f5edb847bde8fb4e48c6344a44797348243274",
+      "natural_state_hash": "e2ca3a631e5bee2747f67dbd839ab73265e1d1e11f2b0733a7d8ad1e5a558e4a"
+    },
+    {
+      "cycle": 3,
+      "civil_irrigation_ng": 22000000000,
+      "natural_irrigation_ng": 0,
+      "natural_reference_equal": true,
+      "civil_area_mm2": 25000000,
+      "civil_road_area_mm2": 500000,
+      "civil_wet_road_mm2": 500000,
+      "natural_area_mm2": 25000000,
+      "civil_state_hash": "787ed72cfbaca1dea54d614ea6fbe1d5828f7d7ddd36f6138991e608efe39d15",
+      "natural_state_hash": "9eb55559225cb7e43527bfa9d1fe971a38d61e6da89a833cdbc8e8f581776911"
+    },
+    {
+      "cycle": 4,
+      "civil_irrigation_ng": 50000000000,
+      "natural_irrigation_ng": 0,
+      "natural_reference_equal": true,
+      "civil_area_mm2": 25000000,
+      "civil_road_area_mm2": 500000,
+      "civil_wet_road_mm2": 0,
+      "natural_area_mm2": 25000000,
+      "civil_state_hash": "962fbca0d0dc3b6e273c7da8eceec201b8c47d01a881e56c5bd3bb68c8651cbe",
+      "natural_state_hash": "f70585e67d74c5b43188c842b65e94c3288c0c33879d5fe1f1473a8bc7f6b04a"
+    }
+  ],
+  "benchmark": {
+    "scope": "100 cells, two completed projects; warm same-host projection only",
+    "calls_per_trial": 2000,
+    "paired_trials": [
+      {
+        "reference_s": 0.15863705500009928,
+        "indexed_s": 0.09592725599986807
+      },
+      {
+        "indexed_s": 0.10242697200010298,
+        "reference_s": 0.1683048099998814
+      },
+      {
+        "reference_s": 0.16092305100005433,
+        "indexed_s": 0.0948095960000046
+      },
+      {
+        "indexed_s": 0.09472350700002607,
+        "reference_s": 0.1582246220000343
+      },
+      {
+        "reference_s": 0.15874790299994856,
+        "indexed_s": 0.09632141100018998
+      }
+    ],
+    "reference_median_s": 0.15874790299994856,
+    "indexed_median_s": 0.09592725599986807,
+    "reduction_pct": 39.572583834446526,
+    "output_sha256": "b576611a8df97ae94a8374f09e1cc6694798c28e0fc2aefb5bfd1d808c5bbd86"
+  }
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/data/engine_work/tools/experiment_m2f.py", line 35, in <module>
+    if __name__=='__main__':print(json.dumps(run(),indent=2))
+                                             ~~~^^
+  File "/mnt/data/engine_work/tools/experiment_m2f.py", line 12, in run
+    op(a,'alice','build',project_id='roadA',village='A',plot='r3c2',kind='road');op(a,'bob','build',project_id='roadB',village='B',plot='r3c3',kind='road')
+    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: run.<locals>.op() got multiple values for argument 'kind'

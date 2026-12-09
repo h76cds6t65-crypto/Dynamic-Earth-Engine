@@ -1,0 +1,9 @@
+test_checkpoint_tail_recovery (test_recovery.Recovery.test_checkpoint_tail_recovery) ... ok
+test_corrupt_journal_refused (test_recovery.Recovery.test_corrupt_journal_refused) ... ok
+test_existing_destination_refused (test_recovery.Recovery.test_existing_destination_refused) ... ok
+test_genesis_fallback (test_recovery.Recovery.test_genesis_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.128s
+
+OK
