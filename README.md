@@ -111,3 +111,6 @@ Versioned trusted-host adapter for eight abstract stock/boundary paths, actual s
 
 ### M0R-03-alpha1 (2026-12-09)
 Schema19 selects the HYD-owned fixed-intake irrigation entry while preserving legacy schema17/18 behavior. Exact seven synthetic cycle comparisons, nine-event parent/current persistent comparisons, rollback and replay; 633 local tests in 39 modules. See `docs/m0r03_gate_review.md` and `evidence/M0R03-experiment.json`. Candidate evidence only; E299 remains BLOCKED. No physical law or convergence threshold changes.
+
+### M0R-04-alpha1 (2026-12-09)
+Schema19 candidate CIV-owned staged grain adjustment for dispatch/delivery including delegated dispatch; legacy defaults unchanged. 8 new tests + 226 completed historical regression tests = 234 current successes; full regression incomplete (one batch timed out). 23 parent/current event fingerprints and final/reopen evidence equal. See `docs/m0r04_fixture.md`, `docs/m0r04_field_audit.md`, `docs/m0r04_gate_review.md`, and `evidence/M0R04-current.json` in the full local archive. No new speed claim; formal E/PLAY NOT_RUN, E299 BLOCKED, M1 failure retained.

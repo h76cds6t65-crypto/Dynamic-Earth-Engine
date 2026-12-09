@@ -1,0 +1,13 @@
+test_debit_credit (test_m0r_grain.GrainTests.test_debit_credit) ... ok
+test_delivery_rollback_after_owner_write (test_m0r_grain.GrainTests.test_delivery_rollback_after_owner_write) ... ok
+test_dispatch_rollback_after_owner_write (test_m0r_grain.GrainTests.test_dispatch_rollback_after_owner_write) ... ok
+test_hold_does_not_credit (test_m0r_grain.GrainTests.test_hold_does_not_credit) ... ok
+test_invalid_without_mutation (test_m0r_grain.GrainTests.test_invalid_without_mutation) ... ok
+test_legacy_entry_default (test_m0r_grain.GrainTests.test_legacy_entry_default) ... ok
+test_persistent_replay (test_m0r_grain.GrainTests.test_persistent_replay) ... ok
+test_routes (test_m0r_grain.GrainTests.test_routes) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 5.201s
+
+OK

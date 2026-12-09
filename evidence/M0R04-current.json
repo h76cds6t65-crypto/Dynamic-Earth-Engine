@@ -1,0 +1,182 @@
+{
+  "baseline": {
+    "events": [
+      {
+        "op": "delegate",
+        "receipt": "0a27e1d0ec352147c4fed9dddc0fbb801e26dc67f7ac7ed0725104f3ff1dd68f",
+        "state": "4c529dc61736271b9437b30e3e51c323baace8abf616425226cdf54fc5f0cf06",
+        "status": null
+      },
+      {
+        "op": "offer",
+        "receipt": "fd2e50e9fbda1df7e90569718bf3f1ba66d3324cf7dc302422bf6691c23e24d0",
+        "state": "2d288a21bf8ac3ff8308087609e497fed5f2709a9cd0187436713fb4ade784a1",
+        "status": "OFFERED"
+      },
+      {
+        "op": "accept",
+        "receipt": "73a5ceb65dc3d90fab720d862cc939e5c97d0db07a0d7b6616680132a83f692d",
+        "state": "e61108a4088f8be0fc3daf9d46944fbf4ab1bc26ff1fafe8275d826b69ffa064",
+        "status": "ACCEPTED"
+      },
+      {
+        "op": "step",
+        "receipt": "3855ea2c3ee7f2b19f71b17a668f1a375b0df5d1072c415798ff6c23dcb0e1f8",
+        "state": "c644e78b8a7a51a1e6f5da831b6ccfbc8363d17e461ccba1fb1b7dfa222744e3",
+        "status": "ACCEPTED"
+      },
+      {
+        "op": "dispatch",
+        "receipt": "2425105ac99c60cf0e268ba127ebf35ee2a1fdf38df452b5f3eae737e754da51",
+        "state": "d0b8a51d9e5f825db5e2c0179c8039f1c13728b93e5ad9128774cf35f254cb0a",
+        "status": "IN_TRANSIT"
+      },
+      {
+        "op": "step",
+        "receipt": "53e323c2752c37fa4bed9613ff00bd7c68298f0d60d37c50f23cde385c6ef89c",
+        "state": "f6e0513bed5ebc4ea2a94a4b5cc2a1ccc2f690933a44cdb027bb218eb849b755",
+        "status": "IN_TRANSIT"
+      },
+      {
+        "op": "step",
+        "receipt": "4deb7f31814ebd4b4138f44737c4c2cafb50ded62d111c09535d021d85b4ac81",
+        "state": "3418561156c07af75ec6472ace73019caf2736133045f88c45196c2772cdd93b",
+        "status": "DELIVERED"
+      },
+      {
+        "op": "rotate",
+        "receipt": "24ff89ab1654c85e47b9de0e92573fb2ca9dd6b5533582b38463011d4a814144",
+        "state": "0dbfe663bc94ac0bc512f90dcc623a440653ab76a5c1945e10530a24e9e39ca6",
+        "status": "DELIVERED"
+      },
+      {
+        "op": "step",
+        "receipt": "5c53748bad4c5aaf0239a7a2c4f20a5bd4e15e06c8021e291ee0284accf23d91",
+        "state": "ad3fc29e89f8370c4376503835b4b161f8ef04a0ca823dafd78c102f0d026fd1",
+        "status": "DELIVERED"
+      }
+    ],
+    "final": {
+      "state": "ad3fc29e89f8370c4376503835b4b161f8ef04a0ca823dafd78c102f0d026fd1",
+      "journal": "2489c0490cf944abdd19d61b46b90879f375ef2acf49e066492dcf95c4c12e4a",
+      "outbox": "3a9c4bc977e24461256273ebcd00a3c17d92b77df101a691f0e8316050e01d1e",
+      "checkpoints": "d0577b59a3c7c4fe565626cf646a911c1ba83e1a9c234d2f152057f0ae5e301f"
+    },
+    "tokens": {
+      "A": 23,
+      "B": 17
+    }
+  },
+  "delegated": {
+    "events": [
+      {
+        "op": "offer",
+        "receipt": "e6ea64e23cf6721eb5a28102d317ac17a92db83e55f4436581ef7107088d19bf",
+        "state": "2a85ab95a9d1301033156cf379c59fbc6b9bed541da6f42daf38c29408ba0994",
+        "status": "OFFERED"
+      },
+      {
+        "op": "accept",
+        "receipt": "5094c3bba4ed15cf2cbe5abe6425f9aa1e108e3c50467ac2908bf29b89e2188c",
+        "state": "8278b3dbfd8099aa94c2182c3f29592701a945e76df98b2539cadd450227b946",
+        "status": "ACCEPTED"
+      },
+      {
+        "op": "delegate",
+        "receipt": "4697e8ea8e0b4fcdcb3bca616287d5bbefb7fd6ec0498062af66eefaf45b2fcf",
+        "state": "e5826a1d23f34caf2850c4d689115c4184d05908e545d749c6cb940008a64d13",
+        "status": "ACCEPTED"
+      },
+      {
+        "op": "step",
+        "receipt": "848d48f2e3743a537bdcd8ad0f06095a37c5adcecf56f21f28d70253b1430fff",
+        "state": "8851767beef70718a20c3e50c12069e7498e60eecf9ba4e5cb22746aa59c93e9",
+        "status": "IN_TRANSIT"
+      },
+      {
+        "op": "step",
+        "receipt": "5c3ad2b2f09a21caa56d91418c90614098a7c204e15c21440bb090938502174b",
+        "state": "3b9f8eb3b5306c1db45102cc56af2738a3645f6ce9c4863db8e0f33be25f1d7f",
+        "status": "IN_TRANSIT"
+      },
+      {
+        "op": "step",
+        "receipt": "6afb1740570a5f79613802cb1d86b0f0ee63cc27599f280c3ccb6dc51c996c03",
+        "state": "a3be44270b0454417a85ede42af00c0784590e3164c18488f4bd8350de7457e2",
+        "status": "DELIVERED"
+      }
+    ],
+    "final": {
+      "state": "a3be44270b0454417a85ede42af00c0784590e3164c18488f4bd8350de7457e2",
+      "journal": "07d053f501bc1a210306ea1ca357a8840d6ef3421280d03b6736e6e30379e69d",
+      "outbox": "6e907e9c28f44c410ce79a5cf042b2179b16f7031fdb2b8f5b0641a20696673a",
+      "checkpoints": "c350ea4b12adee51e8b3a90231249867d954ef15c98e57b52f60ee15e517a9d1"
+    },
+    "tokens": {
+      "A": 22,
+      "B": 18
+    }
+  },
+  "hold": {
+    "events": [
+      {
+        "op": "offer",
+        "receipt": "38dc35961d73cfe57629e90fe6de462752d25aea2a443277b490c31954ffc0f6",
+        "state": "2a85ab95a9d1301033156cf379c59fbc6b9bed541da6f42daf38c29408ba0994",
+        "status": "OFFERED"
+      },
+      {
+        "op": "accept",
+        "receipt": "59101e55e77ae8990479222c793a49f08d9a43fee3730c4f5be8bbe15df16351",
+        "state": "8278b3dbfd8099aa94c2182c3f29592701a945e76df98b2539cadd450227b946",
+        "status": "ACCEPTED"
+      },
+      {
+        "op": "dispatch",
+        "receipt": "2cd18cacbe388fd5069425b173b5ad8bc569cd2b4be8f7ed2403b6fce8e8ddb6",
+        "state": "db057a4371b2c061ee0175bd1e7574a258a618c6f344e3a21a505463267a319c",
+        "status": "IN_TRANSIT"
+      },
+      {
+        "op": "sea_level",
+        "receipt": "bafed73d6aa49e92100822d72790f3956b6497c06b1ee21ac318034534b8049d",
+        "state": "4776fe12285a01dae12f6d9bedfa2a6367894d22b338018f56e86173675a699a",
+        "status": "IN_TRANSIT"
+      },
+      {
+        "op": "step",
+        "receipt": "7bb733764136fda71f0be4bf22757216e3c2f8ad4be90b8112df5a22970462f9",
+        "state": "70148cd3778cb74636328a42835a1ebce6d3e8a2ee1f0befae6f13662d95c236",
+        "status": "IN_TRANSIT"
+      },
+      {
+        "op": "step",
+        "receipt": "087af4f2f31504f3ae336acbcc3e88accaba932f5ca1f17609ed836be2b354ed",
+        "state": "d782e57ecea9cc5692d42654b3c8caedd6d611f77a39acc1d136d4dfc1a44d7f",
+        "status": "HELD"
+      },
+      {
+        "op": "sea_level",
+        "receipt": "a73b8f2c19d5362f455bb8780bf0a5c2d5c97e6f7819c12b584ffeb0563e3dbe",
+        "state": "a74ac2a889459972d80aa22ba1e48fd07623fa7e619ec030da4e0c3076e6054a",
+        "status": "HELD"
+      },
+      {
+        "op": "step",
+        "receipt": "1ae600e872d4ba29eb3d06080aa3073adb4cf7eed1ec34de766452aa7edff737",
+        "state": "c7d0a97ca02d92309033af646670bee5178e9141bee375e233b22d865e7fbb4c",
+        "status": "DELIVERED"
+      }
+    ],
+    "final": {
+      "state": "c7d0a97ca02d92309033af646670bee5178e9141bee375e233b22d865e7fbb4c",
+      "journal": "5c95bc1037b6bc8f7b9e3f8d7419a3d5693a9fed5f5a0378bd5ccaf26e89c052",
+      "outbox": "11e787ebafe0ba54eb9b2ff37343b9fa6e07a60405c16b612a2b2c726a687410",
+      "checkpoints": "1cb8656f32b8e93212cc51308b2e57f01c4d5155c06f9b4ede21c2aa9da50e6f"
+    },
+    "tokens": {
+      "A": 22,
+      "B": 18
+    }
+  }
+}

@@ -62,7 +62,7 @@ def verify(s):
         need(v[k]['work_ns']+completed*WORK<=v[k]['demography']['adult_cycles']*CYCLE,'joint labor ledger')
     need(sum(x['grain_g'] for x in v.values())+summary['cargo']==16+sum(x['harvest_g']-x['consumed_g'] for x in v.values()),'physical trade ledger')
 
-def action(s,actor,op,a):
+def action(s,actor,op,a,*,owned_grain=False):
     t=s['trade'];now=s['tick'];v=s['civil']['villages'];k=a.get('contract_id');need(id_ok(k),'contract id');r=t['contracts'].get(k)
     if op=='offer':
         need(set(a)=={'contract_id','seller','buyer','grain_g','price','expiry'},'offer fields');seller,buyer=a['seller'],a['buyer'];q,p,e=a['grain_g'],a['price'],a['expiry']
@@ -83,7 +83,11 @@ def action(s,actor,op,a):
             need(not blocked(s,r),'route flooded');need(cargo(t)+r['grain_g']<=CAP,'route capacity')
             need(jobs(t,seller,now//CYCLE*CYCLE)<CYCLE//WORK,'named labor budget')
             route='road' if land.road_access(s['land'],s['natural']['sea']) else 'base'
-            v[seller]['grain_g']-=r['grain_g'];r.update(status='IN_TRANSIT',depart=now,due=now+(CYCLE if route=='road' else TRAVEL),route=route)
+            if owned_grain:
+                from src import civ_grain
+                civ_grain.adjust(v,seller,r['grain_g'],incoming=False)
+            else:v[seller]['grain_g']-=r['grain_g']
+            r.update(status='IN_TRANSIT',depart=now,due=now+(CYCLE if route=='road' else TRAVEL),route=route)
         else:need(False,'trade operation')
     return dict(module='C09/C10:delivery-v1',contract_id=k,status=r['status'],tick=now,grain_g=r['grain_g'],price=r['price'],due=r['due'],route=r['route'])
 
@@ -92,7 +96,7 @@ def check_interval(s,end):
         due=r['expiry'] if r['status'] in LIVE else r['due'] if r['status'] in TRANSIT else None
         need(due is None or due>=end,'split at logistics boundary')
 
-def settle_due(s,end):
+def settle_due(s,end,*,owned_grain=False):
     t=s['trade'];v=s['civil']['villages'];out=[]
     for k,r in sorted(t['contracts'].items()):
         st=r['status']
@@ -100,7 +104,12 @@ def settle_due(s,end):
         elif st in TRANSIT and r['due']==end:
             if blocked(s,r):r.update(status='HELD',due=end+CYCLE,holds=r['holds']+1)
             else:
-                a,b=r['seller'],r['buyer'];v[b]['grain_g']=bounded(v[b]['grain_g']+r['grain_g']);t['tokens'][b]-=r['price'];t['tokens'][a]+=r['price'];r['status']='DELIVERED'
+                a,b=r['seller'],r['buyer']
+                if owned_grain:
+                    from src import civ_grain
+                    civ_grain.adjust(v,b,r['grain_g'],incoming=True)
+                else:v[b]['grain_g']=bounded(v[b]['grain_g']+r['grain_g'])
+                t['tokens'][b]-=r['price'];t['tokens'][a]+=r['price'];r['status']='DELIVERED'
         else:continue
         out.append(dict(module='C09/C10:delivery-v1',contract_id=k,tick=end,status=r['status'],grain_g=r['grain_g'],price=r['price'],due=r['due'],route=r['route']))
     return out
