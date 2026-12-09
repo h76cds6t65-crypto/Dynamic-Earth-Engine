@@ -1,0 +1,63 @@
+{
+  "baseline_ns": "31557600000000000000000000",
+  "ordered_events": [
+    [
+      "0",
+      0
+    ],
+    [
+      "31557599999999999999000000",
+      4
+    ],
+    [
+      "31557600000000000000000000",
+      1
+    ],
+    [
+      "31557600000000000000000000",
+      2
+    ],
+    [
+      "31557600000000000001000000",
+      3
+    ],
+    [
+      "1000000000000000000000000000000",
+      9
+    ]
+  ],
+  "frame_pairs": 36,
+  "cm_delta_m": [
+    "-7/2500",
+    "6/625",
+    "0"
+  ],
+  "cm_squared_m2": "1/10000",
+  "route_benchmark": [
+    {
+      "uncached_ms": 57.12653,
+      "cached_ms": 12.055197
+    },
+    {
+      "uncached_ms": 19.449144,
+      "cached_ms": 13.256061
+    },
+    {
+      "uncached_ms": 18.990559,
+      "cached_ms": 8.845753
+    },
+    {
+      "uncached_ms": 22.511765,
+      "cached_ms": 9.791068
+    },
+    {
+      "uncached_ms": 21.394857,
+      "cached_ms": 9.000658
+    }
+  ],
+  "median_ms": {
+    "uncached_ms": 21.394857,
+    "cached_ms": 9.791068
+  },
+  "scope": "synthetic exact snapshot, not active solver; route-only benchmark"
+}

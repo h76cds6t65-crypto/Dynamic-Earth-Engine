@@ -1,0 +1,14 @@
+test_all_pair_inverse_composition (test_m0r_deep_frame.DeepFrameTests.test_all_pair_inverse_composition) ... ok
+test_analytic_velocity (test_m0r_deep_frame.DeepFrameTests.test_analytic_velocity) ... ok
+test_billion_year_order_reopen (test_m0r_deep_frame.DeepFrameTests.test_billion_year_order_reopen) ... ok
+test_boundaries (test_m0r_deep_frame.DeepFrameTests.test_boundaries) ... ok
+test_clock_reject (test_m0r_deep_frame.DeepFrameTests.test_clock_reject) ... ok
+test_cosmic_centimetre (test_m0r_deep_frame.DeepFrameTests.test_cosmic_centimetre) ... ok
+test_invalid_graph (test_m0r_deep_frame.DeepFrameTests.test_invalid_graph) ... ok
+test_rational_rotation (test_m0r_deep_frame.DeepFrameTests.test_rational_rotation) ... ok
+test_snapshot_mismatch_and_immutability (test_m0r_deep_frame.DeepFrameTests.test_snapshot_mismatch_and_immutability) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.032s
+
+OK
