@@ -1,0 +1,12 @@
+test_all_missing (test_m0r_dem_intake.DEM.test_all_missing) ... ok
+test_centers (test_m0r_dem_intake.DEM.test_centers) ... ok
+test_datum_gate (test_m0r_dem_intake.DEM.test_datum_gate) ... ok
+test_fixture (test_m0r_dem_intake.DEM.test_fixture) ... ok
+test_hash (test_m0r_dem_intake.DEM.test_hash) ... ok
+test_malformed (test_m0r_dem_intake.DEM.test_malformed) ... ok
+test_metadata (test_m0r_dem_intake.DEM.test_metadata) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
