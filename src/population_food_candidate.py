@@ -35,7 +35,7 @@ def allocate(adults, dependents, served):
     return adults*base + extra, dependents*base + rem-extra
 
 
-def season(villages, events, ceilings, p=Parameters()):
+def apply_events(villages, events):
     if type(villages) is not tuple or len(villages) != 2 or any(type(v) is not Village for v in villages):
         raise ValueError('two villages')
     ids = tuple(v.id for v in villages)
@@ -64,7 +64,10 @@ def season(villages, events, ceilings, p=Parameters()):
                 rows[d.id] = replace(d, population=d.population+q, adults=d.adults+adult*q)
                 c['outbound'] += q; c['adult_out'] += adult*q
                 dc['inbound'] += q; dc['adult_in'] += adult*q
-    final, food = advance_pair(tuple(rows[k] for k in ids), ceilings, p)
+    return tuple(rows[k] for k in ids), counts
+
+
+def account_population(villages, final, counts, food, p):
     receipts = []
     for old, new, r in zip(villages, final, food):
         c = counts[old.id]; a = new.adults; d = new.population-a
@@ -79,4 +82,10 @@ def season(villages, events, ceilings, p=Parameters()):
                              population_residual=pop_res, adult_residual=adult_res, allocation_residual_g=alloc_res))
     if any(sum(c[x]-c[y] for c in counts.values()) for x,y in [('inbound','outbound'),('adult_in','adult_out')]):
         raise ArithmeticError('migration ledger')
-    return final, tuple(receipts)
+    return tuple(receipts)
+
+
+def season(villages, events, ceilings, p=Parameters()):
+    moved, counts = apply_events(villages, events)
+    final, food = advance_pair(moved, ceilings, p)
+    return final, account_population(villages, final, counts, food, p)

@@ -33,14 +33,17 @@ class Village:
             raise ValueError('adult count or unexpired prior work')
 
 
-def advance(v, ceiling_g, p=Parameters()):
+def advance(v, ceiling_g, p=Parameters(), *, reserved_work=0):
     """Harvest prior cropland; consume; plan next season with leftover labor."""
     integer(ceiling_g)
     if type(v) is not Village or type(p) is not Parameters:
         raise ValueError('invalid input')
     before = totals(v.land)
     work = v.adults * p.work_per_adult
-    harvested_area = min(before['crop_m2'], work, ceiling_g // p.yield_g_m2)
+    integer(reserved_work)
+    if reserved_work > work:
+        raise ValueError('reserved work exceeds supply')
+    harvested_area = min(before['crop_m2'], work-reserved_work, ceiling_g // p.yield_g_m2)
     harvest = harvested_area * p.yield_g_m2
     demand = v.population * p.demand_g_person
     served = min(demand, v.grain_g + harvest)
@@ -50,7 +53,7 @@ def advance(v, ceiling_g, p=Parameters()):
     target = max(0, 2*demand - stock)
     target_area = (target + p.yield_g_m2 - 1)//p.yield_g_m2
     requested = max(0, target_area - before['crop_m2'])
-    land = replace(v.land, work_left=work-harvested_area)
+    land = replace(v.land, work_left=work-reserved_work-harvested_area)
     remaining = min(requested, before['forest_m2'], land.work_left//2)
     receipts = []
     for c in land.cells:
@@ -76,10 +79,12 @@ def advance(v, ceiling_g, p=Parameters()):
              area_residual_m2=after['area_m2']-before['area_m2'],
              forest_dry_residual_g=after['dry_total_g']-before['dry_total_g'],
              grain_residual_g=stock-v.grain_g-harvest+served,
-             work_residual=work-harvested_area-2*clearing-expired,
+             work_residual=work-reserved_work-harvested_area-2*clearing-expired,
              demand_residual_g=demand-served-shortage,
              forest_m2=after['forest_m2'], standing_g=after['standing_g'],
              wood_g=after['wood_g'], slash_g=after['slash_g'], land_receipts=receipts)
+    if reserved_work:
+        r['reserved_work'] = reserved_work
     if any(r[k] for k in ('area_residual_m2','forest_dry_residual_g','grain_residual_g','work_residual','demand_residual_g')):
         raise ArithmeticError('season ledger')
     if remaining or clearing>requested or harvest>ceiling_g or harvested_area>before['crop_m2']:
@@ -87,7 +92,7 @@ def advance(v, ceiling_g, p=Parameters()):
     return out, r
 
 
-def advance_pair(villages, ceilings, p=Parameters()):
+def advance_pair(villages, ceilings, p=Parameters(), *, reserved_work=None):
     """Pure, all-or-nothing candidate; village IDs and seasons must match."""
     if type(villages) is not tuple or len(villages)!=2 or any(type(v) is not Village for v in villages):
         raise ValueError('two villages required')
@@ -99,5 +104,9 @@ def advance_pair(villages, ceilings, p=Parameters()):
     if type(ceilings) is not dict or set(ceilings)!=set(ids):
         raise ValueError('ceiling registry mismatch')
     for n in ceilings.values(): integer(n)
-    rows = tuple(advance(v, ceilings[v.id], p) for v in villages)
+    if reserved_work is None:
+        reserved_work = dict.fromkeys(ids, 0)
+    if type(reserved_work) is not dict or set(reserved_work) != set(ids):
+        raise ValueError('reserved work registry')
+    rows = tuple(advance(v, ceilings[v.id], p, reserved_work=reserved_work[v.id]) for v in villages)
     return tuple(x[0] for x in rows), tuple(x[1] for x in rows)
