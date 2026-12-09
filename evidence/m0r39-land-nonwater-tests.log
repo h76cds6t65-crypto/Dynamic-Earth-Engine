@@ -1,0 +1,28 @@
+test_abandon_no_instant_forest (test_m0r_land_cover.LandCover.test_abandon_no_instant_forest) ... ok
+test_exact_area_and_mass_every_transition (test_m0r_land_cover.LandCover.test_exact_area_and_mass_every_transition) ... ok
+test_input_immutable (test_m0r_land_cover.LandCover.test_input_immutable) ... ok
+test_invalid_state (test_m0r_land_cover.LandCover.test_invalid_state) ... ok
+test_manual_totals_replay (test_m0r_land_cover.LandCover.test_manual_totals_replay) ... ok
+test_reject_atomic (test_m0r_land_cover.LandCover.test_reject_atomic) ... ok
+test_rounding_and_depletion (test_m0r_land_cover.LandCover.test_rounding_and_depletion) ... ok
+test_unchanged_cells_shared (test_m0r_land_cover.LandCover.test_unchanged_cells_shared) ... ok
+test_flat (test_m0r_terrain_diagnostic.Terrain.test_flat) ... ok
+test_genesis_read_only (test_m0r_terrain_diagnostic.Terrain.test_genesis_read_only) ... ok
+test_hash_rejection (test_m0r_terrain_diagnostic.Terrain.test_hash_rejection) ... ok
+test_invalid (test_m0r_terrain_diagnostic.Terrain.test_invalid) ... ok
+test_lod (test_m0r_terrain_diagnostic.Terrain.test_lod) ... ok
+test_plane (test_m0r_terrain_diagnostic.Terrain.test_plane) ... ok
+test_transpose_reflection (test_m0r_terrain_diagnostic.Terrain.test_transpose_reflection) ... ok
+test_geometry (test_m1e_spatial.Spatial.test_geometry) ... ok
+test_invalid_geometry (test_m1e_spatial.Spatial.test_invalid_geometry) ... ok
+test_boundary_no_wrap (test_m1e_spatial.Spatial.test_boundary_no_wrap) ... ok
+test_parity (test_m0r_land_envelope.MapAction.test_parity) ... ok
+test_faults (test_m0r_land_envelope.MapAction.test_faults) ... ok
+test_arg_isolation (test_m0r_land_envelope.MapAction.test_arg_isolation) ... ok
+test_reference_copy (test_m0r_land_envelope.MapAction.test_reference_copy) ... ok
+test_legacy_route (test_m0r_land_envelope.MapAction.test_legacy_route) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.106s
+
+OK

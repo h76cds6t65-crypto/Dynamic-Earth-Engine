@@ -1,0 +1,39 @@
+test_abandon_no_instant_forest (test_m0r_land_cover.LandCover.test_abandon_no_instant_forest) ... ok
+test_exact_area_and_mass_every_transition (test_m0r_land_cover.LandCover.test_exact_area_and_mass_every_transition) ... ok
+test_input_immutable (test_m0r_land_cover.LandCover.test_input_immutable) ... ok
+test_invalid_state (test_m0r_land_cover.LandCover.test_invalid_state) ... ok
+test_manual_totals_replay (test_m0r_land_cover.LandCover.test_manual_totals_replay) ... ok
+test_reject_atomic (test_m0r_land_cover.LandCover.test_reject_atomic) ... ok
+test_rounding_and_depletion (test_m0r_land_cover.LandCover.test_rounding_and_depletion) ... ok
+test_unchanged_cells_shared (test_m0r_land_cover.LandCover.test_unchanged_cells_shared) ... ok
+test_flat (test_m0r_terrain_diagnostic.Terrain.test_flat) ... ok
+test_genesis_read_only (test_m0r_terrain_diagnostic.Terrain.test_genesis_read_only) ... ok
+test_hash_rejection (test_m0r_terrain_diagnostic.Terrain.test_hash_rejection) ... ok
+test_invalid (test_m0r_terrain_diagnostic.Terrain.test_invalid) ... ok
+test_lod (test_m0r_terrain_diagnostic.Terrain.test_lod) ... ok
+test_plane (test_m0r_terrain_diagnostic.Terrain.test_plane) ... ok
+test_transpose_reflection (test_m0r_terrain_diagnostic.Terrain.test_transpose_reflection) ... ok
+test_crash (test_m1e_spatial.Integration.test_crash) ... ok
+test_event_boundary (test_m1e_spatial.Integration.test_event_boundary) ... ok
+test_no_migration (test_m1e_spatial.Integration.test_no_migration) ... ok
+test_recover (test_m1e_spatial.Integration.test_recover) ... ok
+test_replay (test_m1e_spatial.Integration.test_replay) ... ok
+test_adaptive_mass (test_m1e_spatial.Spatial.test_adaptive_mass) ... ok
+test_analytic_refinement (test_m1e_spatial.Spatial.test_analytic_refinement) ... ok
+test_basin (test_m1e_spatial.Spatial.test_basin) ... ok
+test_boundary_no_wrap (test_m1e_spatial.Spatial.test_boundary_no_wrap) ... ok
+test_cache_equivalence (test_m1e_spatial.Spatial.test_cache_equivalence) ... ok
+test_config_tamper (test_m1e_spatial.Spatial.test_config_tamper) ... ok
+test_dry_sill (test_m1e_spatial.Spatial.test_dry_sill) ... ok
+test_geometry (test_m1e_spatial.Spatial.test_geometry) ... ok
+test_initial_stock (test_m1e_spatial.Spatial.test_initial_stock) ... ok
+test_invalid_geometry (test_m1e_spatial.Spatial.test_invalid_geometry) ... ok
+test_lake_at_rest (test_m1e_spatial.Spatial.test_lake_at_rest) ... ok
+test_legacy_equivalence (test_m1e_spatial.Spatial.test_legacy_equivalence) ... ok
+test_sea_refine (test_m1e_spatial.Spatial.test_sea_refine) ... ok
+test_step_cap_atomic (test_m1e_spatial.Spatial.test_step_cap_atomic) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 4.451s
+
+OK
