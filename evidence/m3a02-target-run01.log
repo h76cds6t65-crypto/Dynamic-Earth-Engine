@@ -1,0 +1,18 @@
+test_contract_knowledge_and_authority (test_m3a_access.AccessTests.test_contract_knowledge_and_authority) ... ok
+test_expiry (test_m3a_access.AccessTests.test_expiry) ... ok
+test_grant_context (test_m3a_access.AccessTests.test_grant_context) ... ok
+test_hidden_counterfactual (test_m3a_access.AccessTests.test_hidden_counterfactual) ... ok
+test_membership_no_office (test_m3a_access.AccessTests.test_membership_no_office) ... ok
+test_natural_and_malformed (test_m3a_access.AccessTests.test_natural_and_malformed) ... ok
+test_no_mutation_and_reference (test_m3a_access.AccessTests.test_no_mutation_and_reference) ... ok
+test_project_knowledge (test_m3a_access.AccessTests.test_project_knowledge) ... ok
+test_receipt_non_game_op (test_m3a_access.AccessTests.test_receipt_non_game_op) ... ok
+test_receipt_sanitized (test_m3a_access.AccessTests.test_receipt_sanitized) ... ok
+test_reissue_revoke (test_m3a_access.AccessTests.test_reissue_revoke) ... ok
+test_rotate (test_m3a_access.AccessTests.test_rotate) ... ok
+test_targets_and_scope (test_m3a_access.AccessTests.test_targets_and_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.210s
+
+OK

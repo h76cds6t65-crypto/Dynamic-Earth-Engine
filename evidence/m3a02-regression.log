@@ -1,0 +1,677 @@
+
+=== tests/test_alpha2.py ===
+test_checkpoint (test_alpha2.Ledger2.test_checkpoint) ... ok
+test_checkpoint_corruption (test_alpha2.Ledger2.test_checkpoint_corruption) ... ok
+test_clock_limits (test_alpha2.Ledger2.test_clock_limits) ... ok
+test_crash_after (test_alpha2.Ledger2.test_crash_after) ... ok
+test_crash_before (test_alpha2.Ledger2.test_crash_before) ... ok
+test_deep_time (test_alpha2.Ledger2.test_deep_time) ... ok
+test_delivery_crash (test_alpha2.Ledger2.test_delivery_crash) ... ok
+test_journal_corruption (test_alpha2.Ledger2.test_journal_corruption) ... ok
+test_lease_fencing (test_alpha2.Ledger2.test_lease_fencing) ... ok
+test_no_implicit_migration (test_alpha2.Ledger2.test_no_implicit_migration) ... ok
+test_outbox_corruption (test_alpha2.Ledger2.test_outbox_corruption) ... ok
+test_rejects (test_alpha2.Ledger2.test_rejects) ... ok
+test_two_connections (test_alpha2.Ledger2.test_two_connections) ... ok
+test_invalid_frames (test_alpha2.TimeFrame.test_invalid_frames) ... ok
+test_local_displacement_and_rotation (test_alpha2.TimeFrame.test_local_displacement_and_rotation) ... ok
+test_tick_encoding (test_alpha2.TimeFrame.test_tick_encoding) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.439s
+
+OK
+
+=== tests/test_alpha3.py ===
+test_authority_at_execution (test_alpha3.Scheduler.test_authority_at_execution) ... ok
+test_bad_time_and_noncoordinator (test_alpha3.Scheduler.test_bad_time_and_noncoordinator) ... ok
+test_batch_limit_atomic (test_alpha3.Scheduler.test_batch_limit_atomic) ... ok
+test_cancel_and_reused_label (test_alpha3.Scheduler.test_cancel_and_reused_label) ... ok
+test_checkpoint_corruption_blocks_recovery (test_alpha3.Scheduler.test_checkpoint_corruption_blocks_recovery) ... ok
+test_checkpoint_pending_and_reopen (test_alpha3.Scheduler.test_checkpoint_pending_and_reopen) ... ok
+test_corrupt_journal_rejected (test_alpha3.Scheduler.test_corrupt_journal_rejected) ... ok
+test_corrupt_outbox_rejected (test_alpha3.Scheduler.test_corrupt_outbox_rejected) ... ok
+test_crash_after_advance (test_alpha3.Scheduler.test_crash_after_advance) ... ok
+test_crash_before_advance (test_alpha3.Scheduler.test_crash_before_advance) ... ok
+test_delivery_retry (test_alpha3.Scheduler.test_delivery_retry) ... ok
+test_deterministic_replay_independent_fixture (test_alpha3.Scheduler.test_deterministic_replay_independent_fixture) ... ok
+test_empty_advance (test_alpha3.Scheduler.test_empty_advance) ... ok
+test_idempotency_and_lease (test_alpha3.Scheduler.test_idempotency_and_lease) ... ok
+test_insufficient_future_stock (test_alpha3.Scheduler.test_insufficient_future_stock) ... ok
+test_order_and_exact_ledgers (test_alpha3.Scheduler.test_order_and_exact_ledgers) ... ok
+test_pending_limit (test_alpha3.Scheduler.test_pending_limit) ... ok
+test_projection_read_only (test_alpha3.Scheduler.test_projection_read_only) ... ok
+test_recovery_preserves_pending_and_source (test_alpha3.Scheduler.test_recovery_preserves_pending_and_source) ... ok
+test_same_tick_budget_no_skip (test_alpha3.Scheduler.test_same_tick_budget_no_skip) ... ok
+test_schema2_refused (test_alpha3.Scheduler.test_schema2_refused) ... ok
+test_two_connections_stale_version (test_alpha3.Scheduler.test_two_connections_stale_version) ... ok
+test_wrong_owner_unit_frame (test_alpha3.Scheduler.test_wrong_owner_unit_frame) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 3.182s
+
+OK
+
+=== tests/test_alpha4.py ===
+test_bad_staged_read_rollback_all (test_alpha4.Coupling.test_bad_staged_read_rollback_all) ... ok
+test_boundary_counter_conflict_and_receipt (test_alpha4.Coupling.test_boundary_counter_conflict_and_receipt) ... ok
+test_boundary_explicit_source_sink (test_alpha4.Coupling.test_boundary_explicit_source_sink) ... ok
+test_corruption_blocks_recovery (test_alpha4.Coupling.test_corruption_blocks_recovery) ... ok
+test_coupled_outbox_and_projection (test_alpha4.Coupling.test_coupled_outbox_and_projection) ... ok
+test_crash_before_after_coupled_commit (test_alpha4.Coupling.test_crash_before_after_coupled_commit) ... ok
+test_cycle_unknown_duplicate (test_alpha4.Coupling.test_cycle_unknown_duplicate) ... ok
+test_destination_overflow_event_released (test_alpha4.Coupling.test_destination_overflow_event_released) ... ok
+test_exact_flux_and_time (test_alpha4.Coupling.test_exact_flux_and_time) ... ok
+test_exact_interval_partition (test_alpha4.Coupling.test_exact_interval_partition) ... ok
+test_flux_event_boundary (test_alpha4.Coupling.test_flux_event_boundary) ... ok
+test_fraction_budget_and_noncoordinator (test_alpha4.Coupling.test_fraction_budget_and_noncoordinator) ... ok
+test_idempotency_and_lease (test_alpha4.Coupling.test_idempotency_and_lease) ... ok
+test_independent_determinism (test_alpha4.Coupling.test_independent_determinism) ... ok
+test_insufficient_output_does_not_commit_source (test_alpha4.Coupling.test_insufficient_output_does_not_commit_source) ... ok
+test_malformed_and_proposal_budget (test_alpha4.Coupling.test_malformed_and_proposal_budget) ... ok
+test_outbox_ack_crash (test_alpha4.Coupling.test_outbox_ack_crash) ... ok
+test_owner_dependency_and_staged_reads (test_alpha4.Coupling.test_owner_dependency_and_staged_reads) ... ok
+test_owner_unit_frame_and_boundary_rejections (test_alpha4.Coupling.test_owner_unit_frame_and_boundary_rejections) ... ok
+test_permutation_independent_effects (test_alpha4.Coupling.test_permutation_independent_effects) ... ok
+test_read_write_conflict (test_alpha4.Coupling.test_read_write_conflict) ... ok
+test_read_write_set_rejections (test_alpha4.Coupling.test_read_write_set_rejections) ... ok
+test_reopen_checkpoint_recovery (test_alpha4.Coupling.test_reopen_checkpoint_recovery) ... ok
+test_reservation_and_cancel (test_alpha4.Coupling.test_reservation_and_cancel) ... ok
+test_reservation_blocks_unreserved_event (test_alpha4.Coupling.test_reservation_blocks_unreserved_event) ... ok
+test_reservation_revocation_releases (test_alpha4.Coupling.test_reservation_revocation_releases) ... ok
+test_transitive_dependency (test_alpha4.Coupling.test_transitive_dependency) ... ok
+test_two_connections_and_schema (test_alpha4.Coupling.test_two_connections_and_schema) ... ok
+test_write_write_conflict (test_alpha4.Coupling.test_write_write_conflict) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 2.433s
+
+OK
+
+=== tests/test_alpha5.py ===
+test_01_connectivity (test_alpha5.NaturalPilot.test_01_connectivity) ... ok
+test_02_routes_strict_downhill_and_tie (test_alpha5.NaturalPilot.test_02_routes_strict_downhill_and_tie) ... ok
+test_03_registry_bound (test_alpha5.NaturalPilot.test_03_registry_bound) ... ok
+test_04_no_bypass_or_unauthorized (test_alpha5.NaturalPilot.test_04_no_bypass_or_unauthorized) ... ok
+test_05_step_cap (test_alpha5.NaturalPilot.test_05_step_cap) ... ok
+test_06_rain_and_mass_four_seconds (test_alpha5.NaturalPilot.test_06_rain_and_mass_four_seconds) ... ok
+test_07_nanosecond (test_alpha5.NaturalPilot.test_07_nanosecond) ... ok
+test_08_analytic_convergence (test_alpha5.NaturalPilot.test_08_analytic_convergence) ... ok
+test_09_events_split_and_commit (test_alpha5.NaturalPilot.test_09_events_split_and_commit) ... ok
+test_10_rollback_after_natural_stage (test_alpha5.NaturalPilot.test_10_rollback_after_natural_stage) ... ok
+test_11_idempotent_and_version_lease (test_alpha5.NaturalPilot.test_11_idempotent_and_version_lease) ... ok
+test_12_reopen_and_determinism (test_alpha5.NaturalPilot.test_12_reopen_and_determinism) ... ok
+test_13_crash_before_after (test_alpha5.NaturalPilot.test_13_crash_before_after) ... ok
+test_14_recovery_and_inbox (test_alpha5.NaturalPilot.test_14_recovery_and_inbox) ... ok
+test_15_corrupt_journal_rejected (test_alpha5.NaturalPilot.test_15_corrupt_journal_rejected) ... ok
+test_16_quantity_bounds (test_alpha5.NaturalPilot.test_16_quantity_bounds) ... ok
+test_17_projection_read_only (test_alpha5.NaturalPilot.test_17_projection_read_only) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.840s
+
+OK
+
+=== tests/test_m0.py ===
+test_competing_demand (test_m0.Ledger.test_competing_demand) ... ok
+test_conflict (test_m0.Ledger.test_conflict) ... ok
+test_corrupt_outbox_rejected (test_m0.Ledger.test_corrupt_outbox_rejected) ... ok
+test_corrupt_snapshot_rejected (test_m0.Ledger.test_corrupt_snapshot_rejected) ... ok
+test_crash_after (test_m0.Ledger.test_crash_after) ... ok
+test_crash_before (test_m0.Ledger.test_crash_before) ... ok
+test_genesis (test_m0.Ledger.test_genesis) ... ok
+test_idempotent (test_m0.Ledger.test_idempotent) ... ok
+test_invalid_envelope (test_m0.Ledger.test_invalid_envelope) ... ok
+test_invalid_numbers (test_m0.Ledger.test_invalid_numbers) ... ok
+test_non_forward (test_m0.Ledger.test_non_forward) ... ok
+test_overdraw (test_m0.Ledger.test_overdraw) ... ok
+test_reopen (test_m0.Ledger.test_reopen) ... ok
+test_stale (test_m0.Ledger.test_stale) ... ok
+test_transfer_conserved (test_m0.Ledger.test_transfer_conserved) ... ok
+test_unauthorized (test_m0.Ledger.test_unauthorized) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.533s
+
+OK
+
+=== tests/test_m1b.py ===
+test_clock_unchanged_and_no_bypass (test_m1b.Coast.test_clock_unchanged_and_no_bypass) ... ok
+test_crash (test_m1b.Coast.test_crash) ... ok
+test_event_boundary (test_m1b.Coast.test_event_boundary) ... ok
+test_initial (test_m1b.Coast.test_initial) ... ok
+test_inundation (test_m1b.Coast.test_inundation) ... ok
+test_min_max (test_m1b.Coast.test_min_max) ... ok
+test_no_change (test_m1b.Coast.test_no_change) ... ok
+test_old_schema (test_m1b.Coast.test_old_schema) ... ok
+test_rain (test_m1b.Coast.test_rain) ... ok
+test_recovery (test_m1b.Coast.test_recovery) ... ok
+test_reject (test_m1b.Coast.test_reject) ... ok
+test_replay_retry (test_m1b.Coast.test_replay_retry) ... ok
+test_retreat_traps_water (test_m1b.Coast.test_retreat_traps_water) ... ok
+test_sill (test_m1b.Coast.test_sill) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.844s
+
+OK
+
+=== tests/test_m1c_surface.py ===
+test_convergence (test_m1c_surface.SurfaceFaces.test_convergence) ... ok
+test_dry_sill (test_m1c_surface.SurfaceFaces.test_dry_sill) ... ok
+test_duplicate_rejected (test_m1c_surface.SurfaceFaces.test_duplicate_rejected) ... ok
+test_flow_reverses (test_m1c_surface.SurfaceFaces.test_flow_reverses) ... ok
+test_flow_up_bed (test_m1c_surface.SurfaceFaces.test_flow_up_bed) ... ok
+test_four_faces (test_m1c_surface.SurfaceFaces.test_four_faces) ... ok
+test_overtop (test_m1c_surface.SurfaceFaces.test_overtop) ... ok
+test_randomized_closed_faces (test_m1c_surface.SurfaceFaces.test_randomized_closed_faces) ... ok
+test_rest (test_m1c_surface.SurfaceFaces.test_rest) ... ok
+test_rounding (test_m1c_surface.SurfaceFaces.test_rounding) ... ok
+test_sea_in (test_m1c_surface.SurfaceFaces.test_sea_in) ... ok
+test_sea_out (test_m1c_surface.SurfaceFaces.test_sea_out) ... ok
+test_sea_sea_no_exchange (test_m1c_surface.SurfaceFaces.test_sea_sea_no_exchange) ... ok
+test_step_bound (test_m1c_surface.SurfaceFaces.test_step_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.006s
+
+OK
+
+=== tests/test_m1c_world.py ===
+test_all_ocean_no_land_rain (test_m1c_world.SurfaceWorld.test_all_ocean_no_land_rain) ... ok
+test_atomic_late_failure (test_m1c_world.SurfaceWorld.test_atomic_late_failure) ... ok
+test_clock_unchanged_and_no_bypass (test_m1c_world.SurfaceWorld.test_clock_unchanged_and_no_bypass) ... ok
+test_crash (test_m1c_world.SurfaceWorld.test_crash) ... ok
+test_event_boundary (test_m1c_world.SurfaceWorld.test_event_boundary) ... ok
+test_initial (test_m1c_world.SurfaceWorld.test_initial) ... ok
+test_inundation (test_m1c_world.SurfaceWorld.test_inundation) ... ok
+test_min_max (test_m1c_world.SurfaceWorld.test_min_max) ... ok
+test_no_change (test_m1c_world.SurfaceWorld.test_no_change) ... ok
+test_old_schema (test_m1c_world.SurfaceWorld.test_old_schema) ... ok
+test_physics_crash (test_m1c_world.SurfaceWorld.test_physics_crash) ... ok
+test_rain (test_m1c_world.SurfaceWorld.test_rain) ... ok
+test_recovery (test_m1c_world.SurfaceWorld.test_recovery) ... ok
+test_reject (test_m1c_world.SurfaceWorld.test_reject) ... ok
+test_replay_retry (test_m1c_world.SurfaceWorld.test_replay_retry) ... ok
+test_retreat_traps_water (test_m1c_world.SurfaceWorld.test_retreat_traps_water) ... ok
+test_sill (test_m1c_world.SurfaceWorld.test_sill) ... ok
+test_surface_retreat_drains (test_m1c_world.SurfaceWorld.test_surface_retreat_drains) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 2.801s
+
+OK
+
+=== tests/test_m1d_sediment.py ===
+test_advection (test_m1d_sediment.SedimentOperator.test_advection) ... ok
+test_clean_sea_import (test_m1d_sediment.SedimentOperator.test_clean_sea_import) ... ok
+test_deposition_raises_bed (test_m1d_sediment.SedimentOperator.test_deposition_raises_bed) ... ok
+test_dry_deposit (test_m1d_sediment.SedimentOperator.test_dry_deposit) ... ok
+test_invalid_flux (test_m1d_sediment.SedimentOperator.test_invalid_flux) ... ok
+test_no_flow_no_erosion (test_m1d_sediment.SedimentOperator.test_no_flow_no_erosion) ... ok
+test_quantization_keeps_mass (test_m1d_sediment.SedimentOperator.test_quantization_keeps_mass) ... ok
+test_randomized_closed_faces (test_m1d_sediment.SedimentOperator.test_randomized_closed_faces) ... ok
+test_sea_export (test_m1d_sediment.SedimentOperator.test_sea_export) ... ok
+test_substrate_bound (test_m1d_sediment.SedimentOperator.test_substrate_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.012s
+
+OK
+
+=== tests/test_m1d_world.py ===
+test_all_ocean_stationary (test_m1d_world.MorphWorld.test_all_ocean_stationary) ... ok
+test_atomic_late_failure (test_m1d_world.MorphWorld.test_atomic_late_failure) ... ok
+test_crash_and_retry (test_m1d_world.MorphWorld.test_crash_and_retry) ... ok
+test_erosion_and_deposition (test_m1d_world.MorphWorld.test_erosion_and_deposition) ... ok
+test_event_boundary (test_m1d_world.MorphWorld.test_event_boundary) ... ok
+test_fixed_sea_level_coast_change (test_m1d_world.MorphWorld.test_fixed_sea_level_coast_change) ... ok
+test_initial (test_m1d_world.MorphWorld.test_initial) ... ok
+test_no_bypass (test_m1d_world.MorphWorld.test_no_bypass) ... ok
+test_old_schema (test_m1d_world.MorphWorld.test_old_schema) ... ok
+test_reclassification_exports_suspended (test_m1d_world.MorphWorld.test_reclassification_exports_suspended) ... ok
+test_recovery_and_checkpoint (test_m1d_world.MorphWorld.test_recovery_and_checkpoint) ... ok
+test_retreat_retains_basin (test_m1d_world.MorphWorld.test_retreat_retains_basin) ... ok
+test_tamper_bed (test_m1d_world.MorphWorld.test_tamper_bed) ... ok
+test_tamper_solid (test_m1d_world.MorphWorld.test_tamper_solid) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.845s
+
+OK
+
+=== tests/test_m1e.py ===
+test_coast (test_m1e.Adaptive.test_coast) ... ok
+test_fail_closed_too_small (test_m1e.Adaptive.test_fail_closed_too_small) ... ok
+test_policy_tamper (test_m1e.Adaptive.test_policy_tamper) ... ok
+test_reference (test_m1e.Adaptive.test_reference) ... ok
+test_refinement (test_m1e.Adaptive.test_refinement) ... ok
+test_reuse_equivalent (test_m1e.Adaptive.test_reuse_equivalent) ... ok
+test_stationary_ocean (test_m1e.Adaptive.test_stationary_ocean) ... ok
+test_atomic_fail (test_m1e.WorldTests.test_atomic_fail) ... ok
+test_commit_replay (test_m1e.WorldTests.test_commit_replay) ... ok
+test_crash (test_m1e.WorldTests.test_crash) ... ok
+test_event_split (test_m1e.WorldTests.test_event_split) ... ok
+test_old_schema (test_m1e.WorldTests.test_old_schema) ... ok
+test_recover (test_m1e.WorldTests.test_recover) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 5.457s
+
+OK
+
+=== tests/test_m1e_coastal.py ===
+test_abrupt_legacy_preserved (test_m1e_coastal.Coastal.test_abrupt_legacy_preserved) ... ok
+test_donor_bound_random_and_cache (test_m1e_coastal.Coastal.test_donor_bound_random_and_cache) ... ok
+test_face_weight_and_reservoir (test_m1e_coastal.Coastal.test_face_weight_and_reservoir) ... ok
+test_invalid_geometry_and_step (test_m1e_coastal.Coastal.test_invalid_geometry_and_step) ... ok
+test_negative_water (test_m1e_coastal.Coastal.test_negative_water) ... ok
+test_passive_reference (test_m1e_coastal.Coastal.test_passive_reference) ... ok
+test_sill (test_m1e_coastal.Coastal.test_sill) ... ok
+test_smooth_boundary_reference (test_m1e_coastal.Coastal.test_smooth_boundary_reference) ... ok
+test_steady_linear_reference (test_m1e_coastal.Coastal.test_steady_linear_reference) ... ok
+test_time_error_at_fixed_space (test_m1e_coastal.Coastal.test_time_error_at_fixed_space) ... ok
+test_bad_water_receipt (test_m1e_coastal.Tracer.test_bad_water_receipt) ... ok
+test_clean_inlet (test_m1e_coastal.Tracer.test_clean_inlet) ... ok
+test_dry (test_m1e_coastal.Tracer.test_dry) ... ok
+test_duplicate (test_m1e_coastal.Tracer.test_duplicate) ... ok
+test_export (test_m1e_coastal.Tracer.test_export) ... ok
+test_internal_and_order (test_m1e_coastal.Tracer.test_internal_and_order) ... ok
+test_invalid_edge (test_m1e_coastal.Tracer.test_invalid_edge) ... ok
+test_mode (test_m1e_coastal.Tracer.test_mode) ... ok
+test_negative (test_m1e_coastal.Tracer.test_negative) ... ok
+test_overdraw (test_m1e_coastal.Tracer.test_overdraw) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.701s
+
+OK
+
+=== tests/test_m1e_rate.py ===
+test_crash (test_m1e_rate.Integration.test_crash) ... ok
+test_event_boundary (test_m1e_rate.Integration.test_event_boundary) ... ok
+test_no_migration (test_m1e_rate.Integration.test_no_migration) ... ok
+test_recover (test_m1e_rate.Integration.test_recover) ... ok
+test_replay (test_m1e_rate.Integration.test_replay) ... ok
+test_adaptive (test_m1e_rate.Rate.test_adaptive) ... ok
+test_bad_balance (test_m1e_rate.Rate.test_bad_balance) ... ok
+test_bed_limited (test_m1e_rate.Rate.test_bed_limited) ... ok
+test_cache_equal (test_m1e_rate.Rate.test_cache_equal) ... ok
+test_dry_deposit (test_m1e_rate.Rate.test_dry_deposit) ... ok
+test_invalid_face (test_m1e_rate.Rate.test_invalid_face) ... ok
+test_manufactured_rate (test_m1e_rate.Rate.test_manufactured_rate) ... ok
+test_random (test_m1e_rate.Rate.test_random) ... ok
+test_settling_analytic (test_m1e_rate.Rate.test_settling_analytic) ... ok
+test_step_cap_atomic (test_m1e_rate.Rate.test_step_cap_atomic) ... ok
+test_tamper (test_m1e_rate.Rate.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.897s
+
+OK
+
+=== tests/test_m1e_reconstruction.py ===
+test_constant (test_m1e_reconstruction.Reconstruction.test_constant) ... ok
+test_coupled (test_m1e_reconstruction.Reconstruction.test_coupled) ... ok
+test_legacy (test_m1e_reconstruction.Reconstruction.test_legacy) ... ok
+test_parent_means (test_m1e_reconstruction.Reconstruction.test_parent_means) ... ok
+test_planar (test_m1e_reconstruction.Reconstruction.test_planar) ... ok
+test_reference (test_m1e_reconstruction.Reconstruction.test_reference) ... ok
+test_rest (test_m1e_reconstruction.Reconstruction.test_rest) ... ok
+test_weight (test_m1e_reconstruction.Reconstruction.test_weight) ... ok
+test_weighted_flux (test_m1e_reconstruction.Reconstruction.test_weighted_flux) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.087s
+
+OK
+
+=== tests/test_m1e_refinement.py ===
+test_fine_cache_exact_random_and_balance (test_m1e_refinement.FineCoast.test_fine_cache_exact_random_and_balance) ... ok
+test_fine_coupled_cache_equivalence (test_m1e_refinement.FineCoast.test_fine_coupled_cache_equivalence) ... ok
+test_fine_grid_extent (test_m1e_refinement.FineCoast.test_fine_grid_extent) ... ok
+test_fine_sill_and_dry (test_m1e_refinement.FineCoast.test_fine_sill_and_dry) ... ok
+test_geometry_legacy_exact (test_m1e_refinement.FineCoast.test_geometry_legacy_exact) ... ok
+test_invalid_extent_and_timestep (test_m1e_refinement.FineCoast.test_invalid_extent_and_timestep) ... ok
+test_invalid_flux_receipt (test_m1e_refinement.FineCoast.test_invalid_flux_receipt) ... ok
+test_legacy_flux_and_transport (test_m1e_refinement.FineCoast.test_legacy_flux_and_transport) ... ok
+test_original_three_resolution_diagnostic (test_m1e_refinement.FineCoast.test_original_three_resolution_diagnostic) ... ok
+test_dry_and_full (test_m1e_refinement.Ramp.test_dry_and_full) ... ok
+test_general_exact_grid_invariance (test_m1e_refinement.Ramp.test_general_exact_grid_invariance) ... ok
+test_invalid_geometry_and_float (test_m1e_refinement.Ramp.test_invalid_geometry_and_float) ... ok
+test_non_aligned_centre_bias (test_m1e_refinement.Ramp.test_non_aligned_centre_bias) ... ok
+test_partial_wet_cell (test_m1e_refinement.Ramp.test_partial_wet_cell) ... ok
+test_tide_cycle_sources_sinks (test_m1e_refinement.Ramp.test_tide_cycle_sources_sinks) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.933s
+
+OK
+
+=== tests/test_m1e_sediment_replay.py ===
+test_aggregation (test_m1e_sediment_replay.SedimentReplay.test_aggregation) ... ok
+test_cache_exact (test_m1e_sediment_replay.SedimentReplay.test_cache_exact) ... ok
+test_cross_parent (test_m1e_sediment_replay.SedimentReplay.test_cross_parent) ... ok
+test_dry_deposition (test_m1e_sediment_replay.SedimentReplay.test_dry_deposition) ... ok
+test_four_modes (test_m1e_sediment_replay.SedimentReplay.test_four_modes) ... ok
+test_full_exact (test_m1e_sediment_replay.SedimentReplay.test_full_exact) ... ok
+test_invalid_receipt (test_m1e_sediment_replay.SedimentReplay.test_invalid_receipt) ... ok
+test_metrics (test_m1e_sediment_replay.SedimentReplay.test_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.091s
+
+OK
+
+=== tests/test_m1e_spatial.py ===
+test_crash (test_m1e_spatial.Integration.test_crash) ... ok
+test_event_boundary (test_m1e_spatial.Integration.test_event_boundary) ... ok
+test_no_migration (test_m1e_spatial.Integration.test_no_migration) ... ok
+test_recover (test_m1e_spatial.Integration.test_recover) ... ok
+test_replay (test_m1e_spatial.Integration.test_replay) ... ok
+test_adaptive_mass (test_m1e_spatial.Spatial.test_adaptive_mass) ... ok
+test_analytic_refinement (test_m1e_spatial.Spatial.test_analytic_refinement) ... ok
+test_basin (test_m1e_spatial.Spatial.test_basin) ... ok
+test_boundary_no_wrap (test_m1e_spatial.Spatial.test_boundary_no_wrap) ... ok
+test_cache_equivalence (test_m1e_spatial.Spatial.test_cache_equivalence) ... ok
+test_config_tamper (test_m1e_spatial.Spatial.test_config_tamper) ... ok
+test_dry_sill (test_m1e_spatial.Spatial.test_dry_sill) ... ok
+test_geometry (test_m1e_spatial.Spatial.test_geometry) ... ok
+test_initial_stock (test_m1e_spatial.Spatial.test_initial_stock) ... ok
+test_invalid_geometry (test_m1e_spatial.Spatial.test_invalid_geometry) ... ok
+test_lake_at_rest (test_m1e_spatial.Spatial.test_lake_at_rest) ... ok
+test_legacy_equivalence (test_m1e_spatial.Spatial.test_legacy_equivalence) ... ok
+test_sea_refine (test_m1e_spatial.Spatial.test_sea_refine) ... ok
+test_step_cap_atomic (test_m1e_spatial.Spatial.test_step_cap_atomic) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 3.207s
+
+OK
+
+=== tests/test_m1e_transport_geometry.py ===
+test_geometry_conservation (test_m1e_transport_geometry.TransportGeometry.test_geometry_conservation) ... ok
+test_integer_balance (test_m1e_transport_geometry.TransportGeometry.test_integer_balance) ... ok
+test_invalid (test_m1e_transport_geometry.TransportGeometry.test_invalid) ... ok
+test_reference_convergence (test_m1e_transport_geometry.TransportGeometry.test_reference_convergence) ... ok
+test_ring_reference_random (test_m1e_transport_geometry.TransportGeometry.test_ring_reference_random) ... ok
+test_smooth_analytic (test_m1e_transport_geometry.TransportGeometry.test_smooth_analytic) ... ok
+test_stair_geometry (test_m1e_transport_geometry.TransportGeometry.test_stair_geometry) ... ok
+test_uniform (test_m1e_transport_geometry.TransportGeometry.test_uniform) ... ok
+test_zero_steps (test_m1e_transport_geometry.TransportGeometry.test_zero_steps) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.365s
+
+OK
+
+=== tests/test_m1e_wetdry.py ===
+test_cache_equivalence (test_m1e_wetdry.WetDry.test_cache_equivalence) ... ok
+test_exact_initial_and_final_mass (test_m1e_wetdry.WetDry.test_exact_initial_and_final_mass) ... ok
+test_exact_support_moves (test_m1e_wetdry.WetDry.test_exact_support_moves) ... ok
+test_floor_preserves_original (test_m1e_wetdry.WetDry.test_floor_preserves_original) ... ok
+test_front_threshold (test_m1e_wetdry.WetDry.test_front_threshold) ... ok
+test_inflow_matches_mass_change (test_m1e_wetdry.WetDry.test_inflow_matches_mass_change) ... ok
+test_invalid_inputs (test_m1e_wetdry.WetDry.test_invalid_inputs) ... ok
+test_mesh_convergence (test_m1e_wetdry.WetDry.test_mesh_convergence) ... ok
+test_nonnegative_and_conservation (test_m1e_wetdry.WetDry.test_nonnegative_and_conservation) ... ok
+test_rounding_bound_and_balance (test_m1e_wetdry.WetDry.test_rounding_bound_and_balance) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.957s
+
+OK
+
+=== tests/test_m2a_villages.py ===
+test_cross_domain_tamper (test_m2a_villages.Allocation.test_cross_domain_tamper) ... ok
+test_ledger_tamper (test_m2a_villages.Allocation.test_ledger_tamper) ... ok
+test_proportional (test_m2a_villages.Allocation.test_proportional) ... ok
+test_random (test_m2a_villages.Allocation.test_random) ... ok
+test_subset (test_m2a_villages.Allocation.test_subset) ... ok
+test_tamper (test_m2a_villages.Allocation.test_tamper) ... ok
+test_tie (test_m2a_villages.Allocation.test_tie) ... ok
+test_zero (test_m2a_villages.Allocation.test_zero) ... ok
+test_crash (test_m2a_villages.Integration.test_crash) ... ok
+test_deterministic_independent_world (test_m2a_villages.Integration.test_deterministic_independent_world) ... ok
+test_due_event_split (test_m2a_villages.Integration.test_due_event_split) ... ok
+test_first_harvest (test_m2a_villages.Integration.test_first_harvest) ... ok
+test_flood (test_m2a_villages.Integration.test_flood) ... ok
+test_late_invalid_proposal_rolls_back_civil (test_m2a_villages.Integration.test_late_invalid_proposal_rolls_back_civil) ... ok
+test_multirate (test_m2a_villages.Integration.test_multirate) ... ok
+test_no_migration (test_m2a_villages.Integration.test_no_migration) ... ok
+test_no_skip (test_m2a_villages.Integration.test_no_skip) ... ok
+test_permissions (test_m2a_villages.Integration.test_permissions) ... ok
+test_recover (test_m2a_villages.Integration.test_recover) ... ok
+test_replay_idempotency (test_m2a_villages.Integration.test_replay_idempotency) ... ok
+test_shortage_and_conservation (test_m2a_villages.Integration.test_shortage_and_conservation) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 2.759s
+
+OK
+
+=== tests/test_m2b_logistics.py ===
+test_arrival_off_civil_boundary (test_m2b_logistics.Trade.test_arrival_off_civil_boundary) ... ok
+test_bad_offer_amount (test_m2b_logistics.Trade.test_bad_offer_amount) ... ok
+test_bilateral_and_delay (test_m2b_logistics.Trade.test_bilateral_and_delay) ... ok
+test_cannot_withdraw_in_transit (test_m2b_logistics.Trade.test_cannot_withdraw_in_transit) ... ok
+test_crash_delivery (test_m2b_logistics.Trade.test_crash_delivery) ... ok
+test_derived_summary_equivalent (test_m2b_logistics.Trade.test_derived_summary_equivalent) ... ok
+test_expiry_and_skip (test_m2b_logistics.Trade.test_expiry_and_skip) ... ok
+test_flood_hold (test_m2b_logistics.Trade.test_flood_hold) ... ok
+test_flooded_departure (test_m2b_logistics.Trade.test_flooded_departure) ... ok
+test_food_reservation_protected (test_m2b_logistics.Trade.test_food_reservation_protected) ... ok
+test_grain_double_reservation (test_m2b_logistics.Trade.test_grain_double_reservation) ... ok
+test_idempotent_dispatch (test_m2b_logistics.Trade.test_idempotent_dispatch) ... ok
+test_late_failure_rollback (test_m2b_logistics.Trade.test_late_failure_rollback) ... ok
+test_loading_budget (test_m2b_logistics.Trade.test_loading_budget) ... ok
+test_malformed_seller (test_m2b_logistics.Trade.test_malformed_seller) ... ok
+test_no_dispatch_before_acceptance (test_m2b_logistics.Trade.test_no_dispatch_before_acceptance) ... ok
+test_no_trade_baseline (test_m2b_logistics.Trade.test_no_trade_baseline) ... ok
+test_old_schema_refused (test_m2b_logistics.Trade.test_old_schema_refused) ... ok
+test_random_summary_equivalent (test_m2b_logistics.Trade.test_random_summary_equivalent) ... ok
+test_replay_recovery (test_m2b_logistics.Trade.test_replay_recovery) ... ok
+test_retry_after_recession (test_m2b_logistics.Trade.test_retry_after_recession) ... ok
+test_reverse_delivery (test_m2b_logistics.Trade.test_reverse_delivery) ... ok
+test_route_capacity (test_m2b_logistics.Trade.test_route_capacity) ... ok
+test_token_double_reservation (test_m2b_logistics.Trade.test_token_double_reservation) ... ok
+test_unauthorized_accept (test_m2b_logistics.Trade.test_unauthorized_accept) ... ok
+test_unauthorized_dispatch (test_m2b_logistics.Trade.test_unauthorized_dispatch) ... ok
+test_unauthorized_offer (test_m2b_logistics.Trade.test_unauthorized_offer) ... ok
+test_withdraw (test_m2b_logistics.Trade.test_withdraw) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 5.667s
+
+OK
+
+=== tests/test_m2c_demography.py ===
+test_100_equivalence (test_m2c_demography.Aggregation.test_100_equivalence) ... ok
+test_adult_migration_work (test_m2c_demography.WorldTests.test_adult_migration_work) ... ok
+test_authority (test_m2c_demography.WorldTests.test_authority) ... ok
+test_birth_dependent (test_m2c_demography.WorldTests.test_birth_dependent) ... ok
+test_cohort_underflow (test_m2c_demography.WorldTests.test_cohort_underflow) ... ok
+test_crash (test_m2c_demography.WorldTests.test_crash) ... ok
+test_death (test_m2c_demography.WorldTests.test_death) ... ok
+test_dependent_death (test_m2c_demography.WorldTests.test_dependent_death) ... ok
+test_dependent_food (test_m2c_demography.WorldTests.test_dependent_food) ... ok
+test_idempotency (test_m2c_demography.WorldTests.test_idempotency) ... ok
+test_late_rollback (test_m2c_demography.WorldTests.test_late_rollback) ... ok
+test_mature (test_m2c_demography.WorldTests.test_mature) ... ok
+test_midcycle (test_m2c_demography.WorldTests.test_midcycle) ... ok
+test_migration (test_m2c_demography.WorldTests.test_migration) ... ok
+test_migration_flood (test_m2c_demography.WorldTests.test_migration_flood) ... ok
+test_migration_preserves_health (test_m2c_demography.WorldTests.test_migration_preserves_health) ... ok
+test_named_protected (test_m2c_demography.WorldTests.test_named_protected) ... ok
+test_no_event_equivalence (test_m2c_demography.WorldTests.test_no_event_equivalence) ... ok
+test_population_tamper (test_m2c_demography.WorldTests.test_population_tamper) ... ok
+test_quantity (test_m2c_demography.WorldTests.test_quantity) ... ok
+test_replay (test_m2c_demography.WorldTests.test_replay) ... ok
+test_schema (test_m2c_demography.WorldTests.test_schema) ... ok
+test_trade_after_migration (test_m2c_demography.WorldTests.test_trade_after_migration) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.872s
+
+OK
+
+=== tests/test_m2c_health.py ===
+test_100_equivalence (test_m2c_health.Cohorts.test_100_equivalence) ... ok
+test_initial_named_subset (test_m2c_health.Cohorts.test_initial_named_subset) ... ok
+test_invalid_counts (test_m2c_health.Cohorts.test_invalid_counts) ... ok
+test_invalid_feeding (test_m2c_health.Cohorts.test_invalid_feeding) ... ok
+test_large_cohort (test_m2c_health.Cohorts.test_large_cohort) ... ok
+test_need_priority (test_m2c_health.Cohorts.test_need_priority) ... ok
+test_recovery_cap (test_m2c_health.Cohorts.test_recovery_cap) ... ok
+test_starvation_floor (test_m2c_health.Cohorts.test_starvation_floor) ... ok
+test_tie_rotation (test_m2c_health.Cohorts.test_tie_rotation) ... ok
+test_baseline_feedback (test_m2c_health.HealthWorld.test_baseline_feedback) ... ok
+test_capacity_tamper (test_m2c_health.HealthWorld.test_capacity_tamper) ... ok
+test_crash (test_m2c_health.HealthWorld.test_crash) ... ok
+test_flood_floor (test_m2c_health.HealthWorld.test_flood_floor) ... ok
+test_health_guard_on_reserved_food (test_m2c_health.HealthWorld.test_health_guard_on_reserved_food) ... ok
+test_health_loading_budget (test_m2c_health.HealthWorld.test_health_loading_budget) ... ok
+test_initial_population (test_m2c_health.HealthWorld.test_initial_population) ... ok
+test_joint_labor (test_m2c_health.HealthWorld.test_joint_labor) ... ok
+test_late_failure_rollback (test_m2c_health.HealthWorld.test_late_failure_rollback) ... ok
+test_no_midcycle_health (test_m2c_health.HealthWorld.test_no_midcycle_health) ... ok
+test_old_schema_refused (test_m2c_health.HealthWorld.test_old_schema_refused) ... ok
+test_population_tamper (test_m2c_health.HealthWorld.test_population_tamper) ... ok
+test_recession_recovery (test_m2c_health.HealthWorld.test_recession_recovery) ... ok
+test_replay_recovery (test_m2c_health.HealthWorld.test_replay_recovery) ... ok
+test_trade_payment_conserved (test_m2c_health.HealthWorld.test_trade_payment_conserved) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 5.619s
+
+OK
+
+=== tests/test_m2d_land.py ===
+test_birth_overcrowding (test_m2d_land.Construction.test_birth_overcrowding) ... ok
+test_cancel_authority (test_m2d_land.Construction.test_cancel_authority) ... ok
+test_cancel_complete (test_m2d_land.Construction.test_cancel_complete) ... ok
+test_cancel_release (test_m2d_land.Construction.test_cancel_release) ... ok
+test_completion (test_m2d_land.Construction.test_completion) ... ok
+test_crash_step (test_m2d_land.Construction.test_crash_step) ... ok
+test_duplicate_id (test_m2d_land.Construction.test_duplicate_id) ... ok
+test_duplicate_plot (test_m2d_land.Construction.test_duplicate_plot) ... ok
+test_expiry_releases (test_m2d_land.Construction.test_expiry_releases) ... ok
+test_farm_feedback (test_m2d_land.Construction.test_farm_feedback) ... ok
+test_flood_completed (test_m2d_land.Construction.test_flood_completed) ... ok
+test_flood_pause_recover (test_m2d_land.Construction.test_flood_pause_recover) ... ok
+test_flood_start (test_m2d_land.Construction.test_flood_start) ... ok
+test_idempotent (test_m2d_land.Construction.test_idempotent) ... ok
+test_initial_plot (test_m2d_land.Construction.test_initial_plot) ... ok
+test_invalid_recipe (test_m2d_land.Construction.test_invalid_recipe) ... ok
+test_midcycle (test_m2d_land.Construction.test_midcycle) ... ok
+test_migration_capacity (test_m2d_land.Construction.test_migration_capacity) ... ok
+test_no_event_equivalence (test_m2d_land.Construction.test_no_event_equivalence) ... ok
+test_registry_tamper (test_m2d_land.Construction.test_registry_tamper) ... ok
+test_replay_recovery (test_m2d_land.Construction.test_replay_recovery) ... ok
+test_reserve_not_consumed (test_m2d_land.Construction.test_reserve_not_consumed) ... ok
+test_rollback (test_m2d_land.Construction.test_rollback) ... ok
+test_schema (test_m2d_land.Construction.test_schema) ... ok
+test_trade_and_construction (test_m2d_land.Construction.test_trade_and_construction) ... ok
+test_work_tamper (test_m2d_land.Construction.test_work_tamper) ... ok
+test_wrong_actor (test_m2d_land.Construction.test_wrong_actor) ... ok
+test_wrong_plot (test_m2d_land.Construction.test_wrong_plot) ... ok
+test_100_seeded (test_m2d_land.Summary.test_100_seeded) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 3.706s
+
+OK
+
+=== tests/test_m2e_road.py ===
+test_face_half (test_m2e_road.Hydraulic.test_face_half) ... ok
+test_invalid_map (test_m2e_road.Hydraulic.test_invalid_map) ... ok
+test_no_road_exact (test_m2e_road.Hydraulic.test_no_road_exact) ... ok
+test_cancel_no_paving (test_m2e_road.Roads.test_cancel_no_paving) ... ok
+test_crash (test_m2e_road.Roads.test_crash) ... ok
+test_flood_hold_recover (test_m2e_road.Roads.test_flood_hold_recover) ... ok
+test_half_corridor (test_m2e_road.Roads.test_half_corridor) ... ok
+test_no_event_equivalence (test_m2e_road.Roads.test_no_event_equivalence) ... ok
+test_recovery (test_m2e_road.Roads.test_recovery) ... ok
+test_reserved_no_effect (test_m2e_road.Roads.test_reserved_no_effect) ... ok
+test_road_delivery (test_m2e_road.Roads.test_road_delivery) ... ok
+test_road_map_feedback_next_step (test_m2e_road.Roads.test_road_map_feedback_next_step) ... ok
+test_road_material_labor (test_m2e_road.Roads.test_road_material_labor) ... ok
+test_rollback (test_m2e_road.Roads.test_rollback) ... ok
+test_route_tamper (test_m2e_road.Roads.test_route_tamper) ... ok
+test_schema (test_m2e_road.Roads.test_schema) ... ok
+test_unbuilt (test_m2e_road.Roads.test_unbuilt) ... ok
+test_wrong_plot (test_m2e_road.Roads.test_wrong_plot) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 3.527s
+
+OK
+
+=== tests/test_m2f_profiles.py ===
+test_area_and_build (test_m2f_profiles.Profiles.test_area_and_build) ... ok
+test_civil_old_equivalence (test_m2f_profiles.Profiles.test_civil_old_equivalence) ... ok
+test_crash (test_m2f_profiles.Profiles.test_crash) ... ok
+test_disabled_actions (test_m2f_profiles.Profiles.test_disabled_actions) ... ok
+test_ghost_state (test_m2f_profiles.Profiles.test_ghost_state) ... ok
+test_idempotency (test_m2f_profiles.Profiles.test_idempotency) ... ok
+test_natural_map (test_m2f_profiles.Profiles.test_natural_map) ... ok
+test_natural_reference (test_m2f_profiles.Profiles.test_natural_reference) ... ok
+test_observe_no_mutation (test_m2f_profiles.Profiles.test_observe_no_mutation) ... ok
+test_outbox_isolation (test_m2f_profiles.Profiles.test_outbox_isolation) ... ok
+test_profile_identity_replay (test_m2f_profiles.Profiles.test_profile_identity_replay) ... ok
+test_schema (test_m2f_profiles.Profiles.test_schema) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.220s
+
+OK
+
+=== tests/test_m3a_access.py ===
+test_contract_knowledge_and_authority (test_m3a_access.AccessTests.test_contract_knowledge_and_authority) ... ok
+test_expiry (test_m3a_access.AccessTests.test_expiry) ... ok
+test_grant_context (test_m3a_access.AccessTests.test_grant_context) ... ok
+test_hidden_counterfactual (test_m3a_access.AccessTests.test_hidden_counterfactual) ... ok
+test_membership_no_office (test_m3a_access.AccessTests.test_membership_no_office) ... ok
+test_natural_and_malformed (test_m3a_access.AccessTests.test_natural_and_malformed) ... ok
+test_no_mutation_and_reference (test_m3a_access.AccessTests.test_no_mutation_and_reference) ... ok
+test_project_knowledge (test_m3a_access.AccessTests.test_project_knowledge) ... ok
+test_receipt_non_game_op (test_m3a_access.AccessTests.test_receipt_non_game_op) ... ok
+test_receipt_sanitized (test_m3a_access.AccessTests.test_receipt_sanitized) ... ok
+test_reissue_revoke (test_m3a_access.AccessTests.test_reissue_revoke) ... ok
+test_rotate (test_m3a_access.AccessTests.test_rotate) ... ok
+test_targets_and_scope (test_m3a_access.AccessTests.test_targets_and_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.244s
+
+OK
+
+=== tests/test_m3a_roles.py ===
+test_fresh_after_step (test_m3a_roles.RoleTests.test_fresh_after_step) ... ok
+test_hidden_noninterference (test_m3a_roles.RoleTests.test_hidden_noninterference) ... ok
+test_identity_missing (test_m3a_roles.RoleTests.test_identity_missing) ... ok
+test_named_not_extra_population (test_m3a_roles.RoleTests.test_named_not_extra_population) ... ok
+test_natural (test_m3a_roles.RoleTests.test_natural) ... ok
+test_observer_public_only (test_m3a_roles.RoleTests.test_observer_public_only) ... ok
+test_output_isolation (test_m3a_roles.RoleTests.test_output_isolation) ... ok
+test_own_scope (test_m3a_roles.RoleTests.test_own_scope) ... ok
+test_reference_equivalence (test_m3a_roles.RoleTests.test_reference_equivalence) ... ok
+test_role_denial (test_m3a_roles.RoleTests.test_role_denial) ... ok
+test_switch_read_only (test_m3a_roles.RoleTests.test_switch_read_only) ... ok
+test_unknown_not_zero (test_m3a_roles.RoleTests.test_unknown_not_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.291s
+
+OK
+
+=== tests/test_recovery.py ===
+test_checkpoint_tail_recovery (test_recovery.Recovery.test_checkpoint_tail_recovery) ... ok
+test_corrupt_journal_refused (test_recovery.Recovery.test_corrupt_journal_refused) ... ok
+test_existing_destination_refused (test_recovery.Recovery.test_existing_destination_refused) ... ok
+test_genesis_fallback (test_recovery.Recovery.test_genesis_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.036s
+
+OK

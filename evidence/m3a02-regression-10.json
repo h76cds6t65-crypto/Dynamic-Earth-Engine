@@ -1,0 +1,62 @@
+[
+  {
+    "module": "tests/test_m1e.py",
+    "exit": 0,
+    "count": 13,
+    "wall_s": 6.3790547449998485
+  },
+  {
+    "module": "tests/test_m1e_coastal.py",
+    "exit": 0,
+    "count": 20,
+    "wall_s": 1.6835163140003715
+  },
+  {
+    "module": "tests/test_m1e_rate.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 3.785043277999648
+  },
+  {
+    "module": "tests/test_m1e_reconstruction.py",
+    "exit": 0,
+    "count": 9,
+    "wall_s": 1.0679757959997005
+  },
+  {
+    "module": "tests/test_m1e_refinement.py",
+    "exit": 0,
+    "count": 15,
+    "wall_s": 1.7304338649992133
+  },
+  {
+    "module": "tests/test_m1e_sediment_replay.py",
+    "exit": 0,
+    "count": 8,
+    "wall_s": 0.9700546479998593
+  },
+  {
+    "module": "tests/test_m1e_spatial.py",
+    "exit": 0,
+    "count": 19,
+    "wall_s": 4.1934918500001
+  },
+  {
+    "module": "tests/test_m1e_transport_geometry.py",
+    "exit": 0,
+    "count": 9,
+    "wall_s": 1.3081588450004347
+  },
+  {
+    "module": "tests/test_m1e_wetdry.py",
+    "exit": 0,
+    "count": 10,
+    "wall_s": 2.7313036349996764
+  },
+  {
+    "module": "tests/test_m2a_villages.py",
+    "exit": 0,
+    "count": 21,
+    "wall_s": 3.5456650320002154
+  }
+]

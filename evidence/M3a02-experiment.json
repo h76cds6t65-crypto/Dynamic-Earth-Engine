@@ -1,0 +1,72 @@
+{
+  "committed_events": 256,
+  "contracts": 64,
+  "direct_median_ms": 0.881607,
+  "foreign_receipt": null,
+  "limitations": "same host, warm snapshot only; no DB or network timing; local fixture not general game security",
+  "lookups_per_trial": 1000,
+  "own_receipt": {
+    "key": "build-A-p0",
+    "object_id": "A-p0",
+    "op": "build",
+    "status": "ACTIVE",
+    "tick_ns": 0
+  },
+  "pairs": [
+    {
+      "direct": {
+        "digest": "5a065f613d9ba88c624f8e78f8101f76e26a3ac80e8378e65633ebc13c3d5317",
+        "ms": 0.888047
+      },
+      "reference": {
+        "digest": "5a065f613d9ba88c624f8e78f8101f76e26a3ac80e8378e65633ebc13c3d5317",
+        "ms": 23.189673
+      }
+    },
+    {
+      "direct": {
+        "digest": "5a065f613d9ba88c624f8e78f8101f76e26a3ac80e8378e65633ebc13c3d5317",
+        "ms": 0.849559
+      },
+      "reference": {
+        "digest": "5a065f613d9ba88c624f8e78f8101f76e26a3ac80e8378e65633ebc13c3d5317",
+        "ms": 23.096412
+      }
+    },
+    {
+      "direct": {
+        "digest": "5a065f613d9ba88c624f8e78f8101f76e26a3ac80e8378e65633ebc13c3d5317",
+        "ms": 0.881607
+      },
+      "reference": {
+        "digest": "5a065f613d9ba88c624f8e78f8101f76e26a3ac80e8378e65633ebc13c3d5317",
+        "ms": 23.240329
+      }
+    },
+    {
+      "direct": {
+        "digest": "5a065f613d9ba88c624f8e78f8101f76e26a3ac80e8378e65633ebc13c3d5317",
+        "ms": 0.845352
+      },
+      "reference": {
+        "digest": "5a065f613d9ba88c624f8e78f8101f76e26a3ac80e8378e65633ebc13c3d5317",
+        "ms": 22.989241
+      }
+    },
+    {
+      "direct": {
+        "digest": "5a065f613d9ba88c624f8e78f8101f76e26a3ac80e8378e65633ebc13c3d5317",
+        "ms": 1.064883
+      },
+      "reference": {
+        "digest": "5a065f613d9ba88c624f8e78f8101f76e26a3ac80e8378e65633ebc13c3d5317",
+        "ms": 23.357024
+      }
+    }
+  ],
+  "projects": 64,
+  "reduction_pct": 96.1982775695026,
+  "reference_median_ms": 23.189673,
+  "revocation_denied": true,
+  "world_digest_before_after": "0696d0053bbd035f306a09f5994e545675195b4c10bd8dcc921d22a6470793a3"
+}
