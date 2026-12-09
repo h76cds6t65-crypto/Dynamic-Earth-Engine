@@ -1,0 +1,15 @@
+test_cache_equivalence (test_m1e_wetdry.WetDry.test_cache_equivalence) ... ok
+test_exact_initial_and_final_mass (test_m1e_wetdry.WetDry.test_exact_initial_and_final_mass) ... ok
+test_exact_support_moves (test_m1e_wetdry.WetDry.test_exact_support_moves) ... ok
+test_floor_preserves_original (test_m1e_wetdry.WetDry.test_floor_preserves_original) ... ok
+test_front_threshold (test_m1e_wetdry.WetDry.test_front_threshold) ... ok
+test_inflow_matches_mass_change (test_m1e_wetdry.WetDry.test_inflow_matches_mass_change) ... ok
+test_invalid_inputs (test_m1e_wetdry.WetDry.test_invalid_inputs) ... ok
+test_mesh_convergence (test_m1e_wetdry.WetDry.test_mesh_convergence) ... ok
+test_nonnegative_and_conservation (test_m1e_wetdry.WetDry.test_nonnegative_and_conservation) ... ok
+test_rounding_bound_and_balance (test_m1e_wetdry.WetDry.test_rounding_bound_and_balance) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.834s
+
+OK

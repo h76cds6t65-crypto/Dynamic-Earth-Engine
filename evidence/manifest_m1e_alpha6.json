@@ -1,0 +1,185 @@
+{
+  "version": "M1e-alpha6",
+  "parent_commit": "5c8b4e9959b9d804e0f8d4509661f8f34000a324",
+  "parent_zip_sha256": "8aece5e0513e6134229e0dd0da155d46d4f065ca76ab63b823e69b16bb110581",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "command": "python -m tools.experiment_wetdry",
+  "tests": [
+    {
+      "module": "test_alpha2.py",
+      "exit": 0,
+      "count": 16,
+      "log_sha256": "4dee6ff0f35c8f08c139664be0bfc65a5ed8bdc0262c7961eb57461631c814ff",
+      "wall_s": 3.547393917000136
+    },
+    {
+      "module": "test_alpha3.py",
+      "exit": 0,
+      "count": 23,
+      "log_sha256": "79adb6c303a7316a8f00f4bd2aeefca515d2ea680626789abea9bf5a7dce8bc8",
+      "wall_s": 4.844901564999873
+    },
+    {
+      "module": "test_alpha4.py",
+      "exit": 0,
+      "count": 29,
+      "log_sha256": "0d3c030f85f8e1a9fa4756b31634eb8d537a785a4b5567f50b34ca236abac9e8",
+      "wall_s": 3.6512774679999893
+    },
+    {
+      "module": "test_alpha5.py",
+      "exit": 0,
+      "count": 17,
+      "log_sha256": "4a13472de2e70ad59e1956e0bcdfd8f390b57cdae1c281a5ad4f4cfe69e63919",
+      "wall_s": 3.388282134000292
+    },
+    {
+      "module": "test_m0.py",
+      "exit": 0,
+      "count": 16,
+      "log_sha256": "cb8218dfe08616475c0fb2458d77f704de5254c803c03262c547a3ae5b30e9ab",
+      "wall_s": 2.4846015900002385
+    },
+    {
+      "module": "test_m1b.py",
+      "exit": 0,
+      "count": 14,
+      "log_sha256": "dcc9b593f7e50b5ff26a27ecdccbcaa1aba27851770e739ac5e03ea83316b0e9",
+      "wall_s": 2.6601313520000076
+    },
+    {
+      "module": "test_m1c_surface.py",
+      "exit": 0,
+      "count": 14,
+      "log_sha256": "c871d3a22647997b280197a59b87554b2dd6fa1b8c36ebfb8b8b3ec563cd5406",
+      "wall_s": 1.1378403960002288
+    },
+    {
+      "module": "test_m1c_world.py",
+      "exit": 0,
+      "count": 18,
+      "log_sha256": "6aa1e3226d18551c59d9b3b51c95152673287041d6d2b3b020b5e59ceb325e31",
+      "wall_s": 4.4932771170001615
+    },
+    {
+      "module": "test_m1d_sediment.py",
+      "exit": 0,
+      "count": 10,
+      "log_sha256": "48dcc2d3ca6d4c69d87f675cac9220cfbe5369bde1fc5daeaf3106dbc002b184",
+      "wall_s": 0.8672908929997902
+    },
+    {
+      "module": "test_m1d_world.py",
+      "exit": 0,
+      "count": 14,
+      "log_sha256": "7ac9b3648189c79ab2486834685114f0ea9a31f6f20747202348fa0758cdc585",
+      "wall_s": 3.0647297240002445
+    },
+    {
+      "module": "test_m1e.py",
+      "exit": 0,
+      "count": 13,
+      "log_sha256": "8f7f01c16271b25d60d89ff924e41a9598f6ac0045f61c904236f7940ef8b5f7",
+      "wall_s": 6.745242397999846
+    },
+    {
+      "module": "test_m1e_coastal.py",
+      "exit": 0,
+      "count": 20,
+      "log_sha256": "d36a56f0c70aa8caf6adbb3028ba16ebadb33f0b0c1eb918392af57b7ca09d03",
+      "wall_s": 2.026293730999896
+    },
+    {
+      "module": "test_m1e_rate.py",
+      "exit": 0,
+      "count": 16,
+      "log_sha256": "840323fb25ea3ea73c0cf23bfc0ce6fb67a24a7dad7b5c463ada10acdd360eda",
+      "wall_s": 3.615676309999799
+    },
+    {
+      "module": "test_m1e_refinement.py",
+      "exit": 0,
+      "count": 15,
+      "log_sha256": "558af30620f1cacf850fced19ef76bb40bf803307d0f81f597120003171efede",
+      "wall_s": 1.790812146999997
+    },
+    {
+      "module": "test_m1e_spatial.py",
+      "exit": 0,
+      "count": 19,
+      "log_sha256": "50698e7da59970586de3af38258c85f225abd1b6f3eab4126e60e2cd9a2ef365",
+      "wall_s": 4.339648379000209
+    },
+    {
+      "module": "test_m1e_wetdry.py",
+      "exit": 0,
+      "count": 10,
+      "log_sha256": "a6b1e725c6c9086d6ac672f4d2a47462d080762ca3a4d877ccece57317558884",
+      "wall_s": 2.65711198300005
+    },
+    {
+      "module": "test_m2a_villages.py",
+      "exit": 0,
+      "count": 21,
+      "log_sha256": "26bcce7392a74b764ca48354f0535c6dc8c82f6e21f14fa80f4ce2ee19ab8cd8",
+      "wall_s": 4.153817229000197
+    },
+    {
+      "module": "test_m2b_logistics.py",
+      "exit": 0,
+      "count": 28,
+      "log_sha256": "8d150ec08523cbbf0665237fd8ec2f298202c4de609af41e907ed011a3194365",
+      "wall_s": 6.983967845999814
+    },
+    {
+      "module": "test_m2c_demography.py",
+      "exit": 0,
+      "count": 23,
+      "log_sha256": "bad53fa675bbc4ffad7d26eaebd35bd66a72bf754c3058043516896517495e87",
+      "wall_s": 3.9439716239999143
+    },
+    {
+      "module": "test_m2c_health.py",
+      "exit": 0,
+      "count": 24,
+      "log_sha256": "79c1e63576950c0bad05ef3d0d378877732416b5c64fb6e6462399c880f4cac1",
+      "wall_s": 6.788530483000159
+    },
+    {
+      "module": "test_m2d_land.py",
+      "exit": 0,
+      "count": 29,
+      "log_sha256": "c93a46a1c6dfc259cdc0e847df7608ab41bdad90484ac1d31e2c4f4993f43d23",
+      "wall_s": 4.481632894000086
+    },
+    {
+      "module": "test_m2e_road.py",
+      "exit": 0,
+      "count": 18,
+      "log_sha256": "44be5e3df8a8a4004dbf263ce093a7bb743b870c08594e1170c2577730bfa0fe",
+      "wall_s": 4.492760640999677
+    },
+    {
+      "module": "test_m2f_profiles.py",
+      "exit": 0,
+      "count": 12,
+      "log_sha256": "297dbc959fc9dfaffb056f51d1cbc986d18ed728f1c075715eb367f97cf639d3",
+      "wall_s": 3.344848236999951
+    },
+    {
+      "module": "test_recovery.py",
+      "exit": 0,
+      "count": 4,
+      "log_sha256": "f7323ffdbb579e28ef392800ced9bb4bf6a3befa807e870292d6e9fd00e6faf5",
+      "wall_s": 1.036976130000312
+    }
+  ],
+  "formal_E": "NOT_RUN",
+  "formal_PLAY": "NOT_RUN",
+  "source_hashes": {
+    "src/wetdry_reference.py": "d535265e2dac970a133279a4fc85febc79e65d643b31b8831e4ae1dec4d280df",
+    "tests/test_m1e_wetdry.py": "76c565c5d362b9cc5e975420143c549a40cab96d5c8313934e182dfb3165c659",
+    "tools/experiment_wetdry.py": "875805ff328e192b371b4230abdb52f417acf94dd3b7f0652eab245f6bca0c75"
+  }
+}
