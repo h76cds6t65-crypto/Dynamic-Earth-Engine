@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/data/engine_m0r01/tools/experiment_m0r01.py", line 90, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/engine_m0r01/tools/experiment_m0r01.py", line 89, in main
+    result=dict(fixture=exercise(root),benchmark=benchmark(root),python=sys.version,sqlite=sqlite3.sqlite_version,formal='NOT_RUN');print(json.dumps(result,indent=2))
+                        ~~~~~~~~^^^^^^
+  File "/mnt/data/engine_m0r01/tools/experiment_m0r01.py", line 34, in exercise
+    receipts.append(w.execute(actor,p,g));prefixes.append(a.snapshot(w))
+                    ~~~~~~~~~^^^^^^^^^^^
+  File "/mnt/data/engine_m0r01/src/m0_v19.py", line 102, in execute
+    s,r=apply(actor,p,prior); h=digest([prev,actor,p,r]); v=s['version']; rr=canonical(r)
+        ~~~~~^^^^^^^^^^^^^^^
+  File "/mnt/data/engine_m0r01/src/m0_v19.py", line 36, in apply
+    after,r=base.apply(actor,dict(p,**base.identity(profile)),owner);effects=r['effects'];after['delegations']=s['delegations'];s=after
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/engine_m0r01/src/m0_v18.py", line 123, in apply
+    effects.append(logistics.action(s,actor,op,a))
+                   ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/engine_m0r01/src/road_logistics.py", line 68, in action
+    need(set(a)=={'contract_id','seller','buyer','grain_g','price','expiry'},'offer fields');seller,buyer=a['seller'],a['buyer'];q,p,e=a['grain_g'],a['price'],a['expiry']
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/engine_m0r01/src/natural.py", line 13, in need
+    if not condition: raise Rejected(msg)
+                      ^^^^^^^^^^^^^^^^^^^
+src.m0.Rejected: offer fields

@@ -1,0 +1,18 @@
+test_changed_business_payload (test_m0r_recovery.RecoveryAudit.test_changed_business_payload) ... ok
+test_checkpoint_tamper (test_m0r_recovery.RecoveryAudit.test_checkpoint_tamper) ... ok
+test_conflicting_concurrent (test_m0r_recovery.RecoveryAudit.test_conflicting_concurrent) ... ok
+test_exact_duplicate_concurrent (test_m0r_recovery.RecoveryAudit.test_exact_duplicate_concurrent) ... ok
+test_extra_outbox (test_m0r_recovery.RecoveryAudit.test_extra_outbox) ... ok
+test_full_fault_matrix (test_m0r_recovery.RecoveryAudit.test_full_fault_matrix) ... ok
+test_journal_tamper (test_m0r_recovery.RecoveryAudit.test_journal_tamper) ... ok
+test_missing_outbox (test_m0r_recovery.RecoveryAudit.test_missing_outbox) ... ok
+test_old_lease_rejects_old_and_new_key (test_m0r_recovery.RecoveryAudit.test_old_lease_rejects_old_and_new_key) ... ok
+test_outbox_tamper (test_m0r_recovery.RecoveryAudit.test_outbox_tamper) ... ok
+test_readonly_equivalence (test_m0r_recovery.RecoveryAudit.test_readonly_equivalence) ... ok
+test_stale_version (test_m0r_recovery.RecoveryAudit.test_stale_version) ... ok
+test_unauthorized_worker (test_m0r_recovery.RecoveryAudit.test_unauthorized_worker) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 17.947s
+
+OK

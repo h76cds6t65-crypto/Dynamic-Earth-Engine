@@ -1,0 +1,224 @@
+[
+  {
+    "module": "tests/test_alpha2.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 3.1777175509996596
+  },
+  {
+    "module": "tests/test_alpha3.py",
+    "exit": 0,
+    "count": 23,
+    "wall_s": 4.032865929999389
+  },
+  {
+    "module": "tests/test_alpha4.py",
+    "exit": 0,
+    "count": 29,
+    "wall_s": 3.4063535730001604
+  },
+  {
+    "module": "tests/test_alpha5.py",
+    "exit": 0,
+    "count": 17,
+    "wall_s": 2.8094705839994276
+  },
+  {
+    "module": "tests/test_m0.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 2.2753770780000195
+  },
+  {
+    "module": "tests/test_m0r_recovery.py",
+    "exit": 0,
+    "count": 13,
+    "wall_s": 21.327238411999133
+  },
+  {
+    "module": "tests/test_m1b.py",
+    "exit": 0,
+    "count": 14,
+    "wall_s": 2.939969648999977
+  },
+  {
+    "module": "tests/test_m1c_surface.py",
+    "exit": 0,
+    "count": 14,
+    "wall_s": 1.1156473889986955
+  },
+  {
+    "module": "tests/test_m1c_world.py",
+    "exit": 0,
+    "count": 18,
+    "wall_s": 3.9482385060000524
+  },
+  {
+    "module": "tests/test_m1d_sediment.py",
+    "exit": 0,
+    "count": 10,
+    "wall_s": 0.9775051950000488
+  },
+  {
+    "module": "tests/test_m1d_world.py",
+    "exit": 0,
+    "count": 14,
+    "wall_s": 2.97925927399956
+  },
+  {
+    "module": "tests/test_m1e.py",
+    "exit": 0,
+    "count": 13,
+    "wall_s": 6.302703704999658
+  },
+  {
+    "module": "tests/test_m1e_coastal.py",
+    "exit": 0,
+    "count": 20,
+    "wall_s": 1.750534497999979
+  },
+  {
+    "module": "tests/test_m1e_rate.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 3.944588198000929
+  },
+  {
+    "module": "tests/test_m1e_reconstruction.py",
+    "exit": 0,
+    "count": 9,
+    "wall_s": 0.9211690169995563
+  },
+  {
+    "module": "tests/test_m1e_refinement.py",
+    "exit": 0,
+    "count": 15,
+    "wall_s": 1.7551781100009975
+  },
+  {
+    "module": "tests/test_m1e_sediment_replay.py",
+    "exit": 0,
+    "count": 8,
+    "wall_s": 1.0926139629991667
+  },
+  {
+    "module": "tests/test_m1e_spatial.py",
+    "exit": 0,
+    "count": 19,
+    "wall_s": 4.151495307000005
+  },
+  {
+    "module": "tests/test_m1e_transport_geometry.py",
+    "exit": 0,
+    "count": 9,
+    "wall_s": 1.1162042020005174
+  },
+  {
+    "module": "tests/test_m1e_wetdry.py",
+    "exit": 0,
+    "count": 10,
+    "wall_s": 2.894914817001336
+  },
+  {
+    "module": "tests/test_m2a_villages.py",
+    "exit": 0,
+    "count": 21,
+    "wall_s": 3.6796469040000375
+  },
+  {
+    "module": "tests/test_m2b_logistics.py",
+    "exit": 0,
+    "count": 28,
+    "wall_s": 6.073080260999632
+  },
+  {
+    "module": "tests/test_m2c_demography.py",
+    "exit": 0,
+    "count": 23,
+    "wall_s": 2.946378838001692
+  },
+  {
+    "module": "tests/test_m2c_health.py",
+    "exit": 0,
+    "count": 24,
+    "wall_s": 6.058594685000571
+  },
+  {
+    "module": "tests/test_m2d_land.py",
+    "exit": 0,
+    "count": 29,
+    "wall_s": 4.411496718999842
+  },
+  {
+    "module": "tests/test_m2e_road.py",
+    "exit": 0,
+    "count": 18,
+    "wall_s": 4.751733876999424
+  },
+  {
+    "module": "tests/test_m2f_profiles.py",
+    "exit": 0,
+    "count": 12,
+    "wall_s": 3.338159896000434
+  },
+  {
+    "module": "tests/test_m3a_access.py",
+    "exit": 0,
+    "count": 13,
+    "wall_s": 1.1051952889993117
+  },
+  {
+    "module": "tests/test_m3a_delegation.py",
+    "exit": 0,
+    "count": 18,
+    "wall_s": 4.554493580999406
+  },
+  {
+    "module": "tests/test_m3a_intents.py",
+    "exit": 0,
+    "count": 15,
+    "wall_s": 2.7487372659998073
+  },
+  {
+    "module": "tests/test_m3a_local_play.py",
+    "exit": 0,
+    "count": 19,
+    "wall_s": 2.098456375999376
+  },
+  {
+    "module": "tests/test_m3a_roles.py",
+    "exit": 0,
+    "count": 12,
+    "wall_s": 1.0753122919995803
+  },
+  {
+    "module": "tests/test_m3b_editor.py",
+    "exit": 0,
+    "count": 14,
+    "wall_s": 2.2637071179997292
+  },
+  {
+    "module": "tests/test_m3b_localization.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 2.404223142000774
+  },
+  {
+    "module": "tests/test_m3b_scenario.py",
+    "exit": 0,
+    "count": 17,
+    "wall_s": 1.8207111749998148
+  },
+  {
+    "module": "tests/test_m3c_admission.py",
+    "exit": 0,
+    "count": 15,
+    "wall_s": 2.6910603319993243
+  },
+  {
+    "module": "tests/test_recovery.py",
+    "exit": 0,
+    "count": 4,
+    "wall_s": 0.8903095179994125
+  }
+]
