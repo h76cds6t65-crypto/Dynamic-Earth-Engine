@@ -1,0 +1,80 @@
+[
+  {
+    "module": "tests/test_m1e.py",
+    "exit": 0,
+    "count": 13,
+    "wall_s": 6.580711065000287
+  },
+  {
+    "module": "tests/test_m1e_coastal.py",
+    "exit": 0,
+    "count": 20,
+    "wall_s": 1.8541426559986576
+  },
+  {
+    "module": "tests/test_m1e_rate.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 4.156202674001179
+  },
+  {
+    "module": "tests/test_m1e_reconstruction.py",
+    "exit": 0,
+    "count": 9,
+    "wall_s": 1.1997199399993406
+  },
+  {
+    "module": "tests/test_m1e_refinement.py",
+    "exit": 0,
+    "count": 15,
+    "wall_s": 1.921401405999859
+  },
+  {
+    "module": "tests/test_m1e_sediment_replay.py",
+    "exit": 0,
+    "count": 8,
+    "wall_s": 0.8680638340010773
+  },
+  {
+    "module": "tests/test_m1e_spatial.py",
+    "exit": 0,
+    "count": 19,
+    "wall_s": 4.295114759999706
+  },
+  {
+    "module": "tests/test_m1e_transport_geometry.py",
+    "exit": 0,
+    "count": 9,
+    "wall_s": 1.1990838120000262
+  },
+  {
+    "module": "tests/test_m1e_wetdry.py",
+    "exit": 0,
+    "count": 10,
+    "wall_s": 2.7278523950008093
+  },
+  {
+    "module": "tests/test_m2a_villages.py",
+    "exit": 0,
+    "count": 21,
+    "wall_s": 3.5601186499989126
+  },
+  {
+    "module": "tests/test_m2b_logistics.py",
+    "exit": 0,
+    "count": 28,
+    "wall_s": 6.234809173000031
+  },
+  {
+    "module": "tests/test_m2c_demography.py",
+    "exit": 0,
+    "count": 23,
+    "wall_s": 3.5023678620000283
+  },
+  {
+    "module": "tests/test_m2c_health.py",
+    "exit": 0,
+    "count": 24,
+    "wall_s": 5.993157471999439
+  }
+]

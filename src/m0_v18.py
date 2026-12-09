@@ -70,7 +70,7 @@ def invariant(s):
     natural.verify(s['natural'],s['tick']); land.verify(s['land'],s['natural'],s['tick']); villages.verify(s['civil'],s['natural'],s['tick'],s['trade'],s['land']); logistics.verify(s)
     for k,v in s['civil']['villages'].items():
         if logistics.jobs(s['trade'],k,s['tick']//villages.CYCLE*villages.CYCLE)>health.named_capacity(v['health']):fail('health named labor budget')
-def apply(actor,p,prior):
+def apply(actor,p,prior,*,_owned_irrigation=False):
     profile=prior['profile']; validate(actor,p,profile); s=json.loads(canonical(prior)); v=s['version']
     if p['expected_version']!=v or v>=MAX: fail('stale version')
     a=p['args']; op=p['op']; effects=[]
@@ -146,7 +146,7 @@ def apply(actor,p,prior):
         effects.append(natural.step(s['natural'],s['tick'],end,paved=land.paved(s['land'])))
         effects.extend(logistics.settle_due(s,end))
         if end==s['civil']['next_tick']:
-            effects.append(villages.cycle(s['civil'],s['natural'],end,s['trade'],s['land']))
+            effects.append(villages.cycle(s['civil'],s['natural'],end,s['trade'],s['land'],owned=_owned_irrigation))
         if 'proposals' in a:
             effects.extend(apply_flux(s,a['proposals'],end,REGISTRY,ACCOUNTS,FRAME,MAX))
         for eid,e in due:

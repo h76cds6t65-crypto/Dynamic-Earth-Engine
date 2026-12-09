@@ -1,0 +1,55 @@
+{
+  "events": [
+    {
+      "key": "fixture-0",
+      "receipt_hash": "0a27e1d0ec352147c4fed9dddc0fbb801e26dc67f7ac7ed0725104f3ff1dd68f",
+      "state_hash": "4c529dc61736271b9437b30e3e51c323baace8abf616425226cdf54fc5f0cf06"
+    },
+    {
+      "key": "fixture-1",
+      "receipt_hash": "fd2e50e9fbda1df7e90569718bf3f1ba66d3324cf7dc302422bf6691c23e24d0",
+      "state_hash": "2d288a21bf8ac3ff8308087609e497fed5f2709a9cd0187436713fb4ade784a1"
+    },
+    {
+      "key": "fixture-2",
+      "receipt_hash": "73a5ceb65dc3d90fab720d862cc939e5c97d0db07a0d7b6616680132a83f692d",
+      "state_hash": "e61108a4088f8be0fc3daf9d46944fbf4ab1bc26ff1fafe8275d826b69ffa064"
+    },
+    {
+      "key": "fixture-3",
+      "receipt_hash": "3855ea2c3ee7f2b19f71b17a668f1a375b0df5d1072c415798ff6c23dcb0e1f8",
+      "state_hash": "c644e78b8a7a51a1e6f5da831b6ccfbc8363d17e461ccba1fb1b7dfa222744e3"
+    },
+    {
+      "key": "fixture-4",
+      "receipt_hash": "2425105ac99c60cf0e268ba127ebf35ee2a1fdf38df452b5f3eae737e754da51",
+      "state_hash": "d0b8a51d9e5f825db5e2c0179c8039f1c13728b93e5ad9128774cf35f254cb0a"
+    },
+    {
+      "key": "fixture-5",
+      "receipt_hash": "53e323c2752c37fa4bed9613ff00bd7c68298f0d60d37c50f23cde385c6ef89c",
+      "state_hash": "f6e0513bed5ebc4ea2a94a4b5cc2a1ccc2f690933a44cdb027bb218eb849b755"
+    },
+    {
+      "key": "fixture-6",
+      "receipt_hash": "4deb7f31814ebd4b4138f44737c4c2cafb50ded62d111c09535d021d85b4ac81",
+      "state_hash": "3418561156c07af75ec6472ace73019caf2736133045f88c45196c2772cdd93b"
+    },
+    {
+      "key": "fixture-7",
+      "receipt_hash": "24ff89ab1654c85e47b9de0e92573fb2ca9dd6b5533582b38463011d4a814144",
+      "state_hash": "0dbfe663bc94ac0bc512f90dcc623a440653ab76a5c1945e10530a24e9e39ca6"
+    },
+    {
+      "key": "fixture-8",
+      "receipt_hash": "5c53748bad4c5aaf0239a7a2c4f20a5bd4e15e06c8021e291ee0284accf23d91",
+      "state_hash": "ad3fc29e89f8370c4376503835b4b161f8ef04a0ca823dafd78c102f0d026fd1"
+    }
+  ],
+  "final_hashes": {
+    "state": "ad3fc29e89f8370c4376503835b4b161f8ef04a0ca823dafd78c102f0d026fd1",
+    "journal": "2489c0490cf944abdd19d61b46b90879f375ef2acf49e066492dcf95c4c12e4a",
+    "outbox": "3a9c4bc977e24461256273ebcd00a3c17d92b77df101a691f0e8316050e01d1e",
+    "checkpoints": "d0577b59a3c7c4fe565626cf646a911c1ba83e1a9c234d2f152057f0ae5e301f"
+  }
+}

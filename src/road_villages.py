@@ -44,13 +44,23 @@ def allocate(demand,capacity):
     for k in sorted(demand,key=lambda k:(-(capacity*demand[k]%total),k))[:capacity-sum(result.values())]:result[k]+=1
     return result
 
-def cycle(c,n,tick,t,l):
+def _legacy_quote(n,tick):
+    stock=n['water_ng'][INTAKE]
+    return 0 if INTAKE in n['sea'] else max(0,stock-int(bool(n['suspended_ng'][INTAKE])))
+
+def _legacy_withdraw(n,q,used):
+    n['water_ng'][INTAKE]-=used;n['irrigation_out_ng']=bounded(n['irrigation_out_ng']+used)
+
+def cycle(c,n,tick,t,l,*,owned=False):
     need(tick==c['next_tick'],'civil deadline')
     hyd.verify(n,tick)
     # prior civil tick verification; natural time has already advanced to deadline.
     verify(c,n,tick-1,t,l)
-    sea=set(n['sea']);stock=n['water_ng'][INTAKE]
-    available=0 if INTAKE in sea else max(0,stock-int(bool(n['suspended_ng'][INTAKE])))
+    sea=set(n['sea'])
+    if owned:
+        from src import hyd_irrigation as irrigation
+        q=irrigation.quote(n,tick);available=q.available
+    else:q=available=_legacy_quote(n,tick)
     caps={k:health.capacity(v['health']) for k,v in c['villages'].items()}
     loads={k:trade.jobs(t,k,tick-CYCLE) for k in c['villages']}
     for k,v in c['villages'].items():need(loads[k]<=health.named_capacity(v['health']),'health named labor')
@@ -58,7 +68,8 @@ def cycle(c,n,tick,t,l):
     left,projects=land.progress(l,sea,{k:caps[k]-loads[k] for k in caps},tick)
     demand={k:min(left[k],land_before[k]['farm_slots']) for k in caps}
     shares=allocate(demand,available//WATER);used=sum(shares.values())*WATER
-    n['water_ng'][INTAKE]-=used;n['irrigation_out_ng']=bounded(n['irrigation_out_ng']+used)
+    if owned:irrigation.withdraw(n,q,used)
+    else:_legacy_withdraw(n,q,used)
     rows={}
     for k,v in c['villages'].items():
         harvested=shares[k]*FOOD;required=v['population']*FOOD;served=min(required,v['grain_g']+harvested-trade.reserved_grain(t,k))

@@ -108,3 +108,6 @@ Current schema19 candidate E009/E010/E290/E291 fault matrix: 9 transactions, 18 
 
 ### M0R-02-alpha1 (2026-12-09)
 Versioned trusted-host adapter for eight abstract stock/boundary paths, actual schema19 coupling transactions, strict owner/unit/frame/support/interval and version checks, exact replay and negative rollback. 618/618 local tests (38 modules, 17 new). `python -m tools.experiment_m0r02`; `python -m tools.test_m0r02 0 12` then `12 24` and `24 38`. Candidate only, not forced runtime boundary. Physical irrigation still directly mutates HYD fields from CIV cycle; next isolate HYD-owned application and audit full cross-domain registry. See docs/m0r02_fixture.md and docs/m0r02_gate_review.md. All formal E/PLAY NOT_RUN, E299 BLOCKED, original M1 failure retained.
+
+### M0R-03-alpha1 (2026-12-09)
+Schema19 selects the HYD-owned fixed-intake irrigation entry while preserving legacy schema17/18 behavior. Exact seven synthetic cycle comparisons, nine-event parent/current persistent comparisons, rollback and replay; 633 local tests in 39 modules. See `docs/m0r03_gate_review.md` and `evidence/M0R03-experiment.json`. Candidate evidence only; E299 remains BLOCKED. No physical law or convergence threshold changes.

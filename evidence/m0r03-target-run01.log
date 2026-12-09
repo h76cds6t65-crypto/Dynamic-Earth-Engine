@@ -1,0 +1,20 @@
+test_abundant (test_m0r_irrigation.Irrigation.test_abundant) ... ok
+test_detached_quote (test_m0r_irrigation.Irrigation.test_detached_quote) ... ok
+test_dry (test_m0r_irrigation.Irrigation.test_dry) ... ok
+test_flood (test_m0r_irrigation.Irrigation.test_flood) ... ok
+test_late_proposal_rollback (test_m0r_irrigation.Irrigation.test_late_proposal_rollback) ... ok
+test_legacy_db_replay (test_m0r_irrigation.Irrigation.test_legacy_db_replay) ... ok
+test_natural_profile_never_calls (test_m0r_irrigation.Irrigation.test_natural_profile_never_calls) ... ok
+test_overflow (test_m0r_irrigation.Irrigation.test_overflow) ... ok
+test_schema19_uses_hyd (test_m0r_irrigation.Irrigation.test_schema19_uses_hyd) ... ok
+test_shortage (test_m0r_irrigation.Irrigation.test_shortage) ... ok
+test_stale_and_forged (test_m0r_irrigation.Irrigation.test_stale_and_forged) ... ok
+test_subrecipe (test_m0r_irrigation.Irrigation.test_subrecipe) ... ok
+test_suspension_reserve (test_m0r_irrigation.Irrigation.test_suspension_reserve) ... ok
+test_wrong_amount (test_m0r_irrigation.Irrigation.test_wrong_amount) ... ok
+test_wrong_owner (test_m0r_irrigation.Irrigation.test_wrong_owner) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.958s
+
+OK
