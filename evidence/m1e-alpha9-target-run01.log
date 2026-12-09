@@ -1,0 +1,13 @@
+test_aggregation (test_m1e_sediment_replay.SedimentReplay.test_aggregation) ... ok
+test_cache_exact (test_m1e_sediment_replay.SedimentReplay.test_cache_exact) ... ok
+test_cross_parent (test_m1e_sediment_replay.SedimentReplay.test_cross_parent) ... ok
+test_dry_deposition (test_m1e_sediment_replay.SedimentReplay.test_dry_deposition) ... ok
+test_four_modes (test_m1e_sediment_replay.SedimentReplay.test_four_modes) ... ok
+test_full_exact (test_m1e_sediment_replay.SedimentReplay.test_full_exact) ... ok
+test_invalid_receipt (test_m1e_sediment_replay.SedimentReplay.test_invalid_receipt) ... ok
+test_metrics (test_m1e_sediment_replay.SedimentReplay.test_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.080s
+
+OK

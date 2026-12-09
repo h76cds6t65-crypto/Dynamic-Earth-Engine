@@ -1,0 +1,21 @@
+{
+  "parent": "b71d6da6b9b95f41da2bfa41d8dcbcece45ec2a8",
+  "parent_zip_sha256": "48ab1a26af888692390ac519d661df4d4fd48afb8f7a4b3535a6026eb7864c80",
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "fixture": "docs/m1e_alpha9_fixture.md",
+  "target": "8/8 PASS",
+  "regression": "449/449 same-host",
+  "formal": "NOT_RUN",
+  "candidate": "DIAGNOSTIC_ONLY",
+  "commands": [
+    "python -m tools.experiment_sediment_replay",
+    "python -m unittest discover -s tests -p test_m1e_sediment_replay.py -v"
+  ],
+  "sources": {
+    "src/sediment_replay.py": "481f90b5e6a31334ba0004858d73f7b1dacb7a63eab6381274230aa49dc1036b",
+    "tools/experiment_sediment_replay.py": "cbeff468f6354aceee53f7dd0465b414fda09d12b1f790e66eac6c78980dc2e0",
+    "tests/test_m1e_sediment_replay.py": "c30868404023ea9e8e7e53fe321cd27dd337162758d195c1063fe78c14b1aa85",
+    "docs/m1e_alpha9_fixture.md": "6d4b06d0db7b44752814500d32d4c2b14452e10fc6cc4908c810c0470efd94ed"
+  }
+}
