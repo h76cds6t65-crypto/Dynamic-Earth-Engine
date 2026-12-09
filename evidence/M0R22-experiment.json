@@ -1,0 +1,37 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "segments": 256,
+  "queries_per_pair": 4096,
+  "warm_pairs": [
+    {
+      "linear_ms": 93.829577,
+      "indexed_ms": 18.93447
+    },
+    {
+      "linear_ms": 53.876321,
+      "indexed_ms": 19.558121
+    },
+    {
+      "linear_ms": 51.834551,
+      "indexed_ms": 19.94396
+    },
+    {
+      "linear_ms": 50.114027,
+      "indexed_ms": 19.329451
+    },
+    {
+      "linear_ms": 54.8071,
+      "indexed_ms": 18.847836
+    }
+  ],
+  "median_ms": {
+    "linear_ms": 53.876321,
+    "indexed_ms": 19.329451
+  },
+  "local_roundtrips": 42,
+  "max_component_error_m": 4.539515430224128e-10,
+  "max_distance_error_m": 3.894911060342565e-10,
+  "max_basis_orthogonality_error": 3.3881317890172014e-21,
+  "scope": "same-host reference; mapping roundtrip only, no active runtime throughput or formal promotion"
+}

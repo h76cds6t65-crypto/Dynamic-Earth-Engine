@@ -1,0 +1,47 @@
+test_date_line_and_pole (test_m0r_frame_mapping.EarthTests.test_date_line_and_pole) ... ok
+test_exact_cosmic_fixture_retained (test_m0r_frame_mapping.EarthTests.test_exact_cosmic_fixture_retained) ... ok
+test_local_roundtrip_distance (test_m0r_frame_mapping.EarthTests.test_local_roundtrip_distance) ... ok
+test_reference_axes (test_m0r_frame_mapping.EarthTests.test_reference_axes) ... ok
+test_rejections (test_m0r_frame_mapping.EarthTests.test_rejections) ... ok
+test_deep_time_exact (test_m0r_frame_mapping.MappingTests.test_deep_time_exact) ... ok
+test_manifest_and_endpoints (test_m0r_frame_mapping.MappingTests.test_manifest_and_endpoints) ... ok
+test_mapping_identity (test_m0r_frame_mapping.MappingTests.test_mapping_identity) ... ok
+test_reject_gap_fraction_scale (test_m0r_frame_mapping.MappingTests.test_reject_gap_fraction_scale) ... ok
+test_sqlite_reopen (test_m0r_frame_mapping.MappingTests.test_sqlite_reopen) ... ok
+test_all_pair_inverse_composition (test_m0r_deep_frame.DeepFrameTests.test_all_pair_inverse_composition) ... ok
+test_analytic_velocity (test_m0r_deep_frame.DeepFrameTests.test_analytic_velocity) ... ok
+test_billion_year_order_reopen (test_m0r_deep_frame.DeepFrameTests.test_billion_year_order_reopen) ... ok
+test_boundaries (test_m0r_deep_frame.DeepFrameTests.test_boundaries) ... ok
+test_clock_reject (test_m0r_deep_frame.DeepFrameTests.test_clock_reject) ... ok
+test_cosmic_centimetre (test_m0r_deep_frame.DeepFrameTests.test_cosmic_centimetre) ... ok
+test_invalid_graph (test_m0r_deep_frame.DeepFrameTests.test_invalid_graph) ... ok
+test_rational_rotation (test_m0r_deep_frame.DeepFrameTests.test_rational_rotation) ... ok
+test_snapshot_mismatch_and_immutability (test_m0r_deep_frame.DeepFrameTests.test_snapshot_mismatch_and_immutability) ... ok
+test_sql_rejects_invalid_encodings (test_m0r_deep_frame.DeepFrameTests.test_sql_rejects_invalid_encodings) ... ok
+test_crash (test_m1e_spatial.Integration.test_crash) ... /mnt/data/m0r22/src/spatial.py:73: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fbdcc6d2b60>
+  reg[f'{name}/{k}']=dict(owner=owner,unit=unit,mutable=mutable,frame='local-static')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_event_boundary (test_m1e_spatial.Integration.test_event_boundary) ... ok
+test_no_migration (test_m1e_spatial.Integration.test_no_migration) ... ok
+test_recover (test_m1e_spatial.Integration.test_recover) ... ok
+test_replay (test_m1e_spatial.Integration.test_replay) ... ok
+test_adaptive_mass (test_m1e_spatial.Spatial.test_adaptive_mass) ... ok
+test_analytic_refinement (test_m1e_spatial.Spatial.test_analytic_refinement) ... ok
+test_basin (test_m1e_spatial.Spatial.test_basin) ... ok
+test_boundary_no_wrap (test_m1e_spatial.Spatial.test_boundary_no_wrap) ... ok
+test_cache_equivalence (test_m1e_spatial.Spatial.test_cache_equivalence) ... ok
+test_config_tamper (test_m1e_spatial.Spatial.test_config_tamper) ... ok
+test_dry_sill (test_m1e_spatial.Spatial.test_dry_sill) ... ok
+test_geometry (test_m1e_spatial.Spatial.test_geometry) ... ok
+test_initial_stock (test_m1e_spatial.Spatial.test_initial_stock) ... ok
+test_invalid_geometry (test_m1e_spatial.Spatial.test_invalid_geometry) ... ok
+test_lake_at_rest (test_m1e_spatial.Spatial.test_lake_at_rest) ... ok
+test_legacy_equivalence (test_m1e_spatial.Spatial.test_legacy_equivalence) ... ok
+test_sea_refine (test_m1e_spatial.Spatial.test_sea_refine) ... ok
+test_step_cap_atomic (test_m1e_spatial.Spatial.test_step_cap_atomic) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 4.340s
+
+OK
