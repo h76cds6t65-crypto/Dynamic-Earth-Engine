@@ -1,0 +1,102 @@
+{
+  "population": {
+    "events": [
+      {
+        "op": "build",
+        "receipt": "3c7e3379c6d919d4af28ca40ced719b4a349766aaa1ace4f74ae12f6fd33165d",
+        "state": "8fda10e13d12e5c04ede5c599edb6ace88abfef83ad90b7ac9300f5ce1f27af7"
+      },
+      {
+        "op": "step",
+        "receipt": "3ebfebe369e38b45e49cf227b51b1c56a19c5b341e3913fe42d8ddeceb4cd884",
+        "state": "f880ddda62d856197ed73ce7df335e86e4df1e3d5f89a5283772b4977677bc41"
+      },
+      {
+        "op": "migrate",
+        "receipt": "e8b4890714c96701da8b3954a537eb24ef13feba6eccb9e346e1859444458b2e",
+        "state": "37bfd93a8245a8525a7e32ea2c1b1b23111ba2210d322cc90516ff0e3c93e355"
+      },
+      {
+        "op": "birth",
+        "receipt": "e1029709e63c8ec6fe9f67cc0eac8b0b5a39fc528c6ce224f20f2865b69db4e1",
+        "state": "a9431bce0b6d2924354877c005e15da6d46b632ace8179bb9c76f8322db98f1b"
+      },
+      {
+        "op": "mature",
+        "receipt": "b9605386d6cfbca5c825c7e0852cff595fc2fa2c2c6377cc97352842d6a55420",
+        "state": "f038e4ae262f884e9d010365fb6e2f9639bb72813cd382ffe904a9b39590ede0"
+      },
+      {
+        "op": "death",
+        "receipt": "94b86df672ecd18af4a5950060ea1a1f3ca9f4c39ba22922cdcb1d84c741cb4d",
+        "state": "671c7ad68d39dac2150aee1c53bc25d16fcc3f2f0769955c05785a1ed48ebf2e"
+      },
+      {
+        "op": "step",
+        "receipt": "d77920bfba7a1e58b5bb6dead209bd8a44f2ee8845242c0912a67c19d89b8ff3",
+        "state": "c13812ad9829a1dc5817f606696ce26a1457f71d9032a8f3b2ea6d3514d76f6a"
+      }
+    ],
+    "final": {
+      "state": "c13812ad9829a1dc5817f606696ce26a1457f71d9032a8f3b2ea6d3514d76f6a",
+      "journal": "ca3c995e7ce0619f33a801f2845e1b997e5c0b18eca8310ffe6a5968963a7265",
+      "outbox": "1e32b03e9e3c7a14d20b1ce8dca38fb22c743b21861d3918349036a6fa8f7479",
+      "checkpoints": "a74b097a45ac8a0fd65aa3b3f8166529b2fd64ee894e821628a41f50b9ba9713"
+    }
+  },
+  "flood": {
+    "events": [
+      {
+        "op": "build",
+        "receipt": "338f6042f8ec65ca6cf66e630e8dc0f95fd2546ff6e3f72cf33967e5de3f267c",
+        "state": "30ece7d02c3df361f3856d244fc3e55efe440c8210fdde71b4bcd20bc6e38b36"
+      },
+      {
+        "op": "sea_level",
+        "receipt": "6fdd90e3837417f6e82b6acc74ec45251de2fe169d0741ae4df3e1abfabe5daf",
+        "state": "c49598dd1d0d702beb307586dd49d153965be633aadbdd855a3657b86e58332b"
+      },
+      {
+        "op": "step",
+        "receipt": "bd2727c573c2ccae6ebe340aea625af2af8c96a4b62c93cc6c7ee986b5d38acc",
+        "state": "f35143d7ee4245814b86d6e3a80645b81276756f09eda3855bb84fd9651ac1fc"
+      },
+      {
+        "op": "step",
+        "receipt": "dd3f1a2cbd0d59fc2047aac76b98c0e90e0dafb246fde81c4f2e6f87a2e18ad1",
+        "state": "3668d365f26e8383181d5231b6e216f8aa25f062bb6e7ddb5c3e696e2e493e8a"
+      },
+      {
+        "op": "step",
+        "receipt": "78c6d4caca993958f484329d3b5fcf490351a884da711383ee926ee04dddb74e",
+        "state": "ddc5c5511b05f2766250bef6c52bf1260d0a7c3e364c01c8de01dbd1eb55ecab"
+      },
+      {
+        "op": "step",
+        "receipt": "a2d7995d8d815b5e8f72fc1003aaf6e17ef114f98d87451d8b1d10ce2bd4c9fb",
+        "state": "a9646f29aeef8f5e680fbe2254231278fdedc8002fedbba42f6f466e625354ae"
+      },
+      {
+        "op": "sea_level",
+        "receipt": "3598f2fab570677de43c65fad7c26e3ec068b539596506bc172e1ad92979917b",
+        "state": "d9a24a2d3fed5a378595b845dc75c48e4dec9e732407c96377cddd921f802824"
+      },
+      {
+        "op": "build",
+        "receipt": "e36aedb75deede94cf376036e5bc7a3ba7cdcc321b4ac43876d9ce7cf6c5c389",
+        "state": "57541ccadf99461c47bce93b5b5e940e182fd9e46bd661a370238533a53fd43a"
+      },
+      {
+        "op": "cancel_build",
+        "receipt": "57c9ec70e6b44801113111506682242d52acc6ee18ae26a26c50b5858500777d",
+        "state": "c41e66ea5d08dbe58315bf6ffbafa55b15e2115ddf63b9cccc4ede9abd3896f2"
+      }
+    ],
+    "final": {
+      "state": "c41e66ea5d08dbe58315bf6ffbafa55b15e2115ddf63b9cccc4ede9abd3896f2",
+      "journal": "3ffd3e0dc5f3b141ee2935cb3ffba0339776e126078118ab930f0a636a7e9646",
+      "outbox": "68287594fad652f163ca75f40e534ee6c375d00fcf40a841695b85d64bb56774",
+      "checkpoints": "57c2b73e741c77e66548d6d50b7d21d27842e790c7542193234d9b18343a62b4"
+    }
+  }
+}

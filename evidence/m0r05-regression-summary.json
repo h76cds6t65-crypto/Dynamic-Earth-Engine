@@ -1,0 +1,248 @@
+[
+  {
+    "module": "tests/test_alpha2.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 5.368201347999957
+  },
+  {
+    "module": "tests/test_alpha3.py",
+    "exit": 0,
+    "count": 23,
+    "wall_s": 8.282005057000106
+  },
+  {
+    "module": "tests/test_alpha4.py",
+    "exit": 0,
+    "count": 29,
+    "wall_s": 6.726318825999897
+  },
+  {
+    "module": "tests/test_alpha5.py",
+    "exit": 0,
+    "count": 17,
+    "wall_s": 5.33652167199989
+  },
+  {
+    "module": "tests/test_m0.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 4.228734552000105
+  },
+  {
+    "module": "tests/test_m0r_grain.py",
+    "exit": 0,
+    "count": 8,
+    "wall_s": 12.111500310999872
+  },
+  {
+    "module": "tests/test_m0r_irrigation.py",
+    "exit": 0,
+    "count": 15,
+    "wall_s": 7.079697014000203
+  },
+  {
+    "module": "tests/test_m0r_land_population.py",
+    "exit": 0,
+    "count": 8,
+    "wall_s": 2.9523047479999605
+  },
+  {
+    "module": "tests/test_m0r_owner.py",
+    "exit": 0,
+    "count": 17,
+    "wall_s": 5.171726325999998
+  },
+  {
+    "module": "tests/test_m0r_recovery.py",
+    "exit": 0,
+    "count": 13,
+    "wall_s": 34.87298854699998
+  },
+  {
+    "module": "tests/test_m1b.py",
+    "exit": 0,
+    "count": 14,
+    "wall_s": 3.700709593000056
+  },
+  {
+    "module": "tests/test_m1c_surface.py",
+    "exit": 0,
+    "count": 14,
+    "wall_s": 1.404144438000003
+  },
+  {
+    "module": "tests/test_m1c_world.py",
+    "exit": 0,
+    "count": 18,
+    "wall_s": 5.670431626999971
+  },
+  {
+    "module": "tests/test_m1d_sediment.py",
+    "exit": 0,
+    "count": 10,
+    "wall_s": 1.5006937350001408
+  },
+  {
+    "module": "tests/test_m1d_world.py",
+    "exit": 0,
+    "count": 14,
+    "wall_s": 4.307184632999906
+  },
+  {
+    "module": "tests/test_m1e.py",
+    "exit": 0,
+    "count": 13,
+    "wall_s": 12.06149405699989
+  },
+  {
+    "module": "tests/test_m1e_coastal.py",
+    "exit": 0,
+    "count": 20,
+    "wall_s": 2.5588418179997916
+  },
+  {
+    "module": "tests/test_m1e_rate.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 4.961365026000067
+  },
+  {
+    "module": "tests/test_m1e_reconstruction.py",
+    "exit": 0,
+    "count": 9,
+    "wall_s": 1.0994932890000655
+  },
+  {
+    "module": "tests/test_m1e_refinement.py",
+    "exit": 0,
+    "count": 15,
+    "wall_s": 2.4425714270000753
+  },
+  {
+    "module": "tests/test_m1e_sediment_replay.py",
+    "exit": 0,
+    "count": 8,
+    "wall_s": 1.4437425270000404
+  },
+  {
+    "module": "tests/test_m1e_spatial.py",
+    "exit": 0,
+    "count": 19,
+    "wall_s": 5.977793431999999
+  },
+  {
+    "module": "tests/test_m1e_transport_geometry.py",
+    "exit": 0,
+    "count": 9,
+    "wall_s": 1.8107782300000963
+  },
+  {
+    "module": "tests/test_m1e_wetdry.py",
+    "exit": 0,
+    "count": 10,
+    "wall_s": 4.7620475060000445
+  },
+  {
+    "module": "tests/test_m2a_villages.py",
+    "exit": 0,
+    "count": 21,
+    "wall_s": 5.601489503000039
+  },
+  {
+    "module": "tests/test_m2b_logistics.py",
+    "exit": 0,
+    "count": 28,
+    "wall_s": 8.280034110000088
+  },
+  {
+    "module": "tests/test_m2c_demography.py",
+    "exit": 0,
+    "count": 23,
+    "wall_s": 5.841239395000002
+  },
+  {
+    "module": "tests/test_m2c_health.py",
+    "exit": 0,
+    "count": 24,
+    "wall_s": 9.963871689999905
+  },
+  {
+    "module": "tests/test_m2d_land.py",
+    "exit": 0,
+    "count": 29,
+    "wall_s": 6.285711411000193
+  },
+  {
+    "module": "tests/test_m2e_road.py",
+    "exit": 0,
+    "count": 18,
+    "wall_s": 7.047837092999998
+  },
+  {
+    "module": "tests/test_m2f_profiles.py",
+    "exit": 0,
+    "count": 12,
+    "wall_s": 5.125819728000124
+  },
+  {
+    "module": "tests/test_m3a_access.py",
+    "exit": 0,
+    "count": 13,
+    "wall_s": 1.2588769150002008
+  },
+  {
+    "module": "tests/test_m3a_delegation.py",
+    "exit": 0,
+    "count": 18,
+    "wall_s": 7.391956555999968
+  },
+  {
+    "module": "tests/test_m3a_intents.py",
+    "exit": 0,
+    "count": 15,
+    "wall_s": 4.397171108000066
+  },
+  {
+    "module": "tests/test_m3a_local_play.py",
+    "exit": 0,
+    "count": 19,
+    "wall_s": 3.504890510999985
+  },
+  {
+    "module": "tests/test_m3a_roles.py",
+    "exit": 0,
+    "count": 12,
+    "wall_s": 1.8439332929999637
+  },
+  {
+    "module": "tests/test_m3b_editor.py",
+    "exit": 0,
+    "count": 14,
+    "wall_s": 3.873099687999911
+  },
+  {
+    "module": "tests/test_m3b_localization.py",
+    "exit": 0,
+    "count": 16,
+    "wall_s": 4.079010919000211
+  },
+  {
+    "module": "tests/test_m3b_scenario.py",
+    "exit": 0,
+    "count": 17,
+    "wall_s": 3.2179503370000475
+  },
+  {
+    "module": "tests/test_m3c_admission.py",
+    "exit": 0,
+    "count": 15,
+    "wall_s": 3.3953629379998347
+  },
+  {
+    "module": "tests/test_recovery.py",
+    "exit": 0,
+    "count": 4,
+    "wall_s": 1.0047631550000915
+  }
+]

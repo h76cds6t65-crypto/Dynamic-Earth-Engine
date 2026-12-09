@@ -1,0 +1,3 @@
+# M0R-05-alpha1 — 2026-12-09
+父提交 a0a53625636116ae9346fdc4d5f806da13165e59，schema19。M0R04 缺少的25模組407測試已通過，與原234合計641，分批而非單次。M0R05 MAP建築進度和CIV人口事件入口完成；41模組649測試通過（含8新）；16個新舊交易事件回執、持久狀態與最終/重開指紋相同。未完成：E049 分區等價、E281 優先與衝突、E283/E284 深時間/座標，其他所有權與 LC07 獨立環境。按 v0.11 先正確後優化；下一步 E049/E281 有限候選與測試，先確認相依條件，不跳過 M1 收斂失敗。原331 E/13 PLAY NOT_RUN，E299 BLOCKED。
+測試：python -m unittest discover -s tests -p test_m0r_land_population.py -v；python -m tools.experiment_m0r05；python -m tools.benchmark_m0r05。完整原始日誌在 evidence/m0r05-regression，父版本補測在 evidence/m0r04-completion。ZIP 外部 SHA 由固定入口提供；本檔不包含其自身所在 ZIP 的 SHA（避免循環）。發布狀態以遠端 handoff/LATEST.json 為準。

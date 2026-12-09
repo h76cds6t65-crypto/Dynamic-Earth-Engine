@@ -1,0 +1,24 @@
+{
+  "rows": 4,
+  "iterations": 10000,
+  "paired_trials": 5,
+  "deepcopy_ms": [
+    154.086084,
+    144.604033,
+    146.802198,
+    145.855131,
+    146.852008
+  ],
+  "scalar_rows_ms": [
+    9.642127,
+    4.970316,
+    4.938126,
+    4.92126,
+    5.004213
+  ],
+  "median_deepcopy_ms": 146.802198,
+  "median_scalar_ms": 4.970316,
+  "reduction_percent": 96.61427685163133,
+  "digest": "f00a88ae985cac1537179035746479b87972c8c92e2ea1a18aca02b98c547233",
+  "scope": "same-host copy only; not engine speed"
+}

@@ -70,7 +70,7 @@ def invariant(s):
     natural.verify(s['natural'],s['tick']); land.verify(s['land'],s['natural'],s['tick']); villages.verify(s['civil'],s['natural'],s['tick'],s['trade'],s['land']); logistics.verify(s)
     for k,v in s['civil']['villages'].items():
         if logistics.jobs(s['trade'],k,s['tick']//villages.CYCLE*villages.CYCLE)>health.named_capacity(v['health']):fail('health named labor budget')
-def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False):
+def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land=False,_owned_population=False):
     profile=prior['profile']; validate(actor,p,profile); s=json.loads(canonical(prior)); v=s['version']
     if p['expected_version']!=v or v>=MAX: fail('stale version')
     a=p['args']; op=p['op']; effects=[]
@@ -128,7 +128,9 @@ def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False):
             dest=a.get('destination');q=a.get('count')
             if type(dest) is str and dest in land.ACTORS and type(q) is int and q>0:
                 if s['civil']['villages'][dest]['population']+q>land.summary(s['land'],s['natural']['sea'])[dest]['housing']:fail('insufficient dry housing')
-        effects.append(demography.action(s,actor,op,a,villages.CYCLE))
+        if _owned_population:
+            effects.append(demography.owned_action(s['civil']['villages'],tuple(s['natural']['sea']),s['tick'],actor,op,a,villages.CYCLE,{k:x[0] for k,x in villages.SPEC.items()}))
+        else:effects.append(demography.action(s,actor,op,a,villages.CYCLE))
     elif op=='sea_level':
         exact(a,('level_mm',))
         if actor!='coordinator': fail('coordinator required')
@@ -146,7 +148,7 @@ def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False):
         effects.append(natural.step(s['natural'],s['tick'],end,paved=land.paved(s['land'])))
         effects.extend(logistics.settle_due(s,end,owned_grain=_owned_grain))
         if end==s['civil']['next_tick']:
-            effects.append(villages.cycle(s['civil'],s['natural'],end,s['trade'],s['land'],owned=_owned_irrigation))
+            effects.append(villages.cycle(s['civil'],s['natural'],end,s['trade'],s['land'],owned=_owned_irrigation,owned_land=_owned_land))
         if 'proposals' in a:
             effects.extend(apply_flux(s,a['proposals'],end,REGISTRY,ACCOUNTS,FRAME,MAX))
         for eid,e in due:

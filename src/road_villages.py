@@ -51,7 +51,7 @@ def _legacy_quote(n,tick):
 def _legacy_withdraw(n,q,used):
     n['water_ng'][INTAKE]-=used;n['irrigation_out_ng']=bounded(n['irrigation_out_ng']+used)
 
-def cycle(c,n,tick,t,l,*,owned=False):
+def cycle(c,n,tick,t,l,*,owned=False,owned_land=False):
     need(tick==c['next_tick'],'civil deadline')
     hyd.verify(n,tick)
     # prior civil tick verification; natural time has already advanced to deadline.
@@ -65,7 +65,9 @@ def cycle(c,n,tick,t,l,*,owned=False):
     loads={k:trade.jobs(t,k,tick-CYCLE) for k in c['villages']}
     for k,v in c['villages'].items():need(loads[k]<=health.named_capacity(v['health']),'health named labor')
     land_before=land.summary(l,sea)
-    left,projects=land.progress(l,sea,{k:caps[k]-loads[k] for k in caps},tick)
+    budget={k:caps[k]-loads[k] for k in caps}
+    if owned_land:left,projects=land.progress_owned(l,n,budget,tick)
+    else:left,projects=land.progress(l,sea,budget,tick)
     demand={k:min(left[k],land_before[k]['farm_slots']) for k in caps}
     shares=allocate(demand,available//WATER);used=sum(shares.values())*WATER
     if owned:irrigation.withdraw(n,q,used)

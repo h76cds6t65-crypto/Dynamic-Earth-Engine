@@ -91,3 +91,18 @@ def paved(l):
     return frozenset(r['plot'] for r in l['projects'].values() if r['kind']=='road' and r['status']=='COMPLETE')
 def road_access(l,sea):
     return ROAD_CELLS<=paved(l) and not (ROAD_CELLS & set(sea))
+
+
+def progress_owned(l,n,budget,tick):
+    """MAP staged construction update; natural state is a read-only input."""
+    need(type(tick) is int and tick>0 and tick%CYCLE==0,'MAP deadline')
+    need(type(budget) is dict and set(budget)==set(ACTORS),'MAP labor budget keys')
+    for value in budget.values():bounded(value)
+    verify(l,n,tick-1)
+    # Validated project rows contain scalar values only; parcel registry is read-only.
+    staged=dict(l,projects={k:dict(r) for k,r in l['projects'].items()})
+    left,events=progress(staged,n['sea'],budget,tick)
+    verify(staged,n,tick)
+    need(all(0<=left[k]<=budget[k] for k in ACTORS),'MAP labor remainder')
+    l['projects']=staged['projects']
+    return left,events

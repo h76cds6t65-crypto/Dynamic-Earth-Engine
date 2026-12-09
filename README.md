@@ -114,3 +114,6 @@ Schema19 selects the HYD-owned fixed-intake irrigation entry while preserving le
 
 ### M0R-04-alpha1 (2026-12-09)
 Schema19 candidate CIV-owned staged grain adjustment for dispatch/delivery including delegated dispatch; legacy defaults unchanged. 8 new tests + 226 completed historical regression tests = 234 current successes; full regression incomplete (one batch timed out). 23 parent/current event fingerprints and final/reopen evidence equal. See `docs/m0r04_fixture.md`, `docs/m0r04_field_audit.md`, `docs/m0r04_gate_review.md`, and `evidence/M0R04-current.json` in the full local archive. No new speed claim; formal E/PLAY NOT_RUN, E299 BLOCKED, M1 failure retained.
+
+### M0R-05-alpha1 (2026-12-09)
+Schema19 staged MAP construction progress and CIV demography; 649 tests across 41 completed modules, 16 parent/current events exactly equivalent. Parent M0R04 now 641 tests completed across separate runs. `docs/m0r05_gate_review.md`, `docs/m0r05_fixture.md`, `tools/experiment_m0r05.py`, `tools/benchmark_m0r05.py`; full local raw evidence in archive. Fixed recovery entry: https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/handoff. Formal E/PLAY unchanged, E299 BLOCKED, original M1 failure retained.

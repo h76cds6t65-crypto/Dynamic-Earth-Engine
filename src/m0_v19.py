@@ -33,7 +33,7 @@ def apply(actor,p,prior):
             end=base.tick(a.get('to'));due=d.due_rows(s['delegations'],end)
             if any(x[0]<end for x in due):fail('split at delegation boundary')
         owner={k:x for k,x in s.items() if k!='delegations'}
-        after,r=base.apply(actor,dict(p,**base.identity(profile)),owner,_owned_irrigation=True,_owned_grain=True);effects=r['effects'];after['delegations']=s['delegations'];s=after
+        after,r=base.apply(actor,dict(p,**base.identity(profile)),owner,_owned_irrigation=True,_owned_grain=True,_owned_land=True,_owned_population=True);effects=r['effects'];after['delegations']=s['delegations'];s=after
         if op=='rotate':
             for k in sorted(s['delegations']):
                 if any(a['status']=='PENDING' for a in s['delegations'][k]['actions']):effects.append(d.revoke(s,'admin',k))
