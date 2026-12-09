@@ -259,7 +259,7 @@
       "scope": "selected tests, no double count, not full suite"
     }
   },
-  "next": "Resume pinned M0R35 rotation WIP; conservative vector face reconstruction with cross slope and dry-sill safeguards, own-PDE independent reference (not axis law), stability and rotation checks; snapshot/time tools and paired separate-site data intake under 60/30/10. Keep prior failures and M0R34 verified pointer. No formal gate bypass.",
+  "next": "First evaluate mature hydrodynamic methods, versions/licenses and reproducible benchmarks (ANUGA/HEC-RAS/SWASHES/hydrostatic reconstruction); build bounded offline comparison adapter with equation/domain-matched independent reference. Preserve pinned M0R35 rotation WIP, then choose conservative vector reconstruction or suitable mature shallow-water candidate on evidence. Continue snapshot/time tools and paired separate-site observations under 60/30/10. No promotion/gate bypass.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
@@ -280,6 +280,12 @@
       "date": "2026-12-09",
       "status": "USER_CONFIRMED_POLICY",
       "scope": "four-layer validation; preregistered quality/domain screening; separate calibration and holdout; macro distribution and extremes; no gate bypass"
+    },
+    "scientific_model_reuse": {
+      "path": "SCIENTIFIC_MODEL_REUSE.md",
+      "date": "2026-12-09",
+      "status": "USER_CONFIRMED_POLICY",
+      "scope": "autonomous authority; mature science and licensed references; versioned offline comparison; multi-cost solvers subject to conservation, applicability and independent validation"
     }
   }
 }

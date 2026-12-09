@@ -28,3 +28,10 @@ After finding direction failure, registered additional plane-vector protocol bef
 `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=tests:. python -m unittest -v test_m0r_sheet_rotation test_m0r_sheet_sensitivity test_m0r_dynamic_manning test_m0r_uniform_flow test_m0r_macro_flow` 34/34 pass (7 new+27 historical, five modules). Not full regression. No benchmark/speedup claim. No new observation acquisition, formal L3/L4 NOT_RUN, no solver activation/schema/runtime change or formal promotion. Original M1 15.7249% and M0R28 18.5102% FAIL, 331 E/13 PLAY NOT_RUN, 44 open/E299 BLOCKED, LC07/E049/E281 and other gaps preserved. M0R34 remains latest_verified. Next: conservative vector face reconstruction with cross slope and dry-sill safeguards; rerun independent reference matching its own PDE (not old axis law); snapshot/time tools and paired separate-site data intake under 60/30/10. No main/force push.
 
 Recovery: all 34 selected tests rerun successfully; cumulative WIP3 checksum verified 26/26 and library duplicate-safe readback byte-identical. Original archive was not overwritten.
+
+
+---
+
+# 2026-12-09 使用者確認的研究策略更新
+詳見 SCIENTIFIC_MODEL_REUSE.md。First evaluate mature hydrodynamic methods, versions/licenses and reproducible benchmarks (ANUGA/HEC-RAS/SWASHES/hydrostatic reconstruction); build bounded offline comparison adapter with equation/domain-matched independent reference. Preserve pinned M0R35 rotation WIP, then choose conservative vector reconstruction or suitable mature shallow-water candidate on evidence. Continue snapshot/time tools and paired separate-site observations under 60/30/10. No promotion/gate bypass.
+本次政策提交不新增物理測試或變更已驗證/WIP 指標。
