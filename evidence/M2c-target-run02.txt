@@ -1,0 +1,29 @@
+test_100_equivalence (test_m2c_health.Cohorts.test_100_equivalence) ... ok
+test_initial_named_subset (test_m2c_health.Cohorts.test_initial_named_subset) ... ok
+test_invalid_counts (test_m2c_health.Cohorts.test_invalid_counts) ... ok
+test_invalid_feeding (test_m2c_health.Cohorts.test_invalid_feeding) ... ok
+test_large_cohort (test_m2c_health.Cohorts.test_large_cohort) ... ok
+test_need_priority (test_m2c_health.Cohorts.test_need_priority) ... ok
+test_recovery_cap (test_m2c_health.Cohorts.test_recovery_cap) ... ok
+test_starvation_floor (test_m2c_health.Cohorts.test_starvation_floor) ... ok
+test_tie_rotation (test_m2c_health.Cohorts.test_tie_rotation) ... ok
+test_baseline_feedback (test_m2c_health.HealthWorld.test_baseline_feedback) ... ok
+test_capacity_tamper (test_m2c_health.HealthWorld.test_capacity_tamper) ... ok
+test_crash (test_m2c_health.HealthWorld.test_crash) ... ok
+test_flood_floor (test_m2c_health.HealthWorld.test_flood_floor) ... ok
+test_health_guard_on_reserved_food (test_m2c_health.HealthWorld.test_health_guard_on_reserved_food) ... ok
+test_health_loading_budget (test_m2c_health.HealthWorld.test_health_loading_budget) ... ok
+test_initial_population (test_m2c_health.HealthWorld.test_initial_population) ... ok
+test_joint_labor (test_m2c_health.HealthWorld.test_joint_labor) ... ok
+test_late_failure_rollback (test_m2c_health.HealthWorld.test_late_failure_rollback) ... ok
+test_no_midcycle_health (test_m2c_health.HealthWorld.test_no_midcycle_health) ... ok
+test_old_schema_refused (test_m2c_health.HealthWorld.test_old_schema_refused) ... ok
+test_population_tamper (test_m2c_health.HealthWorld.test_population_tamper) ... ok
+test_recession_recovery (test_m2c_health.HealthWorld.test_recession_recovery) ... ok
+test_replay_recovery (test_m2c_health.HealthWorld.test_replay_recovery) ... ok
+test_trade_payment_conserved (test_m2c_health.HealthWorld.test_trade_payment_conserved) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 5.008s
+
+OK

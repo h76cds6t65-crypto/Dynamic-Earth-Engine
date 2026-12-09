@@ -1,0 +1,4169 @@
+{
+  "scenarios": [
+    {
+      "mode": "baseline",
+      "history": [
+        {
+          "op": "step",
+          "tick_ns": 250000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 13,
+              "harvest_g": 4,
+              "consumed_g": 3,
+              "shortage_g": 0,
+              "work_ns": 400000000,
+              "capacity_slots": 6,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 5,
+              "harvest_g": 5,
+              "consumed_g": 4,
+              "shortage_g": 0,
+              "work_ns": 500000000,
+              "capacity_slots": 8,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "d721824c191929dcbfe382a615edc289fee311322f0e2e42e60ddf572e79cdfa",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 250000000,
+              "water_sink_ng": 18000000000,
+              "dry_biomass_source_g": 9,
+              "food_sink_g": 7,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 4,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 400000000,
+                  "irrigation_ng": 8000000000,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 5,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 500000000,
+                  "irrigation_ng": 10000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "9b534dcb3970aedecb06bf35dba9c0fb4d38e2bf006248541df4d9ebf4dc4f7a"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 500000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 11,
+              "harvest_g": 5,
+              "consumed_g": 6,
+              "shortage_g": 0,
+              "work_ns": 500000000,
+              "capacity_slots": 12,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 3,
+              "harvest_g": 7,
+              "consumed_g": 8,
+              "shortage_g": 0,
+              "work_ns": 700000000,
+              "capacity_slots": 16,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "bb73a6ccfeefc83391004ca6dfca14b2c6a92db5e2d2fd4f1377335ce0ba4858",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 500000000,
+              "water_sink_ng": 6000000000,
+              "dry_biomass_source_g": 3,
+              "food_sink_g": 7,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 1,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 100000000,
+                  "irrigation_ng": 2000000000,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 2,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 200000000,
+                  "irrigation_ng": 4000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "1cc65093e2a8809dce6c1694602751d53502782dd51b0b40e24e9e0b09ba0fb5"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 750000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 8,
+              "harvest_g": 5,
+              "consumed_g": 9,
+              "shortage_g": 0,
+              "work_ns": 500000000,
+              "capacity_slots": 18,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 8,
+              "consumed_g": 12,
+              "shortage_g": 0,
+              "work_ns": 800000000,
+              "capacity_slots": 24,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "c61532b8c8c918a70f0d7af75bde88c8ca2956465cd2c48dc9f673313a8d43bc",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 750000000,
+              "water_sink_ng": 2000000000,
+              "dry_biomass_source_g": 1,
+              "food_sink_g": 7,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 1,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 100000000,
+                  "irrigation_ng": 2000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "14ec765d8d95b7dfefd09ba25391af1e36ae8d503adb3d7c87c86d8aa4d5a252"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1000000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 5,
+              "harvest_g": 5,
+              "consumed_g": 12,
+              "shortage_g": 0,
+              "work_ns": 500000000,
+              "capacity_slots": 24,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 9,
+              "consumed_g": 13,
+              "shortage_g": 3,
+              "work_ns": 900000000,
+              "capacity_slots": 32,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                3,
+                1
+              ],
+              "named_level": 3,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "0b57f51b8b2e7154a714e28aa196a4ceb521627efa735ae6f64442009735533f",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1000000000,
+              "water_sink_ng": 2000000000,
+              "dry_biomass_source_g": 1,
+              "food_sink_g": 4,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    3,
+                    1
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 1,
+                  "consumed_g": 1,
+                  "shortage_g": 3,
+                  "work_ns": 100000000,
+                  "irrigation_ng": 2000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "69fd1aed5f759b92f59720c1c72a4dc72f2f605830f43b421f5f76338e277f7c"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1250000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 2,
+              "harvest_g": 5,
+              "consumed_g": 15,
+              "shortage_g": 0,
+              "work_ns": 500000000,
+              "capacity_slots": 30,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 10,
+              "consumed_g": 14,
+              "shortage_g": 6,
+              "work_ns": 1000000000,
+              "capacity_slots": 40,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                2,
+                1,
+                1
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "8127e89d67ae0847b262b214c19ccabf7e7cc76a5c841fb4000e75e72dd8ec84",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1250000000,
+              "water_sink_ng": 2000000000,
+              "dry_biomass_source_g": 1,
+              "food_sink_g": 4,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    3,
+                    1
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    2,
+                    1,
+                    1
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 1,
+                  "consumed_g": 1,
+                  "shortage_g": 3,
+                  "work_ns": 100000000,
+                  "irrigation_ng": 2000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "774a4bfec7a400f84602ea24fcc99012e274372b02541d093ba59a02ff6eb5cd"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1500000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 5,
+              "consumed_g": 17,
+              "shortage_g": 1,
+              "work_ns": 500000000,
+              "capacity_slots": 36,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                1,
+                2
+              ],
+              "named_level": 3,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 10,
+              "consumed_g": 14,
+              "shortage_g": 10,
+              "work_ns": 1000000000,
+              "capacity_slots": 46,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                2,
+                1,
+                1,
+                0
+              ],
+              "named_level": 3,
+              "next_slots": 5
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "8f95104412b694be1bc08d2f426e3fee2c0935acc07aeadb3de43c24c09846b7",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1500000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 2,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    1,
+                    2
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 2,
+                  "shortage_g": 1,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    2,
+                    1,
+                    1
+                  ],
+                  "health_after": [
+                    0,
+                    2,
+                    1,
+                    1,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "6a73607703c0b5cbe932eeeee106c8811af52b9368fc73c904450e65b17d6363"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1750000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 6,
+              "consumed_g": 18,
+              "shortage_g": 3,
+              "work_ns": 600000000,
+              "capacity_slots": 42,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                2,
+                1
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 10,
+              "consumed_g": 14,
+              "shortage_g": 14,
+              "work_ns": 1000000000,
+              "capacity_slots": 51,
+              "loading_slots": 0,
+              "health_distribution": [
+                2,
+                1,
+                1,
+                0,
+                0
+              ],
+              "named_level": 2,
+              "next_slots": 2
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "3950687cb28abca89eca413a103d5dd2bd804afb65f1a11e98e811128d29c1a7",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1750000000,
+              "water_sink_ng": 2000000000,
+              "dry_biomass_source_g": 1,
+              "food_sink_g": 1,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    1,
+                    2
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    2,
+                    1
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 1,
+                  "consumed_g": 1,
+                  "shortage_g": 2,
+                  "work_ns": 100000000,
+                  "irrigation_ng": 2000000000,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    2,
+                    1,
+                    1,
+                    0
+                  ],
+                  "health_after": [
+                    2,
+                    1,
+                    1,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 5,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "005e47da8e8c163a68bc550f4d075a830e79adec15727cd2d8b405bef40450c0"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 2000000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 7,
+              "consumed_g": 19,
+              "shortage_g": 5,
+              "work_ns": 700000000,
+              "capacity_slots": 48,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "named_level": 3,
+              "next_slots": 5
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 10,
+              "consumed_g": 14,
+              "shortage_g": 18,
+              "work_ns": 1000000000,
+              "capacity_slots": 53,
+              "loading_slots": 0,
+              "health_distribution": [
+                3,
+                1,
+                0,
+                0,
+                0
+              ],
+              "named_level": 1,
+              "next_slots": 1
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "bc55f4b744b1f15a973c98c84ef7af0c573d2bfc846cec25807122fc9ca7474a",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 2000000000,
+              "water_sink_ng": 2000000000,
+              "dry_biomass_source_g": 1,
+              "food_sink_g": 1,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    2,
+                    1
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    1,
+                    1,
+                    1
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 1,
+                  "consumed_g": 1,
+                  "shortage_g": 2,
+                  "work_ns": 100000000,
+                  "irrigation_ng": 2000000000,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    2,
+                    1,
+                    1,
+                    0,
+                    0
+                  ],
+                  "health_after": [
+                    3,
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 2,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "384489221f5a6883af43ad982a961fe9c2cbafb7fc8ca26a2a990b62cf386b00"
+            }
+          ]
+        }
+      ],
+      "checkpoint": "5d8c0794e2e96e9c7ac2aa515fd738e99d0da4727242666784481c6c49b49a2f"
+    },
+    {
+      "mode": "trade",
+      "history": [
+        {
+          "op": "offer",
+          "tick_ns": 0,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 12,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 0,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 4,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 0,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "e41016ce2f679822bb34a2e62d4374eec92a9cf489dd3b695090578c394b5576",
+          "civil_effects": [
+            {
+              "module": "C09/C10:delivery-v1",
+              "contract_id": "lot",
+              "status": "OFFERED",
+              "tick": 0,
+              "grain_g": 4,
+              "price": 3,
+              "due": null
+            }
+          ]
+        },
+        {
+          "op": "accept",
+          "tick_ns": 0,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 12,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 0,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 4,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 0,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "45ff914e380980a4b7a6bdc8755d422e3c19cb2a7b5cb1163f7236df7b09d786",
+          "civil_effects": [
+            {
+              "module": "C09/C10:delivery-v1",
+              "contract_id": "lot",
+              "status": "ACCEPTED",
+              "tick": 0,
+              "grain_g": 4,
+              "price": 3,
+              "due": null
+            }
+          ]
+        },
+        {
+          "op": "dispatch",
+          "tick_ns": 0,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 8,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 0,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 4,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 0,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 4,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "c7da64d2450abb4a7e07f389327acd13ae83754b585d224df93c87914d5ff398",
+          "civil_effects": [
+            {
+              "module": "C09/C10:delivery-v1",
+              "contract_id": "lot",
+              "status": "IN_TRANSIT",
+              "tick": 0,
+              "grain_g": 4,
+              "price": 3,
+              "due": 500000000
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 250000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 8,
+              "harvest_g": 3,
+              "consumed_g": 3,
+              "shortage_g": 0,
+              "work_ns": 300000000,
+              "capacity_slots": 6,
+              "loading_slots": 1,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 6,
+              "harvest_g": 6,
+              "consumed_g": 4,
+              "shortage_g": 0,
+              "work_ns": 600000000,
+              "capacity_slots": 8,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 4,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "265d71269f0240688e979b29d58c66489184cfce66d240d5b202b89c37ae8ebe",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 250000000,
+              "water_sink_ng": 18000000000,
+              "dry_biomass_source_g": 9,
+              "food_sink_g": 7,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 1,
+                  "harvest_g": 3,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 300000000,
+                  "irrigation_ng": 6000000000,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 6,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 600000000,
+                  "irrigation_ng": 12000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "1b46aa802b378b2c6c82bcdde7f8540ebfd92e4aa966424413034767881e5b5c"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 500000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 6,
+              "harvest_g": 4,
+              "consumed_g": 6,
+              "shortage_g": 0,
+              "work_ns": 400000000,
+              "capacity_slots": 12,
+              "loading_slots": 1,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 8,
+              "harvest_g": 8,
+              "consumed_g": 8,
+              "shortage_g": 0,
+              "work_ns": 800000000,
+              "capacity_slots": 16,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "06d20818698321be614053992f04cbb476987fab75f7b7b9db6b3e7c1f91d6c3",
+          "civil_effects": [
+            {
+              "module": "C09/C10:delivery-v1",
+              "contract_id": "lot",
+              "tick": 500000000,
+              "status": "DELIVERED",
+              "grain_g": 4,
+              "price": 3,
+              "due": 500000000
+            },
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 500000000,
+              "water_sink_ng": 6000000000,
+              "dry_biomass_source_g": 3,
+              "food_sink_g": 7,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 1,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 100000000,
+                  "irrigation_ng": 2000000000,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 2,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 200000000,
+                  "irrigation_ng": 4000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "f3dbdb3eb8cea08d616acaeccf79c5383be43d7f0c88881e0bebfffc344a8170"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 750000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 3,
+              "harvest_g": 4,
+              "consumed_g": 9,
+              "shortage_g": 0,
+              "work_ns": 400000000,
+              "capacity_slots": 18,
+              "loading_slots": 1,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 5,
+              "harvest_g": 9,
+              "consumed_g": 12,
+              "shortage_g": 0,
+              "work_ns": 900000000,
+              "capacity_slots": 24,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "48dab442329680a25c4df4b5911e0b868186077365e5a87e7cde14e64f0d9087",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 750000000,
+              "water_sink_ng": 2000000000,
+              "dry_biomass_source_g": 1,
+              "food_sink_g": 7,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 1,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 100000000,
+                  "irrigation_ng": 2000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "9815222a53fe2df90ec78b08cdb172eee5d09962dacac0b1c3073fe8131ea341"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1000000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 4,
+              "consumed_g": 12,
+              "shortage_g": 0,
+              "work_ns": 400000000,
+              "capacity_slots": 24,
+              "loading_slots": 1,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 2,
+              "harvest_g": 10,
+              "consumed_g": 16,
+              "shortage_g": 0,
+              "work_ns": 1000000000,
+              "capacity_slots": 32,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "43a2ec016e191582ce9b7c8292799084116fe6d59044e1f76810c1c1003b4ca7",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1000000000,
+              "water_sink_ng": 2000000000,
+              "dry_biomass_source_g": 1,
+              "food_sink_g": 7,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 1,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 100000000,
+                  "irrigation_ng": 2000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "c54cc3933cd5f55ed387677ddf4af4f6d8ca806ccabc3d970fadc588339f549a"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1250000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 4,
+              "consumed_g": 12,
+              "shortage_g": 3,
+              "work_ns": 400000000,
+              "capacity_slots": 30,
+              "loading_slots": 1,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                3,
+                0
+              ],
+              "named_level": 3,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 11,
+              "consumed_g": 19,
+              "shortage_g": 1,
+              "work_ns": 1100000000,
+              "capacity_slots": 40,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                1,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "de48caf3d2df239ce01bf726ce944c12fa9f597e22defd5afb1f941d736e8ccd",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1250000000,
+              "water_sink_ng": 2000000000,
+              "dry_biomass_source_g": 1,
+              "food_sink_g": 3,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    3,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 3,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    1,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 1,
+                  "consumed_g": 3,
+                  "shortage_g": 1,
+                  "work_ns": 100000000,
+                  "irrigation_ng": 2000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "4110c650daed8e98ef2bfecf265df079b2bcee34578a0339de636dd70baf32bb"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1500000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 4,
+              "consumed_g": 12,
+              "shortage_g": 6,
+              "work_ns": 400000000,
+              "capacity_slots": 36,
+              "loading_slots": 1,
+              "health_distribution": [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              "named_level": 2,
+              "next_slots": 3
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 11,
+              "consumed_g": 19,
+              "shortage_g": 5,
+              "work_ns": 1100000000,
+              "capacity_slots": 48,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                1,
+                3,
+                0
+              ],
+              "named_level": 3,
+              "next_slots": 7
+            }
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "3a666c4eb95bfdff9d8ef7c3683ae0ce351e24b477703fbbc7ea22a89bab2018",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1500000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 0,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    3,
+                    0
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    3,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 3,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    1,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    1,
+                    3,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "7e08f8efb999a751a3d0083fe80f706d06d0a2d0850c947b169d59f02e05b74a"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1750000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 4,
+              "consumed_g": 12,
+              "shortage_g": 9,
+              "work_ns": 400000000,
+              "capacity_slots": 39,
+              "loading_slots": 1,
+              "health_distribution": [
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              "named_level": 1,
+              "next_slots": 3
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 12,
+              "consumed_g": 20,
+              "shortage_g": 8,
+              "work_ns": 1200000000,
+              "capacity_slots": 55,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                3,
+                1,
+                0
+              ],
+              "named_level": 2,
+              "next_slots": 5
+            }
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "215b5c80bf99562f6c61615959c147b040bf340ce39a08b34c597becefad05d3",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1750000000,
+              "water_sink_ng": 2000000000,
+              "dry_biomass_source_g": 1,
+              "food_sink_g": 1,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    3,
+                    0,
+                    0
+                  ],
+                  "health_after": [
+                    0,
+                    3,
+                    0,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 3,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 3,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    1,
+                    3,
+                    0
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    3,
+                    1,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 7,
+                  "loading_slots": 0,
+                  "harvest_g": 1,
+                  "consumed_g": 1,
+                  "shortage_g": 3,
+                  "work_ns": 100000000,
+                  "irrigation_ng": 2000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "510252e70e0c31cf6463ae0eae70af8b703f7fdf431aa265ffeb06b76a40bffb"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 2000000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 4,
+              "consumed_g": 12,
+              "shortage_g": 12,
+              "work_ns": 400000000,
+              "capacity_slots": 42,
+              "loading_slots": 1,
+              "health_distribution": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              "named_level": 0,
+              "next_slots": 0
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 13,
+              "consumed_g": 21,
+              "shortage_g": 11,
+              "work_ns": 1300000000,
+              "capacity_slots": 60,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                2,
+                1,
+                1,
+                0
+              ],
+              "named_level": 1,
+              "next_slots": 5
+            }
+          },
+          "tokens": {
+            "A": 23,
+            "B": 17
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "e66fa18ac9af2eba6145fb10934318a52ff4bb6add9e04f89796d971cd312423",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 2000000000,
+              "water_sink_ng": 2000000000,
+              "dry_biomass_source_g": 1,
+              "food_sink_g": 1,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    3,
+                    0,
+                    0,
+                    0
+                  ],
+                  "health_after": [
+                    3,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 3,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 3,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    3,
+                    1,
+                    0
+                  ],
+                  "health_after": [
+                    0,
+                    2,
+                    1,
+                    1,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 5,
+                  "loading_slots": 0,
+                  "harvest_g": 1,
+                  "consumed_g": 1,
+                  "shortage_g": 3,
+                  "work_ns": 100000000,
+                  "irrigation_ng": 2000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "4828ffda795273a090a6aafb11bfb4d2df288ffef02f597f4aa2712b50ad701e"
+            }
+          ]
+        }
+      ],
+      "checkpoint": "3637d591be2e6ad90c187064eacf0792f625715221eec9189f28482e7b2d2844"
+    },
+    {
+      "mode": "flood",
+      "history": [
+        {
+          "op": "sea_level",
+          "tick_ns": 0,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 12,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 0,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 4,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 0,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "91b7f9d1434b694cc6c3a5055a441e2b385db41672606b8771b78e6833348dc8",
+          "civil_effects": []
+        },
+        {
+          "op": "step",
+          "tick_ns": 250000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 9,
+              "harvest_g": 0,
+              "consumed_g": 3,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 6,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 8,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "f9686b1898d29d99e0590d076b6f25ae6fb715d2e6f8fbb9860624cf7d5b73a1",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 250000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 7,
+              "intake_flooded": true,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                }
+              },
+              "state_hash": "88382d3b9e93c788785b45bc57e27d8a772310fddd5da17b2e270d9d97d4ebe7"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 500000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 6,
+              "harvest_g": 0,
+              "consumed_g": 6,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 12,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 4,
+              "work_ns": 0,
+              "capacity_slots": 16,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                4,
+                0
+              ],
+              "named_level": 3,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "678b6cd3766dded5dac057c942e5d649980280faead0bf1da588775e0e3ceeed",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 500000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 3,
+              "intake_flooded": true,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    4,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                }
+              },
+              "state_hash": "ff846779d9a8bdb975febddb6de6c48c4baa35bcd2ebfa30ab349ea33233db76"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 750000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 3,
+              "harvest_g": 0,
+              "consumed_g": 9,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 18,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 8,
+              "work_ns": 0,
+              "capacity_slots": 24,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              "named_level": 2,
+              "next_slots": 4
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "90825511a801e9295c63aafa64d10d7727464d54e95d4e6e372668fd33dfb51c",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 750000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 3,
+              "intake_flooded": true,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    4,
+                    0
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    4,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                }
+              },
+              "state_hash": "1a392ab05c8339ba05ab06fb1fd495a17f86e0281bfcb510bac57040d2dae532"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1000000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 12,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 24,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 12,
+              "work_ns": 0,
+              "capacity_slots": 28,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                4,
+                0,
+                0,
+                0
+              ],
+              "named_level": 1,
+              "next_slots": 4
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "fc166d839ca7549f779f79a421030945e430c95c669fd02277cdda1a2c9859ac",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1000000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 3,
+              "intake_flooded": true,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    4,
+                    0,
+                    0
+                  ],
+                  "health_after": [
+                    0,
+                    4,
+                    0,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 4,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                }
+              },
+              "state_hash": "d832bdb7fa17e95adea64ca29a53d12ce73d336a903daef29e427b26ffacf05c"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1250000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 12,
+              "shortage_g": 3,
+              "work_ns": 0,
+              "capacity_slots": 30,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                3,
+                0
+              ],
+              "named_level": 3,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 16,
+              "work_ns": 0,
+              "capacity_slots": 32,
+              "loading_slots": 0,
+              "health_distribution": [
+                4,
+                0,
+                0,
+                0,
+                0
+              ],
+              "named_level": 0,
+              "next_slots": 0
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "506e14a537f9633ae33abbff3fb91f855f0880abc18d390edfc58fa72d0c5d9f",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1250000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 0,
+              "intake_flooded": true,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    3,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 3,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    4,
+                    0,
+                    0,
+                    0
+                  ],
+                  "health_after": [
+                    4,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 4,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                }
+              },
+              "state_hash": "f3d0469f107ec405e839b1568ed9e9628774dfa009ac2f9fb62ee85c4f7165f0"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1500000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 12,
+              "shortage_g": 6,
+              "work_ns": 0,
+              "capacity_slots": 36,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              "named_level": 2,
+              "next_slots": 3
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 20,
+              "work_ns": 0,
+              "capacity_slots": 32,
+              "loading_slots": 0,
+              "health_distribution": [
+                4,
+                0,
+                0,
+                0,
+                0
+              ],
+              "named_level": 0,
+              "next_slots": 0
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "6a9eab49528ca1c4e7395c112a0fcfdbf105bf20e9e5cb28b2075280c8813933",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1500000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 0,
+              "intake_flooded": true,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    3,
+                    0
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    3,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 3,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                },
+                "B": {
+                  "health_before": [
+                    4,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "health_after": [
+                    4,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 0,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                }
+              },
+              "state_hash": "ee6408d011c431c56a0bf32f13074e50dd09793cea1bd19d81e6642f52e942a7"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1750000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 12,
+              "shortage_g": 9,
+              "work_ns": 0,
+              "capacity_slots": 39,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              "named_level": 1,
+              "next_slots": 3
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 24,
+              "work_ns": 0,
+              "capacity_slots": 32,
+              "loading_slots": 0,
+              "health_distribution": [
+                4,
+                0,
+                0,
+                0,
+                0
+              ],
+              "named_level": 0,
+              "next_slots": 0
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "8b396ce57f104ffc346b2a380497475cde2e2c70b375905440dce7711daffea5",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1750000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 0,
+              "intake_flooded": true,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    3,
+                    0,
+                    0
+                  ],
+                  "health_after": [
+                    0,
+                    3,
+                    0,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 3,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 3,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                },
+                "B": {
+                  "health_before": [
+                    4,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "health_after": [
+                    4,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 0,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                }
+              },
+              "state_hash": "7af835dc4f1047e81f10df3367ed196963556f009308b3c1ec9b95d9cbe295ed"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 2000000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 12,
+              "shortage_g": 12,
+              "work_ns": 0,
+              "capacity_slots": 42,
+              "loading_slots": 0,
+              "health_distribution": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              "named_level": 0,
+              "next_slots": 0
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 28,
+              "work_ns": 0,
+              "capacity_slots": 32,
+              "loading_slots": 0,
+              "health_distribution": [
+                4,
+                0,
+                0,
+                0,
+                0
+              ],
+              "named_level": 0,
+              "next_slots": 0
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "22778b7724e0bf4adf4fd326575625a80268ecf79d5f626df3f9cf222a41fd2d",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 2000000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 0,
+              "intake_flooded": true,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    3,
+                    0,
+                    0,
+                    0
+                  ],
+                  "health_after": [
+                    3,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 3,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 3,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                },
+                "B": {
+                  "health_before": [
+                    4,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "health_after": [
+                    4,
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 0,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                }
+              },
+              "state_hash": "437e85c0ce5130dd57acfaaab28f48619e5f390ef171928e3dc8bb66fc202d2c"
+            }
+          ]
+        }
+      ],
+      "checkpoint": "6d5d6addb7a8bb706077092b537e9f25b0e055c1431613105b5553ed466d64da"
+    },
+    {
+      "mode": "recede",
+      "history": [
+        {
+          "op": "sea_level",
+          "tick_ns": 0,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 12,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 0,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 4,
+              "harvest_g": 0,
+              "consumed_g": 0,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 0,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "91b7f9d1434b694cc6c3a5055a441e2b385db41672606b8771b78e6833348dc8",
+          "civil_effects": []
+        },
+        {
+          "op": "step",
+          "tick_ns": 250000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 9,
+              "harvest_g": 0,
+              "consumed_g": 3,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 6,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 8,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "f9686b1898d29d99e0590d076b6f25ae6fb715d2e6f8fbb9860624cf7d5b73a1",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 250000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 7,
+              "intake_flooded": true,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                }
+              },
+              "state_hash": "88382d3b9e93c788785b45bc57e27d8a772310fddd5da17b2e270d9d97d4ebe7"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 500000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 6,
+              "harvest_g": 0,
+              "consumed_g": 6,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 12,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 4,
+              "work_ns": 0,
+              "capacity_slots": 16,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                4,
+                0
+              ],
+              "named_level": 3,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "678b6cd3766dded5dac057c942e5d649980280faead0bf1da588775e0e3ceeed",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 500000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 3,
+              "intake_flooded": true,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    4,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                }
+              },
+              "state_hash": "ff846779d9a8bdb975febddb6de6c48c4baa35bcd2ebfa30ab349ea33233db76"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 750000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 3,
+              "harvest_g": 0,
+              "consumed_g": 9,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 18,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 8,
+              "work_ns": 0,
+              "capacity_slots": 24,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              "named_level": 2,
+              "next_slots": 4
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "90825511a801e9295c63aafa64d10d7727464d54e95d4e6e372668fd33dfb51c",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 750000000,
+              "water_sink_ng": 0,
+              "dry_biomass_source_g": 0,
+              "food_sink_g": 3,
+              "intake_flooded": true,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    4,
+                    0
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    4,
+                    0,
+                    0
+                  ],
+                  "named_fed": false,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 0,
+                  "consumed_g": 0,
+                  "shortage_g": 4,
+                  "work_ns": 0,
+                  "irrigation_ng": 0,
+                  "plot_flooded": true
+                }
+              },
+              "state_hash": "1a392ab05c8339ba05ab06fb1fd495a17f86e0281bfcb510bac57040d2dae532"
+            }
+          ]
+        },
+        {
+          "op": "sea_level",
+          "tick_ns": 750000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 3,
+              "harvest_g": 0,
+              "consumed_g": 9,
+              "shortage_g": 0,
+              "work_ns": 0,
+              "capacity_slots": 18,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 0,
+              "consumed_g": 4,
+              "shortage_g": 8,
+              "work_ns": 0,
+              "capacity_slots": 24,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              "named_level": 2,
+              "next_slots": 4
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "4b606844ad73ab45da676f4ecdaf31d4d968def0292fa4be9129803b71c7b736",
+          "civil_effects": []
+        },
+        {
+          "op": "step",
+          "tick_ns": 1000000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 6,
+              "harvest_g": 6,
+              "consumed_g": 12,
+              "shortage_g": 0,
+              "work_ns": 600000000,
+              "capacity_slots": 24,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 0,
+              "harvest_g": 4,
+              "consumed_g": 8,
+              "shortage_g": 8,
+              "work_ns": 400000000,
+              "capacity_slots": 28,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                4,
+                0
+              ],
+              "named_level": 3,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "831dbed32e7a18412c218ea3574ae177434336080301663a033403c8e7d3f5d3",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1000000000,
+              "water_sink_ng": 20000000000,
+              "dry_biomass_source_g": 10,
+              "food_sink_g": 7,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 6,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 600000000,
+                  "irrigation_ng": 12000000000,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    4,
+                    0,
+                    0
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    4,
+                    0
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 4,
+                  "loading_slots": 0,
+                  "harvest_g": 4,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 400000000,
+                  "irrigation_ng": 8000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "f0e953571f2bf74dacb5f3367d18d57eb09c7339dda5232aec315a59b3fcc41a"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1250000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 9,
+              "harvest_g": 12,
+              "consumed_g": 15,
+              "shortage_g": 0,
+              "work_ns": 1200000000,
+              "capacity_slots": 30,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 4,
+              "harvest_g": 12,
+              "consumed_g": 12,
+              "shortage_g": 8,
+              "work_ns": 1200000000,
+              "capacity_slots": 36,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "2eebb44a911dc7c05d235177b8f61aa1b9d3e3fcff43958b9e1d40a143cf885d",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1250000000,
+              "water_sink_ng": 28000000000,
+              "dry_biomass_source_g": 14,
+              "food_sink_g": 7,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 6,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 600000000,
+                  "irrigation_ng": 12000000000,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    4,
+                    0
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 8,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 800000000,
+                  "irrigation_ng": 16000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "c42f7ae7c6aabf6a2602feb766573705353bfe35f5e58cbd08edc11157ca8ca7"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1500000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 12,
+              "harvest_g": 18,
+              "consumed_g": 18,
+              "shortage_g": 0,
+              "work_ns": 1800000000,
+              "capacity_slots": 36,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 8,
+              "harvest_g": 20,
+              "consumed_g": 16,
+              "shortage_g": 8,
+              "work_ns": 2000000000,
+              "capacity_slots": 44,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "599214280e9ce6187a1665a27594629644517fc665e0c0cbe62aee536db413de",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1500000000,
+              "water_sink_ng": 28000000000,
+              "dry_biomass_source_g": 14,
+              "food_sink_g": 7,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 6,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 600000000,
+                  "irrigation_ng": 12000000000,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 8,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 800000000,
+                  "irrigation_ng": 16000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "60516d6b2abab3171bb93da163fad3ce119bfb70b9c01017f43bc609a6fdf445"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 1750000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 15,
+              "harvest_g": 24,
+              "consumed_g": 21,
+              "shortage_g": 0,
+              "work_ns": 2400000000,
+              "capacity_slots": 42,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 12,
+              "harvest_g": 28,
+              "consumed_g": 20,
+              "shortage_g": 8,
+              "work_ns": 2800000000,
+              "capacity_slots": 52,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "c2c14311402d5f5f7132eb1bfd610f9020625f8a623d112c53a6781b618a40e8",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 1750000000,
+              "water_sink_ng": 28000000000,
+              "dry_biomass_source_g": 14,
+              "food_sink_g": 7,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 6,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 600000000,
+                  "irrigation_ng": 12000000000,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 8,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 800000000,
+                  "irrigation_ng": 16000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "1d706bcf53684e1d748222c2a3b1b7b70367e14805bb9336e677b5d3b9663c94"
+            }
+          ]
+        },
+        {
+          "op": "step",
+          "tick_ns": 2000000000,
+          "villages": {
+            "A": {
+              "population": 3,
+              "grain_g": 18,
+              "harvest_g": 30,
+              "consumed_g": 24,
+              "shortage_g": 0,
+              "work_ns": 3000000000,
+              "capacity_slots": 48,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "named_level": 4,
+              "next_slots": 6
+            },
+            "B": {
+              "population": 4,
+              "grain_g": 16,
+              "harvest_g": 36,
+              "consumed_g": 24,
+              "shortage_g": 8,
+              "work_ns": 3600000000,
+              "capacity_slots": 60,
+              "loading_slots": 0,
+              "health_distribution": [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              "named_level": 4,
+              "next_slots": 8
+            }
+          },
+          "tokens": {
+            "A": 20,
+            "B": 20
+          },
+          "cargo_g": 0,
+          "water_residual_ng": 0,
+          "solid_residual_ng": 0,
+          "grain_residual_g": 0,
+          "receipt_hash": "48dfc550556f225d0f43e23b6f3ae3741be19372c976576221eef45907a4f370",
+          "civil_effects": [
+            {
+              "status": "APPLIED",
+              "module": "C01/C03/C04/C05/C06:health-cycle-v1",
+              "tick": 2000000000,
+              "water_sink_ng": 28000000000,
+              "dry_biomass_source_g": 14,
+              "food_sink_g": 7,
+              "intake_flooded": false,
+              "villages": {
+                "A": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    3
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 6,
+                  "loading_slots": 0,
+                  "harvest_g": 6,
+                  "consumed_g": 3,
+                  "shortage_g": 0,
+                  "work_ns": 600000000,
+                  "irrigation_ng": 12000000000,
+                  "plot_flooded": false
+                },
+                "B": {
+                  "health_before": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "health_after": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    4
+                  ],
+                  "named_fed": true,
+                  "capacity_slots": 8,
+                  "loading_slots": 0,
+                  "harvest_g": 8,
+                  "consumed_g": 4,
+                  "shortage_g": 0,
+                  "work_ns": 800000000,
+                  "irrigation_ng": 16000000000,
+                  "plot_flooded": false
+                }
+              },
+              "state_hash": "516ae4392fb0ba2c5c1f7b906a2fec6276f50ad00ae77154c0015201a4ffa6db"
+            }
+          ]
+        }
+      ],
+      "checkpoint": "be3d8cdbaa2cae814e52f26eda79525de085270b773fed4f4b92e769414ac56e"
+    }
+  ],
+  "benchmark": {
+    "pairs": [
+      {
+        "expanded": 0.163312137,
+        "cohort": 0.000313615
+      },
+      {
+        "cohort": 0.000301487,
+        "expanded": 0.164984855
+      },
+      {
+        "expanded": 0.16713499,
+        "cohort": 0.000312613
+      },
+      {
+        "cohort": 0.000287225,
+        "expanded": 0.166571064
+      },
+      {
+        "expanded": 0.167424219,
+        "cohort": 0.000350559
+      }
+    ],
+    "median": {
+      "expanded": 0.166571064,
+      "cohort": 0.000312613
+    },
+    "expected_hash": "c1627a5682ea41fba7897a38f6f3c4a9a2e44e0f3df947aa4858391f1f289706",
+    "workload": "100 calls, 10,000 synthetic people, fixed input; same-process alternating order",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "scope": "isolated allocation only, no cold or RSS"
+  },
+  "raw_evidence_sha256": "b2ca2d4c06ca8a21021d8ffd5a4e671bc82020a701a3b9ba16a093600c9d109d"
+}

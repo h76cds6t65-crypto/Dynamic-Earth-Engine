@@ -1,0 +1,33 @@
+test_arrival_off_civil_boundary (test_m2b_logistics.Trade.test_arrival_off_civil_boundary) ... ok
+test_bad_offer_amount (test_m2b_logistics.Trade.test_bad_offer_amount) ... ok
+test_bilateral_and_delay (test_m2b_logistics.Trade.test_bilateral_and_delay) ... ok
+test_cannot_withdraw_in_transit (test_m2b_logistics.Trade.test_cannot_withdraw_in_transit) ... ok
+test_crash_delivery (test_m2b_logistics.Trade.test_crash_delivery) ... ok
+test_derived_summary_equivalent (test_m2b_logistics.Trade.test_derived_summary_equivalent) ... ok
+test_expiry_and_skip (test_m2b_logistics.Trade.test_expiry_and_skip) ... ok
+test_flood_hold (test_m2b_logistics.Trade.test_flood_hold) ... ok
+test_flooded_departure (test_m2b_logistics.Trade.test_flooded_departure) ... ok
+test_food_reservation_protected (test_m2b_logistics.Trade.test_food_reservation_protected) ... ok
+test_grain_double_reservation (test_m2b_logistics.Trade.test_grain_double_reservation) ... ok
+test_idempotent_dispatch (test_m2b_logistics.Trade.test_idempotent_dispatch) ... ok
+test_late_failure_rollback (test_m2b_logistics.Trade.test_late_failure_rollback) ... ok
+test_loading_budget (test_m2b_logistics.Trade.test_loading_budget) ... ok
+test_malformed_seller (test_m2b_logistics.Trade.test_malformed_seller) ... ok
+test_no_dispatch_before_acceptance (test_m2b_logistics.Trade.test_no_dispatch_before_acceptance) ... ok
+test_no_trade_baseline (test_m2b_logistics.Trade.test_no_trade_baseline) ... ok
+test_old_schema_refused (test_m2b_logistics.Trade.test_old_schema_refused) ... ok
+test_random_summary_equivalent (test_m2b_logistics.Trade.test_random_summary_equivalent) ... ok
+test_replay_recovery (test_m2b_logistics.Trade.test_replay_recovery) ... ok
+test_retry_after_recession (test_m2b_logistics.Trade.test_retry_after_recession) ... ok
+test_reverse_delivery (test_m2b_logistics.Trade.test_reverse_delivery) ... ok
+test_route_capacity (test_m2b_logistics.Trade.test_route_capacity) ... ok
+test_token_double_reservation (test_m2b_logistics.Trade.test_token_double_reservation) ... ok
+test_unauthorized_accept (test_m2b_logistics.Trade.test_unauthorized_accept) ... ok
+test_unauthorized_dispatch (test_m2b_logistics.Trade.test_unauthorized_dispatch) ... ok
+test_unauthorized_offer (test_m2b_logistics.Trade.test_unauthorized_offer) ... ok
+test_withdraw (test_m2b_logistics.Trade.test_withdraw) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 5.750s
+
+OK
