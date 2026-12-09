@@ -123,8 +123,36 @@
     "development_direction": "DEVELOPMENT_DIRECTION.md",
     "macro_validation": "MACRO_VALIDATION_PRINCIPLES.md"
   },
-  "work_in_progress": null,
-  "next": "Bounded 2D/variable-depth and dry-front stability diagnostic with independent transient benchmark; snapshot/time tools and separate-site paired data intake under 60/30/10. Preserve original M1/M0R28 failures and dependent gates.",
+  "work_in_progress": {
+    "status": "WIP_NOT_PROMOTED",
+    "version": "M0R-35-preflight",
+    "branch": "wip/m0r-35-preflight",
+    "commit": "1696aa0335a70e88b11b045c1bc5ed2575a05232",
+    "tree": "fa880e7aa8417beb14fac66447f076dbb6b8d448",
+    "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
+    "public_files": 1031,
+    "public_checksum_entries": 1030,
+    "archive": {
+      "name": "M0R35_periodic_preflight_WIP.zip",
+      "sha256": "b9b1abbe77f4f59485f2e67310ef064f3c52a3253d314d1b7e744670ea000ee7",
+      "bytes": 10003,
+      "files": 8,
+      "checksum_entries": 7,
+      "library_file_id": "libfile_ee9c939921c881918ae26d3d99d6eadf",
+      "location": "user file library /引擎; byte-identical readback; supplemental WIP only, requires M0R34 verified parent for full repository"
+    },
+    "protocol": "docs/m0r35_preflight_protocol.md",
+    "review": "docs/m0r35_preflight_review.md",
+    "result": "evidence/M0R35-preflight.json",
+    "screen": "FAIL_BOUNDED_NONMONOTONE",
+    "normalized_rmse": [
+      0.001187721464661026,
+      0.00004345765713606369,
+      0.00024654227036131774
+    ],
+    "water_residual_ng": 0
+  },
+  "next": "Resume M0R35 WIP from pinned branch and supplemental archive. Fixed-grid dt and epsilon sensitivity before 2D/variable-depth/dry-front diagnostics; retain independent transient reference limits. Snapshot/time tools and separate-site paired intake under 60/30/10. Do not promote WIP or alter verified M0R34; preserve all formal gates.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
