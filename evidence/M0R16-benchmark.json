@@ -1,0 +1,36 @@
+{
+  "scope": "32 due budget-failed actions, five batches per sample, five alternating samples; no complete engine speed claim",
+  "samples_ms": [
+    {
+      "legacy": 55.493668,
+      "deep": 669.006135,
+      "narrow": 246.250814
+    },
+    {
+      "narrow": 257.746006,
+      "deep": 653.472074,
+      "legacy": 13.751788
+    },
+    {
+      "legacy": 13.623732,
+      "deep": 710.539374,
+      "narrow": 253.349433
+    },
+    {
+      "narrow": 284.360181,
+      "deep": 861.976995,
+      "legacy": 14.1974
+    },
+    {
+      "legacy": 12.913528,
+      "deep": 684.500718,
+      "narrow": 255.922683
+    }
+  ],
+  "median_ms": {
+    "legacy": 13.751788,
+    "deep": 684.500718,
+    "narrow": 255.922683
+  },
+  "equal_digest": "8b491fe70e61531da532d27de9c4f2db7896816c4b7f80ec6f1d63554b5b1de2"
+}

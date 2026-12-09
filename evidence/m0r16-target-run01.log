@@ -1,0 +1,14 @@
+test_budget (test_m0r_due_envelope.DueEnvelope.test_budget) ... ok
+test_earlier_receipt_mutation (test_m0r_due_envelope.DueEnvelope.test_earlier_receipt_mutation) ... ok
+test_empty (test_m0r_due_envelope.DueEnvelope.test_empty) ... ok
+test_faults (test_m0r_due_envelope.DueEnvelope.test_faults) ... ok
+test_invalid_rows (test_m0r_due_envelope.DueEnvelope.test_invalid_rows) ... ok
+test_order_conflict (test_m0r_due_envelope.DueEnvelope.test_order_conflict) ... ok
+test_reference_copy (test_m0r_due_envelope.DueEnvelope.test_reference_copy) ... ok
+test_second_failure (test_m0r_due_envelope.DueEnvelope.test_second_failure) ... ok
+test_world_rollback_retry_reopen (test_m0r_due_envelope.DueEnvelope.test_world_rollback_retry_reopen) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.102s
+
+OK

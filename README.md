@@ -150,3 +150,6 @@ Bounded schema19 direct schedule/cancel/permission envelope, legacy kernel seman
 
 ## M0R-15-alpha1
 Bounded schema19 direct delegation creation/revocation and generation rotation publication; exact state/receipt comparison against independent expected delta; unchanged due action execution and legacy lease semantics. 9 new +45 historical tests passed, 4 persistent sequences (18 committed, 8 rejected) exact against parent. See docs/m0r15_fixture.md and docs/m0r15_gate_review.md. Formal gates remain unchanged. Use remote handoff/LATEST.json to identify the published version.
+
+# M0R-16-alpha1 — due delegation publication envelope
+2026-12-09. Active schema19 due action staging and per-action and final batch receipt checks; shared trusted owner solver, no independent numerical or authenticated security proof. 9 new +54 selected historical tests, 5 exact parent/current persistent comparisons (22 commits, 1 rejected event, 7 nested due receipts). See docs/m0r16_fixture.md, docs/m0r16_gate_review.md and WORK_IN_PROGRESS.md. No full regression, formal promotion or independent host; all original blockers retained. Narrow reference copy benchmark improves on full-copy validation but remains slower than old unchecked path. Read remote permanent handoff first.
