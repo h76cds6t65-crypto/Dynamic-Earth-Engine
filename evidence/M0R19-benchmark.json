@@ -1,0 +1,36 @@
+{
+  "equal": true,
+  "median_ms_per_audit": {
+    "compiled": 3.82354335,
+    "rebuild": 4.769218216666666
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "profiles": [
+    "civil",
+    "natural"
+  ],
+  "python": "3.13.5",
+  "raw_ms_per_audit": {
+    "compiled": [
+      3.81119105,
+      4.7566801666666665,
+      3.8117627,
+      4.042125133333333,
+      3.82354335
+    ],
+    "rebuild": [
+      4.4484415833333335,
+      4.524388466666666,
+      4.769218216666666,
+      4.8947829333333335,
+      4.987107183333333
+    ]
+  },
+  "reduction_percent": 19.828718748114316,
+  "repeats_per_sample": 60,
+  "rule_counts": [
+    121,
+    59
+  ],
+  "scope": "warm audit-only; not cold/RSS/p95 or engine performance"
+}

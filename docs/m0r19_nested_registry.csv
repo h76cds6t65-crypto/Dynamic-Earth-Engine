@@ -1,0 +1,195 @@
+path,types,required,authority_candidate,unit_or_kind,writer_or_origin
+,dict,yes,COORDINATOR,schema19 snapshot,m0_v19.genesis/apply
+boundary,dict,yes,HYD/CIV,abstract ledger,ledger_envelope
+boundary/grain,dict,no,CIV,abstract ledger,ledger_envelope
+boundary/grain/in,int,yes,CIV,g,ledger_envelope
+boundary/grain/out,int,yes,CIV,g,ledger_envelope
+boundary/water,dict,no,HYD,abstract ledger,ledger_envelope
+boundary/water/in,int,yes,HYD,g,ledger_envelope
+boundary/water/out,int,yes,HYD,g,ledger_envelope
+civil,dict|null,yes,CIV,civil state,road_villages / cycle_envelope
+civil/cycles,int,yes,COORDINATOR,count,road_villages / cycle_envelope
+civil/next_tick,int,yes,COORDINATOR,ns,road_villages / cycle_envelope
+civil/villages,dict,yes,COORDINATOR,village map,road_villages / cycle_envelope
+civil/villages/*,dict,yes,CIV,village record,road_villages
+civil/villages/*/capacity_slots,int,yes,CIV,slots,demography / civ_grain / cycle_envelope
+civil/villages/*/consumed_g,int,yes,CIV,g,demography / civ_grain / cycle_envelope
+civil/villages/*/demography,dict,yes,CIV,counters,demography / civ_grain / cycle_envelope
+civil/villages/*/demography/adult_cycles,int,yes,CIV,person-cycles,demography / cycle_envelope
+civil/villages/*/demography/births,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/demography/deaths,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/demography/inbound,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/demography/outbound,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/demography/person_cycles,int,yes,CIV,person-cycles,demography / cycle_envelope
+civil/villages/*/dependents,list,yes,CIV,cohorts,demography / civ_grain / cycle_envelope
+civil/villages/*/dependents/0,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/dependents/1,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/dependents/2,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/dependents/3,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/dependents/4,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/grain_g,int,yes,CIV,g,demography / civ_grain / cycle_envelope
+civil/villages/*/harvest_g,int,yes,CIV,g,demography / civ_grain / cycle_envelope
+civil/villages/*/health,dict,yes,CIV,cohorts,demography / civ_grain / cycle_envelope
+civil/villages/*/health/anonymous,list,yes,CIV,cohorts,demography / cycle_envelope
+civil/villages/*/health/anonymous/0,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/health/anonymous/1,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/health/anonymous/2,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/health/anonymous/3,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/health/anonymous/4,int,yes,CIV,persons,demography / cycle_envelope
+civil/villages/*/health/named_level,int,yes,CIV,ordinal 0..4,demography / cycle_envelope
+civil/villages/*/irrigation_ng,int,yes,CIV,ng,demography / civ_grain / cycle_envelope
+civil/villages/*/loading_slots,int,yes,CIV,slots,demography / civ_grain / cycle_envelope
+civil/villages/*/named,list,yes,CIV,person ids,demography / civ_grain / cycle_envelope
+civil/villages/*/named/#,str,yes,CIV,person id,road_villages.genesis immutable
+civil/villages/*/plot,str,yes,MAP,cell id,road_villages.genesis immutable
+civil/villages/*/population,int,yes,CIV,persons,demography / civ_grain / cycle_envelope
+civil/villages/*/shortage_g,int,yes,CIV,g,demography / civ_grain / cycle_envelope
+civil/villages/*/work_ns,int,yes,CIV,ns,demography / civ_grain / cycle_envelope
+delegations,dict,yes,COORDINATOR,plan map,lease_envelope / due_envelope
+delegations/*,dict,yes,COORDINATOR,plan record,lease_envelope / due_envelope
+delegations/*/actions,list,yes,COORDINATOR,action records,lease_envelope / due_envelope
+delegations/*/actions/#,dict,yes,COORDINATOR,action record,lease_envelope / due_envelope
+delegations/*/actions/#/args,dict,yes,COORDINATOR,operation terms,lease_envelope / due_envelope
+delegations/*/actions/#/args/buyer,str,no,COORDINATOR (owner intent reference),village id,lease_envelope / due_envelope
+delegations/*/actions/#/args/contract_id,str,no,COORDINATOR (owner intent reference),contract id,lease_envelope / due_envelope
+delegations/*/actions/#/args/expiry,int,no,COORDINATOR (owner intent reference),ns,lease_envelope / due_envelope
+delegations/*/actions/#/args/grain_g,int,no,COORDINATOR (owner intent reference),g,lease_envelope / due_envelope
+delegations/*/actions/#/args/kind,str,no,COORDINATOR (owner intent reference),recipe id,lease_envelope / due_envelope
+delegations/*/actions/#/args/plot,str,no,COORDINATOR (owner intent reference),cell id,lease_envelope / due_envelope
+delegations/*/actions/#/args/price,int,no,COORDINATOR (owner intent reference),tokens,lease_envelope / due_envelope
+delegations/*/actions/#/args/project_id,str,no,COORDINATOR (owner intent reference),project id,lease_envelope / due_envelope
+delegations/*/actions/#/charge,dict,yes,COORDINATOR,charge record,lease_envelope / due_envelope
+delegations/*/actions/#/charge/cargo_g,int,yes,COORDINATOR,g,lease_envelope / due_envelope
+delegations/*/actions/#/charge/grain_offer_g,int,yes,COORDINATOR,g,lease_envelope / due_envelope
+delegations/*/actions/#/charge/material_g,int,yes,COORDINATOR,g,lease_envelope / due_envelope
+delegations/*/actions/#/charge/tokens,int,yes,COORDINATOR,tokens,lease_envelope / due_envelope
+delegations/*/actions/#/charge/work_slots,int,yes,COORDINATOR,slots,lease_envelope / due_envelope
+delegations/*/actions/#/due,int,yes,COORDINATOR,ns,lease_envelope / due_envelope
+delegations/*/actions/#/op,str,yes,COORDINATOR,operation id,lease_envelope / due_envelope
+delegations/*/actions/#/result,str|null,yes,COORDINATOR,owner status/reason,lease_envelope / due_envelope
+delegations/*/actions/#/status,str,yes,COORDINATOR,action state,lease_envelope / due_envelope
+delegations/*/budget,dict,yes,COORDINATOR,budget record,lease_envelope / due_envelope
+delegations/*/budget/cargo_g,int,yes,COORDINATOR,g,lease_envelope / due_envelope
+delegations/*/budget/grain_offer_g,int,yes,COORDINATOR,g,lease_envelope / due_envelope
+delegations/*/budget/material_g,int,yes,COORDINATOR,g,lease_envelope / due_envelope
+delegations/*/budget/tokens,int,yes,COORDINATOR,tokens,lease_envelope / due_envelope
+delegations/*/budget/work_slots,int,yes,COORDINATOR,slots,lease_envelope / due_envelope
+delegations/*/created,int,yes,COORDINATOR,ns,lease_envelope / due_envelope
+delegations/*/expires,int,yes,COORDINATOR,ns,lease_envelope / due_envelope
+delegations/*/generation,int,yes,COORDINATOR,count,lease_envelope / due_envelope
+delegations/*/principal,str,yes,COORDINATOR,actor id,lease_envelope / due_envelope
+delegations/*/spent,dict,yes,COORDINATOR,spent record,lease_envelope / due_envelope
+delegations/*/spent/cargo_g,int,yes,COORDINATOR,g,lease_envelope / due_envelope
+delegations/*/spent/grain_offer_g,int,yes,COORDINATOR,g,lease_envelope / due_envelope
+delegations/*/spent/material_g,int,yes,COORDINATOR,g,lease_envelope / due_envelope
+delegations/*/spent/tokens,int,yes,COORDINATOR,tokens,lease_envelope / due_envelope
+delegations/*/spent/work_slots,int,yes,COORDINATOR,slots,lease_envelope / due_envelope
+delegations/*/village,str,yes,COORDINATOR,village id,lease_envelope / due_envelope
+generation,int,yes,COORDINATOR,count,m0_v19 / lease_envelope / m0_v18
+land,dict|null,yes,MAP,land state,land_envelope
+land/parcels,dict,yes,MAP,parcel map,road_land.genesis immutable
+land/parcels/*,list,yes,MAP,parcel record,road_land.genesis immutable
+land/parcels/*/0,str,yes,MAP,village id,road_land.genesis immutable
+land/parcels/*/1,str,yes,MAP,land use,road_land.genesis immutable
+land/parcels/*/2,int,yes,MAP,capacity slots,road_land.genesis immutable
+land/projects,dict,yes,MAP,project map,land_envelope / cycle_envelope
+land/projects/*,dict,yes,MAP,project record,land_envelope / cycle_envelope
+land/projects/*/created,int,yes,MAP,ns,land_envelope / road_land.progress_owned
+land/projects/*/expiry,int,yes,MAP,ns,land_envelope / road_land.progress_owned
+land/projects/*/finished,int|null,yes,MAP,ns,land_envelope / road_land.progress_owned
+land/projects/*/kind,str,yes,MAP,recipe id,land_envelope / road_land.progress_owned
+land/projects/*/plot,str,yes,MAP,cell id,land_envelope / road_land.progress_owned
+land/projects/*/status,str,yes,MAP,project state,land_envelope / road_land.progress_owned
+land/projects/*/village,str,yes,MAP,village id,land_envelope / road_land.progress_owned
+land/projects/*/work,int,yes,MAP,work slots,land_envelope / road_land.progress_owned
+natural,dict,yes,COORDINATOR,natural state,road_natural / step_owners
+natural/bed_solid_ng,dict,yes,GEO,cell map,step_owners
+natural/bed_solid_ng/*,int,yes,GEO,ng,step_owners
+natural/config,dict,yes,MAP (fixture metadata),fixture config,road_natural.fixture
+natural/config/active_modules,list,yes,MAP (fixture metadata),module ids,road_natural.fixture immutable
+natural/config/active_modules/#,str,yes,MAP (fixture metadata),module id,road_natural.fixture immutable
+natural/config/area_mm2,int,yes,MAP (fixture metadata),mm2,road_natural.fixture immutable
+natural/config/cols,int,yes,MAP (fixture metadata),count,road_natural.fixture immutable
+natural/config/conductance_denominator_s,int,yes,MAP (fixture metadata),s,road_natural.fixture immutable
+natural/config/elevation,dict,yes,MAP (fixture metadata),cell map,road_natural.fixture immutable
+natural/config/elevation/*,int,yes,GEO (fixture baseline),mm,road_natural.fixture immutable
+natural/config/erosion_per_m_den,int,yes,MAP (fixture metadata),fixture denominator,road_natural.fixture immutable
+natural/config/factor,int,yes,MAP (fixture metadata),ratio,road_natural.fixture immutable
+natural/config/initial_thickness_mm,int,yes,MAP (fixture metadata),mm,road_natural.fixture immutable
+natural/config/max_step_ns,int,yes,MAP (fixture metadata),ns,road_natural.fixture immutable
+natural/config/rain_rate_ng_m2_s,int,yes,MAP (fixture metadata),ng/m2/s,road_natural.fixture immutable
+natural/config/registry,dict,yes,MAP (fixture metadata),metadata map,road_natural.fixture immutable
+natural/config/registry/*,dict,yes,MAP (metadata only),field descriptor,road_natural.fixture immutable
+natural/config/registry/*/frame,str,yes,MAP (metadata only),frame id,road_natural.fixture immutable
+natural/config/registry/*/mutable,bool,yes,MAP (metadata only),flag,road_natural.fixture immutable
+natural/config/registry/*/owner,str,yes,MAP (metadata only),owner id,road_natural.fixture immutable
+natural/config/registry/*/unit,str,yes,MAP (metadata only),unit label,road_natural.fixture immutable
+natural/config/rows,int,yes,MAP (fixture metadata),count,road_natural.fixture immutable
+natural/config/settling_mm_s,int,yes,MAP (fixture metadata),mm/s,road_natural.fixture immutable
+natural/config/side_mm,int,yes,MAP (fixture metadata),mm,road_natural.fixture immutable
+natural/config/solid_density_kg_m3,int,yes,MAP (fixture metadata),kg/m3,road_natural.fixture immutable
+natural/config/version,str,yes,MAP (fixture metadata),model id,road_natural.fixture immutable
+natural/config/water_density_kg_m3,int,yes,MAP (fixture metadata),kg/m3,road_natural.fixture immutable
+natural/config_hash,str,yes,MAP,sha256,road_natural.genesis immutable
+natural/elevation_mm,dict,yes,GEO,cell map,step_owners
+natural/elevation_mm/*,int,yes,GEO,mm,step_owners
+natural/initial_ng,int,yes,HYD,ng,road_natural.genesis immutable
+natural/initial_solid_ng,int,yes,GEO/HYD,ng,road_natural.genesis immutable
+natural/irrigation_out_ng,int,yes,HYD,ng,hyd_irrigation
+natural/rain_in_ng,int,yes,HYD,ng,step_owners
+natural/sea,list,yes,MAP,cell ids,coast_owners
+natural/sea/#,str,yes,MAP,cell id,coast_owners
+natural/sea_in_ng,int,yes,HYD,ng,step_owners / coast_owners
+natural/sea_level_mm,int,yes,CLM,mm,coast_owners
+natural/sea_out_ng,int,yes,HYD,ng,step_owners / coast_owners
+natural/sediment_out_ng,int,yes,HYD,ng,step_owners / coast_owners
+natural/solver_tick,int,yes,COORDINATOR,ns,step_owners
+natural/suspended_ng,dict,yes,HYD,cell map,step_owners / coast_owners
+natural/suspended_ng/*,int,yes,HYD,ng,step_owners / coast_owners
+natural/water_ng,dict,yes,HYD,cell map,step_owners / coast_owners / hyd_irrigation
+natural/water_ng/*,int,yes,HYD,ng,step_owners / coast_owners / hyd_irrigation
+pending,dict,yes,COORDINATOR,event map,direct_ledger / ledger_envelope
+pending/*,dict,yes,COORDINATOR,event record,direct_ledger / ledger_envelope
+pending/*/actor,str,yes,COORDINATOR,actor id,direct_ledger / ledger_envelope
+pending/*/due,int,yes,COORDINATOR,ns,direct_ledger / ledger_envelope
+pending/*/move,dict,yes,COORDINATOR,movement record,direct_ledger / ledger_envelope
+pending/*/move/amount,int,yes,COORDINATOR (abstract owner reference),g,direct_ledger / ledger_envelope
+pending/*/move/destination,str,yes,COORDINATOR (abstract owner reference),account id,direct_ledger / ledger_envelope
+pending/*/move/frame,str,yes,COORDINATOR (abstract owner reference),frame id,direct_ledger / ledger_envelope
+pending/*/move/kind,str,yes,COORDINATOR (abstract owner reference),kind id,direct_ledger / ledger_envelope
+pending/*/move/owner,str,yes,COORDINATOR (abstract owner reference),owner id,direct_ledger / ledger_envelope
+pending/*/move/source,str,yes,COORDINATOR (abstract owner reference),account id,direct_ledger / ledger_envelope
+pending/*/move/unit,str,yes,COORDINATOR (abstract owner reference),unit label,direct_ledger / ledger_envelope
+pending/*/priority,int,yes,COORDINATOR,ordinal,direct_ledger / ledger_envelope
+pending/*/reserved,bool,yes,COORDINATOR,flag,direct_ledger / ledger_envelope
+pending/*/seq,int,yes,COORDINATOR,version,direct_ledger / ledger_envelope
+permissions,dict,yes,COORDINATOR,role map,direct_ledger
+permissions/alice,list,no,COORDINATOR,permitted kinds,direct_ledger
+permissions/alice/#,str,yes,COORDINATOR,kind id,direct_ledger
+permissions/bob,list,no,COORDINATOR,permitted kinds,direct_ledger
+permissions/bob/#,str,yes,COORDINATOR,kind id,direct_ledger
+profile,str,yes,COORDINATOR,profile,m0_v19 / lease_envelope / m0_v18
+stock,dict,yes,HYD/CIV,abstract ledger,ledger_envelope
+stock/grain,dict,no,CIV,abstract ledger,ledger_envelope
+stock/grain/A,int,yes,CIV,g,ledger_envelope
+stock/grain/B,int,yes,CIV,g,ledger_envelope
+stock/water,dict,no,HYD,abstract ledger,ledger_envelope
+stock/water/A,int,yes,HYD,g,ledger_envelope
+stock/water/B,int,yes,HYD,g,ledger_envelope
+tick,int,yes,COORDINATOR,ns,m0_v19 / lease_envelope / m0_v18
+trade,dict|null,yes,CIV C09/C10,trade state,trade_envelope
+trade/contracts,dict,yes,CIV C09/C10,contract map,trade_envelope
+trade/contracts/*,dict,yes,CIV C09/C10,contract record,trade_envelope
+trade/contracts/*/buyer,str,yes,CIV C09/C10,village id,trade_envelope / road_logistics
+trade/contracts/*/depart,int|null,yes,CIV C09/C10,ns,trade_envelope / road_logistics
+trade/contracts/*/due,int|null,yes,CIV C09/C10,ns,trade_envelope / road_logistics
+trade/contracts/*/expiry,int,yes,CIV C09/C10,ns,trade_envelope / road_logistics
+trade/contracts/*/grain_g,int,yes,CIV C09/C10,g,trade_envelope / road_logistics
+trade/contracts/*/holds,int,yes,CIV C09/C10,count,trade_envelope / road_logistics
+trade/contracts/*/price,int,yes,CIV C09/C10,tokens,trade_envelope / road_logistics
+trade/contracts/*/route,str|null,yes,CIV C09/C10,route id,trade_envelope / road_logistics
+trade/contracts/*/seller,str,yes,CIV C09/C10,village id,trade_envelope / road_logistics
+trade/contracts/*/status,str,yes,CIV C09/C10,contract state,trade_envelope / road_logistics
+trade/tokens,dict,yes,CIV C09,account map,trade_envelope
+trade/tokens/*,int,yes,CIV C09,tokens,trade_envelope
+version,int,yes,COORDINATOR,count,m0_v19 / lease_envelope / m0_v18

@@ -1,0 +1,12 @@
+test_all_registered_patterns_observed (test_m0r_state_inventory.StateInventory.test_all_registered_patterns_observed) ... ok
+test_delegation_args_discriminator (test_m0r_state_inventory.StateInventory.test_delegation_args_discriminator) ... ok
+test_dynamic_map_keys_are_structural (test_m0r_state_inventory.StateInventory.test_dynamic_map_keys_are_structural) ... ok
+test_profile_isolation (test_m0r_state_inventory.StateInventory.test_profile_isolation) ... ok
+test_profiles_and_exact_node_count (test_m0r_state_inventory.StateInventory.test_profiles_and_exact_node_count) ... ok
+test_registry_duplicate_or_missing_parent (test_m0r_state_inventory.StateInventory.test_registry_duplicate_or_missing_parent) ... ok
+test_unknown_missing_and_wrong_types (test_m0r_state_inventory.StateInventory.test_unknown_missing_and_wrong_types) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 6.626s
+
+OK

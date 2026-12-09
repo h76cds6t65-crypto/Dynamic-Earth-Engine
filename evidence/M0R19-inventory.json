@@ -1,0 +1,1658 @@
+{
+  "snapshot_observations_including_repeats": 128,
+  "patterns_observed": 194,
+  "concrete_nodes_observed": 479910,
+  "counts": [
+    {
+      "pattern": [],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "boundary"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "boundary",
+        "grain"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "boundary",
+        "grain",
+        "in"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "boundary",
+        "grain",
+        "out"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "boundary",
+        "water"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "boundary",
+        "water",
+        "in"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "boundary",
+        "water",
+        "out"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "civil"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "civil",
+        "cycles"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "civil",
+        "next_tick"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "capacity_slots"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "consumed_g"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "demography"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "demography",
+        "adult_cycles"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "demography",
+        "births"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "demography",
+        "deaths"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "demography",
+        "inbound"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "demography",
+        "outbound"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "demography",
+        "person_cycles"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "dependents"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "dependents",
+        "0"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "dependents",
+        "1"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "dependents",
+        "2"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "dependents",
+        "3"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "dependents",
+        "4"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "grain_g"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "harvest_g"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "health"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "health",
+        "anonymous"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "health",
+        "anonymous",
+        "0"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "health",
+        "anonymous",
+        "1"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "health",
+        "anonymous",
+        "2"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "health",
+        "anonymous",
+        "3"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "health",
+        "anonymous",
+        "4"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "health",
+        "named_level"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "irrigation_ng"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "loading_slots"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "named"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "named",
+        "#"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "plot"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "population"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "shortage_g"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "civil",
+        "villages",
+        "*",
+        "work_ns"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "delegations"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#"
+      ],
+      "nodes": 122
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "args"
+      ],
+      "nodes": 122
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "args",
+        "buyer"
+      ],
+      "nodes": 23
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "args",
+        "contract_id"
+      ],
+      "nodes": 54
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "args",
+        "expiry"
+      ],
+      "nodes": 23
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "args",
+        "grain_g"
+      ],
+      "nodes": 23
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "args",
+        "kind"
+      ],
+      "nodes": 68
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "args",
+        "plot"
+      ],
+      "nodes": 68
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "args",
+        "price"
+      ],
+      "nodes": 23
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "args",
+        "project_id"
+      ],
+      "nodes": 68
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "charge"
+      ],
+      "nodes": 122
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "charge",
+        "cargo_g"
+      ],
+      "nodes": 122
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "charge",
+        "grain_offer_g"
+      ],
+      "nodes": 122
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "charge",
+        "material_g"
+      ],
+      "nodes": 122
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "charge",
+        "tokens"
+      ],
+      "nodes": 122
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "charge",
+        "work_slots"
+      ],
+      "nodes": 122
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "due"
+      ],
+      "nodes": 122
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "op"
+      ],
+      "nodes": 122
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "result"
+      ],
+      "nodes": 122
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "actions",
+        "#",
+        "status"
+      ],
+      "nodes": 122
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "budget"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "budget",
+        "cargo_g"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "budget",
+        "grain_offer_g"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "budget",
+        "material_g"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "budget",
+        "tokens"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "budget",
+        "work_slots"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "created"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "expires"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "generation"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "principal"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "spent"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "spent",
+        "cargo_g"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "spent",
+        "grain_offer_g"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "spent",
+        "material_g"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "spent",
+        "tokens"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "spent",
+        "work_slots"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "delegations",
+        "*",
+        "village"
+      ],
+      "nodes": 97
+    },
+    {
+      "pattern": [
+        "generation"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "land"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "land",
+        "parcels"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "land",
+        "parcels",
+        "*"
+      ],
+      "nodes": 968
+    },
+    {
+      "pattern": [
+        "land",
+        "parcels",
+        "*",
+        "0"
+      ],
+      "nodes": 968
+    },
+    {
+      "pattern": [
+        "land",
+        "parcels",
+        "*",
+        "1"
+      ],
+      "nodes": 968
+    },
+    {
+      "pattern": [
+        "land",
+        "parcels",
+        "*",
+        "2"
+      ],
+      "nodes": 968
+    },
+    {
+      "pattern": [
+        "land",
+        "projects"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "land",
+        "projects",
+        "*"
+      ],
+      "nodes": 37
+    },
+    {
+      "pattern": [
+        "land",
+        "projects",
+        "*",
+        "created"
+      ],
+      "nodes": 37
+    },
+    {
+      "pattern": [
+        "land",
+        "projects",
+        "*",
+        "expiry"
+      ],
+      "nodes": 37
+    },
+    {
+      "pattern": [
+        "land",
+        "projects",
+        "*",
+        "finished"
+      ],
+      "nodes": 37
+    },
+    {
+      "pattern": [
+        "land",
+        "projects",
+        "*",
+        "kind"
+      ],
+      "nodes": 37
+    },
+    {
+      "pattern": [
+        "land",
+        "projects",
+        "*",
+        "plot"
+      ],
+      "nodes": 37
+    },
+    {
+      "pattern": [
+        "land",
+        "projects",
+        "*",
+        "status"
+      ],
+      "nodes": 37
+    },
+    {
+      "pattern": [
+        "land",
+        "projects",
+        "*",
+        "village"
+      ],
+      "nodes": 37
+    },
+    {
+      "pattern": [
+        "land",
+        "projects",
+        "*",
+        "work"
+      ],
+      "nodes": 37
+    },
+    {
+      "pattern": [
+        "natural"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "bed_solid_ng"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "bed_solid_ng",
+        "*"
+      ],
+      "nodes": 12800
+    },
+    {
+      "pattern": [
+        "natural",
+        "config"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "active_modules"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "active_modules",
+        "#"
+      ],
+      "nodes": 384
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "area_mm2"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "cols"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "conductance_denominator_s"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "elevation"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "elevation",
+        "*"
+      ],
+      "nodes": 12800
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "erosion_per_m_den"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "factor"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "initial_thickness_mm"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "max_step_ns"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "rain_rate_ng_m2_s"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "registry"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "registry",
+        "*"
+      ],
+      "nodes": 77568
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "registry",
+        "*",
+        "frame"
+      ],
+      "nodes": 77568
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "registry",
+        "*",
+        "mutable"
+      ],
+      "nodes": 77568
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "registry",
+        "*",
+        "owner"
+      ],
+      "nodes": 77568
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "registry",
+        "*",
+        "unit"
+      ],
+      "nodes": 77568
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "rows"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "settling_mm_s"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "side_mm"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "solid_density_kg_m3"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "version"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config",
+        "water_density_kg_m3"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "config_hash"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "elevation_mm"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "elevation_mm",
+        "*"
+      ],
+      "nodes": 12800
+    },
+    {
+      "pattern": [
+        "natural",
+        "initial_ng"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "initial_solid_ng"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "irrigation_out_ng"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "rain_in_ng"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "sea"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "sea",
+        "#"
+      ],
+      "nodes": 1888
+    },
+    {
+      "pattern": [
+        "natural",
+        "sea_in_ng"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "sea_level_mm"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "sea_out_ng"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "sediment_out_ng"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "solver_tick"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "suspended_ng"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "suspended_ng",
+        "*"
+      ],
+      "nodes": 12800
+    },
+    {
+      "pattern": [
+        "natural",
+        "water_ng"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "natural",
+        "water_ng",
+        "*"
+      ],
+      "nodes": 12800
+    },
+    {
+      "pattern": [
+        "pending"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "pending",
+        "*"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "actor"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "due"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "move"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "move",
+        "amount"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "move",
+        "destination"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "move",
+        "frame"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "move",
+        "kind"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "move",
+        "owner"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "move",
+        "source"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "move",
+        "unit"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "priority"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "reserved"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "pending",
+        "*",
+        "seq"
+      ],
+      "nodes": 4
+    },
+    {
+      "pattern": [
+        "permissions"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "permissions",
+        "alice"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "permissions",
+        "alice",
+        "#"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "permissions",
+        "bob"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "permissions",
+        "bob",
+        "#"
+      ],
+      "nodes": 237
+    },
+    {
+      "pattern": [
+        "profile"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "stock"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "stock",
+        "grain"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "stock",
+        "grain",
+        "A"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "stock",
+        "grain",
+        "B"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "stock",
+        "water"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "stock",
+        "water",
+        "A"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "stock",
+        "water",
+        "B"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "tick"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "trade"
+      ],
+      "nodes": 128
+    },
+    {
+      "pattern": [
+        "trade",
+        "contracts"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "trade",
+        "contracts",
+        "*"
+      ],
+      "nodes": 34
+    },
+    {
+      "pattern": [
+        "trade",
+        "contracts",
+        "*",
+        "buyer"
+      ],
+      "nodes": 34
+    },
+    {
+      "pattern": [
+        "trade",
+        "contracts",
+        "*",
+        "depart"
+      ],
+      "nodes": 34
+    },
+    {
+      "pattern": [
+        "trade",
+        "contracts",
+        "*",
+        "due"
+      ],
+      "nodes": 34
+    },
+    {
+      "pattern": [
+        "trade",
+        "contracts",
+        "*",
+        "expiry"
+      ],
+      "nodes": 34
+    },
+    {
+      "pattern": [
+        "trade",
+        "contracts",
+        "*",
+        "grain_g"
+      ],
+      "nodes": 34
+    },
+    {
+      "pattern": [
+        "trade",
+        "contracts",
+        "*",
+        "holds"
+      ],
+      "nodes": 34
+    },
+    {
+      "pattern": [
+        "trade",
+        "contracts",
+        "*",
+        "price"
+      ],
+      "nodes": 34
+    },
+    {
+      "pattern": [
+        "trade",
+        "contracts",
+        "*",
+        "route"
+      ],
+      "nodes": 34
+    },
+    {
+      "pattern": [
+        "trade",
+        "contracts",
+        "*",
+        "seller"
+      ],
+      "nodes": 34
+    },
+    {
+      "pattern": [
+        "trade",
+        "contracts",
+        "*",
+        "status"
+      ],
+      "nodes": 34
+    },
+    {
+      "pattern": [
+        "trade",
+        "tokens"
+      ],
+      "nodes": 121
+    },
+    {
+      "pattern": [
+        "trade",
+        "tokens",
+        "*"
+      ],
+      "nodes": 242
+    },
+    {
+      "pattern": [
+        "version"
+      ],
+      "nodes": 128
+    }
+  ],
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}
