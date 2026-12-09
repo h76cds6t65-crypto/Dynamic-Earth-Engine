@@ -3,6 +3,36 @@
   "project": "Dynamic-Earth-Engine",
   "date": "2026-12-09",
   "latest_verified": {
+    "version": "M0R-07-alpha1",
+    "branch": "dev/m0r-07-alpha1",
+    "commit": "f1317a5f190c5087b06074440d8f6b5143d001d5",
+    "tree": "6cad0c1a72c967e90f1e0ceb18b17a8c595530af",
+    "public_files": 653,
+    "public_checksum_entries": 652,
+    "archive": {
+      "name": "Dynamic_Earth_Engine_M0R07_alpha1.zip",
+      "sha256": "675588000a70b3aabc2d75ca06f83d5b12cfa4422e23939be7e9522d19037362",
+      "bytes": 23261265,
+      "files": 796,
+      "location": "user file library; full guidance and evidence retained"
+    },
+    "source_guidance": {
+      "name": "Dynamic_Earth_Engine_v0.11.zip",
+      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+      "entry": "05_Continuation.md"
+    },
+    "local_regression": {
+      "passed": 66,
+      "modules": 5,
+      "new": 10,
+      "scope": "10 final target +56 selected historical; full regression not rerun"
+    },
+    "frame_pairs_equal": 36,
+    "clock_rows_exact": 6,
+    "gate_review": "docs/m0r07_gate_review.md",
+    "fixture": "docs/m0r07_fixture.md"
+  },
+  "previous_verified": {
     "version": "M0R-06-alpha1",
     "branch": "dev/m0r-06-alpha1",
     "commit": "4433a6d507936adafb357381373d9f3854ab9318",
@@ -32,42 +62,13 @@
     "gate_review": "docs/m0r06_gate_review.md",
     "fixture": "docs/m0r06_fixture.md"
   },
-  "previous_verified": {
-    "version": "M0R-05-alpha1",
-    "branch": "dev/m0r-05-alpha1",
-    "commit": "b0bc16c8f6a6e3b6d1f95d54c68bb69102afe332",
-    "tree": "5e81e361f3f6eec34a2ab01469e7c2f3663d6f2b",
-    "public_files": 630,
-    "public_checksum_entries": 629,
-    "archive": {
-      "name": "Dynamic_Earth_Engine_M0R05_alpha1.zip",
-      "sha256": "10bfaa14c760779a8a38632ec8b54741a39a6030108d8a591ea23a54f028963b",
-      "bytes": 23139532,
-      "files": 771,
-      "location": "user file library; full evidence and original guidance are not all in the public tree"
-    },
-    "source_guidance": {
-      "name": "Dynamic_Earth_Engine_v0.11.zip",
-      "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
-      "entry": "05_Continuation.md"
-    },
-    "local_regression": {
-      "passed": 649,
-      "modules": 41,
-      "scope": "same-host separate module runs",
-      "new": 8
-    },
-    "parent_current_events_equal": 16,
-    "gate_review": "docs/m0r05_gate_review.md",
-    "fixture": "docs/m0r05_fixture.md"
-  },
   "work_in_progress": null,
-  "next": "E283/E284 bounded deep-time/frame candidates, then remaining E049/E281 and owner/coupling gaps, LC07, M1/M2. Retain original blockers.",
+  "next": "Remaining E049/E281 and current-runtime owner/coupling gaps; LC07 independent environment and E283/E284 missing mapping/reference in dependency order, then M1/M2. Retain original blockers.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
     "E299": "BLOCKED",
     "M1_original_convergence_error_percent": 15.72
   },
-  "limits": "No independent environment, full current regression, parallel runtime activation, formal gate promotion, or full scientific validation. Original guidance required for full replay; public and full archive checksums have different scopes."
+  "limits": "Isolated exact synthetic candidate, not active schema19 scheduler or frame runtime. No calendar/relativistic/geodetic mapping, full current regression, independent host or formal gate promotion."
 }
