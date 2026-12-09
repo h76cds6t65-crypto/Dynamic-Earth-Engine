@@ -1,0 +1,36 @@
+test_debit_credit (test_m0r_grain.GrainTests.test_debit_credit) ... ok
+test_delivery_rollback_after_owner_write (test_m0r_grain.GrainTests.test_delivery_rollback_after_owner_write) ... ok
+test_dispatch_rollback_after_owner_write (test_m0r_grain.GrainTests.test_dispatch_rollback_after_owner_write) ... ok
+test_hold_does_not_credit (test_m0r_grain.GrainTests.test_hold_does_not_credit) ... ok
+test_invalid_without_mutation (test_m0r_grain.GrainTests.test_invalid_without_mutation) ... ok
+test_legacy_entry_default (test_m0r_grain.GrainTests.test_legacy_entry_default) ... ok
+test_persistent_replay (test_m0r_grain.GrainTests.test_persistent_replay) ... ok
+test_routes (test_m0r_grain.GrainTests.test_routes) ... 
+  test_routes (test_m0r_grain.GrainTests.test_routes) (kind='delegated') ... FAIL
+
+======================================================================
+FAIL: test_routes (test_m0r_grain.GrainTests.test_routes) (kind='delegated')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/m0r18_parent/tests/test_m0r_grain.py", line 24, in test_routes
+    self.assertEqual([x.kwargs['incoming'] for x in owner.call_args_list],[False,True])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [False, False, True] != [False, True]
+
+First differing element 1:
+False
+True
+
+First list contains 1 additional elements.
+First extra element 2:
+True
+
+- [False, False, True]
+?         -------
+
++ [False, True]
+
+----------------------------------------------------------------------
+Ran 8 tests in 6.272s
+
+FAILED (failures=1)

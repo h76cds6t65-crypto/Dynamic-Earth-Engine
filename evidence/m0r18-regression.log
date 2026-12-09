@@ -1,0 +1,81 @@
+test_legacy_does_not_use_new_entries (test_m0r_land_population.OwnerTests.test_legacy_does_not_use_new_entries) ... ok
+test_map_budget_reject (test_m0r_land_population.OwnerTests.test_map_budget_reject) ... ok
+test_map_db_rollback (test_m0r_land_population.OwnerTests.test_map_db_rollback) ... ok
+test_map_postcheck_reject (test_m0r_land_population.OwnerTests.test_map_postcheck_reject) ... ok
+test_population_db_rollback (test_m0r_land_population.OwnerTests.test_population_db_rollback) ... ok
+test_population_overflow_no_partial_mutation (test_m0r_land_population.OwnerTests.test_population_overflow_no_partial_mutation) ... ok
+test_population_postcheck (test_m0r_land_population.OwnerTests.test_population_postcheck) ... ok
+test_real_sequences_and_entry_calls (test_m0r_land_population.OwnerTests.test_real_sequences_and_entry_calls) ... ok
+test_debit_credit (test_m0r_grain.GrainTests.test_debit_credit) ... ok
+test_delivery_rollback_after_owner_write (test_m0r_grain.GrainTests.test_delivery_rollback_after_owner_write) ... ok
+test_dispatch_rollback_after_owner_write (test_m0r_grain.GrainTests.test_dispatch_rollback_after_owner_write) ... ok
+test_hold_does_not_credit (test_m0r_grain.GrainTests.test_hold_does_not_credit) ... ok
+test_invalid_without_mutation (test_m0r_grain.GrainTests.test_invalid_without_mutation) ... ok
+test_legacy_entry_default (test_m0r_grain.GrainTests.test_legacy_entry_default) ... ok
+test_persistent_replay (test_m0r_grain.GrainTests.test_persistent_replay) ... ok
+test_routes (test_m0r_grain.GrainTests.test_routes) ... 
+  test_routes (test_m0r_grain.GrainTests.test_routes) (kind='delegated') ... FAIL
+test_arg_isolation (test_m0r_land_envelope.MapAction.test_arg_isolation) ... ok
+test_bad_authority_duplicate_flood (test_m0r_land_envelope.MapAction.test_bad_authority_duplicate_flood) ... ok
+test_delegated_route (test_m0r_land_envelope.MapAction.test_delegated_route) ... ok
+test_faults (test_m0r_land_envelope.MapAction.test_faults) ... ok
+test_legacy_route (test_m0r_land_envelope.MapAction.test_legacy_route) ... ok
+test_midcycle (test_m0r_land_envelope.MapAction.test_midcycle) ... ok
+test_parity (test_m0r_land_envelope.MapAction.test_parity) ... ok
+test_persistent_rollback (test_m0r_land_envelope.MapAction.test_persistent_rollback) ... ok
+test_reference_copy (test_m0r_land_envelope.MapAction.test_reference_copy) ... ok
+test_registry_inventory (test_m0r_land_envelope.MapAction.test_registry_inventory) ... ok
+test_face_half (test_m2e_road.Hydraulic.test_face_half) ... ok
+test_invalid_map (test_m2e_road.Hydraulic.test_invalid_map) ... ok
+test_no_road_exact (test_m2e_road.Hydraulic.test_no_road_exact) ... ok
+test_cancel_no_paving (test_m2e_road.Roads.test_cancel_no_paving) ... ok
+test_crash (test_m2e_road.Roads.test_crash) ... ok
+test_flood_hold_recover (test_m2e_road.Roads.test_flood_hold_recover) ... ok
+test_half_corridor (test_m2e_road.Roads.test_half_corridor) ... ok
+test_no_event_equivalence (test_m2e_road.Roads.test_no_event_equivalence) ... ok
+test_recovery (test_m2e_road.Roads.test_recovery) ... ok
+test_reserved_no_effect (test_m2e_road.Roads.test_reserved_no_effect) ... ok
+test_road_delivery (test_m2e_road.Roads.test_road_delivery) ... ok
+test_road_map_feedback_next_step (test_m2e_road.Roads.test_road_map_feedback_next_step) ... ok
+test_road_material_labor (test_m2e_road.Roads.test_road_material_labor) ... ok
+test_rollback (test_m2e_road.Roads.test_rollback) ... ok
+test_route_tamper (test_m2e_road.Roads.test_route_tamper) ... ok
+test_schema (test_m2e_road.Roads.test_schema) ... ok
+test_unbuilt (test_m2e_road.Roads.test_unbuilt) ... ok
+test_wrong_plot (test_m2e_road.Roads.test_wrong_plot) ... ok
+test_budget (test_m0r_due_envelope.DueEnvelope.test_budget) ... ok
+test_earlier_receipt_mutation (test_m0r_due_envelope.DueEnvelope.test_earlier_receipt_mutation) ... ok
+test_empty (test_m0r_due_envelope.DueEnvelope.test_empty) ... ok
+test_faults (test_m0r_due_envelope.DueEnvelope.test_faults) ... ok
+test_invalid_rows (test_m0r_due_envelope.DueEnvelope.test_invalid_rows) ... ok
+test_order_conflict (test_m0r_due_envelope.DueEnvelope.test_order_conflict) ... ok
+test_reference_copy (test_m0r_due_envelope.DueEnvelope.test_reference_copy) ... ok
+test_second_failure (test_m0r_due_envelope.DueEnvelope.test_second_failure) ... ok
+test_world_rollback_retry_reopen (test_m0r_due_envelope.DueEnvelope.test_world_rollback_retry_reopen) ... ok
+
+======================================================================
+FAIL: test_routes (test_m0r_grain.GrainTests.test_routes) (kind='delegated')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/m0r18/tests/test_m0r_grain.py", line 24, in test_routes
+    self.assertEqual([x.kwargs['incoming'] for x in owner.call_args_list],[False,True])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [False, False, True] != [False, True]
+
+First differing element 1:
+False
+True
+
+First list contains 1 additional elements.
+First extra element 2:
+True
+
+- [False, False, True]
+?         -------
+
++ [False, True]
+
+----------------------------------------------------------------------
+Ran 53 tests in 14.584s
+
+FAILED (failures=1)

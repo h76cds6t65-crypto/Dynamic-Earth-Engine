@@ -70,7 +70,7 @@ def invariant(s):
     natural.verify(s['natural'],s['tick']); land.verify(s['land'],s['natural'],s['tick']); villages.verify(s['civil'],s['natural'],s['tick'],s['trade'],s['land']); logistics.verify(s)
     for k,v in s['civil']['villages'].items():
         if logistics.jobs(s['trade'],k,s['tick']//villages.CYCLE*villages.CYCLE)>health.named_capacity(v['health']):fail('health named labor budget')
-def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land=False,_owned_population=False,_owned_coast=False,_owned_step=False,_partition=None,_owned_trade=False,_owned_ledger=False,_owned_direct=False,_owned_land_action=False):
+def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land=False,_owned_population=False,_owned_coast=False,_owned_step=False,_partition=None,_owned_trade=False,_owned_ledger=False,_owned_direct=False,_owned_land_action=False,_owned_cycle=False):
     profile=prior['profile']; validate(actor,p,profile); s=json.loads(canonical(prior)); v=s['version']
     if p['expected_version']!=v or v>=MAX: fail('stale version')
     a=p['args']; op=p['op']; effects=[]
@@ -135,7 +135,11 @@ def apply(actor,p,prior,*,_owned_irrigation=False,_owned_grain=False,_owned_land
             effects.extend(trade_envelope.settle_due(s,end))
         else:effects.extend(logistics.settle_due(s,end,owned_grain=_owned_grain))
         if end==s['civil']['next_tick']:
-            effects.append(villages.cycle(s['civil'],s['natural'],end,s['trade'],s['land'],owned=_owned_irrigation,owned_land=_owned_land))
+            if _owned_cycle:
+                from src import cycle_envelope
+                effects.append(cycle_envelope.publish(s['civil'],s['natural'],end,s['trade'],s['land']))
+            else:
+                effects.append(villages.cycle(s['civil'],s['natural'],end,s['trade'],s['land'],owned=_owned_irrigation,owned_land=_owned_land))
         if _owned_ledger:
             from src import ledger_envelope, m0_v18
             effects.extend(ledger_envelope.publish(s,a.get('proposals'),due,end,m0_v18,has_proposals='proposals' in a))

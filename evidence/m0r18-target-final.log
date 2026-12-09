@@ -1,0 +1,15 @@
+test_active_boundary (test_m0r_cycle_envelope.CycleEnvelope.test_active_boundary) ... ok
+test_cohorts (test_m0r_cycle_envelope.CycleEnvelope.test_cohorts) ... ok
+test_deadline (test_m0r_cycle_envelope.CycleEnvelope.test_deadline) ... ok
+test_faults (test_m0r_cycle_envelope.CycleEnvelope.test_faults) ... ok
+test_flood (test_m0r_cycle_envelope.CycleEnvelope.test_flood) ... ok
+test_legacy_route (test_m0r_cycle_envelope.CycleEnvelope.test_legacy_route) ... ok
+test_nested_registry (test_m0r_cycle_envelope.CycleEnvelope.test_nested_registry) ... ok
+test_parity (test_m0r_cycle_envelope.CycleEnvelope.test_parity) ... ok
+test_persistent_rollback (test_m0r_cycle_envelope.CycleEnvelope.test_persistent_rollback) ... ok
+test_reference_modes (test_m0r_cycle_envelope.CycleEnvelope.test_reference_modes) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.712s
+
+OK

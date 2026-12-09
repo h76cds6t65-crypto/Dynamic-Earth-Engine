@@ -1,0 +1,63 @@
+path,authority_candidate,unit_or_kind,writer_or_origin,coverage
+profile,COORDINATOR,profile,genesis,immutable
+version,COORDINATOR,count,m0_v18.apply and lease_envelope,outer transaction
+tick,COORDINATOR,ns,m0_v18.apply,outer transaction
+generation,COORDINATOR,count,lease_envelope,staged
+stock,HYD/CIV,g,ledger_envelope,abstract only
+boundary,HYD/CIV,g,ledger_envelope,abstract only
+pending,COORDINATOR,event records,direct_ledger and ledger_envelope,staged
+permissions,COORDINATOR,role sets,direct_ledger,staged
+natural/config,MAP,fixture config,road_natural.genesis,immutable
+natural/config_hash,MAP,sha256,road_natural.genesis,immutable
+natural/elevation_mm,GEO,mm,step_owners,staged derived bed geometry
+natural/sea_level_mm,CLM,mm,coast_owners,staged prescribed boundary
+natural/sea,MAP,cell ids,coast_owners,staged derived mask
+natural/water_ng,HYD,ng,step_owners coast_owners hyd_irrigation,staged
+natural/initial_ng,HYD,ng,road_natural.genesis,immutable
+natural/rain_in_ng,HYD,ng,step_owners,staged CLM input
+natural/sea_in_ng,HYD,ng,coast_owners and step_owners,staged
+natural/sea_out_ng,HYD,ng,coast_owners and step_owners,staged
+natural/sediment_out_ng,HYD,ng,coast_owners and step_owners,staged
+natural/irrigation_out_ng,HYD,ng,hyd_irrigation,staged
+natural/bed_solid_ng,GEO,ng,step_owners,staged
+natural/suspended_ng,HYD,ng,step_owners and coast_owners,staged
+natural/initial_solid_ng,GEO/HYD,ng,road_natural.genesis,immutable shared baseline
+natural/solver_tick,COORDINATOR,ns,step_owners,staged
+civil/next_tick,COORDINATOR,ns,road_villages.cycle via cycle_envelope,staged cycle
+civil/cycles,COORDINATOR,count,road_villages.cycle via cycle_envelope,staged cycle
+civil/villages/*/population,CIV,persons,demography.owned_action,staged direct event
+civil/villages/*/named,CIV,person ids,road_villages.genesis,immutable
+civil/villages/*/plot,MAP,cell id,road_villages.genesis,immutable
+civil/villages/*/grain_g,CIV,g,civ_grain and road_villages.cycle via cycle_envelope,staged cycle
+civil/villages/*/harvest_g,CIV,g,road_villages.cycle via cycle_envelope,staged cycle
+civil/villages/*/consumed_g,CIV,g,road_villages.cycle via cycle_envelope,staged cycle
+civil/villages/*/shortage_g,CIV,g,road_villages.cycle via cycle_envelope,staged cycle
+civil/villages/*/work_ns,CIV,ns,road_villages.cycle via cycle_envelope,staged cycle
+civil/villages/*/irrigation_ng,CIV,ng,road_villages.cycle via cycle_envelope,staged cycle
+civil/villages/*/health,CIV,cohort records,demography and road_villages.cycle via cycle_envelope,staged cycle; nested inventory below
+civil/villages/*/capacity_slots,CIV,slots,road_villages.cycle via cycle_envelope,staged cycle
+civil/villages/*/loading_slots,CIV,slots,road_villages.cycle via cycle_envelope,staged cycle
+civil/villages/*/dependents,CIV,cohort records,demography and road_villages.cycle via cycle_envelope,staged cycle; nested inventory below
+civil/villages/*/demography,CIV,person and cycle counts,demography and road_villages.cycle via cycle_envelope,staged cycle; nested inventory below
+trade/tokens,CIV C09,tokens,trade_envelope,staged
+trade/contracts,CIV C09/C10,contract records,trade_envelope,staged grouped fields
+land/parcels,MAP,parcel rights and use,road_land.genesis,immutable
+land/projects,MAP,project records,land_envelope and road_land.progress_owned,staged grouped fields
+delegations,COORDINATOR,plan records,lease_envelope and due_envelope,staged grouped fields
+civil/villages/*/health/named_level,CIV,ordinal 0..4,demography.feed via cycle_envelope,bounded nested candidate
+civil/villages/*/health/anonymous/0,CIV,persons,demography.owned_action and cycle_envelope,bounded nested candidate
+civil/villages/*/dependents/0,CIV,persons,demography.owned_action and cycle_envelope,bounded nested candidate
+civil/villages/*/health/anonymous/1,CIV,persons,demography.owned_action and cycle_envelope,bounded nested candidate
+civil/villages/*/dependents/1,CIV,persons,demography.owned_action and cycle_envelope,bounded nested candidate
+civil/villages/*/health/anonymous/2,CIV,persons,demography.owned_action and cycle_envelope,bounded nested candidate
+civil/villages/*/dependents/2,CIV,persons,demography.owned_action and cycle_envelope,bounded nested candidate
+civil/villages/*/health/anonymous/3,CIV,persons,demography.owned_action and cycle_envelope,bounded nested candidate
+civil/villages/*/dependents/3,CIV,persons,demography.owned_action and cycle_envelope,bounded nested candidate
+civil/villages/*/health/anonymous/4,CIV,persons,demography.owned_action and cycle_envelope,bounded nested candidate
+civil/villages/*/dependents/4,CIV,persons,demography.owned_action and cycle_envelope,bounded nested candidate
+civil/villages/*/demography/births,CIV,persons,demography.owned_action,bounded nested candidate
+civil/villages/*/demography/deaths,CIV,persons,demography.owned_action,bounded nested candidate
+civil/villages/*/demography/inbound,CIV,persons,demography.owned_action,bounded nested candidate
+civil/villages/*/demography/outbound,CIV,persons,demography.owned_action,bounded nested candidate
+civil/villages/*/demography/person_cycles,CIV,person-cycles,cycle_envelope,bounded nested candidate
+civil/villages/*/demography/adult_cycles,CIV,person-cycles,cycle_envelope,bounded nested candidate

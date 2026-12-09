@@ -1,0 +1,36 @@
+{
+  "scope": "20 repeated isolated genesis deadline cycles per sample; five alternating warm samples",
+  "samples_ms": [
+    {
+      "legacy": 69.949568,
+      "full": 150.722914,
+      "narrow": 128.918421
+    },
+    {
+      "narrow": 124.998166,
+      "full": 154.780189,
+      "legacy": 62.126903
+    },
+    {
+      "legacy": 62.747739,
+      "full": 158.281936,
+      "narrow": 124.990425
+    },
+    {
+      "narrow": 124.100071,
+      "full": 159.451384,
+      "legacy": 62.943427
+    },
+    {
+      "legacy": 63.504736,
+      "full": 159.60965,
+      "narrow": 123.214577
+    }
+  ],
+  "median_ms": {
+    "legacy": 62.943427,
+    "full": 158.281936,
+    "narrow": 124.990425
+  },
+  "digest": "e092e112169820b2ac89a8c00aa96eac08f90148f105c633725fdea255a7978f"
+}

@@ -1,0 +1,355 @@
+{
+  "budget": {
+    "events": [
+      {
+        "delegated": [],
+        "op": "delegate",
+        "receipt": "97ff62ce176f06eea81c2adb67b6fc0bb9a0603f925b19d6b63097015670b65c",
+        "state": "13de1efef9078c0c5454ec8210c0dea78069edceacf5b22811265c49fa2fff26"
+      },
+      {
+        "delegated": [
+          {
+            "charge": {
+              "cargo_g": 0,
+              "grain_offer_g": 0,
+              "material_g": 2,
+              "tokens": 0,
+              "work_slots": 2
+            },
+            "index": 0,
+            "op": "build",
+            "owner_effect": {
+              "module": "C04/C06:construction-v1",
+              "project": {
+                "created": 250000000,
+                "expiry": 1250000000,
+                "finished": null,
+                "kind": "farm",
+                "plot": "r3c2",
+                "status": "ACTIVE",
+                "village": "A",
+                "work": 0
+              },
+              "project_id": "p",
+              "status": "ACTIVE",
+              "tick": 250000000
+            },
+            "plan_id": "p",
+            "principal": "alice",
+            "status": "APPLIED",
+            "tick": 250000000
+          }
+        ],
+        "op": "step",
+        "receipt": "147a56e7406ac19f24670c121adf4fe3b450abba701e83af2da2ed012dece108",
+        "state": "56b699a07a434931466c0b575df47a756ca7fca42156c56f6386fb4a3d6a1ce7"
+      },
+      {
+        "delegated": [
+          {
+            "index": 1,
+            "op": "build",
+            "plan_id": "p",
+            "principal": "alice",
+            "reason": "BUDGET",
+            "status": "FAILED",
+            "tick": 500000000
+          }
+        ],
+        "op": "step",
+        "receipt": "baac14fe1032210c0c815c5a1e54c3e8155b11c477e5c1d1e1680a21dcd5449f",
+        "state": "1b1eece89c76fabd1d0c180ce497ed79fab4841368d275e71c4cb00998ec7e71"
+      },
+      {
+        "delegated": [],
+        "op": "step",
+        "receipt": "380a60ce8991126e3c62ddab5309cd889bbe3d9b2680fd60f07073bb410fde70",
+        "state": "2a2bbd9e8c7be14c4c7d300d5a9b58f4ce158fc2a29230d0911042a4a6cf4651"
+      }
+    ],
+    "final": {
+      "checkpoints": "928d11f04e8746ad3fdbef1989571a96f4af12e8f3052e9b1b8cc9ad27206e0d",
+      "journal": "e5442d5c68fab818fb461dba1fcb9d294c3534181bf0bb57978a5928e0a8aefe",
+      "outbox": "9b5d1ae921e8ee82ec71e2ded21791d6d45242c1b76e22a7f3cd5b4011f39608",
+      "state": "2a2bbd9e8c7be14c4c7d300d5a9b58f4ce158fc2a29230d0911042a4a6cf4651"
+    }
+  },
+  "cohort": {
+    "events": [
+      {
+        "op": "birth",
+        "receipt": "bfd6d5cc66f1166e10b58422c50f8c27436e94f27e307183fd1fb8a354b7a697",
+        "state": "f5e9401577989a1808fcb95c73bdbe61453c5c224dcf391a03712dacd5c1b708"
+      },
+      {
+        "op": "offer",
+        "receipt": "c31a17d5f3dbc43a68ee59fe037c9baf365c29bccf2f0d81615c8ec857c213ed",
+        "state": "86c64fb2eb7733867fe9c035f796371efa8240397874c5f3eab99090a96624b8"
+      },
+      {
+        "op": "step",
+        "receipt": "b2e0f5b5a9ceb1999b9f3375b9619a10623d8509c508317ada151ec03c382644",
+        "state": "b7d72c80482a17f71e5f8ca506554aa5baef0f81da7b27a2ff1fb93edd1583a9"
+      },
+      {
+        "op": "mature",
+        "receipt": "61d43855d0aa0ef481371240b2af09e32efd67d82bf1e70dbd29433650c7360b",
+        "state": "d936c0b79f12f404f1769b963e6cddb8bb3e5298222ba397a95b54cdde182294"
+      },
+      {
+        "op": "step",
+        "receipt": "ca07d78e2fc5aefeceb09476836d86aaedeb2e935182c13f213620674dd851ad",
+        "state": "77f2292025992f3df67b04a6c197f5ab66c2c81f323128ee4013b45919d4dcda"
+      },
+      {
+        "op": "step",
+        "receipt": "3f2250b22ec16a430939d95e0020259987fa76683fe789eede6a55e6db0acffd",
+        "state": "76765878a58237e5d3866f55bd554857b9934e979cec7224ce8dc0473b0ec4ff"
+      }
+    ],
+    "final": {
+      "checkpoints": "cf6d795b1a8109463b1b50c7a7489826d0548ed36d5154e06966b8f9a5fac631",
+      "journal": "bc94b13fc2a836ec100f034a0d3c7a968235279c8a841236d7ac86373146d094",
+      "outbox": "bc5cdab497e71567680f8415c13f8274cee14b74c85d397bff5c8a3e66018d83",
+      "state": "76765878a58237e5d3866f55bd554857b9934e979cec7224ce8dc0473b0ec4ff"
+    }
+  },
+  "direct": {
+    "events": [
+      {
+        "delegated": [],
+        "op": "build",
+        "receipt": "b5cb4f1b96b28d4f02daf1e8a8588efd5b87fe21be947d124b02c3d27f080e2e",
+        "state": "c0792f2d672512a00ef0aa27b8b8cb2cff0d161c17e328ab39369fbeca538aac"
+      },
+      {
+        "op": "cancel_build",
+        "rejected": "cancel authority/state"
+      },
+      {
+        "delegated": [],
+        "op": "cancel_build",
+        "receipt": "18d009a1a0edc4687c0efd0dbb704713846119002f95ab216ed08848f53833bd",
+        "state": "e11dc1917d0542022ce51c814ed23baabffe815f2d5ab063abbfe654b0463ee2"
+      },
+      {
+        "delegated": [],
+        "op": "build",
+        "receipt": "e4cd030116a7ed6f7637390a9b70ffb6802eb8b28719040fa86e17f398393a94",
+        "state": "e02b140fbfe5bae9fc9630c5aab492bf5d44ef2d9cd8b6ce92d5fbc500f7f62c"
+      },
+      {
+        "delegated": [],
+        "op": "step",
+        "receipt": "c10d7c1b4e74e62c5bd3e74b08ec46abfe803f2cc42660ee2b600fa94915372f",
+        "state": "3cd3821de6d227b03ec06695e3ff227a1e34969773e3125e1acf07c52ce3c0d0"
+      },
+      {
+        "op": "cancel_build",
+        "rejected": "cancel authority/state"
+      }
+    ],
+    "final": {
+      "checkpoints": "aed33d71c4f88c38d7fa53cbe2714022604ddec5904f8ba738cde2f04832e5de",
+      "journal": "f6fee290ff743adfdc8dd083481cce999bc372dc9fbe042fcb7cc7b97caa3a77",
+      "outbox": "a82cc359eeea1b107916cfce04ca37a55c2984b01d3c41a60a6be566f7f93306",
+      "state": "3cd3821de6d227b03ec06695e3ff227a1e34969773e3125e1acf07c52ce3c0d0"
+    }
+  },
+  "flood": {
+    "events": [
+      {
+        "delegated": [],
+        "op": "sea_level",
+        "receipt": "62dd2a46a146fe0085c419f8544d1974e34721d82082d8d001496038c023cfeb",
+        "state": "fb5377197de0f2fcd1f946cfc5a73e09ed311c4b375ae3ea1aaa3509264c5d9a"
+      },
+      {
+        "op": "build",
+        "rejected": "construction flooded"
+      },
+      {
+        "delegated": [],
+        "op": "sea_level",
+        "receipt": "4b1b0ff08c6bcbd4fd23bcb286c4d84ed9e40e3a5ef325ed68fac96854bcde07",
+        "state": "c7c1c7b006bc49e7ba96c6a5dfb670d41cd8527d77349eaa48c5d9ae54cdcc5a"
+      },
+      {
+        "delegated": [],
+        "op": "build",
+        "receipt": "30944ba22e6c8df355eda8b389b13de56f9714c94d183c720d411adafe8764c4",
+        "state": "59ea94505d631488eb0c3ffee77470c576d746c91b284fc31f7601c402c602aa"
+      },
+      {
+        "delegated": [],
+        "op": "cancel_build",
+        "receipt": "a5a03c7b97cb54d630ef14508cbfb0dc0d00e545d58b0e755f5578961c57d31e",
+        "state": "eeb72bf82007fb0ea7c2c672c7f327f9acf6443144a1d3941e6423f796baedd6"
+      }
+    ],
+    "final": {
+      "checkpoints": "cc6a1cb22c7048711528c7b02ee4861ab670bdb6958680a0c4faa4e33cc7715b",
+      "journal": "10c8ce388f95a98fac6c93dc7877bf90b14b89b8efd57e5f8863a307280190da",
+      "outbox": "74fe05b16747ff6028ab444077ff6f980d9e57a21ad820a1bf4c49494f2c7eee",
+      "state": "eeb72bf82007fb0ea7c2c672c7f327f9acf6443144a1d3941e6423f796baedd6"
+    }
+  },
+  "natural": {
+    "events": [
+      {
+        "delegated": [],
+        "op": "step",
+        "receipt": "e9b3e4b1d8b17457e45833db784951a6c757fc1a7d82c4830d400fe59643cc43",
+        "state": "d133713b8d726b91a097e2f0739c1154981188b4b1760d93424a2267df4a80db"
+      },
+      {
+        "delegated": [],
+        "op": "step",
+        "receipt": "d8672aa72f2800d954a4936a364e91e33b9d48abcc1a3be8e1138d4e859cbde1",
+        "state": "ddda59f12e1981e4be8fc32e2efc77a06d65fdce8b231ec93b7dc51304cb38d7"
+      }
+    ],
+    "final": {
+      "checkpoints": "fb4d192109a8026aae6acb584a90fc74b2aa35360db3aa0209d24f635f489d96",
+      "journal": "8ae0df1fe582697dcd4299a5e1a57165fd68858e054c3102f04226617cd1b153",
+      "outbox": "d06c4bf73cfbfc1b20aa856000ad08598b78c3d1c9b6b490227e43c458ae8145",
+      "state": "ddda59f12e1981e4be8fc32e2efc77a06d65fdce8b231ec93b7dc51304cb38d7"
+    }
+  },
+  "trade": {
+    "events": [
+      {
+        "delegated": [],
+        "op": "delegate",
+        "receipt": "4eb944da6fc5d3f500a4f8fd2bc10f21739189a64c45718f7a7105211ccc6c47",
+        "state": "6382981e59048a2eae337383c9da71cb6951e1ce827727ee6af98cbebff16b6d"
+      },
+      {
+        "delegated": [
+          {
+            "charge": {
+              "cargo_g": 0,
+              "grain_offer_g": 2,
+              "material_g": 0,
+              "tokens": 0,
+              "work_slots": 0
+            },
+            "index": 0,
+            "op": "offer",
+            "owner_effect": {
+              "contract_id": "c",
+              "due": null,
+              "grain_g": 2,
+              "module": "C09/C10:delivery-v1",
+              "price": 3,
+              "route": null,
+              "status": "OFFERED",
+              "tick": 250000000
+            },
+            "plan_id": "seller",
+            "principal": "alice",
+            "status": "APPLIED",
+            "tick": 250000000
+          }
+        ],
+        "op": "step",
+        "receipt": "ebd92b7a4e2c6b1ca247b43cdd619e8f42e19769370edb0665eb65902800ca0a",
+        "state": "230400451a17fb12e6ab94efe2f88cdbaf645a42a40ec4c08de8eb88208df754"
+      },
+      {
+        "delegated": [],
+        "op": "delegate",
+        "receipt": "644ca1188621ed97efa1770df06b578bb2b964fbf2b98d410f9f003daec8efb6",
+        "state": "032d958d83a9e93443bbb4863bae1a35ecfaea1a06dd9bfc07288ecfefea7624"
+      },
+      {
+        "delegated": [],
+        "op": "delegate",
+        "receipt": "2925551942ef39ba3d5497293173f0692268a6122c670d797c749e75d9f9aa5f",
+        "state": "e5f8fdc52e8fd36a370f53a6defe1882ce485f98763a2d84974d79e126c2c776"
+      },
+      {
+        "delegated": [
+          {
+            "charge": {
+              "cargo_g": 0,
+              "grain_offer_g": 0,
+              "material_g": 0,
+              "tokens": 3,
+              "work_slots": 0
+            },
+            "index": 0,
+            "op": "accept",
+            "owner_effect": {
+              "contract_id": "c",
+              "due": null,
+              "grain_g": 2,
+              "module": "C09/C10:delivery-v1",
+              "price": 3,
+              "route": null,
+              "status": "ACCEPTED",
+              "tick": 500000000
+            },
+            "plan_id": "buyer",
+            "principal": "bob",
+            "status": "APPLIED",
+            "tick": 500000000
+          },
+          {
+            "charge": {
+              "cargo_g": 2,
+              "grain_offer_g": 0,
+              "material_g": 0,
+              "tokens": 0,
+              "work_slots": 1
+            },
+            "index": 0,
+            "op": "dispatch",
+            "owner_effect": {
+              "contract_id": "c",
+              "due": 1000000000,
+              "grain_g": 2,
+              "module": "C09/C10:delivery-v1",
+              "price": 3,
+              "route": "base",
+              "status": "IN_TRANSIT",
+              "tick": 500000000
+            },
+            "plan_id": "ship",
+            "principal": "alice",
+            "status": "APPLIED",
+            "tick": 500000000
+          }
+        ],
+        "op": "step",
+        "receipt": "2d97da520104e709e011cab0fc2c867ccd029a7f87cd5f2e8f28c96912a6b074",
+        "state": "7a438c968df35512a6895f8af666401baa9e54d2746b414314d61725fa6c1648"
+      },
+      {
+        "delegated": [],
+        "op": "revoke_delegate",
+        "receipt": "f020e02ee760b5ecd30bd4ed922469665a4432b91aa568a95efd170ccb3859e7",
+        "state": "2253d4cc6595641e799d59bb3cb4369a7cbfc6899147387fab5a53d2a22309a2"
+      },
+      {
+        "delegated": [],
+        "op": "step",
+        "receipt": "545abe8dfef1990be4d472e317799debee258c9f5416f3d3b6d0ac0bbbf6f0b2",
+        "state": "43fb0b95d861d24e242491e55fb07997cd62c939010c75ee1818fb61344caa02"
+      },
+      {
+        "delegated": [],
+        "op": "step",
+        "receipt": "f056689fe9af06aaaeddf24db2e139991a37d9b40be1fdfdec2aa9756113b8f1",
+        "state": "3097f5fae9adb2121d7a20a1a20b44155fd94b914170e49f046f373a1d6bf85d"
+      }
+    ],
+    "final": {
+      "checkpoints": "4630a77be18e17228fc53aa0322830f8ae1112c5376f93972456a4574dc9921b",
+      "journal": "9ca7bc96d8485d8b54c9ad54cba108af83297df00c4dd6df3051eb6f80a8ebe0",
+      "outbox": "76a78170d6c5d7d32298e418f054b7a9ce80a11a01bc66cb6714b7190d05c7d9",
+      "state": "3097f5fae9adb2121d7a20a1a20b44155fd94b914170e49f046f373a1d6bf85d"
+    }
+  }
+}

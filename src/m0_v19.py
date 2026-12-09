@@ -35,7 +35,7 @@ def apply(actor,p,prior,*,partition=None):
             end=base.tick(a.get('to'));due=d.due_rows(s['delegations'],end)
             if any(x[0]<end for x in due):fail('split at delegation boundary')
         owner={k:x for k,x in s.items() if k!='delegations'}
-        after,r=base.apply(actor,dict(p,**base.identity(profile)),owner,_owned_irrigation=True,_owned_grain=True,_owned_land=True,_owned_population=True,_owned_coast=True,_owned_step=True,_partition=partition,_owned_trade=True,_owned_ledger=True,_owned_direct=True,_owned_land_action=True);effects=r['effects'];after['delegations']=s['delegations'];s=after
+        after,r=base.apply(actor,dict(p,**base.identity(profile)),owner,_owned_irrigation=True,_owned_grain=True,_owned_land=True,_owned_population=True,_owned_coast=True,_owned_step=True,_partition=partition,_owned_trade=True,_owned_ledger=True,_owned_direct=True,_owned_land_action=True,_owned_cycle=True);effects=r['effects'];after['delegations']=s['delegations'];s=after
         if op=='step':
             from src import due_envelope
             s,delegated=due_envelope.publish(s,due);effects.extend(delegated)

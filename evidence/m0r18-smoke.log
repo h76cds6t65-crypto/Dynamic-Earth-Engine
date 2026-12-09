@@ -1,0 +1,13 @@
+test_legacy_does_not_use_new_entries (test_m0r_land_population.OwnerTests.test_legacy_does_not_use_new_entries) ... ok
+test_map_budget_reject (test_m0r_land_population.OwnerTests.test_map_budget_reject) ... ok
+test_map_db_rollback (test_m0r_land_population.OwnerTests.test_map_db_rollback) ... ok
+test_map_postcheck_reject (test_m0r_land_population.OwnerTests.test_map_postcheck_reject) ... ok
+test_population_db_rollback (test_m0r_land_population.OwnerTests.test_population_db_rollback) ... ok
+test_population_overflow_no_partial_mutation (test_m0r_land_population.OwnerTests.test_population_overflow_no_partial_mutation) ... ok
+test_population_postcheck (test_m0r_land_population.OwnerTests.test_population_postcheck) ... ok
+test_real_sequences_and_entry_calls (test_m0r_land_population.OwnerTests.test_real_sequences_and_entry_calls) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.563s
+
+OK
