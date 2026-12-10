@@ -1,0 +1,184 @@
+{
+  "authority_unchanged": true,
+  "receipt_hashes": [
+    "dd80bd77ca872271a020a41e1e076eae8cc3dabc98c00aeefeff462a1c1fd4f4",
+    "3b4a0ebd8ba0670fcda8c2dfb7fe19bbd44da1213c7c9b60ebc3902227309bde"
+  ],
+  "scope": "nominal sphere with synthetic diagnostic placements; not real terrain or shared physics",
+  "source_unchanged": true,
+  "stable_ids": true,
+  "views": [
+    {
+      "catalog_hash": "cfe4ff337e572e832a400fd9ca3f9a4093d939780bdc2a3871af83b5c21175d7",
+      "global_faces": 2520,
+      "id_hash": "6948d5b14c3c8372c4ba72d90eb8692531fbdf505c27a1010b72adb231069c1e",
+      "open_edges": 0,
+      "patches": [
+        {
+          "cells": 100,
+          "children": [
+            7920,
+            8099,
+            8100,
+            8279
+          ],
+          "faces": 400,
+          "frame_hash": "9531edbf63d28b2837936e555f45cdf90fb95786ad7ce65f3377df00618dbe66",
+          "max_pair_distance_error_m": 4.427009869800713e-10,
+          "max_roundtrip_error_m": 4.5817305505126094e-10,
+          "parents": [
+            288,
+            323,
+            324,
+            359
+          ],
+          "patch": "civil-dateline",
+          "profile": "civil",
+          "road_links": 0,
+          "source_hash": "6f316adff9a3d848c838099b6d7bece834cd336301afe028034068916aff1bdb",
+          "version": 0,
+          "vertices": 221,
+          "villages": 2
+        },
+        {
+          "cells": 100,
+          "children": [
+            16111,
+            16112,
+            16113,
+            16114,
+            16115,
+            16116,
+            16117,
+            16118,
+            16119,
+            16120,
+            16121,
+            16122,
+            16123,
+            16124,
+            16125,
+            16126,
+            16127,
+            16128
+          ],
+          "faces": 400,
+          "frame_hash": "bda2e475636da79116486ae0c04cd6cd4332150218621c5f2795a9a55d7a92bb",
+          "max_pair_distance_error_m": 5.089590970897007e-10,
+          "max_roundtrip_error_m": 4.6559023303440484e-10,
+          "parents": [
+            630,
+            631,
+            632,
+            633
+          ],
+          "patch": "natural-polar",
+          "profile": "natural",
+          "road_links": 0,
+          "source_hash": "ea6afba907e7cfad9c4d71e7c0d68ef08246846de2de94c0e4aae54000effa94",
+          "version": 0,
+          "vertices": 221,
+          "villages": 0
+        }
+      ],
+      "refined_faces": 2928,
+      "selected_parents": [
+        288,
+        323,
+        324,
+        359,
+        630,
+        631,
+        632,
+        633
+      ],
+      "tick_ns": "0"
+    },
+    {
+      "catalog_hash": "e9693334f8fe5bac766dce46600e3eb1ed845eea93c22f24cfc14683f07cabd2",
+      "global_faces": 2520,
+      "id_hash": "6948d5b14c3c8372c4ba72d90eb8692531fbdf505c27a1010b72adb231069c1e",
+      "open_edges": 0,
+      "patches": [
+        {
+          "cells": 100,
+          "children": [
+            7920,
+            8099,
+            8100,
+            8279
+          ],
+          "faces": 400,
+          "frame_hash": "9531edbf63d28b2837936e555f45cdf90fb95786ad7ce65f3377df00618dbe66",
+          "max_pair_distance_error_m": 3.5775915563363014e-10,
+          "max_roundtrip_error_m": 4.5806558546267906e-10,
+          "parents": [
+            288,
+            323,
+            324,
+            359
+          ],
+          "patch": "civil-dateline",
+          "profile": "civil",
+          "road_links": 0,
+          "source_hash": "5af9e9ca085ad968e9f0be392471096b355cd7338626fa1c7053f5202dcb160a",
+          "version": 1,
+          "vertices": 221,
+          "villages": 2
+        },
+        {
+          "cells": 100,
+          "children": [
+            16111,
+            16112,
+            16113,
+            16114,
+            16115,
+            16116,
+            16117,
+            16118,
+            16119,
+            16120,
+            16121,
+            16122,
+            16123,
+            16124,
+            16125,
+            16126,
+            16127,
+            16128
+          ],
+          "faces": 400,
+          "frame_hash": "bda2e475636da79116486ae0c04cd6cd4332150218621c5f2795a9a55d7a92bb",
+          "max_pair_distance_error_m": 4.532356712161345e-10,
+          "max_roundtrip_error_m": 4.615219317840622e-10,
+          "parents": [
+            630,
+            631,
+            632,
+            633
+          ],
+          "patch": "natural-polar",
+          "profile": "natural",
+          "road_links": 0,
+          "source_hash": "1f1a95f1468d723955d1bc1232aff3211c73de69f20379d17ba1ffd8b770ea12",
+          "version": 1,
+          "vertices": 221,
+          "villages": 0
+        }
+      ],
+      "refined_faces": 2928,
+      "selected_parents": [
+        288,
+        323,
+        324,
+        359,
+        630,
+        631,
+        632,
+        633
+      ],
+      "tick_ns": "125000000"
+    }
+  ]
+}

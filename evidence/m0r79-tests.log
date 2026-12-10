@@ -1,0 +1,33 @@
+test_concurrent (test_m0r_geo10_global_local.GlobalLocal.test_concurrent) ... ok
+test_corruption (test_m0r_geo10_global_local.GlobalLocal.test_corruption) ... ok
+test_frames (test_m0r_geo10_global_local.GlobalLocal.test_frames) ... ok
+test_index_and_ids (test_m0r_geo10_global_local.GlobalLocal.test_index_and_ids) ... ok
+test_missing_mixed_and_duplicate (test_m0r_geo10_global_local.GlobalLocal.test_missing_mixed_and_duplicate) ... ok
+test_publish (test_m0r_geo10_global_local.GlobalLocal.test_publish) ... ok
+test_road_geometry (test_m0r_geo10_global_local.GlobalLocal.test_road_geometry) ... ok
+test_areas (test_m0r_geo09_hierarchy.Hierarchy.test_areas) ... ok
+test_corrupt (test_m0r_geo09_hierarchy.Hierarchy.test_corrupt) ... ok
+test_invalid (test_m0r_geo09_hierarchy.Hierarchy.test_invalid) ... ok
+test_labels (test_m0r_geo09_hierarchy.Hierarchy.test_labels) ... ok
+test_partition (test_m0r_geo09_hierarchy.Hierarchy.test_partition) ... ok
+test_queries (test_m0r_geo09_hierarchy.Hierarchy.test_queries) ... ok
+test_shells (test_m0r_geo09_hierarchy.Hierarchy.test_shells) ... ok
+test_decode (test_m0r_geo08_globe.Globe.test_decode) ... ok
+test_invalid (test_m0r_geo08_globe.Globe.test_invalid) ... ok
+test_mesh (test_m0r_geo08_globe.Globe.test_mesh) ... ok
+test_periodic (test_m0r_geo08_globe.Globe.test_periodic) ... ok
+test_reject (test_m0r_geo08_globe.Globe.test_reject) ... ok
+test_weights (test_m0r_geo08_globe.Globe.test_weights) ... ok
+test_atomic_reject (test_m0r_geo07_political.Political.test_atomic_reject) ... ok
+test_bad_evidence (test_m0r_geo07_political.Political.test_bad_evidence) ... ok
+test_cas_and_detach (test_m0r_geo07_political.Political.test_cas_and_detach) ... ok
+test_geometry (test_m0r_geo07_political.Political.test_geometry) ... ok
+test_half_open_time (test_m0r_geo07_political.Political.test_half_open_time) ... ok
+test_mixed_input (test_m0r_geo07_political.Political.test_mixed_input) ... ok
+test_overlaps (test_m0r_geo07_political.Political.test_overlaps) ... ok
+test_unknown_empty_and_registry (test_m0r_geo07_political.Political.test_unknown_empty_and_registry) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 6.885s
+
+OK
