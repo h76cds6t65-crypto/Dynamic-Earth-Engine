@@ -31,3 +31,6 @@
 
 
 2026-12-10 使用者確認 GEO02 多地塊共同保守重構研究；M0R67 已有界離線補驗，平衡方案 3/4 局部通過但未採用，失敗保留。下一步 GEO03，詳見 LATEST.json、WORK_IN_PROGRESS.md 與 EVOLVING_TERRAIN_POLICY.md；GEO05/06 再研究不對稱保護與局部效能。
+
+
+2026-12-10 M0R68 GEO03 地表材質遮罩已完成有界唯讀補驗，未啟用 runtime；下一步 GEO04 河湖海岸顯示幾何，W04 OPEN 保留。詳見 LATEST.json、WORK_IN_PROGRESS.md。
