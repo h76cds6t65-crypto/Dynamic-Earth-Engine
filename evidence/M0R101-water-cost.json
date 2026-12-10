@@ -1,0 +1,1138 @@
+[
+  {
+    "0": {
+      "elapsed_ns": 7976810,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 98084,
+      "phase_ns": {
+        "advance": 1429504,
+        "coupled": 0,
+        "geometry": 657139,
+        "incidence": 0,
+        "ledger": 0,
+        "rates": 3379914
+      },
+      "science": {
+        "cells": 64,
+        "faces": 144,
+        "final_water_sha": "450e6a9ef7129fa5258548c9dce00cdb23f2c4c21a0e63d663359e5c00920cb0",
+        "initial_water_sha": "fd737dcb885468f244367043ae59b3c5e62a8a9cffa0177c2246fee210c563c6",
+        "mask": "coarse",
+        "n": 8,
+        "stats": [
+          {
+            "cfl": 0.044202772182116414,
+            "local_water_residual": 1.6805133673525319e-18,
+            "residual": [
+              0.0,
+              1.0842021724855044e-18,
+              1.6263032587282567e-19
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.04419407328623514,
+            "local_water_residual": 1.7296412782932813e-18,
+            "residual": [
+              0.0,
+              0.0,
+              1.0842021724855044e-18
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.044185451536282165,
+            "local_water_residual": 1.7042302898756523e-18,
+            "residual": [
+              0.0,
+              1.4094628242311558e-18,
+              3.2526065174565133e-19
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.044176912899631764,
+            "local_water_residual": 1.717782817031721e-18,
+            "residual": [
+              1.0408340855860843e-17,
+              2.168404344971009e-19,
+              3.7947076036992655e-19
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "dfd0bfa9e9f9c1eff05119e8419dc922d49fcc6a5deed70fe8d8aec740373ae6",
+          "f5a8f6be8c80abd1e0f258631bf80f1474824d318270f5c96901bc05bfe9122b",
+          "391126846b0e04be5ec53c50a1fea518a10f6fc3ecc66e0958bc5f0acd4f7d1f",
+          "c1b7ff15ed3b9c039f556c1cdd390a3334c56152f235ab5692c9c7b1d977e591"
+        ]
+      }
+    },
+    "1": {
+      "elapsed_ns": 7574516,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 98068,
+      "phase_ns": {
+        "advance": 960160,
+        "coupled": 0,
+        "geometry": 730603,
+        "incidence": 18687,
+        "ledger": 0,
+        "rates": 3449067
+      },
+      "science": {
+        "cells": 64,
+        "faces": 144,
+        "final_water_sha": "450e6a9ef7129fa5258548c9dce00cdb23f2c4c21a0e63d663359e5c00920cb0",
+        "initial_water_sha": "fd737dcb885468f244367043ae59b3c5e62a8a9cffa0177c2246fee210c563c6",
+        "mask": "coarse",
+        "n": 8,
+        "stats": [
+          {
+            "cfl": 0.044202772182116414,
+            "local_water_residual": 1.6805133673525319e-18,
+            "residual": [
+              0.0,
+              1.0842021724855044e-18,
+              1.6263032587282567e-19
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.04419407328623514,
+            "local_water_residual": 1.7296412782932813e-18,
+            "residual": [
+              0.0,
+              0.0,
+              1.0842021724855044e-18
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.044185451536282165,
+            "local_water_residual": 1.7042302898756523e-18,
+            "residual": [
+              0.0,
+              1.4094628242311558e-18,
+              3.2526065174565133e-19
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.044176912899631764,
+            "local_water_residual": 1.717782817031721e-18,
+            "residual": [
+              1.0408340855860843e-17,
+              2.168404344971009e-19,
+              3.7947076036992655e-19
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "dfd0bfa9e9f9c1eff05119e8419dc922d49fcc6a5deed70fe8d8aec740373ae6",
+          "f5a8f6be8c80abd1e0f258631bf80f1474824d318270f5c96901bc05bfe9122b",
+          "391126846b0e04be5ec53c50a1fea518a10f6fc3ecc66e0958bc5f0acd4f7d1f",
+          "c1b7ff15ed3b9c039f556c1cdd390a3334c56152f235ab5692c9c7b1d977e591"
+        ]
+      }
+    }
+  },
+  {
+    "0": {
+      "elapsed_ns": 14164175,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 98452,
+      "phase_ns": {
+        "advance": 1811170,
+        "coupled": 0,
+        "geometry": 1165873,
+        "incidence": 0,
+        "ledger": 0,
+        "rates": 6286714
+      },
+      "science": {
+        "cells": 160,
+        "faces": 272,
+        "final_water_sha": "4496d45f21eb5fbbcc83f1b87e896e5a0e6b29f3a39a1744241b71ae48cfc1f6",
+        "initial_water_sha": "ada21faba745c4c7e4456afbe18827d99ef4509a74572413b2df9b3b4b31bf36",
+        "mask": "checker",
+        "n": 8,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              1.5612511283791264e-17,
+              6.505213034913027e-19,
+              4.336808689942018e-19
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              1.1275702593849246e-17,
+              3.2526065174565133e-19,
+              9.215718466126788e-19
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              1.214306433183765e-17,
+              1.0842021724855044e-19,
+              3.2526065174565133e-19
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.10749315266564956,
+            "local_water_residual": 1.5178830414797062e-18,
+            "residual": [
+              9.540979117872439e-18,
+              0.0,
+              4.87890977618477e-19
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "af5a37963994025c39f82da015793266ede897c105b1a75d78698ed462947808",
+          "bdc5e8ab4a1e45448bca4926c43a2b0c7d897071c6f19849004eeda5b02387b5",
+          "9d32b5754f745155a6c45237a7f3ab1ffd50a482899c2d05271986137353e5f9",
+          "fc225fc7f1da5440c052e2e27a22840382823cb73bc7f234d936df63f794ab13"
+        ]
+      }
+    },
+    "1": {
+      "elapsed_ns": 15977469,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 98340,
+      "phase_ns": {
+        "advance": 2022010,
+        "coupled": 0,
+        "geometry": 1292899,
+        "incidence": 48521,
+        "ledger": 0,
+        "rates": 7138326
+      },
+      "science": {
+        "cells": 160,
+        "faces": 272,
+        "final_water_sha": "4496d45f21eb5fbbcc83f1b87e896e5a0e6b29f3a39a1744241b71ae48cfc1f6",
+        "initial_water_sha": "ada21faba745c4c7e4456afbe18827d99ef4509a74572413b2df9b3b4b31bf36",
+        "mask": "checker",
+        "n": 8,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              1.5612511283791264e-17,
+              6.505213034913027e-19,
+              4.336808689942018e-19
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              1.1275702593849246e-17,
+              3.2526065174565133e-19,
+              9.215718466126788e-19
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              1.214306433183765e-17,
+              1.0842021724855044e-19,
+              3.2526065174565133e-19
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.10749315266564956,
+            "local_water_residual": 1.5178830414797062e-18,
+            "residual": [
+              9.540979117872439e-18,
+              0.0,
+              4.87890977618477e-19
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "af5a37963994025c39f82da015793266ede897c105b1a75d78698ed462947808",
+          "bdc5e8ab4a1e45448bca4926c43a2b0c7d897071c6f19849004eeda5b02387b5",
+          "9d32b5754f745155a6c45237a7f3ab1ffd50a482899c2d05271986137353e5f9",
+          "fc225fc7f1da5440c052e2e27a22840382823cb73bc7f234d936df63f794ab13"
+        ]
+      }
+    }
+  },
+  {
+    "0": {
+      "elapsed_ns": 27329752,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 98980,
+      "phase_ns": {
+        "advance": 4714065,
+        "coupled": 0,
+        "geometry": 2108027,
+        "incidence": 0,
+        "ledger": 0,
+        "rates": 12212177
+      },
+      "science": {
+        "cells": 256,
+        "faces": 544,
+        "final_water_sha": "d16f2cdcdac44251dc2825e42b2487fd4b9baa7fd4fda3dd1ab2b80dd5cb5da8",
+        "initial_water_sha": "687c5fb423f6de649baff41694d51994f60fe131a18fed6da1055059335a0508",
+        "mask": "coarse",
+        "n": 16,
+        "stats": [
+          {
+            "cfl": 0.044202772182116414,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              0.0,
+              1.951563910473908e-18,
+              6.505213034913027e-19
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.04419407328623514,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              1.734723475976807e-17,
+              1.951563910473908e-18,
+              1.1167282376600696e-17
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.044185451536282165,
+            "local_water_residual": 1.7143946852427039e-18,
+            "residual": [
+              1.3877787807814457e-16,
+              3.0357660829594124e-18,
+              1.5178830414797062e-18
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.04417691287699186,
+            "local_water_residual": 1.6906777627195835e-18,
+            "residual": [
+              2.0816681711721685e-17,
+              0.0,
+              3.2526065174565133e-19
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "453ec6cce2ae445f118417dc4b6ecf7f5a3e95f63641b928c1257ffbf1a6bfbc",
+          "84cc7b3b918b3cb3cd59235eb40817bbaab623d98d566fd62e0d863b39f10f63",
+          "eab0e8882e41fc0ad62f9cba9c1e252882622d1c1f2ea80680df4dc6ebd11df7",
+          "01da6c3ee6f9d0eeaa89a13600382e06533ddb18c994078593918049b7bdc4d3"
+        ]
+      }
+    },
+    "1": {
+      "elapsed_ns": 27542385,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 98972,
+      "phase_ns": {
+        "advance": 4415386,
+        "coupled": 0,
+        "geometry": 2122678,
+        "incidence": 59587,
+        "ledger": 0,
+        "rates": 12246149
+      },
+      "science": {
+        "cells": 256,
+        "faces": 544,
+        "final_water_sha": "d16f2cdcdac44251dc2825e42b2487fd4b9baa7fd4fda3dd1ab2b80dd5cb5da8",
+        "initial_water_sha": "687c5fb423f6de649baff41694d51994f60fe131a18fed6da1055059335a0508",
+        "mask": "coarse",
+        "n": 16,
+        "stats": [
+          {
+            "cfl": 0.044202772182116414,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              0.0,
+              1.951563910473908e-18,
+              6.505213034913027e-19
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.04419407328623514,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              1.734723475976807e-17,
+              1.951563910473908e-18,
+              1.1167282376600696e-17
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.044185451536282165,
+            "local_water_residual": 1.7143946852427039e-18,
+            "residual": [
+              1.3877787807814457e-16,
+              3.0357660829594124e-18,
+              1.5178830414797062e-18
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.04417691287699186,
+            "local_water_residual": 1.6906777627195835e-18,
+            "residual": [
+              2.0816681711721685e-17,
+              0.0,
+              3.2526065174565133e-19
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "453ec6cce2ae445f118417dc4b6ecf7f5a3e95f63641b928c1257ffbf1a6bfbc",
+          "84cc7b3b918b3cb3cd59235eb40817bbaab623d98d566fd62e0d863b39f10f63",
+          "eab0e8882e41fc0ad62f9cba9c1e252882622d1c1f2ea80680df4dc6ebd11df7",
+          "01da6c3ee6f9d0eeaa89a13600382e06533ddb18c994078593918049b7bdc4d3"
+        ]
+      }
+    }
+  },
+  {
+    "0": {
+      "elapsed_ns": 98213754,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 99860,
+      "phase_ns": {
+        "advance": 47210190,
+        "coupled": 0,
+        "geometry": 6331972,
+        "incidence": 0,
+        "ledger": 0,
+        "rates": 24345933
+      },
+      "science": {
+        "cells": 640,
+        "faces": 1056,
+        "final_water_sha": "ac37bc789f9d1c4223e79c34097d3f2153b1d677c73f46d873cd71a861036383",
+        "initial_water_sha": "8dba84a7fc43706b4c909944d6c19c6eee2f0bcdca31d3d248afdd0139bab735",
+        "mask": "checker",
+        "n": 16,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              6.852157730108388e-17,
+              8.673617379884035e-19,
+              1.8431436932253575e-18
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              5.637851296924623e-17,
+              3.2526065174565133e-18,
+              5.312590645178972e-18
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              4.2500725161431774e-17,
+              1.0842021724855044e-18,
+              2.4936649967166602e-18
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.10749318870976335,
+            "local_water_residual": 1.5805634795765244e-18,
+            "residual": [
+              1.214306433183765e-17,
+              4.119968255444917e-18,
+              1.6263032587282567e-18
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "020450ac28e2e1a895879534f0195031aa661f66c4a6f0430d347fdb78ba465e",
+          "7e4657fe126667cff0fa1816633abf1dfce58b78cba765954ad0366cd6fe16ed",
+          "f850b635ca99a2be5c3efafb8a2408a8c9a90864d6f4d2991e5048f74f28921f",
+          "e24130c35531578c706805e1287e31159f94e81ae227c840421352ba0c3beeb4"
+        ]
+      }
+    },
+    "1": {
+      "elapsed_ns": 95689066,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 99992,
+      "phase_ns": {
+        "advance": 42503436,
+        "coupled": 0,
+        "geometry": 8168220,
+        "incidence": 165032,
+        "ledger": 0,
+        "rates": 25844394
+      },
+      "science": {
+        "cells": 640,
+        "faces": 1056,
+        "final_water_sha": "ac37bc789f9d1c4223e79c34097d3f2153b1d677c73f46d873cd71a861036383",
+        "initial_water_sha": "8dba84a7fc43706b4c909944d6c19c6eee2f0bcdca31d3d248afdd0139bab735",
+        "mask": "checker",
+        "n": 16,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              6.852157730108388e-17,
+              8.673617379884035e-19,
+              1.8431436932253575e-18
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              5.637851296924623e-17,
+              3.2526065174565133e-18,
+              5.312590645178972e-18
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              4.2500725161431774e-17,
+              1.0842021724855044e-18,
+              2.4936649967166602e-18
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.10749318870976335,
+            "local_water_residual": 1.5805634795765244e-18,
+            "residual": [
+              1.214306433183765e-17,
+              4.119968255444917e-18,
+              1.6263032587282567e-18
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "020450ac28e2e1a895879534f0195031aa661f66c4a6f0430d347fdb78ba465e",
+          "7e4657fe126667cff0fa1816633abf1dfce58b78cba765954ad0366cd6fe16ed",
+          "f850b635ca99a2be5c3efafb8a2408a8c9a90864d6f4d2991e5048f74f28921f",
+          "e24130c35531578c706805e1287e31159f94e81ae227c840421352ba0c3beeb4"
+        ]
+      }
+    }
+  },
+  {
+    "0": {
+      "elapsed_ns": 140096289,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 102420,
+      "phase_ns": {
+        "advance": 14307738,
+        "coupled": 0,
+        "geometry": 45555690,
+        "incidence": 0,
+        "ledger": 0,
+        "rates": 46908067
+      },
+      "science": {
+        "cells": 1024,
+        "faces": 2112,
+        "final_water_sha": "d67f443255175f0792e8a2468b2651329ea2c63ebc33062fe0d3bb8224401f76",
+        "initial_water_sha": "a01a968d29a871114847e3f67943e4a847116e91ed3c12a1847c1dc8bcb5c240",
+        "mask": "coarse",
+        "n": 32,
+        "stats": [
+          {
+            "cfl": 0.044202772182116414,
+            "local_water_residual": 1.6805133673525319e-18,
+            "residual": [
+              0.0,
+              4.7704895589362195e-18,
+              8.673617379884035e-19
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.04419407328623514,
+            "local_water_residual": 1.7296412782932813e-18,
+            "residual": [
+              2.7755575615628914e-17,
+              2.168404344971009e-18,
+              5.811323644522304e-17
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.044185451536282165,
+            "local_water_residual": 1.7042302898756523e-18,
+            "residual": [
+              8.049116928532385e-16,
+              4.336808689942018e-19,
+              1.3010426069826053e-18
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.044176912899631764,
+            "local_water_residual": 1.717782817031721e-18,
+            "residual": [
+              6.591949208711867e-17,
+              3.0357660829594124e-18,
+              1.5178830414797062e-18
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "89253c6da1b30a3d64e11a7f0d3642da23812f95c81e76d7be2e52048a42c1f0",
+          "a61720b568a923dad482dadc2942658f26d7613f1ce02cc036cecca7fbe7c603",
+          "e2fb44a07f48184c1abc1806a7a26e9b2c56b3cbf1c4dbbb4999bfa68b5f70f3",
+          "85a624b31d6c233cdccd36132fdcf2d361ad6b5da05b085eacf73eccdfdf054b"
+        ]
+      }
+    },
+    "1": {
+      "elapsed_ns": 146305160,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 102412,
+      "phase_ns": {
+        "advance": 13958195,
+        "coupled": 0,
+        "geometry": 51147204,
+        "incidence": 359248,
+        "ledger": 0,
+        "rates": 47227476
+      },
+      "science": {
+        "cells": 1024,
+        "faces": 2112,
+        "final_water_sha": "d67f443255175f0792e8a2468b2651329ea2c63ebc33062fe0d3bb8224401f76",
+        "initial_water_sha": "a01a968d29a871114847e3f67943e4a847116e91ed3c12a1847c1dc8bcb5c240",
+        "mask": "coarse",
+        "n": 32,
+        "stats": [
+          {
+            "cfl": 0.044202772182116414,
+            "local_water_residual": 1.6805133673525319e-18,
+            "residual": [
+              0.0,
+              4.7704895589362195e-18,
+              8.673617379884035e-19
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.04419407328623514,
+            "local_water_residual": 1.7296412782932813e-18,
+            "residual": [
+              2.7755575615628914e-17,
+              2.168404344971009e-18,
+              5.811323644522304e-17
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.044185451536282165,
+            "local_water_residual": 1.7042302898756523e-18,
+            "residual": [
+              8.049116928532385e-16,
+              4.336808689942018e-19,
+              1.3010426069826053e-18
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.044176912899631764,
+            "local_water_residual": 1.717782817031721e-18,
+            "residual": [
+              6.591949208711867e-17,
+              3.0357660829594124e-18,
+              1.5178830414797062e-18
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "89253c6da1b30a3d64e11a7f0d3642da23812f95c81e76d7be2e52048a42c1f0",
+          "a61720b568a923dad482dadc2942658f26d7613f1ce02cc036cecca7fbe7c603",
+          "e2fb44a07f48184c1abc1806a7a26e9b2c56b3cbf1c4dbbb4999bfa68b5f70f3",
+          "85a624b31d6c233cdccd36132fdcf2d361ad6b5da05b085eacf73eccdfdf054b"
+        ]
+      }
+    }
+  },
+  {
+    "0": {
+      "elapsed_ns": 261117016,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 107412,
+      "phase_ns": {
+        "advance": 30217239,
+        "coupled": 0,
+        "geometry": 60882055,
+        "incidence": 0,
+        "ledger": 0,
+        "rates": 94501631
+      },
+      "science": {
+        "cells": 2560,
+        "faces": 4160,
+        "final_water_sha": "70fdf62323d9381c6ce682918dca028c0f1c7f1a64c4d6b3b8b3dde3ec6d2749",
+        "initial_water_sha": "7be59227fc7c39cb5f38a5c124842b65cef4514fc9c77261f7dd9169c1e984d7",
+        "mask": "checker",
+        "n": 32,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              2.8622937353617317e-16,
+              3.0357660829594124e-18,
+              8.673617379884035e-18
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              2.645453300864631e-16,
+              1.6479873021779667e-17,
+              2.4069288229178198e-17
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              1.5785983631388945e-16,
+              8.673617379884035e-19,
+              1.431146867680866e-17
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.10749318870976335,
+            "local_water_residual": 1.5178830414797062e-18,
+            "residual": [
+              3.729655473350135e-17,
+              2.6454533008646308e-17,
+              8.239936510889834e-18
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "57731ffb5da49e6355e38f4a2565be4c5ee03334b24f0fafca6b30605bad740f",
+          "65fde5dfa5d207d06a52c94a0412bdd8912ea7a5bd4a73ebb7a5a99f5bdf33b5",
+          "50fc60435e30c98da108c976ed0ccf75f97ba1ad4f2f3abfcc4eb072a3c32bb6",
+          "0342382396ef6cf717c0c59f0460667f8175f640909f5588beaec8953c939931"
+        ]
+      }
+    },
+    "1": {
+      "elapsed_ns": 258195233,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 107304,
+      "phase_ns": {
+        "advance": 30685737,
+        "coupled": 0,
+        "geometry": 54177125,
+        "incidence": 728019,
+        "ledger": 0,
+        "rates": 93887609
+      },
+      "science": {
+        "cells": 2560,
+        "faces": 4160,
+        "final_water_sha": "70fdf62323d9381c6ce682918dca028c0f1c7f1a64c4d6b3b8b3dde3ec6d2749",
+        "initial_water_sha": "7be59227fc7c39cb5f38a5c124842b65cef4514fc9c77261f7dd9169c1e984d7",
+        "mask": "checker",
+        "n": 32,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              2.8622937353617317e-16,
+              3.0357660829594124e-18,
+              8.673617379884035e-18
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              2.645453300864631e-16,
+              1.6479873021779667e-17,
+              2.4069288229178198e-17
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              1.5785983631388945e-16,
+              8.673617379884035e-19,
+              1.431146867680866e-17
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.10749318870976335,
+            "local_water_residual": 1.5178830414797062e-18,
+            "residual": [
+              3.729655473350135e-17,
+              2.6454533008646308e-17,
+              8.239936510889834e-18
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "57731ffb5da49e6355e38f4a2565be4c5ee03334b24f0fafca6b30605bad740f",
+          "65fde5dfa5d207d06a52c94a0412bdd8912ea7a5bd4a73ebb7a5a99f5bdf33b5",
+          "50fc60435e30c98da108c976ed0ccf75f97ba1ad4f2f3abfcc4eb072a3c32bb6",
+          "0342382396ef6cf717c0c59f0460667f8175f640909f5588beaec8953c939931"
+        ]
+      }
+    }
+  },
+  {
+    "0": {
+      "elapsed_ns": 516156114,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 116624,
+      "phase_ns": {
+        "advance": 108844954,
+        "coupled": 0,
+        "geometry": 72224813,
+        "incidence": 0,
+        "ledger": 0,
+        "rates": 193748872
+      },
+      "science": {
+        "cells": 4096,
+        "faces": 8320,
+        "final_water_sha": "eb6f0b64ca5e3a157df193f85a6d871dfef2e70d51b3110780a8c189992dc0bc",
+        "initial_water_sha": "e600b0a469f7335cbb46f881926d7ff62d9783038fd34ecf336695bbc07587eb",
+        "mask": "coarse",
+        "n": 64,
+        "stats": [
+          {
+            "cfl": 0.044202772182116414,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              0.0,
+              8.673617379884035e-18,
+              2.168404344971009e-18
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.04419407328623514,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              7.28583859910259e-17,
+              6.071532165918825e-18,
+              2.641116492174689e-16
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.044185451536282165,
+            "local_water_residual": 1.7143946852427039e-18,
+            "residual": [
+              3.969047313034935e-15,
+              6.938893903907228e-18,
+              3.469446951953614e-18
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.04417691287699186,
+            "local_water_residual": 1.6906777627195835e-18,
+            "residual": [
+              1.3183898417423734e-16,
+              5.204170427930421e-18,
+              2.6020852139652106e-18
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "1fe8ceb9739370fbe798ee90aa6110d349cadf5b3aa5cbc7ebac7dea745f7c49",
+          "85f13f8fe11c474303323ba6ac150aab85113a46654fd14a96b1e32eedfdd505",
+          "bbd3033d7877289fa103d1541e1ff983f591329a800b942bdcd0a566bf654f75",
+          "810ad288103b47db3dccac6418679a3fe7d9b4c53ca1d0967003d17b98f75f94"
+        ]
+      }
+    },
+    "1": {
+      "elapsed_ns": 526243563,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 117648,
+      "phase_ns": {
+        "advance": 57791703,
+        "coupled": 0,
+        "geometry": 75244619,
+        "incidence": 2061578,
+        "ledger": 0,
+        "rates": 197849796
+      },
+      "science": {
+        "cells": 4096,
+        "faces": 8320,
+        "final_water_sha": "eb6f0b64ca5e3a157df193f85a6d871dfef2e70d51b3110780a8c189992dc0bc",
+        "initial_water_sha": "e600b0a469f7335cbb46f881926d7ff62d9783038fd34ecf336695bbc07587eb",
+        "mask": "coarse",
+        "n": 64,
+        "stats": [
+          {
+            "cfl": 0.044202772182116414,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              0.0,
+              8.673617379884035e-18,
+              2.168404344971009e-18
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.04419407328623514,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              7.28583859910259e-17,
+              6.071532165918825e-18,
+              2.641116492174689e-16
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.044185451536282165,
+            "local_water_residual": 1.7143946852427039e-18,
+            "residual": [
+              3.969047313034935e-15,
+              6.938893903907228e-18,
+              3.469446951953614e-18
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.04417691287699186,
+            "local_water_residual": 1.6906777627195835e-18,
+            "residual": [
+              1.3183898417423734e-16,
+              5.204170427930421e-18,
+              2.6020852139652106e-18
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "1fe8ceb9739370fbe798ee90aa6110d349cadf5b3aa5cbc7ebac7dea745f7c49",
+          "85f13f8fe11c474303323ba6ac150aab85113a46654fd14a96b1e32eedfdd505",
+          "bbd3033d7877289fa103d1541e1ff983f591329a800b942bdcd0a566bf654f75",
+          "810ad288103b47db3dccac6418679a3fe7d9b4c53ca1d0967003d17b98f75f94"
+        ]
+      }
+    }
+  },
+  {
+    "0": {
+      "elapsed_ns": 1231302400,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 139508,
+      "phase_ns": {
+        "advance": 277779679,
+        "coupled": 0,
+        "geometry": 172103477,
+        "incidence": 0,
+        "ledger": 0,
+        "rates": 402217216
+      },
+      "science": {
+        "cells": 10240,
+        "faces": 16512,
+        "final_water_sha": "628936f859ee9687686cb3efad9dfb40925d736ec7af66a5a05a6a093aa5fc15",
+        "initial_water_sha": "a6ef2f937b2025cf10682dd6585ab06e0a63307f3181ce7c78552efe946b28ec",
+        "mask": "checker",
+        "n": 64,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              1.164866814118426e-15,
+              5.204170427930421e-18,
+              3.5561831257524545e-17
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              1.1180292802670522e-15,
+              6.938893903907228e-17,
+              1.0364972768961422e-16
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              6.114900252818245e-16,
+              2.6020852139652106e-18,
+              6.505213034913027e-17
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.10749318870976335,
+            "local_water_residual": 1.5805634795765244e-18,
+            "residual": [
+              6.765421556309548e-17,
+              1.2663481374630692e-16,
+              3.426078865054194e-17
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "ca8fdd94c4e598255d2b746cd54ae413d065c16afd93a7b046c7931d1a3b2852",
+          "97c0853c0ef2eabe1d89efb01682b6dfae8df3edb5289a483585160d5bf2b08f",
+          "95fda9dd187e65cda49102997a4d3f385f4e12e27cf18bb03ef9055c9e4271ea",
+          "992905b8b419ca86a5443e82059f6f811c810da10a3e32b2bed0b65d899efb72"
+        ]
+      }
+    },
+    "1": {
+      "elapsed_ns": 1137996471,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 137912,
+      "phase_ns": {
+        "advance": 146606925,
+        "coupled": 0,
+        "geometry": 145083597,
+        "incidence": 4935480,
+        "ledger": 0,
+        "rates": 447371313
+      },
+      "science": {
+        "cells": 10240,
+        "faces": 16512,
+        "final_water_sha": "628936f859ee9687686cb3efad9dfb40925d736ec7af66a5a05a6a093aa5fc15",
+        "initial_water_sha": "a6ef2f937b2025cf10682dd6585ab06e0a63307f3181ce7c78552efe946b28ec",
+        "mask": "checker",
+        "n": 64,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              1.164866814118426e-15,
+              5.204170427930421e-18,
+              3.5561831257524545e-17
+            ],
+            "tick": 1
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              1.1180292802670522e-15,
+              6.938893903907228e-17,
+              1.0364972768961422e-16
+            ],
+            "tick": 2
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              6.114900252818245e-16,
+              2.6020852139652106e-18,
+              6.505213034913027e-17
+            ],
+            "tick": 3
+          },
+          {
+            "cfl": 0.10749318870976335,
+            "local_water_residual": 1.5805634795765244e-18,
+            "residual": [
+              6.765421556309548e-17,
+              1.2663481374630692e-16,
+              3.426078865054194e-17
+            ],
+            "tick": 4
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "ca8fdd94c4e598255d2b746cd54ae413d065c16afd93a7b046c7931d1a3b2852",
+          "97c0853c0ef2eabe1d89efb01682b6dfae8df3edb5289a483585160d5bf2b08f",
+          "95fda9dd187e65cda49102997a4d3f385f4e12e27cf18bb03ef9055c9e4271ea",
+          "992905b8b419ca86a5443e82059f6f811c810da10a3e32b2bed0b65d899efb72"
+        ]
+      }
+    }
+  }
+]

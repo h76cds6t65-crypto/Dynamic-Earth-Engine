@@ -1,0 +1,536 @@
+[
+  {
+    "0": {
+      "elapsed_ns": 541868095,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 106004,
+      "phase_ns": {
+        "advance": 2236673,
+        "coupled": 331272659,
+        "geometry": 1292538,
+        "incidence": 0,
+        "ledger": 154206681,
+        "rates": 6573662
+      },
+      "science": {
+        "cells": 160,
+        "faces": 272,
+        "final_columns_sha": "f4f2b2b968c23b7ddcea60649dffece043c80ba363448c8ad063eb543af88bf0",
+        "final_water_sha": "4496d45f21eb5fbbcc83f1b87e896e5a0e6b29f3a39a1744241b71ae48cfc1f6",
+        "gzip_bytes": 1555993,
+        "gzip_sha256": "9267b9bbcb6ea603100f06140bf719bbc268e91273ac0aefb53177df6d09c914",
+        "initial_water_sha": "ada21faba745c4c7e4456afbe18827d99ef4509a74572413b2df9b3b4b31bf36",
+        "ledger_sha256": "a0e90c8e77d4c597e373d7971b0bd509e3ba7ab3672c33190468a4969c5a01f5",
+        "mask": "checker",
+        "n": 8,
+        "raw_bytes": 3726000,
+        "solid_residual_kg": 0,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "denominator_max_bits": 247,
+            "ledger_line_bytes": 327983,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              1.5612511283791264e-17,
+              6.505213034913027e-19,
+              4.336808689942018e-19
+            ],
+            "tick": 1,
+            "water_residual": 1.6601845766184287e-18
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "denominator_max_bits": 899,
+            "ledger_line_bytes": 586285,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              1.1275702593849246e-17,
+              3.2526065174565133e-19,
+              9.215718466126788e-19
+            ],
+            "tick": 2,
+            "water_residual": 1.5111067779016718e-18
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "denominator_max_bits": 1962,
+            "ledger_line_bytes": 1032701,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              1.214306433183765e-17,
+              1.0842021724855044e-19,
+              3.2526065174565133e-19
+            ],
+            "tick": 3,
+            "water_residual": 1.726253146504264e-18
+          },
+          {
+            "cfl": 0.10749315266564956,
+            "denominator_max_bits": 3615,
+            "ledger_line_bytes": 1698702,
+            "local_water_residual": 1.5178830414797062e-18,
+            "residual": [
+              9.540979117872439e-18,
+              0.0,
+              4.87890977618477e-19
+            ],
+            "tick": 4,
+            "water_residual": 1.5178830414797062e-18
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "af5a37963994025c39f82da015793266ede897c105b1a75d78698ed462947808",
+          "bdc5e8ab4a1e45448bca4926c43a2b0c7d897071c6f19849004eeda5b02387b5",
+          "9d32b5754f745155a6c45237a7f3ab1ffd50a482899c2d05271986137353e5f9",
+          "fc225fc7f1da5440c052e2e27a22840382823cb73bc7f234d936df63f794ab13"
+        ]
+      }
+    },
+    "1": {
+      "elapsed_ns": 565258022,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 106128,
+      "phase_ns": {
+        "advance": 2176427,
+        "coupled": 346199919,
+        "geometry": 1257477,
+        "incidence": 180475,
+        "ledger": 160082911,
+        "rates": 7007712
+      },
+      "science": {
+        "cells": 160,
+        "faces": 272,
+        "final_columns_sha": "f4f2b2b968c23b7ddcea60649dffece043c80ba363448c8ad063eb543af88bf0",
+        "final_water_sha": "4496d45f21eb5fbbcc83f1b87e896e5a0e6b29f3a39a1744241b71ae48cfc1f6",
+        "gzip_bytes": 1555993,
+        "gzip_sha256": "9267b9bbcb6ea603100f06140bf719bbc268e91273ac0aefb53177df6d09c914",
+        "initial_water_sha": "ada21faba745c4c7e4456afbe18827d99ef4509a74572413b2df9b3b4b31bf36",
+        "ledger_sha256": "a0e90c8e77d4c597e373d7971b0bd509e3ba7ab3672c33190468a4969c5a01f5",
+        "mask": "checker",
+        "n": 8,
+        "raw_bytes": 3726000,
+        "solid_residual_kg": 0,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "denominator_max_bits": 247,
+            "ledger_line_bytes": 327983,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              1.5612511283791264e-17,
+              6.505213034913027e-19,
+              4.336808689942018e-19
+            ],
+            "tick": 1,
+            "water_residual": 1.6601845766184287e-18
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "denominator_max_bits": 899,
+            "ledger_line_bytes": 586285,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              1.1275702593849246e-17,
+              3.2526065174565133e-19,
+              9.215718466126788e-19
+            ],
+            "tick": 2,
+            "water_residual": 1.5111067779016718e-18
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "denominator_max_bits": 1962,
+            "ledger_line_bytes": 1032701,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              1.214306433183765e-17,
+              1.0842021724855044e-19,
+              3.2526065174565133e-19
+            ],
+            "tick": 3,
+            "water_residual": 1.726253146504264e-18
+          },
+          {
+            "cfl": 0.10749315266564956,
+            "denominator_max_bits": 3615,
+            "ledger_line_bytes": 1698702,
+            "local_water_residual": 1.5178830414797062e-18,
+            "residual": [
+              9.540979117872439e-18,
+              0.0,
+              4.87890977618477e-19
+            ],
+            "tick": 4,
+            "water_residual": 1.5178830414797062e-18
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "af5a37963994025c39f82da015793266ede897c105b1a75d78698ed462947808",
+          "bdc5e8ab4a1e45448bca4926c43a2b0c7d897071c6f19849004eeda5b02387b5",
+          "9d32b5754f745155a6c45237a7f3ab1ffd50a482899c2d05271986137353e5f9",
+          "fc225fc7f1da5440c052e2e27a22840382823cb73bc7f234d936df63f794ab13"
+        ]
+      }
+    }
+  },
+  {
+    "0": {
+      "elapsed_ns": 1201056898,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 116324,
+      "phase_ns": {
+        "advance": 5655064,
+        "coupled": 695382879,
+        "geometry": 3012093,
+        "incidence": 0,
+        "ledger": 320954730,
+        "rates": 13912320
+      },
+      "science": {
+        "cells": 360,
+        "faces": 600,
+        "final_columns_sha": "ede0a7675b796e1c96514b9f0d87126c7b8910be503453d6eba284c68c4bfa04",
+        "final_water_sha": "4db7ed022d51b208353343a73ebd9e1da1c4e8b90275d19be78de99cf653ee95",
+        "gzip_bytes": 3324539,
+        "gzip_sha256": "cd7521c4269667219fb2fafd7ca9557df5761831dc5f9c24ceb2809d6f03d507",
+        "initial_water_sha": "9e1556bb58292d4a1b00ee8a892d2a98d7f26e58cd015e2daeb8ca24955969cc",
+        "ledger_sha256": "1abab211109b85cfca03dcf6e2770c61a8d9a4826d0534cb95aff705a88d963b",
+        "mask": "checker",
+        "n": 12,
+        "raw_bytes": 8451758,
+        "solid_residual_kg": 0,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "denominator_max_bits": 247,
+            "ledger_line_bytes": 738706,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              3.8163916471489756e-17,
+              2.168404344971009e-19,
+              1.0299920638612292e-18
+            ],
+            "tick": 1,
+            "water_residual": 1.6601845766184287e-18
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "denominator_max_bits": 899,
+            "ledger_line_bytes": 1321632,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              2.862293735361732e-17,
+              1.951563910473908e-18,
+              2.656295322589486e-18
+            ],
+            "tick": 2,
+            "water_residual": 1.5111067779016718e-18
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "denominator_max_bits": 1962,
+            "ledger_line_bytes": 2338568,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              2.5153490401663703e-17,
+              6.505213034913027e-19,
+              9.75781955236954e-19
+            ],
+            "tick": 3,
+            "water_residual": 1.726253146504264e-18
+          },
+          {
+            "cfl": 0.10749318870976335,
+            "denominator_max_bits": 3574,
+            "ledger_line_bytes": 3871751,
+            "local_water_residual": 1.5077186461126546e-18,
+            "residual": [
+              1.1275702593849246e-17,
+              2.8189256484623115e-18,
+              6.505213034913027e-19
+            ],
+            "tick": 4,
+            "water_residual": 1.5077186461126546e-18
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "b155aa120eb5a9aa23f45b5a5eed1f9b37eaf5f5b7277b4e81ee2fea907105eb",
+          "59708d14f557e68c10a4ee96a99fdbfe4b4604a4af171a8e4e648056d72d612b",
+          "fe1245127030804b548217ed5588cc9455314d7142861ad44a62aac87d0bbf94",
+          "8dbc925a4da4d36cb790e45f6ddcf82e35464f880c49138d9336835a6ddcfe73"
+        ]
+      }
+    },
+    "1": {
+      "elapsed_ns": 1176109790,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 116532,
+      "phase_ns": {
+        "advance": 5379882,
+        "coupled": 714932926,
+        "geometry": 2584666,
+        "incidence": 80208,
+        "ledger": 320648210,
+        "rates": 14001454
+      },
+      "science": {
+        "cells": 360,
+        "faces": 600,
+        "final_columns_sha": "ede0a7675b796e1c96514b9f0d87126c7b8910be503453d6eba284c68c4bfa04",
+        "final_water_sha": "4db7ed022d51b208353343a73ebd9e1da1c4e8b90275d19be78de99cf653ee95",
+        "gzip_bytes": 3324539,
+        "gzip_sha256": "cd7521c4269667219fb2fafd7ca9557df5761831dc5f9c24ceb2809d6f03d507",
+        "initial_water_sha": "9e1556bb58292d4a1b00ee8a892d2a98d7f26e58cd015e2daeb8ca24955969cc",
+        "ledger_sha256": "1abab211109b85cfca03dcf6e2770c61a8d9a4826d0534cb95aff705a88d963b",
+        "mask": "checker",
+        "n": 12,
+        "raw_bytes": 8451758,
+        "solid_residual_kg": 0,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "denominator_max_bits": 247,
+            "ledger_line_bytes": 738706,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              3.8163916471489756e-17,
+              2.168404344971009e-19,
+              1.0299920638612292e-18
+            ],
+            "tick": 1,
+            "water_residual": 1.6601845766184287e-18
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "denominator_max_bits": 899,
+            "ledger_line_bytes": 1321632,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              2.862293735361732e-17,
+              1.951563910473908e-18,
+              2.656295322589486e-18
+            ],
+            "tick": 2,
+            "water_residual": 1.5111067779016718e-18
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "denominator_max_bits": 1962,
+            "ledger_line_bytes": 2338568,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              2.5153490401663703e-17,
+              6.505213034913027e-19,
+              9.75781955236954e-19
+            ],
+            "tick": 3,
+            "water_residual": 1.726253146504264e-18
+          },
+          {
+            "cfl": 0.10749318870976335,
+            "denominator_max_bits": 3574,
+            "ledger_line_bytes": 3871751,
+            "local_water_residual": 1.5077186461126546e-18,
+            "residual": [
+              1.1275702593849246e-17,
+              2.8189256484623115e-18,
+              6.505213034913027e-19
+            ],
+            "tick": 4,
+            "water_residual": 1.5077186461126546e-18
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "b155aa120eb5a9aa23f45b5a5eed1f9b37eaf5f5b7277b4e81ee2fea907105eb",
+          "59708d14f557e68c10a4ee96a99fdbfe4b4604a4af171a8e4e648056d72d612b",
+          "fe1245127030804b548217ed5588cc9455314d7142861ad44a62aac87d0bbf94",
+          "8dbc925a4da4d36cb790e45f6ddcf82e35464f880c49138d9336835a6ddcfe73"
+        ]
+      }
+    }
+  },
+  {
+    "0": {
+      "elapsed_ns": 2065660326,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 129688,
+      "phase_ns": {
+        "advance": 7762521,
+        "coupled": 1225208503,
+        "geometry": 5582108,
+        "incidence": 0,
+        "ledger": 547762790,
+        "rates": 24136751
+      },
+      "science": {
+        "cells": 640,
+        "faces": 1056,
+        "final_columns_sha": "d039c255ea356d6fdb2d3162531856ef6cf6fafb1f3e921ab3ccb9054d04c3ac",
+        "final_water_sha": "ac37bc789f9d1c4223e79c34097d3f2153b1d677c73f46d873cd71a861036383",
+        "gzip_bytes": 5722819,
+        "gzip_sha256": "32ad0f2992d36a15db18c5529aa6414e5660aa4fe5ab997d1376ceba8983a2bc",
+        "initial_water_sha": "8dba84a7fc43706b4c909944d6c19c6eee2f0bcdca31d3d248afdd0139bab735",
+        "ledger_sha256": "6b1222cc332c9f7c46c4c2210dd6090c5f572ade7a3c8cfeb253e05c27576567",
+        "mask": "checker",
+        "n": 16,
+        "raw_bytes": 15086313,
+        "solid_residual_kg": 0,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "denominator_max_bits": 247,
+            "ledger_line_bytes": 1314092,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              6.852157730108388e-17,
+              8.673617379884035e-19,
+              1.8431436932253575e-18
+            ],
+            "tick": 1,
+            "water_residual": 1.6601845766184287e-18
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "denominator_max_bits": 899,
+            "ledger_line_bytes": 2352822,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              5.637851296924623e-17,
+              3.2526065174565133e-18,
+              5.312590645178972e-18
+            ],
+            "tick": 2,
+            "water_residual": 1.5111067779016718e-18
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "denominator_max_bits": 1962,
+            "ledger_line_bytes": 4171854,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              4.2500725161431774e-17,
+              1.0842021724855044e-18,
+              2.4936649967166602e-18
+            ],
+            "tick": 3,
+            "water_residual": 1.726253146504264e-18
+          },
+          {
+            "cfl": 0.10749318870976335,
+            "denominator_max_bits": 3574,
+            "ledger_line_bytes": 6925066,
+            "local_water_residual": 1.5805634795765244e-18,
+            "residual": [
+              1.214306433183765e-17,
+              4.119968255444917e-18,
+              1.6263032587282567e-18
+            ],
+            "tick": 4,
+            "water_residual": 1.5805634795765244e-18
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "020450ac28e2e1a895879534f0195031aa661f66c4a6f0430d347fdb78ba465e",
+          "7e4657fe126667cff0fa1816633abf1dfce58b78cba765954ad0366cd6fe16ed",
+          "f850b635ca99a2be5c3efafb8a2408a8c9a90864d6f4d2991e5048f74f28921f",
+          "e24130c35531578c706805e1287e31159f94e81ae227c840421352ba0c3beeb4"
+        ]
+      }
+    },
+    "1": {
+      "elapsed_ns": 2110482405,
+      "heap_peak_bytes": null,
+      "peak_rss_kib": 129880,
+      "phase_ns": {
+        "advance": 7693822,
+        "coupled": 1230670128,
+        "geometry": 5723877,
+        "incidence": 152624,
+        "ledger": 570695689,
+        "rates": 24747117
+      },
+      "science": {
+        "cells": 640,
+        "faces": 1056,
+        "final_columns_sha": "d039c255ea356d6fdb2d3162531856ef6cf6fafb1f3e921ab3ccb9054d04c3ac",
+        "final_water_sha": "ac37bc789f9d1c4223e79c34097d3f2153b1d677c73f46d873cd71a861036383",
+        "gzip_bytes": 5722819,
+        "gzip_sha256": "32ad0f2992d36a15db18c5529aa6414e5660aa4fe5ab997d1376ceba8983a2bc",
+        "initial_water_sha": "8dba84a7fc43706b4c909944d6c19c6eee2f0bcdca31d3d248afdd0139bab735",
+        "ledger_sha256": "6b1222cc332c9f7c46c4c2210dd6090c5f572ade7a3c8cfeb253e05c27576567",
+        "mask": "checker",
+        "n": 16,
+        "raw_bytes": 15086313,
+        "solid_residual_kg": 0,
+        "stats": [
+          {
+            "cfl": 0.10714092055953586,
+            "denominator_max_bits": 247,
+            "ledger_line_bytes": 1314092,
+            "local_water_residual": 1.6601845766184287e-18,
+            "residual": [
+              6.852157730108388e-17,
+              8.673617379884035e-19,
+              1.8431436932253575e-18
+            ],
+            "tick": 1,
+            "water_residual": 1.6601845766184287e-18
+          },
+          {
+            "cfl": 0.10726453177588045,
+            "denominator_max_bits": 899,
+            "ledger_line_bytes": 2352822,
+            "local_water_residual": 1.5111067779016718e-18,
+            "residual": [
+              5.637851296924623e-17,
+              3.2526065174565133e-18,
+              5.312590645178972e-18
+            ],
+            "tick": 2,
+            "water_residual": 1.5111067779016718e-18
+          },
+          {
+            "cfl": 0.10738186408718264,
+            "denominator_max_bits": 1962,
+            "ledger_line_bytes": 4171854,
+            "local_water_residual": 1.7279472123987727e-18,
+            "residual": [
+              4.2500725161431774e-17,
+              1.0842021724855044e-18,
+              2.4936649967166602e-18
+            ],
+            "tick": 3,
+            "water_residual": 1.726253146504264e-18
+          },
+          {
+            "cfl": 0.10749318870976335,
+            "denominator_max_bits": 3574,
+            "ledger_line_bytes": 6925066,
+            "local_water_residual": 1.5805634795765244e-18,
+            "residual": [
+              1.214306433183765e-17,
+              4.119968255444917e-18,
+              1.6263032587282567e-18
+            ],
+            "tick": 4,
+            "water_residual": 1.5805634795765244e-18
+          }
+        ],
+        "steps": 4,
+        "water_sha256": [
+          "020450ac28e2e1a895879534f0195031aa661f66c4a6f0430d347fdb78ba465e",
+          "7e4657fe126667cff0fa1816633abf1dfce58b78cba765954ad0366cd6fe16ed",
+          "f850b635ca99a2be5c3efafb8a2408a8c9a90864d6f4d2991e5048f74f28921f",
+          "e24130c35531578c706805e1287e31159f94e81ae227c840421352ba0c3beeb4"
+        ]
+      }
+    }
+  }
+]
