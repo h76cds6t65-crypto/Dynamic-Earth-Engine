@@ -255,3 +255,9 @@ GEO02 後續討論：使用者提出尖角自動偵測與臨時局部增加頂�
 
 
 2026-12-10 使用者確認 GEO02 尖角補驗先於 GEO03，並同意六項驗收規則，見 EVOLVING_TERRAIN_POLICY.md。未測試不放行。
+
+
+---
+
+# M0R66 — GEO02 local sharp-feature refinement NOT_ADOPTED
+Parent M0R65 532d3d8f1a763ef386cc9064c17debea645cb676; verified M0R34 unchanged. User approved six rules and GEO02 follow-up before GEO03. Outer archives and 1178+282 hashes matched; guidance SHA exact. Two exact quadratic fixtures, three selected cells of16 and one protected; base64 faces/41 vertices, local88/53. Exact per-cell projected area and integral, edge pairing, no authority change; unknown historic/landscape detection99/99/138, changed0. Subdivision-only negative control same sampled error and max angle. Fixed ring candidate RMS110.17555375133797->83.06027508600731 and147.18452036855825->111.12318178604558mm, internal max angle68.2666643527379->73.68086923246673 and79.57617005910939->83.81633763584499, slope gates fail. Follow-up LP all six optima zero offsets, no improvement. Both candidates NOT_ADOPTED, all four experiment admissions revert64 faces; no runtime classifier. Nine tests (4 new,5 historical), two JSON replay exact. Three traced local cost samples per mode, median ms4.409168/14.924436/14.527429/77.321395, first LP includes import, no formal cold/warm or speed claim. Public1300 blobs/1299 manifest exact, nine new match local/readback, no removals; archive309 hashes and byte-identical library readback, raw failures and trial OBJ retained. Next GEO03 materials; joint multi-cell patch retained for GEO05/06. W04 OPEN, T01-07/W05-11, real DEM BLOCKED_NETWORK and historical failures/formal dependencies retained; no main/force push/paid compute/runtime activation.
