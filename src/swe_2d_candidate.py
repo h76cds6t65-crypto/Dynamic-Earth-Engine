@@ -35,7 +35,7 @@ def mc(a,b):
     return (1. if a>0 else -1.)*min(2*abs(a),2*abs(b),.5*abs(a+b))
 
 
-def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False,adaptive=False,audit=None,courant_log=None,face_log=None):
+def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False,adaptive=False,audit=None,courant_log=None,face_log=None,skip_dry=False):
     """Trusted validated grid and CFL-limited dt; return immutable states and bed impulse."""
     east=tuple((i//nx)*nx+(i+1)%nx for i in range(nx*ny))
     north=tuple((i+nx)%(nx*ny) for i in range(nx*ny))
@@ -43,6 +43,7 @@ def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False,adaptiv
     south=tuple((i-nx)%(nx*ny) for i in range(nx*ny))
     if terrain and not (muscl and strict): raise ValueError("terrain requires strict MUSCL")
     if adaptive and not terrain: raise ValueError("adaptive requires terrain")
+    if skip_dry and not adaptive: raise ValueError("skip_dry requires adaptive")
     rates=[]
     sources=[]
     pressures=[]
@@ -50,13 +51,14 @@ def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False,adaptiv
     def faces(plus,minus,axis):
         if terrain:
             fields=tuple((v[0]+z,v[1],v[2],z) for v,z in zip(u,bed))
-            slope=tuple(tuple(mc(v[k]-fields[minus[i]][k],fields[plus[i]][k]-v[k]) for k in range(4)) for i,v in enumerate(fields))
+            known=tuple(min(u[i][0],u[plus[i]][0],u[minus[i]][0])<=0 for i in range(len(u))) if skip_dry else None
+            slope=tuple((0.,)*4 if known is not None and known[i] else tuple(mc(v[k]-fields[minus[i]][k],fields[plus[i]][k]-v[k]) for k in range(4)) for i,v in enumerate(fields))
             a=tuple(tuple(v[k]+.5*slope[i][k] for k in range(4)) for i,v in enumerate(fields))
             b=tuple(tuple(v[k]-.5*slope[i][k] for k in range(4)) for i,v in enumerate(fields))
             left=tuple((e-z,x,y) for e,x,y,z in a)
             right=tuple((e-z,x,y) for e,x,y,z in b)
             if adaptive:
-                fallback=tuple(min(u[i][0],u[plus[i]][0],u[minus[i]][0])<=0 or min(left[i][0],right[i][0])<.5*u[i][0] for i in range(len(u)))
+                fallback=tuple((known[i] if known is not None else min(u[i][0],u[plus[i]][0],u[minus[i]][0])<=0) or min(left[i][0],right[i][0])<.5*u[i][0] for i in range(len(u)))
                 a=tuple(fields[i] if f else a[i] for i,f in enumerate(fallback))
                 b=tuple(fields[i] if f else b[i] for i,f in enumerate(fallback))
                 left=tuple(u[i] if f else left[i] for i,f in enumerate(fallback))

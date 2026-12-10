@@ -1,0 +1,25 @@
+test_guard (test_m0r_w04_cost.DrySkip.test_guard) ... ok
+test_jagged_and_dry (test_m0r_w04_cost.DrySkip.test_jagged_and_dry) ... ok
+test_workloads (test_m0r_w04_cost.DrySkip.test_workloads) ... /mnt/data/dee63/work/tools/experiment_m0r63_cost.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='/proc/self/io' mode='r' encoding='utf-8'>
+  return {k:int(v) for k,v in (l.split(':') for l in open('/proc/self/io')) if k in ('read_bytes','write_bytes')}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_atomic (test_m0r_w04_bridge.Bridge.test_atomic) ... ok
+test_fraction_and_reversal (test_m0r_w04_bridge.Bridge.test_fraction_and_reversal) ... ok
+test_rejections (test_m0r_w04_bridge.Bridge.test_rejections) ... ok
+test_screen (test_m0r_w04_bridge.Bridge.test_screen) ... ok
+test_trace_equivalence (test_m0r_w04_bridge.Bridge.test_trace_equivalence) ... ok
+test_exhaustion (test_m0r_w04_retry.StageRetry.test_exhaustion) ... ok
+test_no_retry_equivalence (test_m0r_w04_retry.StageRetry.test_no_retry_equivalence) ... ok
+test_second_stage_rollback (test_m0r_w04_retry.StageRetry.test_second_stage_rollback) ... ok
+test_unrelated_error (test_m0r_w04_retry.StageRetry.test_unrelated_error) ... ok
+test_draining_shared_pressure (test_m0r_w04_wetdry.WetDryAdaptive.test_draining_shared_pressure) ... ok
+test_guards (test_m0r_w04_wetdry.WetDryAdaptive.test_guards) ... ok
+test_pressure_at_dry_barrier (test_m0r_w04_wetdry.WetDryAdaptive.test_pressure_at_dry_barrier) ... ok
+test_screen (test_m0r_w04_wetdry.WetDryAdaptive.test_screen) ... ok
+test_wet_reuse (test_m0r_w04_wetdry.WetDryAdaptive.test_wet_reuse) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.062s
+
+OK
