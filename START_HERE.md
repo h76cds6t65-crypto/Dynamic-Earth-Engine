@@ -82,3 +82,6 @@
 
 
 2026-12-10 M0R84 本地研究檢查點已保存於使用者檔案庫並逐位元讀回，見 LATEST.json 的 local_checkpoint；原 remote WIP M0R83 與 latest_verified M0R34 不變。先恢復、核對並發布 M0R84 原始碼/證據，再轉 W04 持久權威橋接；不重做成功案例、不將單階段 cap 認成已接受 RK2 cap。W04 OPEN。
+
+
+2026-12-10 M0R84 遠端 WIP 已發布且讀回核對，原 7 份新增檔案完整、1452 blobs/1451 manifest。下一步 M0R85 W04 持久權威橋接；M0R34 latest_verified 不變，W04 OPEN。
