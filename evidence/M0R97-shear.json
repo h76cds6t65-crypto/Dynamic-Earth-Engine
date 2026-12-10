@@ -1,0 +1,592 @@
+{
+  "cases": [
+    {
+      "cached_evaluations": 2,
+      "counts": {
+        "BELOW_OR_EQUAL": 72,
+        "EROSION_EVENTS": 0,
+        "SUPPORTED": 72
+      },
+      "deposited_kg": 0.01431375022228522,
+      "eroded_kg": 0.0,
+      "kind": "rest",
+      "mask": "coarse",
+      "max_abs_dz_m": 9.940104321031403e-07,
+      "max_tau_pa": 0.0,
+      "mixed_solid_faces": 0,
+      "reference_evaluations": 72,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "0d0a82d001dd3f95cf8b896f3122203a815433da95ad6e9fd586e1aed77c0a9f",
+        "9ee3a34027f197aebd3679d1446f8f3f6f99f98d80b408a1697d480e40bb29fa"
+      ],
+      "steps": 2,
+      "water_residual_m3": 0.0
+    },
+    {
+      "cached_evaluations": 108,
+      "counts": {
+        "ABOVE": 108,
+        "EROSION_EVENTS": 108,
+        "SUPPORTED": 108
+      },
+      "deposited_kg": 0.014324779019508032,
+      "eroded_kg": 0.00033799372206994537,
+      "kind": "pulse",
+      "mask": "coarse",
+      "max_abs_dz_m": 9.800998873222125e-07,
+      "max_tau_pa": 0.06824851166130412,
+      "mixed_solid_faces": 0,
+      "reference_evaluations": 108,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "71953d587c1ad6426a79266eee051d68615876e1a9b6d0ea8efab1ec30fb84e2",
+        "e9cff51ba50fa046500c9344683f403d11fd31a0267c6ec1e90cf08a620098af",
+        "ad54386f03cf0a63dc223008e5577e3c10bfbf3720b4bce210f3940136c75fd3"
+      ],
+      "steps": 3,
+      "water_residual_m3": 1.7076184216646695e-18
+    },
+    {
+      "cached_evaluations": 10,
+      "counts": {
+        "BELOW_OR_EQUAL": 36,
+        "DRY": 18,
+        "EROSION_EVENTS": 0,
+        "SUPPORTED": 36,
+        "UNSUPPORTED_SHALLOW": 18
+      },
+      "deposited_kg": 0.009667635073566046,
+      "eroded_kg": 0.0,
+      "kind": "dam",
+      "mask": "coarse",
+      "max_abs_dz_m": 9.940104321031403e-07,
+      "max_tau_pa": 0.0050811208616688055,
+      "mixed_solid_faces": 0,
+      "reference_evaluations": 72,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "e2d8d68b11349635260068fa6ec14d6226dee673b056f6eb9f3ad7767e2f4952",
+        "6d4ece352d18928a1327bd8546810879bab8bc35f2278fa48d882c13de3ef005"
+      ],
+      "steps": 2,
+      "water_residual_m3": 1.531435568635775e-18
+    },
+    {
+      "cached_evaluations": 1,
+      "counts": {
+        "DRY": 36,
+        "EROSION_EVENTS": 0
+      },
+      "deposited_kg": 0.0,
+      "eroded_kg": 0.0,
+      "kind": "dry",
+      "mask": "coarse",
+      "max_abs_dz_m": 0.0,
+      "max_tau_pa": 0.0,
+      "mixed_solid_faces": 0,
+      "reference_evaluations": 36,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "46e408f95ec172aaf959af936c3f1e1c6bd91bd0aa93073c3d0ec1bfb1303a62"
+      ],
+      "steps": 1,
+      "water_residual_m3": 0.0
+    },
+    {
+      "cached_evaluations": 20,
+      "counts": {
+        "BELOW_OR_EQUAL": 720,
+        "EROSION_EVENTS": 0,
+        "SUPPORTED": 720
+      },
+      "deposited_kg": 0.014330198059084604,
+      "eroded_kg": 0.0,
+      "kind": "rest",
+      "mask": "full",
+      "max_abs_dz_m": 9.951526429919863e-07,
+      "max_tau_pa": 3.6111186457260665e-33,
+      "mixed_solid_faces": 0,
+      "reference_evaluations": 720,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "0ee81972ccd9ff0b90336948419dfb08952cf4a523da869f885b75cc87c85155",
+        "6202ac8164f9561ed1da4b907d9a2f5de9029b314a6a606f7a7b492ea88c9b85",
+        "927da434705e92a3c851bc052b26a08408fee1c32df226d1e2ef2c0fe74bd6ea",
+        "ed1365afa4f08d4a4801316fa348ca5ef5bf253cb838806bdcf4a66bb5024699",
+        "7bfd2539291260e751099026642cbe11bc10070ea62c82734a0fbc95c081ca7d"
+      ],
+      "steps": 5,
+      "water_residual_m3": 0.0
+    },
+    {
+      "cached_evaluations": 863,
+      "counts": {
+        "ABOVE": 831,
+        "BELOW_OR_EQUAL": 33,
+        "EROSION_EVENTS": 831,
+        "SUPPORTED": 864
+      },
+      "deposited_kg": 0.014338199469298653,
+      "eroded_kg": 0.0003583075999012353,
+      "kind": "pulse",
+      "mask": "full",
+      "max_abs_dz_m": 9.906577875654567e-07,
+      "max_tau_pa": 0.07357725755668934,
+      "mixed_solid_faces": 0,
+      "reference_evaluations": 864,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "dc2a029148e44a1323ed64305f30dbf2097812880f1e312b5d7b40576f3e2122",
+        "47052792110cb0a4eb8dc4cc38e9632d08c9cb655150d43d00e64f7cf7ef46d6",
+        "15da42fb1f37f27585e6af428aa09465dc5affd51ce8398a1dee011e7d9abdd1",
+        "4a9ad41ee14a220c660d4511515477985707d3e7e633085bdbc6f6170c8307c3",
+        "88d91f68fd055ec293bc8c89c4db94f27f20028a5a2c112de626487210fbac6b",
+        "e2dc14b28992d369bb9198eab14681d5f04796bcd6e0e19829a1f03bf2579962"
+      ],
+      "steps": 6,
+      "water_residual_m3": 4.387630666777276e-19
+    },
+    {
+      "cached_evaluations": 56,
+      "counts": {
+        "ABOVE": 42,
+        "BELOW_OR_EQUAL": 342,
+        "DRY": 240,
+        "EROSION_EVENTS": 42,
+        "SUPPORTED": 384,
+        "UNSUPPORTED_SHALLOW": 96
+      },
+      "deposited_kg": 0.008493632769217838,
+      "eroded_kg": 0.000316695976573222,
+      "kind": "dam",
+      "mask": "full",
+      "max_abs_dz_m": 9.951573429712781e-07,
+      "max_tau_pa": 0.7118301796693238,
+      "mixed_solid_faces": 0,
+      "reference_evaluations": 720,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "7afb7037c22696c12ad96d360c494f325fd4f04fa53ce480607be448a495f2b0",
+        "1b2f87f5407e8b1770c2538823795bb0db51f5b60f64dba89522485988d5625a",
+        "e8ea12e0421105116afe5a05020c0f228dae7360800b13dd8805cbee462d6685",
+        "a4637ee2f231feeee5492aa78782b6dd0965c20be8d8af29341be339e5e3865a",
+        "3c6ddbcb9d613636319a7e637bf24424397d7c83e7acb21db950f2291b4d59a0"
+      ],
+      "steps": 5,
+      "water_residual_m3": 4.307162536788117e-19
+    },
+    {
+      "cached_evaluations": 1,
+      "counts": {
+        "DRY": 144,
+        "EROSION_EVENTS": 0
+      },
+      "deposited_kg": 0.0,
+      "eroded_kg": 0.0,
+      "kind": "dry",
+      "mask": "full",
+      "max_abs_dz_m": 0.0,
+      "max_tau_pa": 0.0,
+      "mixed_solid_faces": 0,
+      "reference_evaluations": 144,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "21b58fbeb0e3d5703ba834d06b078f6af6a23f703cfe449dda7eec342f64c8ff"
+      ],
+      "steps": 1,
+      "water_residual_m3": 0.0
+    },
+    {
+      "cached_evaluations": 25,
+      "counts": {
+        "BELOW_OR_EQUAL": 450,
+        "EROSION_EVENTS": 0,
+        "SUPPORTED": 450
+      },
+      "deposited_kg": 0.014330198059084604,
+      "eroded_kg": 0.0,
+      "kind": "rest",
+      "mask": "checker",
+      "max_abs_dz_m": 9.951526429919863e-07,
+      "max_tau_pa": 3.6111186457260665e-33,
+      "mixed_solid_faces": 240,
+      "reference_evaluations": 450,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "af8dde4e1319787500903ac04875889b0a634ad724327826aa3f2cfd0cec6616",
+        "b7aebd54873e7cbbe371a97473f2643535ff730d2ef72e72f3351f982d6f6fba",
+        "0c59a1b145c9d674030dfcd65d6a165bcc7cf3556682b055e439e723887581d6",
+        "ef5d627f5cf09a971f68aaf5fd1c2bed3e0910a1e784a536dbfedca5ff5330a5",
+        "e1107f82d1a825b5f7760f698cbe03b81f61bb74dcc6a5e742844e7cbc5d140e"
+      ],
+      "steps": 5,
+      "water_residual_m3": 4.760903549069447e-20
+    },
+    {
+      "cached_evaluations": 540,
+      "counts": {
+        "ABOVE": 524,
+        "BELOW_OR_EQUAL": 16,
+        "EROSION_EVENTS": 524,
+        "SUPPORTED": 540
+      },
+      "deposited_kg": 0.014338198286742272,
+      "eroded_kg": 0.0003538755462871585,
+      "kind": "pulse",
+      "mask": "checker",
+      "max_abs_dz_m": 9.9039077659744e-07,
+      "max_tau_pa": 0.07490468407522803,
+      "mixed_solid_faces": 360,
+      "reference_evaluations": 540,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "9c486fb2a15dbd5f83a667552dcc5d9a0e1f0decaf5cf03e4e4e3f97fa1d8e4e",
+        "9c32067457e69ee453b61b318560a2cea2ea571e854f2e7d0a9611b4a7914763",
+        "38318007119790a2450883920be387b26c40c161c653ee85e67f9e3db61b24e6",
+        "7c0e7d39db09ab734b2c1bace34accdb3c4aa1932f1af80bcccd2629aefc7033",
+        "fa74b9a4d26183df7dac73ebe9b422b0e3acfdc4dcd29659a7366dfe786558a4",
+        "75faac377b25c65beecbacfae30af33189427e61510530ef15d2b1cae2fbf141"
+      ],
+      "steps": 6,
+      "water_residual_m3": 1.7245590806097555e-18
+    },
+    {
+      "cached_evaluations": 178,
+      "counts": {
+        "ABOVE": 21,
+        "BELOW_OR_EQUAL": 216,
+        "DRY": 114,
+        "EROSION_EVENTS": 21,
+        "SUPPORTED": 237,
+        "UNSUPPORTED_SHALLOW": 99
+      },
+      "deposited_kg": 0.00905191585848849,
+      "eroded_kg": 0.00016377505251936801,
+      "kind": "dam",
+      "mask": "checker",
+      "max_abs_dz_m": 9.951564518689219e-07,
+      "max_tau_pa": 0.7288777077268005,
+      "mixed_solid_faces": 192,
+      "reference_evaluations": 450,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "78c7313c1473ab0259ef5b90220b1c35d4da15238892d87fae32b06c839e68a3",
+        "bf4ab29144db09f15b84fca46f24c8a11e92467fe2865044c0f747b9dd038eed",
+        "89397e3da97f794b699581838ed3306efe1708cfe5958409c6d094fb3a303735",
+        "a61d56e73ae6bc714fe8c7d553bbf3373b06b5d9549697e5032cd42c8153087b",
+        "afe948fbea8aea2518bab93dcc1207ad36ba8392211b6558a95c9f9f02c7d4ac"
+      ],
+      "steps": 5,
+      "water_residual_m3": 1.6347735882007997e-18
+    },
+    {
+      "cached_evaluations": 1,
+      "counts": {
+        "DRY": 90,
+        "EROSION_EVENTS": 0
+      },
+      "deposited_kg": 0.0,
+      "eroded_kg": 0.0,
+      "kind": "dry",
+      "mask": "checker",
+      "max_abs_dz_m": 0.0,
+      "max_tau_pa": 0.0,
+      "mixed_solid_faces": 0,
+      "reference_evaluations": 90,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "c0fca0045e29b2770fab8b7172a56ce2bc5776ca6dab16bf66d98a6bcb82cd6a"
+      ],
+      "steps": 1,
+      "water_residual_m3": 0.0
+    },
+    {
+      "cached_evaluations": 25,
+      "counts": {
+        "BELOW_OR_EQUAL": 420,
+        "EROSION_EVENTS": 0,
+        "SUPPORTED": 420
+      },
+      "deposited_kg": 0.014330198059084604,
+      "eroded_kg": 0.0,
+      "kind": "rest",
+      "mask": "strip",
+      "max_abs_dz_m": 9.951526429919863e-07,
+      "max_tau_pa": 3.6111186457260665e-33,
+      "mixed_solid_faces": 64,
+      "reference_evaluations": 420,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "b4d9ea4fb1309af02a90b913c46fc04cfb01fea38d7007ed96cf85779aac0eaf",
+        "dc84dd36ca0a6431c459c77b3f5045b6da34fd98589c97b1559ba7c36f6abba2",
+        "372b495bdcba31959cb601b76bc1148bf8ae48bdafcfb803bad8fd6f2b047c77",
+        "ebb7b77d9c2a624a1e0837222dad8759c929d77c45fd8ba4091625ab2aa00462",
+        "cc5f3dddf8d7b69b101fec5b224181e3071599e77d1f6e282014da7aea97b8eb"
+      ],
+      "steps": 5,
+      "water_residual_m3": 2.3804517745347234e-20
+    },
+    {
+      "cached_evaluations": 503,
+      "counts": {
+        "ABOVE": 493,
+        "BELOW_OR_EQUAL": 11,
+        "EROSION_EVENTS": 493,
+        "SUPPORTED": 504
+      },
+      "deposited_kg": 0.01433819479111711,
+      "eroded_kg": 0.0003521343682147459,
+      "kind": "pulse",
+      "mask": "strip",
+      "max_abs_dz_m": 9.902450347145533e-07,
+      "max_tau_pa": 0.07363470879522745,
+      "mixed_solid_faces": 96,
+      "reference_evaluations": 504,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "dccbdacb5b841960d13ceabbe0a5103f3ebd925f6b17012d9fe4641a3abc4d6a",
+        "c2288ed382ca03e35afb7494f472baae692f3ead8b15dbdb700b24d92ce28fcf",
+        "3fcb60f10350623f4d9961091afd5e8c491a2a931e9bb62bf86fbf321ed5d787",
+        "d6736bd84eb6c52591060afea379c3f7e648b98eaee4e01c18546da8537db03e",
+        "8773490172ed61bd98a370d358beb1a840ab0ccc56c2a826ad253e59341f5cfc",
+        "beca06f8eec600baa8be56812e926b413563e96808c5df06ba8c99fa5c2b1d3a"
+      ],
+      "steps": 6,
+      "water_residual_m3": 1.7211709488207383e-18
+    },
+    {
+      "cached_evaluations": 214,
+      "counts": {
+        "ABOVE": 21,
+        "BELOW_OR_EQUAL": 201,
+        "DRY": 102,
+        "EROSION_EVENTS": 21,
+        "SUPPORTED": 222,
+        "UNSUPPORTED_SHALLOW": 96
+      },
+      "deposited_kg": 0.009119354901506149,
+      "eroded_kg": 0.00016014934816355067,
+      "kind": "dam",
+      "mask": "strip",
+      "max_abs_dz_m": 9.951573429712781e-07,
+      "max_tau_pa": 0.7288777077268005,
+      "mixed_solid_faces": 50,
+      "reference_evaluations": 420,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "56e230bec4f3be14c3f040a9937a3b8daa809a8d8b77a19c09cd4d5ac99af729",
+        "5af735405d8c902fe69ad0bb47e62c6e2e03fbd17a9921cc4608db1c0b5a15f8",
+        "175db5bd12d8ab8f43a675c72df2b7d244783ee92699f6fcacc9d9b6593e16f2",
+        "207b9f337b3f8c9eb89e9a23f2ce7b4d2a8dcdd47e237f028fe79fa4b26a4cd5",
+        "a90019946039d8d217686f830130e82de9140cdf41c2bc516a66bb313b293648"
+      ],
+      "steps": 5,
+      "water_residual_m3": 1.6058685888757467e-18
+    },
+    {
+      "cached_evaluations": 1,
+      "counts": {
+        "DRY": 84,
+        "EROSION_EVENTS": 0
+      },
+      "deposited_kg": 0.0,
+      "eroded_kg": 0.0,
+      "kind": "dry",
+      "mask": "strip",
+      "max_abs_dz_m": 0.0,
+      "max_tau_pa": 0.0,
+      "mixed_solid_faces": 0,
+      "reference_evaluations": 84,
+      "solid_residual_kg": 0,
+      "step_hashes": [
+        "b1d5ba9ed7dafec2ae5e46200d0d050020299fbfc70c4a3fad6d21722152dbc6"
+      ],
+      "steps": 1,
+      "water_residual_m3": 0.0
+    }
+  ],
+  "screen": "PASS_BOUNDED_SHEAR_DIAGNOSTIC_TERRAIN_BLOCKED",
+  "terrain_negative_controls": [
+    {
+      "final": [
+        [
+          0.19859928589640857,
+          0.0014715000000000006,
+          0.0
+        ],
+        [
+          0.10140071410359146,
+          0.0014715000000000004,
+          0.0
+        ],
+        [
+          0.19859928589640857,
+          0.0014715000000000006,
+          0.0
+        ],
+        [
+          0.10140071410359146,
+          0.0014715000000000004,
+          0.0
+        ]
+      ],
+      "initial": [
+        [
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.0,
+          0.0
+        ]
+      ],
+      "mask": "coarse",
+      "max_abs_q_m2_s": 0.0014715000000000006,
+      "max_h_drift_m": 0.0014007141035914522,
+      "screen": "FAIL_NAIVE_FLAT_SOLVER_TERRAIN",
+      "steps": 1,
+      "z": [
+        0.0,
+        0.1,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "final": [
+        [
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.1943971435856342,
+          0.005886000000000002,
+          0.0
+        ],
+        [
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.10140071410359146,
+          0.0014715000000000004,
+          0.0
+        ],
+        [
+          0.19859928589640857,
+          0.0014715000000000006,
+          0.0
+        ],
+        [
+          0.1056028564143658,
+          0.0058860000000000015,
+          0.0
+        ],
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.0,
+          0.0
+        ]
+      ],
+      "initial": [
+        [
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.0,
+          0.0
+        ]
+      ],
+      "mask": "checker",
+      "max_abs_q_m2_s": 0.005886000000000002,
+      "max_h_drift_m": 0.005602856414365809,
+      "screen": "FAIL_NAIVE_FLAT_SOLVER_TERRAIN",
+      "steps": 1,
+      "z": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.0,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ]
+    }
+  ]
+}
