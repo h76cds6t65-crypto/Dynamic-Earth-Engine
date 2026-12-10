@@ -1,0 +1,34 @@
+test_bad_face_and_counter (test_m0r_w04_authority_audit.AuthorityAuditTests.test_bad_face_and_counter) ... ok
+test_coast_gross_and_membership (test_m0r_w04_authority_audit.AuthorityAuditTests.test_coast_gross_and_membership) ... ok
+test_committed_profiles (test_m0r_w04_authority_audit.AuthorityAuditTests.test_committed_profiles) ... ok
+test_mapping_no_mutation (test_m0r_w04_authority_audit.AuthorityAuditTests.test_mapping_no_mutation) ... ok
+test_receipt_binding (test_m0r_w04_authority_audit.AuthorityAuditTests.test_receipt_binding) ... ok
+test_unknown_effect_and_wrong_clock (test_m0r_w04_authority_audit.AuthorityAuditTests.test_unknown_effect_and_wrong_clock) ... ok
+test_actor_and_envelope (test_m0r_w04_durable.Durable.test_actor_and_envelope) ... ok
+test_checkpoint_idempotent (test_m0r_w04_durable.Durable.test_checkpoint_idempotent) ... ok
+test_full_process_recovery (test_m0r_w04_durable.Durable.test_full_process_recovery) ... ok
+test_identity_pinned (test_m0r_w04_durable.Durable.test_identity_pinned) ... ok
+test_invalid_genesis_clock (test_m0r_w04_durable.Durable.test_invalid_genesis_clock) ... ok
+test_build_and_budget (test_m3a_delegation.DelegationTests.test_build_and_budget) ... ok
+test_crash_before_after (test_m3a_delegation.DelegationTests.test_crash_before_after) ... ok
+test_due_order_equivalence (test_m3a_delegation.DelegationTests.test_due_order_equivalence) ... ok
+test_foreign_revoke_and_rotation (test_m3a_delegation.DelegationTests.test_foreign_revoke_and_rotation) ... ok
+test_gross_budget_and_no_retry (test_m3a_delegation.DelegationTests.test_gross_budget_and_no_retry) ... ok
+test_no_event_equivalence (test_m3a_delegation.DelegationTests.test_no_event_equivalence) ... ok
+test_order_and_owner_conflict (test_m3a_delegation.DelegationTests.test_order_and_owner_conflict) ... ok
+test_outbox (test_m3a_delegation.DelegationTests.test_outbox) ... ok
+test_owner_equivalent (test_m3a_delegation.DelegationTests.test_owner_equivalent) ... ok
+test_reject_unauthorized_and_malformed (test_m3a_delegation.DelegationTests.test_reject_unauthorized_and_malformed) ... ok
+test_reopen_checkpoint_recover (test_m3a_delegation.DelegationTests.test_reopen_checkpoint_recover) ... ok
+test_revoke_before_due (test_m3a_delegation.DelegationTests.test_revoke_before_due) ... ok
+test_revoke_preserves_committed_build (test_m3a_delegation.DelegationTests.test_revoke_preserves_committed_build) ... ok
+test_rollback (test_m3a_delegation.DelegationTests.test_rollback) ... ok
+test_schema_and_natural (test_m3a_delegation.DelegationTests.test_schema_and_natural) ... ok
+test_split_and_repeat (test_m3a_delegation.DelegationTests.test_split_and_repeat) ... ok
+test_tamper (test_m3a_delegation.DelegationTests.test_tamper) ... ok
+test_trade_and_inflight_revocation (test_m3a_delegation.DelegationTests.test_trade_and_inflight_revocation) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 8.400s
+
+OK
