@@ -1,0 +1,47 @@
+test_active_and_cancelled (test_m0r_geo07_civil.CivilGeography.test_active_and_cancelled) ... ok
+test_completed_geometry (test_m0r_geo07_civil.CivilGeography.test_completed_geometry) ... ok
+test_flood_no_erasure (test_m0r_geo07_civil.CivilGeography.test_flood_no_erasure) ... ok
+test_hash_invalid_state_and_detached (test_m0r_geo07_civil.CivilGeography.test_hash_invalid_state_and_detached) ... ok
+test_natural_unknown (test_m0r_geo07_civil.CivilGeography.test_natural_unknown) ... ok
+test_no_fake_cargo_position (test_m0r_geo07_civil.CivilGeography.test_no_fake_cargo_position) ... ok
+test_registry_and_mesh (test_m0r_geo07_civil.CivilGeography.test_registry_and_mesh) ... ok
+test_face_half (test_m2e_road.Hydraulic.test_face_half) ... ok
+test_invalid_map (test_m2e_road.Hydraulic.test_invalid_map) ... ok
+test_no_road_exact (test_m2e_road.Hydraulic.test_no_road_exact) ... ok
+test_cancel_no_paving (test_m2e_road.Roads.test_cancel_no_paving) ... ok
+test_crash (test_m2e_road.Roads.test_crash) ... ok
+test_flood_hold_recover (test_m2e_road.Roads.test_flood_hold_recover) ... ok
+test_half_corridor (test_m2e_road.Roads.test_half_corridor) ... ok
+test_no_event_equivalence (test_m2e_road.Roads.test_no_event_equivalence) ... ok
+test_recovery (test_m2e_road.Roads.test_recovery) ... ok
+test_reserved_no_effect (test_m2e_road.Roads.test_reserved_no_effect) ... ok
+test_road_delivery (test_m2e_road.Roads.test_road_delivery) ... ok
+test_road_map_feedback_next_step (test_m2e_road.Roads.test_road_map_feedback_next_step) ... ok
+test_road_material_labor (test_m2e_road.Roads.test_road_material_labor) ... ok
+test_rollback (test_m2e_road.Roads.test_rollback) ... ok
+test_route_tamper (test_m2e_road.Roads.test_route_tamper) ... ok
+test_schema (test_m2e_road.Roads.test_schema) ... ok
+test_unbuilt (test_m2e_road.Roads.test_unbuilt) ... ok
+test_wrong_plot (test_m2e_road.Roads.test_wrong_plot) ... ok
+test_area_and_build (test_m2f_profiles.Profiles.test_area_and_build) ... ok
+test_civil_old_equivalence (test_m2f_profiles.Profiles.test_civil_old_equivalence) ... ok
+test_crash (test_m2f_profiles.Profiles.test_crash) ... ok
+test_disabled_actions (test_m2f_profiles.Profiles.test_disabled_actions) ... ok
+test_ghost_state (test_m2f_profiles.Profiles.test_ghost_state) ... ok
+test_idempotency (test_m2f_profiles.Profiles.test_idempotency) ... ok
+test_natural_map (test_m2f_profiles.Profiles.test_natural_map) ... ok
+test_natural_reference (test_m2f_profiles.Profiles.test_natural_reference) ... ok
+test_observe_no_mutation (test_m2f_profiles.Profiles.test_observe_no_mutation) ... ok
+test_outbox_isolation (test_m2f_profiles.Profiles.test_outbox_isolation) ... ok
+test_profile_identity_replay (test_m2f_profiles.Profiles.test_profile_identity_replay) ... ok
+test_schema (test_m2f_profiles.Profiles.test_schema) ... ok
+test_affine (test_m0r_geo01_mesh.Mesh.test_affine) ... ok
+test_bad_input (test_m0r_geo01_mesh.Mesh.test_bad_input) ... ok
+test_flat (test_m0r_geo01_mesh.Mesh.test_flat) ... ok
+test_jagged_integral (test_m0r_geo01_mesh.Mesh.test_jagged_integral) ... ok
+test_snapshot (test_m0r_geo01_mesh.Mesh.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 5.804s
+
+OK
