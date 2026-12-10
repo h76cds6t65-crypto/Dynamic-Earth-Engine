@@ -195,3 +195,9 @@ Parent M0R56 b82abfb14b6f1fdef0e95a475488139d82543028; verified M0R34 unchanged.
 
 
 2026-12-10 使用者確認局部四三角形混合水動力網格長期研究方向，見 HYBRID_WATER_MESH_POLICY.md。先接續 W04 Cartesian 時間步及極淺水阻斷；三角形幾何、通量與動態細分須獨立驗收，不全域細分、不重複開發。
+
+
+---
+
+# M0R58 — W04 whole-step retry PASS_BOUNDED
+Parent M0R57 89e778efb95be99650ac3d4a26918a5e0b2a8412; verified M0R34 unchanged. Reuse existing adaptive_rk2 stages and original Ritter cases, .2 cell CFL, 15% gates unchanged. Opt-in whole pair retry only on existing Courant >.5, bounded 12 retries; reject state/clock/impulse/audit together; no flux or near-dry velocity change. All six axial/diagonal cases pass; axial prior fields exact. Finest diagonal depth .029870469242076852, vector .12164751234675183, front equivalent .11048543456039804m. 179 accepted,3 rejected (stage1), max accepted .4411782978423563, max rejected 3.681361414791195; max volume residual 3.469446951953614e-16, both momentum residual zero; no negative depth or dynamic donor cap activation. 9/9 selected tests, 4 new and 5 historical, forced stage2 rollback verified separately; full trace replay byte-identical. Public1234 blobs/1233 manifest paths exact, eight added and two modified match local/readback, no removals, inherited unchanged except manifest. Archive211 internal hashes and byte-identical library readback; raw trace retained in archive, public summary binds SHA. Next Thacker shoreline, independent convergence, near-dry physical stability, cost and integer bridge. User proposed flooded-cell coarsening; recorded as candidate in hybrid mesh policy, no implementation or new physics experiment in discussion. Preserve original M0R57 and prior failures, real DEM BLOCKED_NETWORK, formal M1/M2/L3/L4. No main, force push, paid compute or promotion.
