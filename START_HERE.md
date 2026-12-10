@@ -34,3 +34,6 @@
 
 
 2026-12-10 M0R68 GEO03 地表材質遮罩已完成有界唯讀補驗，未啟用 runtime；下一步 GEO04 河湖海岸顯示幾何，W04 OPEN 保留。詳見 LATEST.json、WORK_IN_PROGRESS.md。
+
+
+2026-12-10 M0R69 GEO04 水面裁切與存量擬合有界通過，固定海平面與存量差異保留；下一步 GEO04 連通水體及水位/體積一致性補驗，再進 GEO05。W04 OPEN，未啟用 runtime。
