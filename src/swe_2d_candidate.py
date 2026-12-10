@@ -3,6 +3,7 @@ from dataclasses import dataclass
 from math import fsum, isfinite
 from src.swe_reference_candidate import physical
 from src.swe_topography_candidate import face, reconstruct
+from src.swe_wetdry_limits import pressure_pair, drain, diagnostics
 
 
 def normal_face(left, right, zl, zr, g):
@@ -34,15 +35,18 @@ def mc(a,b):
     return (1. if a>0 else -1.)*min(2*abs(a),2*abs(b),.5*abs(a+b))
 
 
-def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False):
+def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False,adaptive=False,audit=None):
     """Trusted validated grid and CFL-limited dt; return immutable states and bed impulse."""
     east=tuple((i//nx)*nx+(i+1)%nx for i in range(nx*ny))
     north=tuple((i+nx)%(nx*ny) for i in range(nx*ny))
     west=tuple((i//nx)*nx+(i-1)%nx for i in range(nx*ny))
     south=tuple((i-nx)%(nx*ny) for i in range(nx*ny))
     if terrain and not (muscl and strict): raise ValueError("terrain requires strict MUSCL")
+    if adaptive and not terrain: raise ValueError("adaptive requires terrain")
     rates=[]
     sources=[]
+    pressures=[]
+    fallbacks=[]
     def faces(plus,minus,axis):
         if terrain:
             fields=tuple((v[0]+z,v[1],v[2],z) for v,z in zip(u,bed))
@@ -51,7 +55,15 @@ def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False):
             b=tuple(tuple(v[k]-.5*slope[i][k] for k in range(4)) for i,v in enumerate(fields))
             left=tuple((e-z,x,y) for e,x,y,z in a)
             right=tuple((e-z,x,y) for e,x,y,z in b)
-            if min(v[0] for v in left+right)<=0: raise ArithmeticError("nonpositive reconstructed depth")
+            if adaptive:
+                fallback=tuple(min(u[i][0],u[plus[i]][0],u[minus[i]][0])<=0 or min(left[i][0],right[i][0])<.5*u[i][0] for i in range(len(u)))
+                a=tuple(fields[i] if f else a[i] for i,f in enumerate(fallback))
+                b=tuple(fields[i] if f else b[i] for i,f in enumerate(fallback))
+                left=tuple(u[i] if f else left[i] for i,f in enumerate(fallback))
+                right=tuple(u[i] if f else right[i] for i,f in enumerate(fallback))
+                fallbacks.append(sum(fallback))
+                pressures.append(tuple(pressure_pair(left[i],right[j],a[i][3],b[j][3],g) for i,j in enumerate(plus)))
+            elif min(v[0] for v in left+right)<=0: raise ArithmeticError("nonpositive reconstructed depth")
             rates.append(max(speeds(v,g)[axis] for v in left+right))
             sources.append(tuple(-g*v[0]*(a[i][3]-b[i][3]) for i,v in enumerate(u)))
             return tuple(axis_face(left[i],right[j],a[i][3],b[j][3],g,axis) for i,j in enumerate(plus))
@@ -68,11 +80,17 @@ def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False):
     fy=faces(north,south,1)
     if strict and dt*(rates[0]/dx+rates[1]/dy)>.5: raise ArithmeticError("stage Courant bound")
     rx,ry=dt/dx,dt/dy
+    active=0
+    if adaptive:
+        (fx,fy),active=drain(u,(fx,fy),(east,north),(rx,ry),pressures)
     out=tuple(tuple(v[k]+rx*(fx[west[i]][1][k]-fx[i][0][k])+ry*(fy[south[i]][1][k]-fy[i][0][k]) for k in range(3)) for i,v in enumerate(u))
     impulse=(dt*dy*fsum(b[1]-a[1] for a,b in fx),dt*dx*fsum(b[2]-a[2] for a,b in fy))
     if terrain:
         out=tuple((h,x+rx*sources[0][i],y+ry*sources[1][i]) for i,(h,x,y) in enumerate(out))
         impulse=(impulse[0]+dt*dy*fsum(sources[0]),impulse[1]+dt*dx*fsum(sources[1]))
+    if adaptive:
+        speed,energy=diagnostics(out)
+        if audit is not None: audit.append((sum(fallbacks),active,speed,energy))
     return out,impulse
 
 
@@ -86,17 +104,19 @@ class Result:
     bed_impulse: tuple
 
 
-def run(nx,ny,bed,states,dx,dy,duration,g=9.81,cfl=.4,*,scheme="first"):
+def run(nx,ny,bed,states,dx,dy,duration,g=9.81,cfl=.4,*,scheme="first",audit=None):
     if type(nx) is not int or type(ny) is not int or min(nx,ny)<2 or nx*ny>4096 or len(bed)!=nx*ny or len(states)!=nx*ny:
         raise ValueError('grid shape')
     if not all(isfinite(v) and v>0 for v in (dx,dy,duration,g,cfl)) or cfl>.4 or not all(isfinite(z) for z in bed):
         raise ValueError('grid parameters')
     u=tuple(tuple(v) for v in states); bed=tuple(bed)
     if any(len(v)!=3 for v in u): raise ValueError('state shape')
-    if scheme not in ("first","rk2","muscl","muscl_rk2","terrain_rk2"): raise ValueError("scheme")
+    if scheme not in ("first","rk2","muscl","muscl_rk2","terrain_rk2","adaptive_rk2"): raise ValueError("scheme")
     strict=scheme!="first"
-    terrain=scheme=="terrain_rk2"
-    if strict and (min(v[0] for v in u)<=0 or (not terrain and len(set(bed))!=1)): raise ValueError("new schemes require fully wet flat bed")
+    adaptive=scheme=="adaptive_rk2"
+    terrain=scheme in ("terrain_rk2","adaptive_rk2")
+    if adaptive: diagnostics(u)
+    if strict and not adaptive and (min(v[0] for v in u)<=0 or (not terrain and len(set(bed))!=1)): raise ValueError("new schemes require fully wet flat bed")
     initial=u; t=0.; count=0; low=min(v[0] for v in u); impulses=[]
     while t<duration:
         a=tuple(speeds(v,g) for v in u)
@@ -104,17 +124,18 @@ def run(nx,ny,bed,states,dx,dy,duration,g=9.81,cfl=.4,*,scheme="first"):
         dt=min(duration-t,cfl/rate) if rate else duration-t
         if dt<=0 or t+dt==t or count>=10000: raise ArithmeticError('step budget')
         old=u
-        u,impulse=step(nx,ny,bed,u,dx,dy,dt,g,muscl=scheme in ("muscl","muscl_rk2","terrain_rk2"),strict=strict,terrain=terrain)
+        u,impulse=step(nx,ny,bed,u,dx,dy,dt,g,muscl=scheme in ("muscl","muscl_rk2","terrain_rk2","adaptive_rk2"),strict=strict,terrain=terrain,adaptive=adaptive,audit=audit)
         for v in u: speeds(v,g)
-        if strict and min(v[0] for v in u)<=0: raise ArithmeticError("nonpositive stage depth")
+        if strict and not adaptive and min(v[0] for v in u)<=0: raise ArithmeticError("nonpositive stage depth")
         low=min(low,min(v[0] for v in u))
-        if scheme in ("rk2","muscl_rk2","terrain_rk2"):
-            v,imp2=step(nx,ny,bed,u,dx,dy,dt,g,muscl=scheme in ("muscl_rk2","terrain_rk2"),strict=True,terrain=terrain)
+        if scheme in ("rk2","muscl_rk2","terrain_rk2","adaptive_rk2"):
+            v,imp2=step(nx,ny,bed,u,dx,dy,dt,g,muscl=scheme in ("muscl_rk2","terrain_rk2","adaptive_rk2"),strict=True,terrain=terrain,adaptive=adaptive,audit=audit)
             for a in v: speeds(a,g)
-            if min(a[0] for a in v)<=0: raise ArithmeticError("nonpositive stage depth")
+            if not adaptive and min(a[0] for a in v)<=0: raise ArithmeticError("nonpositive stage depth")
             low=min(low,min(a[0] for a in v))
             u=tuple(tuple(.5*(a+b) for a,b in zip(x,y)) for x,y in zip(old,v))
             impulse=tuple(.5*(a+b) for a,b in zip(impulse,imp2))
+            if adaptive: diagnostics(u)
         low=min(low,min(v[0] for v in u)); impulses.append(impulse); t+=dt; count+=1
     b=tuple(fsum(v[k] for v in impulses) for k in range(2))
     d=tuple((fsum(v[k] for v in u)-fsum(v[k] for v in initial))*dx*dy for k in range(3))
