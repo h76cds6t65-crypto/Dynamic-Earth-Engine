@@ -1,0 +1,29 @@
+test_affine (test_m0r_geo05_block.Block.test_affine) ... ok
+test_approx_and_near (test_m0r_geo05_block.Block.test_approx_and_near) ... ok
+test_overlay (test_m0r_geo05_block.Block.test_overlay) ... ok
+test_protection (test_m0r_geo05_block.Block.test_protection) ... ok
+test_stale (test_m0r_geo05_block.Block.test_stale) ... ok
+test_tamper_choice (test_m0r_geo05_block.Block.test_tamper_choice) ... ok
+test_affine (test_m0r_geo05_lod.Lod.test_affine) ... ok
+test_diagonal_nonplanar (test_m0r_geo05_lod.Lod.test_diagonal_nonplanar) ... ok
+test_hysteresis_protected (test_m0r_geo05_lod.Lod.test_hysteresis_protected) ... ok
+test_jagged (test_m0r_geo05_lod.Lod.test_jagged) ... ok
+test_stale (test_m0r_geo05_lod.Lod.test_stale) ... ok
+test_tamper (test_m0r_geo05_lod.Lod.test_tamper) ... ok
+test_affine (test_m0r_geo01_mesh.Mesh.test_affine) ... ok
+test_bad_input (test_m0r_geo01_mesh.Mesh.test_bad_input) ... ok
+test_flat (test_m0r_geo01_mesh.Mesh.test_flat) ... ok
+test_jagged_integral (test_m0r_geo01_mesh.Mesh.test_jagged_integral) ... ok
+test_snapshot (test_m0r_geo01_mesh.Mesh.test_snapshot) ... ok
+test_flat (test_m0r_terrain_diagnostic.Terrain.test_flat) ... ok
+test_genesis_read_only (test_m0r_terrain_diagnostic.Terrain.test_genesis_read_only) ... ok
+test_hash_rejection (test_m0r_terrain_diagnostic.Terrain.test_hash_rejection) ... ok
+test_invalid (test_m0r_terrain_diagnostic.Terrain.test_invalid) ... ok
+test_lod (test_m0r_terrain_diagnostic.Terrain.test_lod) ... ok
+test_plane (test_m0r_terrain_diagnostic.Terrain.test_plane) ... ok
+test_transpose_reflection (test_m0r_terrain_diagnostic.Terrain.test_transpose_reflection) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.287s
+
+OK
