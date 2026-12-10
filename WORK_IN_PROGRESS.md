@@ -192,3 +192,6 @@ Parent M0R55 0324c362eafdf77f372f87048f563d54b54b5076; verified M0R34 unchanged.
 
 # M0R57 — W04 rotated Ritter FAIL_BOUNDED
 Parent M0R56 b82abfb14b6f1fdef0e95a475488139d82543028; verified M0R34 unchanged. Reused M0R36 integrals and M0R56 unchanged solver. Original CFL .4 abort retained, preregistered .2 follow-up: axial 16/32/64 depth L1 .048268035/.037190465/.025182389 and q .438110119/.238675974/.140122799 pass original 15% gate, finest area-equivalent front error .15625m. All diagonal cases blocked by stage Courant guard; no accuracy metric. Post-hoc n16 diagonal Courant .8427489111984016 vs .5 bound; stage input min depth 7.85575344191556e-8m. 3/4 new tests, failure retained, no historical rerun or solver edit. Archive202 hashes and byte-identical library readback; public1226 blobs/1225 manifest paths exact, eleven added match local/readback, no removals or inherited edits except manifest. Next reconstruction-aware CFL and bounded rollback/retry; user suggested four triangles per square, candidate alternative to assess only after Cartesian numerical issue isolated; no new solver or triangle test in discussion. All historical failures and formal gate dependencies retained. No main/force push/paid compute.
+
+
+2026-12-10 使用者確認局部四三角形混合水動力網格長期研究方向，見 HYBRID_WATER_MESH_POLICY.md。先接續 W04 Cartesian 時間步及極淺水阻斷；三角形幾何、通量與動態細分須獨立驗收，不全域細分、不重複開發。

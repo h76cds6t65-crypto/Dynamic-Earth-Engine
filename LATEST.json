@@ -1448,7 +1448,7 @@
       "replay_byte_identical": true
     }
   },
-  "next": "W04 next: preserve M0R57 failures; investigate reconstruction-aware stage CFL with bounded rollback/retry of entire SSP-RK2 step and conservative near-dry velocity/depth reconstruction, keep original Ritter fixture and 15% gates; distinguish numerical instability from orientation accuracy. User proposed four triangles per square: retain as alternative for local mesh or subgrid geometry only after comparable Cartesian tests; no triangle implementation authorized by discussion alone. Evaluate blocker rotation after three substantive failed attempts. Retain six-gap plan, Thacker shoreline, independent time/space, dynamic donor cap and near-dry momentum, integer authority bridge, real DEM BLOCKED_NETWORK, all historical failures and formal gates. No runtime activation.",
+  "next": "M0R58 W04 reconstruction-aware stage CFL and bounded whole-SSP-RK2 retry, unchanged Ritter fixture and 15% gates; near-dry reconstruction investigation if needed. User approved local four-triangle hybrid mesh long-term T01-T07 in HYBRID_WATER_MESH_POLICY.md, not yet implemented. Preserve all failure evidence, six gaps and formal dependencies.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
@@ -1509,6 +1509,12 @@
       "path": "REUSE_AND_WATER_RESUMPTION.md",
       "status": "USER_CONFIRMED_POLICY",
       "date": "2026-12-10"
+    },
+    "hybrid_water_mesh": {
+      "status": "USER_APPROVED_RESEARCH",
+      "path": "HYBRID_WATER_MESH_POLICY.md",
+      "date": "2026-12-10",
+      "scope": "G0/G1/G2 local hybrid mesh; T01-T07; no implementation or scientific promotion yet"
     }
   }
 }
