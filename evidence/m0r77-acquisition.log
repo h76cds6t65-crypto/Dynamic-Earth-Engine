@@ -1,0 +1,3 @@
+2026-12-10 local curl -L --connect-timeout 4 --max-time 8 https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_land.zip
+curl: (6) Could not resolve host: naturalearth.s3.amazonaws.com
+No downloaded zip. Previous M0R49/50 real DEM acquisition BLOCKED_NETWORK remains. Local preinstalled basemap-data 2.0.0 original packaged mask and pyogrio 0.12.1 fixture identified and hashed; not fresh download or verified upstream revision. Source reader equivalence and coarse cross-source comparison performed. No paid service.

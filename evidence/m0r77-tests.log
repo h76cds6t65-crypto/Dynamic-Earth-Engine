@@ -1,0 +1,34 @@
+test_decode (test_m0r_geo08_globe.Globe.test_decode) ... ok
+test_invalid (test_m0r_geo08_globe.Globe.test_invalid) ... ok
+test_mesh (test_m0r_geo08_globe.Globe.test_mesh) ... ok
+test_periodic (test_m0r_geo08_globe.Globe.test_periodic) ... ok
+test_reject (test_m0r_geo08_globe.Globe.test_reject) ... ok
+test_weights (test_m0r_geo08_globe.Globe.test_weights) ... ok
+test_all_missing (test_m0r_dem_intake.DEM.test_all_missing) ... ok
+test_centers (test_m0r_dem_intake.DEM.test_centers) ... ok
+test_datum_gate (test_m0r_dem_intake.DEM.test_datum_gate) ... ok
+test_fixture (test_m0r_dem_intake.DEM.test_fixture) ... ok
+test_hash (test_m0r_dem_intake.DEM.test_hash) ... ok
+test_malformed (test_m0r_dem_intake.DEM.test_malformed) ... ok
+test_metadata (test_m0r_dem_intake.DEM.test_metadata) ... ok
+test_bad_grid (test_m0r_dem_raster.Raster.test_bad_grid) ... ok
+test_bounds_datum (test_m0r_dem_raster.Raster.test_bounds_datum) ... ok
+test_exact (test_m0r_dem_raster.Raster.test_exact) ... ok
+test_replay (test_m0r_dem_raster.Raster.test_replay) ... ok
+test_window (test_m0r_dem_raster.Raster.test_window) ... ok
+test_wrong_hash (test_m0r_dem_raster.Raster.test_wrong_hash) ... ok
+test_date_line_and_pole (test_m0r_frame_mapping.EarthTests.test_date_line_and_pole) ... ok
+test_exact_cosmic_fixture_retained (test_m0r_frame_mapping.EarthTests.test_exact_cosmic_fixture_retained) ... ok
+test_local_roundtrip_distance (test_m0r_frame_mapping.EarthTests.test_local_roundtrip_distance) ... ok
+test_reference_axes (test_m0r_frame_mapping.EarthTests.test_reference_axes) ... ok
+test_rejections (test_m0r_frame_mapping.EarthTests.test_rejections) ... ok
+test_deep_time_exact (test_m0r_frame_mapping.MappingTests.test_deep_time_exact) ... ok
+test_manifest_and_endpoints (test_m0r_frame_mapping.MappingTests.test_manifest_and_endpoints) ... ok
+test_mapping_identity (test_m0r_frame_mapping.MappingTests.test_mapping_identity) ... ok
+test_reject_gap_fraction_scale (test_m0r_frame_mapping.MappingTests.test_reject_gap_fraction_scale) ... ok
+test_sqlite_reopen (test_m0r_frame_mapping.MappingTests.test_sqlite_reopen) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.433s
+
+OK

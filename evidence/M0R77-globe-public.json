@@ -1,0 +1,186 @@
+{
+  "mask_sha256": "b4905990479daaa9ba10f69b101ebb6ccb9580ab470a7ca836a49acac7727d93",
+  "native_area_m2": [
+    362782557548171.5,
+    146238235555099.97,
+    1043678806516.7727
+  ],
+  "native_counts": [
+    1546447,
+    782023,
+    4330
+  ],
+  "native_fractions": [
+    0.7112484353004191,
+    0.2867053943348639,
+    0.002046170364716877
+  ],
+  "native_shape": [
+    1080,
+    2160
+  ],
+  "ne_features": 177,
+  "ne_invalid_input_geometries": 0,
+  "ne_source_hashes": {
+    "cpg": "09fc313075748ce8ead962229ed89c919d5a9ff71974ee725a0b48bb87d975a2",
+    "dbf": "d2ae1c99adcf8e4586a5b12c639672035fa2f3f469e7255947de00401c3ed7e1",
+    "prj": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+    "shp": "08e341606e8391e458c3f08deb312de664b56bfae376064c5aa0aee6681a5f55",
+    "shx": "8b0be2ad97dd484aee5c2ebc98697d5372e832b8ae58a35a661aeef6b985668d"
+  },
+  "package_reader_exact": true,
+  "probes": [
+    {
+      "actual": 1,
+      "expected": 1,
+      "lat": 23,
+      "lon": 15,
+      "name": "Sahara"
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "lat": -5,
+      "lon": -60,
+      "name": "Amazon interior"
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "lat": -25,
+      "lon": 134,
+      "name": "Australia interior"
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "lat": 45,
+      "lon": -100,
+      "name": "North American interior"
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "lat": 50,
+      "lon": 90,
+      "name": "Eurasian interior"
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "lat": -85,
+      "lon": 0,
+      "name": "Antarctica interior"
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "lat": 0,
+      "lon": -140,
+      "name": "central Pacific"
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "lat": -30,
+      "lon": -20,
+      "name": "South Atlantic"
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "lat": -25,
+      "lon": 80,
+      "name": "Indian Ocean"
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "lat": 45,
+      "lon": -40,
+      "name": "North Atlantic"
+    }
+  ],
+  "reference_scope": "cross-cartography center agreement, not independent observational accuracy",
+  "source_provenance": {
+    "actual_dem": "BLOCKED_NETWORK",
+    "basemap_data_version": "2.0.0",
+    "fresh_download": "BLOCKED_NETWORK",
+    "mask_native_resolution_arcminutes": 10,
+    "mask_source_revision": "UNKNOWN",
+    "natural_earth_fixture_upstream_version": "UNKNOWN",
+    "physical_plates": "NOT_RUN",
+    "pyogrio_version": "0.12.1",
+    "source_geometry_distributed_publicly": false
+  },
+  "sphere_area_m2": 510064471909788.25,
+  "status": "PASS_BOUNDED_CARTOGRAPHY_NOT_ACTIVATED",
+  "views": [
+    {
+      "area_m2": [
+        362782557548174.1,
+        146238235555099.94,
+        1043678806516.7725
+      ],
+      "area_relative_residual": 0.0,
+      "category_area_relative_residual": 5.146408237710519e-15,
+      "cells": 2592,
+      "fraction_sum_max_error": 6.661338147750939e-16,
+      "geometry": {
+        "chord_area_m2": 509255635061562.4,
+        "edges": 7560,
+        "euler": 2,
+        "faces": 5040,
+        "max_radius_error_m": 9.313225746154785e-10,
+        "nonmanifold_edges": 0,
+        "open_edges": 0,
+        "outward_faces": 5040,
+        "vertices": 2522
+      },
+      "mixed_cells": 686,
+      "obj_readback": {
+        "face_mapping_exact": true,
+        "materials": 170,
+        "owner_groups": 2592
+      },
+      "reference_all_agreement": 0.96875,
+      "reference_pure_agree": 1950,
+      "reference_pure_agreement": 0.9933774834437086,
+      "reference_pure_cells": 1963,
+      "step_deg": 5
+    },
+    {
+      "area_m2": [
+        362782557548173.5,
+        146238235555098.78,
+        1043678806516.7727
+      ],
+      "area_relative_residual": 0.0,
+      "category_area_relative_residual": 3.921072943017539e-15,
+      "cells": 16200,
+      "fraction_sum_max_error": 4.440892098500626e-16,
+      "geometry": {
+        "chord_area_m2": 509935003525549.2,
+        "edges": 48060,
+        "euler": 2,
+        "faces": 32040,
+        "max_radius_error_m": 1.862645149230957e-09,
+        "nonmanifold_edges": 0,
+        "open_edges": 0,
+        "outward_faces": 32040,
+        "vertices": 16022
+      },
+      "mixed_cells": 2078,
+      "obj_readback": {
+        "face_mapping_exact": true,
+        "materials": 220,
+        "owner_groups": 16200
+      },
+      "reference_all_agreement": 0.9765432098765432,
+      "reference_pure_agree": 14077,
+      "reference_pure_agreement": 0.99064039408867,
+      "reference_pure_cells": 14210,
+      "step_deg": 2
+    }
+  ]
+}
