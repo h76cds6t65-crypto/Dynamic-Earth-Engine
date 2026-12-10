@@ -1,0 +1,10 @@
+test_decay_and_reversal (test_m0r_w04_film.Film.test_decay_and_reversal) ... ok
+test_guards (test_m0r_w04_film.Film.test_guards) ... ok
+test_modes (test_m0r_w04_film.Film.test_modes) ... ok
+test_screen (test_m0r_w04_film.Film.test_screen) ... ok
+test_semigroup_rotation (test_m0r_w04_film.Film.test_semigroup_rotation) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.214s
+
+OK
