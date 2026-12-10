@@ -467,3 +467,7 @@ M0R98 parent c418e1598c2ba362bcf3a941835ffa1f4203d030; M0R34 unchanged. Restored
 
 # M0R99 remote publication readback
 WIP 17b27e39c21ce7ea1c90c85de62e9b10d7b1ebfd parent M0R98; eight public source/test/protocol/result files match local Git blob hashes. Compare: eight added, manifest only modified, no deletion. Manifest 1581 entries retains all 1573 old lines. 14 compressed ledgers remain archive only. M0R34 latest_verified unchanged. Next M0R100 bounded long-run bias and feedback; no runtime or promotion.
+
+
+# M0R100 synthetic quantum feedback bounded WIP
+Commit 1a22b555e635aea5243c27ab9334f06526159a3c; four prescribed 10000-step scenarios, three arms, 120000 step evaluations, 121/121 selected tests, deterministic replay. Constant erosion floor 0 vs 3700 units; feedback 3700. Symmetric faces floor allocation 10000/0 vs feedback 5000/5000. Max cumulative channel error 0.999 quantum absent resets. Explicit budget refusal and cancellation receipts; not integrated hydrodynamics, fixed 1/1000 subunits, not physical time or activation. Local 5 paired timing median 104.324475 to 41.724541 ms, equal outputs, not formal OPT. Nine new public files read back matching Git blobs; manifest 1590 entries retains 1581 old lines. Archive 858 files, 857 checks, byte-identical library readback. Next M0R101 larger feasible actual T03 fixed topology profiling and exact ledger workload, rotate from synthetic rounding. Preserve all previous blockers and M0R34 latest_verified.
