@@ -1,0 +1,990 @@
+{
+  "cells": 28,
+  "coefficient_builds": [
+    28,
+    12
+  ],
+  "convergence": [
+    {
+      "analytic": "0.138065032785616170734300376221425351522117855607839619177497",
+      "initial": {
+        "area": "1/4",
+        "bed": "10",
+        "datum": "-2",
+        "density": "1600",
+        "depth": "1/10",
+        "erosion": "1/5",
+        "settling": "1/100",
+        "suspended": "1/10"
+      },
+      "rows": [
+        {
+          "error": "0.000459810964383829265699623778574648477882144392160380822503",
+          "n": 4,
+          "suspended": "886559/6400000"
+        },
+        {
+          "error": "0.000228040413999069362745522216074648477882144392160380822503",
+          "n": 8,
+          "suspended": "580043190093439/4194304000000000"
+        },
+        {
+          "error": "0.000113560347904910389434573385809280737232626323097729629268",
+          "n": 16,
+          "suspended": "63723628599982583622357656204290559/461168601842738790400000000000000000"
+        },
+        {
+          "error": "0.000056665996434599821838149143329331667620314806654065316946",
+          "n": 32,
+          "suspended": "50466272230223245144784699082860138935111286214742012218336189158539400264099839/365375409332725729550921208179070754913983135744000000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "analytic": "0.192664093448643382726291892418660894751533846253291044392525",
+      "initial": {
+        "area": "1/4",
+        "bed": "10",
+        "datum": "-2",
+        "density": "1600",
+        "depth": "1/5",
+        "erosion": "2/5",
+        "settling": "1/100",
+        "suspended": "1/10"
+      },
+      "rows": [
+        {
+          "error": "0.000569453914637867273708107581339105248466153746708955607475",
+          "n": 4,
+          "suspended": "79148461/409600000"
+        },
+        {
+          "error": "0.000283556183506249595378759017191156029716153746708955607475",
+          "n": 8,
+          "suspended": "828703845010149101/4294967296000000000"
+        },
+        {
+          "error": "0.000141487433150122658344581158829436728352634857981641709046",
+          "n": 16,
+          "suspended": "23308764489379689074212416657484443745261/120892581961462917470617600000000000000000"
+        },
+        {
+          "error": "0.000070671304076910697114855156431742681069392668435734289573",
+          "n": 32,
+          "suspended": "1209815726298644225870068652065609210000872779786048466075678645306842186505081592290078701/6277101735386680763835789423207666416102355444464034512896000000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "analytic": "0.114274387294606064025362641083034506820794195852939857191562",
+      "initial": {
+        "area": "1/16",
+        "bed": "10",
+        "datum": "-2",
+        "density": "1600",
+        "depth": "1/10",
+        "erosion": "2/5",
+        "settling": "1/100",
+        "suspended": "1/10"
+      },
+      "rows": [
+        {
+          "error": "0.000172429111643935974637358916965493179205804147060142808438",
+          "n": 4,
+          "suspended": "5859677/51200000"
+        },
+        {
+          "error": "0.000085515155249651011029570831027993179205804147060142808438",
+          "n": 8,
+          "suspended": "3837281570280317/33554432000000000"
+        },
+        {
+          "error": "0.000042585130464341396037965019678480276462234871161648610975",
+          "n": 16,
+          "suspended": "421755186721317146067072968612871677/3689348814741910323200000000000000000"
+        },
+        {
+          "error": "0.000021249748662974933189305928748499375357618052495274493854",
+          "n": 32,
+          "suspended": "334086521357032600209814701338115794262325426516226036655008567475618200792299517/2923003274661805836407369665432566039311865085952000000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "analytic": "0.107315586324892898636286202033052175901436882598944029820462",
+      "initial": {
+        "area": "1/16",
+        "bed": "10",
+        "datum": "-2",
+        "density": "1600",
+        "depth": "1/5",
+        "erosion": "1/5",
+        "settling": "1/100",
+        "suspended": "1/10"
+      },
+      "rows": [
+        {
+          "error": "0.000044956887997726363713797966947824098563117401055970179538",
+          "n": 4,
+          "suspended": "87949757/819200000"
+        },
+        {
+          "error": "0.000022386014487335494372007290830880739188117401055970179538",
+          "n": 8,
+          "suspended": "922026161633181437/8589934592000000000"
+        },
+        {
+          "error": "0.000011170060511851788816677459907587110133102751945919082294",
+          "n": 16,
+          "suspended": "25950017385961014651042044735392280591357/241785163922925834941235200000000000000000"
+        },
+        {
+          "error": "0.000005579313479756107666962249191979685347583631718610601809",
+          "n": 32,
+          "suspended": "1347331750144700807949235207232824215071624336578014010177001891364238239974486567203696637/12554203470773361527671578846415332832204710888928069025792000000000000000000000000000000000"
+        }
+      ]
+    }
+  ],
+  "deposited_cells": 28,
+  "dry_cells": 8,
+  "eroded_cells": 12,
+  "exhaustion": {
+    "after": {
+      "area": "1/4",
+      "bed": "0",
+      "datum": "-2",
+      "density": "1600",
+      "depth": "1/10",
+      "erosion": "1",
+      "settling": "0",
+      "suspended": "1/100"
+    },
+    "before": {
+      "area": "1/4",
+      "bed": "1/100",
+      "datum": "-2",
+      "density": "1600",
+      "depth": "1/10",
+      "erosion": "1",
+      "settling": "0",
+      "suspended": "0"
+    },
+    "deposited": "0",
+    "eroded": "1/100",
+    "height_after": "-2",
+    "height_before": "-79999/40000"
+  },
+  "full_settling": {
+    "after": {
+      "area": "1/4",
+      "bed": "1",
+      "datum": "-2",
+      "density": "1600",
+      "depth": "1/100",
+      "erosion": "0",
+      "settling": "1/100",
+      "suspended": "0"
+    },
+    "before": {
+      "area": "1/4",
+      "bed": "0",
+      "datum": "-2",
+      "density": "1600",
+      "depth": "1/100",
+      "erosion": "0",
+      "settling": "1/100",
+      "suspended": "1"
+    },
+    "deposited": "1",
+    "eroded": "0",
+    "height_after": "-799/400",
+    "height_before": "-2"
+  },
+  "geometry": [
+    {
+      "cached": 2,
+      "cells": 4,
+      "direct": 4,
+      "mask": [],
+      "rows": {
+        "r0c0": {
+          "after": {
+            "area": "1/4",
+            "bed": "1/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "0"
+          },
+          "before": {
+            "area": "1/4",
+            "bed": "0",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/100"
+          },
+          "deposited": "1/100",
+          "eroded": "0",
+          "height_after": "-79999/40000",
+          "height_before": "-2"
+        },
+        "r0c1": {
+          "after": {
+            "area": "1/4",
+            "bed": "1/2000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "59/2000"
+          },
+          "before": {
+            "area": "1/4",
+            "bed": "1/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/50"
+          },
+          "deposited": "1/2000",
+          "eroded": "1/100",
+          "height_after": "-1599999/800000",
+          "height_before": "-79999/40000"
+        },
+        "r1c0": {
+          "after": {
+            "area": "1/4",
+            "bed": "3/4000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "197/4000"
+          },
+          "before": {
+            "area": "1/4",
+            "bed": "1/50",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "3/100"
+          },
+          "deposited": "3/4000",
+          "eroded": "1/50",
+          "height_after": "-3199997/1600000",
+          "height_before": "-39999/20000"
+        },
+        "r1c1": {
+          "after": {
+            "area": "1/4",
+            "bed": "1/1000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "39/1000"
+          },
+          "before": {
+            "area": "1/4",
+            "bed": "0",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/25"
+          },
+          "deposited": "1/1000",
+          "eroded": "0",
+          "height_after": "-799999/400000",
+          "height_before": "-2"
+        }
+      },
+      "side": 500
+    },
+    {
+      "cached": 4,
+      "cells": 10,
+      "direct": 10,
+      "mask": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "rows": {
+        "r0c0": {
+          "after": {
+            "area": "1/4",
+            "bed": "1/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "0"
+          },
+          "before": {
+            "area": "1/4",
+            "bed": "0",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/100"
+          },
+          "deposited": "1/100",
+          "eroded": "0",
+          "height_after": "-79999/40000",
+          "height_before": "-2"
+        },
+        "r0c1/t0": {
+          "after": {
+            "area": "1/16",
+            "bed": "17/4000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "103/4000"
+          },
+          "before": {
+            "area": "1/16",
+            "bed": "1/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/50"
+          },
+          "deposited": "1/2000",
+          "eroded": "1/160",
+          "height_after": "-799983/400000",
+          "height_before": "-19999/10000"
+        },
+        "r0c1/t1": {
+          "after": {
+            "area": "1/16",
+            "bed": "29/2000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "71/2000"
+          },
+          "before": {
+            "area": "1/16",
+            "bed": "1/50",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "3/100"
+          },
+          "deposited": "3/4000",
+          "eroded": "1/160",
+          "height_after": "-399971/200000",
+          "height_before": "-9999/5000"
+        },
+        "r0c1/t2": {
+          "after": {
+            "area": "1/16",
+            "bed": "1/1000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "39/1000"
+          },
+          "before": {
+            "area": "1/16",
+            "bed": "0",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/25"
+          },
+          "deposited": "1/1000",
+          "eroded": "0",
+          "height_after": "-199999/100000",
+          "height_before": "-2"
+        },
+        "r0c1/t3": {
+          "after": {
+            "area": "1/16",
+            "bed": "3/50",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "0"
+          },
+          "before": {
+            "area": "1/16",
+            "bed": "1/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/20"
+          },
+          "deposited": "1/20",
+          "eroded": "0",
+          "height_after": "-9997/5000",
+          "height_before": "-19999/10000"
+        },
+        "r1c0/t0": {
+          "after": {
+            "area": "1/16",
+            "bed": "61/4000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "259/4000"
+          },
+          "before": {
+            "area": "1/16",
+            "bed": "1/50",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "3/50"
+          },
+          "deposited": "3/2000",
+          "eroded": "1/160",
+          "height_after": "-799939/400000",
+          "height_before": "-9999/5000"
+        },
+        "r1c0/t1": {
+          "after": {
+            "area": "1/16",
+            "bed": "7/4000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "273/4000"
+          },
+          "before": {
+            "area": "1/16",
+            "bed": "0",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "7/100"
+          },
+          "deposited": "7/4000",
+          "eroded": "0",
+          "height_after": "-799993/400000",
+          "height_before": "-2"
+        },
+        "r1c0/t2": {
+          "after": {
+            "area": "1/16",
+            "bed": "23/4000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "337/4000"
+          },
+          "before": {
+            "area": "1/16",
+            "bed": "1/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "2/25"
+          },
+          "deposited": "1/500",
+          "eroded": "1/160",
+          "height_after": "-799977/400000",
+          "height_before": "-19999/10000"
+        },
+        "r1c0/t3": {
+          "after": {
+            "area": "1/16",
+            "bed": "11/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "0"
+          },
+          "before": {
+            "area": "1/16",
+            "bed": "1/50",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "9/100"
+          },
+          "deposited": "9/100",
+          "eroded": "0",
+          "height_after": "-19989/10000",
+          "height_before": "-9999/5000"
+        },
+        "r1c1": {
+          "after": {
+            "area": "1/4",
+            "bed": "1/400",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "39/400"
+          },
+          "before": {
+            "area": "1/4",
+            "bed": "0",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/10"
+          },
+          "deposited": "1/400",
+          "eroded": "0",
+          "height_after": "-319999/160000",
+          "height_before": "-2"
+        }
+      },
+      "side": 500
+    },
+    {
+      "cached": 2,
+      "cells": 4,
+      "direct": 4,
+      "mask": [],
+      "rows": {
+        "r0c0": {
+          "after": {
+            "area": "251001/1000000",
+            "bed": "1/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "0"
+          },
+          "before": {
+            "area": "251001/1000000",
+            "bed": "0",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/100"
+          },
+          "deposited": "1/100",
+          "eroded": "0",
+          "height_after": "-2007983/1004004",
+          "height_before": "-2"
+        },
+        "r0c1": {
+          "after": {
+            "area": "251001/1000000",
+            "bed": "1/2000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "59/2000"
+          },
+          "before": {
+            "area": "251001/1000000",
+            "bed": "1/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/50"
+          },
+          "deposited": "1/2000",
+          "eroded": "1/100",
+          "height_after": "-8032027/4016016",
+          "height_before": "-2007983/1004004"
+        },
+        "r1c0": {
+          "after": {
+            "area": "251001/1000000",
+            "bed": "3/4000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "197/4000"
+          },
+          "before": {
+            "area": "251001/1000000",
+            "bed": "1/50",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "3/100"
+          },
+          "deposited": "3/4000",
+          "eroded": "1/50",
+          "height_after": "-5354683/2677344",
+          "height_before": "-1003979/502002"
+        },
+        "r1c1": {
+          "after": {
+            "area": "251001/1000000",
+            "bed": "1/1000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "39/1000"
+          },
+          "before": {
+            "area": "251001/1000000",
+            "bed": "0",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/25"
+          },
+          "deposited": "1/1000",
+          "eroded": "0",
+          "height_after": "-4016011/2008008",
+          "height_before": "-2"
+        }
+      },
+      "side": 501
+    },
+    {
+      "cached": 4,
+      "cells": 10,
+      "direct": 10,
+      "mask": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "rows": {
+        "r0c0": {
+          "after": {
+            "area": "251001/1000000",
+            "bed": "1/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "0"
+          },
+          "before": {
+            "area": "251001/1000000",
+            "bed": "0",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/100"
+          },
+          "deposited": "1/100",
+          "eroded": "0",
+          "height_after": "-2007983/1004004",
+          "height_before": "-2"
+        },
+        "r0c1/t0": {
+          "after": {
+            "area": "251001/4000000",
+            "bed": "168999/40000000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1031001/40000000"
+          },
+          "before": {
+            "area": "251001/4000000",
+            "bed": "1/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/50"
+          },
+          "deposited": "1/2000",
+          "eroded": "251001/40000000",
+          "height_after": "-2677287667/1338672000",
+          "height_before": "-501977/251001"
+        },
+        "r0c1/t1": {
+          "after": {
+            "area": "251001/4000000",
+            "bed": "578999/40000000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1421001/40000000"
+          },
+          "before": {
+            "area": "251001/4000000",
+            "bed": "1/50",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "3/100"
+          },
+          "deposited": "3/4000",
+          "eroded": "251001/40000000",
+          "height_after": "-8031453001/4016016000",
+          "height_before": "-501952/251001"
+        },
+        "r0c1/t2": {
+          "after": {
+            "area": "251001/4000000",
+            "bed": "1/1000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "39/1000"
+          },
+          "before": {
+            "area": "251001/4000000",
+            "bed": "0",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/25"
+          },
+          "deposited": "1/1000",
+          "eroded": "0",
+          "height_after": "-1003999/502002",
+          "height_before": "-2"
+        },
+        "r0c1/t3": {
+          "after": {
+            "area": "251001/4000000",
+            "bed": "3/50",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "0"
+          },
+          "before": {
+            "area": "251001/4000000",
+            "bed": "1/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/20"
+          },
+          "deposited": "1/20",
+          "eroded": "0",
+          "height_after": "-167284/83667",
+          "height_before": "-501977/251001"
+        },
+        "r1c0/t0": {
+          "after": {
+            "area": "251001/4000000",
+            "bed": "608999/40000000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "2591001/40000000"
+          },
+          "before": {
+            "area": "251001/4000000",
+            "bed": "1/50",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "3/50"
+          },
+          "deposited": "3/2000",
+          "eroded": "251001/40000000",
+          "height_after": "-8031423001/4016016000",
+          "height_before": "-501952/251001"
+        },
+        "r1c0/t1": {
+          "after": {
+            "area": "251001/4000000",
+            "bed": "7/4000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "273/4000"
+          },
+          "before": {
+            "area": "251001/4000000",
+            "bed": "0",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "7/100"
+          },
+          "deposited": "7/4000",
+          "eroded": "0",
+          "height_after": "-4015981/2008008",
+          "height_before": "-2"
+        },
+        "r1c0/t2": {
+          "after": {
+            "area": "251001/4000000",
+            "bed": "228999/40000000",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "3371001/40000000"
+          },
+          "before": {
+            "area": "251001/4000000",
+            "bed": "1/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "2/25"
+          },
+          "deposited": "1/500",
+          "eroded": "251001/40000000",
+          "height_after": "-2677267667/1338672000",
+          "height_before": "-501977/251001"
+        },
+        "r1c0/t3": {
+          "after": {
+            "area": "251001/4000000",
+            "bed": "11/100",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "0"
+          },
+          "before": {
+            "area": "251001/4000000",
+            "bed": "1/50",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "0",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "9/100"
+          },
+          "deposited": "9/100",
+          "eroded": "0",
+          "height_after": "-501727/251001",
+          "height_before": "-501952/251001"
+        },
+        "r1c1": {
+          "after": {
+            "area": "251001/1000000",
+            "bed": "1/400",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "39/400"
+          },
+          "before": {
+            "area": "251001/1000000",
+            "bed": "0",
+            "datum": "-2",
+            "density": "1600",
+            "depth": "1/10",
+            "erosion": "2/5",
+            "settling": "1/100",
+            "suspended": "1/10"
+          },
+          "deposited": "1/400",
+          "eroded": "0",
+          "height_after": "-8032007/4016016",
+          "height_before": "-2"
+        }
+      },
+      "side": 501
+    }
+  ],
+  "max_abs_height_change_m": "9/10000",
+  "solid_residual_kg": 0
+}
