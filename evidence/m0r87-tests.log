@@ -1,0 +1,29 @@
+test_all_masks (test_m0r_t01_mixed.Mixed.test_all_masks) ... ok
+test_geo (test_m0r_t01_mixed.Mixed.test_geo) ... ok
+test_invalid (test_m0r_t01_mixed.Mixed.test_invalid) ... ok
+test_odd_rectangular_single (test_m0r_t01_mixed.Mixed.test_odd_rectangular_single) ... ok
+test_reference (test_m0r_t01_mixed.Mixed.test_reference) ... ok
+test_stable_ids_and_exclusivity (test_m0r_t01_mixed.Mixed.test_stable_ids_and_exclusivity) ... ok
+test_affine (test_m0r_geo01_mesh.Mesh.test_affine) ... ok
+test_bad_input (test_m0r_geo01_mesh.Mesh.test_bad_input) ... ok
+test_flat (test_m0r_geo01_mesh.Mesh.test_flat) ... ok
+test_jagged_integral (test_m0r_geo01_mesh.Mesh.test_jagged_integral) ... ok
+test_snapshot (test_m0r_geo01_mesh.Mesh.test_snapshot) ... ok
+test_constrained_screen (test_m0r_geo02_normals.Normals.test_constrained_screen) ... ok
+test_first_failure_retained (test_m0r_geo02_normals.Normals.test_first_failure_retained) ... ok
+test_flat_and_affine (test_m0r_geo02_normals.Normals.test_flat_and_affine) ... ok
+test_center_peak_and_full (test_m0r_w04_shore.Shore.test_center_peak_and_full) ... ok
+test_geometry_guards (test_m0r_w04_shore.Shore.test_geometry_guards) ... ok
+test_ramp (test_m0r_w04_shore.Shore.test_ramp) ... ok
+test_reference (test_m0r_w04_shore.Shore.test_reference) ... ok
+test_screen (test_m0r_w04_shore.Shore.test_screen) ... ok
+test_clip (test_m0r_w04_g1_dynamic.TestG1.test_clip) ... ok
+test_edge (test_m0r_w04_g1_dynamic.TestG1.test_edge) ... ok
+test_exchange (test_m0r_w04_g1_dynamic.TestG1.test_exchange) ... ok
+test_invalid (test_m0r_w04_g1_dynamic.TestG1.test_invalid) ... ok
+test_invert (test_m0r_w04_g1_dynamic.TestG1.test_invert) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 16.011s
+
+OK
