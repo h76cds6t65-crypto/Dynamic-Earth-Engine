@@ -1,0 +1,46 @@
+test_frozen_gate (test_m0r_w04_shore2d.Shore2D.test_frozen_gate) ... ok
+test_reference_integrals (test_m0r_w04_shore2d.Shore2D.test_reference_integrals) ... ok
+test_rotation_reference (test_m0r_w04_shore2d.Shore2D.test_rotation_reference) ... ok
+test_small_run (test_m0r_w04_shore2d.Shore2D.test_small_run) ... FAIL
+test_unsafe_fixed_step (test_m0r_w04_shore2d.Shore2D.test_unsafe_fixed_step) ... ok
+test_dry_masks (test_m0r_w04_thacker_trace.Trace.test_dry_masks) ... ok
+test_flat_wet (test_m0r_w04_thacker_trace.Trace.test_flat_wet) ... ok
+test_reference_archive (test_m0r_w04_thacker_trace.Trace.test_reference_archive) ... ok
+test_trace_original (test_m0r_w04_thacker_trace.Trace.test_trace_original) ... ok
+test_accepted_fixed_step (test_m0r_w04_wetdry_separated.WetDrySeparated.test_accepted_fixed_step) ... ok
+test_discrete_front_not_mass (test_m0r_w04_wetdry_separated.WetDrySeparated.test_discrete_front_not_mass) ... ok
+test_fixed_step_rejection_not_silent (test_m0r_w04_wetdry_separated.WetDrySeparated.test_fixed_step_rejection_not_silent) ... ok
+test_independent_reference_mass (test_m0r_w04_wetdry_separated.WetDrySeparated.test_independent_reference_mass) ... ok
+test_no_claim_for_invalid_run (test_m0r_w04_wetdry_separated.WetDrySeparated.test_no_claim_for_invalid_run) ... ok
+test_exhaustion (test_m0r_w04_retry.StageRetry.test_exhaustion) ... ok
+test_no_retry_equivalence (test_m0r_w04_retry.StageRetry.test_no_retry_equivalence) ... ok
+test_second_stage_rollback (test_m0r_w04_retry.StageRetry.test_second_stage_rollback) ... ok
+test_unrelated_error (test_m0r_w04_retry.StageRetry.test_unrelated_error) ... ok
+test_draining_shared_pressure (test_m0r_w04_wetdry.WetDryAdaptive.test_draining_shared_pressure) ... ok
+test_guards (test_m0r_w04_wetdry.WetDryAdaptive.test_guards) ... ok
+test_pressure_at_dry_barrier (test_m0r_w04_wetdry.WetDryAdaptive.test_pressure_at_dry_barrier) ... ok
+test_screen (test_m0r_w04_wetdry.WetDryAdaptive.test_screen) ... ok
+test_wet_reuse (test_m0r_w04_wetdry.WetDryAdaptive.test_wet_reuse) ... ok
+test_fixed_step_rejected (test_m0r_w04_convergence.Convergence.test_fixed_step_rejected) ... ok
+test_reference (test_m0r_w04_convergence.Convergence.test_reference) ... ok
+test_space (test_m0r_w04_convergence.Convergence.test_space) ... ok
+test_time (test_m0r_w04_convergence.Convergence.test_time) ... ok
+test_center_peak_and_full (test_m0r_w04_shore.Shore.test_center_peak_and_full) ... ok
+test_geometry_guards (test_m0r_w04_shore.Shore.test_geometry_guards) ... ok
+test_ramp (test_m0r_w04_shore.Shore.test_ramp) ... ok
+test_reference (test_m0r_w04_shore.Shore.test_reference) ... ok
+test_screen (test_m0r_w04_shore.Shore.test_screen) ... ok
+
+======================================================================
+FAIL: test_small_run (test_m0r_w04_shore2d.Shore2D.test_small_run)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/earth82/tests/test_m0r_w04_shore2d.py", line 21, in test_small_run
+    self.assertGreater(sum(x['newly_wet'] for x in r['rows']),0)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 not greater than 0
+
+----------------------------------------------------------------------
+Ran 32 tests in 16.179s
+
+FAILED (failures=1)
