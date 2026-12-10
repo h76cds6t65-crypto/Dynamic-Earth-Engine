@@ -3461,5 +3461,38 @@
         "failed_attempts": 2
       }
     }
+  },
+  "local_checkpoint": {
+    "status": "LOCAL_CHECKPOINT_READBACK_VERIFIED_NOT_PUBLISHED",
+    "version": "M0R84-W04-limits",
+    "parent_wip": "f6f5372a37a34762fa0697685fac98d6bab258ff",
+    "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
+    "archive": {
+      "name": "M0R84_W04_limits_LOCAL_WIP.zip",
+      "library_file_id": "libfile_781c4c0541948191a7f7bbd63a921e75",
+      "sha256": "e77be281d9d160114c54f05a7a2b0362e80ee9f89353e14622af13349e33dd7d",
+      "bytes": 4309298,
+      "files": 696,
+      "checksum_entries": 695,
+      "location": "user library /引擎; byte-identical readback; cumulative supplement requires M0R34 parent"
+    },
+    "screen": "PARTIAL_PASS_BOUNDED_NOT_ACTIVATED",
+    "tests": {
+      "passed": 24,
+      "new": 5,
+      "historical": 19
+    },
+    "actual_swe": {
+      "stage_cases": 12,
+      "active_euler_cases": 9,
+      "active_faces": 36,
+      "initial_pairs_rejected": 12,
+      "accepted_active_faces": 0
+    },
+    "film_cases": 45,
+    "flat_energy_steps": 60,
+    "raw_sha256": "557027c42052a392faab5446a9941d65a0b52edaba85fb73fff2030a5c02bf4a",
+    "review": "docs/m0r84_w04_review.md",
+    "next": "First recover and publish the M0R84 local checkpoint with public source/evidence/manifest readback; do not repeat successful experiments unnecessarily. Then W04 durable authority bridge; revisit accepted cap only on a concrete witness or invariant. W04 OPEN, no formal promotion."
   }
 }
