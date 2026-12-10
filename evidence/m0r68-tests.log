@@ -1,0 +1,23 @@
+test_cover_exact_and_no_wet_inference (test_m0r_geo03_material.Materials.test_cover_exact_and_no_wet_inference) ... ok
+test_hash_and_grid_rejections (test_m0r_geo03_material.Materials.test_hash_and_grid_rejections) ... ok
+test_obj_mtl_binding (test_m0r_geo03_material.Materials.test_obj_mtl_binding) ... ok
+test_snapshot_native_masks (test_m0r_geo03_material.Materials.test_snapshot_native_masks) ... ok
+test_unknown_is_not_biome (test_m0r_geo03_material.Materials.test_unknown_is_not_biome) ... ok
+test_affine (test_m0r_geo01_mesh.Mesh.test_affine) ... ok
+test_bad_input (test_m0r_geo01_mesh.Mesh.test_bad_input) ... ok
+test_flat (test_m0r_geo01_mesh.Mesh.test_flat) ... ok
+test_jagged_integral (test_m0r_geo01_mesh.Mesh.test_jagged_integral) ... ok
+test_snapshot (test_m0r_geo01_mesh.Mesh.test_snapshot) ... ok
+test_abandon_no_instant_forest (test_m0r_land_cover.LandCover.test_abandon_no_instant_forest) ... ok
+test_exact_area_and_mass_every_transition (test_m0r_land_cover.LandCover.test_exact_area_and_mass_every_transition) ... ok
+test_input_immutable (test_m0r_land_cover.LandCover.test_input_immutable) ... ok
+test_invalid_state (test_m0r_land_cover.LandCover.test_invalid_state) ... ok
+test_manual_totals_replay (test_m0r_land_cover.LandCover.test_manual_totals_replay) ... ok
+test_reject_atomic (test_m0r_land_cover.LandCover.test_reject_atomic) ... ok
+test_rounding_and_depletion (test_m0r_land_cover.LandCover.test_rounding_and_depletion) ... ok
+test_unchanged_cells_shared (test_m0r_land_cover.LandCover.test_unchanged_cells_shared) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.065s
+
+OK
