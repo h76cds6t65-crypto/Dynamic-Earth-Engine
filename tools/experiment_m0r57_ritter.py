@@ -27,9 +27,10 @@ def errors(a,b):
     return (fsum(abs(x[0]-y[0]) for x,y in zip(a,b))/fsum(v[0] for v in b),fsum(hypot(x[1]-y[1],x[2]-y[2]) for x,y in zip(a,b))/fsum(hypot(v[1],v[2]) for v in b))
 
 
-def trial(n,k,cfl=.2):
+def trial(n,k,cfl=.2,*,retry_log=None):
     u=reference(n,k,t=0); ref=reference(n,k); coarse=reference(n,k,8)
-    dx=L/n; audit=[]; r=run(n,n,(0.,)*(n*n),u,dx,dx,T,cfl=cfl,scheme='adaptive_rk2',audit=audit)
+    dx=L/n; audit=[]; r=run(n,n,(0.,)*(n*n),u,dx,dx,T,cfl=cfl,scheme='adaptive_rk2',audit=audit,retry_log=retry_log)
+    if retry_log is not None and len(audit)!=2*r.steps: raise ArithmeticError("committed audit count")
     e=errors(r.states,ref); qe=errors(coarse,ref); threshold=.01*H
     front=sum((a[0]>=threshold)!=(b[0]>=threshold) for a,b in zip(r.states,ref))*dx**2/(2*L*sqrt(1+k*k))
     return dict(n=n,steps=r.steps,depth_l1=e[0],vector_l1=e[1],reference_delta=qe,front_equivalent_m=front,front_limit_m=2*dx,min_h=r.min_h,residual=r.residual,limited_faces=sum(a[1] for a in audit),max_speed=max(a[2] for a in audit),max_energy=max(a[3] for a in audit),wet_tail=sum(a[0]>0 and b[0]==0 for a,b in zip(r.states,ref)))

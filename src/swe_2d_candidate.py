@@ -35,7 +35,7 @@ def mc(a,b):
     return (1. if a>0 else -1.)*min(2*abs(a),2*abs(b),.5*abs(a+b))
 
 
-def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False,adaptive=False,audit=None):
+def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False,adaptive=False,audit=None,courant_log=None):
     """Trusted validated grid and CFL-limited dt; return immutable states and bed impulse."""
     east=tuple((i//nx)*nx+(i+1)%nx for i in range(nx*ny))
     north=tuple((i+nx)%(nx*ny) for i in range(nx*ny))
@@ -78,7 +78,10 @@ def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False,adaptiv
         return tuple(axis_face(left[i],right[j],bed[i],bed[j],g,axis) for i,j in enumerate(plus))
     fx=faces(east,west,0)
     fy=faces(north,south,1)
-    if strict and dt*(rates[0]/dx+rates[1]/dy)>.5: raise ArithmeticError("stage Courant bound")
+    if strict:
+        courant=dt*(rates[0]/dx+rates[1]/dy)
+        if courant_log is not None: courant_log.append(courant)
+        if courant>.5: raise ArithmeticError("stage Courant bound")
     rx,ry=dt/dx,dt/dy
     active=0
     if adaptive:
@@ -104,7 +107,7 @@ class Result:
     bed_impulse: tuple
 
 
-def run(nx,ny,bed,states,dx,dy,duration,g=9.81,cfl=.4,*,scheme="first",audit=None):
+def run(nx,ny,bed,states,dx,dy,duration,g=9.81,cfl=.4,*,scheme="first",audit=None,retry_log=None):
     if type(nx) is not int or type(ny) is not int or min(nx,ny)<2 or nx*ny>4096 or len(bed)!=nx*ny or len(states)!=nx*ny:
         raise ValueError('grid shape')
     if not all(isfinite(v) and v>0 for v in (dx,dy,duration,g,cfl)) or cfl>.4 or not all(isfinite(z) for z in bed):
@@ -115,6 +118,7 @@ def run(nx,ny,bed,states,dx,dy,duration,g=9.81,cfl=.4,*,scheme="first",audit=Non
     strict=scheme!="first"
     adaptive=scheme=="adaptive_rk2"
     terrain=scheme in ("terrain_rk2","adaptive_rk2")
+    if retry_log is not None and not adaptive: raise ValueError("retry requires adaptive_rk2")
     if adaptive: diagnostics(u)
     if strict and not adaptive and (min(v[0] for v in u)<=0 or (not terrain and len(set(bed))!=1)): raise ValueError("new schemes require fully wet flat bed")
     initial=u; t=0.; count=0; low=min(v[0] for v in u); impulses=[]
@@ -124,6 +128,15 @@ def run(nx,ny,bed,states,dx,dy,duration,g=9.81,cfl=.4,*,scheme="first",audit=Non
         dt=min(duration-t,cfl/rate) if rate else duration-t
         if dt<=0 or t+dt==t or count>=10000: raise ArithmeticError('step budget')
         old=u
+        if retry_log is not None:
+            from src.swe_stage_retry import retry_pair
+            def stage(state,delta,local,cs):
+                return step(nx,ny,bed,state,dx,dy,delta,g,muscl=True,strict=True,terrain=True,adaptive=True,audit=local,courant_log=cs)
+            u,impulse,dt,local,low_step=retry_pair(old,dt,stage,retry_log)
+            if t+dt==t: raise ArithmeticError('retry clock stalled')
+            if audit is not None: audit.extend(local)
+            low=min(low,low_step); impulses.append(impulse); t+=dt; count+=1
+            continue
         u,impulse=step(nx,ny,bed,u,dx,dy,dt,g,muscl=scheme in ("muscl","muscl_rk2","terrain_rk2","adaptive_rk2"),strict=strict,terrain=terrain,adaptive=adaptive,audit=audit)
         for v in u: speeds(v,g)
         if strict and not adaptive and min(v[0] for v in u)<=0: raise ArithmeticError("nonpositive stage depth")
