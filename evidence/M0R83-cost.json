@@ -1,0 +1,23 @@
+{
+  "samples_ns": {
+    "False": [
+      62724000,
+      62623909,
+      62573804,
+      62453651,
+      64626649
+    ],
+    "True": [
+      41666658,
+      41274005,
+      40902546,
+      45499969,
+      47030170
+    ]
+  },
+  "median_ns": {
+    "False": 62623909,
+    "True": 41666658
+  },
+  "scope": "same tolerance, full wet analytic shortcut vs generic bisection; shared geometry code; no formal performance"
+}

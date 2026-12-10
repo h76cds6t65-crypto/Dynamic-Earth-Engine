@@ -1,0 +1,16 @@
+{
+  "baseline_iterations": 1186,
+  "exact_shortcuts_positive": 20,
+  "exchange_steps": 26,
+  "geometry_cases": 6,
+  "inversions": 42,
+  "limited_steps": 1,
+  "mass_residual_m3": "0",
+  "max_relative_deficit": 9.352912785722926e-10,
+  "max_stage_width_m": 9.313225746154785e-10,
+  "min_volume_m3": "0",
+  "momentum_energy": "NOT_MODELED",
+  "screen": "PASS_BOUNDED_MASS_ONLY_NOT_ACTIVATED",
+  "shortcut_iterations": 610,
+  "w04": "OPEN"
+}

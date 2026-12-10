@@ -1,0 +1,20 @@
+test_clip (test_m0r_w04_g1_dynamic.TestG1.test_clip) ... ok
+test_edge (test_m0r_w04_g1_dynamic.TestG1.test_edge) ... ok
+test_exchange (test_m0r_w04_g1_dynamic.TestG1.test_exchange) ... ok
+test_invalid (test_m0r_w04_g1_dynamic.TestG1.test_invalid) ... ok
+test_invert (test_m0r_w04_g1_dynamic.TestG1.test_invert) ... ok
+test_center_peak_and_full (test_m0r_w04_shore.Shore.test_center_peak_and_full) ... ok
+test_geometry_guards (test_m0r_w04_shore.Shore.test_geometry_guards) ... ok
+test_ramp (test_m0r_w04_shore.Shore.test_ramp) ... ok
+test_reference (test_m0r_w04_shore.Shore.test_reference) ... ok
+test_screen (test_m0r_w04_shore.Shore.test_screen) ... ok
+test_decay_and_reversal (test_m0r_w04_film.Film.test_decay_and_reversal) ... ok
+test_guards (test_m0r_w04_film.Film.test_guards) ... ok
+test_modes (test_m0r_w04_film.Film.test_modes) ... ok
+test_screen (test_m0r_w04_film.Film.test_screen) ... ok
+test_semigroup_rotation (test_m0r_w04_film.Film.test_semigroup_rotation) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 14.618s
+
+OK
