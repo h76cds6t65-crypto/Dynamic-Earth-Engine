@@ -1,0 +1,1 @@
+{"median_ns":{"full_mesh":5547213,"full_prepare":439189698,"local_cache":114297706,"local_mesh":1900970},"samples_ns":{"full_mesh":[5547213,5587805,5274231],"full_prepare":[476799688,439189698,408326107],"local_cache":[120131447,114297706,106712746],"local_mesh":[1786106,2082353,1900970]},"scope":"3 local warm samples; no formal performance"}
