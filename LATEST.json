@@ -2000,7 +2000,7 @@
       "replay_byte_identical": true
     }
   },
-  "next": "GEO03 M0R66: deterministic read-only terrain material masks using actual elevation/slope and available land cover; synthetic colors distinct from validated land cover, keep GEO02 optional, overshoot and steep-angle limitations. Preserve original terrain ownership and no physical state changes; preregister thresholds/fixtures, export diagnostic materials and compare. Continue GEO04–10 per EVOLVING_TERRAIN_POLICY.md. W04 OPEN and pending sequence preserved in evolving_terrain.w04_pending, T01–07/W05–11, actual DEM BLOCKED_NETWORK and all historical failures/formal M1/M2/L3/L4/E/PLAY dependencies retained. No runtime activation.",
+  "next": "M0R66 GEO02 follow-up: detect and locally refine only eligible smooth display features; compare original GEO01/GEO02, subdivision-only control, constrained reconstruction; exact per-cell integrals, seams, feature protection, bounded faces and measured cost; return to GEO03 afterwards; retain all W04 gaps.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
@@ -2090,10 +2090,12 @@
       "w04_pending": "W04 next M0R64 targeted separate dry-front temporal/spatial convergence using existing Ritter/Thacker references, preregister fixed-step safety and front metrics, preserve M0R61 smooth baseline and M0R57 FAIL; then full 2D shoreline/dynamic G1 and remaining physical/authority gaps in dependency order. M0R63 exact dry stencil cost candidate NOT_ADOPTED; default retained, fix benchmark file-reader warning before future benchmarking, no repeated optimization without new evidence. Preserve dynamic donor cap NOT_TRIGGERED, near-dry entropy/film coupling, arbitrary direction/equal-scale, full schema19 migration/persistent recovery, stage reversal/sediment/boundary, hybrid T01-T07, real DEM BLOCKED_NETWORK, historical FAIL, formal M1/M2/L3/L4. W04 OPEN, no runtime activation.",
       "geo01_status": "PASS_BOUNDED_DISPLAY_GEOMETRY_OVERSHOOT_OPEN",
       "sharp_feature_refinement": {
-        "status": "PROPOSED_NOT_RUN",
+        "status": "USER_APPROVED_RESEARCH_RULES",
         "source": "EVOLVING_TERRAIN_POLICY.md",
         "scope": "local display-only feature-aware refinement with constrained reconstruction; not mere subdivision; preserve genuine ridges, per-cell integral and seams; compare cost and correctness",
-        "next_decision": "GEO02 followup candidate; GEO03 existing next retained"
+        "next_decision": "GEO02 followup candidate; GEO03 existing next retained",
+        "acceptance": "six rules confirmed; thresholds preregistered per experiment; no implementation admission",
+        "after": "GEO03 M0R66: deterministic read-only terrain material masks using actual elevation/slope and available land cover; synthetic colors distinct from validated land cover, keep GEO02 optional, overshoot and steep-angle limitations. Preserve original terrain ownership and no physical state changes; preregister thresholds/fixtures, export diagnostic materials and compare. Continue GEO04–10 per EVOLVING_TERRAIN_POLICY.md. W04 OPEN and pending sequence preserved in evolving_terrain.w04_pending, T01–07/W05–11, actual DEM BLOCKED_NETWORK and all historical failures/formal M1/M2/L3/L4/E/PLAY dependencies retained. No runtime activation."
       }
     }
   }

@@ -252,3 +252,6 @@ Parent M0R64 074fca6e34022a921fd86828581265e9900a034a; verified M0R34 unchanged.
 
 
 GEO02 後續討論：使用者提出尖角自動偵測與臨時局部增加頂點；候選研究已記入 EVOLVING_TERRAIN_POLICY.md。尚未實作或補測，GEO03 原接續順序不變。
+
+
+2026-12-10 使用者確認 GEO02 尖角補驗先於 GEO03，並同意六項驗收規則，見 EVOLVING_TERRAIN_POLICY.md。未測試不放行。
