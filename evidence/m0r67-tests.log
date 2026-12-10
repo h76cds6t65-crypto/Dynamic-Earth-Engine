@@ -1,0 +1,21 @@
+test_affine (test_m0r_geo01_mesh.Mesh.test_affine) ... ok
+test_bad_input (test_m0r_geo01_mesh.Mesh.test_bad_input) ... ok
+test_flat (test_m0r_geo01_mesh.Mesh.test_flat) ... ok
+test_jagged_integral (test_m0r_geo01_mesh.Mesh.test_jagged_integral) ... ok
+test_snapshot (test_m0r_geo01_mesh.Mesh.test_snapshot) ... ok
+test_constrained_screen (test_m0r_geo02_normals.Normals.test_constrained_screen) ... ok
+test_first_failure_retained (test_m0r_geo02_normals.Normals.test_first_failure_retained) ... ok
+test_flat_and_affine (test_m0r_geo02_normals.Normals.test_flat_and_affine) ... ok
+test_control_and_repeat (test_m0r_geo02_patch.JointPatch.test_control_and_repeat) ... ok
+test_gates_and_rollback (test_m0r_geo02_patch.JointPatch.test_gates_and_rollback) ... ok
+test_independent_exact_geometry (test_m0r_geo02_patch.JointPatch.test_independent_exact_geometry) ... ok
+test_unknown_protected_disconnected_budget (test_m0r_geo02_patch.JointPatch.test_unknown_protected_disconnected_budget) ... ok
+test_integrals_and_protected (test_m0r_geo02_refine.LocalRefine.test_integrals_and_protected) ... ok
+test_negative_control (test_m0r_geo02_refine.LocalRefine.test_negative_control) ... ok
+test_rollback (test_m0r_geo02_refine.LocalRefine.test_rollback) ... ok
+test_unknown_protected_budget (test_m0r_geo02_refine.LocalRefine.test_unknown_protected_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 3.668s
+
+OK
