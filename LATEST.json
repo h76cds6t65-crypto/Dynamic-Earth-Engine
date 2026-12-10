@@ -1845,7 +1845,7 @@
       "formal_perf": "NOT_RUN"
     }
   },
-  "next": "W04 next M0R64 targeted separate dry-front temporal/spatial convergence using existing Ritter/Thacker references, preregister fixed-step safety and front metrics, preserve M0R61 smooth baseline and M0R57 FAIL; then full 2D shoreline/dynamic G1 and remaining physical/authority gaps in dependency order. M0R63 exact dry stencil cost candidate NOT_ADOPTED; default retained, fix benchmark file-reader warning before future benchmarking, no repeated optimization without new evidence. Preserve dynamic donor cap NOT_TRIGGERED, near-dry entropy/film coupling, arbitrary direction/equal-scale, full schema19 migration/persistent recovery, stage reversal/sediment/boundary, hybrid T01-T07, real DEM BLOCKED_NETWORK, historical FAIL, formal M1/M2/L3/L4. W04 OPEN, no runtime activation.",
+  "next": "GEO01 M0R64: bounded read-only continuous triangle terrain mesh from existing cell elevations, exact footprint/integral checks and inspectable export. Preserve W04 OPEN and its pending sequence in development_direction.evolving_terrain.w04_pending; no solver or runtime changes.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
@@ -1926,6 +1926,13 @@
         "acceptance_thresholds": "NOT_PREREGISTERED",
         "source": "HYBRID_WATER_MESH_POLICY.md"
       }
+    },
+    "evolving_terrain": {
+      "status": "USER_APPROVED_RESEARCH",
+      "path": "EVOLVING_TERRAIN_POLICY.md",
+      "date": "2026-12-10",
+      "stage": "GEO01",
+      "w04_pending": "W04 next M0R64 targeted separate dry-front temporal/spatial convergence using existing Ritter/Thacker references, preregister fixed-step safety and front metrics, preserve M0R61 smooth baseline and M0R57 FAIL; then full 2D shoreline/dynamic G1 and remaining physical/authority gaps in dependency order. M0R63 exact dry stencil cost candidate NOT_ADOPTED; default retained, fix benchmark file-reader warning before future benchmarking, no repeated optimization without new evidence. Preserve dynamic donor cap NOT_TRIGGERED, near-dry entropy/film coupling, arbitrary direction/equal-scale, full schema19 migration/persistent recovery, stage reversal/sediment/boundary, hybrid T01-T07, real DEM BLOCKED_NETWORK, historical FAIL, formal M1/M2/L3/L4. W04 OPEN, no runtime activation."
     }
   }
 }
