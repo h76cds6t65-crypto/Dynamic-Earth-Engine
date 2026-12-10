@@ -373,3 +373,9 @@ Verified parent M0R34 and remote WIP M0R83 remain unchanged. Both parent archive
 
 # M0R84 remote publication recovery
 M0R84 published as WIP e0bbab63a8d215a8adc94e6dd2299b362cc7b9f3, tree 7ce908afc96db2f4be6722afde7059fb6b59ff24. All seven added blobs match local Git hashes and readback; 1452 public blobs/1451 manifest paths, zero removals, inherited blobs unchanged except manifest. Local archive already verified, no experiment rerun needed. M0R34 remains latest_verified. Next M0R85 durable authority bridge; W04 OPEN, no formal gate or runtime changes.
+
+
+---
+
+# M0R85 isolated durable SWE bridge PASS_BOUNDED / NOT_ACTIVATED
+Parent remote M0R84 e0bbab63a8d215a8adc94e6dd2299b362cc7b9f3; M0R34 verified unchanged. Reused M0R62 integer bridge, existing tx/canonical and schema19 conventions; isolated diagnostic identity, actual schema19 natural owner coupling NOT_RUN. Two 4x4 fixtures, eight accepted steps, all exact mass residual0ng; four actual child exits before/after commit, reopen/retry exact uninterrupted journal/outbox/checkpoint/state. Six invalid commands and eight corrupted copies rejected; duplicate fast path zero solver calls, eight newly wet cells. Actual schema19 foreign DB rejected/reopened unchanged. 33/33 selected tests (5 new,28 historical), two raw JSON outputs byte identical. No formal performance or power-loss/distributed/multiwriter proof. Public1460 blobs/1459 manifest paths exact, eight additions readback match, no removals, inherited unchanged except manifest. Cumulative archive704 files/703 checks, byte-identical library readback. Next M0R86 W04 gap audit and schema19 authority adapter mapping, then independent eligible W/T task in original order, preserve W04 OPEN, M0R81 FAIL, M0R84 accepted cap gap, G1/mixed mesh/film, GEO gaps, DEM BLOCKED_NETWORK, plates NOT_RUN, M1 FAIL, M2 not admitted, E299 BLOCKED, formal E/PLAY NOT_RUN and M0R74 incomplete replay. No main, force push, paid compute or runtime.
