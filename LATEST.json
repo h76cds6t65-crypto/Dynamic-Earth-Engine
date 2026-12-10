@@ -4383,37 +4383,76 @@
     }
   },
   "local_checkpoint": {
-    "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-    "version": "M0R84-W04-limits",
-    "parent_wip": "f6f5372a37a34762fa0697685fac98d6bab258ff",
+    "status": "LOCAL_CHECKPOINT_READBACK_VERIFIED_NOT_PUBLISHED",
+    "version": "M0R99-T07-quantum",
+    "parent_wip": "c418e1598c2ba362bcf3a941835ffa1f4203d030",
     "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
     "archive": {
-      "name": "M0R84_W04_limits_LOCAL_WIP.zip",
-      "library_file_id": "libfile_781c4c0541948191a7f7bbd63a921e75",
-      "sha256": "e77be281d9d160114c54f05a7a2b0362e80ee9f89353e14622af13349e33dd7d",
-      "bytes": 4309298,
-      "files": 696,
-      "checksum_entries": 695,
+      "name": "M0R99_T07_quantum_LOCAL.zip",
+      "library_file_id": "libfile_7699b56cbf688191998b8b0de47be949",
+      "sha256": "8d97f76568256309b6199ed5689386b26618836b6c27d96e562dac9b91cdb5f4",
+      "bytes": 19856100,
+      "files": 849,
+      "checksum_entries": 848,
       "location": "user library /引擎; byte-identical readback; cumulative supplement requires M0R34 parent"
     },
-    "screen": "PARTIAL_PASS_BOUNDED_NOT_ACTIVATED",
+    "screen": "PASS_BOUNDED_QUANTUM_DIAGNOSTIC_NOT_ACTIVATED",
     "tests": {
-      "passed": 24,
-      "new": 5,
-      "historical": 19
+      "passed": 114,
+      "new": 8,
+      "historical": 106
     },
-    "actual_swe": {
-      "stage_cases": 12,
-      "active_euler_cases": 9,
-      "active_faces": 36,
-      "initial_pairs_rejected": 12,
-      "accepted_active_faces": 0
-    },
-    "film_cases": 45,
-    "flat_energy_steps": 60,
-    "raw_sha256": "557027c42052a392faab5446a9941d65a0b52edaba85fb73fff2030a5c02bf4a",
-    "review": "docs/m0r84_w04_review.md",
-    "next": "M0R85 W04 durable authority bridge: schema19 atomic commit, interruption/reopen, duplicate replay and water ledger; offline diagnostic only; retain W04 OPEN and M0R81 FAIL; no runtime promotion.",
-    "published_commit": "e0bbab63a8d215a8adc94e6dd2299b362cc7b9f3"
+    "cases": 14,
+    "steps": 64,
+    "quantum_kg": [
+      1e-12,
+      0.000001
+    ],
+    "max_l1_kg": [
+      3.4362476373193504e-10,
+      0.0002745281497632776
+    ],
+    "max_height_error_m": [
+      3.014745234239142e-14,
+      1.2331126257356664e-8
+    ],
+    "integer_residual": 0,
+    "raw_sha256": "ca8a6a7c81dd46f021686fe57ac4e931414ca8164a65dbec668368e8ff3e9075",
+    "review": "docs/m0r99_t07_review.md",
+    "next": "Restore and publish M0R99 source and evidence on WIP branch with manifest and exact readback before pointer promotion. Then M0R100 bounded long-duration/sub-quantum bias and deterministic debt/error-feedback investigation only if justified; otherwise rotate. No runtime or formal OPT; T04 FAIL, W04 OPEN, terrain BLOCKED.",
+    "previous_local_checkpoint": {
+      "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
+      "version": "M0R84-W04-limits",
+      "parent_wip": "f6f5372a37a34762fa0697685fac98d6bab258ff",
+      "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
+      "archive": {
+        "name": "M0R84_W04_limits_LOCAL_WIP.zip",
+        "library_file_id": "libfile_781c4c0541948191a7f7bbd63a921e75",
+        "sha256": "e77be281d9d160114c54f05a7a2b0362e80ee9f89353e14622af13349e33dd7d",
+        "bytes": 4309298,
+        "files": 696,
+        "checksum_entries": 695,
+        "location": "user library /引擎; byte-identical readback; cumulative supplement requires M0R34 parent"
+      },
+      "screen": "PARTIAL_PASS_BOUNDED_NOT_ACTIVATED",
+      "tests": {
+        "passed": 24,
+        "new": 5,
+        "historical": 19
+      },
+      "actual_swe": {
+        "stage_cases": 12,
+        "active_euler_cases": 9,
+        "active_faces": 36,
+        "initial_pairs_rejected": 12,
+        "accepted_active_faces": 0
+      },
+      "film_cases": 45,
+      "flat_energy_steps": 60,
+      "raw_sha256": "557027c42052a392faab5446a9941d65a0b52edaba85fb73fff2030a5c02bf4a",
+      "review": "docs/m0r84_w04_review.md",
+      "next": "M0R85 W04 durable authority bridge: schema19 atomic commit, interruption/reopen, duplicate replay and water ledger; offline diagnostic only; retain W04 OPEN and M0R81 FAIL; no runtime promotion.",
+      "published_commit": "e0bbab63a8d215a8adc94e6dd2299b362cc7b9f3"
+    }
   }
 }
