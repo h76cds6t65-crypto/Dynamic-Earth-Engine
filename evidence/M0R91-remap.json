@@ -1,0 +1,2117 @@
+{
+  "cases": [
+    {
+      "debt": "-2/7",
+      "exact_water_residual": "0",
+      "i": 0,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "73666066652606163/5600000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 31043433060517,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "1/7",
+      "exact_water_residual": "0",
+      "i": 1,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "77413687939874747/22400000000000000",
+      "merge_potential_loss_J": "69709153167559829675625316949943/19600000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "69709153167559829675625316949943/19600000000000000000000000000000",
+      "water_ng": 21986278880964,
+      "weights": [
+        "1/8",
+        "1/2",
+        "1/4",
+        "1/8"
+      ]
+    },
+    {
+      "debt": "-1/7",
+      "exact_water_residual": "0",
+      "i": 2,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "9799819098033273/1400000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 26954977749447,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "6/7",
+      "exact_water_residual": "0",
+      "i": 3,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "1925668043489280773/61740000000000000",
+      "merge_potential_loss_J": "5423178918926812412766351532287/768320000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "5423178918926812412766351532287/768320000000000000000000000000",
+      "water_ng": 91986703264957,
+      "weights": [
+        "2/21",
+        "2/7",
+        "8/21",
+        "5/21"
+      ]
+    },
+    {
+      "debt": "2/7",
+      "exact_water_residual": "0",
+      "i": 4,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "374243222737075953/22400000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 44889435376883,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "3/7",
+      "exact_water_residual": "0",
+      "i": 5,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "1856860556005715649/134540000000000000",
+      "merge_potential_loss_J": "184351226886442506239956190266479/94178000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "184351226886442506239956190266479/94178000000000000000000000000000",
+      "water_ng": 71036846905656,
+      "weights": [
+        "6/31",
+        "8/31",
+        "8/31",
+        "9/31"
+      ]
+    },
+    {
+      "debt": "3/7",
+      "exact_water_residual": "0",
+      "i": 6,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "92021057246522937/4480000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 43966104752280,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-3/7",
+      "exact_water_residual": "0",
+      "i": 7,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "118448864713341439/6431250000000000",
+      "merge_potential_loss_J": "13428161582085914465916797875351/7503125000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "13428161582085914465916797875351/7503125000000000000000000000000",
+      "water_ng": 92025921890525,
+      "weights": [
+        "5/21",
+        "1/3",
+        "5/21",
+        "4/21"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 8,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "6841409611739781/224000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 86414167130728,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "5/7",
+      "exact_water_residual": "0",
+      "i": 9,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "565460339687617933/35840000000000000",
+      "merge_potential_loss_J": "1248821462658021250362421091691033/19600000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "1248821462658021250362421091691033/19600000000000000000000000000000",
+      "water_ng": 89407912038519,
+      "weights": [
+        "1/4",
+        "5/16",
+        "7/16",
+        "0"
+      ]
+    },
+    {
+      "debt": "5/7",
+      "exact_water_residual": "0",
+      "i": 10,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "79729673867283/350000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 1035450309964,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-2/7",
+      "exact_water_residual": "0",
+      "i": 11,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "2305825142131719/4375000000000000",
+      "merge_potential_loss_J": "92588340070138112083097228218167/15312500000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "92588340070138112083097228218167/15312500000000000000000000000000",
+      "water_ng": 33784983767498,
+      "weights": [
+        "0",
+        "0",
+        "2/5",
+        "3/5"
+      ]
+    },
+    {
+      "debt": "6/7",
+      "exact_water_residual": "0",
+      "i": 12,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "8502361660451901/4480000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 13961184992531,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "0",
+      "exact_water_residual": "0",
+      "i": 13,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "606963833261590729/18050000000000000",
+      "merge_potential_loss_J": "18291412779888959558212602591063/722000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "18291412779888959558212602591063/722000000000000000000000000000",
+      "water_ng": 78836710385971,
+      "weights": [
+        "8/19",
+        "2/19",
+        "5/19",
+        "4/19"
+      ]
+    },
+    {
+      "debt": "5/7",
+      "exact_water_residual": "0",
+      "i": 14,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "26342023828569803/2240000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 99291458079795,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "2/7",
+      "exact_water_residual": "0",
+      "i": 15,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "13708703157459701/2000000000000000",
+      "merge_potential_loss_J": "50548931456897568858063558206477/61250000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "50548931456897568858063558206477/61250000000000000000000000000000",
+      "water_ng": 47190028080756,
+      "weights": [
+        "3/10",
+        "4/15",
+        "2/15",
+        "3/10"
+      ]
+    },
+    {
+      "debt": "6/7",
+      "exact_water_residual": "0",
+      "i": 16,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "832302304375173769/22400000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 90144298101935,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-2/7",
+      "exact_water_residual": "0",
+      "i": 17,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "225003730158907253/28350000000000000",
+      "merge_potential_loss_J": "62254501140495894260855244626257/1378125000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "62254501140495894260855244626257/1378125000000000000000000000000",
+      "water_ng": 70995891822642,
+      "weights": [
+        "1/18",
+        "4/9",
+        "7/18",
+        "1/9"
+      ]
+    },
+    {
+      "debt": "5/7",
+      "exact_water_residual": "0",
+      "i": 18,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "545277545411149/140000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 77896792201592,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-5/7",
+      "exact_water_residual": "0",
+      "i": 19,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "86290394476746021/15625000000000000",
+      "merge_potential_loss_J": "3402876933809812467198427439605239/6125000000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "3402876933809812467198427439605239/6125000000000000000000000000000000",
+      "water_ng": 18316789317926,
+      "weights": [
+        "0",
+        "8/25",
+        "8/25",
+        "9/25"
+      ]
+    },
+    {
+      "debt": "6/7",
+      "exact_water_residual": "0",
+      "i": 20,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "893878942127681179/22400000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 80262094112209,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "2/7",
+      "exact_water_residual": "0",
+      "i": 21,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "9235567266978829401/677600000000000000",
+      "merge_potential_loss_J": "2228589737195957769200636051463897/296450000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "2228589737195957769200636051463897/296450000000000000000000000000000",
+      "water_ng": 59718768497965,
+      "weights": [
+        "3/22",
+        "4/11",
+        "5/22",
+        "3/11"
+      ]
+    },
+    {
+      "debt": "-5/7",
+      "exact_water_residual": "0",
+      "i": 22,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "11717834874797701/560000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 83075752391335,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "1/7",
+      "exact_water_residual": "0",
+      "i": 23,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "537703240279875009/44800000000000000",
+      "merge_potential_loss_J": "79317909038341861873590189995181/3920000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "79317909038341861873590189995181/3920000000000000000000000000000",
+      "water_ng": 81242462835971,
+      "weights": [
+        "1/8",
+        "0",
+        "1/2",
+        "3/8"
+      ]
+    },
+    {
+      "debt": "-4/7",
+      "exact_water_residual": "0",
+      "i": 24,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "77811347657595513/5600000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 36385946999110,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 25,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "56243194140383707/1694000000000000",
+      "merge_potential_loss_J": "746404948106755733346465614589/13552000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "746404948106755733346465614589/13552000000000000000000000000",
+      "water_ng": 98513266552903,
+      "weights": [
+        "5/22",
+        "7/22",
+        "9/22",
+        "1/22"
+      ]
+    },
+    {
+      "debt": "0",
+      "exact_water_residual": "0",
+      "i": 26,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "377799635957667/10000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 96408200563360,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "0",
+      "exact_water_residual": "0",
+      "i": 27,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "427278580854081501/25600000000000000",
+      "merge_potential_loss_J": "6565248977700657629059800238989/256000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "6565248977700657629059800238989/256000000000000000000000000000",
+      "water_ng": 81807118677787,
+      "weights": [
+        "1/2",
+        "1/16",
+        "7/16",
+        "0"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 28,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "11677345137609853/1120000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 26270742716782,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "3/7",
+      "exact_water_residual": "0",
+      "i": 29,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "346271659194656371/22400000000000000",
+      "merge_potential_loss_J": "17360193716041357364120147611269/245000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "17360193716041357364120147611269/245000000000000000000000000000",
+      "water_ng": 76015950649175,
+      "weights": [
+        "0",
+        "1/2",
+        "1/8",
+        "3/8"
+      ]
+    },
+    {
+      "debt": "-6/7",
+      "exact_water_residual": "0",
+      "i": 30,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "18092782194993/14000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 4307805284523,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "0",
+      "exact_water_residual": "0",
+      "i": 31,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "4236584872025723/1512500000000000",
+      "merge_potential_loss_J": "31578757978037908805555761800711/6050000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "31578757978037908805555761800711/6050000000000000000000000000000",
+      "water_ng": 24703118787322,
+      "weights": [
+        "1/11",
+        "9/11",
+        "0",
+        "1/11"
+      ]
+    },
+    {
+      "debt": "5/7",
+      "exact_water_residual": "0",
+      "i": 32,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "24235977858955563/11200000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 31051861446451,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 33,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "66804225495676183/17150000000000000",
+      "merge_potential_loss_J": "4118694155043962925106984220469/857500000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "4118694155043962925106984220469/857500000000000000000000000000",
+      "water_ng": 18513018011826,
+      "weights": [
+        "1/7",
+        "0",
+        "2/7",
+        "4/7"
+      ]
+    },
+    {
+      "debt": "-4/7",
+      "exact_water_residual": "0",
+      "i": 34,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "15582633685231029/350000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 94727256445174,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-6/7",
+      "exact_water_residual": "0",
+      "i": 35,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "115385547959038949/31500000000000000",
+      "merge_potential_loss_J": "725893681430810502348249429327/200000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "725893681430810502348249429327/200000000000000000000000000000",
+      "water_ng": 33653837706073,
+      "weights": [
+        "0",
+        "1/3",
+        "2/15",
+        "8/15"
+      ]
+    },
+    {
+      "debt": "3/7",
+      "exact_water_residual": "0",
+      "i": 36,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "532400429671897/25000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 76057204238842,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "2/7",
+      "exact_water_residual": "0",
+      "i": 37,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "263228411357252811/51200000000000000",
+      "merge_potential_loss_J": "75157703066776243883817405023901/78400000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "75157703066776243883817405023901/78400000000000000000000000000000",
+      "water_ng": 13180532339755,
+      "weights": [
+        "5/16",
+        "1/8",
+        "7/16",
+        "1/8"
+      ]
+    },
+    {
+      "debt": "-5/7",
+      "exact_water_residual": "0",
+      "i": 38,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "2522397638246829/640000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 17159167607122,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-4/7",
+      "exact_water_residual": "0",
+      "i": 39,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "485995630122053537/50400000000000000",
+      "merge_potential_loss_J": "24185962557649404717253679511327/612500000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "24185962557649404717253679511327/612500000000000000000000000000",
+      "water_ng": 77703354404358,
+      "weights": [
+        "1/12",
+        "1/12",
+        "1/12",
+        "3/4"
+      ]
+    },
+    {
+      "debt": "1/7",
+      "exact_water_residual": "0",
+      "i": 40,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "85480585321283499/2240000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 99848832287447,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "6/7",
+      "exact_water_residual": "0",
+      "i": 41,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "0",
+      "merge_potential_loss_J": "600256475086141960692606362618847/2450000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "600256475086141960692606362618847/2450000000000000000000000000000",
+      "water_ng": 64517162068431,
+      "weights": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "debt": "6/7",
+      "exact_water_residual": "0",
+      "i": 42,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "152684609152495527/22400000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 89761674986769,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 43,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "179839109244231747/27343750000000000",
+      "merge_potential_loss_J": "64409605767134407273192619651631/23925781250000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "64409605767134407273192619651631/23925781250000000000000000000000",
+      "water_ng": 76249456711124,
+      "weights": [
+        "1/5",
+        "9/25",
+        "7/25",
+        "4/25"
+      ]
+    },
+    {
+      "debt": "-4/7",
+      "exact_water_residual": "0",
+      "i": 44,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "6745673992380273/1400000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 35774207450476,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 45,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "16935286587805857/25287500000000000",
+      "merge_potential_loss_J": "11000586105906725946977030688183/44253125000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "11000586105906725946977030688183/44253125000000000000000000000000",
+      "water_ng": 11645374995912,
+      "weights": [
+        "5/17",
+        "3/17",
+        "6/17",
+        "3/17"
+      ]
+    },
+    {
+      "debt": "2/7",
+      "exact_water_residual": "0",
+      "i": 46,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "308242828544084599/22400000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 36726179976657,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 47,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "501798664341739617/71680000000000000",
+      "merge_potential_loss_J": "998194901462946170338218861069/1568000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "998194901462946170338218861069/1568000000000000000000000000000",
+      "water_ng": 91139181841448,
+      "weights": [
+        "7/32",
+        "9/32",
+        "7/32",
+        "9/32"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 48,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "47682218803791203/2800000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 69154777090342,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "5/7",
+      "exact_water_residual": "0",
+      "i": 49,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "69609320696845929/2962400000000000",
+      "merge_potential_loss_J": "38645478332086930839927669897231327/1296050000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "38645478332086930839927669897231327/1296050000000000000000000000000000",
+      "water_ng": 80847062365674,
+      "weights": [
+        "7/23",
+        "8/23",
+        "7/23",
+        "1/23"
+      ]
+    },
+    {
+      "debt": "2/7",
+      "exact_water_residual": "0",
+      "i": 50,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "214776227376974787/22400000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 90508313264633,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-5/7",
+      "exact_water_residual": "0",
+      "i": 51,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "73599057045128383/33600000000000000",
+      "merge_potential_loss_J": "3049198942394394773513226292797/4900000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "3049198942394394773513226292797/4900000000000000000000000000000",
+      "water_ng": 11590098482213,
+      "weights": [
+        "1/12",
+        "1/6",
+        "2/3",
+        "1/12"
+      ]
+    },
+    {
+      "debt": "5/7",
+      "exact_water_residual": "0",
+      "i": 52,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "131219946208489/5600000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 81503072179185,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "3/7",
+      "exact_water_residual": "0",
+      "i": 53,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "36249198565501787/1012500000000000",
+      "merge_potential_loss_J": "11216734218332545426769959896709/220500000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "11216734218332545426769959896709/220500000000000000000000000000",
+      "water_ng": 91654105096085,
+      "weights": [
+        "2/9",
+        "4/9",
+        "1/18",
+        "5/18"
+      ]
+    },
+    {
+      "debt": "1/7",
+      "exact_water_residual": "0",
+      "i": 54,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "16106947133961341/800000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 57167514228789,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 55,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "62925162191948163/2800000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "0",
+      "water_ng": 65615393317985,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "0",
+      "exact_water_residual": "0",
+      "i": 56,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "2595464544667263/400000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 28560820298952,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-5/7",
+      "exact_water_residual": "0",
+      "i": 57,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "1719271984785654199/560000000000000000",
+      "merge_potential_loss_J": "21583226517007273723096434365301/17500000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "21583226517007273723096434365301/17500000000000000000000000000000",
+      "water_ng": 21189740621242,
+      "weights": [
+        "3/20",
+        "1/5",
+        "1/4",
+        "2/5"
+      ]
+    },
+    {
+      "debt": "2/7",
+      "exact_water_residual": "0",
+      "i": 58,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "26998995184416973/4480000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 31155083296119,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "6/7",
+      "exact_water_residual": "0",
+      "i": 59,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "3517313456858927/5381600000000000",
+      "merge_potential_loss_J": "36947969204437570987472970101391/9417800000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "36947969204437570987472970101391/9417800000000000000000000000000000",
+      "water_ng": 6360422164301,
+      "weights": [
+        "9/31",
+        "8/31",
+        "8/31",
+        "6/31"
+      ]
+    },
+    {
+      "debt": "-5/7",
+      "exact_water_residual": "0",
+      "i": 60,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "627841997169089/35000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 84415730711811,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-2/7",
+      "exact_water_residual": "0",
+      "i": 61,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "123308067581638599/12643750000000000",
+      "merge_potential_loss_J": "400694702067568487621096042529519/44253125000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "400694702067568487621096042529519/44253125000000000000000000000000",
+      "water_ng": 27927765716922,
+      "weights": [
+        "5/17",
+        "3/17",
+        "9/17",
+        "0"
+      ]
+    },
+    {
+      "debt": "3/7",
+      "exact_water_residual": "0",
+      "i": 62,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "11398147584897/16000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 2807425513521,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-5/7",
+      "exact_water_residual": "0",
+      "i": 63,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "5408982898355879821/806400000000000000",
+      "merge_potential_loss_J": "23835059666495891955937666724821/11200000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "23835059666495891955937666724821/11200000000000000000000000000000",
+      "water_ng": 66803133277624,
+      "weights": [
+        "5/24",
+        "1/4",
+        "3/8",
+        "1/6"
+      ]
+    },
+    {
+      "debt": "2/7",
+      "exact_water_residual": "0",
+      "i": 64,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "6591026421203643/448000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 69746311335488,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "1/7",
+      "exact_water_residual": "0",
+      "i": 65,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "12190175756007129/875000000000000",
+      "merge_potential_loss_J": "1310904081883174388679377276444999/61250000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "1310904081883174388679377276444999/61250000000000000000000000000000",
+      "water_ng": 64498284423318,
+      "weights": [
+        "2/5",
+        "1/5",
+        "1/3",
+        "1/15"
+      ]
+    },
+    {
+      "debt": "0",
+      "exact_water_residual": "0",
+      "i": 66,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "1259356149463473/128000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 46642820350499,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-4/7",
+      "exact_water_residual": "0",
+      "i": 67,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "15623572694926851141/677600000000000000",
+      "merge_potential_loss_J": "486443943181303679983263215641263/169400000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "486443943181303679983263215641263/169400000000000000000000000000000",
+      "water_ng": 58079548164619,
+      "weights": [
+        "1/11",
+        "5/22",
+        "7/22",
+        "4/11"
+      ]
+    },
+    {
+      "debt": "0",
+      "exact_water_residual": "0",
+      "i": 68,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "4096891994636931/320000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 31636231618818,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "1/7",
+      "exact_water_residual": "0",
+      "i": 69,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "29424992705363729/1715000000000000",
+      "merge_potential_loss_J": "5938521183889971461608651012353199/120050000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "5938521183889971461608651012353199/120050000000000000000000000000000",
+      "water_ng": 89437667797458,
+      "weights": [
+        "4/21",
+        "8/21",
+        "1/21",
+        "8/21"
+      ]
+    },
+    {
+      "debt": "0",
+      "exact_water_residual": "0",
+      "i": 70,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "10800168909263577/640000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 68966595844595,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 71,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "142689656057197/34300000000000",
+      "merge_potential_loss_J": "219708406772277215738137746065919/480200000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "219708406772277215738137746065919/480200000000000000000000000000000",
+      "water_ng": 20384236579599,
+      "weights": [
+        "2/7",
+        "3/7",
+        "1/7",
+        "1/7"
+      ]
+    },
+    {
+      "debt": "1/7",
+      "exact_water_residual": "0",
+      "i": 72,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "159361440619957899/5600000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 76717506616901,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 73,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "840338475021457/1820000000000000",
+      "merge_potential_loss_J": "332372399175204395353433026911/103512500000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "332372399175204395353433026911/103512500000000000000000000000000",
+      "water_ng": 1206516116326,
+      "weights": [
+        "9/26",
+        "7/26",
+        "7/26",
+        "3/26"
+      ]
+    },
+    {
+      "debt": "0",
+      "exact_water_residual": "0",
+      "i": 74,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "5015332331158863/800000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 54812375203922,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "1/7",
+      "exact_water_residual": "0",
+      "i": 75,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "39586763890706357/19687500000000000",
+      "merge_potential_loss_J": "2746431912311312567177330802231/3828125000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "2746431912311312567177330802231/3828125000000000000000000000000",
+      "water_ng": 25402591732225,
+      "weights": [
+        "4/15",
+        "1/15",
+        "4/15",
+        "2/5"
+      ]
+    },
+    {
+      "debt": "-3/7",
+      "exact_water_residual": "0",
+      "i": 76,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "50558869473537499/2800000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 61997387459887,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-4/7",
+      "exact_water_residual": "0",
+      "i": 77,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "655262319970387193/20580000000000000",
+      "merge_potential_loss_J": "2741131675693250417464560214736751/120050000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "2741131675693250417464560214736751/120050000000000000000000000000000",
+      "water_ng": 93266924131099,
+      "weights": [
+        "1/7",
+        "8/21",
+        "2/7",
+        "4/21"
+      ]
+    },
+    {
+      "debt": "0",
+      "exact_water_residual": "0",
+      "i": 78,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "827123256325977/320000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 8157034086055,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-1/7",
+      "exact_water_residual": "0",
+      "i": 79,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "23490907802758869/2380000000000000",
+      "merge_potential_loss_J": "17698159299054856978433616021027/1960000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "17698159299054856978433616021027/1960000000000000000000000000000",
+      "water_ng": 47580773578804,
+      "weights": [
+        "1/17",
+        "9/17",
+        "7/17",
+        "0"
+      ]
+    },
+    {
+      "debt": "-6/7",
+      "exact_water_residual": "0",
+      "i": 80,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "17577836035491929/5600000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 7774363571647,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-6/7",
+      "exact_water_residual": "0",
+      "i": 81,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "137545839845030607/21175000000000000",
+      "merge_potential_loss_J": "1660320281613758736081324817737/289501953125000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "1660320281613758736081324817737/289501953125000000000000000000",
+      "water_ng": 30918079468394,
+      "weights": [
+        "1/11",
+        "4/11",
+        "3/22",
+        "9/22"
+      ]
+    },
+    {
+      "debt": "5/7",
+      "exact_water_residual": "0",
+      "i": 82,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "136591309839137371/4480000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 85960547412924,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-5/7",
+      "exact_water_residual": "0",
+      "i": 83,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "7303744894144611/4287500000000000",
+      "merge_potential_loss_J": "816923219868691397248504246053453/480200000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "816923219868691397248504246053453/480200000000000000000000000000000",
+      "water_ng": 31617943264696,
+      "weights": [
+        "1/7",
+        "3/7",
+        "1/14",
+        "5/14"
+      ]
+    },
+    {
+      "debt": "-6/7",
+      "exact_water_residual": "0",
+      "i": 84,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "64577721280759037/2240000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 74699504084164,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-1/7",
+      "exact_water_residual": "0",
+      "i": 85,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "108692899236256923/12100000000000000",
+      "merge_potential_loss_J": "1965573672424640490715384724933823/74112500000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "1965573672424640490715384724933823/74112500000000000000000000000000",
+      "water_ng": 77832366083965,
+      "weights": [
+        "7/22",
+        "3/22",
+        "9/22",
+        "3/22"
+      ]
+    },
+    {
+      "debt": "-2/7",
+      "exact_water_residual": "0",
+      "i": 86,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "55264149799845027/5600000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 64186004413293,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "1/7",
+      "exact_water_residual": "0",
+      "i": 87,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "294440167637286259/20160000000000000",
+      "merge_potential_loss_J": "410571982978430372179126588661353/19600000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "410571982978430372179126588661353/19600000000000000000000000000000",
+      "water_ng": 76897406016528,
+      "weights": [
+        "7/12",
+        "1/6",
+        "1/4",
+        "0"
+      ]
+    },
+    {
+      "debt": "1/7",
+      "exact_water_residual": "0",
+      "i": 88,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "218112466589973/50000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 13848410577141,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "3/7",
+      "exact_water_residual": "0",
+      "i": 89,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "2970774848053041/3612500000000000",
+      "merge_potential_loss_J": "195598756366530485892250895946999/177012500000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "195598756366530485892250895946999/177012500000000000000000000000000",
+      "water_ng": 9756239238269,
+      "weights": [
+        "5/17",
+        "0",
+        "9/17",
+        "3/17"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 90,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "377833562032237623/11200000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 78568010403875,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-2/7",
+      "exact_water_residual": "0",
+      "i": 91,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "70002566989973097/2957500000000000",
+      "merge_potential_loss_J": "385967264947795624594721163945831/103512500000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "385967264947795624594721163945831/103512500000000000000000000000000",
+      "water_ng": 50190046237658,
+      "weights": [
+        "1/13",
+        "2/13",
+        "5/13",
+        "5/13"
+      ]
+    },
+    {
+      "debt": "3/7",
+      "exact_water_residual": "0",
+      "i": 92,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "36916732682965869/1600000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 96767320269897,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-3/7",
+      "exact_water_residual": "0",
+      "i": 93,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "83744981112450331/15793750000000000",
+      "merge_potential_loss_J": "1117451667447892647908292298217823/55278125000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "1117451667447892647908292298217823/55278125000000000000000000000000",
+      "water_ng": 44598578677913,
+      "weights": [
+        "0",
+        "3/19",
+        "8/19",
+        "8/19"
+      ]
+    },
+    {
+      "debt": "-2/7",
+      "exact_water_residual": "0",
+      "i": 94,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "37278373744642749/1400000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 93429508131937,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 95,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "129078446506410581/31500000000000000",
+      "merge_potential_loss_J": "613057127183744399861659356795647/245000000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "613057127183744399861659356795647/245000000000000000000000000000000",
+      "water_ng": 32752714160469,
+      "weights": [
+        "1/5",
+        "1/3",
+        "0",
+        "7/15"
+      ]
+    },
+    {
+      "debt": "4/7",
+      "exact_water_residual": "0",
+      "i": 96,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "1225970474989171/140000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 250,
+      "split_delta_J": "0",
+      "water_ng": 52377910813956,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-1/7",
+      "exact_water_residual": "0",
+      "i": 97,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "219504528508563/35000000000000",
+      "merge_potential_loss_J": "410639567786306660220145337493/2392578125000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 500,
+      "split_delta_J": "410639567786306660220145337493/2392578125000000000000000000",
+      "water_ng": 61941313159383,
+      "weights": [
+        "0",
+        "0",
+        "9/10",
+        "1/10"
+      ]
+    },
+    {
+      "debt": "0",
+      "exact_water_residual": "0",
+      "i": 98,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "3396166377031189/640000000000000",
+      "merge_potential_loss_J": "0",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 501,
+      "split_delta_J": "0",
+      "water_ng": 12913180140803,
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "debt": "-6/7",
+      "exact_water_residual": "0",
+      "i": 99,
+      "integer_water_residual": 0,
+      "merge_kinetic_loss_J": "74096711678649351/54687500000000000",
+      "merge_potential_loss_J": "252766745594641847650400403048999/6125000000000000000000000000000000",
+      "momentum_residual": [
+        "0",
+        "0"
+      ],
+      "side_mm": 1000,
+      "split_delta_J": "252766745594641847650400403048999/6125000000000000000000000000000000",
+      "water_ng": 6150635982291,
+      "weights": [
+        "1/5",
+        "9/25",
+        "2/25",
+        "9/25"
+      ]
+    }
+  ],
+  "formal_performance": "NOT_RUN",
+  "full_split_compare": 100,
+  "max_kinetic_loss_J": "15582633685231029/350000000000000",
+  "max_potential_loss_J": "600256475086141960692606362618847/2450000000000000000000000000000",
+  "random_heterogeneous_merge": 100,
+  "random_split": 100,
+  "roundtrip_exact": 100,
+  "seed": 9105,
+  "shortcut_equal": 767,
+  "status": "PASS_BOUNDED_NOT_ACTIVATED",
+  "uniform_alloc_sort_calls_fast": 0,
+  "uniform_alloc_sort_calls_generic": 767,
+  "variance_exact": 100
+}
