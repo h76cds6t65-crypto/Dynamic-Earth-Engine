@@ -1,0 +1,412 @@
+{
+  "cases": [
+    {
+      "cells": 16,
+      "faces": 40,
+      "final_columns_sha": "f43a644559603d35fe4000088a8a6ab997078b32a6e04f8c456d243429a61a8f",
+      "final_water_sha": "bceca1164b463f8ef27f61585830f273f50b0a75fd47297309d013c85713a1e1",
+      "gzip_bytes": 174629,
+      "gzip_sha256": "b2adc5f2f79b1e0f21291ae1719547c39b08b7c1275ba61ba66dba82c4030cc2",
+      "initial_water_sha": "1a13d5b26fca123f06b49245dee21fca20a6a6611462aeff4b33437b8003c889",
+      "ledger_sha256": "04b6d9be44edc1d11fc4a1487e6ec7a98b4945547640f261536167cb60427c2f",
+      "mask": "coarse",
+      "n": 4,
+      "raw_bytes": 384413,
+      "solid_residual_kg": 0,
+      "stats": [
+        {
+          "cfl": 0.044202772182116414,
+          "denominator_max_bits": 245,
+          "denominator_sum_bits": 7689,
+          "ledger_line_bytes": 33688,
+          "numerator_max_bits": 242,
+          "tick": 1,
+          "water_residual": 1.6601845766184287e-18
+        },
+        {
+          "cfl": 0.04419407328623514,
+          "denominator_max_bits": 893,
+          "denominator_sum_bits": 24245,
+          "ledger_line_bytes": 61553,
+          "numerator_max_bits": 890,
+          "tick": 2,
+          "water_residual": 1.7279472123987727e-18
+        },
+        {
+          "cfl": 0.04418471130011926,
+          "denominator_max_bits": 2044,
+          "denominator_sum_bits": 50302,
+          "ledger_line_bytes": 108420,
+          "numerator_max_bits": 2041,
+          "tick": 3,
+          "water_residual": 1.6771252355635147e-18
+        },
+        {
+          "cfl": 0.04417470219518297,
+          "denominator_max_bits": 3811,
+          "denominator_sum_bits": 84323,
+          "ledger_line_bytes": 173126,
+          "numerator_max_bits": 3808,
+          "tick": 4,
+          "water_residual": 1.6347735882007997e-18
+        }
+      ],
+      "steps": 4
+    },
+    {
+      "cells": 40,
+      "faces": 72,
+      "final_columns_sha": "408607b4a789557d1bae64541bffb810709aee26d4d3480c3121dbb274fbff26",
+      "final_water_sha": "03eaa239f8b39d25eb6f3a935c122256b34c23b70ec3c55666152246001168e3",
+      "gzip_bytes": 389694,
+      "gzip_sha256": "f0d1493c8617052677d1bc06bdd6041104d8f1399eae49371790c9aa08d78545",
+      "initial_water_sha": "0b47c63218b32398198bf98027a9d6a3711e8b733ec134472cc6ddb2615f107d",
+      "ledger_sha256": "a45a2ea16c6c9e4ef24ded8823dde9eefc48c803d977335c8e5815e75d4e34f1",
+      "mask": "checker",
+      "n": 4,
+      "raw_bytes": 903360,
+      "solid_residual_kg": 0,
+      "stats": [
+        {
+          "cfl": 0.10714092055953586,
+          "denominator_max_bits": 247,
+          "denominator_sum_bits": 19458,
+          "ledger_line_bytes": 82090,
+          "numerator_max_bits": 244,
+          "tick": 1,
+          "water_residual": 1.5415999640028266e-18
+        },
+        {
+          "cfl": 0.10716464419617511,
+          "denominator_max_bits": 897,
+          "denominator_sum_bits": 56267,
+          "ledger_line_bytes": 145776,
+          "numerator_max_bits": 894,
+          "tick": 2,
+          "water_residual": 1.4670610646444482e-18
+        },
+        {
+          "cfl": 0.1071843068978534,
+          "denominator_max_bits": 1957,
+          "denominator_sum_bits": 116612,
+          "ledger_line_bytes": 251853,
+          "numerator_max_bits": 1954,
+          "tick": 3,
+          "water_residual": 1.726253146504264e-18
+        },
+        {
+          "cfl": 0.10720015345583749,
+          "denominator_max_bits": 3572,
+          "denominator_sum_bits": 198077,
+          "ledger_line_bytes": 403438,
+          "numerator_max_bits": 3569,
+          "tick": 4,
+          "water_residual": 1.5805634795765244e-18
+        }
+      ],
+      "steps": 4
+    },
+    {
+      "cells": 36,
+      "faces": 84,
+      "final_columns_sha": "b040a0eb8cb133951534db6b3fdb96a6e4ca9091d7acc01ed403bb956c107cc4",
+      "final_water_sha": "80954770155391d4fdf685d899525b3f236b271a3596ed13296aadaa9925e764",
+      "gzip_bytes": 395516,
+      "gzip_sha256": "169aa1a1f2b1b14eb9afd24945b78d02fe32c2de2044f85ce79afb186339407c",
+      "initial_water_sha": "dfd6ca7b0f6c2e8c8fd646d45028b1512d1d2b1cca03d2e70d6f3952c270763a",
+      "ledger_sha256": "de32e0983017738a8572e58cfb250d42faebc3b1905518f9d558d3b52ab1605c",
+      "mask": "coarse",
+      "n": 6,
+      "raw_bytes": 892601,
+      "solid_residual_kg": 0,
+      "stats": [
+        {
+          "cfl": 0.044202772182116414,
+          "denominator_max_bits": 245,
+          "denominator_sum_bits": 17345,
+          "ledger_line_bytes": 75794,
+          "numerator_max_bits": 242,
+          "tick": 1,
+          "water_residual": 1.6601845766184287e-18
+        },
+        {
+          "cfl": 0.04419407328623514,
+          "denominator_max_bits": 895,
+          "denominator_sum_bits": 54360,
+          "ledger_line_bytes": 138852,
+          "numerator_max_bits": 891,
+          "tick": 2,
+          "water_residual": 1.7279472123987727e-18
+        },
+        {
+          "cfl": 0.04418545360286009,
+          "denominator_max_bits": 2040,
+          "denominator_sum_bits": 116187,
+          "ledger_line_bytes": 249546,
+          "numerator_max_bits": 2037,
+          "tick": 3,
+          "water_residual": 1.7143946852427039e-18
+        },
+        {
+          "cfl": 0.0441769193441082,
+          "denominator_max_bits": 3835,
+          "denominator_sum_bits": 200805,
+          "ledger_line_bytes": 411402,
+          "numerator_max_bits": 3832,
+          "tick": 4,
+          "water_residual": 1.683901499141549e-18
+        }
+      ],
+      "steps": 4
+    },
+    {
+      "cells": 90,
+      "faces": 156,
+      "final_columns_sha": "d9518e0ca3d35ff14c80a3904d478b2dddf53b2ecf9f79af5aa86411c3967284",
+      "final_water_sha": "9e183238f3e7d908e8e198a5c64704bc8a487a55a224014fd397658ecaf4259d",
+      "gzip_bytes": 883480,
+      "gzip_sha256": "e48940d0eed06f5dbd041f7b2127386289846fd6727a1903f7bdef79800e0364",
+      "initial_water_sha": "af2a4d56f19bedbeb6068dfdce30656302d49e46317e667a97fae0f45a198396",
+      "ledger_sha256": "8506c15c6ff2a4f3e2f110934ff286c8e56e92697968d27d7a8fbf1ae88d6859",
+      "mask": "checker",
+      "n": 6,
+      "raw_bytes": 2074498,
+      "solid_residual_kg": 0,
+      "stats": [
+        {
+          "cfl": 0.10714092055953586,
+          "denominator_max_bits": 247,
+          "denominator_sum_bits": 43686,
+          "ledger_line_bytes": 184433,
+          "numerator_max_bits": 244,
+          "tick": 1,
+          "water_residual": 1.624609192833748e-18
+        },
+        {
+          "cfl": 0.10726453177588045,
+          "denominator_max_bits": 899,
+          "denominator_sum_bits": 126789,
+          "ledger_line_bytes": 328749,
+          "numerator_max_bits": 896,
+          "tick": 2,
+          "water_residual": 1.5111067779016718e-18
+        },
+        {
+          "cfl": 0.10738186408718264,
+          "denominator_max_bits": 1962,
+          "denominator_sum_bits": 267869,
+          "ledger_line_bytes": 575680,
+          "numerator_max_bits": 1959,
+          "tick": 3,
+          "water_residual": 1.726253146504264e-18
+        },
+        {
+          "cfl": 0.10749318870976335,
+          "denominator_max_bits": 3574,
+          "denominator_sum_bits": 464218,
+          "ledger_line_bytes": 940451,
+          "numerator_max_bits": 3571,
+          "tick": 4,
+          "water_residual": 1.446732273910345e-18
+        }
+      ],
+      "steps": 4
+    },
+    {
+      "cells": 64,
+      "faces": 144,
+      "final_columns_sha": "f768f75106ffbd913e5817ec6c4ade3c54bbc1e5bc6032c12410e80913d3f3fc",
+      "final_water_sha": "450e6a9ef7129fa5258548c9dce00cdb23f2c4c21a0e63d663359e5c00920cb0",
+      "gzip_bytes": 659415,
+      "gzip_sha256": "d289dd3de7e574861ed39ea58aa6b6223ac0cdb2354a89cfd6d6095af9372adc",
+      "initial_water_sha": "fd737dcb885468f244367043ae59b3c5e62a8a9cffa0177c2246fee210c563c6",
+      "ledger_sha256": "24356b3bb49312590b1d73d99e27e867654b9ead73f83208a781b88f25f98d02",
+      "mask": "coarse",
+      "n": 8,
+      "raw_bytes": 1576136,
+      "solid_residual_kg": 0,
+      "stats": [
+        {
+          "cfl": 0.044202772182116414,
+          "denominator_max_bits": 245,
+          "denominator_sum_bits": 30820,
+          "ledger_line_bytes": 134600,
+          "numerator_max_bits": 242,
+          "tick": 1,
+          "water_residual": 1.6771252355635147e-18
+        },
+        {
+          "cfl": 0.04419407328623514,
+          "denominator_max_bits": 897,
+          "denominator_sum_bits": 95417,
+          "ledger_line_bytes": 245701,
+          "numerator_max_bits": 894,
+          "tick": 2,
+          "water_residual": 1.7296412782932813e-18
+        },
+        {
+          "cfl": 0.044185451536282165,
+          "denominator_max_bits": 2002,
+          "denominator_sum_bits": 203570,
+          "ledger_line_bytes": 440734,
+          "numerator_max_bits": 1998,
+          "tick": 3,
+          "water_residual": 1.7042302898756523e-18
+        },
+        {
+          "cfl": 0.044176912899631764,
+          "denominator_max_bits": 3752,
+          "denominator_sum_bits": 350828,
+          "ledger_line_bytes": 725008,
+          "numerator_max_bits": 3749,
+          "tick": 4,
+          "water_residual": 1.717782817031721e-18
+        }
+      ],
+      "steps": 4
+    },
+    {
+      "cells": 160,
+      "faces": 272,
+      "final_columns_sha": "f4f2b2b968c23b7ddcea60649dffece043c80ba363448c8ad063eb543af88bf0",
+      "final_water_sha": "4496d45f21eb5fbbcc83f1b87e896e5a0e6b29f3a39a1744241b71ae48cfc1f6",
+      "gzip_bytes": 1555993,
+      "gzip_sha256": "9267b9bbcb6ea603100f06140bf719bbc268e91273ac0aefb53177df6d09c914",
+      "initial_water_sha": "ada21faba745c4c7e4456afbe18827d99ef4509a74572413b2df9b3b4b31bf36",
+      "ledger_sha256": "a0e90c8e77d4c597e373d7971b0bd509e3ba7ab3672c33190468a4969c5a01f5",
+      "mask": "checker",
+      "n": 8,
+      "raw_bytes": 3726000,
+      "solid_residual_kg": 0,
+      "stats": [
+        {
+          "cfl": 0.10714092055953586,
+          "denominator_max_bits": 247,
+          "denominator_sum_bits": 77673,
+          "ledger_line_bytes": 327983,
+          "numerator_max_bits": 244,
+          "tick": 1,
+          "water_residual": 1.6601845766184287e-18
+        },
+        {
+          "cfl": 0.10726453177588045,
+          "denominator_max_bits": 899,
+          "denominator_sum_bits": 226088,
+          "ledger_line_bytes": 586285,
+          "numerator_max_bits": 896,
+          "tick": 2,
+          "water_residual": 1.5111067779016718e-18
+        },
+        {
+          "cfl": 0.10738186408718264,
+          "denominator_max_bits": 1962,
+          "denominator_sum_bits": 481401,
+          "ledger_line_bytes": 1032701,
+          "numerator_max_bits": 1959,
+          "tick": 3,
+          "water_residual": 1.726253146504264e-18
+        },
+        {
+          "cfl": 0.10749315266564956,
+          "denominator_max_bits": 3615,
+          "denominator_sum_bits": 839312,
+          "ledger_line_bytes": 1698702,
+          "numerator_max_bits": 3612,
+          "tick": 4,
+          "water_residual": 1.5178830414797062e-18
+        }
+      ],
+      "steps": 4
+    },
+    {
+      "cells": 90,
+      "faces": 156,
+      "final_columns_sha": "b0dd82fd0ca7fd8535b07b7437fca80ce008c37b486bc73ba061a936d2aa18a2",
+      "final_water_sha": "9e0e483149bdeb7eaef9552a22dfac668543e086202993d7ce0be59b95aa6918",
+      "gzip_bytes": 6345054,
+      "gzip_sha256": "7526266b9ace3d421ddea49b79fe69a69873e7986f56ac6a558ca49f654868bf",
+      "initial_water_sha": "af2a4d56f19bedbeb6068dfdce30656302d49e46317e667a97fae0f45a198396",
+      "ledger_sha256": "68523505705b088ba92b2d9b31d5d0d1ace617fa767894d0ac88eb59a4a3bebd",
+      "mask": "checker",
+      "n": 6,
+      "raw_bytes": 12009863,
+      "solid_residual_kg": 0,
+      "stats": [
+        {
+          "cfl": 0.10714092055953586,
+          "denominator_max_bits": 247,
+          "denominator_sum_bits": 43686,
+          "ledger_line_bytes": 184433,
+          "numerator_max_bits": 244,
+          "tick": 1,
+          "water_residual": 1.624609192833748e-18
+        },
+        {
+          "cfl": 0.10726453177588045,
+          "denominator_max_bits": 899,
+          "denominator_sum_bits": 126789,
+          "ledger_line_bytes": 328749,
+          "numerator_max_bits": 896,
+          "tick": 2,
+          "water_residual": 1.5111067779016718e-18
+        },
+        {
+          "cfl": 0.10738186408718264,
+          "denominator_max_bits": 1962,
+          "denominator_sum_bits": 267869,
+          "ledger_line_bytes": 575680,
+          "numerator_max_bits": 1959,
+          "tick": 3,
+          "water_residual": 1.726253146504264e-18
+        },
+        {
+          "cfl": 0.10749318870976335,
+          "denominator_max_bits": 3574,
+          "denominator_sum_bits": 464218,
+          "ledger_line_bytes": 940451,
+          "numerator_max_bits": 3571,
+          "tick": 4,
+          "water_residual": 1.446732273910345e-18
+        },
+        {
+          "cfl": 0.10759876448358399,
+          "denominator_max_bits": 5970,
+          "denominator_sum_bits": 721958,
+          "ledger_line_bytes": 1429174,
+          "numerator_max_bits": 5967,
+          "tick": 5,
+          "water_residual": 1.5839516113655416e-18
+        },
+        {
+          "cfl": 0.10769883877028043,
+          "denominator_max_bits": 8557,
+          "denominator_sum_bits": 1040158,
+          "ledger_line_bytes": 2045610,
+          "numerator_max_bits": 8554,
+          "tick": 6,
+          "water_residual": 1.6940658945086007e-18
+        },
+        {
+          "cfl": 0.10779364821661272,
+          "denominator_max_bits": 12559,
+          "denominator_sum_bits": 1422741,
+          "ledger_line_bytes": 2792552,
+          "numerator_max_bits": 12556,
+          "tick": 7,
+          "water_residual": 1.683901499141549e-18
+        },
+        {
+          "cfl": 0.10788341941090437,
+          "denominator_max_bits": 16728,
+          "denominator_sum_bits": 1864935,
+          "ledger_line_bytes": 3668029,
+          "numerator_max_bits": 16724,
+          "tick": 8,
+          "water_residual": 1.4704491964334654e-18
+        }
+      ],
+      "steps": 8
+    }
+  ],
+  "screen": "PASS_BOUNDED_EXACT_LEDGER_REPLAY"
+}
