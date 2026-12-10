@@ -1,0 +1,32 @@
+test_atomic_failure_and_detach (test_m0r_geo06_bundle.BundleTests.test_atomic_failure_and_detach) ... ok
+test_camera_revisit (test_m0r_geo06_bundle.BundleTests.test_camera_revisit) ... ok
+test_civil_unknown (test_m0r_geo06_bundle.BundleTests.test_civil_unknown) ... ok
+test_concurrent_cas (test_m0r_geo06_bundle.BundleTests.test_concurrent_cas) ... ok
+test_full_reference (test_m0r_geo06_bundle.BundleTests.test_full_reference) ... ok
+test_repeat (test_m0r_geo06_bundle.BundleTests.test_repeat) ... ok
+test_stale_snapshot (test_m0r_geo06_bundle.BundleTests.test_stale_snapshot) ... ok
+test_archived (test_m0r_geo06_update.UpdateTests.test_archived) ... ok
+test_dense (test_m0r_geo06_update.UpdateTests.test_dense) ... ok
+test_repeat_and_camera (test_m0r_geo06_update.UpdateTests.test_repeat_and_camera) ... ok
+test_sparse_and_boundary (test_m0r_geo06_update.UpdateTests.test_sparse_and_boundary) ... ok
+test_stale_grid_and_detach (test_m0r_geo06_update.UpdateTests.test_stale_grid_and_detach) ... ok
+test_tag_changes (test_m0r_geo06_update.UpdateTests.test_tag_changes) ... ok
+test_archive (test_m0r_geo04_body.Body.test_archive) ... ok
+test_graph (test_m0r_geo04_body.Body.test_graph) ... ok
+test_mismatch (test_m0r_geo04_body.Body.test_mismatch) ... ok
+test_point_and_zero (test_m0r_geo04_body.Body.test_point_and_zero) ... ok
+test_ramp (test_m0r_geo04_body.Body.test_ramp) ... ok
+test_sill (test_m0r_geo04_body.Body.test_sill) ... ok
+test_cover_exact_and_no_wet_inference (test_m0r_geo03_material.Materials.test_cover_exact_and_no_wet_inference) ... ok
+test_hash_and_grid_rejections (test_m0r_geo03_material.Materials.test_hash_and_grid_rejections) ... ok
+test_obj_mtl_binding (test_m0r_geo03_material.Materials.test_obj_mtl_binding) ... ok
+test_snapshot_native_masks (test_m0r_geo03_material.Materials.test_snapshot_native_masks) ... ok
+test_unknown_is_not_biome (test_m0r_geo03_material.Materials.test_unknown_is_not_biome) ... ok
+test_constrained_screen (test_m0r_geo02_normals.Normals.test_constrained_screen) ... ok
+test_first_failure_retained (test_m0r_geo02_normals.Normals.test_first_failure_retained) ... ok
+test_flat_and_affine (test_m0r_geo02_normals.Normals.test_flat_and_affine) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 14.250s
+
+OK
