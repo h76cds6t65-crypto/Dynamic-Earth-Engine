@@ -1,0 +1,13 @@
+test_constrained_screen (test_m0r_geo02_normals.Normals.test_constrained_screen) ... ok
+test_first_failure_retained (test_m0r_geo02_normals.Normals.test_first_failure_retained) ... ok
+test_flat_and_affine (test_m0r_geo02_normals.Normals.test_flat_and_affine) ... ok
+test_affine (test_m0r_geo01_mesh.Mesh.test_affine) ... ok
+test_bad_input (test_m0r_geo01_mesh.Mesh.test_bad_input) ... ok
+test_flat (test_m0r_geo01_mesh.Mesh.test_flat) ... ok
+test_jagged_integral (test_m0r_geo01_mesh.Mesh.test_jagged_integral) ... ok
+test_snapshot (test_m0r_geo01_mesh.Mesh.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.682s
+
+OK

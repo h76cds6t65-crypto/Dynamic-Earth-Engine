@@ -5,13 +5,16 @@ from src.terrain_diagnostic import analyze, project, pair, require
 from src.m0 import digest
 
 
-def mesh(z, side):
+def mesh(z, side, *, corner_heights=None):
     info=analyze(z,side); nr,nc=info['rows'],info['cols']
     def weights(i,n):
         if i==0: return ((0,F(3,2)),(1,F(-1,2)))
         if i==n: return ((n-1,F(3,2)),(n-2,F(-1,2)))
         return ((i-1,F(1,2)),(i,F(1,2)))
     verts=[(F(c*side),F(-r*side),sum(z[i][j]*a*b for i,a in weights(r,nr) for j,b in weights(c,nc))) for r in range(nr+1) for c in range(nc+1)]
+    if corner_heights is not None:
+        require(len(corner_heights)==len(verts) and all(type(h) is F for h in corner_heights),'corner heights')
+        verts=[(x,y,h) for (x,y,_),h in zip(verts,corner_heights)]
     faces=[]; owners=[]; boundary=Counter(); cell_integrals=[]; cell_areas=[]
     for r in range(nr):
         for c in range(nc):
