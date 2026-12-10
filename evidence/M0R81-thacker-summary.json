@@ -1,0 +1,273 @@
+{
+  "adjacent": {
+    "1024": [
+      {
+        "depth_l1": 2.2709581707510722e-05,
+        "front_m": 0.0,
+        "tails": 0,
+        "vector_l1": 3.2508211174865966e-05
+      },
+      {
+        "depth_l1": 2.5572453435317416e-05,
+        "front_m": 0.0,
+        "tails": 0,
+        "vector_l1": 4.4194252039386565e-05
+      }
+    ],
+    "128": [
+      {
+        "depth_l1": 6.487179583524416e-05,
+        "front_m": 0.0,
+        "tails": 0,
+        "vector_l1": 0.00011055446439402379
+      },
+      {
+        "depth_l1": 0.0003865295316837116,
+        "front_m": 0.0,
+        "tails": 0,
+        "vector_l1": 0.0004074417692607327
+      }
+    ],
+    "256": [
+      {
+        "depth_l1": 4.7555708237213574e-05,
+        "front_m": 0.0,
+        "tails": 0,
+        "vector_l1": 5.889746284561482e-05
+      },
+      {
+        "depth_l1": 0.00014370617010400291,
+        "front_m": 0.0,
+        "tails": 0,
+        "vector_l1": 0.00017842179769805708
+      }
+    ],
+    "512": [
+      {
+        "depth_l1": 3.389870928488417e-05,
+        "front_m": 0.0,
+        "tails": 0,
+        "vector_l1": 5.2029624984489853e-05
+      },
+      {
+        "depth_l1": 2.8330006246285547e-05,
+        "front_m": 0.0,
+        "tails": 0,
+        "vector_l1": 4.3186836169598584e-05
+      }
+    ],
+    "64": [
+      {
+        "depth_l1": 0.0003044641846140796,
+        "front_m": 0.0,
+        "tails": 0,
+        "vector_l1": 0.00048416052742038593
+      },
+      {
+        "depth_l1": 0.00033883795075463207,
+        "front_m": 0.0,
+        "tails": 0,
+        "vector_l1": 0.0004304987340560839
+      }
+    ]
+  },
+  "branch_comparison": {
+    "1024": {
+      "cell_axis_differences": 12,
+      "common_starts": 1024,
+      "different_starts": 6,
+      "first_different": 430,
+      "max_cell_axis": 2,
+      "reason_bit_differences": 12
+    },
+    "128": {
+      "cell_axis_differences": 2,
+      "common_starts": 128,
+      "different_starts": 1,
+      "first_different": 113,
+      "max_cell_axis": 2,
+      "reason_bit_differences": 2
+    },
+    "256": {
+      "cell_axis_differences": 4,
+      "common_starts": 256,
+      "different_starts": 2,
+      "first_different": 140,
+      "max_cell_axis": 2,
+      "reason_bit_differences": 4
+    },
+    "512": {
+      "cell_axis_differences": 4,
+      "common_starts": 512,
+      "different_starts": 2,
+      "first_different": 197,
+      "max_cell_axis": 2,
+      "reason_bit_differences": 4
+    },
+    "64": {
+      "cell_axis_differences": 10,
+      "common_starts": 64,
+      "different_starts": 4,
+      "first_different": 27,
+      "max_cell_axis": 4,
+      "reason_bit_differences": 10
+    }
+  },
+  "caps": 0,
+  "frozen_checkpoint_exact": true,
+  "max_courant": 0.22152094318760532,
+  "max_residual": 8.326672684688674e-17,
+  "min_h": 0.0,
+  "reference_tests": {
+    "1024": {
+      "metrics": [
+        [
+          {
+            "depth_l1": 0.0002578408072843694,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.0004122566012301634
+          },
+          {
+            "depth_l1": 0.0002980587563495336,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.00045851231251233215
+          }
+        ],
+        [
+          {
+            "depth_l1": 6.127545221886964e-05,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.00011371487771531028
+          },
+          {
+            "depth_l1": 0.0005043332887686645,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.0005317184299845454
+          }
+        ],
+        [
+          {
+            "depth_l1": 1.876021706796239e-05,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 3.1355075485387865e-05
+          },
+          {
+            "depth_l1": 0.00013408531064028898,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.0001615308198072715
+          }
+        ]
+      ],
+      "pass_original_gate": false
+    },
+    "2048": {
+      "metrics": [
+        [
+          {
+            "depth_l1": 0.00028006705924484796,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.00044378084709092904
+          },
+          {
+            "depth_l1": 0.0003156224880524542,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.0004887178158168205
+          }
+        ],
+        [
+          {
+            "depth_l1": 4.407580053209309e-05,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 8.66502358319752e-05
+          },
+          {
+            "depth_l1": 0.000515806455929323,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.0005592562210722842
+          }
+        ],
+        [
+          {
+            "depth_l1": 4.132911583704938e-05,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 4.164219922469322e-05
+          },
+          {
+            "depth_l1": 0.0001542309449930262,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.00019195212427419446
+          }
+        ]
+      ],
+      "pass_original_gate": false
+    },
+    "512": {
+      "metrics": [
+        [
+          {
+            "depth_l1": 0.0002906915928502234,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.00046250361231566433
+          },
+          {
+            "depth_l1": 0.00030173878894804764,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.00046676832691060357
+          }
+        ],
+        [
+          {
+            "depth_l1": 3.117033053363863e-05,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 6.424031479565098e-05
+          },
+          {
+            "depth_l1": 0.0004994875791214592,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.0005336837689120653
+          }
+        ],
+        [
+          {
+            "depth_l1": 4.7555708237213574e-05,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 5.889746284561482e-05
+          },
+          {
+            "depth_l1": 0.00014370617010400291,
+            "front_m": 0.0,
+            "tails": 0,
+            "vector_l1": 0.00017842179769805708
+          }
+        ]
+      ],
+      "pass_original_gate": false
+    }
+  },
+  "screen": "DIAGNOSTIC_ONLY_NOT_ACTIVATED",
+  "stage_counts": {
+    "1024": 2048,
+    "128": 256,
+    "2048": 4096,
+    "256": 512,
+    "512": 1024,
+    "64": 128
+  }
+}
