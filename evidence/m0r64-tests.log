@@ -1,0 +1,27 @@
+test_affine (test_m0r_geo01_mesh.Mesh.test_affine) ... ok
+test_bad_input (test_m0r_geo01_mesh.Mesh.test_bad_input) ... ok
+test_flat (test_m0r_geo01_mesh.Mesh.test_flat) ... ok
+test_jagged_integral (test_m0r_geo01_mesh.Mesh.test_jagged_integral) ... ok
+test_snapshot (test_m0r_geo01_mesh.Mesh.test_snapshot) ... ok
+test_flat (test_m0r_terrain_diagnostic.Terrain.test_flat) ... ok
+test_genesis_read_only (test_m0r_terrain_diagnostic.Terrain.test_genesis_read_only) ... ok
+test_hash_rejection (test_m0r_terrain_diagnostic.Terrain.test_hash_rejection) ... ok
+test_invalid (test_m0r_terrain_diagnostic.Terrain.test_invalid) ... ok
+test_lod (test_m0r_terrain_diagnostic.Terrain.test_lod) ... ok
+test_plane (test_m0r_terrain_diagnostic.Terrain.test_plane) ... ok
+test_transpose_reflection (test_m0r_terrain_diagnostic.Terrain.test_transpose_reflection) ... ok
+test_date_line_and_pole (test_m0r_frame_mapping.EarthTests.test_date_line_and_pole) ... ok
+test_exact_cosmic_fixture_retained (test_m0r_frame_mapping.EarthTests.test_exact_cosmic_fixture_retained) ... ok
+test_local_roundtrip_distance (test_m0r_frame_mapping.EarthTests.test_local_roundtrip_distance) ... ok
+test_reference_axes (test_m0r_frame_mapping.EarthTests.test_reference_axes) ... ok
+test_rejections (test_m0r_frame_mapping.EarthTests.test_rejections) ... ok
+test_deep_time_exact (test_m0r_frame_mapping.MappingTests.test_deep_time_exact) ... ok
+test_manifest_and_endpoints (test_m0r_frame_mapping.MappingTests.test_manifest_and_endpoints) ... ok
+test_mapping_identity (test_m0r_frame_mapping.MappingTests.test_mapping_identity) ... ok
+test_reject_gap_fraction_scale (test_m0r_frame_mapping.MappingTests.test_reject_gap_fraction_scale) ... ok
+test_sqlite_reopen (test_m0r_frame_mapping.MappingTests.test_sqlite_reopen) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.049s
+
+OK
