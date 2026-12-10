@@ -1,0 +1,29 @@
+{
+  "medians_ns": {
+    "fraction_proposals": 104324475,
+    "integer_proposals": 41724541
+  },
+  "samples_ns": [
+    {
+      "fraction_proposals": 105595406,
+      "integer_proposals": 42520697
+    },
+    {
+      "fraction_proposals": 104190529,
+      "integer_proposals": 58210456
+    },
+    {
+      "fraction_proposals": 103020315,
+      "integer_proposals": 41724541
+    },
+    {
+      "fraction_proposals": 105099881,
+      "integer_proposals": 41405143
+    },
+    {
+      "fraction_proposals": 104324475,
+      "integer_proposals": 41323583
+    }
+  ],
+  "scope": "same prescribed face workload, no trace serialization; local wall clock only"
+}
