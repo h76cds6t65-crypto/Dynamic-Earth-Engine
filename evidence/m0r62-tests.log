@@ -1,0 +1,19 @@
+test_atomic (test_m0r_w04_bridge.Bridge.test_atomic) ... ok
+test_fraction_and_reversal (test_m0r_w04_bridge.Bridge.test_fraction_and_reversal) ... ok
+test_rejections (test_m0r_w04_bridge.Bridge.test_rejections) ... ok
+test_screen (test_m0r_w04_bridge.Bridge.test_screen) ... ok
+test_trace_equivalence (test_m0r_w04_bridge.Bridge.test_trace_equivalence) ... ok
+test_exhaustion (test_m0r_w04_retry.StageRetry.test_exhaustion) ... ok
+test_no_retry_equivalence (test_m0r_w04_retry.StageRetry.test_no_retry_equivalence) ... ok
+test_second_stage_rollback (test_m0r_w04_retry.StageRetry.test_second_stage_rollback) ... ok
+test_unrelated_error (test_m0r_w04_retry.StageRetry.test_unrelated_error) ... ok
+test_draining_shared_pressure (test_m0r_w04_wetdry.WetDryAdaptive.test_draining_shared_pressure) ... ok
+test_guards (test_m0r_w04_wetdry.WetDryAdaptive.test_guards) ... ok
+test_pressure_at_dry_barrier (test_m0r_w04_wetdry.WetDryAdaptive.test_pressure_at_dry_barrier) ... ok
+test_screen (test_m0r_w04_wetdry.WetDryAdaptive.test_screen) ... ok
+test_wet_reuse (test_m0r_w04_wetdry.WetDryAdaptive.test_wet_reuse) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.300s
+
+OK

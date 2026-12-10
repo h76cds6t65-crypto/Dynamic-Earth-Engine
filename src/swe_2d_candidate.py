@@ -35,7 +35,7 @@ def mc(a,b):
     return (1. if a>0 else -1.)*min(2*abs(a),2*abs(b),.5*abs(a+b))
 
 
-def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False,adaptive=False,audit=None,courant_log=None):
+def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False,adaptive=False,audit=None,courant_log=None,face_log=None):
     """Trusted validated grid and CFL-limited dt; return immutable states and bed impulse."""
     east=tuple((i//nx)*nx+(i+1)%nx for i in range(nx*ny))
     north=tuple((i+nx)%(nx*ny) for i in range(nx*ny))
@@ -94,6 +94,7 @@ def step(nx,ny,bed,u,dx,dy,dt,g,*,muscl=False,strict=False,terrain=False,adaptiv
     if adaptive:
         speed,energy=diagnostics(out)
         if audit is not None: audit.append((sum(fallbacks),active,speed,energy))
+    if face_log is not None: face_log.append(tuple(tuple((i,j,a[0]) for i,(j,(a,b)) in enumerate(zip(plus,block))) for plus,block in ((east,fx),(north,fy))))
     return out,impulse
 
 
