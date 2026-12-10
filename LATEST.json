@@ -1510,7 +1510,7 @@
       "replay_byte_identical": true
     }
   },
-  "next": "W04 next: Thacker moving shoreline using existing water core; preregister moving shoreline and retreat/advance accuracy; then separate time/space convergence, near-dry momentum/entropy and dynamic cap stability, cost and integer authority bridge. Preserve original M0R57 failures and all formal gates. Local hybrid G0/G1/G2 T01-T07 remains approved research, not implemented. User proposed coarsening fully inundated squares back to original submerged-bed representation: candidate refinement to evaluate with flow/bed gradients, predictive wet/dry buffer, hysteresis, conservative merge and preserved subgrid geometry; not yet approved as detailed acceptance rule or implemented. Actual DEM BLOCKED_NETWORK user arranges. No runtime activation.",
+  "next": "W04 next M0R59: Thacker moving shoreline with existing water core, preregister advance/retreat, depth, flux, wet area and ledger; evaluate partial inundation gap separately; then near-dry momentum/entropy and dynamically active donor cap, independent temporal/spatial convergence, additional direction/scale check as needed, cost and integer-ng authority bridge. User approved flooded-cell dynamic coarsening engineering rules in HYBRID_WATER_MESH_POLICY.md; thresholds and T01-T07 implementation remain pending, not all required inside Cartesian W04. Preserve original M0R57 FAIL and all historical failures, true DEM BLOCKED_NETWORK, formal M1/M2/L3/L4 and no runtime activation.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
@@ -1558,13 +1558,14 @@
         "status": "USER_APPROVED_RESEARCH",
         "source": "docs/m0r56_w04_review.md",
         "gaps": [
-          "1 local adaptive dry compatibility: bounded pass",
-          "2 dynamic nonflat shoreline/partial inundation: NOT_RUN",
-          "3 donor cap and finite speed/energy diagnostic: foundation pass; dynamic active cap and physical momentum stability NOT_RUN",
-          "4 oblique dry-front accuracy: NOT_RUN",
-          "5 separate time/space convergence: NOT_RUN",
+          "1 local adaptive dry compatibility: bounded PASS M0R56",
+          "2 dynamic nonflat shoreline and partial inundation: NOT_RUN; next Thacker advance/retreat",
+          "3 donor cap/finite diagnostics and bounded stage retry: partial PASS M0R56/58; dynamic active cap and near-dry momentum/entropy NOT_RUN",
+          "4 axial and 45-degree Ritter accuracy: bounded PASS M0R58; arbitrary angles/equal-physical-scale comparison pending; M0R57 FAIL retained",
+          "5 independent temporal and spatial convergence: NOT_RUN",
           "6 integer-ng authority bridge: NOT_RUN"
-        ]
+        ],
+        "latest_status_source": "docs/m0r58_w04_retry_review.md"
       }
     },
     "reuse_policy": {
@@ -1576,7 +1577,14 @@
       "status": "USER_APPROVED_RESEARCH",
       "path": "HYBRID_WATER_MESH_POLICY.md",
       "date": "2026-12-10",
-      "scope": "G0/G1/G2 local hybrid mesh; T01-T07; no implementation or scientific promotion yet"
+      "scope": "G0/G1/G2 local hybrid mesh; T01-T07; no implementation or scientific promotion yet",
+      "coarsening_rules": {
+        "status": "USER_APPROVED_RESEARCH_RULES",
+        "date": "2026-12-10",
+        "implementation": "NOT_RUN",
+        "acceptance_thresholds": "NOT_PREREGISTERED",
+        "source": "HYBRID_WATER_MESH_POLICY.md"
+      }
     }
   }
 }

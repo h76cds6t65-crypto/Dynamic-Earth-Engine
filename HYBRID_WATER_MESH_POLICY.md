@@ -4,3 +4,7 @@
 
 ## 2026-12-10 使用者提出洪水後方降階（候選研究補充）
 使用者建議地塊完全淹沒後取消獨立三角形求解，回到既有水底描述以節省效能。候選：移動前緣及預測緩衝區維持 G2；完全淹沒且流場/水面/床面變化足夠小、無高梯度或活躍侵蝕時，G2→G1 或 G0；保留底部高程/蓄水與通水幾何、固體/泥沙與歷史，退水或新擾動時重新細化。不能只以完全淹沒判定，合併需驗水量、兩向動量、固體、能量差/未解析變異、時間與餘數；避免頻繁切換，門檻及成本待預登記驗證。此段記錄使用者構想和候選建議，不代表已實作或驗收。參考 HEC-RAS subgrid bathymetry https://www.hec.usace.army.mil/confluence/rasdocs/ras1dtechref/6.5/theoretical-basis-for-one-dimensional-and-two-dimensional-hydrodynamic-calculations/2d-unsteady-flow-hydrodynamics/subgrid-bathymetry 與 GeoClaw AMR https://www.usgs.gov/publications/geoclaw-software-depth-averaged-flows-adaptive-refinement 。
+
+
+## 2026-12-10 使用者確認動態合併工程規則
+狀態 USER_APPROVED_RESEARCH_RULES（不是數值門檻已通過）。使用者明確同意：1. 細分及合併須守恆水質量、雙向動量、懸浮泥沙及河床固體，保留幾何、時間/歷史與量化餘數；2. 量測動能差與未解析變異，不得無記錄丟失，不能以質量守恆冒充能量守恆；3. 完全淹沒且流場/地形平穩須持續一段時間才合併，設定滯後及預測緩衝以避免頻繁切換；4. 退水、洪水接近、加速、高梯度及活躍侵蝕沉積時重新細化，不能只看是否有水；5. 全面細分、固定局部細分、動態合併三方案須在同物理條件比較精度、記憶體、實測耗時、步長/界面與切換成本。合併保留水底地形/蓄水通水資訊，G2 父格不重複計算。閾值與允許能量差、成本/精度要求須在實驗前制定，未實作或驗收。此規則為 T01–T07、W07 多尺度及 W04 部分淹沒研究的依賴，不將整個混合網格工程強塞進 W04；先完成 Cartesian W04 相關驗證，必要時用小型 G1 幾何候選。保留所有原門檻、歷史失敗及正式依賴。
