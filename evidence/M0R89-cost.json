@@ -1,0 +1,33 @@
+{
+  "all_outputs_equal": true,
+  "clock": "perf_counter_ns",
+  "median_cached_ns": 111194680,
+  "median_rebuild_ns": 147866718,
+  "pairs": [
+    {
+      "cached_ns": 111194680,
+      "rebuild_ns": 144644313
+    },
+    {
+      "cached_ns": 123895723,
+      "rebuild_ns": 162485283
+    },
+    {
+      "cached_ns": 156377221,
+      "rebuild_ns": 147866718
+    },
+    {
+      "cached_ns": 108607796,
+      "rebuild_ns": 145034921
+    },
+    {
+      "cached_ns": 110524678,
+      "rebuild_ns": 154655089
+    }
+  ],
+  "peak_rss": "NOT_RUN",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "unknown",
+  "python": "3.13.5",
+  "scope": "local warm 16 fixtures including history generation; no I/O, no formal performance admission"
+}

@@ -1,0 +1,629 @@
+{
+  "cases": [
+    {
+      "cached_builds": 1,
+      "cells": 36,
+      "duration_s": 0.12,
+      "face_evaluations": 252,
+      "final_integral": [
+        0.9,
+        0.0,
+        0.0
+      ],
+      "initial_integral": [
+        0.9,
+        0.0,
+        0.0
+      ],
+      "internal_exchanges": 180,
+      "kind": "rest",
+      "ledger_sha256": "84a1a19023ad5807b4a3b63ba3ad1d0473d8ed806efb083db5cb5529e9b4a289",
+      "max_cell_residual": 0.0,
+      "max_cfl": 0.35,
+      "max_oracle_residual": 0.0,
+      "mesh": "coarse",
+      "min_h": 0.1,
+      "mixed_exchanges": 0,
+      "newly_wet": 0,
+      "residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rest_error": 0.0,
+      "steps": 3,
+      "uncached_builds": 3,
+      "wall_impulse": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 36,
+      "duration_s": 0.12,
+      "face_evaluations": 336,
+      "final_integral": [
+        0.973857461188654,
+        0.1070259501648814,
+        -0.06262338596196541
+      ],
+      "initial_integral": [
+        0.973857461188654,
+        0.11686289534263848,
+        -0.06817002228320579
+      ],
+      "internal_exchanges": 240,
+      "kind": "pulse",
+      "ledger_sha256": "25813e64a0a7be507773048ac94710bf0405468da7a9d72d4042b9bd4be356cc",
+      "max_cell_residual": 1.734723475976807e-18,
+      "max_cfl": 0.35,
+      "max_oracle_residual": 0.0,
+      "mesh": "coarse",
+      "min_h": 0.09744773138777435,
+      "mixed_exchanges": 0,
+      "newly_wet": 0,
+      "residual": [
+        0.0,
+        -3.469446951953614e-18,
+        -1.734723475976807e-18
+      ],
+      "rest_error": null,
+      "steps": 4,
+      "uncached_builds": 4,
+      "wall_impulse": [
+        0.0,
+        -0.009836945177757083,
+        0.005546636321240377
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 36,
+      "duration_s": 0.12,
+      "face_evaluations": 252,
+      "final_integral": [
+        0.45,
+        0.017658000000000004,
+        0.0
+      ],
+      "initial_integral": [
+        0.45,
+        0.0,
+        0.0
+      ],
+      "internal_exchanges": 180,
+      "kind": "dam",
+      "ledger_sha256": "3eed494dfa5c8b019180498bb390d6307bc148e19aad27b532ba741c7a67d65c",
+      "max_cell_residual": 1.4374149114905477e-18,
+      "max_cfl": 0.35,
+      "max_oracle_residual": 0.0,
+      "mesh": "coarse",
+      "min_h": 7.868976251221496e-06,
+      "mixed_exchanges": 0,
+      "newly_wet": 18,
+      "residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rest_error": null,
+      "steps": 3,
+      "uncached_builds": 3,
+      "wall_impulse": [
+        0.0,
+        0.017658000000000004,
+        0.0
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 36,
+      "duration_s": 0.12,
+      "face_evaluations": 84,
+      "final_integral": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_integral": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "internal_exchanges": 60,
+      "kind": "dry",
+      "ledger_sha256": "c2491c8f0733e371ab1e56d6e68600dcb985b894ce78b47cc9daae6692a79b02",
+      "max_cell_residual": 0.0,
+      "max_cfl": 0.0,
+      "max_oracle_residual": 0.0,
+      "mesh": "coarse",
+      "min_h": 0.0,
+      "mixed_exchanges": 0,
+      "newly_wet": 0,
+      "residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rest_error": 0.0,
+      "steps": 1,
+      "uncached_builds": 1,
+      "wall_impulse": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 144,
+      "duration_s": 0.12,
+      "face_evaluations": 1596,
+      "final_integral": [
+        0.9,
+        0.0,
+        0.0
+      ],
+      "initial_integral": [
+        0.9,
+        0.0,
+        0.0
+      ],
+      "internal_exchanges": 1428,
+      "kind": "rest",
+      "ledger_sha256": "0497869c8f695178681c2bfffc84794b2186efcf9076aeecd4a9702d8a8c33a4",
+      "max_cell_residual": 0.0,
+      "max_cfl": 0.3499999999999999,
+      "max_oracle_residual": 0.0,
+      "mesh": "full",
+      "min_h": 0.1,
+      "mixed_exchanges": 0,
+      "newly_wet": 0,
+      "residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rest_error": 3.469446951953614e-18,
+      "steps": 7,
+      "uncached_builds": 7,
+      "wall_impulse": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 144,
+      "duration_s": 0.12,
+      "face_evaluations": 1824,
+      "final_integral": [
+        0.9734900439338964,
+        0.10764307800105827,
+        -0.06286061004855378
+      ],
+      "initial_integral": [
+        0.9734900439338964,
+        0.11681880527206756,
+        -0.06814430307537275
+      ],
+      "internal_exchanges": 1632,
+      "kind": "pulse",
+      "ledger_sha256": "3c9df2a490142e5bab85e606a7ddec3c76f2f7e1aa7679dabbf5d2020b6dfd8a",
+      "max_cell_residual": 4.336808689942018e-19,
+      "max_cfl": 0.35,
+      "max_oracle_residual": 1.0842021724855044e-19,
+      "mesh": "full",
+      "min_h": 0.09305492591729025,
+      "mixed_exchanges": 0,
+      "newly_wet": 0,
+      "residual": [
+        0.0,
+        -1.734723475976807e-18,
+        4.336808689942018e-18
+      ],
+      "rest_error": null,
+      "steps": 8,
+      "uncached_builds": 8,
+      "wall_impulse": [
+        0.0,
+        -0.009175727271009291,
+        0.005283693026818965
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 144,
+      "duration_s": 0.12,
+      "face_evaluations": 1596,
+      "final_integral": [
+        0.45000000000000007,
+        0.017658000000000004,
+        0.0
+      ],
+      "initial_integral": [
+        0.45,
+        0.0,
+        0.0
+      ],
+      "internal_exchanges": 1428,
+      "kind": "dam",
+      "ledger_sha256": "59cfe8ef5370dadc038f137c2931353717d6a8ae3e090c69b673dcc518d0ae16",
+      "max_cell_residual": 4.336808689942018e-19,
+      "max_cfl": 0.35000000000000003,
+      "max_oracle_residual": 5.421010862427522e-20,
+      "mesh": "full",
+      "min_h": 0.0,
+      "mixed_exchanges": 0,
+      "newly_wet": 54,
+      "residual": [
+        5.551115123125783e-17,
+        0.0,
+        0.0
+      ],
+      "rest_error": null,
+      "steps": 7,
+      "uncached_builds": 7,
+      "wall_impulse": [
+        0.0,
+        0.017658000000000004,
+        0.0
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 144,
+      "duration_s": 0.12,
+      "face_evaluations": 228,
+      "final_integral": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_integral": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "internal_exchanges": 204,
+      "kind": "dry",
+      "ledger_sha256": "a1f6e2c364fa14cb998e4d7ce6a61221ea33de58e5763de6714151159431d7ff",
+      "max_cell_residual": 0.0,
+      "max_cfl": 0.0,
+      "max_oracle_residual": 0.0,
+      "mesh": "full",
+      "min_h": 0.0,
+      "mixed_exchanges": 0,
+      "newly_wet": 0,
+      "residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rest_error": 0.0,
+      "steps": 1,
+      "uncached_builds": 1,
+      "wall_impulse": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 90,
+      "duration_s": 0.12,
+      "face_evaluations": 1092,
+      "final_integral": [
+        0.9,
+        0.0,
+        0.0
+      ],
+      "initial_integral": [
+        0.9,
+        0.0,
+        0.0
+      ],
+      "internal_exchanges": 924,
+      "kind": "rest",
+      "ledger_sha256": "33285b6a09d8a08b92dd583fb1f2f85529d8a96e1cbaa50df93ee2a6f23da2e6",
+      "max_cell_residual": 7.934839248449078e-20,
+      "max_cfl": 0.3499999999999999,
+      "max_oracle_residual": 2.710505431213761e-20,
+      "mesh": "checker",
+      "min_h": 0.1,
+      "mixed_exchanges": 420,
+      "newly_wet": 0,
+      "residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rest_error": 4.7704895589362195e-18,
+      "steps": 7,
+      "uncached_builds": 7,
+      "wall_impulse": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 90,
+      "duration_s": 0.12,
+      "face_evaluations": 1248,
+      "final_integral": [
+        0.9736737525612752,
+        0.10738396172882406,
+        -0.0627995637025292
+      ],
+      "initial_integral": [
+        0.9736737525612752,
+        0.11684085030735301,
+        -0.06815716267928927
+      ],
+      "internal_exchanges": 1056,
+      "kind": "pulse",
+      "ledger_sha256": "821be2382be65c3ac61a55a5d1372001aae704b6964607f9b9d1a6cc3bca8062",
+      "max_cell_residual": 1.7076184216646695e-18,
+      "max_cfl": 0.35,
+      "max_oracle_residual": 1.0842021724855044e-19,
+      "mesh": "checker",
+      "min_h": 0.09309803200187504,
+      "mixed_exchanges": 480,
+      "newly_wet": 0,
+      "residual": [
+        0.0,
+        8.673617379884035e-18,
+        -4.336808689942018e-18
+      ],
+      "rest_error": null,
+      "steps": 8,
+      "uncached_builds": 8,
+      "wall_impulse": [
+        0.0,
+        -0.009456888578528966,
+        0.005357598976760071
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 90,
+      "duration_s": 0.12,
+      "face_evaluations": 1092,
+      "final_integral": [
+        0.45,
+        0.017657977711904593,
+        -0.00012624600219604006
+      ],
+      "initial_integral": [
+        0.45,
+        0.0,
+        0.0
+      ],
+      "internal_exchanges": 924,
+      "kind": "dam",
+      "ledger_sha256": "6f3580c2f0f9f847bbd96a4c93c4c5a55cf2235a39821d3a4f4d918d797cb0a4",
+      "max_cell_residual": 1.7200856878570687e-18,
+      "max_cfl": 0.35,
+      "max_oracle_residual": 8.131516293641283e-20,
+      "mesh": "checker",
+      "min_h": 7.415425626794512e-11,
+      "mixed_exchanges": 420,
+      "newly_wet": 45,
+      "residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rest_error": null,
+      "steps": 7,
+      "uncached_builds": 7,
+      "wall_impulse": [
+        0.0,
+        0.017657977711904593,
+        -0.00012624600219604006
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 90,
+      "duration_s": 0.12,
+      "face_evaluations": 156,
+      "final_integral": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_integral": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "internal_exchanges": 132,
+      "kind": "dry",
+      "ledger_sha256": "d0a24ba75d28d5f741aecd29f9b32fc2f4ffdc0e369b67e26ecbc34df7f8756e",
+      "max_cell_residual": 0.0,
+      "max_cfl": 0.0,
+      "max_oracle_residual": 0.0,
+      "mesh": "checker",
+      "min_h": 0.0,
+      "mixed_exchanges": 60,
+      "newly_wet": 0,
+      "residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rest_error": 0.0,
+      "steps": 1,
+      "uncached_builds": 1,
+      "wall_impulse": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 84,
+      "duration_s": 0.12,
+      "face_evaluations": 1036,
+      "final_integral": [
+        0.9,
+        0.0,
+        0.0
+      ],
+      "initial_integral": [
+        0.9,
+        0.0,
+        0.0
+      ],
+      "internal_exchanges": 868,
+      "kind": "rest",
+      "ledger_sha256": "d180180ca0f241a74ff685bfae63469abcc4f3d1425686facf6e8aa9106359a2",
+      "max_cell_residual": 3.967419624224539e-20,
+      "max_cfl": 0.3499999999999999,
+      "max_oracle_residual": 2.710505431213761e-20,
+      "mesh": "strip",
+      "min_h": 0.1,
+      "mixed_exchanges": 112,
+      "newly_wet": 0,
+      "residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rest_error": 5.204170427930421e-18,
+      "steps": 7,
+      "uncached_builds": 7,
+      "wall_impulse": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 84,
+      "duration_s": 0.12,
+      "face_evaluations": 1184,
+      "final_integral": [
+        0.973324533691959,
+        0.10722542336859366,
+        -0.06273421498873512
+      ],
+      "initial_integral": [
+        0.9733245336919589,
+        0.11679894404303508,
+        -0.06813271735843714
+      ],
+      "internal_exchanges": 992,
+      "kind": "pulse",
+      "ledger_sha256": "0334f0fe73b0f87240ba673b0b49a67b5fa2d1e443cef9afe452ba0f54acc1aa",
+      "max_cell_residual": 1.7211709488207383e-18,
+      "max_cfl": 0.35,
+      "max_oracle_residual": 1.0842021724855044e-19,
+      "mesh": "strip",
+      "min_h": 0.09305499747850901,
+      "mixed_exchanges": 128,
+      "newly_wet": 0,
+      "residual": [
+        1.1102230246251565e-16,
+        1.734723475976807e-18,
+        8.673617379884035e-19
+      ],
+      "rest_error": null,
+      "steps": 8,
+      "uncached_builds": 8,
+      "wall_impulse": [
+        0.0,
+        -0.009573520674441423,
+        0.005398502369702018
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 84,
+      "duration_s": 0.12,
+      "face_evaluations": 1036,
+      "final_integral": [
+        0.45,
+        0.01765625485496065,
+        -1.636188473224056e-05
+      ],
+      "initial_integral": [
+        0.45,
+        0.0,
+        0.0
+      ],
+      "internal_exchanges": 868,
+      "kind": "dam",
+      "ledger_sha256": "702dce615760e9c75b4ca23d1b20d775cf2aa07f47473355cda90a478f6049c5",
+      "max_cell_residual": 1.6534083130403943e-18,
+      "max_cfl": 0.35,
+      "max_oracle_residual": 8.131516293641283e-20,
+      "mesh": "strip",
+      "min_h": 2.3448158822727708e-18,
+      "mixed_exchanges": 112,
+      "newly_wet": 42,
+      "residual": [
+        0.0,
+        3.469446951953614e-18,
+        -6.776263578034403e-21
+      ],
+      "rest_error": null,
+      "steps": 7,
+      "uncached_builds": 7,
+      "wall_impulse": [
+        0.0,
+        0.017656254854960647,
+        -1.6361884732240555e-05
+      ]
+    },
+    {
+      "cached_builds": 1,
+      "cells": 84,
+      "duration_s": 0.12,
+      "face_evaluations": 148,
+      "final_integral": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_integral": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "internal_exchanges": 124,
+      "kind": "dry",
+      "ledger_sha256": "06402e34efb703ba0f4b44852a74580f123c707cddea8153bbb380a016464e03",
+      "max_cell_residual": 0.0,
+      "max_cfl": 0.0,
+      "max_oracle_residual": 0.0,
+      "mesh": "strip",
+      "min_h": 0.0,
+      "mixed_exchanges": 16,
+      "newly_wet": 0,
+      "residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rest_error": 0.0,
+      "steps": 1,
+      "uncached_builds": 1,
+      "wall_impulse": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "screen": "PASS_BOUNDED_FIRST_ORDER_FLAT_EXCHANGE"
+}
