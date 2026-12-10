@@ -130,3 +130,6 @@
 
 
 2026-12-10 M0R99 T07 固定量化固體帳本本地檢查點已保存且逐位元讀回：14組64步、114/114選定測試、整數質量殘差0，兩個預設誤差門檻通過；仍非物理等價，未發布遠端程式。先按 LATEST.json local_checkpoint 恢復並發布讀回，remote WIP M0R98 與 latest_verified M0R34 不變。W04 OPEN、T04 FAIL、地形反饋 BLOCKED，未啟用runtime。
+
+
+2026-12-10 M0R99 遠端 WIP 已發布，8份新增公開檔案逐一讀回 Git blob 雜湊相符；1582 blobs/1581 manifest，原始14份壓縮帳本在累積封存。下一步 M0R100 長時量化偏差及餘數回饋；正式 M0R34 不變，W04 OPEN、T04 FAIL、地形反饋 BLOCKED。
