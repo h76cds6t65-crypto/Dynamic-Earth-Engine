@@ -28,3 +28,6 @@
 
 
 2026-12-10 使用者確認可演化立體地形工程 GEO01–10，詳見 EVOLVING_TERRAIN_POLICY.md。當前優先 GEO01，原 W04 OPEN 及後續補驗順序保留；渲染三角形與物理三角形獨立，合成地形非真實地球。
+
+
+2026-12-10 使用者確認 GEO02 多地塊共同保守重構研究；M0R67 已有界離線補驗，平衡方案 3/4 局部通過但未採用，失敗保留。下一步 GEO03，詳見 LATEST.json、WORK_IN_PROGRESS.md 與 EVOLVING_TERRAIN_POLICY.md；GEO05/06 再研究不對稱保護與局部效能。
