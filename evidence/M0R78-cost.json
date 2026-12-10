@@ -1,0 +1,76 @@
+{
+  "emit_all": {
+    "median_ns": 36623278,
+    "samples_ns": [
+      36399100,
+      37123653,
+      36623278,
+      36345399,
+      37925012
+    ]
+  },
+  "emit_coarse": {
+    "median_ns": 2928999,
+    "samples_ns": [
+      2928999,
+      3309182,
+      2895458,
+      2814446,
+      3003871
+    ]
+  },
+  "emit_regional": {
+    "median_ns": 3627012,
+    "samples_ns": [
+      3627012,
+      3585729,
+      3832161,
+      3818120,
+      3455292
+    ]
+  },
+  "environment": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "python": "3.13.5",
+  "query_25_cells_index": {
+    "median_ns": 2343,
+    "samples_ns": [
+      4276,
+      2784,
+      2343,
+      2093,
+      2103
+    ]
+  },
+  "query_25_cells_scan": {
+    "median_ns": 402848,
+    "samples_ns": [
+      402848,
+      412482,
+      401555,
+      398331,
+      413624
+    ]
+  },
+  "query_global_index": {
+    "median_ns": 634417,
+    "samples_ns": [
+      696510,
+      634417,
+      650051,
+      605743,
+      605703
+    ]
+  },
+  "query_global_scan": {
+    "median_ns": 1790141,
+    "samples_ns": [
+      1755017,
+      1826436,
+      1790141,
+      1808308,
+      1778062
+    ]
+  },
+  "scope": "local warmed CPU; no GPU or end-to-end FPS"
+}

@@ -1,0 +1,30 @@
+test_areas (test_m0r_geo09_hierarchy.Hierarchy.test_areas) ... ok
+test_corrupt (test_m0r_geo09_hierarchy.Hierarchy.test_corrupt) ... ok
+test_invalid (test_m0r_geo09_hierarchy.Hierarchy.test_invalid) ... ok
+test_labels (test_m0r_geo09_hierarchy.Hierarchy.test_labels) ... ok
+test_partition (test_m0r_geo09_hierarchy.Hierarchy.test_partition) ... ok
+test_queries (test_m0r_geo09_hierarchy.Hierarchy.test_queries) ... ok
+test_shells (test_m0r_geo09_hierarchy.Hierarchy.test_shells) ... ok
+test_decode (test_m0r_geo08_globe.Globe.test_decode) ... ok
+test_invalid (test_m0r_geo08_globe.Globe.test_invalid) ... ok
+test_mesh (test_m0r_geo08_globe.Globe.test_mesh) ... ok
+test_periodic (test_m0r_geo08_globe.Globe.test_periodic) ... ok
+test_reject (test_m0r_geo08_globe.Globe.test_reject) ... ok
+test_weights (test_m0r_geo08_globe.Globe.test_weights) ... ok
+test_affine (test_m0r_geo05_lod.Lod.test_affine) ... ok
+test_diagonal_nonplanar (test_m0r_geo05_lod.Lod.test_diagonal_nonplanar) ... ok
+test_hysteresis_protected (test_m0r_geo05_lod.Lod.test_hysteresis_protected) ... ok
+test_jagged (test_m0r_geo05_lod.Lod.test_jagged) ... ok
+test_stale (test_m0r_geo05_lod.Lod.test_stale) ... ok
+test_tamper (test_m0r_geo05_lod.Lod.test_tamper) ... ok
+test_archived (test_m0r_geo06_update.UpdateTests.test_archived) ... ok
+test_dense (test_m0r_geo06_update.UpdateTests.test_dense) ... ok
+test_repeat_and_camera (test_m0r_geo06_update.UpdateTests.test_repeat_and_camera) ... ok
+test_sparse_and_boundary (test_m0r_geo06_update.UpdateTests.test_sparse_and_boundary) ... ok
+test_stale_grid_and_detach (test_m0r_geo06_update.UpdateTests.test_stale_grid_and_detach) ... ok
+test_tag_changes (test_m0r_geo06_update.UpdateTests.test_tag_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 11.526s
+
+OK
