@@ -1,0 +1,26 @@
+{
+  "angles": 24,
+  "axis_pairs": 800,
+  "cache": {
+    "cached_normalizations": 340,
+    "direct_normalizations": 6800,
+    "exact": true,
+    "flux_calls": 6800
+  },
+  "closure_cells": 1230,
+  "interior_edges": 1852,
+  "max_errors": {
+    "axis": 0.0,
+    "closure": 4.163336342344337e-17,
+    "equal": 7.105427357601002e-15,
+    "oracle": 1.4210854715202004e-14,
+    "reversal": 0.0,
+    "rotation": 2.1316282072803006e-14
+  },
+  "mesh_cases": 21,
+  "mesh_edges": 2180,
+  "pairs": 9600,
+  "rotation_pairs": 9600,
+  "screen": "PASS_BOUNDED_FLAT_FLUX",
+  "states": 20
+}
