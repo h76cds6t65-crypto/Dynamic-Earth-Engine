@@ -1,0 +1,98 @@
+{
+  "cache": [
+    {
+      "cached_builds": 1,
+      "cached_ns": 198712056,
+      "rebuild_builds": 28,
+      "rebuild_ns": 314653780
+    },
+    {
+      "cached_builds": 1,
+      "cached_ns": 185247884,
+      "rebuild_builds": 28,
+      "rebuild_ns": 330243343
+    },
+    {
+      "cached_builds": 1,
+      "cached_ns": 254175303,
+      "rebuild_builds": 28,
+      "rebuild_ns": 341588176
+    },
+    {
+      "cached_builds": 1,
+      "cached_ns": 188427155,
+      "rebuild_builds": 28,
+      "rebuild_ns": 286430575
+    },
+    {
+      "cached_builds": 1,
+      "cached_ns": 227528933,
+      "rebuild_builds": 28,
+      "rebuild_ns": 371339227
+    }
+  ],
+  "comparison": [
+    {
+      "angle": 0,
+      "median_ns": 56388363,
+      "mode": "coarse",
+      "samples_ns": [
+        56388363,
+        59724108,
+        50905347
+      ]
+    },
+    {
+      "angle": 0,
+      "median_ns": 474731668,
+      "mode": "full",
+      "samples_ns": [
+        421819248,
+        539543682,
+        474731668
+      ]
+    },
+    {
+      "angle": 0,
+      "median_ns": 208249448,
+      "mode": "strip",
+      "samples_ns": [
+        208249448,
+        201045694,
+        251894029
+      ]
+    },
+    {
+      "angle": 45,
+      "median_ns": 55421933,
+      "mode": "coarse",
+      "samples_ns": [
+        55421933,
+        53435720,
+        56796140
+      ]
+    },
+    {
+      "angle": 45,
+      "median_ns": 423235450,
+      "mode": "full",
+      "samples_ns": [
+        448024177,
+        422590833,
+        423235450
+      ]
+    },
+    {
+      "angle": 45,
+      "median_ns": 198301108,
+      "mode": "strip",
+      "samples_ns": [
+        245771238,
+        195366279,
+        198301108
+      ]
+    }
+  ],
+  "n": 16,
+  "scope": "local wall-clock including geometry and complete history, excludes fixture creation; no formal performance"
+}

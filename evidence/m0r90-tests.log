@@ -1,0 +1,40 @@
+test_bounded_case (test_m0r_t04_accuracy.TestAccuracy.test_bounded_case) ... ok
+test_clip (test_m0r_t04_accuracy.TestAccuracy.test_clip) ... ok
+test_common_core (test_m0r_t04_accuracy.TestAccuracy.test_common_core) ... ok
+test_constant_regions (test_m0r_t04_accuracy.TestAccuracy.test_constant_regions) ... ok
+test_initial (test_m0r_t04_accuracy.TestAccuracy.test_initial) ... ok
+test_polynomial (test_m0r_t04_accuracy.TestAccuracy.test_polynomial) ... ok
+test_cache_and_no_mutation (test_m0r_t03_exchange.T03.test_cache_and_no_mutation) ... ok
+test_complete (test_m0r_t03_exchange.T03.test_complete) ... ok
+test_dry (test_m0r_t03_exchange.T03.test_dry) ... ok
+test_invalid_states (test_m0r_t03_exchange.T03.test_invalid_states) ... ok
+test_unsafe_step (test_m0r_t03_exchange.T03.test_unsafe_step) ... ok
+test_wall_and_cell_exchange (test_m0r_t03_exchange.T03.test_wall_and_cell_exchange) ... ok
+test_complete (test_m0r_t02_flux.T02.test_complete) ... ok
+test_dry (test_m0r_t02_flux.T02.test_dry) ... ok
+test_invalid (test_m0r_t02_flux.T02.test_invalid) ... ok
+test_shared (test_m0r_t02_flux.T02.test_shared) ... ok
+test_tangent (test_m0r_t02_flux.T02.test_tangent) ... ok
+test_all_masks (test_m0r_t01_mixed.Mixed.test_all_masks) ... ok
+test_geo (test_m0r_t01_mixed.Mixed.test_geo) ... ok
+test_invalid (test_m0r_t01_mixed.Mixed.test_invalid) ... ok
+test_odd_rectangular_single (test_m0r_t01_mixed.Mixed.test_odd_rectangular_single) ... ok
+test_reference (test_m0r_t01_mixed.Mixed.test_reference) ... ok
+test_stable_ids_and_exclusivity (test_m0r_t01_mixed.Mixed.test_stable_ids_and_exclusivity) ... ok
+test_equal_state_flux (test_m0r_swe_reference.ReferenceTests.test_equal_state_flux) ... ok
+test_immutable_bound_candidate (test_m0r_swe_reference.ReferenceTests.test_immutable_bound_candidate) ... ok
+test_invalid_inputs (test_m0r_swe_reference.ReferenceTests.test_invalid_inputs) ... ok
+test_mesh_screen (test_m0r_swe_reference.ReferenceTests.test_mesh_screen) ... ok
+test_reference_integrals (test_m0r_swe_reference.ReferenceTests.test_reference_integrals) ... ok
+test_all_dry (test_m0r_swe_topography.Topography.test_all_dry) ... ok
+test_dry_barrier (test_m0r_swe_topography.Topography.test_dry_barrier) ... ok
+test_dynamic_smoke (test_m0r_swe_topography.Topography.test_dynamic_smoke) ... ok
+test_flat_face_reuse (test_m0r_swe_topography.Topography.test_flat_face_reuse) ... ok
+test_invalid (test_m0r_swe_topography.Topography.test_invalid) ... ok
+test_replay (test_m0r_swe_topography.Topography.test_replay) ... ok
+test_wet_lake (test_m0r_swe_topography.Topography.test_wet_lake) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 1.317s
+
+OK
