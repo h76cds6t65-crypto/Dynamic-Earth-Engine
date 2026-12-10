@@ -1,0 +1,10 @@
+test_center_peak_and_full (test_m0r_w04_shore.Shore.test_center_peak_and_full) ... ok
+test_geometry_guards (test_m0r_w04_shore.Shore.test_geometry_guards) ... ok
+test_ramp (test_m0r_w04_shore.Shore.test_ramp) ... ok
+test_reference (test_m0r_w04_shore.Shore.test_reference) ... ok
+test_screen (test_m0r_w04_shore.Shore.test_screen) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 14.570s
+
+OK
