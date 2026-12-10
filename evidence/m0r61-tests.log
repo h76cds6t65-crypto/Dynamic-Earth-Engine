@@ -1,0 +1,9 @@
+test_fixed_step_rejected (test_m0r_w04_convergence.Convergence.test_fixed_step_rejected) ... ok
+test_reference (test_m0r_w04_convergence.Convergence.test_reference) ... ok
+test_space (test_m0r_w04_convergence.Convergence.test_space) ... ok
+test_time (test_m0r_w04_convergence.Convergence.test_time) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.773s
+
+OK
