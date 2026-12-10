@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/data/earth76/tools/experiment_m0r76_political.py", line 52, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/earth76/tools/experiment_m0r76_political.py", line 49, in main
+    p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True);s,v=run()
+                                                                                                                                             ~~~^^
+  File "/mnt/data/earth76/tools/experiment_m0r76_political.py", line 41, in run
+    t,_=builder.build(st,sh);c=civil_project(st,i,sh);e=fixture(c);p=project(c,e,digest(e));reference(c,e,p);b=assemble(t,st,i,sh,e,digest(e));assert b['political']['content']==p;parent=pub.publish(b,parent);assert pub.read()==(parent,b);assert validate(b)==parent
+                                                                                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit=1

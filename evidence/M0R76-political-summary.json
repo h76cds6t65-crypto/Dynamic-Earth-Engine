@@ -1,0 +1,96 @@
+{
+  "authority_unchanged_by_projection": true,
+  "physics_receipt_hash": "d70946938d2441e5887e01d643926f9997126edb078ab7884a4767a6a36c24a2",
+  "reference_exact": true,
+  "scope": "synthetic evidence projection, no political authority",
+  "views": [
+    {
+      "active": 9,
+      "actor_area_mm2": {
+        "admin:local": {
+          "District-D": 750000,
+          "District-E": 250000
+        },
+        "admin:regional": {
+          "Region-R": 1250000
+        },
+        "claim": {
+          "Polity-X": 750000,
+          "Polity-Y": 750000,
+          "Polity-Z": 250000
+        },
+        "control": {
+          "Polity-X": 750000,
+          "Polity-Y": 750000
+        }
+      },
+      "bundle_hash": "fd4f659d579c25031180cf59aabea159d7a5f74fb5a0835910fc569dd1a97672",
+      "claim_control_differ": 0,
+      "competing": {
+        "admin:local": 1,
+        "admin:regional": 0,
+        "claim": 1,
+        "control": 1
+      },
+      "edges": 47,
+      "inactive": 1,
+      "registry_hash": "b21e07d568a2e96b8876f741f28afde941d402315f66738244fe4a1192211a92",
+      "source_hash": "6f316adff9a3d848c838099b6d7bece834cd336301afe028034068916aff1bdb",
+      "tick_ns": 0,
+      "union_area_mm2": {
+        "admin": 1250000,
+        "claim": 1500000,
+        "control": 1250000
+      },
+      "unknown": {
+        "admin": 95,
+        "claim": 94,
+        "control": 95
+      },
+      "version": 0
+    },
+    {
+      "active": 8,
+      "actor_area_mm2": {
+        "admin:local": {
+          "District-D": 750000,
+          "District-E": 250000
+        },
+        "admin:regional": {
+          "Region-R": 1250000
+        },
+        "claim": {
+          "Polity-X": 750000,
+          "Polity-Y": 750000
+        },
+        "control": {
+          "Polity-Y": 1250000
+        }
+      },
+      "bundle_hash": "b48efb27130a565cffb43f3d9fbf680432cc2f50c215b046ae5b16e598318d93",
+      "claim_control_differ": 3,
+      "competing": {
+        "admin:local": 1,
+        "admin:regional": 0,
+        "claim": 1,
+        "control": 0
+      },
+      "edges": 42,
+      "inactive": 2,
+      "registry_hash": "b21e07d568a2e96b8876f741f28afde941d402315f66738244fe4a1192211a92",
+      "source_hash": "5af9e9ca085ad968e9f0be392471096b355cd7338626fa1c7053f5202dcb160a",
+      "tick_ns": 125000000,
+      "union_area_mm2": {
+        "admin": 1250000,
+        "claim": 1250000,
+        "control": 1250000
+      },
+      "unknown": {
+        "admin": 95,
+        "claim": 95,
+        "control": 95
+      },
+      "version": 1
+    }
+  ]
+}
