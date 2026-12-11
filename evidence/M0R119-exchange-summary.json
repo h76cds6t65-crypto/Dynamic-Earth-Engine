@@ -1,0 +1,47 @@
+{
+  "cost": {
+    "faster_pairs": 5,
+    "median_ratio": 0.7883613905624342,
+    "pairs_ns": [
+      {
+        "False": 165468626,
+        "True": 128243073
+      },
+      {
+        "False": 124247115,
+        "True": 96635848
+      },
+      {
+        "False": 117829260,
+        "True": 112593786
+      },
+      {
+        "False": 135537618,
+        "True": 106852625
+      },
+      {
+        "False": 137115247,
+        "True": 110953001
+      }
+    ]
+  },
+  "formal_W26": "NOT_RUN",
+  "historical_tests": 134,
+  "indexed_default": true,
+  "new_tests": 6,
+  "parent": "3213efc2715c97a5a7f5f9c441207f4e0500574f",
+  "quantity_ledgers": 600,
+  "raw_sha256": "b185b465ea5c1099398078568e5002b95981fabaddd18a908cde338254c4e606",
+  "replay_identical": true,
+  "residuals": {
+    "energy": 0,
+    "tracer": 0,
+    "water": 0
+  },
+  "scope": "synthetic independent extensive ledgers; no real physics or authority",
+  "seeded_batches": 200,
+  "selected_log_sha256": "c20e0a69752c7e587e5cf078cfbcdfdf98b5f10834a8f15b5f74f31e47da130f",
+  "selected_tests": 140,
+  "status": "PASS_BOUNDED_CROSS_OWNER_EXCHANGE_NOT_ACTIVATED",
+  "transfers": 2400
+}

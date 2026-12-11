@@ -1,0 +1,11 @@
+test_duplicate_overflow_and_stock (test_m0r_cross_owner_exchange.CrossOwner.test_duplicate_overflow_and_stock) ... ok
+test_identity_and_unit (test_m0r_cross_owner_exchange.CrossOwner.test_identity_and_unit) ... ok
+test_immutable_and_unit_equivalence (test_m0r_cross_owner_exchange.CrossOwner.test_immutable_and_unit_equivalence) ... ok
+test_no_same_window_spending (test_m0r_cross_owner_exchange.CrossOwner.test_no_same_window_spending) ... ok
+test_registry_and_basis (test_m0r_cross_owner_exchange.CrossOwner.test_registry_and_basis) ... ok
+test_science (test_m0r_cross_owner_exchange.CrossOwner.test_science) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.063s
+
+OK
