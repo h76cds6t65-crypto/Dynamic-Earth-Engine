@@ -1,0 +1,11 @@
+test_chemistry (test_m0r123_profile.ProfileTests.test_chemistry) ... ok
+test_exchange (test_m0r123_profile.ProfileTests.test_exchange) ... ok
+test_summary_rejects_mismatch (test_m0r123_profile.ProfileTests.test_summary_rejects_mismatch) ... ok
+test_summary_same (test_m0r123_profile.ProfileTests.test_summary_same) ... ok
+test_unknown (test_m0r123_profile.ProfileTests.test_unknown) ... ok
+test_view (test_m0r123_profile.ProfileTests.test_view) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.847s
+
+OK

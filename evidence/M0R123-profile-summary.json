@@ -1,0 +1,151 @@
+{
+  "adoption_screen_pass": false,
+  "heap_measurements": 6,
+  "measurements": 60,
+  "paired_samples": 30,
+  "parent": "b978257da737ef3953f5ff8d024d221b61258290",
+  "raw_sha256": {
+    "M0R123-chemistry-profile.json": "b4c92036174fb53a502f241d45ae54212d2b8caa31743a6fa5f4994f0055b4d4",
+    "M0R123-exchange-profile.json": "01c074ce954289fa5835a5d8c5b1fe4660de79084d5eab0375498c1f1270fae6",
+    "M0R123-view-profile.json": "551e90a75068033922b45b7cbf24abb3710959cb838d763942ac501c6d6e391b",
+    "m0r123-initial-failure.log": "2f7d0602ecb8ad2395888e81aae1eb2e6c4684611f920adb97a162098de89728",
+    "m0r123-regression-a.log": "0ad4be2b87918a8fe6ab5215d255cb3974053a520e3b293bff155d44f791b1df",
+    "m0r123-regression-b.log": "0e09b77e022c41a08eed22e95f4bb79a4f59f937a4d14d5750d5ee28919809b5",
+    "m0r123-tests.log": "501e120d73056dc80ab887f0b9c477dcbe0c8554eaa83aea42ad5571872d5a3c"
+  },
+  "scope": "offline independent workloads, no runtime; not formal W27/E153",
+  "summary": {
+    "chemistry/cold": {
+      "baseline_compression_fraction": 0.09561327225895917,
+      "faster_pairs": 4,
+      "gzip_bytes": [
+        49011,
+        60654
+      ],
+      "gzip_ratio": 1.2375589153455346,
+      "median_ratio": 0.9502104391621645,
+      "median_wall_ns": [
+        82118305,
+        97117635
+      ],
+      "p95_wall_ns": [
+        110711338,
+        104353592
+      ],
+      "raw_bytes": 337399,
+      "rss_ratio": 0.9999618043619418,
+      "sha256": "32a325c5ed861578dbd5f5c283ea77d79947ed0b8e0002afacdc166c6bd37af3"
+    },
+    "chemistry/warm": {
+      "baseline_compression_fraction": 0.2615922446690407,
+      "faster_pairs": 4,
+      "gzip_bytes": [
+        49011,
+        60654
+      ],
+      "gzip_ratio": 1.2375589153455346,
+      "median_ratio": 0.8552349832362375,
+      "median_wall_ns": [
+        29735568,
+        24102780
+      ],
+      "p95_wall_ns": [
+        89156680,
+        69147657
+      ],
+      "raw_bytes": 337399,
+      "rss_ratio": 1.00354125936036,
+      "sha256": "32a325c5ed861578dbd5f5c283ea77d79947ed0b8e0002afacdc166c6bd37af3"
+    },
+    "exchange/cold": {
+      "baseline_compression_fraction": 0.28222152730296846,
+      "faster_pairs": 3,
+      "gzip_bytes": [
+        51884,
+        59473
+      ],
+      "gzip_ratio": 1.1462685991827923,
+      "median_ratio": 0.8128259634891305,
+      "median_wall_ns": [
+        25588184,
+        26395949
+      ],
+      "p95_wall_ns": [
+        32665183,
+        28583357
+      ],
+      "raw_bytes": 242248,
+      "rss_ratio": 1.001173112266844,
+      "sha256": "d3bb6940da42ac35b96ca7f4375ec73b9c58e510275afc723c4333e0ca2295fd"
+    },
+    "exchange/warm": {
+      "baseline_compression_fraction": 0.401025316079445,
+      "faster_pairs": 5,
+      "gzip_bytes": [
+        51884,
+        59473
+      ],
+      "gzip_ratio": 1.1462685991827923,
+      "median_ratio": 0.742186180801529,
+      "median_wall_ns": [
+        17258873,
+        12762835
+      ],
+      "p95_wall_ns": [
+        20558894,
+        13671401
+      ],
+      "raw_bytes": 242248,
+      "rss_ratio": 1.0,
+      "sha256": "d3bb6940da42ac35b96ca7f4375ec73b9c58e510275afc723c4333e0ca2295fd"
+    },
+    "view/cold": {
+      "baseline_compression_fraction": 0.0685324289615821,
+      "faster_pairs": 5,
+      "gzip_bytes": [
+        132768,
+        158718
+      ],
+      "gzip_ratio": 1.1954537237888647,
+      "median_ratio": 0.73761573489891,
+      "median_wall_ns": [
+        224494407,
+        164376644
+      ],
+      "p95_wall_ns": [
+        247617264,
+        196190182
+      ],
+      "raw_bytes": 1588956,
+      "rss_ratio": 1.0000332712270428,
+      "sha256": "c75f2d9f75487df7059dd9991309816a7794af137ce0cb5e3231e7206cb58e9a"
+    },
+    "view/warm": {
+      "baseline_compression_fraction": 0.16302557740949591,
+      "faster_pairs": 5,
+      "gzip_bytes": [
+        132768,
+        158718
+      ],
+      "gzip_ratio": 1.1954537237888647,
+      "median_ratio": 0.8597428769486789,
+      "median_wall_ns": [
+        98719497,
+        83743242
+      ],
+      "p95_wall_ns": [
+        158849761,
+        90198095
+      ],
+      "raw_bytes": 1588956,
+      "rss_ratio": 1.001714503429007,
+      "sha256": "c75f2d9f75487df7059dd9991309816a7794af137ce0cb5e3231e7206cb58e9a"
+    }
+  },
+  "tests": {
+    "historical": 158,
+    "new": 6,
+    "total": 164
+  },
+  "trigger": true
+}
