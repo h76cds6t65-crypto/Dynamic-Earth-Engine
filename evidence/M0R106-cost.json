@@ -1,0 +1,38 @@
+{
+  "adopt": true,
+  "build_ns": [
+    67342,
+    77326,
+    57126,
+    53361,
+    58107
+  ],
+  "faster": 5,
+  "median_ratio": 0.4396698422240307,
+  "nodes": 27,
+  "pairs_ns": [
+    {
+      "fold": 125479454,
+      "tree": 98777201
+    },
+    {
+      "fold": 126346744,
+      "tree": 55550853
+    },
+    {
+      "fold": 125028893,
+      "tree": 54427988
+    },
+    {
+      "fold": 124558123,
+      "tree": 55349266
+    },
+    {
+      "fold": 125973036,
+      "tree": 55139219
+    }
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "scope": "prepared leaves, query summaries only, 100x105 queries per arm; excludes serialization, validation, input loading and physics; tree build separately"
+}
