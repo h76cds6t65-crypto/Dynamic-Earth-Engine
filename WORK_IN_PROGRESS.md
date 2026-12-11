@@ -567,3 +567,7 @@ Parent M116 63c65605d8dda2cddb5f6e254f883ee1d2f087d5. Original W06/E132, W13/E13
 
 ## M117 publication
 607b6fd7a03b010e9df63fc4de18fbf42530afcb parent M116; eight public additions exact archive Git hashes and manifest exact readback 1727 entries. Three archive outer SHA and 3206 internal checks passed. Raw and selected log remain archive-only with hashes. 128 prior selected tests not rerun for publication. Next M118 bounded ponded infiltration, then 631 review; no formal activation or repeated Darcy tuning.
+
+
+## M0R118 bounded ponded Green-Ampt LOCAL checkpoint
+Parent M117 607b6fd7a03b010e9df63fc4de18fbf42530afcb; M34/M116/M117 outer SHA and 3206 inner checks passed, original guidance SHA exact. Fixed homogeneous ponded column with conductivity, suction, deficit and finite pore capacity, reuse M107. 60-digit Decimal mass integral vs independent 90-digit depth reference, 200 seeded cases, water residual 0, whole 10s 84264923506ng, ten 1s steps 3ng less, 6 new+128 historical selected tests pass 134/134 in 30.631s; raw replay byte-identical. Conservative upper-bracket optimization 1/5 faster median ratio1.0324728833355155 not adopted. No unponded rain, drainage, groundwater, solute or energy coupling, no field calibration or formal W13/W06. 1030 files/1029 inner checks and byte-identical library readback. Source not remotely published; M117 remote WIP and M34 verified unchanged. Next publish then explicitly review next 631 batch rather than further isolated water-cycle tuning. All original blockers preserved; no main/force/runtime/paid compute.
