@@ -1,0 +1,11 @@
+test_duplicate (test_m0r124_weathering.Weathering.test_duplicate) ... ok
+test_explicit (test_m0r124_weathering.Weathering.test_explicit) ... ok
+test_geometry (test_m0r124_weathering.Weathering.test_geometry) ... ok
+test_no_same_window_and_invalid_route (test_m0r124_weathering.Weathering.test_no_same_window_and_invalid_route) ... ok
+test_overdraw (test_m0r124_weathering.Weathering.test_overdraw) ... ok
+test_seeded (test_m0r124_weathering.Weathering.test_seeded) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.191s
+
+OK

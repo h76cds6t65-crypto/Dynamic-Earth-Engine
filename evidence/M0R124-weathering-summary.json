@@ -1,0 +1,66 @@
+{
+  "cases": 200,
+  "cost": {
+    "faster_pairs": 5,
+    "median_ratio": 0.9152400200653965,
+    "pairs_ns": [
+      {
+        "False": 33880956,
+        "True": 32193600
+      },
+      {
+        "False": 35170997,
+        "True": 32189904
+      },
+      {
+        "False": 36922530,
+        "True": 34133446
+      },
+      {
+        "False": 35918319,
+        "True": 31422121
+      },
+      {
+        "False": 36517961,
+        "True": 31238325
+      }
+    ],
+    "screen": false
+  },
+  "deposit_nm": 200000,
+  "dry_mass_residual_ng": 0,
+  "element_residual_ng": {
+    "C": 0,
+    "N": 0,
+    "O": 0,
+    "P": 0,
+    "Si": 0
+  },
+  "events": 6000,
+  "explicit_steps": 5,
+  "export_n_ng": 40,
+  "parent": "3806107a8d805894ad09847a5347299742aaffb7",
+  "raw_sha256": {
+    "M0R124-weathering-cost.json": "f2fe80886dc6517c1a0132963326d815fbe37478816e1c4e407f067c52e13848",
+    "M0R124-weathering.json": "3f802a0f932e932de32c7949ddc86558a98071e4a9aa19689975a61a80e35afc",
+    "m0r124-initial-failure.log": "7a41ba5a7ee6ac7fe30475e83831d517f5426b9f2338c6cb302a713445e9754b",
+    "m0r124-regression-a.log": "24c608a6ffe59265f3a623a27a39ac04a6e6a886f4bdb0c6cecfef54f0783003",
+    "m0r124-regression-b-timeout.log": "d0bf02de92908a16d39eb89601c3ce5b4c54cdb424bba35dbf3cc445f3e708a1",
+    "m0r124-regression-b1.log": "36e7f6be43f9c5d54814a8ba82e2fae049b01bd59eb5fc740c4ee532ffc4073e",
+    "m0r124-regression-b2.log": "ac4e279b04383f95bc1f7c021e1979093c0cdc4e2c67c93269c34d9700ea0159",
+    "m0r124-tests.log": "d9bef9a7451f6f27b280f0377705379b1c10bd2dfb1a7922ae595fc9f878d790"
+  },
+  "scope": "synthetic packets only; no formal W05/W15",
+  "screen": "PASS_BOUNDED_MECHANICAL_STOCK_NOT_ACTIVATED",
+  "soil_n_ng": [
+    100,
+    60,
+    60,
+    90
+  ],
+  "tests": {
+    "historical": 164,
+    "new": 6,
+    "total": 170
+  }
+}
