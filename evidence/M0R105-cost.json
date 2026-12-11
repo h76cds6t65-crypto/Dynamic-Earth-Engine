@@ -1,0 +1,29 @@
+{
+  "adopt": false,
+  "faster": 2,
+  "median_ratio": 1.0218721180884631,
+  "pairs_ns": [
+    {
+      "indexed": 553930328,
+      "linear": 542074021
+    },
+    {
+      "indexed": 528500455,
+      "linear": 562665249
+    },
+    {
+      "indexed": 582628073,
+      "linear": 555667848
+    },
+    {
+      "indexed": 571198625,
+      "linear": 542515381
+    },
+    {
+      "indexed": 549557068,
+      "linear": 554583749
+    }
+  ],
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "scope": "20 repeats per arm, full integration and validation on prepared artifacts; excludes file load and independent parent replays"
+}
