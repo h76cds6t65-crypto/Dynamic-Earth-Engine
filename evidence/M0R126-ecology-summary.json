@@ -1,0 +1,84 @@
+{
+  "cases": 200,
+  "cost": {
+    "faster_pairs": 5,
+    "median_ratio": 0.6669816830509012,
+    "pairs_ns": [
+      {
+        "False": 33571242,
+        "True": 32786572
+      },
+      {
+        "False": 34884958,
+        "True": 23267628
+      },
+      {
+        "False": 34211970,
+        "True": 22414540
+      },
+      {
+        "False": 36788752,
+        "True": 24450241
+      },
+      {
+        "False": 33534399,
+        "True": 23676027
+      }
+    ],
+    "screen": true
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+  },
+  "explicit_growth_packets": [
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "explicit_steps": 4,
+  "habitat_records": 980,
+  "migration_rows": 2940,
+  "nonzero_migrations": 1940,
+  "parent": "339124edbc3397a6b7d894991048669d53992e00",
+  "raw_sha256": {
+    "M0R126-ecology-cost.json": "f03f4ab49d69d50f8bf56d146a5fb2c356d1289b1fb21c152d520db7f5e0bbc8",
+    "M0R126-ecology.json": "9927a9f0bc3eb707db5e15b5f7a65d69caba9d352f7fbf24de650150de94ef7d",
+    "m0r126-dependency-a.log": "48fc74f6f5d75d2fe2a20d36d0435acc2ccc8f46b52b89844da9378cab21c7b1",
+    "m0r126-dependency-b.log": "f728fbd9b068970131a37f97de06a522fefabbcdc59f5e8c3bf255bfdad6d357",
+    "m0r126-tests.log": "1aca92bc6ee574ddf42a6131d0657ca6f437f86fafe7970db13b1626a15396b7"
+  },
+  "residual_ng": {
+    "carbon_ng": 0,
+    "dry_ng": 0,
+    "nitrogen_ng": 0,
+    "other_dry_ng": 0,
+    "water_ng": 0
+  },
+  "scope": "fixed synthetic composition, no biology/kinetics/authority or formal W17",
+  "screen": "PASS_BOUNDED_ECOLOGICAL_RESOURCE_LEDGER_NOT_ACTIVATED",
+  "tests": {
+    "dependency_a": 28,
+    "dependency_b": 16,
+    "new": 8,
+    "scope": "selected dependency regression only; prior M125 180 not rerun or counted",
+    "total": 52
+  }
+}

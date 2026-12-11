@@ -1,0 +1,13 @@
+test_bad_migrations (test_m0r126_ecology.EcologyResources.test_bad_migrations) ... ok
+test_bad_schema_and_time (test_m0r126_ecology.EcologyResources.test_bad_schema_and_time) ... ok
+test_capacity_not_migration_gate (test_m0r126_ecology.EcologyResources.test_capacity_not_migration_gate) ... ok
+test_combined_overdraw (test_m0r126_ecology.EcologyResources.test_combined_overdraw) ... ok
+test_explicit (test_m0r126_ecology.EcologyResources.test_explicit) ... ok
+test_no_mutation_and_order (test_m0r126_ecology.EcologyResources.test_no_mutation_and_order) ... ok
+test_no_same_window_detritus (test_m0r126_ecology.EcologyResources.test_no_same_window_detritus) ... ok
+test_science (test_m0r126_ecology.EcologyResources.test_science) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.070s
+
+OK
