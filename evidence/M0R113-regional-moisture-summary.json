@@ -1,0 +1,45 @@
+{
+  "cache_adopted": false,
+  "condensing_adjustments": 269,
+  "cost": {
+    "faster": 2,
+    "median_ratio": 1.0022744391689045,
+    "samples_ns": [
+      {
+        "False": 9367516,
+        "True": 9155786
+      },
+      {
+        "False": 8939308,
+        "True": 8987060
+      },
+      {
+        "False": 8889664,
+        "True": 8909883
+      },
+      {
+        "False": 8936024,
+        "True": 8872126
+      },
+      {
+        "False": 8900080,
+        "True": 8942944
+      }
+    ]
+  },
+  "delay_first_condensed_ng": 7864380906,
+  "delay_second_rain_ng": 3932190453,
+  "explicit_steps": 18,
+  "limitations": "prescribed transport, fixed effective C and pressure, settling floor, no real weather/authority/runtime/field validation; W08/E134 NOT_RUN",
+  "max_energy_residual_j": 2.9335467388591496e-10,
+  "max_reference_energy_error_j": 9.094947017729282e-13,
+  "max_reference_temperature_error_k": 0.0,
+  "parcel_adjustments": 818,
+  "parent": "e2361c7cb87359503b0a64e776c4d326d9d87411",
+  "raw_sha256": "ae0637d842447196791de775805ef6ff0cbbbcc2e445434066ff103f507ecd84",
+  "seeded_cases": 200,
+  "selected_tests": 76,
+  "settling_16_step_rain_ng": 7919819232,
+  "status": "PASS_BOUNDED_REGIONAL_MOISTURE_NOT_ACTIVATED",
+  "water_residual_ng": 0
+}
