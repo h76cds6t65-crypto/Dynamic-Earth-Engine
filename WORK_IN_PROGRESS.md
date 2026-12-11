@@ -631,3 +631,7 @@ Parent M124 4eb880046846b47b573e877a325b153c3cfe571b; previous handoff 8c9ab9e44
 
 ## User-approved incremental execution policy
 Added INCREMENTAL_EXECUTION_POLICY.md and linked from START_HERE.md and DEVELOPMENT_DIRECTION.md. Seven workflow rules: bounded context, small implementation stages, split regression with evidence, correctness before optimization, durable checkpoints, blocker rotation, staged publication/readback. Documentation only; no new science, tests or performance claim. M34 latest_verified, M124 WIP and M125 verified local recovery checkpoint unchanged; publish M125 first, then W17/E143 ecology candidate. All original gates retained.
+
+
+## M0R125 publication readback
+339124edbc3397a6b7d894991048669d53992e00 parent M124. Under INCREMENTAL_EXECUTION_POLICY, separate recovery, blob preparation, commit, readback and pointer update stages. M34/M124/M125 outer and 1178+1098+1119 inner SHA checks passed, original v0.11 SHA matched, 21 additions and no changed prior archive entries except manifest. Twelve public additions exact archived Git blob hashes, manifest readback 1794 retains 1782 old entries. Full science/SVG and remaining historical/failure logs archive-only with hashes in public summary. Previous 180 selected tests not rerun at publication; indexed grouping adopted only within isolated candidate. Next M126 W17/E143 ecology finite resources/biomass audit, no repeated view tuning. M34 verified unchanged, all original gates retained, no main/force/runtime/paid compute.
