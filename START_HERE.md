@@ -157,3 +157,6 @@
 使用者確認保留大氣/氣候/水文/侵蝕/地質及全部預定自然文明現象，允許研究物理降階、動態多精度、事件驅動及全引擎優化。先讀 [PLANET_PERFORMANCE_POLICY.md](PLANET_PERFORMANCE_POLICY.md) 與 [PLANET_PERFORMANCE_SCENARIOS.json](PLANET_PERFORMANCE_SCENARIOS.json)：基準86.4h/年、假想成本53.9/15.9/30.2%、25%額外開銷、五組假想120.77/47.34/31.71/12.08/6.69分鐘/年；快速5–15分鐘、高擬真30–120分鐘、研究不限時，全部 NOT_BENCHMARKED。保留自主權威、相機獨立、守恆、原驗收、60/30/10及暫緩回訪。M0R102 下一步、M0R101 WIP、M0R34 latest_verified 不變；未實作或放行。
 
 2026-12-11 M0R102 同輸出帳本剖析完成。三種網格原始與 gzip 位元組、科學結果及 M101 封存相符，130/130 選定測試。新編碼器整輪冷啟動中位慢 0.61%、暖機快 0.90%，未採用。下一輪 M0R103 轉到微型世界既有紀錄的固定斷面水量／輸沙與峰值時間窗觀測。
+
+
+2026-12-11 M0R103 恢復與並行驗證：原有單斷面分支 0966ffb 已存在但舊 handoff 未登記；原封存 892 checks 及7份新增公開 blob 核對吻合，保留為 canonical WIP。另一輪從同一 M0R102 父節點獨立完成18斷面/1116時間窗/151選定測試，保存為 wip/m0r-103-transect-crosscheck（7a56895）及獨立封存，8份公開 blob 核對吻合。兩分支原始斷面/方向/峰值定義不同，不合併、不互相疊加 ZIP；詳見 LATEST.json work_in_progress.parallel_crosscheck。下一輪以 canonical M103 接續 M0R104 固定深度閾值濕地/淹水範圍觀測；可引用補驗但不重複開發。所有原始門檻及效能目標未改，M0R34 latest_verified 不變。
