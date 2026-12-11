@@ -1,0 +1,29 @@
+{
+  "adopt": true,
+  "faster": 5,
+  "median_ratio": 0.07217370631668177,
+  "pairs_ns": [
+    {
+      "candidate": 9446605,
+      "reference": 127184761
+    },
+    {
+      "candidate": 9333505,
+      "reference": 129320018
+    },
+    {
+      "candidate": 9371513,
+      "reference": 128744190
+    },
+    {
+      "candidate": 9132612,
+      "reference": 130534489
+    },
+    {
+      "candidate": 9253986,
+      "reference": 130686548
+    }
+  ],
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "scope": "prepared rows only, 20 repeats x15 states per arm, excludes source validation and output; not end-to-end"
+}

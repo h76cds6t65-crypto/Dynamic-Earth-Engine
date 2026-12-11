@@ -1,0 +1,27 @@
+{
+  "scope": "initial paired prepared-row timing before additional independent baseline/summary assertions; same observe/reference functions; preserved from initial run console",
+  "pairs_ns": [
+    {
+      "candidate": 10025508,
+      "reference": 139259941
+    },
+    {
+      "candidate": 10138730,
+      "reference": 137569093
+    },
+    {
+      "candidate": 10024328,
+      "reference": 137213086
+    },
+    {
+      "candidate": 9975523,
+      "reference": 142601587
+    },
+    {
+      "candidate": 9788912,
+      "reference": 145456084
+    }
+  ],
+  "median_ratio": 0.0719913273552227,
+  "faster": 5
+}
