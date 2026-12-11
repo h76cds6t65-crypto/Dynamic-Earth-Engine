@@ -1,0 +1,45 @@
+{
+  "conductivity_ng": [
+    25166051060,
+    35986983425
+  ],
+  "cost": {
+    "faster_pairs": 1,
+    "median_ratio": 1.0324728833355155,
+    "pairs_ns": [
+      {
+        "False": 68623808,
+        "True": 70995086
+      },
+      {
+        "False": 67184148,
+        "True": 69365811
+      },
+      {
+        "False": 69263896,
+        "True": 69000398
+      },
+      {
+        "False": 70238993,
+        "True": 70358884
+      },
+      {
+        "False": 69298148,
+        "True": 76961128
+      }
+    ]
+  },
+  "historical_tests": 128,
+  "new_tests": 6,
+  "parent": "607b6fd7a03b010e9df63fc4de18fbf42530afcb",
+  "raw_sha256": "c16c4b558b8a9173ac3613dbfb824a72464c01b07ee88d3431ea472a133dd608",
+  "replay_identical": true,
+  "scope": "homogeneous ponded column, event incremental soil store; no drainage, unponded rain, chemistry, groundwater or formal W06/W13 admission",
+  "seeded_cases": 200,
+  "selected_tests": 134,
+  "speed_adopted": false,
+  "split_difference_ng": 3,
+  "status": "PASS_BOUNDED_PONDED_INFILTRATION_NOT_ACTIVATED",
+  "water_residual_ng": 0,
+  "whole_10s_ng": 84264923506
+}

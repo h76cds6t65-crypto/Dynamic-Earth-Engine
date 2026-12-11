@@ -1,0 +1,11 @@
+test_dry_and_inactive (test_m0r_infiltration.Infiltration.test_dry_and_inactive) ... ok
+test_finite_supply_and_capacity (test_m0r_infiltration.Infiltration.test_finite_supply_and_capacity) ... ok
+test_invalid (test_m0r_infiltration.Infiltration.test_invalid) ... ok
+test_order_and_immutable (test_m0r_infiltration.Infiltration.test_order_and_immutable) ... ok
+test_science (test_m0r_infiltration.Infiltration.test_science) ... ok
+test_zero_suction (test_m0r_infiltration.Infiltration.test_zero_suction) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.206s
+
+OK
