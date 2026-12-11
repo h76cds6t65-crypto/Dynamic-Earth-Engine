@@ -1,0 +1,775 @@
+{
+  "checked_stocks": 15,
+  "checks": {
+    "cut_set_windows": 40,
+    "m30_water_intervals": 12,
+    "reversed_windows": 40,
+    "water_and_solid_world_residual_ng": 0
+  },
+  "faces": 10,
+  "gross_order": [
+    "positive",
+    "reverse"
+  ],
+  "native": {
+    "peak_interval_mean_discharge_m3_s": [
+      16583748283,
+      12500000000000
+    ],
+    "peak_interval_mean_water_kg_s": [
+      16583748283,
+      12500000000
+    ],
+    "peak_windows_ns": [
+      [
+        2875000000,
+        3000000000
+      ]
+    ],
+    "samples": [
+      {
+        "end_ns": 125000000,
+        "sediment_ng": [
+          671385,
+          0
+        ],
+        "start_ns": 0,
+        "water_ng": [
+          156250000,
+          0
+        ]
+      },
+      {
+        "end_ns": 250000000,
+        "sediment_ng": [
+          1411433,
+          0
+        ],
+        "start_ns": 125000000,
+        "water_ng": [
+          300292963,
+          0
+        ]
+      },
+      {
+        "end_ns": 375000000,
+        "sediment_ng": [
+          1946206,
+          0
+        ],
+        "start_ns": 250000000,
+        "water_ng": [
+          450744624,
+          0
+        ]
+      },
+      {
+        "end_ns": 500000000,
+        "sediment_ng": [
+          3933307,
+          0
+        ],
+        "start_ns": 375000000,
+        "water_ng": [
+          591154095,
+          0
+        ]
+      },
+      {
+        "end_ns": 625000000,
+        "sediment_ng": [
+          4091169,
+          0
+        ],
+        "start_ns": 500000000,
+        "water_ng": [
+          717378257,
+          0
+        ]
+      },
+      {
+        "end_ns": 750000000,
+        "sediment_ng": [
+          4758136,
+          0
+        ],
+        "start_ns": 625000000,
+        "water_ng": [
+          838751325,
+          0
+        ]
+      },
+      {
+        "end_ns": 875000000,
+        "sediment_ng": [
+          4180391,
+          0
+        ],
+        "start_ns": 750000000,
+        "water_ng": [
+          949984817,
+          0
+        ]
+      },
+      {
+        "end_ns": 1000000000,
+        "sediment_ng": [
+          5120987,
+          0
+        ],
+        "start_ns": 875000000,
+        "water_ng": [
+          1074033480,
+          0
+        ]
+      },
+      {
+        "end_ns": 1031250000,
+        "sediment_ng": [
+          297970,
+          0
+        ],
+        "start_ns": 1000000000,
+        "water_ng": [
+          271372232,
+          0
+        ]
+      },
+      {
+        "end_ns": 1062500000,
+        "sediment_ng": [
+          306889,
+          0
+        ],
+        "start_ns": 1031250000,
+        "water_ng": [
+          280084947,
+          0
+        ]
+      },
+      {
+        "end_ns": 1093750000,
+        "sediment_ng": [
+          342657,
+          3485
+        ],
+        "start_ns": 1062500000,
+        "water_ng": [
+          286814899,
+          7810548205
+        ]
+      },
+      {
+        "end_ns": 1125000000,
+        "sediment_ng": [
+          323220,
+          0
+        ],
+        "start_ns": 1093750000,
+        "water_ng": [
+          662980916,
+          0
+        ]
+      },
+      {
+        "end_ns": 1156250000,
+        "sediment_ng": [
+          359949,
+          0
+        ],
+        "start_ns": 1125000000,
+        "water_ng": [
+          588645006,
+          0
+        ]
+      },
+      {
+        "end_ns": 1187500000,
+        "sediment_ng": [
+          339866,
+          0
+        ],
+        "start_ns": 1156250000,
+        "water_ng": [
+          583449621,
+          0
+        ]
+      },
+      {
+        "end_ns": 1218750000,
+        "sediment_ng": [
+          377943,
+          0
+        ],
+        "start_ns": 1187500000,
+        "water_ng": [
+          579371383,
+          0
+        ]
+      },
+      {
+        "end_ns": 1250000000,
+        "sediment_ng": [
+          356373,
+          0
+        ],
+        "start_ns": 1218750000,
+        "water_ng": [
+          576430609,
+          0
+        ]
+      },
+      {
+        "end_ns": 1281250000,
+        "sediment_ng": [
+          395764,
+          0
+        ],
+        "start_ns": 1250000000,
+        "water_ng": [
+          575314927,
+          0
+        ]
+      },
+      {
+        "end_ns": 1312500000,
+        "sediment_ng": [
+          371718,
+          0
+        ],
+        "start_ns": 1281250000,
+        "water_ng": [
+          575084130,
+          0
+        ]
+      },
+      {
+        "end_ns": 1343750000,
+        "sediment_ng": [
+          380985,
+          0
+        ],
+        "start_ns": 1312500000,
+        "water_ng": [
+          580085036,
+          0
+        ]
+      },
+      {
+        "end_ns": 1375000000,
+        "sediment_ng": [
+          421336,
+          0
+        ],
+        "start_ns": 1343750000,
+        "water_ng": [
+          587843469,
+          0
+        ]
+      },
+      {
+        "end_ns": 1437500000,
+        "sediment_ng": [
+          1627984,
+          0
+        ],
+        "start_ns": 1375000000,
+        "water_ng": [
+          1222468890,
+          0
+        ]
+      },
+      {
+        "end_ns": 1500000000,
+        "sediment_ng": [
+          1830473,
+          0
+        ],
+        "start_ns": 1437500000,
+        "water_ng": [
+          1300864446,
+          0
+        ]
+      },
+      {
+        "end_ns": 1562500000,
+        "sediment_ng": [
+          1744053,
+          0
+        ],
+        "start_ns": 1500000000,
+        "water_ng": [
+          1443920659,
+          0
+        ]
+      },
+      {
+        "end_ns": 1625000000,
+        "sediment_ng": [
+          1965826,
+          0
+        ],
+        "start_ns": 1562500000,
+        "water_ng": [
+          1683781541,
+          0
+        ]
+      },
+      {
+        "end_ns": 1687500000,
+        "sediment_ng": [
+          1867508,
+          0
+        ],
+        "start_ns": 1625000000,
+        "water_ng": [
+          2044181930,
+          0
+        ]
+      },
+      {
+        "end_ns": 1750000000,
+        "sediment_ng": [
+          2092623,
+          0
+        ],
+        "start_ns": 1687500000,
+        "water_ng": [
+          2561361439,
+          0
+        ]
+      },
+      {
+        "end_ns": 1812500000,
+        "sediment_ng": [
+          1964340,
+          0
+        ],
+        "start_ns": 1750000000,
+        "water_ng": [
+          3273493987,
+          0
+        ]
+      },
+      {
+        "end_ns": 1875000000,
+        "sediment_ng": [
+          2189273,
+          0
+        ],
+        "start_ns": 1812500000,
+        "water_ng": [
+          4221433339,
+          0
+        ]
+      },
+      {
+        "end_ns": 1937500000,
+        "sediment_ng": [
+          2075812,
+          0
+        ],
+        "start_ns": 1875000000,
+        "water_ng": [
+          5440561096,
+          0
+        ]
+      },
+      {
+        "end_ns": 2000000000,
+        "sediment_ng": [
+          2331085,
+          0
+        ],
+        "start_ns": 1937500000,
+        "water_ng": [
+          6968861738,
+          0
+        ]
+      },
+      {
+        "end_ns": 2062500000,
+        "sediment_ng": [
+          2227014,
+          0
+        ],
+        "start_ns": 2000000000,
+        "water_ng": [
+          8838683188,
+          0
+        ]
+      },
+      {
+        "end_ns": 2125000000,
+        "sediment_ng": [
+          2350268,
+          0
+        ],
+        "start_ns": 2062500000,
+        "water_ng": [
+          11115178607,
+          0
+        ]
+      },
+      {
+        "end_ns": 2187500000,
+        "sediment_ng": [
+          2664431,
+          0
+        ],
+        "start_ns": 2125000000,
+        "water_ng": [
+          13798855289,
+          0
+        ]
+      },
+      {
+        "end_ns": 2250000000,
+        "sediment_ng": [
+          2633974,
+          0
+        ],
+        "start_ns": 2187500000,
+        "water_ng": [
+          16921882727,
+          0
+        ]
+      },
+      {
+        "end_ns": 2375000000,
+        "sediment_ng": [
+          11790596,
+          0
+        ],
+        "start_ns": 2250000000,
+        "water_ng": [
+          41087969904,
+          0
+        ]
+      },
+      {
+        "end_ns": 2500000000,
+        "sediment_ng": [
+          12698551,
+          0
+        ],
+        "start_ns": 2375000000,
+        "water_ng": [
+          57341506790,
+          0
+        ]
+      },
+      {
+        "end_ns": 2625000000,
+        "sediment_ng": [
+          18965796,
+          0
+        ],
+        "start_ns": 2500000000,
+        "water_ng": [
+          77756028672,
+          0
+        ]
+      },
+      {
+        "end_ns": 2750000000,
+        "sediment_ng": [
+          28299132,
+          0
+        ],
+        "start_ns": 2625000000,
+        "water_ng": [
+          102204769107,
+          0
+        ]
+      },
+      {
+        "end_ns": 2875000000,
+        "sediment_ng": [
+          28727313,
+          0
+        ],
+        "start_ns": 2750000000,
+        "water_ng": [
+          131725308370,
+          0
+        ]
+      },
+      {
+        "end_ns": 3000000000,
+        "sediment_ng": [
+          41411370,
+          0
+        ],
+        "start_ns": 2875000000,
+        "water_ng": [
+          165837482830,
+          0
+        ]
+      }
+    ]
+  },
+  "net_sediment_ng": 201841621,
+  "net_water_ng": 660204113080,
+  "one_second": {
+    "peak_interval_mean_discharge_m3_s": [
+      156656916371,
+      250000000000000
+    ],
+    "peak_interval_mean_water_kg_s": [
+      156656916371,
+      250000000000
+    ],
+    "peak_windows_ns": [
+      [
+        2000000000,
+        3000000000
+      ]
+    ],
+    "samples": [
+      {
+        "end_ns": 1000000000,
+        "sediment_ng": [
+          26113014,
+          0
+        ],
+        "start_ns": 0,
+        "water_ng": [
+          5078589561,
+          0
+        ]
+      },
+      {
+        "end_ns": 2000000000,
+        "sediment_ng": [
+          23963647,
+          3485
+        ],
+        "start_ns": 1000000000,
+        "water_ng": [
+          36308406240,
+          7810548205
+        ]
+      },
+      {
+        "end_ns": 3000000000,
+        "sediment_ng": [
+          151768445,
+          0
+        ],
+        "start_ns": 2000000000,
+        "water_ng": [
+          626627665484,
+          0
+        ]
+      }
+    ]
+  },
+  "positive": "column 6 to column 5 (zero-based)",
+  "projection_record_visits": {
+    "per_face": 119300,
+    "single_pass": 11930
+  },
+  "quarter_second": {
+    "peak_interval_mean_discharge_m3_s": [
+      371953489,
+      312500000000
+    ],
+    "peak_interval_mean_water_kg_s": [
+      371953489,
+      312500000
+    ],
+    "peak_windows_ns": [
+      [
+        2750000000,
+        3000000000
+      ]
+    ],
+    "samples": [
+      {
+        "end_ns": 250000000,
+        "sediment_ng": [
+          2082818,
+          0
+        ],
+        "start_ns": 0,
+        "water_ng": [
+          456542963,
+          0
+        ]
+      },
+      {
+        "end_ns": 500000000,
+        "sediment_ng": [
+          5879513,
+          0
+        ],
+        "start_ns": 250000000,
+        "water_ng": [
+          1041898719,
+          0
+        ]
+      },
+      {
+        "end_ns": 750000000,
+        "sediment_ng": [
+          8849305,
+          0
+        ],
+        "start_ns": 500000000,
+        "water_ng": [
+          1556129582,
+          0
+        ]
+      },
+      {
+        "end_ns": 1000000000,
+        "sediment_ng": [
+          9301378,
+          0
+        ],
+        "start_ns": 750000000,
+        "water_ng": [
+          2024018297,
+          0
+        ]
+      },
+      {
+        "end_ns": 1250000000,
+        "sediment_ng": [
+          2704867,
+          3485
+        ],
+        "start_ns": 1000000000,
+        "water_ng": [
+          3829149613,
+          7810548205
+        ]
+      },
+      {
+        "end_ns": 1500000000,
+        "sediment_ng": [
+          5028260,
+          0
+        ],
+        "start_ns": 1250000000,
+        "water_ng": [
+          4841660898,
+          0
+        ]
+      },
+      {
+        "end_ns": 1750000000,
+        "sediment_ng": [
+          7670010,
+          0
+        ],
+        "start_ns": 1500000000,
+        "water_ng": [
+          7733245569,
+          0
+        ]
+      },
+      {
+        "end_ns": 2000000000,
+        "sediment_ng": [
+          8560510,
+          0
+        ],
+        "start_ns": 1750000000,
+        "water_ng": [
+          19904350160,
+          0
+        ]
+      },
+      {
+        "end_ns": 2250000000,
+        "sediment_ng": [
+          9875687,
+          0
+        ],
+        "start_ns": 2000000000,
+        "water_ng": [
+          50674599811,
+          0
+        ]
+      },
+      {
+        "end_ns": 2500000000,
+        "sediment_ng": [
+          24489147,
+          0
+        ],
+        "start_ns": 2250000000,
+        "water_ng": [
+          98429476694,
+          0
+        ]
+      },
+      {
+        "end_ns": 2750000000,
+        "sediment_ng": [
+          47264928,
+          0
+        ],
+        "start_ns": 2500000000,
+        "water_ng": [
+          179960797779,
+          0
+        ]
+      },
+      {
+        "end_ns": 3000000000,
+        "sediment_ng": [
+          70138683,
+          0
+        ],
+        "start_ns": 2750000000,
+        "water_ng": [
+          297562791200,
+          0
+        ]
+      }
+    ]
+  },
+  "scope": "synthetic internal transect, signed interval mean",
+  "shore_commands": [
+    {
+      "level_mm": 2500,
+      "sediment_out_ng": 0,
+      "tick_ns": 0,
+      "water_in_ng": 14999900000000000,
+      "water_out_ng": 0
+    },
+    {
+      "level_mm": 0,
+      "sediment_out_ng": 0,
+      "tick_ns": 1000000000,
+      "water_in_ng": 0,
+      "water_out_ng": 7500000000000000
+    }
+  ],
+  "source_sha256": "62eba41e3472ff398ba85a327c039f04c5c7034fd9b34f0614d1e6f7c35682c0",
+  "source_transfer_records": {
+    "sediment": 5913,
+    "water": 6017
+  },
+  "substep_coast_totals": {
+    "sediment_out_ng": 0,
+    "water_in_ng": 0,
+    "water_out_ng": 0
+  },
+  "total": {
+    "end_ns": 3000000000,
+    "sediment_ng": [
+      201845106,
+      3485
+    ],
+    "start_ns": 0,
+    "water_ng": [
+      668014661285,
+      7810548205
+    ]
+  },
+  "water_density_kg_m3": 1000
+}
