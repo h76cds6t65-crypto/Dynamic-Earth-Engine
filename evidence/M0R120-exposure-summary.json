@@ -1,0 +1,75 @@
+{
+  "cost": {
+    "faster_pairs": 5,
+    "median_ratio": 0.26057423376406624,
+    "pairs_ns": [
+      {
+        "False": 159247305,
+        "True": 47747594
+      },
+      {
+        "False": 148128442,
+        "True": 43825489
+      },
+      {
+        "False": 142457036,
+        "True": 37120633
+      },
+      {
+        "False": 146478582,
+        "True": 36660004
+      },
+      {
+        "False": 149074456,
+        "True": 36987981
+      }
+    ],
+    "rows": 1869
+  },
+  "example": {
+    "binding": "fixture",
+    "cells": {
+      "farm": {
+        "cumulative": [
+          7,
+          11
+        ],
+        "ending": [
+          4,
+          4
+        ],
+        "longest": [
+          4,
+          7
+        ],
+        "ns": {
+          "ambiguous": 2,
+          "dry": 1,
+          "missing": 2,
+          "wet": 7
+        }
+      }
+    },
+    "cut_ng": 1000,
+    "end_ns": 12,
+    "start_ns": 0,
+    "threshold_mm": 1
+  },
+  "formal_W22": "NOT_RUN",
+  "historical_cells": 100,
+  "historical_missing_cell_ns": 300000000000,
+  "historical_points": 15,
+  "historical_same_tick_events": 2,
+  "historical_tests": 140,
+  "historical_window_ns": 3000000000,
+  "indexed_default": true,
+  "new_tests": 6,
+  "parent": "72aaef2813324f323c88aef51a43de05bd0f1838",
+  "raw_sha256": "ea00e9723da858976cae997e685c7688e65abf14c839b23bc6291bb7cb70f2e9",
+  "replay_identical": true,
+  "scope": "synthetic interval certificates and archived committed point observations; no inferred duration, damage, or authoritative writes",
+  "seeded_cases": 200,
+  "selected_log_sha256": "24db0fc66264caccd51fb8f355dc3d371c4208328db1fd8d7868dbefe2a9c600",
+  "selected_tests": 146,
+  "status": "PASS_BOUNDED_EXPOSURE_DIAGNOSTICS_NOT_ACTIVATED"
+}

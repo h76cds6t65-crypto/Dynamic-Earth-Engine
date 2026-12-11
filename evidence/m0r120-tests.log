@@ -1,0 +1,11 @@
+test_gap (test_m0r_exposure_time.Exposure.test_gap) ... ok
+test_invalid (test_m0r_exposure_time.Exposure.test_invalid) ... ok
+test_order_and_immutable (test_m0r_exposure_time.Exposure.test_order_and_immutable) ... ok
+test_science (test_m0r_exposure_time.Exposure.test_science) ... ok
+test_threshold_and_dry_break (test_m0r_exposure_time.Exposure.test_threshold_and_dry_break) ... ok
+test_unknown_and_zero (test_m0r_exposure_time.Exposure.test_unknown_and_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.128s
+
+OK
