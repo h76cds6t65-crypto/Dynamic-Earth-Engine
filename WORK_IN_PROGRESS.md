@@ -475,3 +475,7 @@ Commit 1a22b555e635aea5243c27ab9334f06526159a3c; four prescribed 10000-step scen
 
 # M0R101 actual fixed-grid incidence bounded WIP
 Commit d4b83208715740a30539c9e6d9def2d0385b0979; 8 water/3 exact coupled cases, 44 steps per arm, candidate replay matched, 125/125 selected tests. Max water10240 cells16512 faces, exact640 cells1056 faces. Exact solid residual zero, max CFL .10749318870976335. Candidate warm n32 water1/3 faster, median255.720->274.610ms; exact n12 2/3 faster,1147.510->1121.862ms; heap increased in both measured cases. No adoption. n16 exact baseline coupled+serialization ~85.83% elapsed, advance .38%. Larger ledgers reproduced from source and hashes, not separately archived. Eleven new public files match Git blobs; 1601 manifest retains1590 prior lines, no deletion. Archive870 files/869 checks byte-identical library readback. Next M0R102 bounded equal-scope canonical serialization diagnosis, no repeat incidence/rounding, rotate if no new evidence. All historical blockers and M0R34 latest_verified preserved.
+
+
+## 2026-12-11 全球效能與可演化自然長期研究
+使用者確認保留大氣/氣候/水文/侵蝕/地質及全部預定自然文明現象，允許研究物理降階、動態多精度、事件驅動及全引擎優化。先讀 [PLANET_PERFORMANCE_POLICY.md](PLANET_PERFORMANCE_POLICY.md) 與 [PLANET_PERFORMANCE_SCENARIOS.json](PLANET_PERFORMANCE_SCENARIOS.json)：基準86.4h/年、假想成本53.9/15.9/30.2%、25%額外開銷、五組假想120.77/47.34/31.71/12.08/6.69分鐘/年；快速5–15分鐘、高擬真30–120分鐘、研究不限時，全部 NOT_BENCHMARKED。保留自主權威、相機獨立、守恆、原驗收、60/30/10及暫緩回訪。M0R102 下一步、M0R101 WIP、M0R34 latest_verified 不變；未實作或放行。

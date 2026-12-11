@@ -4578,5 +4578,22 @@
       "published_commit": "e0bbab63a8d215a8adc94e6dd2299b362cc7b9f3"
     },
     "published_commit": "17b27e39c21ce7ea1c90c85de62e9b10d7b1ebfd"
+  },
+  "planet_performance_policy": {
+    "status": "USER_APPROVED_DIRECTION_HYPOTHETICAL_NOT_BENCHMARKED",
+    "date": "2026-12-11",
+    "document": "PLANET_PERFORMANCE_POLICY.md",
+    "scenarios": "PLANET_PERFORMANCE_SCENARIOS.json",
+    "preserve_natural_phenomena": true,
+    "fast_strategy_target_min_per_year": [
+      5,
+      15
+    ],
+    "high_fidelity_target_min_per_year": [
+      30,
+      120
+    ],
+    "research_runtime_limit": null,
+    "does_not_change_next_or_verified": true
   }
 }

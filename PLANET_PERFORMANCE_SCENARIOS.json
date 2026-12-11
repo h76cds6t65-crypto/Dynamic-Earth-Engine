@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "date": "2026-12-11",
+  "status": "HYPOTHETICAL_NOT_BENCHMARKED",
+  "baseline": {
+    "hours_per_simulated_year": 86.4,
+    "minutes_per_simulated_year": 5184,
+    "days_per_simulated_year": 365,
+    "cost_fractions": {
+      "atmosphere_climate": 0.539,
+      "hydrology_morphodynamics": 0.159,
+      "other": 0.302
+    },
+    "already_assumes_partial_optimization": true,
+    "hardware_assumption": "same hypothetical 8–16 CPU-core desktop; GPU model and availability unspecified",
+    "not_measured": true
+  },
+  "added_relative_overhead": 0.25,
+  "formula": "minutes = 5184 * (0.539/a + 0.159/w + 0.302/o) * 1.25; overhead is scenario assumption, not measured; do not double count",
+  "scenarios": [
+    {
+      "name": "高效能完整模型",
+      "assumed_speedup": {
+        "atmosphere_climate": 100,
+        "hydrology_morphodynamics": 50,
+        "other": 30
+      },
+      "minutes_per_simulated_year": 120.76560000000002,
+      "overall_speedup": 42.92613128241816,
+      "seconds_per_simulated_day": 19.8518794520548,
+      "hours_per_simulated_century": 201.276
+    },
+    {
+      "name": "多層降階模型",
+      "assumed_speedup": {
+        "atmosphere_climate": 200,
+        "hydrology_morphodynamics": 100,
+        "other": 100
+      },
+      "minutes_per_simulated_year": 47.336400000000005,
+      "overall_speedup": 109.51403148528404,
+      "seconds_per_simulated_day": 7.78132602739726,
+      "hours_per_simulated_century": 78.894
+    },
+    {
+      "name": "深度多尺度優化",
+      "assumed_speedup": {
+        "atmosphere_climate": 500,
+        "hydrology_morphodynamics": 200,
+        "other": 100
+      },
+      "minutes_per_simulated_year": 31.70664,
+      "overall_speedup": 163.49887594522787,
+      "seconds_per_simulated_day": 5.212050410958904,
+      "hours_per_simulated_century": 52.8444
+    },
+    {
+      "name": "成熟高效演化假設",
+      "assumed_speedup": {
+        "atmosphere_climate": 1000,
+        "hydrology_morphodynamics": 500,
+        "other": 300
+      },
+      "minutes_per_simulated_year": 12.07656,
+      "overall_speedup": 429.2613128241817,
+      "seconds_per_simulated_day": 1.9851879452054795,
+      "hours_per_simulated_century": 20.127599999999997
+    },
+    {
+      "name": "長期突破假設",
+      "assumed_speedup": {
+        "atmosphere_climate": 2000,
+        "hydrology_morphodynamics": 1000,
+        "other": 500
+      },
+      "minutes_per_simulated_year": 6.6906,
+      "overall_speedup": 774.818401937046,
+      "seconds_per_simulated_day": 1.0998246575342465,
+      "hours_per_simulated_century": 11.151
+    }
+  ],
+  "targets": {
+    "fast_strategy": {
+      "minutes_per_year": [
+        5,
+        15
+      ],
+      "required_total_speedup": [
+        345.6,
+        1036.8
+      ]
+    },
+    "high_fidelity": {
+      "minutes_per_year": [
+        30,
+        120
+      ],
+      "required_total_speedup": [
+        43.2,
+        172.8
+      ]
+    },
+    "research": {
+      "fixed_runtime_limit": null
+    }
+  },
+  "actual_planet_benchmark": null,
+  "adopted_reduced_models": [],
+  "runtime_activation": "NOT_ACTIVATED",
+  "verified_commit": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
+  "wip_commit": "d4b83208715740a30539c9e6d9def2d0385b0979",
+  "next_unchanged": "M0R102 T07 bounded equal-output exact ledger serialization profiling; test canonical encoder optimization only if concrete benefit, no quantization or incidence variant repeats. If no robust benefit or new evidence, rotate to independent next work per original dependencies. No runtime or formal OPT."
+}
