@@ -1,0 +1,56 @@
+{
+  "cost": {
+    "faster_pairs": 3,
+    "median_ratio": 0.997924634224875,
+    "pairs_ns": [
+      {
+        "False": 33197497,
+        "True": 35747737
+      },
+      {
+        "False": 22465941,
+        "True": 19314259
+      },
+      {
+        "False": 18767502,
+        "True": 21523303
+      },
+      {
+        "False": 20851746,
+        "True": 20808471
+      },
+      {
+        "False": 20645344,
+        "True": 18639558
+      }
+    ]
+  },
+  "explicit_steps": 4,
+  "floating_freeze_depth_nm": [
+    0,
+    1
+  ],
+  "formal_W12": "NOT_RUN",
+  "heat_residual_nj": 0,
+  "historical_tests": 146,
+  "land_drain_depth_nm": [
+    1000000,
+    1
+  ],
+  "land_melt_only_depth_nm": [
+    0,
+    1
+  ],
+  "melt_both_latent_nj": 668000000000000,
+  "new_tests": 6,
+  "parent": "107a5d8f9106227558c78daf359ed14384e96a86",
+  "raw_sha256": "fbaedc6eddb79b2e44e3c4152b96f28c7a9ff0137cd9b491767a5341f50b2681",
+  "replay_identical": true,
+  "scope": "four separate ideal pure-water reservoirs at phase temperature, prescribed signed heat and drainage; no real ice dynamics, salinity, sea-level authority or runtime",
+  "seeded_cases": 200,
+  "selected_log_sha256": "6fbc2bfdd8b849c4e5ce5f42cbc2e9c741681682bb07d92ac341798a9afb96b5",
+  "selected_tests": 152,
+  "speed_adopted": false,
+  "status": "PASS_BOUNDED_PURE_WATER_PHASE_NOT_ACTIVATED",
+  "water_residual_ng": 0
+}

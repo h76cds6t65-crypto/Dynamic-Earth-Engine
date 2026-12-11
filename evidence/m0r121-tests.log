@@ -1,0 +1,11 @@
+test_finite_and_signed_unused (test_m0r_cryosphere.Cryosphere.test_finite_and_signed_unused) ... ok
+test_four_pairs_and_reversal (test_m0r_cryosphere.Cryosphere.test_four_pairs_and_reversal) ... ok
+test_immutable_rational (test_m0r_cryosphere.Cryosphere.test_immutable_rational) ... ok
+test_invalid (test_m0r_cryosphere.Cryosphere.test_invalid) ... ok
+test_no_same_window_spend_or_competing (test_m0r_cryosphere.Cryosphere.test_no_same_window_spend_or_competing) ... ok
+test_science (test_m0r_cryosphere.Cryosphere.test_science) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.019s
+
+OK
