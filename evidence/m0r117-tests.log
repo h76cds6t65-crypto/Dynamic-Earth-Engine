@@ -1,0 +1,11 @@
+test_domain_and_order (test_m0r_aquifer.Aquifer.test_domain_and_order) ... ok
+test_equal_head_and_reverse (test_m0r_aquifer.Aquifer.test_equal_head_and_reverse) ... ok
+test_offset_and_quantum (test_m0r_aquifer.Aquifer.test_offset_and_quantum) ... ok
+test_overdraw_and_no_same_step_spend (test_m0r_aquifer.Aquifer.test_overdraw_and_no_same_step_spend) ... ok
+test_science (test_m0r_aquifer.Aquifer.test_science) ... ok
+test_stability (test_m0r_aquifer.Aquifer.test_stability) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.020s
+
+OK

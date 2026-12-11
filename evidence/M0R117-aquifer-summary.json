@@ -1,0 +1,52 @@
+{
+  "convergence_steps": 70,
+  "cost": {
+    "faster_pairs": 4,
+    "median_ratio": 0.9310990487586431,
+    "pairs_ns": [
+      {
+        "False": 45126762,
+        "True": 42849478
+      },
+      {
+        "False": 34998551,
+        "True": 27938245
+      },
+      {
+        "False": 23307112,
+        "True": 24101971
+      },
+      {
+        "False": 23326572,
+        "True": 21719349
+      },
+      {
+        "False": 21124962,
+        "True": 18694888
+      }
+    ]
+  },
+  "dt_ns": [
+    1000000000,
+    500000000,
+    250000000
+  ],
+  "explicit_fixture": 1,
+  "fixture_end_a_ng": 80000000000000,
+  "historical_tests": 122,
+  "new_tests": 6,
+  "normalized_errors": [
+    0.02796110083661276,
+    0.013758628645979426,
+    0.006823126671246094
+  ],
+  "parent": "63c65605d8dda2cddb5f6e254f883ee1d2f087d5",
+  "raw_sha256": "0eb46e3f5320cf7821048a57d4faa135613681e65765d2d0bc29098475e6b539",
+  "replay_identical": true,
+  "scope": "fixed linear storage/head relation and saturated lumped hydraulic conductivity; partial W06 fixture only, no groundwater geology or authoritative runtime",
+  "seeded_cases": 200,
+  "selected_tests": 128,
+  "speed_adopted": false,
+  "status": "PASS_BOUNDED_LUMPED_DARCY_NOT_ACTIVATED",
+  "water_residual_ng": 0
+}
