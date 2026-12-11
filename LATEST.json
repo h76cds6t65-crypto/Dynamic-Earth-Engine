@@ -4712,5 +4712,16 @@
     ],
     "research_runtime_limit": null,
     "does_not_change_next_or_verified": true
+  },
+  "roadmap_631": {
+    "document": "ROADMAP_631.md",
+    "status": "USER_APPROVED_DIRECTION",
+    "date": "2026-12-11",
+    "allocation": {
+      "physics": 60,
+      "micro_world_map": 30,
+      "tools": 10
+    },
+    "next_unchanged": true
   }
 }

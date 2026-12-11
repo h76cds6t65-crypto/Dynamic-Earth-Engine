@@ -160,3 +160,6 @@
 
 
 2026-12-11 M0R103 恢復與並行驗證：原有單斷面分支 0966ffb 已存在但舊 handoff 未登記；原封存 892 checks 及7份新增公開 blob 核對吻合，保留為 canonical WIP。另一輪從同一 M0R102 父節點獨立完成18斷面/1116時間窗/151選定測試，保存為 wip/m0r-103-transect-crosscheck（7a56895）及獨立封存，8份公開 blob 核對吻合。兩分支原始斷面/方向/峰值定義不同，不合併、不互相疊加 ZIP；詳見 LATEST.json work_in_progress.parallel_crosscheck。下一輪以 canonical M103 接續 M0R104 固定深度閾值濕地/淹水範圍觀測；可引用補驗但不重複開發。所有原始門檻及效能目標未改，M0R34 latest_verified 不變。
+
+
+2026-12-11 使用者認可 631 清楚路線圖，見 [ROADMAP_631.md](ROADMAP_631.md)。下一批十個候選工作包（6物理/3地圖/1工具）按依賴及新證據調整，非工時或硬性編號；M0R104仍為下一步，原門檻、效能章程及M0R34/M0R103指標不變。

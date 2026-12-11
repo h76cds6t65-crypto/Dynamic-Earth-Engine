@@ -31,3 +31,6 @@ CAMERA_INDEPENDENT_EVOLUTION.md 為長期工程原則，與原 v0.11 40/78、OPT
 
 ## 2026-12-11 全球效能與可演化自然長期研究
 使用者確認保留大氣/氣候/水文/侵蝕/地質及全部預定自然文明現象，允許研究物理降階、動態多精度、事件驅動及全引擎優化。先讀 [PLANET_PERFORMANCE_POLICY.md](PLANET_PERFORMANCE_POLICY.md) 與 [PLANET_PERFORMANCE_SCENARIOS.json](PLANET_PERFORMANCE_SCENARIOS.json)：基準86.4h/年、假想成本53.9/15.9/30.2%、25%額外開銷、五組假想120.77/47.34/31.71/12.08/6.69分鐘/年；快速5–15分鐘、高擬真30–120分鐘、研究不限時，全部 NOT_BENCHMARKED。保留自主權威、相機獨立、守恆、原驗收、60/30/10及暫緩回訪。M0R102 下一步、M0R101 WIP、M0R34 latest_verified 不變；未實作或放行。
+
+
+2026-12-11 使用者認可 631 清楚路線圖，見 [ROADMAP_631.md](ROADMAP_631.md)。下一批十個候選工作包（6物理/3地圖/1工具）按依賴及新證據調整，非工時或硬性編號；M0R104仍為下一步，原門檻、效能章程及M0R34/M0R103指標不變。
