@@ -18,3 +18,6 @@ M34 latest_verified，M118 WIP 3213efc2715c97a5a7f5f9c441207f4e0500574f。M104�
 ## 原則
 六物理（含耦合）、三地圖、一工具僅為工作包示例，非時間比例。W04行星板塊與水動力W04不同；前者不被後者局部研究解除。M1 FAIL、M2未准入、E299 BLOCKED、331 E/13 PLAY NOT_RUN、DEM BLOCKED_NETWORK、W06/E132 W13/E139 NOT_RUN、普通雨/暴雨與設施退役NOT_RUN、T04 FAIL、T06 BLOCKED全部保留。正式驗收前不啟用runtime。先正確再測量優化；同一門檻三次有效嘗試仍失敗須暫緩，除非新證據。下一步僅為使用者確認和選擇，不執行新物理；不動main、不強推、不付費算力。
 參照：原v0.11 30_W01–W30（30_Planetary_Physics_and_Life.md）、66/67/79、ROADMAP_631.md、BLOCKER_ROTATION_POLICY.md、ASSET_LIFECYCLE_RETIREMENT.md、PLANET_PERFORMANCE_POLICY.md。以上是有限工作盤點，非完整規格覆蓋稽核。
+
+
+2026-12-11 使用者要求繼續確立的順序，開始本批第1項。M119離線跨owner契約候選已實跑並保存本地封存（非正式放行）；時間/單位/語義阻斷見 docs/m0r119_exchange_review.md。發布核對後轉第2項W22暴露時間，不反覆調水循環或把候選拼接成權威物理。其餘工作包仍依證據與相依性調整。
