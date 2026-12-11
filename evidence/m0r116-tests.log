@@ -1,0 +1,11 @@
+test_competing_water (test_m0r_solute.Solute.test_competing_water) ... ok
+test_dry_no_early_transport (test_m0r_solute.Solute.test_dry_no_early_transport) ... ok
+test_evaporation_and_residue (test_m0r_solute.Solute.test_evaporation_and_residue) ... ok
+test_order_immutable_and_fraction (test_m0r_solute.Solute.test_order_immutable_and_fraction) ... ok
+test_science (test_m0r_solute.Solute.test_science) ... ok
+test_start_partition_and_invalid (test_m0r_solute.Solute.test_start_partition_and_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.033s
+
+OK

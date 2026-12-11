@@ -1,0 +1,48 @@
+{
+  "basin_initial_tracer_pmol": 8000000000000,
+  "basin_land_water_ng": 7000000000000,
+  "basin_soil_dissolved_pmol": 3200000000000,
+  "basin_surface_dissolved_pmol": 3000000000000,
+  "basin_surface_residue_pmol": 1800000000000,
+  "coast_mask_cases": 7,
+  "cost": {
+    "integer_faster": 3,
+    "integer_vs_fraction_median": 0.9708408703512852,
+    "pairs_ns": [
+      {
+        "False": 52291363,
+        "True": 53861930
+      },
+      {
+        "False": 59399234,
+        "True": 46604433
+      },
+      {
+        "False": 38318790,
+        "True": 46511532
+      },
+      {
+        "False": 35685904,
+        "True": 34377402
+      },
+      {
+        "False": 43047995,
+        "True": 53151765
+      }
+    ]
+  },
+  "energy_residual_nj": 0,
+  "explicit_steps": 6,
+  "historical_tests": 116,
+  "new_tests": 6,
+  "parent": "2f0b0fcd9c9657b3f0b60cbdd466d8059dfe7e4a",
+  "raw_sha256": "7a986eb63d6f4eb3b207727af60c5ef502409389b7035a4665a7186d4e690100",
+  "replay_identical": true,
+  "scope": "single synthetic nonvolatile tracer, prescribed solubility, separate fixed coast mask check; no chemistry, no dynamic coast-solute coupling, W13/E139 NOT_RUN",
+  "seeded_cases": 200,
+  "selected_tests": 122,
+  "speed_adopted": false,
+  "status": "PASS_BOUNDED_NONVOLATILE_TRACER_NOT_ACTIVATED",
+  "tracer_residual_pmol": 0,
+  "water_residual_ng": 0
+}
