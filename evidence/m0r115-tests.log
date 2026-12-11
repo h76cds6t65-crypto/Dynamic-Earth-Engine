@@ -1,0 +1,11 @@
+test_competition (test_m0r_water_cycle.WaterCycle.test_competition) ... ok
+test_dry_and_delay (test_m0r_water_cycle.WaterCycle.test_dry_and_delay) ... ok
+test_energy_capacity_and_floor (test_m0r_water_cycle.WaterCycle.test_energy_capacity_and_floor) ... ok
+test_invalid (test_m0r_water_cycle.WaterCycle.test_invalid) ... ok
+test_order_and_immutable (test_m0r_water_cycle.WaterCycle.test_order_and_immutable) ... ok
+test_science (test_m0r_water_cycle.WaterCycle.test_science) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.014s
+
+OK

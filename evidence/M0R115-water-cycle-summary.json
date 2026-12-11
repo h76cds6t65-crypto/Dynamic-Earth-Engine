@@ -1,0 +1,44 @@
+{
+  "cost": {
+    "integer_faster": 5,
+    "integer_vs_fraction_median": 0.7952592644559111,
+    "pairs_ns": [
+      {
+        "False": 15989676,
+        "True": 77565169
+      },
+      {
+        "False": 15915433,
+        "True": 20012886
+      },
+      {
+        "False": 15798827,
+        "True": 18015302
+      },
+      {
+        "False": 15670712,
+        "True": 21149486
+      },
+      {
+        "False": 15092337,
+        "True": 17637400
+      }
+    ]
+  },
+  "energy_residual_nj": 0,
+  "evaporation_ng": 3000000000000,
+  "explicit_basin_steps": 2,
+  "historical_tests": 110,
+  "integer_default": true,
+  "land_end_ng": 7000000000000,
+  "latent_used_nj": 7500000000000000,
+  "new_tests": 6,
+  "parent": "a764e319b23ca74f0aeffc50c4d8bec354bc50ce",
+  "raw_sha256": "3fea4a78dd438b2ac2cac6d344e21a718d399ece58e875d828ac36d13338084b",
+  "replay_identical": true,
+  "scope": "prescribed finite stocks and rates; water-only partial W13 fixture, no solute/sea-connectivity test, temperature or coupled atmospheric circulation; no formal gate or runtime",
+  "seeded_cases": 200,
+  "selected_tests": 116,
+  "status": "PASS_BOUNDED_WATER_ENERGY_EXCHANGE_NOT_ACTIVATED",
+  "water_residual_ng": 0
+}
