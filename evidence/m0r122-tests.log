@@ -1,0 +1,11 @@
+test_duplicate_and_owner (test_m0r_chemistry.Chemistry.test_duplicate_and_owner) ... ok
+test_energy_and_overflow (test_m0r_chemistry.Chemistry.test_energy_and_overflow) ... ok
+test_immutable_and_sparse (test_m0r_chemistry.Chemistry.test_immutable_and_sparse) ... ok
+test_same_window_and_competition (test_m0r_chemistry.Chemistry.test_same_window_and_competition) ... ok
+test_science (test_m0r_chemistry.Chemistry.test_science) ... ok
+test_unbalanced_even_unused (test_m0r_chemistry.Chemistry.test_unbalanced_even_unused) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.158s
+
+OK

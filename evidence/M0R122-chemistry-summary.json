@@ -1,0 +1,54 @@
+{
+  "cost": {
+    "faster_pairs": 3,
+    "median_ratio": 0.7441917302704011,
+    "pairs_ns": [
+      {
+        "False": 235728435,
+        "True": 239401203
+      },
+      {
+        "False": 279615063,
+        "True": 178357408
+      },
+      {
+        "False": 230563113,
+        "True": 171583162
+      },
+      {
+        "False": 278534854,
+        "True": 175044343
+      },
+      {
+        "False": 231691803,
+        "True": 301103055
+      }
+    ]
+  },
+  "element_residual_pmol": {
+    "C": 0,
+    "Fe": 0,
+    "H": 0,
+    "N": 0,
+    "O": 0,
+    "P": 0,
+    "S": 0
+  },
+  "energy_residual_nj": 0,
+  "explicit_batches": 3,
+  "explicit_events": 6,
+  "formal_W16": "NOT_RUN",
+  "historical_tests": 152,
+  "initial_failure_log_sha256": "b981756ab2e914a32a7b5be38eabb3cbdb515d99cad8ee22f3e47985a0d1b9b4",
+  "new_tests": 6,
+  "parent": "11796bbd7da82353ee485b41097e7466b3692bbd",
+  "raw_sha256": "d8649f6e7b5048179bcb4c562b94a5eb320e0991bf3bffca5f100b31cb49e9e0",
+  "replay_identical": true,
+  "scope": "prescribed neutral species, symbolic carbohydrate, synthetic signed energy and same-species transfer; no kinetics, real biomass, pH, phase equilibrium, thermochemistry, or authority",
+  "seeded_batches": 200,
+  "seeded_events": 4000,
+  "selected_log_sha256": "12f48c168933e447adf69974292e3030dd6571bd90cb2624e924e949797088db",
+  "selected_tests": 158,
+  "speed_adopted": false,
+  "status": "PASS_BOUNDED_STOICHIOMETRIC_LEDGER_NOT_ACTIVATED"
+}
