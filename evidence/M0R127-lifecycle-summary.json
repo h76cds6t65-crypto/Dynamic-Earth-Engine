@@ -1,0 +1,60 @@
+{
+  "asset_records": 1337,
+  "cases": 200,
+  "cost": {
+    "faster_pairs": 5,
+    "median_ratio": 0.6278802346801889,
+    "pairs_ns": [
+      {
+        "False": 365221095,
+        "True": 198603309
+      },
+      {
+        "False": 284766943,
+        "True": 178799535
+      },
+      {
+        "False": 284806122,
+        "True": 247124876
+      },
+      {
+        "False": 303388701,
+        "True": 178378662
+      },
+      {
+        "False": 305499343,
+        "True": 195421477
+      }
+    ],
+    "screen": true
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+  },
+  "explicit_queries": 4,
+  "historical_frames": 11,
+  "historical_lifecycle": "UNKNOWN",
+  "historical_projects": 19,
+  "historical_registered_cells": 60,
+  "parent": "9c36e6ae6b6078c270e6386d6906e6ab49a712ff",
+  "retained_observations": 6373,
+  "scope": "synthetic explicit observations and historical registry-only; no real damage, authority, material transfer or retirement savings",
+  "screen": "PASS_BOUNDED_READ_ONLY_LIFECYCLE_NOT_ACTIVATED",
+  "sha256": {
+    "docs/m0r127_lifecycle_protocol.md": "40b46dbb7b8fda7a2c783adbfd12bf83a3affc7857f2c739655191fd73b0759e",
+    "docs/m0r127_lifecycle_review.md": "9fa82c8e32b8d23a815ca6f80341df8056aa3aa31abe5cf1271d7d1574b0eea3",
+    "evidence/M0R127-lifecycle-cost.json": "cc2202df45131cabf2bad1a0e001ef87982bd1b22a5e24ea1a99832f872a514f",
+    "evidence/M0R127-lifecycle.json": "b1503adbac44684d8c506eb65ffb2e73e9e0d65f3703074a953c5fd487bc810d",
+    "evidence/m0r127-dependency.log": "96bfed81ca138fe436297e1bf33ac1cb9d21c749e5bbd068db77fc2fecea8d92",
+    "evidence/m0r127-tests.log": "fe7c5c6810aa2f19af06ee2d93499f9d3b53028feaf97b76700e300f00c9d7a3",
+    "src/facility_lifecycle_candidate.py": "4e41704ef7b8452afdfb42686b11658cd049c4f37f3e6784d1c3f5d16fe06dfa",
+    "tests/test_m0r127_lifecycle.py": "a2a6d4e607036a1b59a0edeb48ecaea267e82ac5588233cb8124f6b3a4ee0a3d",
+    "tools/experiment_m0r127_lifecycle.py": "a66cc20d44eda28db41e0d950b51ddda465fec78bf52e61ad13d5d5d5c37f02f"
+  },
+  "tests": {
+    "dependency": 39,
+    "new": 10,
+    "total": 49
+  }
+}

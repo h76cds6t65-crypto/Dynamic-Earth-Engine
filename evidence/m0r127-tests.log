@@ -1,0 +1,15 @@
+test_bad_pin (test_m0r127_lifecycle.Lifecycle.test_bad_pin) ... ok
+test_duplicate_position (test_m0r127_lifecycle.Lifecycle.test_duplicate_position) ... ok
+test_duplicates (test_m0r127_lifecycle.Lifecycle.test_duplicates) ... ok
+test_explicit (test_m0r127_lifecycle.Lifecycle.test_explicit) ... ok
+test_exposure_binding (test_m0r127_lifecycle.Lifecycle.test_exposure_binding) ... ok
+test_foreign (test_m0r127_lifecycle.Lifecycle.test_foreign) ... ok
+test_no_mutation (test_m0r127_lifecycle.Lifecycle.test_no_mutation) ... ok
+test_no_physical_removal (test_m0r127_lifecycle.Lifecycle.test_no_physical_removal) ... ok
+test_retired_cannot_reopen (test_m0r127_lifecycle.Lifecycle.test_retired_cannot_reopen) ... ok
+test_science (test_m0r127_lifecycle.Lifecycle.test_science) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.444s
+
+OK
