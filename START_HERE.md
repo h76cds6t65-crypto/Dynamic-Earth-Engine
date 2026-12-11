@@ -1,6 +1,10 @@
 # Dynamic Earth Engine — 開發接續入口
 固定公開入口：https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/handoff
 
+## 必讀：分段執行及中斷恢復
+
+使用者已確認 [小步實作、分段驗收與持久化接續章程](INCREMENTAL_EXECUTION_POLICY.md)。每輪先按章程限制上下文、分段實作與測試、即時保存、先正確後優化、適時輪轉及分段發布；不得以減少工具工作量為由省略完整性或科學驗收。當前工作仍以 LATEST.json 頂層 next 為準。
+
 ## 從完整版本接回正在研究的版本
 
 先打開同一個 `handoff` 提交的 [LATEST.json](LATEST.json)。`latest_verified` 指向完整基線，`work_in_progress` 指向最新已發布研究，頂層 `next` 是目前下一步。舊 `local_checkpoint` 的下一步按當時狀態解讀。

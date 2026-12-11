@@ -34,3 +34,7 @@ CAMERA_INDEPENDENT_EVOLUTION.md 為長期工程原則，與原 v0.11 40/78、OPT
 
 
 2026-12-11 使用者認可 631 清楚路線圖，見 [ROADMAP_631.md](ROADMAP_631.md)。下一批十個候選工作包（6物理/3地圖/1工具）按依賴及新證據調整，非工時或硬性編號；M0R104仍為下一步，原門檻、效能章程及M0R34/M0R103指標不變。
+
+
+## 使用者確認：小步實作與分段驗收
+新增長期必讀章程 [INCREMENTAL_EXECUTION_POLICY.md](INCREMENTAL_EXECUTION_POLICY.md)，規範最小必要上下文、分段實作、分批測試、先正確後優化、即時持久化、無效時輪轉、分段發布與預期父提交校驗。此為工程執行方法補充，不改原始 v0.11、OPT01–10、631、科學驗收、歷史阻斷或目標。當前順序仍依 handoff 的 LATEST.json 頂層 next。
