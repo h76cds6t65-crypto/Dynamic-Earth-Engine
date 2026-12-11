@@ -4506,6 +4506,7 @@
     }
   },
   "local_checkpoint": {
+    "next_scope": "HISTORICAL_AT_CHECKPOINT_CREATION: the M0R99 publication and M0R100 follow-up described in this object are complete. Use top-level next for current work.",
     "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
     "version": "M0R99-T07-quantum",
     "parent_wip": "c418e1598c2ba362bcf3a941835ffa1f4203d030",
