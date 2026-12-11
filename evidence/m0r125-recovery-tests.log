@@ -1,0 +1,15 @@
+test_bad_band (test_m0r125_subsurface.Subsurface.test_bad_band) ... ok
+test_bad_rows (test_m0r125_subsurface.Subsurface.test_bad_rows) ... ok
+test_binding (test_m0r125_subsurface.Subsurface.test_binding) ... ok
+test_historical_unknown (test_m0r125_subsurface.Subsurface.test_historical_unknown) ... ok
+test_invalid_support (test_m0r125_subsurface.Subsurface.test_invalid_support) ... ok
+test_no_synthetic_to_historical (test_m0r125_subsurface.Subsurface.test_no_synthetic_to_historical) ... ok
+test_render (test_m0r125_subsurface.Subsurface.test_render) ... ok
+test_science (test_m0r125_subsurface.Subsurface.test_science) ... ok
+test_unknown_vs_zero (test_m0r125_subsurface.Subsurface.test_unknown_vs_zero) ... ok
+test_zoom_return (test_m0r125_subsurface.Subsurface.test_zoom_return) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.610s
+
+OK

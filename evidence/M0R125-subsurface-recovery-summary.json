@@ -1,0 +1,116 @@
+{
+  "cost": {
+    "final": {
+      "faster_pairs": 5,
+      "median_ratio": 0.4289660820807321,
+      "pairs_ns": [
+        {
+          "False": 178162638,
+          "True": 98388725
+        },
+        {
+          "False": 286947807,
+          "True": 92424026
+        },
+        {
+          "False": 203355959,
+          "True": 87232809
+        },
+        {
+          "False": 177810108,
+          "True": 86735722
+        },
+        {
+          "False": 297454767,
+          "True": 92108151
+        }
+      ],
+      "screen": true
+    },
+    "initial": {
+      "faster_pairs": 5,
+      "median_ratio": 0.5001865242304054,
+      "pairs_ns": [
+        {
+          "False": 168691904,
+          "True": 133228369
+        },
+        {
+          "False": 310862391,
+          "True": 91827718
+        },
+        {
+          "False": 205033943,
+          "True": 118131327
+        },
+        {
+          "False": 171602370,
+          "True": 85833193
+        },
+        {
+          "False": 274841500,
+          "True": 92046858
+        }
+      ],
+      "screen": true
+    },
+    "recheck": {
+      "faster_pairs": 5,
+      "median_ratio": 0.32327778843018584,
+      "pairs_ns": [
+        {
+          "False": 167168483,
+          "True": 127873250
+        },
+        {
+          "False": 289246086,
+          "True": 91077247
+        },
+        {
+          "False": 406985925,
+          "True": 85193016
+        },
+        {
+          "False": 172646523,
+          "True": 91290397
+        },
+        {
+          "False": 258241036,
+          "True": 83483591
+        }
+      ],
+      "screen": true
+    }
+  },
+  "evidence_sha256": {
+    "evidence/M0R125-cost-final.json": "3bf25f4d95f18c84a3cfbbc8c70d9641e572a58566b2f3d40479c41ae1df4f00",
+    "evidence/M0R125-cost-recheck.json": "82f120063b94a41d98f08161190b0aec3c5ab27a4bf55b0f88282ae72660f39f",
+    "evidence/M0R125-cost.json": "bc561195e29b566a5b37d68083ee7ce1f611f9092995c74c494a87e815616a41",
+    "evidence/M0R125-subsurface.json": "dd9a7f4a8daf9b4b1e21f68ce66c7c5a5202ad6bf3c385650ad175f05e359467",
+    "evidence/M0R125-subsurface.svg": "f6c3e8c103eb5ded0baef46b05f7b8c2e9869665a9b18dbbed1f8db3ed7af301",
+    "evidence/m0r125-initial-failure.log": "086a43ca938d41318985fb29b58dce52bbe287ec3b57943c9875a4ce7c1e85e2",
+    "evidence/m0r125-recovery-tests.log": "d177be7f06c19c6d08abd5a6e185caec3f8806eddf74c0ac1a9edfec838e26d2",
+    "evidence/m0r125-regression-a.log": "582a9f32a3ceece2e3adb8ae2c32660845d487504bdd0ca9222ad39c8f68567b",
+    "evidence/m0r125-regression-a1.log": "7f5a4a22f30a05616d7a282ff9a9743114e62556afd24cbe75735a6b9e587741",
+    "evidence/m0r125-regression-a2.log": "6a05fc5deecf99fdd1c41a0e8a2474219c725ad38d5b4de6b20a51ac0460ce31",
+    "evidence/m0r125-regression-b1.log": "d6a47c5ac74f35c1d184ed8d8b03a37ec1043470fcc2c02435d6e48db8d86bc6",
+    "evidence/m0r125-regression-b2.log": "f1d9e752b480b68949795b60e317771324945a4c51a981a656af15b3156d4dae",
+    "evidence/m0r125-tests.log": "48c9de81350c52e21def071ea0ccb62493dc932f07a6fbe3fef85e5a52bb84cd"
+  },
+  "historical_blocks": 3354,
+  "historical_frames": 26,
+  "historical_projections": 78,
+  "historical_subsurface_known_area_mm2": 0,
+  "indexed_default": true,
+  "parent": "4eb880046846b47b573e877a325b153c3cfe571b",
+  "raw_sha256": "dd9a7f4a8daf9b4b1e21f68ce66c7c5a5202ad6bf3c385650ad175f05e359467",
+  "scope": "local Cartesian read-only, independent synthetic underground; no actual geological evidence or runtime",
+  "screen": "PASS_BOUNDED_READ_ONLY_LAYER_DIAGNOSTICS_NOT_ACTIVATED",
+  "svg_sha256": "f6c3e8c103eb5ded0baef46b05f7b8c2e9869665a9b18dbbed1f8db3ed7af301",
+  "synthetic_cases": 200,
+  "tests": {
+    "historical": 170,
+    "new": 10,
+    "passed": 180
+  }
+}
