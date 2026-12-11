@@ -5417,7 +5417,7 @@
     },
     "next": "M0R123 candidate: batch2 item5 W27/OPT representative workload profiling. Reuse existing performance and ledger encoders, audit same-scope reference, measure full receipt/time/memory/serialization/storage costs across fixed representative workloads; select optimization only for identical results and predeclared benefit. No fabricated global runtime speed or formal W27 admission. Preserve all original gates, no main/force/runtime/paid compute."
   },
-  "next": "M0R123 candidate: batch2 item5 W27/OPT representative workload profiling. Reuse existing performance and ledger encoders, audit same-scope reference, measure full receipt/time/memory/serialization/storage costs across fixed representative workloads; select optimization only for identical results and predeclared benefit. No fabricated global runtime speed or formal W27 admission. Preserve all original gates, no main/force/runtime/paid compute.",
+  "next": "Restore and publish M0R123 local checkpoint: verify M34 base, M122 and M123 cumulative supplements outer/inner checks, compare 14 new files (two zero-length initial timeout outputs retained), publish source/tests/protocol/review/summary and complete raw profile/test evidence as appropriate with archive Git blob and public manifest readback. No repeated gzip tuning: level3 NOT_ADOPTED. Then batch2 item6 W05/W15 weathering and soil stock audit; reuse existing sediment/soil/chemistry ledgers, finite source mass/element transformation and volume-density mapping only if justified, isolate from unadmitted chemistry and terrain feedback. If no distinct evidence, contract-only or rotate. Preserve all original gates, no main/force/runtime/paid compute.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
@@ -5520,512 +5520,556 @@
     }
   },
   "local_checkpoint": {
-    "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-    "version": "M0R122-chemistry",
-    "parent_wip": "11796bbd7da82353ee485b41097e7466b3692bbd",
+    "status": "LOCAL_ARCHIVE_READBACK_VERIFIED_NOT_REMOTE_SOURCE",
+    "version": "M0R123-representative-profile",
+    "parent_wip": "b978257da737ef3953f5ff8d024d221b61258290",
     "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
     "archive": {
-      "name": "M0R122_chemistry_LOCAL.zip",
-      "library_file_id": "libfile_740376a5cd188191a7da38bd929d4704",
-      "sha256": "e04adbd0d9584eea3273eab8cbc9559776eb3338feb9a5b7855da93661a9d42c",
-      "bytes": 21347421,
-      "files": 1071,
-      "checksum_entries": 1070,
-      "location": "user library /引擎; byte-identical readback and 1070 checks; cumulative supplement requires M34"
+      "name": "M0R123_profile_LOCAL.zip",
+      "library_file_id": "libfile_253fcc3d39908191a415a3013e545ccc",
+      "sha256": "e098b33a9c610a32b1d239a94df6538ed5105d0f8a7e7544795ef43c2abd6316",
+      "bytes": 21366428,
+      "files": 1085,
+      "checksum_entries": 1084,
+      "location": "user library /引擎; byte-identical readback; cumulative supplement requires M34"
     },
-    "screen": "PASS_BOUNDED_STOICHIOMETRIC_LEDGER_NOT_ACTIVATED",
+    "screen": "PASS_BOUNDED_PROFILE_OPTIMIZATION_NOT_ADOPTED_NOT_ACTIVATED",
     "tests": {
-      "passed": 158,
+      "passed": 164,
       "new": 6,
-      "historical": 152
+      "historical": 158
     },
-    "seeded_batches": 200,
-    "seeded_events": 4000,
-    "explicit_batches": 3,
-    "explicit_events": 6,
-    "element_residual_pmol": {
-      "C": 0,
-      "Fe": 0,
-      "H": 0,
-      "N": 0,
-      "O": 0,
-      "P": 0,
-      "S": 0
+    "paired_samples": 30,
+    "timed_calls": 60,
+    "heap_calls": 6,
+    "gzip_level_reference": 6,
+    "gzip_level_candidate": 3,
+    "median_paired_ratios": {
+      "exchange_cold": 0.8128259634891305,
+      "exchange_warm": 0.742186180801529,
+      "chemistry_cold": 0.9502104391621645,
+      "chemistry_warm": 0.8552349832362375,
+      "view_cold": 0.73761573489891,
+      "view_warm": 0.8597428769486789
     },
-    "energy_residual_nj": 0,
-    "raw_sha256": "d8649f6e7b5048179bcb4c562b94a5eb320e0991bf3bffca5f100b31cb49e9e0",
-    "full_selected_log_sha256": "12f48c168933e447adf69974292e3030dd6571bd90cb2624e924e949797088db",
-    "initial_failure_log_sha256": "b981756ab2e914a32a7b5be38eabb3cbdb515d99cad8ee22f3e47985a0d1b9b4",
-    "cost": {
-      "median_ratio": 0.7441917302704011,
-      "faster_pairs": 3,
-      "speed_adopted": false
+    "gzip_size_ratios": {
+      "exchange": 1.1462685991827923,
+      "chemistry": 1.2375589153455346,
+      "view": 1.1954537237888647
     },
-    "review": "docs/m0r122_chemistry_review.md",
-    "next": "Restore and publish M0R122 local checkpoint: verify M34 base and M122 cumulative supplement outer/inner checks, compare M121 parent/eleven new files. Publish eight source/tests/protocol/review/summary/cost/new-test-log additions plus initial failure log if practical, with archive Git blob and SHA256SUMS readback; raw and full selected log archive-only, initial failure may remain archive-only with hash. Then batch2 item5 W27/OPT representative workload profiling: reuse existing performance and ledger encoders, audit same-scope reference, measure complete receipt/time/memory/storage costs across fixed representative workloads, choose optimization only if identical output and predeclared benefit. No repeated isolated stoichiometry tuning, fabricated kinetics, formal W16/W27 admission, runtime, main, force or paid compute. Preserve all original gates.",
+    "adoption_screen_pass": false,
+    "review": "docs/m0r123_profile_review.md",
+    "summary": "evidence/M0R123-profile-summary.json",
+    "summary_sha256": "b5911e636fd889c50c391d258a17fdcea2322bfef92f8a6142d78ef8d1f1e8de",
+    "next": "Restore and publish M0R123 local checkpoint: verify M34 base, M122 and M123 cumulative supplements outer/inner checks, compare 14 new files (two zero-length initial timeout outputs retained), publish source/tests/protocol/review/summary and complete raw profile/test evidence as appropriate with archive Git blob and public manifest readback. No repeated gzip tuning: level3 NOT_ADOPTED. Then batch2 item6 W05/W15 weathering and soil stock audit; reuse existing sediment/soil/chemistry ledgers, finite source mass/element transformation and volume-density mapping only if justified, isolate from unadmitted chemistry and terrain feedback. If no distinct evidence, contract-only or rotate. Preserve all original gates, no main/force/runtime/paid compute.",
     "previous_local_checkpoint": {
       "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-      "version": "M0R121-cryosphere",
-      "parent_wip": "107a5d8f9106227558c78daf359ed14384e96a86",
+      "version": "M0R122-chemistry",
+      "parent_wip": "11796bbd7da82353ee485b41097e7466b3692bbd",
       "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
       "archive": {
-        "name": "M0R121_cryosphere_LOCAL.zip",
-        "library_file_id": "libfile_1d8a338a6c708191b5e4636004038709",
-        "sha256": "1ed13db8744e6a72a287fb318e843c950fd302281530c6da56884da8d718942e",
-        "bytes": 21186309,
-        "files": 1060,
-        "checksum_entries": 1059,
-        "location": "user library /引擎; byte-identical readback; cumulative supplement requires M34"
+        "name": "M0R122_chemistry_LOCAL.zip",
+        "library_file_id": "libfile_740376a5cd188191a7da38bd929d4704",
+        "sha256": "e04adbd0d9584eea3273eab8cbc9559776eb3338feb9a5b7855da93661a9d42c",
+        "bytes": 21347421,
+        "files": 1071,
+        "checksum_entries": 1070,
+        "location": "user library /引擎; byte-identical readback and 1070 checks; cumulative supplement requires M34"
       },
-      "screen": "PASS_BOUNDED_PURE_WATER_PHASE_NOT_ACTIVATED",
+      "screen": "PASS_BOUNDED_STOICHIOMETRIC_LEDGER_NOT_ACTIVATED",
       "tests": {
-        "passed": 152,
+        "passed": 158,
         "new": 6,
-        "historical": 146
+        "historical": 152
       },
-      "seeded_cases": 200,
-      "explicit_steps": 4,
-      "water_residual_ng": 0,
-      "heat_residual_nj": 0,
-      "ideal_equal_mass": {
-        "kg_per_ice": 1,
-        "area_m2": 1,
-        "initial_melting_depth_nm": 0,
-        "land_liquid_drain_depth_nm": 1000000,
-        "floating_refreeze_depth_nm": 0,
-        "total_melting_heat_j": 668000
+      "seeded_batches": 200,
+      "seeded_events": 4000,
+      "explicit_batches": 3,
+      "explicit_events": 6,
+      "element_residual_pmol": {
+        "C": 0,
+        "Fe": 0,
+        "H": 0,
+        "N": 0,
+        "O": 0,
+        "P": 0,
+        "S": 0
       },
-      "raw_sha256": "fbaedc6eddb79b2e44e3c4152b96f28c7a9ff0137cd9b491767a5341f50b2681",
-      "full_selected_log_sha256": "6fbc2bfdd8b849c4e5ce5f42cbc2e9c741681682bb07d92ac341798a9afb96b5",
+      "energy_residual_nj": 0,
+      "raw_sha256": "d8649f6e7b5048179bcb4c562b94a5eb320e0991bf3bffca5f100b31cb49e9e0",
+      "full_selected_log_sha256": "12f48c168933e447adf69974292e3030dd6571bd90cb2624e924e949797088db",
+      "initial_failure_log_sha256": "b981756ab2e914a32a7b5be38eabb3cbdb515d99cad8ee22f3e47985a0d1b9b4",
       "cost": {
-        "median_ratio": 0.997924634224875,
+        "median_ratio": 0.7441917302704011,
         "faster_pairs": 3,
         "speed_adopted": false
       },
-      "review": "docs/m0r121_cryosphere_review.md",
-      "next": "Restore and publish M0R121 local checkpoint: verify M34 base and M121 cumulative supplement outer/inner checks, compare M120 parent/ten new files. Publish eight source/tests/protocol/review/summary/cost/new-test-log additions with archive Git blob and SHA256SUMS readback; full raw/selected log archive-only. Then batch2 item4 W16 elemental/chemical exchange: audit existing carbon/nitrogen/owner ledgers and original requirements; finite reaction stocks, element stoichiometric conservation Aν=0, explicit energy/boundary receipts and deduplication only within evidence-supported domain; no fabricated reaction kinetics, pH or actual field chemistry. If no distinct evidence, contract-only or rotate. No repeated ideal ice-phase tuning, formal W12/W16 admission, runtime, main, force or paid compute. Preserve all original gates.",
+      "review": "docs/m0r122_chemistry_review.md",
+      "next": "Restore and publish M0R122 local checkpoint: verify M34 base and M122 cumulative supplement outer/inner checks, compare M121 parent/eleven new files. Publish eight source/tests/protocol/review/summary/cost/new-test-log additions plus initial failure log if practical, with archive Git blob and SHA256SUMS readback; raw and full selected log archive-only, initial failure may remain archive-only with hash. Then batch2 item5 W27/OPT representative workload profiling: reuse existing performance and ledger encoders, audit same-scope reference, measure complete receipt/time/memory/storage costs across fixed representative workloads, choose optimization only if identical output and predeclared benefit. No repeated isolated stoichiometry tuning, fabricated kinetics, formal W16/W27 admission, runtime, main, force or paid compute. Preserve all original gates.",
       "previous_local_checkpoint": {
         "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-        "version": "M0R120-exposure-time",
-        "parent_wip": "72aaef2813324f323c88aef51a43de05bd0f1838",
+        "version": "M0R121-cryosphere",
+        "parent_wip": "107a5d8f9106227558c78daf359ed14384e96a86",
         "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
         "archive": {
-          "name": "M0R120_exposure_LOCAL.zip",
-          "library_file_id": "libfile_43f1f203b8208191ba51f8753674f849",
-          "sha256": "f6d47b130a846a3d284473e6d1bdd30b919b92f0f575b3a8f5bb63403322f671",
-          "bytes": 21102650,
-          "files": 1050,
-          "checksum_entries": 1049,
+          "name": "M0R121_cryosphere_LOCAL.zip",
+          "library_file_id": "libfile_1d8a338a6c708191b5e4636004038709",
+          "sha256": "1ed13db8744e6a72a287fb318e843c950fd302281530c6da56884da8d718942e",
+          "bytes": 21186309,
+          "files": 1060,
+          "checksum_entries": 1059,
           "location": "user library /引擎; byte-identical readback; cumulative supplement requires M34"
         },
-        "screen": "PASS_BOUNDED_EXPOSURE_DIAGNOSTICS_NOT_ACTIVATED",
+        "screen": "PASS_BOUNDED_PURE_WATER_PHASE_NOT_ACTIVATED",
         "tests": {
-          "passed": 146,
+          "passed": 152,
           "new": 6,
-          "historical": 140
+          "historical": 146
         },
         "seeded_cases": 200,
-        "historical_points": 15,
-        "historical_same_tick_events": 2,
-        "historical_cells": 100,
-        "historical_missing_cell_ns": 300000000000,
-        "historical_window_ns": 3000000000,
-        "example": {
-          "wet_ns": 7,
-          "dry_ns": 1,
-          "ambiguous_ns": 2,
-          "missing_ns": 2,
-          "cumulative_ns": [
-            7,
-            11
-          ],
-          "longest_ns": [
-            4,
-            7
-          ],
-          "ending_ns": [
-            4,
-            4
-          ]
+        "explicit_steps": 4,
+        "water_residual_ng": 0,
+        "heat_residual_nj": 0,
+        "ideal_equal_mass": {
+          "kg_per_ice": 1,
+          "area_m2": 1,
+          "initial_melting_depth_nm": 0,
+          "land_liquid_drain_depth_nm": 1000000,
+          "floating_refreeze_depth_nm": 0,
+          "total_melting_heat_j": 668000
         },
-        "raw_sha256": "ea00e9723da858976cae997e685c7688e65abf14c839b23bc6291bb7cb70f2e9",
-        "full_selected_log_sha256": "24db0fc66264caccd51fb8f355dc3d371c4208328db1fd8d7868dbefe2a9c600",
+        "raw_sha256": "fbaedc6eddb79b2e44e3c4152b96f28c7a9ff0137cd9b491767a5341f50b2681",
+        "full_selected_log_sha256": "6fbc2bfdd8b849c4e5ce5f42cbc2e9c741681682bb07d92ac341798a9afb96b5",
         "cost": {
-          "median_ratio": 0.26057423376406624,
-          "faster_pairs": 5,
-          "indexed_default": true,
-          "rows": 1869
+          "median_ratio": 0.997924634224875,
+          "faster_pairs": 3,
+          "speed_adopted": false
         },
-        "review": "docs/m0r120_exposure_review.md",
-        "next": "Restore and publish M0R120 local checkpoint: verify M34 base and M120 cumulative supplement outer/inner checks, compare M119 parent/ten new files. Publish eight source/tests/protocol/review/summary/cost/new-test-log additions with archive Git blob and SHA256SUMS readback; full raw/selected log archive-only. Then ROADMAP_631 batch2 item3 W12 bounded ice/water phase change: audit existing cryosphere and energy/stock contracts; finite ice/water and latent heat, land vs floating ice ideal distinction, independent reference and equal-scope optimization only after correctness. No repeated isolated exposure tuning, no actual damage or formal W22/W12 admission, runtime, main, force or paid compute. All original gates retained.",
+        "review": "docs/m0r121_cryosphere_review.md",
+        "next": "Restore and publish M0R121 local checkpoint: verify M34 base and M121 cumulative supplement outer/inner checks, compare M120 parent/ten new files. Publish eight source/tests/protocol/review/summary/cost/new-test-log additions with archive Git blob and SHA256SUMS readback; full raw/selected log archive-only. Then batch2 item4 W16 elemental/chemical exchange: audit existing carbon/nitrogen/owner ledgers and original requirements; finite reaction stocks, element stoichiometric conservation Aν=0, explicit energy/boundary receipts and deduplication only within evidence-supported domain; no fabricated reaction kinetics, pH or actual field chemistry. If no distinct evidence, contract-only or rotate. No repeated ideal ice-phase tuning, formal W12/W16 admission, runtime, main, force or paid compute. Preserve all original gates.",
         "previous_local_checkpoint": {
           "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-          "version": "M0R119-cross-owner-exchange",
-          "parent_wip": "3213efc2715c97a5a7f5f9c441207f4e0500574f",
+          "version": "M0R120-exposure-time",
+          "parent_wip": "72aaef2813324f323c88aef51a43de05bd0f1838",
           "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
           "archive": {
-            "name": "M0R119_exchange_LOCAL.zip",
-            "library_file_id": "libfile_27bf5f17d5648191a3d7b18e85b60489",
-            "sha256": "58c99c52e68fe5964eb999bd82597528ee1c2ff96bc7943d6b3a2f40e4cd7a13",
-            "bytes": 21080296,
-            "files": 1040,
-            "checksum_entries": 1039,
+            "name": "M0R120_exposure_LOCAL.zip",
+            "library_file_id": "libfile_43f1f203b8208191ba51f8753674f849",
+            "sha256": "f6d47b130a846a3d284473e6d1bdd30b919b92f0f575b3a8f5bb63403322f671",
+            "bytes": 21102650,
+            "files": 1050,
+            "checksum_entries": 1049,
             "location": "user library /引擎; byte-identical readback; cumulative supplement requires M34"
           },
-          "screen": "PASS_BOUNDED_CROSS_OWNER_EXCHANGE_NOT_ACTIVATED",
+          "screen": "PASS_BOUNDED_EXPOSURE_DIAGNOSTICS_NOT_ACTIVATED",
           "tests": {
-            "passed": 140,
+            "passed": 146,
             "new": 6,
-            "historical": 134
+            "historical": 140
           },
-          "seeded_batches": 200,
-          "transfers": 2400,
-          "quantity_ledgers": 600,
-          "residuals": {
-            "water_ng": 0,
-            "energy_nj": 0,
-            "tracer_pmol": 0
+          "seeded_cases": 200,
+          "historical_points": 15,
+          "historical_same_tick_events": 2,
+          "historical_cells": 100,
+          "historical_missing_cell_ns": 300000000000,
+          "historical_window_ns": 3000000000,
+          "example": {
+            "wet_ns": 7,
+            "dry_ns": 1,
+            "ambiguous_ns": 2,
+            "missing_ns": 2,
+            "cumulative_ns": [
+              7,
+              11
+            ],
+            "longest_ns": [
+              4,
+              7
+            ],
+            "ending_ns": [
+              4,
+              4
+            ]
           },
-          "raw_sha256": "b185b465ea5c1099398078568e5002b95981fabaddd18a908cde338254c4e606",
-          "full_selected_log_sha256": "c20e0a69752c7e587e5cf078cfbcdfdf98b5f10834a8f15b5f74f31e47da130f",
+          "raw_sha256": "ea00e9723da858976cae997e685c7688e65abf14c839b23bc6291bb7cb70f2e9",
+          "full_selected_log_sha256": "24db0fc66264caccd51fb8f355dc3d371c4208328db1fd8d7868dbefe2a9c600",
           "cost": {
-            "median_ratio": 0.7883613905624342,
+            "median_ratio": 0.26057423376406624,
             "faster_pairs": 5,
-            "indexed_default": true
+            "indexed_default": true,
+            "rows": 1869
           },
-          "review": "docs/m0r119_exchange_review.md",
-          "next": "Restore and publish M0R119 local checkpoint: verify M34 base and M119 cumulative supplement outer/inner checks and compare M118 parent/ten new files. Publish eight source/tests/protocol/review/summary/cost/new-test-log additions using archive Git blob hashes and manifest readback; raw and full selected log archive-only. Then ROADMAP_631 batch2 item2 W22 exposure time observation: audit M104–106/M114, distinguish known wet/dry interval support from unknown gaps, continuous and cumulative exposure, no interpolation or damage inference. Preserve all original gates; no repeated water-cycle tuning, runtime, main, force or paid compute.",
+          "review": "docs/m0r120_exposure_review.md",
+          "next": "Restore and publish M0R120 local checkpoint: verify M34 base and M120 cumulative supplement outer/inner checks, compare M119 parent/ten new files. Publish eight source/tests/protocol/review/summary/cost/new-test-log additions with archive Git blob and SHA256SUMS readback; full raw/selected log archive-only. Then ROADMAP_631 batch2 item3 W12 bounded ice/water phase change: audit existing cryosphere and energy/stock contracts; finite ice/water and latent heat, land vs floating ice ideal distinction, independent reference and equal-scope optimization only after correctness. No repeated isolated exposure tuning, no actual damage or formal W22/W12 admission, runtime, main, force or paid compute. All original gates retained.",
           "previous_local_checkpoint": {
             "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-            "version": "M0R118-infiltration",
-            "parent_wip": "607b6fd7a03b010e9df63fc4de18fbf42530afcb",
+            "version": "M0R119-cross-owner-exchange",
+            "parent_wip": "3213efc2715c97a5a7f5f9c441207f4e0500574f",
             "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
             "archive": {
-              "name": "M0R118_infiltration_LOCAL.zip",
-              "library_file_id": "libfile_0c9ac31d91708191a0a463c531a74fee",
-              "sha256": "06deff675677369c007e3aa61d659015337518fe3f9881b08dcd034906ec6506",
-              "bytes": 20984090,
-              "files": 1030,
-              "checksum_entries": 1029,
-              "location": "user library /引擎; byte-identical readback and 1029 inner checks; cumulative supplement requires M0R34 parent"
+              "name": "M0R119_exchange_LOCAL.zip",
+              "library_file_id": "libfile_27bf5f17d5648191a3d7b18e85b60489",
+              "sha256": "58c99c52e68fe5964eb999bd82597528ee1c2ff96bc7943d6b3a2f40e4cd7a13",
+              "bytes": 21080296,
+              "files": 1040,
+              "checksum_entries": 1039,
+              "location": "user library /引擎; byte-identical readback; cumulative supplement requires M34"
             },
-            "screen": "PASS_BOUNDED_PONDED_INFILTRATION_NOT_ACTIVATED",
+            "screen": "PASS_BOUNDED_CROSS_OWNER_EXCHANGE_NOT_ACTIVATED",
             "tests": {
-              "passed": 134,
+              "passed": 140,
               "new": 6,
-              "historical": 128
+              "historical": 134
             },
-            "seeded_cases": 200,
-            "water_residual_ng": 0,
-            "whole_10s_ng": 84264923506,
-            "split_difference_ng": 3,
-            "conductivity_ng": [
-              25166051060,
-              35986983425
-            ],
-            "raw_sha256": "c16c4b558b8a9173ac3613dbfb824a72464c01b07ee88d3431ea472a133dd608",
-            "full_selected_log_sha256": "4bde8a87c82ef6e56db9af061e1d78518a2e131b8c7f1eef41f5e660ff92223e",
+            "seeded_batches": 200,
+            "transfers": 2400,
+            "quantity_ledgers": 600,
+            "residuals": {
+              "water_ng": 0,
+              "energy_nj": 0,
+              "tracer_pmol": 0
+            },
+            "raw_sha256": "b185b465ea5c1099398078568e5002b95981fabaddd18a908cde338254c4e606",
+            "full_selected_log_sha256": "c20e0a69752c7e587e5cf078cfbcdfdf98b5f10834a8f15b5f74f31e47da130f",
             "cost": {
-              "median_ratio": 1.0324728833355155,
-              "faster_pairs": 1,
-              "speed_adopted": false
+              "median_ratio": 0.7883613905624342,
+              "faster_pairs": 5,
+              "indexed_default": true
             },
-            "review": "docs/m0r118_infiltration_review.md",
-            "next": "Restore and publish M0R118 local checkpoint: verify M34 base and M118 cumulative supplement outer/inner checks, compare M117 parent and ten new archive files, publish eight source/tests/protocol/review/summary/cost/new-test-log additions with exact Git blob hashes and manifest readback (raw and full selected log archive-only). Then STOP further isolated water-cycle tuning and explicitly review next 631 batch with dependencies: bounded water/energy/solute interfaces, natural-world evolution and maps, and performance/tooling; assess integrated small closed-cycle prerequisites only if distinct evidence, otherwise rotate. Keep W06/E132, W13/E139 and all original gates, no runtime/main/force/paid compute.",
+            "review": "docs/m0r119_exchange_review.md",
+            "next": "Restore and publish M0R119 local checkpoint: verify M34 base and M119 cumulative supplement outer/inner checks and compare M118 parent/ten new files. Publish eight source/tests/protocol/review/summary/cost/new-test-log additions using archive Git blob hashes and manifest readback; raw and full selected log archive-only. Then ROADMAP_631 batch2 item2 W22 exposure time observation: audit M104–106/M114, distinguish known wet/dry interval support from unknown gaps, continuous and cumulative exposure, no interpolation or damage inference. Preserve all original gates; no repeated water-cycle tuning, runtime, main, force or paid compute.",
             "previous_local_checkpoint": {
               "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-              "version": "M0R117-aquifer",
-              "parent_wip": "63c65605d8dda2cddb5f6e254f883ee1d2f087d5",
+              "version": "M0R118-infiltration",
+              "parent_wip": "607b6fd7a03b010e9df63fc4de18fbf42530afcb",
               "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
               "archive": {
-                "name": "M0R117_aquifer_LOCAL.zip",
-                "library_file_id": "libfile_ca62b7b06a188191a3d4f1c41ff5c76f",
-                "sha256": "a1bcf68889bf92e74c2be5a915dc84022cf13d4950b8f92eaf58f48c96c22259",
-                "bytes": 20951811,
-                "files": 1020,
-                "checksum_entries": 1019,
-                "location": "user library /引擎; byte-identical readback; cumulative supplement requires M0R34 parent"
+                "name": "M0R118_infiltration_LOCAL.zip",
+                "library_file_id": "libfile_0c9ac31d91708191a0a463c531a74fee",
+                "sha256": "06deff675677369c007e3aa61d659015337518fe3f9881b08dcd034906ec6506",
+                "bytes": 20984090,
+                "files": 1030,
+                "checksum_entries": 1029,
+                "location": "user library /引擎; byte-identical readback and 1029 inner checks; cumulative supplement requires M0R34 parent"
               },
-              "screen": "PASS_BOUNDED_LUMPED_DARCY_NOT_ACTIVATED",
+              "screen": "PASS_BOUNDED_PONDED_INFILTRATION_NOT_ACTIVATED",
               "tests": {
-                "passed": 128,
+                "passed": 134,
                 "new": 6,
-                "historical": 122
+                "historical": 128
               },
               "seeded_cases": 200,
-              "convergence_steps": 70,
-              "dt_ns": [
-                1000000000,
-                500000000,
-                250000000
-              ],
-              "normalized_errors": [
-                0.02796110083661276,
-                0.013758628645979426,
-                0.006823126671246094
-              ],
               "water_residual_ng": 0,
-              "fixture_end_a_ng": 80000000000000,
-              "raw_sha256": "0eb46e3f5320cf7821048a57d4faa135613681e65765d2d0bc29098475e6b539",
-              "full_selected_log_sha256": "d66fd227b2bc40d253df0f974f28133fd0537923cab8542ddae8929fd85c8220",
+              "whole_10s_ng": 84264923506,
+              "split_difference_ng": 3,
+              "conductivity_ng": [
+                25166051060,
+                35986983425
+              ],
+              "raw_sha256": "c16c4b558b8a9173ac3613dbfb824a72464c01b07ee88d3431ea472a133dd608",
+              "full_selected_log_sha256": "4bde8a87c82ef6e56db9af061e1d78518a2e131b8c7f1eef41f5e660ff92223e",
               "cost": {
-                "integer_vs_fraction_median": 0.9310990487586431,
-                "faster_pairs": 4,
+                "median_ratio": 1.0324728833355155,
+                "faster_pairs": 1,
                 "speed_adopted": false
               },
-              "review": "docs/m0r117_aquifer_review.md",
-              "next": "Restore and publish M0R117 local checkpoint: verify M34 base and M117 cumulative supplement, compare M116 parent and ten new files, publish source/tests/protocol/review/summary/cost/new-test log and manifest with archive Git blob readback; full raw/selected-test log may remain archive-only. Then assess physically derived soil infiltration capacity/flux or integrated small-cycle prerequisites, distinct evidence only; otherwise rotate per ROADMAP_631, no repeated lumped Darcy tuning. All original gates remain; no formal W06/E132 or W13/E139 admission.",
+              "review": "docs/m0r118_infiltration_review.md",
+              "next": "Restore and publish M0R118 local checkpoint: verify M34 base and M118 cumulative supplement outer/inner checks, compare M117 parent and ten new archive files, publish eight source/tests/protocol/review/summary/cost/new-test-log additions with exact Git blob hashes and manifest readback (raw and full selected log archive-only). Then STOP further isolated water-cycle tuning and explicitly review next 631 batch with dependencies: bounded water/energy/solute interfaces, natural-world evolution and maps, and performance/tooling; assess integrated small closed-cycle prerequisites only if distinct evidence, otherwise rotate. Keep W06/E132, W13/E139 and all original gates, no runtime/main/force/paid compute.",
               "previous_local_checkpoint": {
                 "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-                "version": "M0R116-solute",
-                "parent_wip": "2f0b0fcd9c9657b3f0b60cbdd466d8059dfe7e4a",
+                "version": "M0R117-aquifer",
+                "parent_wip": "63c65605d8dda2cddb5f6e254f883ee1d2f087d5",
                 "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                 "archive": {
-                  "name": "M0R116_solute_LOCAL.zip",
-                  "library_file_id": "libfile_785050b6e7888191bd216d64f324727d",
-                  "sha256": "f391cb0cee155810a862f6baad471a3c93f2b2db9df62c4304a83937efead5b1",
-                  "bytes": 20910490,
-                  "files": 1010,
-                  "checksum_entries": 1009,
+                  "name": "M0R117_aquifer_LOCAL.zip",
+                  "library_file_id": "libfile_ca62b7b06a188191a3d4f1c41ff5c76f",
+                  "sha256": "a1bcf68889bf92e74c2be5a915dc84022cf13d4950b8f92eaf58f48c96c22259",
+                  "bytes": 20951811,
+                  "files": 1020,
+                  "checksum_entries": 1019,
                   "location": "user library /引擎; byte-identical readback; cumulative supplement requires M0R34 parent"
                 },
-                "screen": "PASS_BOUNDED_NONVOLATILE_TRACER_NOT_ACTIVATED",
+                "screen": "PASS_BOUNDED_LUMPED_DARCY_NOT_ACTIVATED",
                 "tests": {
-                  "passed": 122,
+                  "passed": 128,
                   "new": 6,
-                  "historical": 116
+                  "historical": 122
                 },
                 "seeded_cases": 200,
-                "explicit_steps": 6,
-                "coast_mask_cases": 7,
+                "convergence_steps": 70,
+                "dt_ns": [
+                  1000000000,
+                  500000000,
+                  250000000
+                ],
+                "normalized_errors": [
+                  0.02796110083661276,
+                  0.013758628645979426,
+                  0.006823126671246094
+                ],
                 "water_residual_ng": 0,
-                "energy_residual_nj": 0,
-                "tracer_residual_pmol": 0,
-                "basin_land_water_ng": 7000000000000,
-                "basin_initial_tracer_pmol": 8000000000000,
-                "basin_surface_dissolved_pmol": 3000000000000,
-                "basin_surface_residue_pmol": 1800000000000,
-                "basin_soil_dissolved_pmol": 3200000000000,
-                "raw_sha256": "7a986eb63d6f4eb3b207727af60c5ef502409389b7035a4665a7186d4e690100",
+                "fixture_end_a_ng": 80000000000000,
+                "raw_sha256": "0eb46e3f5320cf7821048a57d4faa135613681e65765d2d0bc29098475e6b539",
+                "full_selected_log_sha256": "d66fd227b2bc40d253df0f974f28133fd0537923cab8542ddae8929fd85c8220",
                 "cost": {
-                  "integer_vs_fraction_median": 0.9708408703512852,
-                  "integer_faster": 3,
+                  "integer_vs_fraction_median": 0.9310990487586431,
+                  "faster_pairs": 4,
                   "speed_adopted": false
                 },
-                "review": "docs/m0r116_solute_review.md",
-                "next": "Restore and publish M0R116 local checkpoint: verify M34 base plus M116 cumulative supplement and M115 parent, compare eleven added archive files, publish source/tests/protocol/review/summary/cost/new-test log and initial failure log as appropriate; full raw and full selected-test log may remain archive-only with explicit hashes. Read back blobs and manifest before advancing remote WIP. Then review ROADMAP_631 items1–10 and dependencies; plan next batch, prioritize distinct soil/groundwater physical evidence or integrated small closed water cycle only if justified, otherwise rotate. No repeated tracer tuning without new evidence, no formal W13/E139 or runtime. Preserve all gates.",
+                "review": "docs/m0r117_aquifer_review.md",
+                "next": "Restore and publish M0R117 local checkpoint: verify M34 base and M117 cumulative supplement, compare M116 parent and ten new files, publish source/tests/protocol/review/summary/cost/new-test log and manifest with archive Git blob readback; full raw/selected-test log may remain archive-only. Then assess physically derived soil infiltration capacity/flux or integrated small-cycle prerequisites, distinct evidence only; otherwise rotate per ROADMAP_631, no repeated lumped Darcy tuning. All original gates remain; no formal W06/E132 or W13/E139 admission.",
                 "previous_local_checkpoint": {
                   "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-                  "version": "M0R115-water-cycle",
-                  "parent_wip": "a764e319b23ca74f0aeffc50c4d8bec354bc50ce",
+                  "version": "M0R116-solute",
+                  "parent_wip": "2f0b0fcd9c9657b3f0b60cbdd466d8059dfe7e4a",
                   "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                   "archive": {
-                    "name": "M0R115_water_cycle_LOCAL.zip",
-                    "library_file_id": "libfile_ea28184261248191a760e2c043f6c432",
-                    "sha256": "0afddf98fa872729a91f55eb58fef2fc3341ac45caf92703d9a607ec96847a55",
-                    "bytes": 20822713,
-                    "files": 999,
-                    "checksum_entries": 998,
+                    "name": "M0R116_solute_LOCAL.zip",
+                    "library_file_id": "libfile_785050b6e7888191bd216d64f324727d",
+                    "sha256": "f391cb0cee155810a862f6baad471a3c93f2b2db9df62c4304a83937efead5b1",
+                    "bytes": 20910490,
+                    "files": 1010,
+                    "checksum_entries": 1009,
                     "location": "user library /引擎; byte-identical readback; cumulative supplement requires M0R34 parent"
                   },
-                  "screen": "PASS_BOUNDED_WATER_ENERGY_EXCHANGE_NOT_ACTIVATED",
+                  "screen": "PASS_BOUNDED_NONVOLATILE_TRACER_NOT_ACTIVATED",
                   "tests": {
-                    "passed": 116,
+                    "passed": 122,
                     "new": 6,
-                    "historical": 110
+                    "historical": 116
                   },
                   "seeded_cases": 200,
-                  "explicit_basin_steps": 2,
+                  "explicit_steps": 6,
+                  "coast_mask_cases": 7,
                   "water_residual_ng": 0,
                   "energy_residual_nj": 0,
-                  "land_end_ng": 7000000000000,
-                  "latent_used_nj": 7500000000000000,
-                  "raw_sha256": "3fea4a78dd438b2ac2cac6d344e21a718d399ece58e875d828ac36d13338084b",
+                  "tracer_residual_pmol": 0,
+                  "basin_land_water_ng": 7000000000000,
+                  "basin_initial_tracer_pmol": 8000000000000,
+                  "basin_surface_dissolved_pmol": 3000000000000,
+                  "basin_surface_residue_pmol": 1800000000000,
+                  "basin_soil_dissolved_pmol": 3200000000000,
+                  "raw_sha256": "7a986eb63d6f4eb3b207727af60c5ef502409389b7035a4665a7186d4e690100",
                   "cost": {
-                    "integer_vs_fraction_median": 0.7952592644559111,
-                    "integer_faster": 5,
-                    "integer_default": true
+                    "integer_vs_fraction_median": 0.9708408703512852,
+                    "integer_faster": 3,
+                    "speed_adopted": false
                   },
-                  "review": "docs/m0r115_water_cycle_review.md",
-                  "next": "Restore and publish M0R115 local checkpoint: verify M34 base plus M115 cumulative supplement and M114 parent, compare ten newly archived files, publish source/tests/protocol/review/summary/cost and test logs (full raw may remain archive-only), read back blobs and manifest before advancing remote WIP. Then independent W13 water quality prerequisite: dissolved nonvolatile solute conservation under evaporation and explicit limited water transport, lake vs sea identity, reuse previous finite stores, only if new evidence; otherwise rotate using ROADMAP_631 and original gates. No formal W13/E139 admission, real rain/storm, runtime, main, force or paid compute.",
+                  "review": "docs/m0r116_solute_review.md",
+                  "next": "Restore and publish M0R116 local checkpoint: verify M34 base plus M116 cumulative supplement and M115 parent, compare eleven added archive files, publish source/tests/protocol/review/summary/cost/new-test log and initial failure log as appropriate; full raw and full selected-test log may remain archive-only with explicit hashes. Read back blobs and manifest before advancing remote WIP. Then review ROADMAP_631 items1–10 and dependencies; plan next batch, prioritize distinct soil/groundwater physical evidence or integrated small closed water cycle only if justified, otherwise rotate. No repeated tracer tuning without new evidence, no formal W13/E139 or runtime. Preserve all gates.",
                   "previous_local_checkpoint": {
                     "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-                    "version": "M0R114-evolution",
-                    "parent_wip": "364c38d90e4cbc19326d458b719f3c7aa89f3e9a",
+                    "version": "M0R115-water-cycle",
+                    "parent_wip": "a764e319b23ca74f0aeffc50c4d8bec354bc50ce",
                     "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                     "archive": {
-                      "name": "M0R114_evolution_LOCAL.zip",
-                      "library_file_id": "libfile_f805b06f39608191a582cf025663807a",
-                      "sha256": "67ddfbf067e7b1314abf6482c2a98b6ebe602daed5c920142e4def3a407d26ad",
-                      "bytes": 20758705,
-                      "files": 989,
-                      "checksum_entries": 988,
+                      "name": "M0R115_water_cycle_LOCAL.zip",
+                      "library_file_id": "libfile_ea28184261248191a760e2c043f6c432",
+                      "sha256": "0afddf98fa872729a91f55eb58fef2fc3341ac45caf92703d9a607ec96847a55",
+                      "bytes": 20822713,
+                      "files": 999,
+                      "checksum_entries": 998,
                       "location": "user library /引擎; byte-identical readback; cumulative supplement requires M0R34 parent"
                     },
-                    "screen": "PASS_BOUNDED_READ_ONLY_EVOLUTION_NOT_ACTIVATED",
+                    "screen": "PASS_BOUNDED_WATER_ENERGY_EXCHANGE_NOT_ACTIVATED",
                     "tests": {
-                      "passed": 110,
+                      "passed": 116,
                       "new": 6,
-                      "historical": 104,
-                      "historical_m113": 76,
-                      "historical_geo": 28
+                      "historical": 110
                     },
-                    "natural_frames": 15,
-                    "civil_frames": 11,
-                    "natural_same_tick": 2,
-                    "civil_same_tick": 7,
-                    "seek_checks": 226,
-                    "cell_checks": 2600,
-                    "raw_sha256": "b3eed314319144fcf9c3f4786008cdf048ab00a7790d597ff72a7cee96e86fbf",
-                    "review": "docs/m0r114_evolution_review.md",
-                    "summary": "evidence/M0R114-evolution-summary.json",
-                    "storage": {
-                      "natural": {
-                        "full_gzip": 82105,
-                        "delta_gzip": 73451,
-                        "seek_ratio": 2.1246046095886304
-                      },
-                      "civil": {
-                        "full_gzip": 48364,
-                        "delta_gzip": 33186,
-                        "seek_ratio": 1.9455986248919988
-                      },
-                      "storage_candidate": true,
-                      "speed_adopted": false
+                    "seeded_cases": 200,
+                    "explicit_basin_steps": 2,
+                    "water_residual_ng": 0,
+                    "energy_residual_nj": 0,
+                    "land_end_ng": 7000000000000,
+                    "latent_used_nj": 7500000000000000,
+                    "raw_sha256": "3fea4a78dd438b2ac2cac6d344e21a718d399ece58e875d828ac36d13338084b",
+                    "cost": {
+                      "integer_vs_fraction_median": 0.7952592644559111,
+                      "integer_faster": 5,
+                      "integer_default": true
                     },
-                    "next": "Restore and publish M0R114 local checkpoint: verify M34 + M114 cumulative supplement outer/inner checks and M113 parent, compare 11 added archive files, publish source/tests/protocol/review/summary/cost/log and renderer (full raw and large SVG can remain archive-only with hashes), read back new blobs and manifest before advancing remote WIP. Then ROADMAP_631 item10 bounded infiltration/evaporation and small water cycle prerequisites: audit existing natural water, atmospheric, soil and surface stores, time/energy/owner contracts, reuse finite exchanges; no new physics without independent evidence, no repeat view tuning. Preserve all original gates.",
+                    "review": "docs/m0r115_water_cycle_review.md",
+                    "next": "Restore and publish M0R115 local checkpoint: verify M34 base plus M115 cumulative supplement and M114 parent, compare ten newly archived files, publish source/tests/protocol/review/summary/cost and test logs (full raw may remain archive-only), read back blobs and manifest before advancing remote WIP. Then independent W13 water quality prerequisite: dissolved nonvolatile solute conservation under evaporation and explicit limited water transport, lake vs sea identity, reuse previous finite stores, only if new evidence; otherwise rotate using ROADMAP_631 and original gates. No formal W13/E139 admission, real rain/storm, runtime, main, force or paid compute.",
                     "previous_local_checkpoint": {
                       "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-                      "version": "M0R113-regional-moisture",
-                      "parent_wip": "e2361c7cb87359503b0a64e776c4d326d9d87411",
+                      "version": "M0R114-evolution",
+                      "parent_wip": "364c38d90e4cbc19326d458b719f3c7aa89f3e9a",
                       "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                       "archive": {
-                        "name": "M0R113_regional_moisture_LOCAL.zip",
-                        "library_file_id": "libfile_4284439eae9c8191a884b5e7190b0f74",
-                        "sha256": "425ee98105223ed0d2d529fcd0f5ade3607fb0ef78123af816b262ebe620a800",
-                        "bytes": 20490946,
-                        "files": 978,
-                        "checksum_entries": 977,
+                        "name": "M0R114_evolution_LOCAL.zip",
+                        "library_file_id": "libfile_f805b06f39608191a582cf025663807a",
+                        "sha256": "67ddfbf067e7b1314abf6482c2a98b6ebe602daed5c920142e4def3a407d26ad",
+                        "bytes": 20758705,
+                        "files": 989,
+                        "checksum_entries": 988,
                         "location": "user library /引擎; byte-identical readback; cumulative supplement requires M0R34 parent"
                       },
-                      "screen": "PASS_BOUNDED_REGIONAL_MOISTURE_NOT_ACTIVATED",
+                      "screen": "PASS_BOUNDED_READ_ONLY_EVOLUTION_NOT_ACTIVATED",
                       "tests": {
-                        "passed": 76,
+                        "passed": 110,
                         "new": 6,
-                        "historical": 70
+                        "historical": 104,
+                        "historical_m113": 76,
+                        "historical_geo": 28
                       },
-                      "seeded_cases": 200,
-                      "explicit_steps": 18,
-                      "parcel_adjustments": 818,
-                      "condensing_adjustments": 269,
-                      "water_residual_ng": 0,
-                      "max_energy_residual_j": 2.9335467388591496e-10,
-                      "raw_sha256": "ae0637d842447196791de775805ef6ff0cbbbcc2e445434066ff103f507ecd84",
-                      "review": "docs/m0r113_regional_moisture_review.md",
-                      "next": "Restore and publish M0R113 local checkpoint: verify M34 base + M113 cumulative supplement outer/inner checks, compare M112 public parent and nine new archive files, publish public source/tests/protocol/review/summary/cost/test log (eight public additions, full raw retained in archive), read back blobs and manifest before advancing WIP pointer. Then ROADMAP_631 item9 micro-world evolution view: reuse prior GEO and read-only observation tools, no repeated moisture tuning without new evidence. All existing gates retained; no runtime/main/force/paid compute.",
+                      "natural_frames": 15,
+                      "civil_frames": 11,
+                      "natural_same_tick": 2,
+                      "civil_same_tick": 7,
+                      "seek_checks": 226,
+                      "cell_checks": 2600,
+                      "raw_sha256": "b3eed314319144fcf9c3f4786008cdf048ab00a7790d597ff72a7cee96e86fbf",
+                      "review": "docs/m0r114_evolution_review.md",
+                      "summary": "evidence/M0R114-evolution-summary.json",
+                      "storage": {
+                        "natural": {
+                          "full_gzip": 82105,
+                          "delta_gzip": 73451,
+                          "seek_ratio": 2.1246046095886304
+                        },
+                        "civil": {
+                          "full_gzip": 48364,
+                          "delta_gzip": 33186,
+                          "seek_ratio": 1.9455986248919988
+                        },
+                        "storage_candidate": true,
+                        "speed_adopted": false
+                      },
+                      "next": "Restore and publish M0R114 local checkpoint: verify M34 + M114 cumulative supplement outer/inner checks and M113 parent, compare 11 added archive files, publish source/tests/protocol/review/summary/cost/log and renderer (full raw and large SVG can remain archive-only with hashes), read back new blobs and manifest before advancing remote WIP. Then ROADMAP_631 item10 bounded infiltration/evaporation and small water cycle prerequisites: audit existing natural water, atmospheric, soil and surface stores, time/energy/owner contracts, reuse finite exchanges; no new physics without independent evidence, no repeat view tuning. Preserve all original gates.",
                       "previous_local_checkpoint": {
-                        "next_scope": "HISTORICAL_AT_CHECKPOINT_CREATION: the M0R99 publication and M0R100 follow-up described in this object are complete. Use top-level next for current work.",
                         "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-                        "version": "M0R99-T07-quantum",
-                        "parent_wip": "c418e1598c2ba362bcf3a941835ffa1f4203d030",
+                        "version": "M0R113-regional-moisture",
+                        "parent_wip": "e2361c7cb87359503b0a64e776c4d326d9d87411",
                         "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                         "archive": {
-                          "name": "M0R99_T07_quantum_LOCAL.zip",
-                          "library_file_id": "libfile_7699b56cbf688191998b8b0de47be949",
-                          "sha256": "8d97f76568256309b6199ed5689386b26618836b6c27d96e562dac9b91cdb5f4",
-                          "bytes": 19856100,
-                          "files": 849,
-                          "checksum_entries": 848,
+                          "name": "M0R113_regional_moisture_LOCAL.zip",
+                          "library_file_id": "libfile_4284439eae9c8191a884b5e7190b0f74",
+                          "sha256": "425ee98105223ed0d2d529fcd0f5ade3607fb0ef78123af816b262ebe620a800",
+                          "bytes": 20490946,
+                          "files": 978,
+                          "checksum_entries": 977,
                           "location": "user library /引擎; byte-identical readback; cumulative supplement requires M0R34 parent"
                         },
-                        "screen": "PASS_BOUNDED_QUANTUM_DIAGNOSTIC_NOT_ACTIVATED",
+                        "screen": "PASS_BOUNDED_REGIONAL_MOISTURE_NOT_ACTIVATED",
                         "tests": {
-                          "passed": 114,
-                          "new": 8,
-                          "historical": 106
+                          "passed": 76,
+                          "new": 6,
+                          "historical": 70
                         },
-                        "cases": 14,
-                        "steps": 64,
-                        "quantum_kg": [
-                          1e-12,
-                          0.000001
-                        ],
-                        "max_l1_kg": [
-                          3.4362476373193504e-10,
-                          0.0002745281497632776
-                        ],
-                        "max_height_error_m": [
-                          3.014745234239142e-14,
-                          1.2331126257356664e-8
-                        ],
-                        "integer_residual": 0,
-                        "raw_sha256": "ca8a6a7c81dd46f021686fe57ac4e931414ca8164a65dbec668368e8ff3e9075",
-                        "review": "docs/m0r99_t07_review.md",
-                        "next": "Restore and publish M0R99 source and evidence on WIP branch with manifest and exact readback before pointer promotion. Then M0R100 bounded long-duration/sub-quantum bias and deterministic debt/error-feedback investigation only if justified; otherwise rotate. No runtime or formal OPT; T04 FAIL, W04 OPEN, terrain BLOCKED.",
+                        "seeded_cases": 200,
+                        "explicit_steps": 18,
+                        "parcel_adjustments": 818,
+                        "condensing_adjustments": 269,
+                        "water_residual_ng": 0,
+                        "max_energy_residual_j": 2.9335467388591496e-10,
+                        "raw_sha256": "ae0637d842447196791de775805ef6ff0cbbbcc2e445434066ff103f507ecd84",
+                        "review": "docs/m0r113_regional_moisture_review.md",
+                        "next": "Restore and publish M0R113 local checkpoint: verify M34 base + M113 cumulative supplement outer/inner checks, compare M112 public parent and nine new archive files, publish public source/tests/protocol/review/summary/cost/test log (eight public additions, full raw retained in archive), read back blobs and manifest before advancing WIP pointer. Then ROADMAP_631 item9 micro-world evolution view: reuse prior GEO and read-only observation tools, no repeated moisture tuning without new evidence. All existing gates retained; no runtime/main/force/paid compute.",
                         "previous_local_checkpoint": {
+                          "next_scope": "HISTORICAL_AT_CHECKPOINT_CREATION: the M0R99 publication and M0R100 follow-up described in this object are complete. Use top-level next for current work.",
                           "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
-                          "version": "M0R84-W04-limits",
-                          "parent_wip": "f6f5372a37a34762fa0697685fac98d6bab258ff",
+                          "version": "M0R99-T07-quantum",
+                          "parent_wip": "c418e1598c2ba362bcf3a941835ffa1f4203d030",
                           "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
                           "archive": {
-                            "name": "M0R84_W04_limits_LOCAL_WIP.zip",
-                            "library_file_id": "libfile_781c4c0541948191a7f7bbd63a921e75",
-                            "sha256": "e77be281d9d160114c54f05a7a2b0362e80ee9f89353e14622af13349e33dd7d",
-                            "bytes": 4309298,
-                            "files": 696,
-                            "checksum_entries": 695,
+                            "name": "M0R99_T07_quantum_LOCAL.zip",
+                            "library_file_id": "libfile_7699b56cbf688191998b8b0de47be949",
+                            "sha256": "8d97f76568256309b6199ed5689386b26618836b6c27d96e562dac9b91cdb5f4",
+                            "bytes": 19856100,
+                            "files": 849,
+                            "checksum_entries": 848,
                             "location": "user library /引擎; byte-identical readback; cumulative supplement requires M0R34 parent"
                           },
-                          "screen": "PARTIAL_PASS_BOUNDED_NOT_ACTIVATED",
+                          "screen": "PASS_BOUNDED_QUANTUM_DIAGNOSTIC_NOT_ACTIVATED",
                           "tests": {
-                            "passed": 24,
-                            "new": 5,
-                            "historical": 19
+                            "passed": 114,
+                            "new": 8,
+                            "historical": 106
                           },
-                          "actual_swe": {
-                            "stage_cases": 12,
-                            "active_euler_cases": 9,
-                            "active_faces": 36,
-                            "initial_pairs_rejected": 12,
-                            "accepted_active_faces": 0
+                          "cases": 14,
+                          "steps": 64,
+                          "quantum_kg": [
+                            1e-12,
+                            0.000001
+                          ],
+                          "max_l1_kg": [
+                            3.4362476373193504e-10,
+                            0.0002745281497632776
+                          ],
+                          "max_height_error_m": [
+                            3.014745234239142e-14,
+                            1.2331126257356664e-8
+                          ],
+                          "integer_residual": 0,
+                          "raw_sha256": "ca8a6a7c81dd46f021686fe57ac4e931414ca8164a65dbec668368e8ff3e9075",
+                          "review": "docs/m0r99_t07_review.md",
+                          "next": "Restore and publish M0R99 source and evidence on WIP branch with manifest and exact readback before pointer promotion. Then M0R100 bounded long-duration/sub-quantum bias and deterministic debt/error-feedback investigation only if justified; otherwise rotate. No runtime or formal OPT; T04 FAIL, W04 OPEN, terrain BLOCKED.",
+                          "previous_local_checkpoint": {
+                            "status": "PUBLISHED_AS_WIP_READBACK_VERIFIED",
+                            "version": "M0R84-W04-limits",
+                            "parent_wip": "f6f5372a37a34762fa0697685fac98d6bab258ff",
+                            "parent_verified": "c53dc5b6c4bc258bec3515fd4138fb836209d843",
+                            "archive": {
+                              "name": "M0R84_W04_limits_LOCAL_WIP.zip",
+                              "library_file_id": "libfile_781c4c0541948191a7f7bbd63a921e75",
+                              "sha256": "e77be281d9d160114c54f05a7a2b0362e80ee9f89353e14622af13349e33dd7d",
+                              "bytes": 4309298,
+                              "files": 696,
+                              "checksum_entries": 695,
+                              "location": "user library /引擎; byte-identical readback; cumulative supplement requires M0R34 parent"
+                            },
+                            "screen": "PARTIAL_PASS_BOUNDED_NOT_ACTIVATED",
+                            "tests": {
+                              "passed": 24,
+                              "new": 5,
+                              "historical": 19
+                            },
+                            "actual_swe": {
+                              "stage_cases": 12,
+                              "active_euler_cases": 9,
+                              "active_faces": 36,
+                              "initial_pairs_rejected": 12,
+                              "accepted_active_faces": 0
+                            },
+                            "film_cases": 45,
+                            "flat_energy_steps": 60,
+                            "raw_sha256": "557027c42052a392faab5446a9941d65a0b52edaba85fb73fff2030a5c02bf4a",
+                            "review": "docs/m0r84_w04_review.md",
+                            "next": "M0R85 W04 durable authority bridge: schema19 atomic commit, interruption/reopen, duplicate replay and water ledger; offline diagnostic only; retain W04 OPEN and M0R81 FAIL; no runtime promotion.",
+                            "published_commit": "e0bbab63a8d215a8adc94e6dd2299b362cc7b9f3"
                           },
-                          "film_cases": 45,
-                          "flat_energy_steps": 60,
-                          "raw_sha256": "557027c42052a392faab5446a9941d65a0b52edaba85fb73fff2030a5c02bf4a",
-                          "review": "docs/m0r84_w04_review.md",
-                          "next": "M0R85 W04 durable authority bridge: schema19 atomic commit, interruption/reopen, duplicate replay and water ledger; offline diagnostic only; retain W04 OPEN and M0R81 FAIL; no runtime promotion.",
-                          "published_commit": "e0bbab63a8d215a8adc94e6dd2299b362cc7b9f3"
+                          "published_commit": "17b27e39c21ce7ea1c90c85de62e9b10d7b1ebfd"
                         },
-                        "published_commit": "17b27e39c21ce7ea1c90c85de62e9b10d7b1ebfd"
+                        "published_commit": "364c38d90e4cbc19326d458b719f3c7aa89f3e9a",
+                        "next_scope": "HISTORICAL_AT_CHECKPOINT_CREATION: publication complete; use top-level next."
                       },
-                      "published_commit": "364c38d90e4cbc19326d458b719f3c7aa89f3e9a",
+                      "published_commit": "a764e319b23ca74f0aeffc50c4d8bec354bc50ce",
                       "next_scope": "HISTORICAL_AT_CHECKPOINT_CREATION: publication complete; use top-level next."
                     },
-                    "published_commit": "a764e319b23ca74f0aeffc50c4d8bec354bc50ce",
+                    "published_commit": "2f0b0fcd9c9657b3f0b60cbdd466d8059dfe7e4a",
                     "next_scope": "HISTORICAL_AT_CHECKPOINT_CREATION: publication complete; use top-level next."
                   },
-                  "published_commit": "2f0b0fcd9c9657b3f0b60cbdd466d8059dfe7e4a",
+                  "published_commit": "63c65605d8dda2cddb5f6e254f883ee1d2f087d5",
                   "next_scope": "HISTORICAL_AT_CHECKPOINT_CREATION: publication complete; use top-level next."
                 },
-                "published_commit": "63c65605d8dda2cddb5f6e254f883ee1d2f087d5",
-                "next_scope": "HISTORICAL_AT_CHECKPOINT_CREATION: publication complete; use top-level next."
+                "published_commit": "607b6fd7a03b010e9df63fc4de18fbf42530afcb"
               },
-              "published_commit": "607b6fd7a03b010e9df63fc4de18fbf42530afcb"
+              "published_commit": "3213efc2715c97a5a7f5f9c441207f4e0500574f",
+              "next_scope": "HISTORICAL_AT_CHECKPOINT_CREATION: publication complete; use top-level next."
             },
-            "published_commit": "3213efc2715c97a5a7f5f9c441207f4e0500574f",
-            "next_scope": "HISTORICAL_AT_CHECKPOINT_CREATION: publication complete; use top-level next."
+            "published_commit": "72aaef2813324f323c88aef51a43de05bd0f1838",
+            "next_scope": "Historical checkpoint; use top-level next."
           },
-          "published_commit": "72aaef2813324f323c88aef51a43de05bd0f1838",
+          "published_commit": "107a5d8f9106227558c78daf359ed14384e96a86",
           "next_scope": "Historical checkpoint; use top-level next."
         },
-        "published_commit": "107a5d8f9106227558c78daf359ed14384e96a86",
+        "published_commit": "11796bbd7da82353ee485b41097e7466b3692bbd",
         "next_scope": "Historical checkpoint; use top-level next."
       },
-      "published_commit": "11796bbd7da82353ee485b41097e7466b3692bbd",
+      "published_commit": "b978257da737ef3953f5ff8d024d221b61258290",
       "next_scope": "Historical checkpoint; use top-level next."
-    },
-    "published_commit": "b978257da737ef3953f5ff8d024d221b61258290",
-    "next_scope": "Historical checkpoint; use top-level next."
+    }
   },
   "planet_performance_policy": {
     "status": "USER_APPROVED_DIRECTION_HYPOTHETICAL_NOT_BENCHMARKED",
