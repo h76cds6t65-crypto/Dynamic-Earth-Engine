@@ -25,3 +25,6 @@ M0R34 latest_verified；M0R103 canonical WIP 0966ffbbf0b567fe731daf903c1ef63108f
 
 
 2026-12-11 進度：第1項 M104、第2項 M105、第3項 M106 均有界研究完成，非正式模組放行。下一步第4項集水區/河流水量交換候選 M0R107。使用者提出長期淹水設施失效後退役以降低成本，詳見 [ASSET_LIFECYCLE_RETIREMENT.md](ASSET_LIFECYCLE_RETIREMENT.md)，在第9項與後續文明閉環依前置能力研究，未實作、不擅自新增硬性次序，不刪自然現象或歷史。
+
+
+2026-12-11 使用者明確確認「設施生命週期與失效退役機制」可以做，要求比照現實；詳見 ASSET_LIFECYCLE_RETIREMENT.md。由提議更新為已確認長期研究方向，不是已核准具體損傷參數或正式運行。M0R107 集水區交換及631原順序不變。

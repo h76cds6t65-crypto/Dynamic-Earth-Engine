@@ -4892,9 +4892,10 @@
   },
   "asset_lifecycle_candidate": {
     "document": "ASSET_LIFECYCLE_RETIREMENT.md",
-    "status": "USER_PROPOSED_RESEARCH_CANDIDATE_NOT_RUN",
+    "status": "USER_APPROVED_DIRECTION_RESEARCH_NOT_RUN",
     "date": "2026-12-11",
     "preserve_mass_history_physics": true,
-    "does_not_change_next": true
+    "does_not_change_next": true,
+    "real_world_validation_required": true
   }
 }
