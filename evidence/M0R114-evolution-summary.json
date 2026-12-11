@@ -1,0 +1,77 @@
+{
+  "historical_geo": 28,
+  "historical_m113": 76,
+  "historical_tests": 104,
+  "new_tests": 6,
+  "parent": "364c38d90e4cbc19326d458b719f3c7aa89f3e9a",
+  "pins": {
+    "M0R105-observation": "3fbec4784e2c388c60befd90d495b3abfe28f0d4e7fbd69288bb9b99dac4282a",
+    "M0R106-peak": "75239329badfe142c721eaa2f6aec0d841656e71f705b9d68313d477f3aa4e9e",
+    "M0R30-source": "62eba41e3472ff398ba85a327c039f04c5c7034fd9b34f0614d1e6f7c35682c0",
+    "M0R75-civil-raw": "faf67f1a85594d672dfc491a7433abbf777b95857f50700967c5a46e441798ec"
+  },
+  "raw_sha256": "b3eed314319144fcf9c3f4786008cdf048ab00a7790d597ff72a7cee96e86fbf",
+  "replay_identical": true,
+  "scope": "two synthetic worlds separately replayed, storage candidate only; no formal runtime or global speed claim",
+  "selected_tests": 110,
+  "status": "PASS_BOUNDED_READ_ONLY_EVOLUTION_NOT_ACTIVATED",
+  "streams": {
+    "civil": {
+      "build_ratio": 0.8198012195978898,
+      "delta_bytes": 424675,
+      "delta_cells": [
+        100,
+        0,
+        0,
+        88,
+        100,
+        0,
+        0,
+        100,
+        100,
+        100,
+        88
+      ],
+      "delta_gzip_bytes": 33186,
+      "frames": 11,
+      "full_bytes": 633995,
+      "full_gzip_bytes": 48364,
+      "same_tick": 7,
+      "seek_checks": 111,
+      "seek_ratio": 1.9455986248919988,
+      "speed_adopted": false,
+      "storage_candidate": true
+    },
+    "natural": {
+      "build_ratio": 1.0550865948970742,
+      "delta_bytes": 796274,
+      "delta_cells": [
+        100,
+        40,
+        60,
+        60,
+        100,
+        60,
+        40,
+        88,
+        100,
+        88,
+        88,
+        88,
+        100,
+        88,
+        88
+      ],
+      "delta_gzip_bytes": 73451,
+      "frames": 15,
+      "full_bytes": 954901,
+      "full_gzip_bytes": 82105,
+      "same_tick": 2,
+      "seek_checks": 115,
+      "seek_ratio": 2.1246046095886304,
+      "speed_adopted": false,
+      "storage_candidate": true
+    }
+  },
+  "svg_version_labels": 26
+}
