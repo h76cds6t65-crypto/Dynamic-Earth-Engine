@@ -1,0 +1,40 @@
+test_duplicate (test_m0r141_coverage.Coverage.test_duplicate) ... ok
+test_invalid (test_m0r141_coverage.Coverage.test_invalid) ... ok
+test_mismatch (test_m0r141_coverage.Coverage.test_mismatch) ... ok
+test_science (test_m0r141_coverage.Coverage.test_science) ... ok
+test_zero_missing (test_m0r141_coverage.Coverage.test_zero_missing) ... ok
+test_immutable (test_m0r131_vertical.Vertical.test_immutable) ... ok
+test_independent_cases (test_m0r131_vertical.Vertical.test_independent_cases) ... ok
+test_invalid (test_m0r131_vertical.Vertical.test_invalid) ... ok
+test_science (test_m0r131_vertical.Vertical.test_science) ... ok
+test_zero_and_geometry (test_m0r131_vertical.Vertical.test_zero_and_geometry) ... ok
+test_dateline (test_m0r135_support.Support.test_dateline) ... ok
+test_immutable (test_m0r135_support.Support.test_immutable) ... ok
+test_invalid (test_m0r135_support.Support.test_invalid) ... ok
+test_partial (test_m0r135_support.Support.test_partial) ... ok
+test_science (test_m0r135_support.Support.test_science) ... ok
+test_zero_unknown (test_m0r135_support.Support.test_zero_unknown) ... ok
+test_holdout_frozen (test_m0r137_observation.Observation.test_holdout_frozen) ... ok
+test_immutable (test_m0r137_observation.Observation.test_immutable) ... ok
+test_missing_calibration (test_m0r137_observation.Observation.test_missing_calibration) ... ok
+test_rejections (test_m0r137_observation.Observation.test_rejections) ... ok
+test_science (test_m0r137_observation.Observation.test_science) ... ok
+test_zero (test_m0r137_observation.Observation.test_zero) ... ok
+test_night (test_m0r139_radiation.Radiation.test_night) ... ok
+test_opaque (test_m0r139_radiation.Radiation.test_opaque) ... ok
+test_prepared (test_m0r139_radiation.Radiation.test_prepared) ... ok
+test_rejections (test_m0r139_radiation.Radiation.test_rejections) ... ok
+test_split (test_m0r139_radiation.Radiation.test_split) ... ok
+test_transparent (test_m0r139_radiation.Radiation.test_transparent) ... ok
+test_vacuum (test_m0r139_radiation.Radiation.test_vacuum) ... ok
+test_dry_and_invalid (test_m0r140_dissolved.Dissolved.test_dry_and_invalid) ... ok
+test_explicit (test_m0r140_dissolved.Dissolved.test_explicit) ... ok
+test_immutable_and_zero (test_m0r140_dissolved.Dissolved.test_immutable_and_zero) ... ok
+test_overflow_and_no_overdraw (test_m0r140_dissolved.Dissolved.test_overflow_and_no_overdraw) ... ok
+test_science (test_m0r140_dissolved.Dissolved.test_science) ... ok
+test_units (test_m0r140_dissolved.Dissolved.test_units) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 1.500s
+
+OK
