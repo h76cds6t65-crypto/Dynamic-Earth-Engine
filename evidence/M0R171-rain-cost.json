@@ -1,0 +1,1 @@
+{"adopted":true,"calls_per_side":5000,"faster_pairs":5,"median_ratio":0.6608720020789235,"pairs_ns":[{"False":18162146,"True":12493383},{"False":17228147,"True":11385600},{"False":18658014,"True":11658333},{"False":21651582,"True":14395192},{"False":16905600,"True":10873537}],"scope":"single-channel arithmetic only; actual native step unchanged"}
