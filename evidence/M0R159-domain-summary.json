@@ -1,0 +1,43 @@
+{
+  "actual_coupled_steps": 0,
+  "canonical_free_water_stocks": 7,
+  "cases": 201,
+  "cost": {
+    "adopt": false,
+    "calls_per_side": 200,
+    "faster": 3,
+    "median_ratio": 0.9975797430185793,
+    "pairs_ns": [
+      {
+        "False": 27001231,
+        "True": 24459535
+      },
+      {
+        "False": 24234307,
+        "True": 25126266
+      },
+      {
+        "False": 25477873,
+        "True": 25416210
+      },
+      {
+        "False": 25805416,
+        "True": 24469861
+      },
+      {
+        "False": 25686487,
+        "True": 26226428
+      }
+    ]
+  },
+  "cost_sha256": "152542b24293b5dc7bdc6c3fc72d5bce5f64b1ccbc2f5824f00b6585d58d6729",
+  "dependencies": 31,
+  "native_aliases": 12,
+  "native_hypothetical_calls": 603,
+  "new_tests": 6,
+  "raw_sha256": "45ad6bb76b0808bcb4b519e6ccdb1674a0b72806797d9389366b309c71f791df",
+  "replays_equal": 2,
+  "scope": "DECLARED_NEW_SYNTHETIC_READ_ONLY_NOT_ACTIVATED",
+  "tests": 37,
+  "tests_sha256": "50f3eda53cd85e20d12dd35c73ca9f1e667304c208bb49e34fb5bc2483dce8b1"
+}
