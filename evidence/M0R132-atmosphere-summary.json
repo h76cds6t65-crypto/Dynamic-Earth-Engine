@@ -1,0 +1,60 @@
+{
+  "columns": 202,
+  "cost": {
+    "adopt": true,
+    "faster_pairs": 5,
+    "median_ratio": 0.8742731506716521,
+    "rows": [
+      {
+        "False": 10868048,
+        "True": 9346998
+      },
+      {
+        "False": 10756807,
+        "True": 9584103
+      },
+      {
+        "False": 10914057,
+        "True": 9541867
+      },
+      {
+        "False": 15536397,
+        "True": 10256654
+      },
+      {
+        "False": 11525327,
+        "True": 10624392
+      }
+    ]
+  },
+  "evidence_sha256": {
+    "docs/m0r132_hydrostatic_protocol.md": "62c97ab9cd2b48a284e8fac06c3fd2722b37bbe9c9d28601385441d9fc1395ee",
+    "docs/m0r132_hydrostatic_review.md": "a8747459c5ae4fe486b479432e7a79872953a71270f6404eb0ddf622ac753190",
+    "evidence/M0R132-atmosphere.json": "7246c8f7f95eede9b20c75a3691b806b2f43a7d4497c3306a94798d97e0b1439",
+    "evidence/M0R132-cost.json": "de8741b38f0e9b13abfbbbb81759c7f3134941ab3a2964868701b71d8970ad1c",
+    "evidence/m0r132-selected-preopt.log": "79edf0aeb53b5dcce9afffa2cb9a7e67c0979f258803a881b7a12616d198fddf",
+    "evidence/m0r132-selected.log": "79edf0aeb53b5dcce9afffa2cb9a7e67c0979f258803a881b7a12616d198fddf",
+    "src/atmosphere_column_candidate.py": "0ee22d01e5361da6af02aae30f8daea9595c2da6101e8e3ceeaf09b387332d61",
+    "tests/test_m0r132_atmosphere.py": "605e7c99e90482e8d3754098b067d19bf375a47a165996bcd32577cbc0036b68",
+    "tools/experiment_m0r132_atmosphere.py": "1ac07de475bd0bf6e9683e8120619881e93e9348db770747a4f6a4061f3ca588"
+  },
+  "formal_W08_E134": "NOT_RUN",
+  "intervals": 2407,
+  "max_relative_error": [
+    4.93075838470978e-15,
+    5.0056572041619e-15,
+    4.964158540853465e-15,
+    3.1694070354590785e-15
+  ],
+  "max_weight_residual_pa": 1.862645149230957e-09,
+  "parent": "8dee2f016d12bfba25ea714d942a00531eb96af0",
+  "replay_identical": true,
+  "status": "BOUNDED_STATIC_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 26,
+    "new": 5,
+    "passed_unique": 31,
+    "pre_post": true
+  },
+  "version": "M0R132-atmosphere"
+}

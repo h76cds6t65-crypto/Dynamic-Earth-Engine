@@ -1,0 +1,36 @@
+test_invalid (tests.test_m0r132_atmosphere.Atmosphere.test_invalid) ... ok
+test_scale_height (tests.test_m0r132_atmosphere.Atmosphere.test_scale_height) ... ok
+test_science (tests.test_m0r132_atmosphere.Atmosphere.test_science) ... ok
+test_thin_layer_and_immutable (tests.test_m0r132_atmosphere.Atmosphere.test_thin_layer_and_immutable) ... ok
+test_vacuum (tests.test_m0r132_atmosphere.Atmosphere.test_vacuum) ... ok
+test_immutable (tests.test_m0r131_vertical.Vertical.test_immutable) ... ok
+test_independent_cases (tests.test_m0r131_vertical.Vertical.test_independent_cases) ... ok
+test_invalid (tests.test_m0r131_vertical.Vertical.test_invalid) ... ok
+test_science (tests.test_m0r131_vertical.Vertical.test_science) ... ok
+test_zero_and_geometry (tests.test_m0r131_vertical.Vertical.test_zero_and_geometry) ... ok
+test_equilibrium_and_cooling (tests.test_m0r_solar_thermal.SolarThermal.test_equilibrium_and_cooling) ... ok
+test_equinox (tests.test_m0r_solar_thermal.SolarThermal.test_equinox) ... ok
+test_invalid (tests.test_m0r_solar_thermal.SolarThermal.test_invalid) ... ok
+test_poles (tests.test_m0r_solar_thermal.SolarThermal.test_poles) ... ok
+test_science (tests.test_m0r_solar_thermal.SolarThermal.test_science) ... ok
+test_forcing_and_albedo (tests.test_m0r_seasonal_bands.SeasonalBands.test_forcing_and_albedo) ... ok
+test_invalid (tests.test_m0r_seasonal_bands.SeasonalBands.test_invalid) ... ok
+test_science (tests.test_m0r_seasonal_bands.SeasonalBands.test_science) ... ok
+test_windows (tests.test_m0r_seasonal_bands.SeasonalBands.test_windows) ... ok
+test_zero_and_symmetry (tests.test_m0r_seasonal_bands.SeasonalBands.test_zero_and_symmetry) ... ok
+test_anchor (tests.test_m0r_moisture_condensation.Moisture.test_anchor) ... ok
+test_dry (tests.test_m0r_moisture_condensation.Moisture.test_dry) ... ok
+test_feedback (tests.test_m0r_moisture_condensation.Moisture.test_feedback) ... ok
+test_invalid (tests.test_m0r_moisture_condensation.Moisture.test_invalid) ... ok
+test_science (tests.test_m0r_moisture_condensation.Moisture.test_science) ... ok
+test_budget (tests.test_m0r_regional_moisture.RegionalMoisture.test_budget) ... ok
+test_invalid (tests.test_m0r_regional_moisture.RegionalMoisture.test_invalid) ... ok
+test_no_same_window_spending (tests.test_m0r_regional_moisture.RegionalMoisture.test_no_same_window_spending) ... ok
+test_order_and_immutability (tests.test_m0r_regional_moisture.RegionalMoisture.test_order_and_immutability) ... ok
+test_science (tests.test_m0r_regional_moisture.RegionalMoisture.test_science) ... ok
+test_zero_and_latent (tests.test_m0r_regional_moisture.RegionalMoisture.test_zero_and_latent) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 1.317s
+
+OK
