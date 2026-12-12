@@ -1,0 +1,17 @@
+test_competing_and_overflow (tests.test_m0r_ozone.Ozone.test_competing_and_overflow) ... ok
+test_immutable_and_order (tests.test_m0r_ozone.Ozone.test_immutable_and_order) ... ok
+test_invalid (tests.test_m0r_ozone.Ozone.test_invalid) ... ok
+test_no_same_window_reuse (tests.test_m0r_ozone.Ozone.test_no_same_window_reuse) ... ok
+test_science (tests.test_m0r_ozone.Ozone.test_science) ... ok
+test_stoichiometry (tests.test_m0r_ozone.Ozone.test_stoichiometry) ... ok
+test_duplicate_and_owner (tests.test_m0r_chemistry.Chemistry.test_duplicate_and_owner) ... ok
+test_energy_and_overflow (tests.test_m0r_chemistry.Chemistry.test_energy_and_overflow) ... ok
+test_immutable_and_sparse (tests.test_m0r_chemistry.Chemistry.test_immutable_and_sparse) ... ok
+test_same_window_and_competition (tests.test_m0r_chemistry.Chemistry.test_same_window_and_competition) ... ok
+test_science (tests.test_m0r_chemistry.Chemistry.test_science) ... ok
+test_unbalanced_even_unused (tests.test_m0r_chemistry.Chemistry.test_unbalanced_even_unused) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.231s
+
+OK

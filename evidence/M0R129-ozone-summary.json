@@ -1,0 +1,54 @@
+{
+  "atom_residual_pmol": 0,
+  "cases": 200,
+  "cost": {
+    "adopt": false,
+    "faster_pairs": 2,
+    "median_ratio": 1.0265436286401814,
+    "rows": [
+      {
+        "False": 26127854,
+        "True": 25598737
+      },
+      {
+        "False": 25723068,
+        "True": 25059029
+      },
+      {
+        "False": 24793048,
+        "True": 26874957
+      },
+      {
+        "False": 25794627,
+        "True": 26479310
+      },
+      {
+        "False": 24306732,
+        "True": 25489890
+      }
+    ]
+  },
+  "energy_residual_nj": 0,
+  "events": 2100,
+  "evidence_sha256": {
+    "docs/m0r129_ozone_protocol.md": "82db83d5fce38861b0d58ccba6017bc766ca02249c39c190f0b9fa337ad7e789",
+    "docs/m0r129_ozone_review.md": "e31bc57b3ffb6f3eda0921af7b0e6c9e5785149e10fa3d976b335e5c1b88c8c4",
+    "evidence/M0R129-cost.json": "89e5688e4b80951de2b315ed4ae501730980aedaf284208084f67770b04b110d",
+    "evidence/M0R129-ozone.json": "01df220162b943d137ef88aac8bb1a31b59dcf0d8be369f0d10306e08a6be4b4",
+    "evidence/m0r129-selected.log": "4adfa00ef6fb91c05d51ad5b2e8e70160f3e9cc7b8159858b8690c6013680447",
+    "src/ozone_candidate.py": "4822c335c25fedb78d4f120f7a671e8d6ec71cc3dd8c2d0f77126d1d0874e97a",
+    "tests/test_m0r_ozone.py": "b221aa300814fd9a96588338d3736956b0f1643a7e132ed3b7a2513023c6a4ee",
+    "tools/experiment_m0r129_ozone.py": "8b85d64d7df1ea852386fd9058ec0e74409cc3cb1e381a8dd05886a07a8c51d3"
+  },
+  "formal_W09_E135": "NOT_RUN",
+  "next": "Publish M129 after archive verification; then W10/E136 bounded two-layer stocks.",
+  "parent": "8020a57e1eca237044ad693344071e2769248044",
+  "replay_identical": true,
+  "status": "LOCAL_BOUNDED_CANDIDATE_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 6,
+    "new": 6,
+    "passed": 12
+  },
+  "version": "M0R129-ozone"
+}
