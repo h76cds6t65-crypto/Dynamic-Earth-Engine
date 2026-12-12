@@ -45,3 +45,6 @@ CAMERA_INDEPENDENT_EVOLUTION.md 為長期工程原則，與原 v0.11 40/78、OPT
 
 
 2026-12-12 使用者確認長期浮動研究比例與重點，見 [ADAPTIVE_RESEARCH_ALLOCATION.md](ADAPTIVE_RESEARCH_ALLOCATION.md)。每批末或重大新證據於安全節點重新評估；631及523均為階段配置，非永久數字。第四批M146–148順序不變，第五批523暫定起點，依收尾證據調整。原始科學准入、歷史及所有工程限制保留。本項為政策更新，未新增物理測試。
+
+
+2026-12-12 第四批收尾依浮動研究章程重新盤點，維持第五批523，詳見 [ROADMAP_ADAPTIVE_BATCH5_523.md](ROADMAP_ADAPTIVE_BATCH5_523.md)。本批優先可驗物理接口、共同世界與自然交換持久化，重用已有schema19/SWE恢復與M119/M148，非正式准入；比例不是工時或完成率，批末重新評估，原始歷史不變。
