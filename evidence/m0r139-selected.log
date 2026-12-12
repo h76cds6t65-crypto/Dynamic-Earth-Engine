@@ -1,0 +1,34 @@
+test_night (test_m0r139_radiation.Radiation.test_night) ... ok
+test_opaque (test_m0r139_radiation.Radiation.test_opaque) ... ok
+test_prepared (test_m0r139_radiation.Radiation.test_prepared) ... ok
+test_rejections (test_m0r139_radiation.Radiation.test_rejections) ... ok
+test_split (test_m0r139_radiation.Radiation.test_split) ... ok
+test_transparent (test_m0r139_radiation.Radiation.test_transparent) ... ok
+test_vacuum (test_m0r139_radiation.Radiation.test_vacuum) ... ok
+test_equilibrium_and_cooling (test_m0r_solar_thermal.SolarThermal.test_equilibrium_and_cooling) ... ok
+test_equinox (test_m0r_solar_thermal.SolarThermal.test_equinox) ... ok
+test_invalid (test_m0r_solar_thermal.SolarThermal.test_invalid) ... ok
+test_poles (test_m0r_solar_thermal.SolarThermal.test_poles) ... ok
+test_science (test_m0r_solar_thermal.SolarThermal.test_science) ... ok
+test_forcing_and_albedo (test_m0r_seasonal_bands.SeasonalBands.test_forcing_and_albedo) ... ok
+test_invalid (test_m0r_seasonal_bands.SeasonalBands.test_invalid) ... ok
+test_science (test_m0r_seasonal_bands.SeasonalBands.test_science) ... ok
+test_windows (test_m0r_seasonal_bands.SeasonalBands.test_windows) ... ok
+test_zero_and_symmetry (test_m0r_seasonal_bands.SeasonalBands.test_zero_and_symmetry) ... ok
+test_competing_and_overflow (test_m0r_ozone.Ozone.test_competing_and_overflow) ... ok
+test_immutable_and_order (test_m0r_ozone.Ozone.test_immutable_and_order) ... ok
+test_invalid (test_m0r_ozone.Ozone.test_invalid) ... ok
+test_no_same_window_reuse (test_m0r_ozone.Ozone.test_no_same_window_reuse) ... ok
+test_science (test_m0r_ozone.Ozone.test_science) ... ok
+test_stoichiometry (test_m0r_ozone.Ozone.test_stoichiometry) ... ok
+test_duplicate_and_owner (test_m0r_chemistry.Chemistry.test_duplicate_and_owner) ... ok
+test_energy_and_overflow (test_m0r_chemistry.Chemistry.test_energy_and_overflow) ... ok
+test_immutable_and_sparse (test_m0r_chemistry.Chemistry.test_immutable_and_sparse) ... ok
+test_same_window_and_competition (test_m0r_chemistry.Chemistry.test_same_window_and_competition) ... ok
+test_science (test_m0r_chemistry.Chemistry.test_science) ... ok
+test_unbalanced_even_unused (test_m0r_chemistry.Chemistry.test_unbalanced_even_unused) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.697s
+
+OK
