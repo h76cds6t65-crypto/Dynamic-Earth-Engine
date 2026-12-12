@@ -38,3 +38,7 @@ CAMERA_INDEPENDENT_EVOLUTION.md 為長期工程原則，與原 v0.11 40/78、OPT
 
 ## 使用者確認：小步實作與分段驗收
 新增長期必讀章程 [INCREMENTAL_EXECUTION_POLICY.md](INCREMENTAL_EXECUTION_POLICY.md)，規範最小必要上下文、分段實作、分批測試、先正確後優化、即時持久化、無效時輪轉、分段發布與預期父提交校驗。此為工程執行方法補充，不改原始 v0.11、OPT01–10、631、科學驗收、歷史阻斷或目標。當前順序仍依 handoff 的 LATEST.json 頂層 next。
+
+
+## 2026-12-12 階段性投入調整（523）
+依使用者授權按現有成果調整比例，採 [ALLOCATION_523_PHASE_POLICY.md](ALLOCATION_523_PHASE_POLICY.md)。歷史長期631保留，第四批剩餘三項依原順序；第五批試行50%物理／20%地圖／30%整合工具及全引擎效能，批末按證據重新評估，不自動永久改比。所有原始驗收、依賴、輪轉及逐包優化保留；不代表正式准入或實測工時。
