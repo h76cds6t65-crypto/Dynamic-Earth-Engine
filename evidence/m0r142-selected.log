@@ -1,0 +1,49 @@
+test_competing_and_no_reuse (test_m0r142_soil_nutrient.Nutrient.test_competing_and_no_reuse) ... ok
+test_dry (test_m0r142_soil_nutrient.Nutrient.test_dry) ... ok
+test_immutable (test_m0r142_soil_nutrient.Nutrient.test_immutable) ... ok
+test_invalid (test_m0r142_soil_nutrient.Nutrient.test_invalid) ... ok
+test_overflow (test_m0r142_soil_nutrient.Nutrient.test_overflow) ... ok
+test_science (test_m0r142_soil_nutrient.Nutrient.test_science) ... ok
+test_dry_and_inactive (test_m0r_infiltration.Infiltration.test_dry_and_inactive) ... ok
+test_finite_supply_and_capacity (test_m0r_infiltration.Infiltration.test_finite_supply_and_capacity) ... ok
+test_invalid (test_m0r_infiltration.Infiltration.test_invalid) ... ok
+test_order_and_immutable (test_m0r_infiltration.Infiltration.test_order_and_immutable) ... ok
+test_science (test_m0r_infiltration.Infiltration.test_science) ... ok
+test_zero_suction (test_m0r_infiltration.Infiltration.test_zero_suction) ... ok
+test_competing_water (test_m0r_solute.Solute.test_competing_water) ... ok
+test_dry_no_early_transport (test_m0r_solute.Solute.test_dry_no_early_transport) ... ok
+test_evaporation_and_residue (test_m0r_solute.Solute.test_evaporation_and_residue) ... ok
+test_order_immutable_and_fraction (test_m0r_solute.Solute.test_order_immutable_and_fraction) ... ok
+test_science (test_m0r_solute.Solute.test_science) ... ok
+test_start_partition_and_invalid (test_m0r_solute.Solute.test_start_partition_and_invalid) ... ok
+test_duplicate (test_m0r124_weathering.Weathering.test_duplicate) ... ok
+test_explicit (test_m0r124_weathering.Weathering.test_explicit) ... ok
+test_geometry (test_m0r124_weathering.Weathering.test_geometry) ... ok
+test_no_same_window_and_invalid_route (test_m0r124_weathering.Weathering.test_no_same_window_and_invalid_route) ... ok
+test_overdraw (test_m0r124_weathering.Weathering.test_overdraw) ... ok
+test_seeded (test_m0r124_weathering.Weathering.test_seeded) ... ok
+test_bad_migrations (test_m0r126_ecology.EcologyResources.test_bad_migrations) ... ok
+test_bad_schema_and_time (test_m0r126_ecology.EcologyResources.test_bad_schema_and_time) ... ok
+test_capacity_not_migration_gate (test_m0r126_ecology.EcologyResources.test_capacity_not_migration_gate) ... ok
+test_combined_overdraw (test_m0r126_ecology.EcologyResources.test_combined_overdraw) ... ok
+test_explicit (test_m0r126_ecology.EcologyResources.test_explicit) ... ok
+test_no_mutation_and_order (test_m0r126_ecology.EcologyResources.test_no_mutation_and_order) ... ok
+test_no_same_window_detritus (test_m0r126_ecology.EcologyResources.test_no_same_window_detritus) ... ok
+test_science (test_m0r126_ecology.EcologyResources.test_science) ... ok
+test_competition (test_m0r_water_cycle.WaterCycle.test_competition) ... ok
+test_dry_and_delay (test_m0r_water_cycle.WaterCycle.test_dry_and_delay) ... ok
+test_energy_capacity_and_floor (test_m0r_water_cycle.WaterCycle.test_energy_capacity_and_floor) ... ok
+test_invalid (test_m0r_water_cycle.WaterCycle.test_invalid) ... ok
+test_order_and_immutable (test_m0r_water_cycle.WaterCycle.test_order_and_immutable) ... ok
+test_science (test_m0r_water_cycle.WaterCycle.test_science) ... ok
+test_branch_and_reverse (test_m0r_catchment_exchange.Catchment.test_branch_and_reverse) ... ok
+test_finite_chain (test_m0r_catchment_exchange.Catchment.test_finite_chain) ... ok
+test_rain (test_m0r_catchment_exchange.Catchment.test_rain) ... ok
+test_reject (test_m0r_catchment_exchange.Catchment.test_reject) ... ok
+test_seeded (test_m0r_catchment_exchange.Catchment.test_seeded) ... ok
+test_zero (test_m0r_catchment_exchange.Catchment.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.511s
+
+OK
