@@ -1,0 +1,31 @@
+test_immutable (tests.test_m0r134_heat.Heat.test_immutable) ... ok
+test_invalid (tests.test_m0r134_heat.Heat.test_invalid) ... ok
+test_science (tests.test_m0r134_heat.Heat.test_science) ... ok
+test_source (tests.test_m0r134_heat.Heat.test_source) ... ok
+test_uniform (tests.test_m0r134_heat.Heat.test_uniform) ... ok
+test_equilibrium_and_cooling (tests.test_m0r_solar_thermal.SolarThermal.test_equilibrium_and_cooling) ... ok
+test_equinox (tests.test_m0r_solar_thermal.SolarThermal.test_equinox) ... ok
+test_invalid (tests.test_m0r_solar_thermal.SolarThermal.test_invalid) ... ok
+test_poles (tests.test_m0r_solar_thermal.SolarThermal.test_poles) ... ok
+test_science (tests.test_m0r_solar_thermal.SolarThermal.test_science) ... ok
+test_cover_exact_and_no_wet_inference (tests.test_m0r_geo03_material.Materials.test_cover_exact_and_no_wet_inference) ... ok
+test_hash_and_grid_rejections (tests.test_m0r_geo03_material.Materials.test_hash_and_grid_rejections) ... ok
+test_obj_mtl_binding (tests.test_m0r_geo03_material.Materials.test_obj_mtl_binding) ... ok
+test_snapshot_native_masks (tests.test_m0r_geo03_material.Materials.test_snapshot_native_masks) ... ok
+test_unknown_is_not_biome (tests.test_m0r_geo03_material.Materials.test_unknown_is_not_biome) ... ok
+test_competition (tests.test_m0r_water_cycle.WaterCycle.test_competition) ... ok
+test_dry_and_delay (tests.test_m0r_water_cycle.WaterCycle.test_dry_and_delay) ... ok
+test_energy_capacity_and_floor (tests.test_m0r_water_cycle.WaterCycle.test_energy_capacity_and_floor) ... ok
+test_invalid (tests.test_m0r_water_cycle.WaterCycle.test_invalid) ... ok
+test_order_and_immutable (tests.test_m0r_water_cycle.WaterCycle.test_order_and_immutable) ... ok
+test_science (tests.test_m0r_water_cycle.WaterCycle.test_science) ... ok
+test_invalid (tests.test_m0r132_atmosphere.Atmosphere.test_invalid) ... ok
+test_scale_height (tests.test_m0r132_atmosphere.Atmosphere.test_scale_height) ... ok
+test_science (tests.test_m0r132_atmosphere.Atmosphere.test_science) ... ok
+test_thin_layer_and_immutable (tests.test_m0r132_atmosphere.Atmosphere.test_thin_layer_and_immutable) ... ok
+test_vacuum (tests.test_m0r132_atmosphere.Atmosphere.test_vacuum) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.400s
+
+OK

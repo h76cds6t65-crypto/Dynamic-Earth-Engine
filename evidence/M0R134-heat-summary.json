@@ -1,0 +1,60 @@
+{
+  "cases": 12,
+  "cost": {
+    "adopt": true,
+    "faster_pairs": 5,
+    "median_ratio": 0.40303620441856947,
+    "rows": [
+      {
+        "False": 47933852,
+        "True": 19095291
+      },
+      {
+        "False": 47446064,
+        "True": 20530664
+      },
+      {
+        "False": 47378953,
+        "True": 19107701
+      },
+      {
+        "False": 46332190,
+        "True": 18673550
+      },
+      {
+        "False": 49470025,
+        "True": 19583905
+      }
+    ]
+  },
+  "evidence_sha256": {
+    "docs/m0r134_heat_protocol.md": "878c73899c03dbf119cbfea7267c05c99fe4c8dc56908b7439e65c1b040b8134",
+    "docs/m0r134_heat_review.md": "8929ffb59b891ab6cd35713ab6ff6dc135c89089d10c4352674b8bf569a69c63",
+    "evidence/M0R134-cost.json": "e4c57358f245e88e43873b11f6ab4a4eddca88cc54928746bb9a92406a4b2354",
+    "evidence/M0R134-heat.json": "e07b4fb6f9abde9d330da4246011ca8f842ba39662c0f0cbd8c5ee7edb3aa27a",
+    "evidence/m0r134-selected-preopt.log": "6fb72bdb7bb835b2430f9a2049d29f61dc970d0cab47037125186a3911e63724",
+    "evidence/m0r134-selected.log": "f3bc0b3f1583f74c594a14d0c3dff810d94423a19b3fc46c3d09b073d8273018",
+    "src/interior_heat_candidate.py": "ac2203e0c3021e759d4ad7298ac0f3d60d967b4ca7ec708851381cbe3e8ba675",
+    "tests/test_m0r134_heat.py": "ec57d44bd455466fec741d4042999cada10f2b8383aa100bcc87624f9248797e",
+    "tools/experiment_m0r134_heat.py": "3362c4ecae819778d305fdeb882c22e7b56d31fb25f73a9322e03cd5a4d3d962"
+  },
+  "formal_W03_E129": "NOT_RUN",
+  "max_cumulative_relative_residual": 2.5428419407554825e-16,
+  "max_step_relative_residual": 5.4258398199893294e-17,
+  "parent": "5e573556aa9c6aaf1ded7c16e3f68e14d2fc3db3",
+  "replay_identical": true,
+  "status": "BOUNDED_RADIAL_NOT_ACTIVATED",
+  "steps": 1236,
+  "tests": {
+    "dependency": 21,
+    "new": 5,
+    "passed_unique": 26,
+    "pre_post": true
+  },
+  "transient_error_k": [
+    0.0022388856173733984,
+    0.0005616901794951445,
+    0.00014077163660886072
+  ],
+  "version": "M0R134-heat"
+}
