@@ -1,0 +1,232 @@
+{
+  "cases": [
+    {
+      "db_bytes": 110592,
+      "domains": 1,
+      "output_bytes": 15619,
+      "sha256": "ca16799f20790e1a8415842e6af4882f3ee1f15d9598229775567eb12694b374",
+      "size": 12,
+      "views": 3
+    },
+    {
+      "db_bytes": 110592,
+      "domains": 1,
+      "output_bytes": 205639,
+      "sha256": "84faa8521e99cdf7a67469df4cb7da95b29cee96510ec3649f59bbca850d10e1",
+      "size": 64,
+      "views": 3
+    },
+    {
+      "db_bytes": 208896,
+      "domains": 2,
+      "output_bytes": 40037,
+      "sha256": "28a232307950a6f658772082eeb2c84c1236582aebaf6c3165f616303084c41a",
+      "size": 12,
+      "views": 3
+    },
+    {
+      "db_bytes": 208896,
+      "domains": 2,
+      "output_bytes": 284975,
+      "sha256": "69441a730a1d0a71b46d966a666461c736f22b175255dedddacb1d76a45c04c6",
+      "size": 64,
+      "views": 3
+    },
+    {
+      "db_bytes": 417792,
+      "domains": 4,
+      "output_bytes": 70699,
+      "sha256": "d9c21a7032566152a9c4467964d8cf9fbd0e6d93b4ce34f1009e4d9f98808444",
+      "size": 12,
+      "views": 3
+    },
+    {
+      "db_bytes": 417792,
+      "domains": 4,
+      "output_bytes": 366253,
+      "sha256": "23649a529a874104aba28d95f6cad5071ee1c9551387149cc26c4f10feb19deb",
+      "size": 64,
+      "views": 3
+    },
+    {
+      "db_bytes": 835584,
+      "domains": 8,
+      "output_bytes": 134704,
+      "sha256": "54f16679cf09348d878d7af1870a12c7af779d5c640f175506f7ca5c440952ee",
+      "size": 12,
+      "views": 3
+    },
+    {
+      "db_bytes": 835584,
+      "domains": 8,
+      "output_bytes": 530722,
+      "sha256": "420f8af1cb2cb63e7b10bdf5b0c4acfa862b947056133550264c5f45cd0ca09f",
+      "size": 64,
+      "views": 3
+    },
+    {
+      "db_bytes": 1671168,
+      "domains": 16,
+      "output_bytes": 259849,
+      "sha256": "0e2d5fda95472558bf665db91329e174d97b45fdedb69d4767cfe10273e77eb4",
+      "size": 12,
+      "views": 3
+    },
+    {
+      "db_bytes": 1671168,
+      "domains": 16,
+      "output_bytes": 862315,
+      "sha256": "6acb4aefb8086b05be045f2b07df743a9bac8514c7f7bea3bda307302523b370",
+      "size": 64,
+      "views": 3
+    },
+    {
+      "db_bytes": 3342336,
+      "domains": 32,
+      "output_bytes": 509962,
+      "sha256": "4b60390e2c6b658718039418ca79acd3796481c5fa9155b8b0a8e9a16b8eced3",
+      "size": 12,
+      "views": 3
+    },
+    {
+      "db_bytes": 3342336,
+      "domains": 32,
+      "output_bytes": 1499815,
+      "sha256": "cea58540520d1de6db414205a23590eda5a4b45c7c4fa675bc2e122358ff8e75",
+      "size": 64,
+      "views": 3
+    }
+  ],
+  "commits": 64,
+  "cost": {
+    "arch": "x86_64",
+    "cohorts": [
+      {
+        "adopted": false,
+        "domains": 1,
+        "faster_pairs": 0,
+        "median_ratio": 1.457806097582989,
+        "peak_ratio": 1.0,
+        "size": 12
+      },
+      {
+        "adopted": true,
+        "domains": 1,
+        "faster_pairs": 5,
+        "median_ratio": 0.6960217519250577,
+        "peak_ratio": 0.6176814872130627,
+        "size": 64
+      },
+      {
+        "adopted": false,
+        "domains": 2,
+        "faster_pairs": 0,
+        "median_ratio": 1.1885986616774131,
+        "peak_ratio": 1.0,
+        "size": 12
+      },
+      {
+        "adopted": true,
+        "domains": 2,
+        "faster_pairs": 5,
+        "median_ratio": 0.7056824635927893,
+        "peak_ratio": 0.699564640141278,
+        "size": 64
+      },
+      {
+        "adopted": false,
+        "domains": 4,
+        "faster_pairs": 0,
+        "median_ratio": 1.0940079192083625,
+        "peak_ratio": 1.0,
+        "size": 12
+      },
+      {
+        "adopted": true,
+        "domains": 4,
+        "faster_pairs": 5,
+        "median_ratio": 0.7034631258565192,
+        "peak_ratio": 0.8029442534118221,
+        "size": 64
+      },
+      {
+        "adopted": false,
+        "domains": 8,
+        "faster_pairs": 0,
+        "median_ratio": 1.0484855090598404,
+        "peak_ratio": 1.0,
+        "size": 12
+      },
+      {
+        "adopted": true,
+        "domains": 8,
+        "faster_pairs": 5,
+        "median_ratio": 0.6804464229728198,
+        "peak_ratio": 0.861371340320945,
+        "size": 64
+      },
+      {
+        "adopted": false,
+        "domains": 16,
+        "faster_pairs": 0,
+        "median_ratio": 1.0446418698906408,
+        "peak_ratio": 1.0,
+        "size": 12
+      },
+      {
+        "adopted": true,
+        "domains": 16,
+        "faster_pairs": 5,
+        "median_ratio": 0.723016483365217,
+        "peak_ratio": 0.9178591112511545,
+        "size": 64
+      },
+      {
+        "adopted": false,
+        "domains": 32,
+        "faster_pairs": 1,
+        "median_ratio": 1.0883814628684445,
+        "peak_ratio": 1.0,
+        "size": 12
+      },
+      {
+        "adopted": true,
+        "domains": 32,
+        "faster_pairs": 5,
+        "median_ratio": 0.6995584217996469,
+        "peak_ratio": 0.9220745371094892,
+        "size": 64
+      }
+    ],
+    "os": "Linux",
+    "process_peak_kib": 45116,
+    "python": "3.12.16"
+  },
+  "db_unchanged": 32,
+  "domains": 32,
+  "evidence": {
+    "evidence/M0R193-scale-cost.json": "d2900d6f9f60732ee7cfa78c6263b805ea98f33484b757460dfdc55d17f472a6",
+    "evidence/M0R193-scale-nested-cost.json": "e7c57d17930f20d8a42fc56aba7cff4a80a4bafe2ea12235c29505748d7d4850",
+    "evidence/M0R193-scale-nested-raw.json": "dce6f4643b963dd8bb2342f9e26fadd2e39b5053c91d43e8c89c2d6fc750d5cf",
+    "evidence/M0R193-scale-nested-replay.json": "dce6f4643b963dd8bb2342f9e26fadd2e39b5053c91d43e8c89c2d6fc750d5cf",
+    "evidence/M0R193-scale-nested-tests.log": "94e5f1220de64cb2539841b8eb103008af80d5ce322e9818eb300c8f315ec978",
+    "evidence/M0R193-scale-raw.json": "dce6f4643b963dd8bb2342f9e26fadd2e39b5053c91d43e8c89c2d6fc750d5cf",
+    "evidence/M0R193-scale-replay.json": "dce6f4643b963dd8bb2342f9e26fadd2e39b5053c91d43e8c89c2d6fc750d5cf",
+    "evidence/M0R193-scale-tests.log": "940c0908caa61eb0cd02beaac52d85df8dacff92b1408a974044ccbe1a3b49d3"
+  },
+  "limit_views": 64,
+  "python": "3.12.16",
+  "raw_sha256": "dce6f4643b963dd8bb2342f9e26fadd2e39b5053c91d43e8c89c2d6fc750d5cf",
+  "rejected": 7,
+  "replays_equal": 2,
+  "screen": "BOUNDED_SCALE_PROFILE",
+  "snapshots": 96,
+  "stages": 448,
+  "test_log_sha256": "940c0908caa61eb0cd02beaac52d85df8dacff92b1408a974044ccbe1a3b49d3",
+  "tests": {
+    "dependency": 12,
+    "full_suite": false,
+    "new": 3,
+    "passed": 15
+  }
+}

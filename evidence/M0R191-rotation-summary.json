@@ -1,0 +1,64 @@
+{
+  "cases": 87,
+  "cost": {
+    "adopted": true,
+    "calls_per_side": 5,
+    "faster_pairs": 5,
+    "median_ratio": 0.636556467974685,
+    "output_bytes": 293087,
+    "output_sha256": "ad9d787ba867f63e50518b1813f8f4bcbf8ed169c17f8a2dddfd6f304b3f78db",
+    "pairs_ns": [
+      {
+        "False": 47449433,
+        "True": 30189949
+      },
+      {
+        "False": 46268819,
+        "True": 29452716
+      },
+      {
+        "False": 45440429,
+        "True": 29764267
+      },
+      {
+        "False": 45870659,
+        "True": 30203460
+      },
+      {
+        "False": 48392957,
+        "True": 30531185
+      }
+    ],
+    "peak_bytes": {
+      "False": 2400028,
+      "True": 1543632
+    }
+  },
+  "evidence": {
+    "evidence/M0R191-rotation-cost.json": "fb59dabaa49413d3f312ed79384068fc551fe5a67707d0b39cc4a890b5ade4cc",
+    "evidence/M0R191-rotation-raw.json": "ba1a088a5bd9b498bfa3532f97e1226696a1eccb5cfb7e82bfb93b564b4da7cd",
+    "evidence/M0R191-rotation-replay.json": "ba1a088a5bd9b498bfa3532f97e1226696a1eccb5cfb7e82bfb93b564b4da7cd",
+    "evidence/M0R191-rotation-tests.log": "17faa8ac98415078b88e37a4667d7bd7a744447ab20cd0806054b5354a1e49c9"
+  },
+  "fragments": 1002,
+  "markers": 9018,
+  "maxima": {
+    "area_relative": 3.638162666585986e-12,
+    "dot": 6.661338147750939e-16,
+    "norm": 4.440892098500626e-16,
+    "position": 7.108895957933346e-16
+  },
+  "python": "3.12.16",
+  "raw_sha256": "ba1a088a5bd9b498bfa3532f97e1226696a1eccb5cfb7e82bfb93b564b4da7cd",
+  "replays_equal": 2,
+  "screen": "PASS_BOUNDED_SPHERICAL_SUPPORT",
+  "source_cells": 1001,
+  "test_log_sha256": "17faa8ac98415078b88e37a4667d7bd7a744447ab20cd0806054b5354a1e49c9",
+  "tests": {
+    "dependency": 19,
+    "full_suite": false,
+    "new": 5,
+    "passed": 24
+  },
+  "unknown_cells": 315
+}

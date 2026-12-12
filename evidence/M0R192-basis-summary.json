@@ -1,0 +1,78 @@
+{
+  "cases": 68,
+  "cost": {
+    "adopted": true,
+    "calls_per_side": 3,
+    "faster_pairs": 5,
+    "frames_per_call": 884,
+    "median_ratio": 0.599795687665055,
+    "output_sha256": "d2e47671ab44b3b6ab305b05ae99ce8be1989e861c6debef029ad292313f4f71",
+    "pairs_ns": [
+      {
+        "False": 49195200,
+        "True": 28626596
+      },
+      {
+        "False": 46271313,
+        "True": 27753334
+      },
+      {
+        "False": 50261094,
+        "True": 30145075
+      },
+      {
+        "False": 45783885,
+        "True": 29921838
+      },
+      {
+        "False": 45335536,
+        "True": 29860754
+      }
+    ],
+    "peak_bytes": {
+      "False": 3381064,
+      "True": 3380968
+    }
+  },
+  "dry_rivers": 2,
+  "evidence": {
+    "evidence/M0R192-basis-cost.json": "f05113e931fd65a89c26862d3f10d9172f6480f55200866cfbdf08ac777b9d54",
+    "evidence/M0R192-basis-raw.json": "b7447bb83053a5c86d21ae75a64c9c16c8f956e08097f639f9fbc45b27a28945",
+    "evidence/M0R192-basis-replay.json": "b7447bb83053a5c86d21ae75a64c9c16c8f956e08097f639f9fbc45b27a28945",
+    "evidence/M0R192-basis-tests.log": "5b35e8e6f6bef63eebdb50bc7454a5f8154544ca00a5a44af273f2fa1381be34"
+  },
+  "max_abs_native_errors": {
+    "alkalinity_peq": 5.981477294971049,
+    "dic_pmol_c": 3.465251766227769,
+    "heat_nj": 4.089561385432931,
+    "nitrate_pmol": 7.034983485206125,
+    "o2_pmol": 6.377630449150354,
+    "phosphate_pmol": 3.08790390239185,
+    "salt_ng": 2.9631042165069936,
+    "water_ng": 2.9631042165069936
+  },
+  "native_steps": 884,
+  "negative_factors": 21,
+  "python": "3.12.16",
+  "raw_sha256": "b7447bb83053a5c86d21ae75a64c9c16c8f956e08097f639f9fbc45b27a28945",
+  "replays_equal": 2,
+  "screen": "PASS_BOUNDED_PASSIVE_SI_NO_EOS",
+  "test_log_sha256": "5b35e8e6f6bef63eebdb50bc7454a5f8154544ca00a5a44af273f2fa1381be34",
+  "tests": {
+    "dependency": 23,
+    "full_suite": false,
+    "new": 5,
+    "passed": 28
+  },
+  "unequal_salt_stationary_steps": 153,
+  "zero_total_residuals": [
+    "water_ng",
+    "salt_ng",
+    "heat_nj",
+    "dic_pmol_c",
+    "alkalinity_peq",
+    "o2_pmol",
+    "nitrate_pmol",
+    "phosphate_pmol"
+  ]
+}
