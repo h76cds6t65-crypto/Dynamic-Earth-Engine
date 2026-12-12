@@ -1,0 +1,81 @@
+{
+  "cost": {
+    "cells": 160,
+    "faster_pairs": 5,
+    "median_ratio": 0.7496566266908319,
+    "pairs_ns": [
+      {
+        "False": 213931159,
+        "True": 160374911
+      },
+      {
+        "False": 195226642,
+        "True": 124700834
+      },
+      {
+        "False": 181189424,
+        "True": 147721638
+      },
+      {
+        "False": 197078466,
+        "True": 149709692
+      },
+      {
+        "False": 241849215,
+        "True": 137396315
+      }
+    ],
+    "runs_per_arm": 3,
+    "screen": true,
+    "steps": 17
+  },
+  "dynamic_cases": 4,
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+  },
+  "max_cfl": 0.35,
+  "max_h_drift_m": 0.0,
+  "max_pressure_error": 6.938893903907228e-18,
+  "max_q_drift_m2_s": 1.3010426069826053e-17,
+  "max_residual_si": [
+    0.0,
+    4.912791094074942e-19,
+    1.734723475976807e-18
+  ],
+  "original_controls": [
+    {
+      "h_drift": 0.0,
+      "q_drift": 0.0,
+      "refined": 0
+    },
+    {
+      "h_drift": 0.0,
+      "q_drift": 0.0,
+      "refined": 2
+    }
+  ],
+  "parent": "d24c23a4ee1530b8da04dbc4de6d81e8b00f29f7",
+  "raw_sha256": "09134ac3c00440763e3ee75ecf846a10c2196141c8d6f9dd595dd7f9ee450334",
+  "rest_cases": 14,
+  "scope": "fixed piecewise-constant mixed bed, no moving terrain, W14/T06 admission or global speed",
+  "screen": "PASS_BOUNDED_MIXED_FIXED_BED_NOT_ACTIVATED",
+  "sha256": {
+    "docs/m0r128_mixed_terrain_protocol.md": "3382e45f6cbe4fe4dade8b1e6902178d45f9bb678436ec5205df8a09616a8a8c",
+    "docs/m0r128_mixed_terrain_review.md": "8a77c30ac1bf6c3cfb86a3b8ed4443843981faddefbdab8644c726d798fdad66",
+    "evidence/M0R128-mixed-terrain-cost.json": "8f77eecf9a2d2ea766596d523484e163f8291fb9c8a9e1b3d8fa34b2aa53e35a",
+    "evidence/M0R128-mixed-terrain.json": "09134ac3c00440763e3ee75ecf846a10c2196141c8d6f9dd595dd7f9ee450334",
+    "evidence/m0r128-dependency.log": "639b8d55f33a8eca0a5785bafe5004233daf544652471c363bb3c365981f7b97",
+    "evidence/m0r128-initial.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/m0r128-tests.log": "3471ec148bd2f65516ab085489849d1c2237dad6df6e15883f575b93b1748020",
+    "src/mixed_hydrostatic_candidate.py": "c769400b2770d9039969472e03a1a0a246e0cf5a8933a212abc6fb2a6e8d7797",
+    "tests/test_m0r128_mixed_terrain.py": "72360b1e81acb4e734ff4e7313c178f44f42cfc36694ce685d3b713a610f4ed0",
+    "tools/experiment_m0r128_mixed_terrain.py": "a2ab665795dbdb6d38ed964ff5b69cf236c17e752005c4be4bd44c5f735bcc60"
+  },
+  "steps": 99,
+  "tests": {
+    "new": 7,
+    "selected_dependency": 31,
+    "total": 38
+  }
+}

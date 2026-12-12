@@ -1,0 +1,12 @@
+test_bad_bed (test_m0r128_mixed_terrain.MixedTerrain.test_bad_bed) ... ok
+test_cache_equality (test_m0r128_mixed_terrain.MixedTerrain.test_cache_equality) ... ok
+test_flat_equivalence (test_m0r128_mixed_terrain.MixedTerrain.test_flat_equivalence) ... ok
+test_nonflat_ledger (test_m0r128_mixed_terrain.MixedTerrain.test_nonflat_ledger) ... ok
+test_original (test_m0r128_mixed_terrain.MixedTerrain.test_original) ... ok
+test_rest_all (test_m0r128_mixed_terrain.MixedTerrain.test_rest_all) ... ok
+test_unsafe_step (test_m0r128_mixed_terrain.MixedTerrain.test_unsafe_step) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.171s
+
+OK
