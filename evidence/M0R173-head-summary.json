@@ -1,0 +1,209 @@
+{
+  "cases": 104,
+  "cost": {
+    "adopted": false,
+    "calls_per_side": 3000,
+    "faster_pairs": 3,
+    "median_ratio": 0.9751172687456121,
+    "pairs_ns": [
+      {
+        "False": 80663010,
+        "True": 78655894
+      },
+      {
+        "False": 79164021,
+        "True": 79427020
+      },
+      {
+        "False": 80122745,
+        "True": 84651744
+      },
+      {
+        "False": 79432488,
+        "True": 75163217
+      },
+      {
+        "False": 90334129,
+        "True": 85685491
+      }
+    ],
+    "threshold": 0.9
+  },
+  "examples": [
+    {
+      "after_ng": [
+        200100000,
+        59900000
+      ],
+      "alpha": [
+        3,
+        500
+      ],
+      "before_ng": [
+        200000000,
+        60000000
+      ],
+      "head_after_mm": [
+        [
+          2001,
+          500
+        ],
+        [
+          599,
+          100
+        ]
+      ],
+      "head_before_mm": [
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "request_ng": -100000,
+      "scope": "ONE_DECLARED_WETTED_SYNTHETIC_CONTACT_NOT_ACTIVATED",
+      "signed_exact_ng": [
+        -100000,
+        1
+      ]
+    },
+    {
+      "after_ng": [
+        299800000,
+        20200000
+      ],
+      "alpha": [
+        3,
+        500
+      ],
+      "before_ng": [
+        300000000,
+        20000000
+      ],
+      "head_after_mm": [
+        [
+          1499,
+          250
+        ],
+        [
+          101,
+          50
+        ]
+      ],
+      "head_before_mm": [
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "request_ng": 200000,
+      "scope": "ONE_DECLARED_WETTED_SYNTHETIC_CONTACT_NOT_ACTIVATED",
+      "signed_exact_ng": [
+        200000,
+        1
+      ]
+    },
+    {
+      "after_ng": [
+        200000000,
+        40000000
+      ],
+      "alpha": [
+        3,
+        500
+      ],
+      "before_ng": [
+        200000000,
+        40000000
+      ],
+      "head_after_mm": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "head_before_mm": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "request_ng": 0,
+      "scope": "ONE_DECLARED_WETTED_SYNTHETIC_CONTACT_NOT_ACTIVATED",
+      "signed_exact_ng": [
+        0,
+        1
+      ]
+    },
+    {
+      "after_ng": [
+        200000000,
+        60000000
+      ],
+      "alpha": [
+        0,
+        1
+      ],
+      "before_ng": [
+        200000000,
+        60000000
+      ],
+      "head_after_mm": [
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "head_before_mm": [
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "request_ng": 0,
+      "scope": "ONE_DECLARED_WETTED_SYNTHETIC_CONTACT_NOT_ACTIVATED",
+      "signed_exact_ng": [
+        0,
+        1
+      ]
+    }
+  ],
+  "forward": 17,
+  "native_stages": 624,
+  "raw_sha256": "7382bd5065684f659063595a09930b5c2715e3701e3d00cb872ac835fca2dc60",
+  "rejected": 10,
+  "replays_equal": 2,
+  "reverse": 85,
+  "scope": "PASS_BOUNDED_ONE_WETTED_SYNTHETIC_CONTACT_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 19,
+    "full_suite": false,
+    "new": 6,
+    "passed": 25
+  },
+  "water_residual_ng": 0,
+  "zero": 2
+}
