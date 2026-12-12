@@ -1,0 +1,59 @@
+{
+  "cases": 207,
+  "closed": 41,
+  "cost": {
+    "adopted": false,
+    "calls_per_side": 100,
+    "faster_pairs": 3,
+    "median_ratio": 0.9969530657252086,
+    "pairs_ns": [
+      {
+        "False": 161804417,
+        "True": 99385119
+      },
+      {
+        "False": 106921243,
+        "True": 106595461
+      },
+      {
+        "False": 104128267,
+        "True": 104220867
+      },
+      {
+        "False": 111430188,
+        "True": 102251465
+      },
+      {
+        "False": 104012383,
+        "True": 106483212
+      }
+    ]
+  },
+  "infiltration": 201,
+  "initial_tests_sha256": "bb9e81ba2976ce277fe6e2e3466d57396902514db9f2f5c5dd85cdfce2934b65",
+  "nonzero_export": 164,
+  "nonzero_runoff": 206,
+  "protocol_sha256": "c52109856d0c32f4e8fc750c6a671d15b50df20d78b9b2d3bc5fe44e155d1395",
+  "raw_sha256": "64cacb778990022a530db144ed8e148f768618086e991f339a187935471243a7",
+  "replays_equal": 2,
+  "residuals": {
+    "alkalinity_peq": 0,
+    "dic_pmol_c": 0,
+    "heat_nj": 0,
+    "nitrate_pmol": 0,
+    "o2_pmol": 0,
+    "phosphate_pmol": 0,
+    "salt_ng": 0,
+    "water_ng": 0
+  },
+  "scope": "DECLARED_SYNTHETIC_5_STAGES_PRESCRIBED_RUNOFF_NO_NONZERO_RIVER_HEAT_OR_SOLUTE",
+  "screen": "PASS_BOUNDED_PRESCRIBED_FRESHWATER_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 54,
+    "full_suite": false,
+    "new": 6,
+    "passed": 60
+  },
+  "tests_sha256": "76d99c5a323d1eca999d933cf396f86e159e24e4b550cbc7232eb730434a1f04",
+  "version": "M0R162-runoff"
+}
