@@ -1,0 +1,63 @@
+{
+  "cases": 4,
+  "cost": {
+    "adopted": true,
+    "calls_per_side": 40,
+    "faster_pairs": 4,
+    "median_ratio": 0.9247446076528173,
+    "pairs_ns": [
+      {
+        "False": 18180696,
+        "True": 20957878
+      },
+      {
+        "False": 18088737,
+        "True": 16727462
+      },
+      {
+        "False": 17209681,
+        "True": 16404675
+      },
+      {
+        "False": 21946999,
+        "True": 16704248
+      },
+      {
+        "False": 18142077,
+        "True": 16276903
+      }
+    ],
+    "requests_per_call": 128
+  },
+  "db_unchanged": 4,
+  "evidence": {
+    "M0R167-map-adopted-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "M0R167-map-adopted-tests.txt": "fbd099b39825f9c740cf709b843583142efa37216e576ccea966193632b37aa0",
+    "M0R167-map-adopted.json": "895b3f800826f1f1aca4f6b3e97fa7069bfc2013a3f27db832ae509363d55893",
+    "M0R167-map-cost.json": "cec65fef6238cf3d8307ec3f69bf6c8f6d57e035391a898d73e304f9ed5ba97e",
+    "M0R167-map-example.svg": "08cf458108eb0f6eae35d281edcea83959e7c2889f7a88581313eca99f078ad2",
+    "M0R167-map-raw.json": "895b3f800826f1f1aca4f6b3e97fa7069bfc2013a3f27db832ae509363d55893",
+    "M0R167-map-replay-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "M0R167-map-replay.json": "895b3f800826f1f1aca4f6b3e97fa7069bfc2013a3f27db832ae509363d55893",
+    "M0R167-map-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "M0R167-map-tests.txt": "7755dd7f06e3194d6ccda64f8b54c2a6534c514fe50205ba4e587cadd3763529"
+  },
+  "geometry": null,
+  "intervals": 56,
+  "missing": 4,
+  "rejected": 24,
+  "replays_equal": 3,
+  "scope": "TRUSTED_LOCAL_COMMITTED_TOPOLOGY_NOT_TERRAIN",
+  "snapshots": 12,
+  "status": "PASS_BOUNDED_COMMITTED_TOPOLOGY_NOT_ACTIVATED",
+  "stock_observations": 144,
+  "svg_serializations": 60,
+  "tests": {
+    "dependency": 16,
+    "full_suite": false,
+    "new": 3,
+    "passed": 19,
+    "pre_post": true
+  },
+  "views": 60
+}

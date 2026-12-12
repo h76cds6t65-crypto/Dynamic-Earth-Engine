@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="355" viewBox="0 0 710 355">
+<rect width="710" height="355" fill="white"/>
+<text x="20" y="22" font-size="15">Committed seq 2; v14; t=14000000000 ns</text>
+<text x="20" y="39" font-size="11">Schematic slots only; no physical coordinates or terrain</text>
+<line x1="350" y1="207" x2="580" y2="207" stroke="#8494a5" stroke-width="2"/>
+<line x1="580" y1="77" x2="350" y2="207" stroke="#8494a5" stroke-width="2"/>
+<line x1="350" y1="142" x2="350" y2="207" stroke="#8494a5" stroke-width="2"/>
+<line x1="580" y1="142" x2="350" y2="207" stroke="#8494a5" stroke-width="2"/>
+<line x1="580" y1="207" x2="120" y2="272" stroke="#8494a5" stroke-width="2"/>
+<rect x="20" y="55" width="200" height="45" rx="4" fill="#d4e6f3" stroke="#657888"/>
+<text x="26" y="71" font-size="12">land/vapor</text><text x="26" y="89" font-size="12">0 ng (free)</text>
+<rect x="250" y="55" width="200" height="45" rx="4" fill="#d4e6f3" stroke="#657888"/>
+<text x="256" y="71" font-size="12">land/cloud</text><text x="256" y="89" font-size="12">0 ng (free)</text>
+<rect x="480" y="55" width="200" height="45" rx="4" fill="#d4e6f3" stroke="#657888"/>
+<text x="486" y="71" font-size="12">land/surface</text><text x="486" y="89" font-size="12">0 ng (free)</text>
+<rect x="20" y="120" width="200" height="45" rx="4" fill="#d4e6f3" stroke="#657888"/>
+<text x="26" y="136" font-size="12">land/soil</text><text x="26" y="154" font-size="12">1999993000 ng (free)</text>
+<rect x="250" y="120" width="200" height="45" rx="4" fill="#d4e6f3" stroke="#657888"/>
+<text x="256" y="136" font-size="12">land/A</text><text x="256" y="154" font-size="12">150 ng (free)</text>
+<rect x="480" y="120" width="200" height="45" rx="4" fill="#d4e6f3" stroke="#657888"/>
+<text x="486" y="136" font-size="12">land/B</text><text x="486" y="154" font-size="12">220 ng (free)</text>
+<rect x="20" y="185" width="200" height="45" rx="4" fill="#d4e6f3" stroke="#657888"/>
+<text x="26" y="201" font-size="12">land/pumped</text><text x="26" y="219" font-size="12">0 ng (free)</text>
+<rect x="250" y="185" width="200" height="45" rx="4" fill="#d4e6f3" stroke="#657888"/>
+<text x="256" y="201" font-size="12">river/inlet</text><text x="256" y="219" font-size="12">40 ng (free)</text>
+<rect x="480" y="185" width="200" height="45" rx="4" fill="#d4e6f3" stroke="#657888"/>
+<text x="486" y="201" font-size="12">river/mouth</text><text x="486" y="219" font-size="12">40 ng (free)</text>
+<rect x="20" y="250" width="200" height="45" rx="4" fill="#d4e6f3" stroke="#657888"/>
+<text x="26" y="266" font-size="12">ocean/upper</text><text x="26" y="284" font-size="12">1050 ng (free)</text>
+<rect x="250" y="250" width="200" height="45" rx="4" fill="#d4e6f3" stroke="#657888"/>
+<text x="256" y="266" font-size="12">ocean/lower</text><text x="256" y="284" font-size="12">1000 ng (free)</text>
+<rect x="480" y="250" width="200" height="45" rx="4" fill="#d5e8d5" stroke="#657888"/>
+<text x="486" y="266" font-size="12">plant/bound</text><text x="486" y="284" font-size="12">9800 ng (bound)</text>
+<text x="20" y="337" font-size="11">SEA_OUTLET; missing geometry; whole stocks, slots 0:12</text></svg>
