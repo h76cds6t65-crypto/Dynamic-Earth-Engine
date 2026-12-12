@@ -1,0 +1,86 @@
+{
+  "cases": 108,
+  "cost": {
+    "adopted": false,
+    "calls_per_side": 50,
+    "faster_pairs": 4,
+    "median_ratio": 0.9862655682763792,
+    "pairs_ns": [
+      {
+        "False": 178578318,
+        "True": 158909084
+      },
+      {
+        "False": 154068846,
+        "True": 164127576
+      },
+      {
+        "False": 160379942,
+        "True": 155747942
+      },
+      {
+        "False": 157474080,
+        "True": 155311263
+      },
+      {
+        "False": 160637565,
+        "True": 160580440
+      }
+    ],
+    "scope": "M162 fixed topology reuse only",
+    "threshold": 0.95
+  },
+  "evidence_sha256": {
+    "evidence/M0R174-cost.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/M0R174-preliminary-raw.json": "bbf63b76c6d0aa4339e11669354e48f43cbc1ec52811da08b140be1734acca19",
+    "evidence/M0R174-preliminary.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/M0R174-raw.json": "0257d54ab23c5a4736513f2876a6fe7e445dacf74cce8ff6c3e0d73842c7574e",
+    "evidence/M0R174-raw.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/M0R174-replay.json": "0257d54ab23c5a4736513f2876a6fe7e445dacf74cce8ff6c3e0d73842c7574e",
+    "evidence/M0R174-replay.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/M0R174-tests.log": "5b75c2de40b42c6723ce2c589c443bc6ba1926ab71e025376eccd293e39dd082"
+  },
+  "export": 106,
+  "heat": 104,
+  "infiltration": 100,
+  "limits": [
+    "synthetic common reference not full energy",
+    "mouth only",
+    "zero upstream composition",
+    "no runtime or durable authority",
+    "no reentry"
+  ],
+  "native_stages": 540,
+  "original_v011_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "parent": "3e837b66f75d97546a5b4cd50acc9f573dc2bbe8",
+  "python": "3.13.5",
+  "raw_sha256": "0257d54ab23c5a4736513f2876a6fe7e445dacf74cce8ff6c3e0d73842c7574e",
+  "rejected": 24,
+  "replays_equal": 2,
+  "residual": {
+    "alkalinity_peq": 0,
+    "dic_pmol_c": 0,
+    "heat_nj": 0,
+    "nitrate_pmol": 0,
+    "o2_pmol": 0,
+    "phosphate_pmol": 0,
+    "salt_ng": 0,
+    "water_ng": 0
+  },
+  "restored_inner_checks": 2885,
+  "runoff": 101,
+  "scope": "PASS_BOUNDED_MOUTH_ONLY_IDEAL_HEAT_SPECIES_NOT_ACTIVATED",
+  "species": {
+    "alkalinity_peq": 104,
+    "dic_pmol_c": 104,
+    "nitrate_pmol": 104,
+    "o2_pmol": 104,
+    "phosphate_pmol": 104
+  },
+  "tests": {
+    "dependency": 29,
+    "full_suite": false,
+    "new": 6,
+    "passed": 35
+  }
+}

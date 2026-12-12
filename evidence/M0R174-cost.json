@@ -1,0 +1,1 @@
+{"adopted":false,"calls_per_side":50,"faster_pairs":4,"median_ratio":0.9862655682763792,"pairs_ns":[{"False":178578318,"True":158909084},{"False":154068846,"True":164127576},{"False":160379942,"True":155747942},{"False":157474080,"True":155311263},{"False":160637565,"True":160580440}],"scope":"M162 fixed topology reuse only","threshold":0.95}
