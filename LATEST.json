@@ -5719,7 +5719,7 @@
     },
     "next": "Close batch2 candidate research audit and draft batch3 631 roadmap, by original v0.11 W01–W30 requirements, current dependencies, candidate evidence and distinct scientific hypotheses. Include independent W09/W10 audit among possible work; concrete batch3 sequence subject to user review. M128 only establishes fixed-bed mixed hydrostatic prerequisite, not moving bed or W14/T06 admission. No repeated fixed-bed or lifecycle tuning absent new evidence. Preserve M81/T04 FAIL, W04 OPEN, T06 moving-bed BLOCKED, E140 NOT_RUN and all original gates. Follow INCREMENTAL_EXECUTION_POLICY.md; no main/force/runtime/paid compute."
   },
-  "next": "Close batch2 candidate research audit and draft batch3 631 roadmap, by original v0.11 W01–W30 requirements, current dependencies, candidate evidence and distinct scientific hypotheses. Include independent W09/W10 audit among possible work; concrete batch3 sequence subject to user review. M128 only establishes fixed-bed mixed hydrostatic prerequisite, not moving bed or W14/T06 admission. No repeated fixed-bed or lifecycle tuning absent new evidence. Preserve M81/T04 FAIL, W04 OPEN, T06 moving-bed BLOCKED, E140 NOT_RUN and all original gates. Follow INCREMENTAL_EXECUTION_POLICY.md; no main/force/runtime/paid compute.",
+  "next": "Review ROADMAP_631_BATCH3_PROPOSAL.md: batch2 bounded research audit closed, ten candidate packages published. Batch3 ten-package proposal subject to user review; after confirmation begin item1 W09/E135 atmospheric chemistry/photochemistry prerequisite, audit M122 and original W09; finite O3/O2 atom and external energy budgets, independent reference only, no invented kinetics or actual ozone layer. Preserve all original gates, M81/T04 FAIL, W04 OPEN, T06 moving-bed BLOCKED, E140 NOT_RUN. Follow INCREMENTAL_EXECUTION_POLICY.md, no main/force/runtime/paid compute.",
   "formal": {
     "E_NOT_RUN": 331,
     "PLAY_NOT_RUN": 13,
@@ -6668,5 +6668,18 @@
     "preserve_mass_history_physics": true,
     "does_not_change_next": true,
     "real_world_validation_required": true
+  },
+  "batch3_proposal": {
+    "status": "PROPOSED_FOR_USER_REVIEW_NOT_RUN",
+    "path": "ROADMAP_631_BATCH3_PROPOSAL.md",
+    "git_blob_sha": "34cde26600f75d703671c70adcf297c7369771a6",
+    "baseline_wip": "8020a57e1eca237044ad693344071e2769248044",
+    "packages": 10,
+    "allocation": {
+      "physics": 6,
+      "maps": 3,
+      "tools": 1
+    },
+    "first": "W09/E135 atmospheric chemistry prerequisite"
   }
 }
