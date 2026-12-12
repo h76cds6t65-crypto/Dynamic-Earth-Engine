@@ -1,0 +1,61 @@
+{
+  "cases": 201,
+  "cost": {
+    "adopt": true,
+    "faster_pairs": 5,
+    "median_ratio": 0.7959093090089446,
+    "rows": [
+      {
+        "False": 91693563,
+        "True": 74827756
+      },
+      {
+        "False": 90336089,
+        "True": 72015622
+      },
+      {
+        "False": 91021127,
+        "True": 70715172
+      },
+      {
+        "False": 91682359,
+        "True": 72970843
+      },
+      {
+        "False": 96360018,
+        "True": 72682210
+      }
+    ]
+  },
+  "evidence_sha256": {
+    "docs/m0r133_gravity_protocol.md": "7ac05a41ecbed9a55b19ef21f465c4dc88938459d3f86a030c7f05e7a5a1c01d",
+    "docs/m0r133_gravity_review.md": "d4c9eea805638d304554d1c87d3d087ee378f804685dfeef97b3714b3dd9bc86",
+    "evidence/M0R133-cost.json": "e8fd2ec719498d1123c0153ef25c351a26ccd66dd5f50371ff6d006a2d30713a",
+    "evidence/M0R133-gravity.json": "823ae7fbe6848a7a465dbe43e7856afc2e730d78694382dff58122f047b677a7",
+    "evidence/m0r133-selected-preopt.log": "f3b4204fe2c75bea06a33ce6e3879da91605b239efe87831b15daae39a6f6221",
+    "evidence/m0r133-selected.log": "1bd257edcc020c765621bc0af7a88ea83dac1e9cc7c81214d9e5bc958f0b0aeb",
+    "src/gravity_candidate.py": "65b770c72e7f49546f8fa5514e5176bef316fbb17db6aa13efa3f7bce1346b15",
+    "tests/test_m0r133_gravity.py": "2d66ba2fa04c4f1c627f20594ae3e54159370e9725c7d30f29521aa4a0edc7aa",
+    "tools/experiment_m0r133_gravity.py": "5f344ae4fee8dc3488a21b4c62877d8938526656901fc55d88297c5eddfd6ef3"
+  },
+  "formal_W01_E127": "NOT_RUN",
+  "max_relative_error": [
+    5.001837354313668e-16,
+    8.562782463891231e-16,
+    1.1142116813377609e-15
+  ],
+  "naive_axial_m_s2": 0.0,
+  "parent": "68614dbbbcd44ed6c89616cab654adbff35a18d6",
+  "per_source_differences": 4804,
+  "replay_identical": true,
+  "source_records": 601,
+  "status": "BOUNDED_STATIC_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 25,
+    "new": 5,
+    "passed_unique": 30,
+    "pre_post": true
+  },
+  "tiny_axial_m_s2": 1.9999999999999994e-22,
+  "version": "M0R133-gravity"
+}

@@ -1,0 +1,35 @@
+test_axial_and_zero (tests.test_m0r133_gravity.Gravity.test_axial_and_zero) ... ok
+test_domain (tests.test_m0r133_gravity.Gravity.test_domain) ... ok
+test_duplicate (tests.test_m0r133_gravity.Gravity.test_duplicate) ... ok
+test_immutable_order (tests.test_m0r133_gravity.Gravity.test_immutable_order) ... ok
+test_science (tests.test_m0r133_gravity.Gravity.test_science) ... ok
+test_all_pair_inverse_composition (tests.test_m0r_deep_frame.DeepFrameTests.test_all_pair_inverse_composition) ... ok
+test_analytic_velocity (tests.test_m0r_deep_frame.DeepFrameTests.test_analytic_velocity) ... ok
+test_billion_year_order_reopen (tests.test_m0r_deep_frame.DeepFrameTests.test_billion_year_order_reopen) ... ok
+test_boundaries (tests.test_m0r_deep_frame.DeepFrameTests.test_boundaries) ... ok
+test_clock_reject (tests.test_m0r_deep_frame.DeepFrameTests.test_clock_reject) ... ok
+test_cosmic_centimetre (tests.test_m0r_deep_frame.DeepFrameTests.test_cosmic_centimetre) ... ok
+test_invalid_graph (tests.test_m0r_deep_frame.DeepFrameTests.test_invalid_graph) ... ok
+test_rational_rotation (tests.test_m0r_deep_frame.DeepFrameTests.test_rational_rotation) ... ok
+test_snapshot_mismatch_and_immutability (tests.test_m0r_deep_frame.DeepFrameTests.test_snapshot_mismatch_and_immutability) ... ok
+test_sql_rejects_invalid_encodings (tests.test_m0r_deep_frame.DeepFrameTests.test_sql_rejects_invalid_encodings) ... ok
+test_date_line_and_pole (tests.test_m0r_frame_mapping.EarthTests.test_date_line_and_pole) ... ok
+test_exact_cosmic_fixture_retained (tests.test_m0r_frame_mapping.EarthTests.test_exact_cosmic_fixture_retained) ... ok
+test_local_roundtrip_distance (tests.test_m0r_frame_mapping.EarthTests.test_local_roundtrip_distance) ... ok
+test_reference_axes (tests.test_m0r_frame_mapping.EarthTests.test_reference_axes) ... ok
+test_rejections (tests.test_m0r_frame_mapping.EarthTests.test_rejections) ... ok
+test_deep_time_exact (tests.test_m0r_frame_mapping.MappingTests.test_deep_time_exact) ... ok
+test_manifest_and_endpoints (tests.test_m0r_frame_mapping.MappingTests.test_manifest_and_endpoints) ... ok
+test_mapping_identity (tests.test_m0r_frame_mapping.MappingTests.test_mapping_identity) ... ok
+test_reject_gap_fraction_scale (tests.test_m0r_frame_mapping.MappingTests.test_reject_gap_fraction_scale) ... ok
+test_sqlite_reopen (tests.test_m0r_frame_mapping.MappingTests.test_sqlite_reopen) ... ok
+test_invalid (tests.test_m0r132_atmosphere.Atmosphere.test_invalid) ... ok
+test_scale_height (tests.test_m0r132_atmosphere.Atmosphere.test_scale_height) ... ok
+test_science (tests.test_m0r132_atmosphere.Atmosphere.test_science) ... ok
+test_thin_layer_and_immutable (tests.test_m0r132_atmosphere.Atmosphere.test_thin_layer_and_immutable) ... ok
+test_vacuum (tests.test_m0r132_atmosphere.Atmosphere.test_vacuum) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.413s
+
+OK
