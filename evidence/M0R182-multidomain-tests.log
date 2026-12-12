@@ -1,0 +1,22 @@
+test_output_detached (test_m0r182_multidomain.MultiDomain.test_output_detached) ... ok
+test_science (test_m0r182_multidomain.MultiDomain.test_science) ... ok
+test_snapshot_roster_and_unknowns (test_m0r182_multidomain.MultiDomain.test_snapshot_roster_and_unknowns) ... ok
+test_touching_half_open (test_m0r182_multidomain.MultiDomain.test_touching_half_open) ... ok
+test_exact_area (test_m0r172_geometry.Geometry.test_exact_area) ... ok
+test_open (test_m0r172_geometry.Geometry.test_open) ... ok
+test_science (test_m0r172_geometry.Geometry.test_science) ... ok
+test_sealed (test_m0r172_geometry.Geometry.test_sealed) ... ok
+test_closed (test_m0r176_raster.Raster.test_closed) ... ok
+test_exact_boundary (test_m0r176_raster.Raster.test_exact_boundary) ... ok
+test_open (test_m0r176_raster.Raster.test_open) ... ok
+test_science (test_m0r176_raster.Raster.test_science) ... ok
+test_closed (test_m0r167_committed_map.TestCommittedMap.test_closed) ... ok
+test_four (test_m0r167_committed_map.TestCommittedMap.test_four) ... ok
+test_open (test_m0r167_committed_map.TestCommittedMap.test_open) ... ok
+test_batch (test_m0r168_workload.TestWorkload.test_batch) ... ok
+test_history (test_m0r168_workload.TestWorkload.test_history) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.881s
+
+OK
