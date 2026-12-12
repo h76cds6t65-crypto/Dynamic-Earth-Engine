@@ -775,3 +775,6 @@ M145 overlay, commit 4a347a9613a7b07c686ac705fcfd2ed4ae5b3677 parent M144. Resto
 
 ## 2026-12-12 phase allocation review (documentation only)
 User delegated adjustment if warranted. Reviewed first four batch roadmaps, M145 pinned handoff, formal gaps, integration semantics and performance policies. Keep remaining batch4 items M146–148 in original dependency order; trial 523 for batch5 only (50% physics,20% map,30% integration/tooling/performance), review after ten candidate packages. See ALLOCATION_523_PHASE_POLICY.md. No new solver/test/benchmark or formal admission; M145 WIP, M34 verified, top-level next unchanged. All historical gates, 631 baseline, OPT, observation/rotation and camera-independent policies preserved.
+
+
+2026-12-12 使用者確認長期浮動研究比例與重點，見 [ADAPTIVE_RESEARCH_ALLOCATION.md](ADAPTIVE_RESEARCH_ALLOCATION.md)。每批末或重大新證據於安全節點重新評估；631及523均為階段配置，非永久數字。第四批M146–148順序不變，第五批523暫定起點，依收尾證據調整。原始科學准入、歷史及所有工程限制保留。本項為政策更新，未新增物理測試。
