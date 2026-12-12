@@ -1,0 +1,85 @@
+{
+  "commands": [
+    "python -m tools.regression_batches ../alltests --workers 4",
+    "python -m tools.regression_batches ../alltests2 --workers 4",
+    "python -m tools.audit_batch_results ../results/regression2.json ../alltests2 ../audited"
+  ],
+  "complete_module_passes": 1852,
+  "errors": 0,
+  "exit": 1,
+  "failures": [
+    "test_m0r_w03_2d.TwoD.test_shear",
+    "test_m0r_w04_ritter.Ritter2D.test_oblique_gate"
+  ],
+  "full_suite_attempted": true,
+  "full_suite_pass": false,
+  "identities_sha256": "572773c647911915fffb0e3a11f200f784e0f94c4881b1371774d9ccb5a2393a",
+  "input": "40076e1b5bd463bb5646e736fda854185667468aa3b9121961ab5fbdce05dc63",
+  "modules": 252,
+  "modules_with_all_tests_passing": 250,
+  "new_tests_vs_M208": {
+    "test_audit_batch_results": 4,
+    "test_geo08b_integration": 3,
+    "test_geo08b_real_dem": 19,
+    "test_m0r209_transaction": 4,
+    "test_m0r210_window": 6,
+    "test_m0r211_vortex": 5
+  },
+  "passed": 1866,
+  "raw_archive": "M0R211-regression-raw.zip",
+  "raw_runs": {
+    "frozen": {
+      "exit": 1,
+      "input": "96bee21416c72480ffe6ecbde4d87fdfc314fc51b28a9519e9e4515b8bbb25c4",
+      "modules": 251,
+      "runner_passed": 1848,
+      "snapshot_files": 3494,
+      "unresolved": {
+        "test_m0r_dem_raster": "INCOMPLETE_OR_FAILED",
+        "test_m0r_w03_2d": "INCOMPLETE_OR_FAILED",
+        "test_m0r_w04_ritter": "INCOMPLETE_OR_FAILED"
+      },
+      "wall_ns": 55407837137
+    },
+    "frozen2": {
+      "exit": 1,
+      "input": "40076e1b5bd463bb5646e736fda854185667468aa3b9121961ab5fbdce05dc63",
+      "modules": 252,
+      "runner_passed": 1852,
+      "snapshot_files": 3497,
+      "unresolved": {
+        "test_m0r_dem_raster": "INCOMPLETE_OR_FAILED",
+        "test_m0r_w03_2d": "INCOMPLETE_OR_FAILED",
+        "test_m0r_w04_ritter": "INCOMPLETE_OR_FAILED"
+      },
+      "wall_ns": 57969180270
+    }
+  },
+  "raw_sha256": "f953c6e47ad26ba8368c3233206d2a2cb77a89ab29b80c32fc0840fe43dda6e2",
+  "reruns": {
+    "test_m0r_dem_raster": {
+      "exit": 0,
+      "log_sha256": "24af02eb9fa28ca592192a79cf5ae41441b0279c2e68c0eeb1a42690362473a8",
+      "raw_sha256": "4545ca8695ebe6ab63dd80df22256546add0d2d50a33e6b6188e519cc919ae6a",
+      "rows_sha256": "8aed497502f7d146cd1b72b4921e0a165843a3b2d127cfd502d4e7a1e63ff8d1",
+      "tests": 6
+    },
+    "test_m0r_w03_2d": {
+      "exit": 1,
+      "log_sha256": "094b17e8ba67d40bcc613f3854ee03215b97ec7c12b65b7b4eee6b079194ea88",
+      "raw_sha256": "59a8c10eea008e6c72d99d838e9bae5a9d4b4962db346eda3462e556e4c9c874",
+      "rows_sha256": "c9a28b0bebf49c0a31d7565bfe049152a8efabe5d934f44e0650442c53a2e569",
+      "tests": 6
+    },
+    "test_m0r_w04_ritter": {
+      "exit": 1,
+      "log_sha256": "9292a1fd3031b4420ec2e2624f70a234cd9c1802fa1d8a28776a07666d7906e6",
+      "raw_sha256": "0f11837129a5c568754bef847fc8ca12278270aa313353d579af10152e206172",
+      "rows_sha256": "96a4295d930e9108d9474dca7db50902db4ce23849b4c362f07d7a37a4a1c302",
+      "tests": 4
+    }
+  },
+  "scope": "Use final snapshot only. Initial sweep before audit helper, command 2 after, command 3 reconciles final unresolved entries. No summed counts.",
+  "skipped": 0,
+  "total": 1868
+}

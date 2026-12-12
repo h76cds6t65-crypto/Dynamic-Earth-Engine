@@ -1,0 +1,174 @@
+{
+  "GEO08_mask": {
+    "agreement_area_weighted": 0.9848314606428514,
+    "agreement_lakes_as_land_area_weighted": 0.9851674032402832,
+    "cells": 2332800,
+    "mask_sha256": "b4905990479daaa9ba10f69b101ebb6ccb9580ab470a7ca836a49acac7727d93",
+    "pure_agreement_area_weighted": 0.9939812116052155,
+    "pure_cells": 2279602,
+    "report_only": true,
+    "status": "RUN"
+  },
+  "checks_changed_from_original": [
+    "P8b_geo08_mask"
+  ],
+  "delta_checks": 85,
+  "delta_sha256": "9595057ad9cb34104536390c59a0ee78e4744cb10dda28b89036b05f381e9c5f",
+  "environment": {
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "shapely": "2.2.0"
+  },
+  "files_per_run": 11,
+  "global_benchmark": "NOT_BENCHMARKED",
+  "grid": [
+    1081,
+    2161
+  ],
+  "integration": {
+    "agree": 0.9868464758405097,
+    "failed": [],
+    "ocean": {
+      "area_km2": 360656109.39973086,
+      "mean_depth_m": 3699.271858449534,
+      "nodes": 1537494,
+      "volume_km3": 1334164996.080321
+    },
+    "probes": {
+      "Altiplano": 4017.4,
+      "Amazon basin": 49.5,
+      "Central Pacific": -4350.5,
+      "Challenger Deep": -9522.7,
+      "Everest summit": 5856.0,
+      "Greenland Summit": 3202.6,
+      "Middle Caspian": -653.0,
+      "Netherlands": -0.1,
+      "North Atlantic": -5006.9,
+      "Sahara": 820.5,
+      "South Pole": 2742.0,
+      "Tibetan Plateau interior": 4876.3
+    },
+    "pure2": 0.9956997084548105,
+    "reg": [
+      0.9868464758405097,
+      0.9845779372658328
+    ],
+    "rel": {
+      "area": -0.003274616752300452,
+      "depth": 0.0046308635685903266,
+      "volume": 0.0013397049492795965
+    },
+    "status": "PASS_BOUNDED_REAL_RELIEF_NOT_ACTIVATED"
+  },
+  "limits": [
+    "ETOPO_2022_BLOCKED_NETWORK",
+    "NO_EGM2008",
+    "CELL_ACCURACY_UNKNOWN",
+    "NOT_SOLVER_INPUT"
+  ],
+  "longitudes_after_seam_removal": 2160,
+  "offline": {
+    "checksum": -4416245403,
+    "chromium": "138.0.7204.0",
+    "fallback": "Error: heights.webp SHA-256 不符",
+    "idle_draws_700ms": 0,
+    "page_errors": 0,
+    "passed": true,
+    "points_per_profile": 61,
+    "profiles": 6,
+    "remote_requests": 0,
+    "samples_per_load": 318,
+    "sha256": "f2672c508187641061f09ca882a43e05e6b6d46784f1222438ce40b9ecfe502b",
+    "texture_mesh_reference_equal": true,
+    "texture_sha256": "98d9d2169174689774644a2ab355746461c0d474aec9b90dec58f2b49d714817",
+    "verified_loads": [
+      "desktop",
+      "mobile",
+      "corrupt_primary"
+    ]
+  },
+  "old_patch_base": "1aa64025630ab52067933ef0b3e03465a1d1edb2",
+  "original_bundle_sha256": "25a5988f8b401b01dace44991f90fb5c3b018d3ff1db7c1de9214237737862ce",
+  "original_equal_bytes": 5,
+  "original_equal_decoded_non_summary": 10,
+  "original_patch_entries": 2153,
+  "original_v011_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "parent": "d21b0947ecf998244f37686135b3cafffcdc65bc",
+  "parser_benchmark": {
+    "eligible": true,
+    "grid_sha256_f64": "ab4fa2c4027d37feaeb85beb3aa6ce259da11dd1b4f50326969916ab6b65d5d4",
+    "inputs": 126147487,
+    "median_ratio": 0.9092856652498807,
+    "pairs_ns": [
+      {
+        "block": 791576368,
+        "whole": 868112185
+      },
+      {
+        "block": 834165617,
+        "whole": 1011170788
+      },
+      {
+        "block": 809900617,
+        "whole": 866194956
+      },
+      {
+        "block": 789139218,
+        "whole": 1048080281
+      },
+      {
+        "block": 818593523,
+        "whole": 900260011
+      }
+    ],
+    "peak_bytes": {
+      "block": 93471064,
+      "whole": 189222940
+    },
+    "peak_ratio": 0.49397321487553253,
+    "shape": [
+      1081,
+      2161
+    ],
+    "wins": 5
+  },
+  "promoted": false,
+  "recovery": "M34 + cumulative supplement, overlay excluding root manifests",
+  "sha256": {
+    "evidence/geo08b_raw/integration/blocks.json": "caa61aa1070c13a81d1d9e6ac7b6b17792a70768535157205e80ed0cc9946aad",
+    "evidence/geo08b_raw/integration/browser/desktop.png": "028e9610a082f2d35e785bd05d25c2e6e57e491532986524ee515ec430bb64c1",
+    "evidence/geo08b_raw/integration/browser/phone.png": "c74a8155e8ad789f52c58fd4c11d9796379559e6cff1ff336e83b8d78bc40093",
+    "evidence/geo08b_raw/integration/current-summary.json": "638709d9df52ac7f7ffe389abe5bdc70f0f1603c8beca4575484e99461db81fd",
+    "evidence/geo08b_raw/integration/guide-art.webp": "cdc5b6f3cbd75a6b92282c9cf357aaab3da09b26cf621318582902fad342b09c",
+    "evidence/geo08b_raw/integration/offline-check.json": "33cd5201bb122eb57a31faa8763eed36cb674605252d0b17be80ec4dd1504759",
+    "evidence/geo08b_raw/integration/offline.json": "3a47716464dd234a3c206f3e05ddca1bd8f079e27e23286074da8dfe1321e8b2",
+    "evidence/geo08b_raw/integration/originals/ARCHIVE_README.md": "cac10763156106ad3dde3316a59d105b4fb870340b4c6640a21aafbe243b0333",
+    "evidence/geo08b_raw/integration/originals/README.md": "f8ae5edf01500882e751b8093a4f9784837c21cf425b613b81bcc394e955083a",
+    "evidence/geo08b_raw/integration/originals/SHA256SUMS.txt": "8cfdfd1aa434e0c7187a7eeeaedfe05f57ec99cf964f6dfbc00159f5f6912b2d",
+    "evidence/geo08b_raw/integration/originals/publication/GEO08B-real-dem-public.patch": "220c28cea46636fc28ecef936e9df081b2c524afdcf9062d7d2dd2ad6716630c",
+    "evidence/geo08b_raw/integration/originals/publication/public_SHA256SUMS.txt": "3d7153740f6083d6e331854b0ff8af4716177ca77712f7707ebc322b253ede36",
+    "evidence/geo08b_raw/integration/originals/src/earth_relief_candidate.py": "938f75941e675ff4ca45776f439bbb6a0f0713629ac219492d408885c9370487",
+    "evidence/geo08b_raw/integration/originals/tools/experiment_geo08b_real_dem.py": "197f937247ddc640441f0f600418d461ab9ec0878e33a32945b2844c3296f81c",
+    "evidence/geo08b_raw/integration/originals/tools/geo08b_globe_template.html": "2ab54a4e1493c05115c0f1992c4b38fdca4a6077b34fcea20e64c57ba575647c",
+    "evidence/geo08b_raw/integration/pre-fix.log": "a2147b553ade7a873ef8cbd3cfdfe6b6bba3e1a5673e87935ef239af98254686",
+    "evidence/geo08b_raw/integration/replay-comparison.json": "47987bd4f279aedbd41abce7cbb5e9e7390d950c26e116c0908a6cf09751d2d7",
+    "evidence/geo08b_raw/integration/run-blocked.log": "005a78d6bf7e1dec404a910793861f29ebc6e9571ef1570a362d35853f8901b9",
+    "evidence/geo08b_raw/integration/run1.log": "005a78d6bf7e1dec404a910793861f29ebc6e9571ef1570a362d35853f8901b9",
+    "evidence/geo08b_raw/integration/run2.log": "005a78d6bf7e1dec404a910793861f29ebc6e9571ef1570a362d35853f8901b9",
+    "evidence/geo08b_raw/integration/tests.log": "0c148f9f46d5be921b675c3000c57846a22b46c82bc7f8bdbbb656ac021e2b50",
+    "evidence/geo08b_raw/integration/three-r128-LICENSE.txt": "7dddf7c5b8fd10ee654db8857d75d104b5557889aa5a91fc4ca545ea7c07062f"
+  },
+  "source": "NOAA NGDC ETOPO1 Ice Surface, GFZ ICGEM, Fatiando a Terra CC BY 4.0, Natural Earth 1:50m",
+  "source_xz_sha256": "5654ab6d8bcccb8011348edb13dad31319c50a03c6bcfe3137b43477e4e70a05",
+  "status": "READ_ONLY_BOUNDED_REAL_RELIEF",
+  "tests": {
+    "command": "python -m unittest -v test_geo08b_integration test_geo08b_real_dem test_m0r_geo08_globe test_m0r_geo09_hierarchy test_m0r_dem_intake test_m0r_frame_mapping test_m0r_geo05_lod test_m0r_geo10_global_local test_m0r_geo06_update",
+    "exit": 0,
+    "passed": 71,
+    "sha256": "0c148f9f46d5be921b675c3000c57846a22b46c82bc7f8bdbbb656ac021e2b50"
+  },
+  "three_run_outputs_identical": true,
+  "version": "GEO08B-after-M208"
+}

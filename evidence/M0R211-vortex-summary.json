@@ -1,0 +1,220 @@
+{
+  "cases": 18,
+  "cells_checked_twice": 40320,
+  "commands": [
+    "python -m tools.experiment_m0r211_vortex",
+    "python -m tools.experiment_m0r211_vortex",
+    "python -m tools.experiment_m0r211_vortex cost"
+  ],
+  "cost": {
+    "arch": "x86_64",
+    "baseline": "full",
+    "candidate": "reuse",
+    "cells": 2560,
+    "eligible": true,
+    "faster_pairs": 5,
+    "first_in_process_ns": {
+      "full": 125208803,
+      "reuse": 92135762
+    },
+    "median_ratio": 0.7548675197167068,
+    "os": "Linux",
+    "peak_bytes": {
+      "full": 1607316,
+      "reuse": 1238564
+    },
+    "peak_ratio": 0.7705790273972262,
+    "python": "3.12.16",
+    "slopes": [
+      [
+        0.04,
+        0.0
+      ],
+      [
+        0.04,
+        0.03
+      ]
+    ],
+    "stats": {
+      "full": {
+        "p50_ns": 120637159,
+        "p95_small_sample_ns": 128355190,
+        "stdev_ns": 4394364.56727417
+      },
+      "reuse": {
+        "p50_ns": 89877366,
+        "p95_small_sample_ns": 100319201,
+        "stdev_ns": 4861931.077144574
+      }
+    }
+  },
+  "development_audit_tests": {
+    "command": "python -m unittest -v test_audit_batch_results test_m0r197_batches",
+    "exit": 0,
+    "passed": 9,
+    "sha256": "4a435c0e9a8e0b31ece710a35c28f5c7d8017b81a343062ed71ec9f08b72a014"
+  },
+  "global_benchmark": "NOT_BENCHMARKED",
+  "max_closure": 3.469446951953614e-18,
+  "max_courant": 0.35,
+  "min_h": 0.19028521201504126,
+  "new_tests": 5,
+  "next": "M212",
+  "optimization": "fields(p, reuse=True) for shared exact initial reference only",
+  "original_v011_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "parent": "d21b0947ecf998244f37686135b3cafffcdc65bc",
+  "passed": 6,
+  "procedure": "PYTHONHASHSEED=0 PYTHONPATH=.:tests PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1",
+  "promoted": false,
+  "recovery": "M34 + cumulative supplement, overlay excluding root manifests",
+  "regression": "evidence/M0R211-regression-summary.json",
+  "review": "docs/m0r211_vortex_review.md",
+  "science_replay_identical": true,
+  "science_sha256": "a9885cd2e2f06c32cf35f24befce72c29ce4e6fb6a1511da9cace67934b828be",
+  "screens": [
+    {
+      "h": [
+        1.5624999998714584e-08,
+        9.30100033796899e-09,
+        5.266801181486903e-09
+      ],
+      "kind": "square",
+      "no_wall": true,
+      "passed": true,
+      "q": [
+        9.936469633935257e-07,
+        5.897099236947361e-07,
+        3.333237000247456e-07
+      ],
+      "relative_increment": 0.00021222131177854044,
+      "relative_q": 3.455672657014666e-05,
+      "slope": [
+        0.04,
+        0.0
+      ]
+    },
+    {
+      "h": [
+        1.405912956106009e-07,
+        3.635478286081843e-07,
+        5.641205842329099e-07
+      ],
+      "kind": "full",
+      "no_wall": true,
+      "passed": true,
+      "q": [
+        8.940718476666225e-05,
+        7.398527112659018e-05,
+        5.2328528342024236e-05
+      ],
+      "relative_increment": 0.0333166496332558,
+      "relative_q": 0.0054198130672510544,
+      "slope": [
+        0.04,
+        0.0
+      ]
+    },
+    {
+      "h": [
+        8.905481448809663e-07,
+        5.084678399504576e-07,
+        5.674485511483556e-07
+      ],
+      "kind": "mixed",
+      "no_wall": true,
+      "passed": true,
+      "q": [
+        6.749543768365091e-05,
+        5.9136074870888106e-05,
+        4.5892592733440096e-05
+      ],
+      "relative_increment": 0.029219003119447924,
+      "relative_q": 0.0047555268446124845,
+      "slope": [
+        0.04,
+        0.0
+      ]
+    },
+    {
+      "h": [
+        1.8066406252958966e-08,
+        1.0972273836902524e-08,
+        6.243407651659351e-09
+      ],
+      "kind": "square",
+      "no_wall": true,
+      "passed": true,
+      "q": [
+        1.2368142940980391e-06,
+        7.348530158934494e-07,
+        4.155957288510274e-07
+      ],
+      "relative_increment": 0.00021168196738357995,
+      "relative_q": 4.287009192091945e-05,
+      "slope": [
+        0.04,
+        0.03
+      ]
+    },
+    {
+      "h": [
+        1.406540026060131e-07,
+        3.6350347464540744e-07,
+        5.643413679567056e-07
+      ],
+      "kind": "full",
+      "no_wall": true,
+      "passed": true,
+      "q": [
+        8.940805176881129e-05,
+        7.399893765758483e-05,
+        5.2335204116596536e-05
+      ],
+      "relative_increment": 0.02665671998470778,
+      "relative_q": 0.005393355049621787,
+      "slope": [
+        0.04,
+        0.03
+      ]
+    },
+    {
+      "h": [
+        8.905481448874715e-07,
+        5.085035770208786e-07,
+        5.674775914307414e-07
+      ],
+      "kind": "mixed",
+      "no_wall": true,
+      "passed": true,
+      "q": [
+        6.751364789531552e-05,
+        5.913903869952466e-05,
+        4.589541253698757e-05
+      ],
+      "relative_increment": 0.02337663875076306,
+      "relative_q": 0.004731987142898286,
+      "slope": [
+        0.04,
+        0.03
+      ]
+    }
+  ],
+  "sequence_predecessor": 210,
+  "sha256": {
+    "evidence/M0R211-vortex-cost.json": "ca2cc21b41a498209b39665bbc9076732c870ef837738bc3dddbf938306f262e",
+    "evidence/M0R211-vortex-raw.json": "a9885cd2e2f06c32cf35f24befce72c29ce4e6fb6a1511da9cace67934b828be",
+    "evidence/M0R211-vortex-replay.json": "a9885cd2e2f06c32cf35f24befce72c29ce4e6fb6a1511da9cace67934b828be",
+    "evidence/M0R211-vortex-tests.log": "ad880cdb7d3aa017554f499f37e241fd54491d214053f954c15f80517ac3726d"
+  },
+  "status": "VORTEX_INTERIOR_Q_PASS_H_NONMONOTONE_NO_PROMOTION",
+  "steps": 64,
+  "strictly_decreasing_h": 2,
+  "tests": {
+    "command": "python -m unittest -v test_m0r211_vortex test_m0r200_trajectory test_m0r199_affine test_m0r184_slope test_m0r128_mixed_terrain",
+    "exit": 0,
+    "passed": 26,
+    "sha256": "ad880cdb7d3aa017554f499f37e241fd54491d214053f954c15f80517ac3726d"
+  },
+  "version": "M0R211-vortex",
+  "wall_hits": 0
+}

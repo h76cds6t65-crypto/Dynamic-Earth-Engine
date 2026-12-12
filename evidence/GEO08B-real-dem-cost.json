@@ -1,0 +1,130 @@
+{
+ "O1_texture_paint": {
+  "adopted": true,
+  "decision": "ADOPTED",
+  "faster_pairs": 5,
+  "median_ratio": 0.3858327876009556,
+  "output_equal": true,
+  "ratios": [
+   0.3546119367775309,
+   0.3858327876009556,
+   0.3807007345558345,
+   0.4110045146727125,
+   0.5048750937518098
+  ],
+  "texture_sha256": "98d9d2169174689774644a2ab355746461c0d474aec9b90dec58f2b49d714817",
+  "threshold": "median<=0.90 and >=4/5 faster"
+ },
+ "O2_mesh_rebuild": {
+  "adopted": true,
+  "decision": "ADOPTED",
+  "faster_pairs": 4,
+  "median_ratio": 0.7713310580204779,
+  "output_equal": true,
+  "ratios": [
+   0.7658703071669176,
+   0.8227183191063154,
+   0.7713310580204779,
+   0.6767614338687793,
+   1.0474168435948423
+  ],
+  "states": [
+   {
+    "equal": true,
+    "exaggeration": 18,
+    "sea_floor": false
+   },
+   {
+    "equal": true,
+    "exaggeration": 40,
+    "sea_floor": true
+   }
+  ],
+  "threshold": "median<=0.90 and >=4/5 faster"
+ },
+ "O3a_webp_heights": {
+  "bytes_candidate": 2214442,
+  "bytes_ratio": 0.7481445394322533,
+  "bytes_reference": 2959912,
+  "decision": "ADOPTED",
+  "decode_exact": true,
+  "note": "PNG kept as pinned fallback file, fetched only if the WebP fails its SHA-256 or checksum",
+  "stage": {
+   "adopted": false,
+   "faster_pairs": 2,
+   "median_ratio": 1.0036144578318864,
+   "ratios": [
+    1.197014925373308,
+    0.8902635825717209,
+    1.0036144578318864,
+    1.0610831234253815,
+    0.9454042847268429
+   ]
+  },
+  "threshold": "bytes<=0.90 and stage median<=1.10"
+ },
+ "O3b_delta_png_heights": {
+  "bytes_candidate": 2692675,
+  "bytes_ratio": 0.9097145455675709,
+  "bytes_reference": 2959912,
+  "decision": "NOT_ADOPTED",
+  "decode_exact": true,
+  "stage": {
+   "adopted": false,
+   "faster_pairs": 3,
+   "median_ratio": 0.9527104959640056,
+   "ratios": [
+    1.0915492957741597,
+    1.0808591282377942,
+    0.891000558970856,
+    0.9527104959640056,
+    0.7419731465262239
+   ]
+  },
+  "threshold": "bytes<=0.90 and stage median<=1.10"
+ },
+ "O4_delta_coast": {
+  "bytes_candidate": 343740,
+  "bytes_ratio": 0.5141998070292224,
+  "bytes_reference": 668495,
+  "decision": "ADOPTED",
+  "stage": {
+   "adopted": false,
+   "faster_pairs": 3,
+   "median_ratio": 0.9305555555504654,
+   "ratios": [
+    1.0318181818213568,
+    0.7527675276767827,
+    0.8432055749126376,
+    1.0579710144962584,
+    0.9305555555504654
+   ]
+  },
+  "stage_pairs_with": "V1",
+  "threshold": "bytes<=0.90 and stage median<=1.10"
+ },
+ "environment": {
+  "calls_per_batch": 3,
+  "chrome": "158.0.8127.107",
+  "pairs": 5,
+  "renderer": "headless Chrome, SwiftShader (CPU), 2-CPU container",
+  "scope": "this container only; not user devices, GPU or FPS"
+ },
+ "experiment": {
+  "reason": "cProfile 9.9 s: LZMA 1.31 s mandatory for pinned hash, parse 1.15, Shapely 0.90, imports 0.75, aggregation 0.66; no stage likely to give end-to-end <=0.90 without removing integrity checks",
+  "report_only_peak_rss_kib": 719284,
+  "report_only_wall_s": 8.397870885999964,
+  "status": "NO_CANDIDATE_NOT_ATTEMPTED"
+ },
+ "memory_report_only": {
+  "chrome_used_js_heap_bytes_after_startup": 147543235
+ },
+ "post_adoption": {
+  "first_post_adoption_check": "FAILED: rAF timestamp passed into buildMesh(impl) (slider path); fixed, cost samples unaffected because the bench passed functions explicitly",
+  "texture_sha256_unchanged": true,
+  "viewer_check": "archive logs/viewer_check.json"
+ },
+ "protocol": "docs/geo08b_cost_protocol.md",
+ "raw": "archive evidence/geo08b_raw/logs/cost_viewer_raw.json",
+ "raw_sha256": "a27e35e65e2469def33d51434e01c188973afb0a3b6b5945ae18facce5e81d3c"
+}

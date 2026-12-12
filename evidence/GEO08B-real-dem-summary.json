@@ -1,0 +1,798 @@
+{
+ "checks": {
+  "P10_hypsometry": {
+   "area_fraction_above_m": {
+    "1000": 0.07475326007504654,
+    "2000": 0.031110433540984014,
+    "4000": 0.005115856130438158
+   },
+   "height_percentiles_area_weighted": {
+    "1": -5907.926315252074,
+    "25": -4536.574806276877,
+    "5": -5485.196999909451,
+    "50": -3297.079280570842,
+    "75": 101.652393290422,
+    "95": 1376.037918136273,
+    "99": 3367.029020244629
+   },
+   "land_area_km2": 149408362.51005787,
+   "land_fraction": 0.29292054384937194,
+   "mean_height_m": -2384.582162084396,
+   "mean_land_height_m": 788.9408120867843,
+   "ne50_land_area_km2": 146630877.8672627,
+   "ne50_land_fraction": 0.2874751839081165,
+   "report_only": true
+  },
+  "P1_integrity": {
+   "gdf_bytes": 126147487,
+   "gdf_sha256": "54d85cd6f51d8b12532876edbfd27d1b5a74d113cca017beab2b20c9e5ce091d",
+   "passed": true,
+   "xz_bytes": 18372040,
+   "xz_sha256": "5654ab6d8bcccb8011348edb13dad31319c50a03c6bcfe3137b43477e4e70a05"
+  },
+  "P2_header": {
+   "fields": 29,
+   "max_m": 6081.632661789273,
+   "min_m": -10023.309208424746,
+   "passed": true,
+   "values": 2336041
+  },
+  "P3_coordinates": {
+   "order": "north->south rows, west->east columns",
+   "passed": true,
+   "tolerance_deg": 5e-05
+  },
+  "P4_seam_poles": {
+   "north_pole_m": -4236.998639540596,
+   "north_ptp_m": 0.0,
+   "passed": true,
+   "seam_max_abs_m": 2.0388142729643732e-08,
+   "south_pole_m": 2741.967082354739,
+   "south_ptp_m": 0.0
+  },
+  "P5_areas_aggregation": {
+   "geo09_children_index_max_abs_m": 1.000444171950221e-11,
+   "global_mean_m": -2384.582162084396,
+   "header_weighted_mean_m_report_only": -2385.2244,
+   "node_area_relative_residual": 8.881784197001252e-16,
+   "parent10_from_children2_max_abs_m": 9.094947017729282e-12,
+   "passed": true,
+   "radius_m": 6371000.0,
+   "steps": {
+    "1": {
+     "area_relative_residual": 0.0,
+     "cells": 64800,
+     "mean_m": -2384.582162084384,
+     "mean_minus_node_mean_m": 1.1823431123048067e-11
+    },
+    "10": {
+     "area_relative_residual": 0.0,
+     "cells": 648,
+     "mean_m": -2384.582162084384,
+     "mean_minus_node_mean_m": 1.1823431123048067e-11
+    },
+    "2": {
+     "area_relative_residual": 0.0,
+     "cells": 16200,
+     "mean_m": -2384.582162084384,
+     "mean_minus_node_mean_m": 1.1823431123048067e-11
+    },
+    "5": {
+     "area_relative_residual": 0.0,
+     "cells": 2592,
+     "mean_m": -2384.582162084384,
+     "mean_minus_node_mean_m": 1.1823431123048067e-11
+    }
+   }
+  },
+  "P6_shell": {
+   "exaggeration": 10.0,
+   "passed": true,
+   "steps": {
+    "2": {
+     "displaced_outward_faces": 32040,
+     "displaced_radius_range_m": [
+      6282452.44263491,
+      6426688.218325584
+     ],
+     "faces": 32040,
+     "geo08_audit": {
+      "chord_area_m2": 509935003525549.2,
+      "edges": 48060,
+      "euler": 2,
+      "faces": 32040,
+      "max_radius_error_m": 1.862645149230957e-09,
+      "nonmanifold_edges": 0,
+      "open_edges": 0,
+      "outward_faces": 32040,
+      "vertices": 16022
+     },
+     "independent_vertex_sample_max_abs_m": 0.0,
+     "obj_readback": {
+      "faces_exact": true,
+      "groups_exact": true,
+      "max_vertex_abs_m": 5.00120222568512e-07
+     },
+     "vertices_on_nodes": 16022
+    },
+    "5": {
+     "displaced_outward_faces": 5040,
+     "displaced_radius_range_m": [
+      6295658.532468091,
+      6426835.458610576
+     ],
+     "faces": 5040,
+     "geo08_audit": {
+      "chord_area_m2": 509255635061562.4,
+      "edges": 7560,
+      "euler": 2,
+      "faces": 5040,
+      "max_radius_error_m": 9.313225746154785e-10,
+      "nonmanifold_edges": 0,
+      "open_edges": 0,
+      "outward_faces": 5040,
+      "vertices": 2522
+     },
+     "independent_vertex_sample_max_abs_m": 0.0,
+     "vertices_on_nodes": 2522
+    }
+   }
+  },
+  "P7_probes": {
+   "passed": true,
+   "probes": [
+    {
+     "context": "summit 8848.86 m (2020 survey); degree-720 model expected far lower",
+     "lat": 27.9881,
+     "lon": 86.925,
+     "lower_m": 4000,
+     "name": "Everest summit",
+     "node_lat": 28.0,
+     "node_lon": 87.0,
+     "passed": true,
+     "upper_m": null,
+     "value_m": 5856.020470297704
+    },
+    {
+     "context": "about -10.9 km in recent surveys; smoothed model expected shallower",
+     "lat": 11.3733,
+     "lon": 142.5917,
+     "lower_m": null,
+     "name": "Challenger Deep",
+     "node_lat": 11.333333333333329,
+     "node_lon": 142.66666666666669,
+     "passed": true,
+     "upper_m": -6000,
+     "value_m": -9522.668448992395
+    },
+    {
+     "context": "high plateau",
+     "lat": 33.0,
+     "lon": 88.0,
+     "lower_m": 4000,
+     "name": "Tibetan Plateau interior",
+     "node_lat": 33.0,
+     "node_lon": 88.0,
+     "passed": true,
+     "upper_m": 5500,
+     "value_m": 4876.27301010287
+    },
+    {
+     "context": "lowland near Manaus",
+     "lat": -3.0,
+     "lon": -60.0,
+     "lower_m": 0,
+     "name": "Amazon basin",
+     "node_lat": -3.0,
+     "node_lon": -60.0,
+     "passed": true,
+     "upper_m": 300,
+     "value_m": 49.489414588888
+    },
+    {
+     "context": "abyssal Pacific",
+     "lat": 0.0,
+     "lon": -140.0,
+     "lower_m": -5500,
+     "name": "Central Pacific",
+     "node_lat": 0.0,
+     "node_lon": -140.0,
+     "passed": true,
+     "upper_m": -3000,
+     "value_m": -4350.487078884038
+    },
+    {
+     "context": "ice surface roughly 2.8 km",
+     "lat": -90.0,
+     "lon": 0.0,
+     "lower_m": 2500,
+     "name": "South Pole",
+     "node_lat": -90.0,
+     "node_lon": 0.0,
+     "passed": true,
+     "upper_m": 3200,
+     "value_m": 2741.967082354739
+    },
+    {
+     "context": "ice surface roughly 3.2 km",
+     "lat": 72.58,
+     "lon": -38.46,
+     "lower_m": 2800,
+     "name": "Greenland Summit",
+     "node_lat": 72.5,
+     "node_lon": -38.5,
+     "passed": true,
+     "upper_m": 3500,
+     "value_m": 3202.63171714485
+    },
+    {
+     "context": "near sea level",
+     "lat": 52.2,
+     "lon": 5.3,
+     "lower_m": -50,
+     "name": "Netherlands",
+     "node_lat": 52.166666666666664,
+     "node_lon": 5.333333333333343,
+     "passed": true,
+     "upper_m": 100,
+     "value_m": -0.133513136916
+    },
+    {
+     "context": "Saharan plateau",
+     "lat": 23.0,
+     "lon": 15.0,
+     "lower_m": 200,
+     "name": "Sahara",
+     "node_lat": 23.0,
+     "node_lon": 15.0,
+     "passed": true,
+     "upper_m": 1500,
+     "value_m": 820.46106923629
+    },
+    {
+     "context": "deep Atlantic",
+     "lat": 30.0,
+     "lon": -50.0,
+     "lower_m": -6500,
+     "name": "North Atlantic",
+     "node_lat": 30.0,
+     "node_lon": -50.0,
+     "passed": true,
+     "upper_m": -3000,
+     "value_m": -5006.906344104093
+    },
+    {
+     "context": "Bolivian Altiplano",
+     "lat": -18.0,
+     "lon": -68.0,
+     "lower_m": 3000,
+     "name": "Altiplano",
+     "node_lat": -18.0,
+     "node_lon": -68.0,
+     "passed": true,
+     "upper_m": 4500,
+     "value_m": 4017.373730312253
+    },
+    {
+     "context": "Caspian basin, below sea level",
+     "lat": 42.0,
+     "lon": 50.5,
+     "lower_m": -1100,
+     "name": "Middle Caspian",
+     "node_lat": 42.0,
+     "node_lon": 50.5,
+     "passed": true,
+     "upper_m": 0,
+     "value_m": -652.964654191634
+    }
+   ]
+  },
+  "P8_registration_natural_earth": {
+   "all2_agreement": 0.9858641975308642,
+   "disagreement_area_fraction_by_lat_band": {
+    "-30..0": 0.00849225077126984,
+    "-60..-30": 0.0041077491936511185,
+    "-90..-60": 0.038775000713596824,
+    "0..30": 0.012855695775536911,
+    "30..60": 0.01562503428212057,
+    "60..90": 0.024028537811343603
+   },
+   "disagreement_area_km2": 6709145.354163314,
+   "disagreement_attribution_area_fraction": {
+    "antarctic_ice_shelf_nodes": 0.1800966007147871,
+    "natural_earth_lake_nodes": 0.011713463970446676,
+    "remaining": 0.24737577676600417,
+    "within_one_node_of_ne_coast": 0.560814158548762
+   },
+   "ne_land_features": 1420,
+   "node_agreement_area_weighted": 0.9868464758405097,
+   "node_agreement_count": 0.9810634871689451,
+   "passed": true,
+   "pure2_agree": 13661,
+   "pure2_agreement": 0.9956997084548105,
+   "pure2_agreement_area_weighted": 0.99867071387276,
+   "pure2_cells": 13720,
+   "registration": {
+    "agreement": {
+     "dy+0_dx+0": 0.9868464758405097,
+     "dy+0_dx+1": 0.9845142227575887,
+     "dy+0_dx+2": 0.9802116711737837,
+     "dy+0_dx+3": 0.9758078677329463,
+     "dy+0_dx-1": 0.9845779372658328,
+     "dy+0_dx-2": 0.9802784800226482,
+     "dy+0_dx-3": 0.9758327901687556,
+     "dy+1_dx+0": 0.9830959243628205,
+     "dy+1_dx+1": 0.9817589577011768,
+     "dy+1_dx+2": 0.9783826345343922,
+     "dy+1_dx+3": 0.9745485495719707,
+     "dy+1_dx-1": 0.9814149828770597,
+     "dy+1_dx-2": 0.9781031962882543,
+     "dy+1_dx-3": 0.9742959676159666,
+     "dy+2_dx+0": 0.9768459822762157,
+     "dy+2_dx+1": 0.9762164338446867,
+     "dy+2_dx+2": 0.974144104367181,
+     "dy+2_dx+3": 0.9712346565010517,
+     "dy+2_dx-1": 0.9758061788831998,
+     "dy+2_dx-2": 0.9735670257424447,
+     "dy+2_dx-3": 0.9706700261313985,
+     "dy+3_dx+0": 0.9712827149379584,
+     "dy+3_dx+1": 0.970968760304159,
+     "dy+3_dx+2": 0.9696283688724239,
+     "dy+3_dx+3": 0.9674911821763813,
+     "dy+3_dx-1": 0.9706157629916907,
+     "dy+3_dx-2": 0.9689848951945585,
+     "dy+3_dx-3": 0.9667125466195275,
+     "dy-1_dx+0": 0.9827451498328262,
+     "dy-1_dx+1": 0.981201063714693,
+     "dy-1_dx+2": 0.9778858025302534,
+     "dy-1_dx+3": 0.9740556368112109,
+     "dy-1_dx-1": 0.9813074601498004,
+     "dy-1_dx-2": 0.9779013398553841,
+     "dy-1_dx-3": 0.9740035075985614,
+     "dy-2_dx+0": 0.9763512311302339,
+     "dy-2_dx+1": 0.9754185144494661,
+     "dy-2_dx+2": 0.9732326725437266,
+     "dy-2_dx+3": 0.9703380398004896,
+     "dy-2_dx-1": 0.9756030689870088,
+     "dy-2_dx-2": 0.9733736057482236,
+     "dy-2_dx-3": 0.970450004722245,
+     "dy-3_dx+0": 0.970559625720263,
+     "dy-3_dx+1": 0.969938428185348,
+     "dy-3_dx+2": 0.9683705629255817,
+     "dy-3_dx+3": 0.966180197371798,
+     "dy-3_dx-1": 0.970142102822857,
+     "dy-3_dx-2": 0.9686620287940465,
+     "dy-3_dx-3": 0.9664517502662483,
+     "flip_east_west": 0.6675184741132207,
+     "flip_north_south": 0.5644502532970551
+    },
+    "best_other": 0.9845779372658328,
+    "zero_shift": 0.9868464758405097,
+    "zero_strict_max": true
+   },
+   "remaining_disagreement_largest_clusters": [
+    {
+     "area_km2": 228313.81976331162,
+     "centroid_lat": 47.074853324938125,
+     "centroid_lon": 49.72431219570901,
+     "etopo_land": false,
+     "median_m": -14.282382042917,
+     "ne_land": true
+    },
+    {
+     "area_km2": 17620.48947890657,
+     "centroid_lat": 29.588936898890775,
+     "centroid_lon": 27.329419178372902,
+     "etopo_land": false,
+     "median_m": -67.26923656235,
+     "ne_land": true
+    },
+    {
+     "area_km2": 12330.737814373813,
+     "centroid_lat": 13.935282378701537,
+     "centroid_lon": -82.5914431308314,
+     "etopo_land": true,
+     "median_m": 16.210701041584,
+     "ne_land": false
+    },
+    {
+     "area_km2": 10788.872350873353,
+     "centroid_lat": -10.944595275198784,
+     "centroid_lon": 143.80229979209952,
+     "etopo_land": true,
+     "median_m": 34.993162757977004,
+     "ne_land": false
+    },
+    {
+     "area_km2": 10637.88211501737,
+     "centroid_lat": -2.370946501536724,
+     "centroid_lon": -41.03772373758914,
+     "etopo_land": true,
+     "median_m": 73.981186220418,
+     "ne_land": false
+    },
+    {
+     "area_km2": 10302.98458889347,
+     "centroid_lat": 33.55825130118505,
+     "centroid_lon": 119.79216611778621,
+     "etopo_land": false,
+     "median_m": -3.498837783414,
+     "ne_land": true
+    },
+    {
+     "area_km2": 9976.92705689993,
+     "centroid_lat": 24.788128459075796,
+     "centroid_lon": -78.71253172276894,
+     "etopo_land": true,
+     "median_m": 28.985480748662,
+     "ne_land": false
+    },
+    {
+     "area_km2": 8164.368082792032,
+     "centroid_lat": 39.92914507480611,
+     "centroid_lon": 48.393446184736945,
+     "etopo_land": false,
+     "median_m": -25.948509646059,
+     "ne_land": true
+    }
+   ],
+   "secondary_ne_lakes_as_water_agreement_area_weighted": 0.9851331763150868
+  },
+  "P8b_geo08_mask": {
+   "expected_sha256": "b4905990479daaa9ba10f69b101ebb6ccb9580ab470a7ca836a49acac7727d93",
+   "reason": "GEO08 private archive mask not present in this checkout",
+   "report_only": true,
+   "status": "NOT_RUN"
+  },
+  "P9_macro_ocean": {
+   "connected_world_ocean_report_only": {
+    "area_km2": 358640301.0393764,
+    "mean_depth_m": 3718.2389193647064,
+    "seed": "0N 140W",
+    "volume_km3": 1333510325.3772838
+   },
+   "excluded_below_zero_basins_over_5000km2": [
+    {
+     "area_km2": 683797.772734177,
+     "centroid_lat": 43.48166985364378,
+     "centroid_lon": 50.4789686784407,
+     "min_m": -964.334524739279,
+     "nodes": 2759
+    },
+    {
+     "area_km2": 450318.97228388133,
+     "centroid_lat": 43.46110230862263,
+     "centroid_lon": 34.49518000309711,
+     "min_m": -2476.523993222922,
+     "nodes": 1808
+    },
+    {
+     "area_km2": 21940.67943952976,
+     "centroid_lat": 47.738348620280576,
+     "centroid_lon": -87.26842363623837,
+     "min_m": -134.027308991693,
+     "nodes": 95
+    },
+    {
+     "area_km2": 17620.489478906587,
+     "centroid_lat": 29.58893689889075,
+     "centroid_lon": 27.329419178372902,
+     "min_m": -112.48649842654,
+     "nodes": 59
+    },
+    {
+     "area_km2": 15787.670232765578,
+     "centroid_lat": -2.1303671987239663,
+     "centroid_lon": 131.70278760791814,
+     "min_m": -143.240669596266,
+     "nodes": 46
+    },
+    {
+     "area_km2": 13998.699332265474,
+     "centroid_lat": 48.88708922618958,
+     "centroid_lon": -123.4156977327065,
+     "min_m": -220.411743126976,
+     "nodes": 62
+    },
+    {
+     "area_km2": 13859.416497791306,
+     "centroid_lat": -28.682576028768008,
+     "centroid_lon": 137.3728226643145,
+     "min_m": -19.523349705519,
+     "nodes": 46
+    },
+    {
+     "area_km2": 12153.830861999111,
+     "centroid_lat": -16.961085932187615,
+     "centroid_lon": 44.14967960110815,
+     "min_m": -122.027517566353,
+     "nodes": 37
+    },
+    {
+     "area_km2": 11737.9147652928,
+     "centroid_lat": -82.854092177882,
+     "centroid_lon": 174.42359305918865,
+     "min_m": -92.154852000286,
+     "nodes": 280
+    },
+    {
+     "area_km2": 10923.929955594325,
+     "centroid_lat": 40.7733552702437,
+     "centroid_lon": 28.285458481155626,
+     "min_m": -736.127806129865,
+     "nodes": 42
+    },
+    {
+     "area_km2": 9705.114788551662,
+     "centroid_lat": 43.56812260999811,
+     "centroid_lon": -77.82927519838987,
+     "min_m": -110.420385523828,
+     "nodes": 39
+    },
+    {
+     "area_km2": 9477.865573882948,
+     "centroid_lat": 9.737570646211916,
+     "centroid_lon": -71.77409119675123,
+     "min_m": -136.405660417467,
+     "nodes": 28
+    },
+    {
+     "area_km2": 9297.631453224274,
+     "centroid_lat": -82.11747062908485,
+     "centroid_lon": 166.87483458333764,
+     "min_m": -273.583245454033,
+     "nodes": 199
+    },
+    {
+     "area_km2": 8781.985657888554,
+     "centroid_lat": 18.712168209042527,
+     "centroid_lon": -88.24814596205505,
+     "min_m": -98.619673385703,
+     "nodes": 27
+    },
+    {
+     "area_km2": 8244.283682984775,
+     "centroid_lat": 22.59610462393838,
+     "centroid_lon": -81.8656489809864,
+     "min_m": -136.953883052544,
+     "nodes": 26
+    }
+   ],
+   "passed": true,
+   "reference": {
+    "area_km2": 361841000.0,
+    "dataset": "SRTM30_PLUS V5 (30 arc-second), all z<0 counted, no inland mask",
+    "mean_depth_m": 3682.22,
+    "one_sigma": {
+     "area": 0.0014,
+     "depth": 0.012,
+     "volume": 0.012
+    },
+    "reference": "Charette & Smith 2010, Oceanography 23(2):112-114, doi:10.5670/oceanog.2010.51",
+    "volume_km3": 1332380000.0
+   },
+   "relative_difference": {
+    "area": -0.003274616752300452,
+    "depth": 0.0046308635685903266,
+    "volume": 0.0013397049492795965
+   },
+   "scope": "macro consistency of a different global dataset on a nominal sphere; not cell-level or observational validation",
+   "sign_definition": {
+    "area_km2": 360656109.39973086,
+    "mean_depth_m": 3699.271858449534,
+    "nodes": 1537494,
+    "volume_km3": 1334164996.080321
+   },
+   "tolerance": {
+    "area": 0.01,
+    "depth": 0.03,
+    "volume": 0.03
+   }
+  }
+ },
+ "display": {
+  "coast": "Natural Earth 50m coastline, 0.01 deg quantized",
+  "hillshade_vertical_exaggeration": {
+   "land": 25.0,
+   "sea": 6.0
+  },
+  "ice_rgb": [
+   236,
+   242,
+   248
+  ],
+  "ice_tint": "Natural Earth 50m glaciated areas + Antarctic ice shelves (cartographic, display only)",
+  "palette_stops": [
+   [
+    -11000,
+    [
+     6,
+     16,
+     48
+    ]
+   ],
+   [
+    -7000,
+    [
+     12,
+     32,
+     84
+    ]
+   ],
+   [
+    -5000,
+    [
+     22,
+     56,
+     120
+    ]
+   ],
+   [
+    -3500,
+    [
+     34,
+     84,
+     152
+    ]
+   ],
+   [
+    -2000,
+    [
+     52,
+     116,
+     180
+    ]
+   ],
+   [
+    -500,
+    [
+     86,
+     156,
+     208
+    ]
+   ],
+   [
+    -100,
+    [
+     128,
+     188,
+     226
+    ]
+   ],
+   [
+    0,
+    [
+     168,
+     214,
+     238
+    ]
+   ],
+   [
+    0.001,
+    [
+     72,
+     132,
+     82
+    ]
+   ],
+   [
+    200,
+    [
+     112,
+     162,
+     92
+    ]
+   ],
+   [
+    600,
+    [
+     170,
+     186,
+     112
+    ]
+   ],
+   [
+    1200,
+    [
+     204,
+     182,
+     126
+    ]
+   ],
+   [
+    2000,
+    [
+     178,
+     140,
+     98
+    ]
+   ],
+   [
+    3000,
+    [
+     150,
+     118,
+     98
+    ]
+   ],
+   [
+    4000,
+    [
+     138,
+     118,
+     104
+    ]
+   ],
+   [
+    5000,
+    [
+     176,
+     166,
+     160
+    ]
+   ],
+   [
+    6000,
+    [
+     232,
+     232,
+     232
+    ]
+   ]
+  ],
+  "sun_altitude_deg": 45.0,
+  "sun_azimuth_deg": 315.0,
+  "viewer_heights": "node grid 1081x2160 int16 rounded metres"
+ },
+ "environment": {
+  "numpy": "2.5.3",
+  "pillow": "13.0.0",
+  "python": "3.13.18",
+  "scipy": "1.18.1",
+  "shapely": "2.2.0"
+ },
+ "failed_checks": [],
+ "natural_earth": {
+  "commit": "ca96624a56bd078437bca8184e78163e5039ad19",
+  "license": "public domain",
+  "sha256": {
+   "ne_110m_coastline.geojson": "851f581ff5ffb844deed8ae1a9ce22e3c4bb3d74fa342cadb5d8e39b41ae7c3c",
+   "ne_110m_land.geojson": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9",
+   "ne_50m_antarctic_ice_shelves_polys.geojson": "fedf866d20e20e37d037fa19968b6d3022fbe5323fd8728527b0f0ddb547e790",
+   "ne_50m_coastline.geojson": "271f1c4c1908312bac6b29d158ea1356544beafc129f260005300913aa5ea283",
+   "ne_50m_glaciated_areas.geojson": "c7a097b4b8e0d360dc82c90ab20c34b78aa5939a5ec8ab157c18945938e9c0a7",
+   "ne_50m_lakes.geojson": "d350b75978b26fe839b797c2c529b2fb8f47fb3983c03f4964e36d5df9378a52",
+   "ne_50m_land.geojson": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b"
+  },
+  "version": "5.2.0-pre"
+ },
+ "not_run_here": "P11 determinism, P12 tests and P13 viewer are recorded in docs/geo08b_real_dem_review.md",
+ "outputs_sha256": {
+  "cells_10deg.json": "1d8fb8de6bc0a297dea2008e91b35926dca90c7259a5da97c97b99646adbd4c9",
+  "cells_2deg.json": "dda66ec24e55abd830bfc5e59fc4860e8f20a2b39405c52feaafdd21af391b44",
+  "cells_5deg.json": "d1e3de1bb1d9d109e243cc218dc9918f42425ae049470969846a5657cc4bba72",
+  "coast50m_centideg_int16.zlib": "65edabe12d8cf3e0f7eb50b10330322149ce1c017a47f39e80fe70be0ef6469d",
+  "globe_2deg_relief_x10.mtl": "88c28b632f1aa06070e4459467b9e3008bac4ef054a5d5ff1f3674cf4cfd7160",
+  "globe_2deg_relief_x10.obj": "e4ab2c7ea839f8b87ae6578de5a6d38aef6811b9504cedc6636527c3b78cbe93",
+  "heights_10min_int16.zlib": "664e84e2c413c809b39d6eaba19ccd0cfd2a7e832cb34515267d320b4d8a7ef3",
+  "ice_mask_10min_u8.zlib": "81eb983e258eb1eee153b2fe8aa1470887c86a0f7e1aaf0e21155767fd999327",
+  "relief_equirect_2160.png": "eb350a961026826d81748c666fc205dd8c38c4f08885da8aefd14639f8e522e5",
+  "relief_globe_views.png": "fa61193a3ca90a2f6a9456eabc35aab6917a0792260976c261a7f01ebcfec047"
+ },
+ "protocol": "docs/geo08b_real_dem_protocol.md",
+ "source": {
+  "dataset": "ETOPO1 Ice Surface (NOAA NGDC, Amante & Eakins 2009) as ICGEM spherical-harmonic model etopo1-2250",
+  "horizontal": "WGS84 geographic, node (grid-line) registration, both poles and both +/-180 meridians present",
+  "mirror": "https://github.com/fatiando-data/earth-topography-10arcmin",
+  "mirror_commit": "12acaccdd698fe3b00b56febd8f1a6d1ff775d4c",
+  "mirror_git_blob": "b1d5c7306d0d1efae8058f33299061f9c4c9791a",
+  "mirror_license": "CC-BY-4.0 (packaging)",
+  "mirror_path": "raw/etopo1.gdf.xz",
+  "not_claimed": "ETOPO 2022, per-cell accuracy, ellipsoidal/ECEF heights, physical terrain, plates",
+  "original_doi": "10.7289/V5C8276M",
+  "original_license": "public domain (NOAA)",
+  "resolution": "10 arc-minute nodes; spectral content max degree 720 with gentle cut 540-720 (~28 km half-wavelength)",
+  "vertical": "height relative to mean sea level (packager treats as geoid); not ellipsoidal, not EGM2008-labelled"
+ },
+ "status": "PASS_BOUNDED_REAL_RELIEF_NOT_ACTIVATED"
+}

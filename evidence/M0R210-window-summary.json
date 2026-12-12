@@ -1,0 +1,309 @@
+{
+  "commands": [
+    "python -m tools.experiment_m0r210_window",
+    "python -m tools.experiment_m0r210_window",
+    "python -m tools.experiment_m0r210_window cost"
+  ],
+  "cost": {
+    "arch": "x86_64",
+    "baseline": "full",
+    "candidate": "bracket",
+    "eligible": true,
+    "faster_pairs": 5,
+    "first_in_process_ns": {
+      "bracket": 100946331,
+      "full": 135371759
+    },
+    "median_ratio": 0.7433793463256984,
+    "os": "Linux",
+    "peak_bytes": {
+      "bracket": 269264,
+      "full": 269164
+    },
+    "peak_ratio": 1.0003715207085644,
+    "python": "3.12.16",
+    "stats": {
+      "bracket": {
+        "p50_ns": 94614679,
+        "p95_small_sample_ns": 96900091,
+        "stdev_ns": 1253261.2623446477
+      },
+      "full": {
+        "p50_ns": 128987135,
+        "p95_small_sample_ns": 130807143,
+        "stdev_ns": 1251342.3272809084
+      }
+    }
+  },
+  "existing_event_cases": 60,
+  "global_benchmark": "NOT_BENCHMARKED",
+  "histories": [
+    {
+      "air_ns": [
+        14000000000,
+        15000000000
+      ],
+      "case": 0,
+      "database_unchanged": true,
+      "native": "event deficit",
+      "rational_refusal": "ponded domain",
+      "soil": {
+        "active_event": null,
+        "authority": false,
+        "available_ng": 2000007000,
+        "capillary_ng": [
+          0,
+          1
+        ],
+        "deficit_ppm": [
+          2000007,
+          10
+        ],
+        "delta_ng": {
+          "soil": 0,
+          "surface": 0
+        },
+        "estimated_ng": 0,
+        "interval_ns": [
+          15000000000,
+          16000000000
+        ],
+        "pin": "49ec505dc2f8f1ce2f885e7af9339f1aaa0db969acec8930d85ac9ac79acb286",
+        "scope": "SOIL_WINDOW_DIAGNOSTIC_ONLY",
+        "version": 15
+      },
+      "terminal_pin": "6b7af50c5b2c9a636d70f938c04c0617780bfcbdcf5b77b3383db0768b4f9559",
+      "terminal_refused": true,
+      "whole_window_control_ng": 0
+    },
+    {
+      "air_ns": [
+        14000000000,
+        15000000000
+      ],
+      "case": 1,
+      "database_unchanged": true,
+      "native": "MATCH_EXISTING_NATIVE_EVENT",
+      "rational_refusal": "ponded domain",
+      "soil": {
+        "active_event": [
+          2000000000,
+          0,
+          200000
+        ],
+        "authority": false,
+        "available_ng": 2000000000,
+        "capillary_ng": [
+          0,
+          1
+        ],
+        "deficit_ppm": [
+          200000,
+          1
+        ],
+        "delta_ng": {
+          "soil": 0,
+          "surface": 0
+        },
+        "estimated_ng": 0,
+        "interval_ns": [
+          15000000000,
+          16000000000
+        ],
+        "pin": "c090a0e49fe171c524c486ef7c7afa24c20c98218ba39ac4dfecad20493230a6",
+        "scope": "SOIL_WINDOW_DIAGNOSTIC_ONLY",
+        "version": 15
+      },
+      "terminal_pin": "8dd1eea406d8255b7ac6f9e0df44086bbddeb8abf5210455e649be1c19ff61bd",
+      "terminal_refused": true,
+      "whole_window_control_ng": 0
+    },
+    {
+      "air_ns": [
+        14000000000,
+        15000000000
+      ],
+      "case": 2,
+      "database_unchanged": true,
+      "native": "event deficit",
+      "rational_refusal": "ponded domain",
+      "soil": {
+        "active_event": null,
+        "authority": false,
+        "available_ng": 2000007000,
+        "capillary_ng": [
+          0,
+          1
+        ],
+        "deficit_ppm": [
+          2000007,
+          10
+        ],
+        "delta_ng": {
+          "soil": 0,
+          "surface": 0
+        },
+        "estimated_ng": 0,
+        "interval_ns": [
+          15000000000,
+          16000000000
+        ],
+        "pin": "0a9634f20bc6fca8a3c830cb8d4a6f1d30cbc3ab9c5ff7b06b78cd9eb4fd15c8",
+        "scope": "SOIL_WINDOW_DIAGNOSTIC_ONLY",
+        "version": 15
+      },
+      "terminal_pin": "8db81014b3fdd710a62464cce738ae277d44115d449d4614cd5fc97ead3c3ba1",
+      "terminal_refused": true,
+      "whole_window_control_ng": 0
+    },
+    {
+      "air_ns": [
+        14000000000,
+        15000000000
+      ],
+      "case": 3,
+      "database_unchanged": true,
+      "native": "MATCH_EXISTING_NATIVE_EVENT",
+      "rational_refusal": "ponded domain",
+      "soil": {
+        "active_event": [
+          2000000000,
+          0,
+          200000
+        ],
+        "authority": false,
+        "available_ng": 2000000000,
+        "capillary_ng": [
+          0,
+          1
+        ],
+        "deficit_ppm": [
+          200000,
+          1
+        ],
+        "delta_ng": {
+          "soil": 0,
+          "surface": 0
+        },
+        "estimated_ng": 0,
+        "interval_ns": [
+          15000000000,
+          16000000000
+        ],
+        "pin": "5b82b6fbfdb309098f0251beca9b2fc211be2d3d3a299a16614f1ee7cf353069",
+        "scope": "SOIL_WINDOW_DIAGNOSTIC_ONLY",
+        "version": 15
+      },
+      "terminal_pin": "323a88b987a13ce63de22e4eaafa1010d4f8125f7c4e2649befe6acccc95ad85",
+      "terminal_refused": true,
+      "whole_window_control_ng": 0
+    },
+    {
+      "air_ns": [
+        14000000000,
+        15000000000
+      ],
+      "case": 4,
+      "database_unchanged": true,
+      "native": "event deficit",
+      "rational_refusal": "ponded domain",
+      "soil": {
+        "active_event": null,
+        "authority": false,
+        "available_ng": 2000006800,
+        "capillary_ng": [
+          0,
+          1
+        ],
+        "deficit_ppm": [
+          5000017,
+          25
+        ],
+        "delta_ng": {
+          "soil": 100,
+          "surface": -100
+        },
+        "estimated_ng": 100,
+        "interval_ns": [
+          15000000000,
+          16000000000
+        ],
+        "pin": "f5a0407e0b51061d111a7d76b21017d74df7abf9b0363efeab2b894da3859998",
+        "scope": "SOIL_WINDOW_DIAGNOSTIC_ONLY",
+        "version": 15
+      },
+      "terminal_pin": "bfb85636fae84efa255423badbd35d2fa2b0b766aa2029f18c24a4e24c159940",
+      "terminal_refused": true,
+      "whole_window_control_ng": 200
+    },
+    {
+      "air_ns": [
+        14000000000,
+        15000000000
+      ],
+      "case": 5,
+      "database_unchanged": true,
+      "native": "MATCH_EXISTING_NATIVE_EVENT",
+      "rational_refusal": "ponded domain",
+      "soil": {
+        "active_event": [
+          2000000000,
+          200,
+          200000
+        ],
+        "authority": false,
+        "available_ng": 1999999800,
+        "capillary_ng": [
+          0,
+          1
+        ],
+        "deficit_ppm": [
+          200000,
+          1
+        ],
+        "delta_ng": {
+          "soil": 100,
+          "surface": -100
+        },
+        "estimated_ng": 100,
+        "interval_ns": [
+          15000000000,
+          16000000000
+        ],
+        "pin": "a930e43bf2ced0918cbaaa9d51673388cfc64e816447e73a400a3f2be4e32cd9",
+        "scope": "SOIL_WINDOW_DIAGNOSTIC_ONLY",
+        "version": 15
+      },
+      "terminal_pin": "e75eebf75ecf08b5aa6b4cdfe09e1ecc03547de5312c394ee23feadd833cc8e8",
+      "terminal_refused": true,
+      "whole_window_control_ng": 200
+    }
+  ],
+  "new_tests": 6,
+  "optimization": "bracket=True for this diagnostic only",
+  "original_v011_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "parent": "d21b0947ecf998244f37686135b3cafffcdc65bc",
+  "procedure": "PYTHONHASHSEED=0 PYTHONPATH=.:tests PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1",
+  "promoted": false,
+  "recovery": "M34 + cumulative supplement, overlay excluding root manifests",
+  "review": "docs/m0r210_window_review.md",
+  "science_replay_identical": true,
+  "science_sha256": "ea3923c459243bd269dc7bb63f6046f6b50595b4ef1c6aa86b91bb10077c7d25",
+  "seed": 210,
+  "seeded": 240,
+  "sequence_predecessor": 209,
+  "sha256": {
+    "evidence/M0R210-window-cost.json": "ff7429f44eb63c0655b976e228b2329b9e3de57af47e95d224e588e018e8769b",
+    "evidence/M0R210-window-raw.json": "ea3923c459243bd269dc7bb63f6046f6b50595b4ef1c6aa86b91bb10077c7d25",
+    "evidence/M0R210-window-replay.json": "ea3923c459243bd269dc7bb63f6046f6b50595b4ef1c6aa86b91bb10077c7d25",
+    "evidence/M0R210-window-tests.log": "aec1e0fa20b8cbec7956882ee358aa79cd840b338d533a7d70f00f2d69f77c3b"
+  },
+  "status": "BOUNDED_FLOW_CHECK_ONLY_REENTRY_BLOCKED",
+  "tests": {
+    "command": "python -m unittest -v test_m0r210_window test_m0r181_admission test_m0r179_deficit test_m0r183_rain_window test_m0r153_soil_aquifer test_m0r160_water",
+    "exit": 0,
+    "passed": 26,
+    "sha256": "aec1e0fa20b8cbec7956882ee358aa79cd840b338d533a7d70f00f2d69f77c3b"
+  },
+  "version": "M0R210-window"
+}

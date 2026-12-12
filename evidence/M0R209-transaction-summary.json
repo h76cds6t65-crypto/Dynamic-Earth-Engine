@@ -1,0 +1,283 @@
+{
+  "commands": [
+    "python -m tools.experiment_m0r209_transaction",
+    "python -m tools.experiment_m0r209_transaction",
+    "python -m tools.experiment_m0r209_transaction cost",
+    "python -m tools.experiment_m0r209_profile"
+  ],
+  "cost": {
+    "4": {
+      "arch": "x86_64",
+      "baseline": "baseline",
+      "candidate": "pins",
+      "eligible": false,
+      "faster_pairs": 3,
+      "first_in_process_ns": {
+        "baseline": 143223724,
+        "pins": 129142667
+      },
+      "median_ratio": 0.9693444303847091,
+      "os": "Linux",
+      "peak_bytes": {
+        "baseline": 3371988,
+        "pins": 3371956
+      },
+      "peak_ratio": 0.9999905100492648,
+      "python": "3.12.16",
+      "stats": {
+        "baseline": {
+          "p50_ns": 118802040,
+          "p95_small_sample_ns": 132184298,
+          "stdev_ns": 8429332.276775617
+        },
+        "pins": {
+          "p50_ns": 122186257,
+          "p95_small_sample_ns": 124304048,
+          "stdev_ns": 10135221.713536479
+        }
+      }
+    },
+    "8": {
+      "arch": "x86_64",
+      "baseline": "baseline",
+      "candidate": "pins",
+      "eligible": false,
+      "faster_pairs": 4,
+      "first_in_process_ns": {
+        "baseline": 202080548,
+        "pins": 197013243
+      },
+      "median_ratio": 0.9725455290961182,
+      "os": "Linux",
+      "peak_bytes": {
+        "baseline": 6316942,
+        "pins": 6316934
+      },
+      "peak_ratio": 0.9999987335644367,
+      "python": "3.12.16",
+      "stats": {
+        "baseline": {
+          "p50_ns": 201276179,
+          "p95_small_sample_ns": 203563338,
+          "stdev_ns": 3518506.2550101145
+        },
+        "pins": {
+          "p50_ns": 195750248,
+          "p95_small_sample_ns": 206544592,
+          "stdev_ns": 5160242.658724704
+        }
+      }
+    },
+    "open_verify_65": {
+      "arch": "x86_64",
+      "baseline": "baseline",
+      "candidate": "pins",
+      "eligible": false,
+      "faster_pairs": 5,
+      "first_in_process_ns": {
+        "baseline": 124481586,
+        "pins": 119966587
+      },
+      "median_ratio": 0.9548956566921291,
+      "os": "Linux",
+      "peak_bytes": {
+        "baseline": 1840704,
+        "pins": 1840864
+      },
+      "peak_ratio": 1.0000869232641425,
+      "python": "3.12.16",
+      "stats": {
+        "baseline": {
+          "p50_ns": 118908899,
+          "p95_small_sample_ns": 121105898,
+          "stdev_ns": 2156290.169505533
+        },
+        "pins": {
+          "p50_ns": 113162399,
+          "p95_small_sample_ns": 115643496,
+          "stdev_ns": 1211028.4976406624
+        }
+      }
+    }
+  },
+  "fault_exits": [
+    {
+      "command": 1,
+      "exit": 81,
+      "moment": "before"
+    },
+    {
+      "command": 1,
+      "exit": 82,
+      "moment": "after"
+    },
+    {
+      "command": 2,
+      "exit": 81,
+      "moment": "before"
+    },
+    {
+      "command": 2,
+      "exit": 82,
+      "moment": "after"
+    },
+    {
+      "command": 1,
+      "exit": 81,
+      "moment": "before"
+    },
+    {
+      "command": 1,
+      "exit": 82,
+      "moment": "after"
+    },
+    {
+      "command": 2,
+      "exit": 81,
+      "moment": "before"
+    },
+    {
+      "command": 2,
+      "exit": 82,
+      "moment": "after"
+    }
+  ],
+  "global_benchmark": "NOT_BENCHMARKED",
+  "history": {
+    "commits": 65,
+    "final": "65e7420115a230c941becf6ff277a53be204bf3c131d7eaa0d84c21ce8dfa709",
+    "logical": "40129db67fa261f71dfb83f67e1d769b9a091a48831ad5d116f14edf965525d9",
+    "rejected": [
+      "transaction conflict",
+      "command identity",
+      "terminal biomass state; reentry blocked",
+      "head/checkpoint",
+      "journal",
+      "outbox",
+      "outbox",
+      "outbox",
+      "checkpoint",
+      "head/checkpoint",
+      "outbox",
+      "journal",
+      "journal"
+    ]
+  },
+  "new_tests": 4,
+  "original_v011_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "parent": "d21b0947ecf998244f37686135b3cafffcdc65bc",
+  "procedure": "PYTHONHASHSEED=0 PYTHONPATH=.:tests PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1",
+  "profiles": [
+    {
+      "domains": 4,
+      "execute_native_calls": 8,
+      "execute_native_ns": 12571940,
+      "replay_native_calls": 36,
+      "replay_native_ns": 45119031,
+      "sqlite_all_ns": 7927787,
+      "sqlite_commits": 24,
+      "workflow_ns": 130759527
+    },
+    {
+      "domains": 8,
+      "execute_native_calls": 16,
+      "execute_native_ns": 19898310,
+      "replay_native_calls": 72,
+      "replay_native_ns": 79909886,
+      "sqlite_all_ns": 9224717,
+      "sqlite_commits": 48,
+      "workflow_ns": 219055697
+    }
+  ],
+  "promoted": false,
+  "recovery": "M34 + cumulative supplement, overlay excluding root manifests",
+  "recovery_runs": {
+    "204": {
+      "command": "python -m tools.experiment_m0r204_mixed_grain",
+      "exit": 0,
+      "sha256": "3b7efe27008e1c89fa27c5a295bf2e68bba03303a1f671809b49fe87016751a0"
+    },
+    "205": {
+      "command": "python -m tools.experiment_m0r50_raster",
+      "exit": 0,
+      "sha256": "7888c2a7d4a8aaea4d12dea6ae8192c488a199fd221fb7e45773d0d813604dfc"
+    },
+    "206": {
+      "command": "python -m tools.experiment_m0r206_membership",
+      "exit": 0,
+      "sha256": "57acc4d81aae49fd392efc7aa4cefb76096e33fefd0cae0b238de671afebb8ae"
+    },
+    "207": {
+      "command": "python -m tools.experiment_m0r207_transient",
+      "exit": 0,
+      "sha256": "6ccbfae0c555aa3454f42f25039d8663b06f6f9522a8178486acd12c7afc7992"
+    },
+    "208": {
+      "command": "python -m tools.experiment_m0r208_integrated",
+      "exit": 0,
+      "sha256": "60d478e4a1de7a7b16d1e0dda6e3c07c824ce3cf61807dbd91e1f00fdf6ea787"
+    }
+  },
+  "recovery_tests": {
+    "command": "python -m unittest -v test_m0r204_mixed_grain test_m0r205_environment test_m0r206_membership test_m0r207_transient test_m0r208_integrated test_m0r_dem_raster",
+    "exit": 0,
+    "passed": 22,
+    "sha256": "fb7d380d52e7efa528b640007fa73c66a5fb29d9ccaece471b523c0e630d27df"
+  },
+  "review": "docs/m0r209_transaction_review.md",
+  "science_replay_identical": true,
+  "science_sha256": "0ffb8d34a2156612cd302e52ccf0d27b924253a383013bd50001c7ce3fe0b84b",
+  "sequence_predecessor": 208,
+  "sha256": {
+    "evidence/M0R209-recovery/M0R204.json": "3b7efe27008e1c89fa27c5a295bf2e68bba03303a1f671809b49fe87016751a0",
+    "evidence/M0R209-recovery/M0R205.json": "7888c2a7d4a8aaea4d12dea6ae8192c488a199fd221fb7e45773d0d813604dfc",
+    "evidence/M0R209-recovery/M0R206.json": "57acc4d81aae49fd392efc7aa4cefb76096e33fefd0cae0b238de671afebb8ae",
+    "evidence/M0R209-recovery/M0R207.json": "6ccbfae0c555aa3454f42f25039d8663b06f6f9522a8178486acd12c7afc7992",
+    "evidence/M0R209-recovery/M0R208.json": "60d478e4a1de7a7b16d1e0dda6e3c07c824ce3cf61807dbd91e1f00fdf6ea787",
+    "evidence/M0R209-recovery/tests.log": "fb7d380d52e7efa528b640007fa73c66a5fb29d9ccaece471b523c0e630d27df",
+    "evidence/M0R209-transaction-cost.json": "714f8815c3eff3b448426d966180b72ad902587974eb8acf9c43274055e73abe",
+    "evidence/M0R209-transaction-initial-profile.log": "b470daae39a6bfdaefdfa9f83ab24d38fdf7c88686d7a51e8611bfc77a526942",
+    "evidence/M0R209-transaction-profile.json": "625ff21d541a9e6d8465289ca479a85e9be8fe5b60eac88a06e2753be32e1762",
+    "evidence/M0R209-transaction-raw.json": "0ffb8d34a2156612cd302e52ccf0d27b924253a383013bd50001c7ce3fe0b84b",
+    "evidence/M0R209-transaction-replay.json": "0ffb8d34a2156612cd302e52ccf0d27b924253a383013bd50001c7ce3fe0b84b",
+    "evidence/M0R209-transaction-tests.log": "1c056b5a47138dac72849490ddd0bb2a245ffe46d0907d990c9515948fd74cb3"
+  },
+  "status": "EQUIVALENCE_PASS_PINS_NOT_ADOPTED",
+  "tests": {
+    "command": "python -m unittest -v test_m0r209_transaction test_m0r208_integrated test_m0r201_replay test_m0r185_capture test_m0r175_history test_m0r166_physical_durable",
+    "exit": 0,
+    "passed": 23,
+    "sha256": "1c056b5a47138dac72849490ddd0bb2a245ffe46d0907d990c9515948fd74cb3"
+  },
+  "version": "M0R209-transaction",
+  "workflow": [
+    {
+      "commits": 8,
+      "domains": 4,
+      "output_bytes": [
+        896242,
+        48843
+      ],
+      "output_sha256": [
+        "ef8407693958c34c92ded7cdfad34e8857a519d522221a57fe11bcb975f1450f",
+        "0ddb9bc4d4549fffe17d202da2fb8e42a2a50fc7b703dd83ba71346e8ca4c3ac"
+      ],
+      "stages": 56,
+      "views": 9
+    },
+    {
+      "commits": 16,
+      "domains": 8,
+      "output_bytes": [
+        1352506,
+        96781
+      ],
+      "output_sha256": [
+        "243cbe568e1aa389b4c027a43062490185280a319d54babad226caccc5b55a63",
+        "3051c4e045ca0ac3c7311361da7e8bf7425eaf6553157c1b6883424883904a49"
+      ],
+      "stages": 112,
+      "views": 9
+    }
+  ]
+}
