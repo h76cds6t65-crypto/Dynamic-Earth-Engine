@@ -1,0 +1,236 @@
+{
+  "cases": 63,
+  "clock_audit": [
+    {
+      "scope": "fixed one-second phases; alternate domain",
+      "source": "M161",
+      "stages": [
+        [
+          0,
+          1000000000,
+          0,
+          1
+        ],
+        [
+          1000000000,
+          2000000000,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "scope": "runoff/export prescribed amounts, not rates",
+      "source": "M162",
+      "stages": [
+        [
+          0,
+          1000000000,
+          0,
+          1
+        ],
+        [
+          1000000000,
+          2000000000,
+          1,
+          2
+        ],
+        [
+          2000000000,
+          3000000000,
+          2,
+          3
+        ],
+        [
+          3000000000,
+          4000000000,
+          3,
+          4
+        ],
+        [
+          4000000000,
+          5000000000,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "scope": "contacts prescribed signed amounts, not rates",
+      "source": "M163",
+      "stages": [
+        [
+          0,
+          1000000000,
+          0,
+          1
+        ],
+        [
+          1000000000,
+          2000000000,
+          1,
+          2
+        ],
+        [
+          2000000000,
+          3000000000,
+          2,
+          3
+        ],
+        [
+          3000000000,
+          4000000000,
+          3,
+          4
+        ],
+        [
+          4000000000,
+          5000000000,
+          4,
+          5
+        ],
+        [
+          5000000000,
+          6000000000,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "scope": "release/growth prescribed quantities; NP reentry blocked",
+      "source": "M164",
+      "stages": [
+        [
+          0,
+          1000000000,
+          0,
+          1
+        ],
+        [
+          1000000000,
+          2000000000,
+          1,
+          2
+        ],
+        [
+          2000000000,
+          3000000000,
+          2,
+          3
+        ],
+        [
+          3000000000,
+          4000000000,
+          3,
+          4
+        ],
+        [
+          4000000000,
+          5000000000,
+          4,
+          5
+        ],
+        [
+          5000000000,
+          6000000000,
+          5,
+          6
+        ],
+        [
+          6000000000,
+          7000000000,
+          6,
+          7
+        ],
+        [
+          7000000000,
+          8000000000,
+          7,
+          8
+        ]
+      ]
+    }
+  ],
+  "constant_infiltration_ng": 100000000,
+  "continuous_reference_rain_ng": "632120.558828557678404476229838539132554188868968232165492163",
+  "controls": 21,
+  "cost": {
+    "adopted": true,
+    "calls_per_side": 280,
+    "faster_pairs": 5,
+    "median_ratio": 0.6194278140725082,
+    "pairs_ns": [
+      {
+        "False": 13486927,
+        "True": 8067411
+      },
+      {
+        "False": 12809044,
+        "True": 7929884
+      },
+      {
+        "False": 12524775,
+        "True": 7758194
+      },
+      {
+        "False": 12308529,
+        "True": 7787819
+      },
+      {
+        "False": 12220637,
+        "True": 8133520
+      }
+    ],
+    "scope": "reference only"
+  },
+  "cost_sha256": "4933d4a0f5ba3d9492bf1125cb68c60ab434795c0f7f95c855296cee1207fddb",
+  "divisions": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "finest_error_ng": 2871.441171442322,
+  "initial_clock_fixture_failed": true,
+  "large_cloud_cases": 42,
+  "large_cloud_groups": 6,
+  "limited_capacity_ng": 10000,
+  "native_pairs": 1143,
+  "native_stages": 2286,
+  "np_reentry_rejected": true,
+  "original_rain_ng": [
+    1000000,
+    750000,
+    683593,
+    656389,
+    643922,
+    637936,
+    634992
+  ],
+  "raw_sha256": "6858123ee37ea3d3961138e4f582c4e35bc86e5f274766c2983b84a6eb0e7581",
+  "replays_equal": 2,
+  "same_endpoint_ns": 2000000000,
+  "scope": "MATHEMATICAL_DECAY_COMPARISON_NOT_FIELD_TRUTH_NO_NATIVE_SOLVER_CHANGE",
+  "screen": "PASS_BOUNDED_DISCRETE_REFERENCE_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 13,
+    "full_suite": false,
+    "new": 6,
+    "passed": 19
+  },
+  "tiny_cloud_rain_ng": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "version": "M0R165-time",
+  "water_residual_ng": 0
+}
