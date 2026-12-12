@@ -1,0 +1,65 @@
+{
+  "cases": 211,
+  "cost": {
+    "adopt": false,
+    "calls_per_side": 150,
+    "faster": 4,
+    "median_ratio": 0.9599656762248364,
+    "pairs_ns": [
+      {
+        "False": 389833840,
+        "True": 332401239
+      },
+      {
+        "False": 348894272,
+        "True": 345124351
+      },
+      {
+        "False": 392860094,
+        "True": 309136777
+      },
+      {
+        "False": 312746484,
+        "True": 300225890
+      },
+      {
+        "False": 317596525,
+        "True": 326587390
+      }
+    ]
+  },
+  "evap_cases": 200,
+  "evidence_sha256": {
+    "docs/m0r160_water_protocol.md": "5bbb62731d58e7253f61c25a81fc9fb644def095d79abca0055df9584d2a5dd8",
+    "docs/m0r160_water_review.md": "3e1625ed02afe98067ad19f2c0c7d5ca20d1b4da833b1ea82500721336651340",
+    "evidence/M0R160-water-cost.json": "2262e457bcd42c7f14d83bbed1721054391ba5e19217f5beca90ec21a70db53a",
+    "evidence/M0R160-water-first.json": "5d934273b56fe221f5a993d054e59c0c8442229805a2b3324ba1f83d64f8d2e0",
+    "evidence/M0R160-water.json": "5d934273b56fe221f5a993d054e59c0c8442229805a2b3324ba1f83d64f8d2e0",
+    "evidence/m0r160-final-tests.log": "178b7a872c7b6f67a3e76ce0fc53ba1bdf6cb89cf838f21f913abe2dc0eb7c05",
+    "evidence/m0r160-first.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/m0r160-tests.log": "a062900bf971697791505dd3a140fb03a019f9c5f37fec307db6669256588e8d",
+    "src/staged_water_candidate.py": "6e06693daf3c45d19e98f3ed80b530db709326e2fa515d1df0621b10eb53a43d",
+    "tests/test_m0r160_water.py": "c276d3bd46e5380ca56ff30d8ada7ed450c4abcea292a5d5bf93524faf6f2031",
+    "tools/experiment_m0r160_water.py": "c81c2eb58d59397abb5e122d7365ad25a5c783299ca5c923f4551162e2eef7f5"
+  },
+  "first_sha256": "5d934273b56fe221f5a993d054e59c0c8442229805a2b3324ba1f83d64f8d2e0",
+  "infiltration_cases": 208,
+  "max_air_energy_residual_j": 9.313225746154785e-10,
+  "native_stages": 422,
+  "rain_cases": 206,
+  "raw_sha256": "5d934273b56fe221f5a993d054e59c0c8442229805a2b3324ba1f83d64f8d2e0",
+  "replay_sha256": "5d934273b56fe221f5a993d054e59c0c8442229805a2b3324ba1f83d64f8d2e0",
+  "scope": "SYNTHETIC_NONOVERLAPPING_WATER_ONLY_NOT_ACTIVATED",
+  "split": {
+    "constant_infiltration_equal": true,
+    "split_rain_ng": 750000,
+    "whole_rain_ng": 1000000
+  },
+  "tests": {
+    "dependency": 60,
+    "full_suite": false,
+    "new": 6,
+    "passed": 66
+  },
+  "water_residual_ng": 0
+}
