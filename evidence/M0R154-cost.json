@@ -1,0 +1,1 @@
+{"adopt":true,"faster":5,"median_ratio":0.026591708018167248,"pairs_ns":[{"False":61508046,"True":1635604},{"False":58041918,"True":1525309},{"False":57087475,"True":1511909},{"False":55593432,"True":1498098},{"False":56314314,"True":1646221}],"queries_per_side":1000,"scope":"batch query including construction; no global speed claim"}

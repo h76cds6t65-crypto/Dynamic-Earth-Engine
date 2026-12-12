@@ -1,0 +1,83 @@
+{
+  "camera_views": 312,
+  "cost": {
+    "adopted": true,
+    "faster_pairs": 5,
+    "median_ratio": 0.1293871099133197,
+    "pairs_ns": [
+      {
+        "False": 100915955,
+        "True": 11244891
+      },
+      {
+        "False": 87051139,
+        "True": 10649248
+      },
+      {
+        "False": 83186037,
+        "True": 11244992
+      },
+      {
+        "False": 81720886,
+        "True": 10986155
+      },
+      {
+        "False": 85848003,
+        "True": 11107625
+      }
+    ],
+    "scope": "eight repeated requests including preparation, SVG strings; excludes artifact load/raster"
+  },
+  "frames": 26,
+  "hashes": {
+    "M0R154-map-cost-preliminary.json": "85fce6f7216b0be4c09bd806b1a47227c8c273f78122278847de88d8ba96bea6",
+    "M0R154-map-cost.json": "66e589f9e8fc2b22911f9ead1e487a9fdb09dcb86611b1f8229933ed7f5fda10",
+    "M0R154-map-example.svg": "6f71bdeb3a1dca76e9b284860b90aa2ef3fb3b081d41c74d2794ff8258550e4b",
+    "M0R154-map-preliminary.json": "572f55b7e7f5c5835ab4567fc6813dcc0fe894231bdf34cc98af070a4b38e004",
+    "M0R154-map-raster.json": "394802bc65267305a82dd3e595a1979ef44011984cb4b27a057f1c3481160431",
+    "M0R154-map.json": "723b15129292d51d41f55da13981b5478ff7290244ba4ae1e339ed3715963d6b",
+    "m0r154-map-pre.log": "0f49ad8982329ebb88306376c56383d2e20c4e1847e25b2127835556856bba0c",
+    "m0r154-map-raster.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "m0r154-map-selected.log": "74a9f85a5e42e3a972ab386686d825b61261781a25e5856207e5490f6f4ed264"
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "projections": 78,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "raster": {
+    "pixel_checks": 2756,
+    "renders": 52,
+    "scope": "static SVG rasterized; representative block interior pixels"
+  },
+  "raster_dependencies": {
+    "cairosvg": "2.8.2",
+    "pillow": "12.3.0"
+  },
+  "scope": "pinned 2D local display only",
+  "screen": "PASS_BOUNDED_READ_ONLY_NOT_ACTIVATED",
+  "sources": {
+    "M135": {
+      "artifact": "25969c19b6305717a9fe0bd008488d43fe964b5651152cb015f19b3bb85b0fbe",
+      "cases": 105,
+      "status": "INDEPENDENT_NOMINAL_SPHERE"
+    },
+    "M141": {
+      "artifact": "e14680de4507c55bc593770a6f116ff90a7b8b41ccaa24c73659de9c5b8ae5c9",
+      "fields": 7009,
+      "status": "UNKNOWN_PHYSICAL_SUPPORT"
+    },
+    "M154A": {
+      "artifact": "caafe24a61c7a5fb0ea011391eea9be3f5cee27c0367f80c339bedc4a61f78ea",
+      "quarantined": 1,
+      "status": "SOURCE_NATIVE_ONLY",
+      "views": 1217
+    },
+    "cross_source_totals": null,
+    "physical_bindings": 0
+  },
+  "tests": {
+    "dependency": 44,
+    "new": 7,
+    "passed": 51
+  },
+  "visible_blocks": 4758
+}
