@@ -1,0 +1,32 @@
+{
+  "blocked_reentry": 204,
+  "cases": 206,
+  "cost": {
+    "adopted": false,
+    "faster_pairs": 2,
+    "median_ratio": 1.0111968868562147
+  },
+  "cost_sha256": "5098b294ab602dcf8bc659d52de8e73e5ee6a3f876a0cccc229cd5630f58e4bf",
+  "event_resets": 165,
+  "growth_cases": 165,
+  "raw_sha256": "e6bce31dc8133dccb9030efcff509c7182122a34b21a3d28ace23ab868b9181a",
+  "replays_equal": 2,
+  "residuals": {
+    "C": 0,
+    "N": 0,
+    "P": 0,
+    "other": 0,
+    "water": 0
+  },
+  "scope": "DECLARED_SYNTHETIC_TWO_BIOMASS_STAGES_AFTER_M163_NO_NP_REENTRY",
+  "screen": "PASS_BOUNDED_STAGED_BIOMASS_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 36,
+    "final_combined": "INTERRUPTED_TIMEOUT",
+    "final_target_passed": 7,
+    "full_suite": false,
+    "initial_selected_passed": 43,
+    "new": 7
+  },
+  "version": "M0R164-biomass"
+}
