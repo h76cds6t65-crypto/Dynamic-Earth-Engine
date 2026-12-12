@@ -1,0 +1,60 @@
+{
+  "declaration": {
+    "domain": [
+      "m172-2",
+      "cart-nm",
+      "column",
+      "ns",
+      "genesis",
+      100
+    ],
+    "genesis_pin": "f7e4f8e46c794635b507f7e291366029b9a0c84e55b3b1d4797c11932a46fbaf",
+    "geometry": {
+      "area_mm2": 100,
+      "contact_area_mm2": null,
+      "depth_nm": 100000000,
+      "distance_squared_nm2": {
+        "land/A": 62500000000000,
+        "land/B": 25000000000000,
+        "river/mouth": 25000000000000
+      },
+      "frame": "local_right_handed_cartesian_nm",
+      "points": {
+        "land/A": [
+          2500000,
+          500000,
+          0
+        ],
+        "land/B": [
+          5000000,
+          3000000,
+          0
+        ],
+        "river/inlet": [
+          10000000,
+          3000000,
+          0
+        ],
+        "river/mouth": [
+          13000000,
+          3000000,
+          -4000000
+        ]
+      },
+      "rect": [
+        0,
+        -2000000,
+        10000000,
+        10000000
+      ],
+      "scope": "DECLARED_NEW_SYNTHETIC_CARTESIAN_NM_NOT_TERRAIN",
+      "soil_bottom_z_nm": 0,
+      "surface_z_nm": 100000000,
+      "vertical_datum": "declared_local_not_geodetic"
+    },
+    "identity": "14fa8b06b2098580150581ac13c46ea72dc6173006c7ad3b5afec1d606176f26",
+    "scope": "DECLARED_NEW_SYNTHETIC_CARTESIAN_NM_NOT_TERRAIN"
+  },
+  "declaration_pin": "ac135e4c8f12c2ef32e5152918739eea48900da8cfad463b23d7f3f1a637ab35",
+  "scope": "DECLARED_SYNTHETIC_EXAMPLE_NOT_TERRAIN"
+}
