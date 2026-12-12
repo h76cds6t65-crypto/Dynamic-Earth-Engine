@@ -1,0 +1,56 @@
+{
+  "cases": 200,
+  "cost": {
+    "adopt": true,
+    "faster_pairs": 4,
+    "median_ratio": 0.8553539370459499,
+    "rows": [
+      {
+        "False": 16622824,
+        "True": 19374486
+      },
+      {
+        "False": 17546343,
+        "True": 14531147
+      },
+      {
+        "False": 16729678,
+        "True": 13770659
+      },
+      {
+        "False": 16554201,
+        "True": 14159701
+      },
+      {
+        "False": 14760372,
+        "True": 13056307
+      }
+    ]
+  },
+  "evidence_sha256": {
+    "docs/m0r130_ocean_protocol.md": "1e210c277593ae7714bf26dd355fdf217184c9d6c698ad4b481d4ff6b3e4e67c",
+    "docs/m0r130_ocean_review.md": "9cff843b673cd658a3040f6ed14e92d1d2a075e3c2a91b77147dd342cc4bbc57",
+    "evidence/M0R130-cost.json": "e1e5e7ce9478e96e7d82800f765dbcaf0a32dac483fe41a93979ce3dfc98aade",
+    "evidence/M0R130-ocean.json": "881676c15254122c80dea86aa5eb62ce150f1255540a1fe52073cf11fd74c107",
+    "evidence/m0r130-selected-preopt.log": "aa3ef9569b8f120d09f8dc951bba077e429f92fcf1cac39fc0a138c9d2e09bee",
+    "evidence/m0r130-selected.log": "66e2b7e9b759b174e872a64102f3af0996efd7b6c945f59ce1f0bebff28f11d5",
+    "src/ocean_layers_candidate.py": "b76524a136252133acf02f9996016e9b53695fa718b82559572d3bd361186a62",
+    "tests/test_m0r_ocean_layers.py": "3e3fb4e9a73c58fde6f4df1afa39b56fba7c7b4a1499ebe61ac31d33e4b4b0db",
+    "tools/experiment_m0r130_ocean.py": "80811613a42b80541a52ba28f25d59e232bd88b1fc07f9e8c643e4b842c55c3c"
+  },
+  "formal_W10_E136": "NOT_RUN",
+  "heat_residual_nj": 0,
+  "parcels": 600,
+  "parent": "a5b31cf3f5996eb984320cef12173a847447d3be",
+  "replay_identical": true,
+  "salt_residual_ng": 0,
+  "status": "LOCAL_BOUNDED_CANDIDATE_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 24,
+    "new": 6,
+    "passed_unique": 30,
+    "pre_and_post_optimization": true
+  },
+  "version": "M0R130-ocean",
+  "water_residual_ng": 0
+}

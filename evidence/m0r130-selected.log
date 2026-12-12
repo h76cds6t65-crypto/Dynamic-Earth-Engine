@@ -1,0 +1,35 @@
+test_immutable_and_dry_river (tests.test_m0r_ocean_layers.OceanLayers.test_immutable_and_dry_river) ... ok
+test_invalid (tests.test_m0r_ocean_layers.OceanLayers.test_invalid) ... ok
+test_mixing_and_dilution (tests.test_m0r_ocean_layers.OceanLayers.test_mixing_and_dilution) ... ok
+test_reject_competing_donors (tests.test_m0r_ocean_layers.OceanLayers.test_reject_competing_donors) ... ok
+test_science (tests.test_m0r_ocean_layers.OceanLayers.test_science) ... ok
+test_signed_heat (tests.test_m0r_ocean_layers.OceanLayers.test_signed_heat) ... ok
+test_branch_and_reverse (tests.test_m0r_catchment_exchange.Catchment.test_branch_and_reverse) ... ok
+test_finite_chain (tests.test_m0r_catchment_exchange.Catchment.test_finite_chain) ... ok
+test_rain (tests.test_m0r_catchment_exchange.Catchment.test_rain) ... ok
+test_reject (tests.test_m0r_catchment_exchange.Catchment.test_reject) ... ok
+test_seeded (tests.test_m0r_catchment_exchange.Catchment.test_seeded) ... ok
+test_zero (tests.test_m0r_catchment_exchange.Catchment.test_zero) ... ok
+test_competition (tests.test_m0r_water_cycle.WaterCycle.test_competition) ... ok
+test_dry_and_delay (tests.test_m0r_water_cycle.WaterCycle.test_dry_and_delay) ... ok
+test_energy_capacity_and_floor (tests.test_m0r_water_cycle.WaterCycle.test_energy_capacity_and_floor) ... ok
+test_invalid (tests.test_m0r_water_cycle.WaterCycle.test_invalid) ... ok
+test_order_and_immutable (tests.test_m0r_water_cycle.WaterCycle.test_order_and_immutable) ... ok
+test_science (tests.test_m0r_water_cycle.WaterCycle.test_science) ... ok
+test_competing_water (tests.test_m0r_solute.Solute.test_competing_water) ... ok
+test_dry_no_early_transport (tests.test_m0r_solute.Solute.test_dry_no_early_transport) ... ok
+test_evaporation_and_residue (tests.test_m0r_solute.Solute.test_evaporation_and_residue) ... ok
+test_order_immutable_and_fraction (tests.test_m0r_solute.Solute.test_order_immutable_and_fraction) ... ok
+test_science (tests.test_m0r_solute.Solute.test_science) ... ok
+test_start_partition_and_invalid (tests.test_m0r_solute.Solute.test_start_partition_and_invalid) ... ok
+test_duplicate_overflow_and_stock (tests.test_m0r_cross_owner_exchange.CrossOwner.test_duplicate_overflow_and_stock) ... ok
+test_identity_and_unit (tests.test_m0r_cross_owner_exchange.CrossOwner.test_identity_and_unit) ... ok
+test_immutable_and_unit_equivalence (tests.test_m0r_cross_owner_exchange.CrossOwner.test_immutable_and_unit_equivalence) ... ok
+test_no_same_window_spending (tests.test_m0r_cross_owner_exchange.CrossOwner.test_no_same_window_spending) ... ok
+test_registry_and_basis (tests.test_m0r_cross_owner_exchange.CrossOwner.test_registry_and_basis) ... ok
+test_science (tests.test_m0r_cross_owner_exchange.CrossOwner.test_science) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.246s
+
+OK
