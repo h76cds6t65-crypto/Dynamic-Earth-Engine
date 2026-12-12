@@ -1,0 +1,64 @@
+{
+  "actual_m164_control": {
+    "infiltration_ng": 100,
+    "soil_N_pmol": 7500,
+    "soil_P_pmol": 5000,
+    "source_unchanged": true,
+    "surface_nutrient_transport_pmol": 0
+  },
+  "cases": 205,
+  "cost": {
+    "adopted": true,
+    "calls_per_side": 100,
+    "faster_pairs": 4,
+    "median_ratio": 0.8776968885802334,
+    "pairs_ns": [
+      {
+        "False": 58102929,
+        "True": 33036974
+      },
+      {
+        "False": 40139682,
+        "True": 35230474
+      },
+      {
+        "False": 40659326,
+        "True": 37651964
+      },
+      {
+        "False": 47387129,
+        "True": 38206685
+      },
+      {
+        "False": 53690932,
+        "True": 78942967
+      }
+    ]
+  },
+  "logs": {
+    "M0R169-nutrient-adopted-stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "M0R169-nutrient-adopted-tests.log": "55c9512121d4d3e384db5f4faf3ac0f46d2b8c42c71693eaea0ba6e289a1defd",
+    "M0R169-nutrient-replay-stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "M0R169-nutrient-stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "M0R169-nutrient-tests.log": "f5e27b0c94fa2ddbb46625c5d0c083ba903434bb548b126b688af39be7b883bc"
+  },
+  "nonzero_N": 158,
+  "nonzero_P": 149,
+  "raw_sha256": "a00a335ed1598a5a658cdc278e4e9c77de8d486dc37449aee2dda0b0b417198d",
+  "replays_equal": 3,
+  "residuals": {
+    "N_pmol": 0,
+    "P_pmol": 0,
+    "water_ng": 0
+  },
+  "scope": "surface to soil only, no actual second cycle",
+  "status": "PASS_BOUNDED_HYPOTHETICAL_NOT_REENTRY_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 15,
+    "full_suite": false,
+    "new": 6,
+    "passed": 21,
+    "pre_post": true
+  },
+  "wet": 203
+}
