@@ -1,0 +1,117 @@
+{
+  "cases": [
+    {
+      "changed": 96,
+      "domains": 4,
+      "frames": 22,
+      "hidden": 372,
+      "later": 12,
+      "pin": "a69c0df4fa12983161d396c44a6f495211b67269cf12c7f6673ea681b23d5804",
+      "same": 4,
+      "unknown": 528,
+      "visible": 156
+    },
+    {
+      "changed": 240,
+      "domains": 8,
+      "frames": 22,
+      "hidden": 828,
+      "later": 12,
+      "pin": "cf0d4bbe25facaeefca710956b85810d3936148a715614c28aaa9bcb94015542",
+      "same": 4,
+      "unknown": 1056,
+      "visible": 228
+    },
+    {
+      "changed": 1104,
+      "domains": 32,
+      "frames": 22,
+      "hidden": 3852,
+      "later": 12,
+      "pin": "3d47e13f72313bc6b799b17fa116f034a7791c1fb429fa23578020c3744e4edf",
+      "same": 4,
+      "unknown": 4224,
+      "visible": 372
+    }
+  ],
+  "commands": [
+    "python -S -m tools.experiment_m0r202_revisit",
+    "python -S -m tools.experiment_m0r202_revisit cost",
+    "python -S -m unittest -v test_m0r202_revisit test_m0r195_regional test_m0r182_multidomain test_m0r172_geometry"
+  ],
+  "cost": {
+    "arch": "x86_64",
+    "baseline": "single",
+    "candidate": "batch",
+    "domains": 4,
+    "eligible": true,
+    "faster_pairs": 5,
+    "first_in_process_ns": {
+      "batch": 1778802,
+      "single": 13109107
+    },
+    "frames": 22,
+    "median_ratio": 0.09747296396990539,
+    "os": "Linux",
+    "pairs_ns": [
+      {
+        "batch": 1187797,
+        "single": 11695337
+      },
+      {
+        "batch": 1126825,
+        "single": 11711873
+      },
+      {
+        "batch": 1475603,
+        "single": 11660365
+      },
+      {
+        "batch": 1189650,
+        "single": 12338792
+      },
+      {
+        "batch": 1158743,
+        "single": 11887840
+      }
+    ],
+    "peak_bytes": {
+      "batch": 316013,
+      "single": 396313
+    },
+    "peak_ratio": 0.7973823720140394,
+    "pin": "a69c0df4fa12983161d396c44a6f495211b67269cf12c7f6673ea681b23d5804",
+    "python": "3.12.16",
+    "stats": {
+      "batch": {
+        "p50_ns": 1187797,
+        "p95_small_sample_ns": 1475603,
+        "stdev_ns": 140913.7857053028
+      },
+      "single": {
+        "p50_ns": 11711873,
+        "p95_small_sample_ns": 12338792,
+        "stdev_ns": 282364.9137274318
+      }
+    }
+  },
+  "db_unchanged": 32,
+  "evidence": {
+    "evidence/M0R202-revisit-cost.json": "905d89ae9b5f9a4a6c358421b119e044247de4144d846030b6a305f09b0c79dc",
+    "evidence/M0R202-revisit-raw.json": "b52bb5cf7dadea4728d8c5ac8e8e15e85a6e86b815b1bb286dfa17d77d020487",
+    "evidence/M0R202-revisit-replay.json": "b52bb5cf7dadea4728d8c5ac8e8e15e85a6e86b815b1bb286dfa17d77d020487",
+    "evidence/M0R202-revisit-tests.log": "84d9d4cd3650528cab56155f4a9cc4167d6b8c6d63258e8a06d5603357facc31"
+  },
+  "python": "3.12.16",
+  "raw_sha256": "b52bb5cf7dadea4728d8c5ac8e8e15e85a6e86b815b1bb286dfa17d77d020487",
+  "rejected_per_arm": 20,
+  "replays_equal": 2,
+  "screen": "PASS_BOUNDED_PINNED_REVISITS",
+  "successful_exit": 0,
+  "test_log_sha256": "84d9d4cd3650528cab56155f4a9cc4167d6b8c6d63258e8a06d5603357facc31",
+  "tests": {
+    "full_suite": false,
+    "new": 4,
+    "passed": 15
+  }
+}

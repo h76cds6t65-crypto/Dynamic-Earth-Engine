@@ -1,0 +1,97 @@
+{
+  "cases": 68,
+  "commands": [
+    "python -S -m tools.experiment_m0r203_remainder",
+    "python -S -m tools.experiment_m0r203_remainder cost",
+    "python -S -m unittest -v test_m0r203_remainder test_m0r192_basis test_m0r_ocean_layers test_m0r140_dissolved test_m0r155_estuary test_m0r_catchment_exchange"
+  ],
+  "control_steps": 1472,
+  "controls": 9,
+  "controls_max_abs_ng": 2.3242680923406,
+  "cost": {
+    "arch": "x86_64",
+    "baseline": "fraction",
+    "candidate": "integer",
+    "cases": 77,
+    "eligible": true,
+    "faster_pairs": 5,
+    "first_in_process_ns": {
+      "fraction": 15446698,
+      "integer": 6083837
+    },
+    "median_ratio": 0.2928374458447889,
+    "os": "Linux",
+    "pairs_ns": [
+      {
+        "fraction": 13213425,
+        "integer": 4833680
+      },
+      {
+        "fraction": 14182140,
+        "integer": 4852328
+      },
+      {
+        "fraction": 13578564,
+        "integer": 3976312
+      },
+      {
+        "fraction": 15006859,
+        "integer": 4375892
+      },
+      {
+        "fraction": 13524461,
+        "integer": 3924013
+      }
+    ],
+    "peak_bytes": {
+      "fraction": 511364,
+      "integer": 508916
+    },
+    "peak_ratio": 0.9952128034042287,
+    "python": "3.12.16",
+    "stats": {
+      "fraction": {
+        "p50_ns": 13578564,
+        "p95_small_sample_ns": 15006859,
+        "stdev_ns": 710716.145940628
+      },
+      "integer": {
+        "p50_ns": 4375892,
+        "p95_small_sample_ns": 4852328,
+        "stdev_ns": 446947.95922903594
+      }
+    },
+    "steps": 2288
+  },
+  "evidence": {
+    "evidence/M0R203-remainder-cost.json": "3c2fe459743b7ba69935ea2e83eb18a25d3a02ddca35257b4c013d6ce1347563",
+    "evidence/M0R203-remainder-raw.json": "3386beb02e6bb3930136c6e2b85f5c2dd0b4a84f0660840aa22df4c13f8d66b3",
+    "evidence/M0R203-remainder-replay.json": "3386beb02e6bb3930136c6e2b85f5c2dd0b4a84f0660840aa22df4c13f8d66b3",
+    "evidence/M0R203-remainder-tests.log": "e16bafdb8a84b2a87064856c543a0e15c3269c787ca037570d7806c030d5f29d"
+  },
+  "exhausted": 806,
+  "exhaustive": 21668,
+  "matched": {
+    "max_abs_ng": 1.5206698111165156,
+    "mean_abs_ng": 0.2883459356109593,
+    "original_max_abs_ng": 2.9631042165069936,
+    "original_mean_abs_ng": 0.38368789615120713,
+    "original_stationary": 153,
+    "stationary": 113,
+    "steps": 816,
+    "worse_steps": 93
+  },
+  "python": "3.12.16",
+  "raw_sha256": "3386beb02e6bb3930136c6e2b85f5c2dd0b4a84f0660840aa22df4c13f8d66b3",
+  "replays_equal": 2,
+  "screen": "PASS_ARITHMETIC_PARTIAL_IMPROVEMENT_OSCILLATION_RETAINED",
+  "successful_exit": 0,
+  "test_log_sha256": "e16bafdb8a84b2a87064856c543a0e15c3269c787ca037570d7806c030d5f29d",
+  "tests": {
+    "full_suite": false,
+    "new": 5,
+    "passed": 33
+  },
+  "ties": 284,
+  "witness_hash": "5150f60a383ca7bcbc7986b1caca0534ba3e9fc59c66e1a5ec25103b9ffbb9c7"
+}

@@ -1,0 +1,96 @@
+{
+  "cases": 54,
+  "cells": 60480,
+  "commands": [
+    "python -S -m tools.experiment_m0r199_affine",
+    "python -S -m tools.experiment_m0r199_affine cost",
+    "python -S -m unittest -v test_m0r199_affine test_m0r194_stencil test_m0r184_slope test_m0r128_mixed_terrain test_m0r_swe_topography"
+  ],
+  "cost": {
+    "arch": "x86_64",
+    "baseline": "rebuild",
+    "candidate": "reuse",
+    "eligible": true,
+    "faster_pairs": 5,
+    "first_in_process_ns": {
+      "rebuild": 57663359,
+      "reuse": 34697930
+    },
+    "median_ratio": 0.626279151850834,
+    "n": 16,
+    "os": "Linux",
+    "pairs_ns": [
+      {
+        "rebuild": 52964949,
+        "reuse": 33627366
+      },
+      {
+        "rebuild": 52105682,
+        "reuse": 40978926
+      },
+      {
+        "rebuild": 57248438,
+        "reuse": 32346156
+      },
+      {
+        "rebuild": 53335202,
+        "reuse": 32288188
+      },
+      {
+        "rebuild": 51079647,
+        "reuse": 31990118
+      }
+    ],
+    "peak_bytes": {
+      "rebuild": 2855048,
+      "reuse": 2822436
+    },
+    "peak_ratio": 0.9885774249679865,
+    "python": "3.12.16",
+    "receipts": [
+      "d272c16b077cff543d1c8a79f098d7f996feb3f86eb5eb5f11adcd02030f764e",
+      "2d76b5efaec12040d33d2d913197b9283fb939d37f6ddaea0a83ceafb352213e",
+      "a4faa8adaa609e778da6f16f8287ada97e3ca1492444c8186ff843fdbef36ad3",
+      "d1fc96cf7057c7590adb3c9238894d8b82ee192f11e63c8a336809f6d767760c"
+    ],
+    "stats": {
+      "rebuild": {
+        "p50_ns": 52964949,
+        "p95_small_sample_ns": 57248438,
+        "stdev_ns": 2347822.41645515
+      },
+      "reuse": {
+        "p50_ns": 32346156,
+        "p95_small_sample_ns": 40978926,
+        "stdev_ns": 3815967.7371321158
+      }
+    },
+    "steps": 4
+  },
+  "evidence": {
+    "evidence/M0R199-affine-cost.json": "f0e0a3cb26ed89cc2c0cf31228ba9707e9520bc0a9ed3f10c4843573687f585f",
+    "evidence/M0R199-affine-raw.json": "1c604ccfdad7648e38d3f89442ee5c41a0d1389ed7c17b2a2fb9bbe810e9838a",
+    "evidence/M0R199-affine-replay.json": "1c604ccfdad7648e38d3f89442ee5c41a0d1389ed7c17b2a2fb9bbe810e9838a",
+    "evidence/M0R199-affine-tests.log": "2fbbdb7bf91ad713cad50e821502a0a9ca6286dae2b5258516b9e412b68322f8"
+  },
+  "maxima": {
+    "closure_error": 4.7704895589362195e-18,
+    "courant": 0.16996919041249264,
+    "mass_flux": 5.683983410434124e-17,
+    "pressure_error": 3.3306690738754696e-16,
+    "state_error": 2.415060339211461e-17
+  },
+  "min_h": 0.19969030847066105,
+  "nonzero_internal": 31334,
+  "python": "3.12.16",
+  "raw_sha256": "1c604ccfdad7648e38d3f89442ee5c41a0d1389ed7c17b2a2fb9bbe810e9838a",
+  "replays_equal": 2,
+  "screen": "PASS_BOUNDED_SINGLE_STEP",
+  "successful_exit": 0,
+  "test_log_sha256": "2fbbdb7bf91ad713cad50e821502a0a9ca6286dae2b5258516b9e412b68322f8",
+  "tests": {
+    "full_suite": false,
+    "new": 6,
+    "passed": 29
+  }
+}

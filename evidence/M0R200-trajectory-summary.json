@@ -1,0 +1,295 @@
+{
+  "commands": [
+    "python -S -m tools.experiment_m0r200_trajectory",
+    "python -S -m tools.experiment_m0r200_trajectory cost",
+    "python -S -m unittest -v test_m0r200_trajectory test_m0r199_affine test_m0r184_slope"
+  ],
+  "cost": {
+    "affected_counts": [
+      126,
+      486,
+      710,
+      1022,
+      1214,
+      1478,
+      1638
+    ],
+    "arch": "x86_64",
+    "baseline": "expand",
+    "candidate": "bfs",
+    "eligible": true,
+    "faster_pairs": 5,
+    "first_in_process_ns": {
+      "bfs": 850456,
+      "expand": 6613900
+    },
+    "median_ratio": 0.1262158681276037,
+    "n": 32,
+    "os": "Linux",
+    "pairs_ns": [
+      {
+        "bfs": 823305,
+        "expand": 6754253
+      },
+      {
+        "bfs": 831327,
+        "expand": 6586549
+      },
+      {
+        "bfs": 861242,
+        "expand": 6558517
+      },
+      {
+        "bfs": 829834,
+        "expand": 6642143
+      },
+      {
+        "bfs": 827701,
+        "expand": 6548712
+      }
+    ],
+    "peak_bytes": {
+      "bfs": 596944,
+      "expand": 698296
+    },
+    "peak_ratio": 0.8548581117463081,
+    "python": "3.12.16",
+    "stats": {
+      "bfs": {
+        "p50_ns": 829834,
+        "p95_small_sample_ns": 861242,
+        "stdev_ns": 15152.254112837469
+      },
+      "expand": {
+        "p50_ns": 6586549,
+        "p95_small_sample_ns": 6754253,
+        "stdev_ns": 84374.13412414968
+      }
+    }
+  },
+  "evidence": {
+    "evidence/M0R200-trajectory-cost.json": "1209d067a84142e3bee671c9c7d454316730b8e41d362d5db119df1316247910",
+    "evidence/M0R200-trajectory-raw.json": "e83df5519bf1212ea1bc61b4f4fc1773daf5f908d4192599267c7fc332e2822a",
+    "evidence/M0R200-trajectory-replay.json": "e83df5519bf1212ea1bc61b4f4fc1773daf5f908d4192599267c7fc332e2822a",
+    "evidence/M0R200-trajectory-tests.log": "71df12724404c22e0f74cd55fa2b40940c2ceab7e211ffa57c46006e9512f903"
+  },
+  "lake_drift": 1.4452414959231774e-16,
+  "max_courant": 0.35,
+  "max_residual": 3.469446951953614e-18,
+  "min_h": 0.19960940501436894,
+  "passed": 0,
+  "python": "3.12.16",
+  "raw_sha256": "e83df5519bf1212ea1bc61b4f4fc1773daf5f908d4192599267c7fc332e2822a",
+  "replays_equal": 2,
+  "runs": 32,
+  "screen": "STRICT_SPATIAL_FAIL_0_OF_6_TEMPORAL_CONTROL_PASS",
+  "screens": [
+    {
+      "finest_relative": 1.3815012391507446e-16,
+      "kind": "square",
+      "native_q_errors": [
+        0.0,
+        2.168404344971009e-19,
+        2.168404344971009e-19
+      ],
+      "passed": false,
+      "slope": [
+        0.04,
+        0.0
+      ],
+      "strict": false,
+      "valid": true
+    },
+    {
+      "finest_relative": 1.1764325450678764e-15,
+      "kind": "full",
+      "native_q_errors": [
+        9.825319538328883e-19,
+        3.2559913469696947e-18,
+        1.846528522738539e-18
+      ],
+      "passed": false,
+      "slope": [
+        0.04,
+        0.0
+      ],
+      "strict": false,
+      "valid": true
+    },
+    {
+      "finest_relative": 5.526004956602978e-16,
+      "kind": "mixed",
+      "native_q_errors": [
+        5.996861941649946e-19,
+        1.736415890733398e-18,
+        8.673617379884035e-19
+      ],
+      "passed": false,
+      "slope": [
+        0.04,
+        0.0
+      ],
+      "strict": false,
+      "valid": true
+    },
+    {
+      "finest_relative": 1.5629902310737759e-16,
+      "kind": "square",
+      "native_q_errors": [
+        0.0,
+        3.0665868333667484e-19,
+        3.0665868333667484e-19
+      ],
+      "passed": false,
+      "slope": [
+        0.04,
+        0.03
+      ],
+      "strict": false,
+      "valid": true
+    },
+    {
+      "finest_relative": 3.4450941279991843e-15,
+      "kind": "full",
+      "native_q_errors": [
+        1.1426622153151007e-18,
+        2.603664922038761e-18,
+        6.7592746791344e-18
+      ],
+      "passed": false,
+      "slope": [
+        0.04,
+        0.03
+      ],
+      "strict": false,
+      "valid": true
+    },
+    {
+      "finest_relative": 1.329785259255343e-15,
+      "kind": "mixed",
+      "native_q_errors": [
+        6.797513249061008e-19,
+        3.1316176772063514e-18,
+        2.609038678658983e-18
+      ],
+      "passed": false,
+      "slope": [
+        0.04,
+        0.03
+      ],
+      "strict": false,
+      "valid": true
+    }
+  ],
+  "steps": 102,
+  "successful_exit": 0,
+  "temporal": [
+    {
+      "decreasing": {
+        "h": false,
+        "q": false
+      },
+      "errors": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          4.336808689942018e-19
+        ],
+        [
+          0.0,
+          6.78049461492588e-19
+        ]
+      ],
+      "slope": [
+        0.04,
+        0.0
+      ],
+      "varying": false
+    },
+    {
+      "decreasing": {
+        "h": true,
+        "q": true
+      },
+      "errors": [
+        [
+          6.437812499759943e-08,
+          1.5867482461491358e-10
+        ],
+        [
+          3.2189062498799714e-08,
+          1.1900611850814525e-10
+        ],
+        [
+          1.6094531242135703e-08,
+          6.942023947862377e-11
+        ]
+      ],
+      "slope": [
+        0.04,
+        0.0
+      ],
+      "varying": true
+    },
+    {
+      "decreasing": {
+        "h": false,
+        "q": false
+      },
+      "errors": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.436590171328069e-19
+        ],
+        [
+          0.0,
+          3.533288545080182e-19
+        ]
+      ],
+      "slope": [
+        0.04,
+        0.03
+      ],
+      "varying": false
+    },
+    {
+      "decreasing": {
+        "h": true,
+        "q": true
+      },
+      "errors": [
+        [
+          4.598437500225039e-08,
+          1.260881610935768e-10
+        ],
+        [
+          2.2992187512942998e-08,
+          9.456612083817582e-11
+        ],
+        [
+          1.1496093758043592e-08,
+          5.5163573434986594e-11
+        ]
+      ],
+      "slope": [
+        0.04,
+        0.03
+      ],
+      "varying": true
+    }
+  ],
+  "test_log_sha256": "71df12724404c22e0f74cd55fa2b40940c2ceab7e211ffa57c46006e9512f903",
+  "tests": {
+    "full_suite": false,
+    "new": 4,
+    "passed": 14
+  },
+  "wall_hits": 0
+}
