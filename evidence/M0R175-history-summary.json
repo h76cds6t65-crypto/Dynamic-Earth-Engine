@@ -1,0 +1,190 @@
+{
+  "cases": 4,
+  "checkpoints": 15,
+  "command_rejected": 32,
+  "commits": 109,
+  "corruption_rejected": 64,
+  "cost": {
+    "adopted": true,
+    "calls_per_side": 2,
+    "faster_pairs": 2,
+    "median_ratio": 1.022049934634683,
+    "memory_ratio": 0.09257997517649558,
+    "pairs_ns": [
+      {
+        "0": 209821065,
+        "1": 214844207
+      },
+      {
+        "0": 203968616,
+        "1": 203243537
+      },
+      {
+        "0": 206528031,
+        "1": 197853964
+      },
+      {
+        "0": 184440320,
+        "1": 188507217
+      },
+      {
+        "0": 189191244,
+        "1": 225505990
+      }
+    ],
+    "profiles": [
+      {
+        "commits": 2,
+        "db_bytes": 110592,
+        "outbox_peak_bytes": {
+          "0": 76128,
+          "1": 76188
+        },
+        "python_peak_bytes": {
+          "0": 169275,
+          "1": 169139
+        },
+        "verify_ns": {
+          "0": 4703351,
+          "1": 4942406
+        }
+      },
+      {
+        "commits": 9,
+        "db_bytes": 290816,
+        "outbox_peak_bytes": {
+          "0": 248296,
+          "1": 70496
+        },
+        "python_peak_bytes": {
+          "0": 324860,
+          "1": 161050
+        },
+        "verify_ns": {
+          "0": 14082471,
+          "1": 14694010
+        }
+      },
+      {
+        "commits": 33,
+        "db_bytes": 1089536,
+        "outbox_peak_bytes": {
+          "0": 963864,
+          "1": 77070
+        },
+        "python_peak_bytes": {
+          "0": 1061404,
+          "1": 190058
+        },
+        "verify_ns": {
+          "0": 56626504,
+          "1": 57202360
+        }
+      },
+      {
+        "commits": 65,
+        "db_bytes": 1810432,
+        "outbox_peak_bytes": {
+          "0": 1681678,
+          "1": 70880
+        },
+        "python_peak_bytes": {
+          "0": 1761234,
+          "1": 163055
+        },
+        "verify_ns": {
+          "0": 88802242,
+          "1": 93296808
+        }
+      }
+    ],
+    "scope": "full native replay; streaming outbox equality only",
+    "thresholds": {
+      "memory_ratio": 0.75,
+      "time_ratio": 1.05
+    }
+  },
+  "native_stages": 662,
+  "original_v011_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "process_exits": 8,
+  "records": [
+    {
+      "case": 0,
+      "checkpoints": 3,
+      "commits": 2,
+      "db_bytes": 110592,
+      "logical_pin": "fba7fd4a4bc3225ce2e612bd4c58d88d59f572c2e523366a8ce2eb2efe7d159b",
+      "native_stages": 14,
+      "state_pin": "6b7af50c5b2c9a636d70f938c04c0617780bfcbdcf5b77b3383db0768b4f9559",
+      "totals": {
+        "C": 315000,
+        "N": 10500,
+        "P": 7000,
+        "other": 3996,
+        "water": 2000005200
+      },
+      "water_commands": 1
+    },
+    {
+      "case": 1,
+      "checkpoints": 4,
+      "commits": 9,
+      "db_bytes": 290816,
+      "logical_pin": "7cae2b4078fd04c6e8ca7aab1f3b0141dd4431da3159edf7a644637b8ac608e5",
+      "native_stages": 56,
+      "state_pin": "643743cfa9eb5fe6c7c7ad386abf1ea769ebcce5e44dd9c932d9ca3816a79fad",
+      "totals": {
+        "C": 315000,
+        "N": 10500,
+        "P": 7000,
+        "other": 3996,
+        "water": 2000005200
+      },
+      "water_commands": 8
+    },
+    {
+      "case": 2,
+      "checkpoints": 4,
+      "commits": 33,
+      "db_bytes": 1089536,
+      "logical_pin": "7f7fec6308f74ca9cbd0298abe0fabca4e966e3085a6ffdf4d3791ab9437396a",
+      "native_stages": 200,
+      "state_pin": "af7f53bf31e7432299d1ad0fa8f37708d8029ab79e2d3a1ab97a300745155ba2",
+      "totals": {
+        "C": 315000,
+        "N": 10500,
+        "P": 7000,
+        "other": 3996,
+        "water": 2000005300
+      },
+      "water_commands": 32
+    },
+    {
+      "case": 3,
+      "checkpoints": 4,
+      "commits": 65,
+      "db_bytes": 1810432,
+      "logical_pin": "40129db67fa261f71dfb83f67e1d769b9a091a48831ad5d116f14edf965525d9",
+      "native_stages": 392,
+      "state_pin": "65e7420115a230c941becf6ff277a53be204bf3c131d7eaa0d84c21ce8dfa709",
+      "totals": {
+        "C": 315000,
+        "N": 10500,
+        "P": 7000,
+        "other": 3996,
+        "water": 2000005300
+      },
+      "water_commands": 64
+    }
+  ],
+  "replays_equal": 3,
+  "retries": 24,
+  "scope": "PASS_BOUNDED_FULL_REPLAY_STREAMING_OUTBOX_OPT_IN_NOT_ACTIVATED",
+  "scope_limit": "trusted local full replay, explicit low-memory opt-in only",
+  "tests": {
+    "dependency": 8,
+    "full_suite": false,
+    "new": 4,
+    "passed": 12
+  }
+}
