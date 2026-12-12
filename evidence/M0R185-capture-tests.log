@@ -1,0 +1,34 @@
+test_closed (tests.test_m0r167_committed_map.TestCommittedMap.test_closed) ... ok
+test_four (tests.test_m0r167_committed_map.TestCommittedMap.test_four) ... ok
+test_open (tests.test_m0r167_committed_map.TestCommittedMap.test_open) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.483s
+
+OK
+test_actual_recovery_and_long_histories (tests.test_m0r175_history.HistoryTests.test_actual_recovery_and_long_histories) ... ok
+test_empty_history (tests.test_m0r175_history.HistoryTests.test_empty_history) ... ok
+test_streaming_equality_controls (tests.test_m0r175_history.HistoryTests.test_streaming_equality_controls) ... ok
+test_unchanged_schema_and_checkpoint (tests.test_m0r175_history.HistoryTests.test_unchanged_schema_and_checkpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 9.459s
+
+OK
+test_common_histories (tests.test_m0r178_integrated.IntegratedTests.test_common_histories) ... ok
+test_foreign_and_malformed (tests.test_m0r178_integrated.IntegratedTests.test_foreign_and_malformed) ... ok
+test_geometry_reuse_no_alias (tests.test_m0r178_integrated.IntegratedTests.test_geometry_reuse_no_alias) ... ok
+test_unique_viewports_and_missing (tests.test_m0r178_integrated.IntegratedTests.test_unique_viewports_and_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.688s
+
+OK
+test_empty_and_stale (tests.test_m0r185_capture.CaptureTests.test_empty_and_stale) ... ok
+test_every_call_replays_full_prefix (tests.test_m0r185_capture.CaptureTests.test_every_call_replays_full_prefix) ... ok
+test_science_and_corruptions (tests.test_m0r185_capture.CaptureTests.test_science_and_corruptions) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 5.878s
+
+OK
