@@ -1,0 +1,26 @@
+test_independent_pin (test_m0r180_provenance.Provenance.test_independent_pin) ... ok
+test_negative (test_m0r180_provenance.Provenance.test_negative) ... ok
+test_no_authority (test_m0r180_provenance.Provenance.test_no_authority) ... ok
+test_returned_paths_detached (test_m0r180_provenance.Provenance.test_returned_paths_detached) ... ok
+test_science (test_m0r180_provenance.Provenance.test_science) ... ok
+test_stale_after_proposal (test_m0r180_provenance.Provenance.test_stale_after_proposal) ... ok
+test_finite_donor (test_m0r169_nutrient.NutrientInterface.test_finite_donor) ... ok
+test_guards (test_m0r169_nutrient.NutrientInterface.test_guards) ... ok
+test_no_new_receipt_reuse (test_m0r169_nutrient.NutrientInterface.test_no_new_receipt_reuse) ... ok
+test_no_reentry (test_m0r169_nutrient.NutrientInterface.test_no_reentry) ... ok
+test_phase_and_unsupported (test_m0r169_nutrient.NutrientInterface.test_phase_and_unsupported) ... ok
+test_science (test_m0r169_nutrient.NutrientInterface.test_science) ... ok
+test_exact_integer_interval (test_m0r170_reentry.ReentryAudit.test_exact_integer_interval) ... ok
+test_invalid_input (test_m0r170_reentry.ReentryAudit.test_invalid_input) ... ok
+test_terminal_worlds (test_m0r170_reentry.ReentryAudit.test_terminal_worlds) ... ok
+test_unrepresentable_growth_deficit (test_m0r170_reentry.ReentryAudit.test_unrepresentable_growth_deficit) ... ok
+test_actual_history (test_m0r179_deficit.Deficit.test_actual_history) ... ok
+test_existing_event (test_m0r179_deficit.Deficit.test_existing_event) ... ok
+test_growth (test_m0r179_deficit.Deficit.test_growth) ... ok
+test_reference (test_m0r179_deficit.Deficit.test_reference) ... ok
+test_saturation_fraction (test_m0r179_deficit.Deficit.test_saturation_fraction) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.763s
+
+OK
