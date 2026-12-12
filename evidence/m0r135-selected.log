@@ -1,0 +1,40 @@
+test_dateline (tests.test_m0r135_support.Support.test_dateline) ... ok
+test_immutable (tests.test_m0r135_support.Support.test_immutable) ... ok
+test_invalid (tests.test_m0r135_support.Support.test_invalid) ... ok
+test_partial (tests.test_m0r135_support.Support.test_partial) ... ok
+test_science (tests.test_m0r135_support.Support.test_science) ... ok
+test_zero_unknown (tests.test_m0r135_support.Support.test_zero_unknown) ... ok
+test_areas (tests.test_m0r_geo09_hierarchy.Hierarchy.test_areas) ... ok
+test_corrupt (tests.test_m0r_geo09_hierarchy.Hierarchy.test_corrupt) ... ok
+test_invalid (tests.test_m0r_geo09_hierarchy.Hierarchy.test_invalid) ... ok
+test_labels (tests.test_m0r_geo09_hierarchy.Hierarchy.test_labels) ... ok
+test_partition (tests.test_m0r_geo09_hierarchy.Hierarchy.test_partition) ... ok
+test_queries (tests.test_m0r_geo09_hierarchy.Hierarchy.test_queries) ... ok
+test_shells (tests.test_m0r_geo09_hierarchy.Hierarchy.test_shells) ... ok
+test_concurrent (tests.test_m0r_geo10_global_local.GlobalLocal.test_concurrent) ... ok
+test_corruption (tests.test_m0r_geo10_global_local.GlobalLocal.test_corruption) ... ok
+test_frames (tests.test_m0r_geo10_global_local.GlobalLocal.test_frames) ... ok
+test_index_and_ids (tests.test_m0r_geo10_global_local.GlobalLocal.test_index_and_ids) ... ok
+test_missing_mixed_and_duplicate (tests.test_m0r_geo10_global_local.GlobalLocal.test_missing_mixed_and_duplicate) ... ok
+test_publish (tests.test_m0r_geo10_global_local.GlobalLocal.test_publish) ... ok
+test_road_geometry (tests.test_m0r_geo10_global_local.GlobalLocal.test_road_geometry) ... ok
+test_bad_band (tests.test_m0r125_subsurface.Subsurface.test_bad_band) ... ok
+test_bad_rows (tests.test_m0r125_subsurface.Subsurface.test_bad_rows) ... ok
+test_binding (tests.test_m0r125_subsurface.Subsurface.test_binding) ... ok
+test_historical_unknown (tests.test_m0r125_subsurface.Subsurface.test_historical_unknown) ... ok
+test_invalid_support (tests.test_m0r125_subsurface.Subsurface.test_invalid_support) ... ok
+test_no_synthetic_to_historical (tests.test_m0r125_subsurface.Subsurface.test_no_synthetic_to_historical) ... ok
+test_render (tests.test_m0r125_subsurface.Subsurface.test_render) ... ok
+test_science (tests.test_m0r125_subsurface.Subsurface.test_science) ... ok
+test_unknown_vs_zero (tests.test_m0r125_subsurface.Subsurface.test_unknown_vs_zero) ... ok
+test_zoom_return (tests.test_m0r125_subsurface.Subsurface.test_zoom_return) ... ok
+test_immutable (tests.test_m0r131_vertical.Vertical.test_immutable) ... ok
+test_independent_cases (tests.test_m0r131_vertical.Vertical.test_independent_cases) ... ok
+test_invalid (tests.test_m0r131_vertical.Vertical.test_invalid) ... ok
+test_science (tests.test_m0r131_vertical.Vertical.test_science) ... ok
+test_zero_and_geometry (tests.test_m0r131_vertical.Vertical.test_zero_and_geometry) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 8.648s
+
+OK

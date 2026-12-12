@@ -1,0 +1,56 @@
+{
+  "cases": 105,
+  "cost": {
+    "adopt": true,
+    "faster_pairs": 5,
+    "median_ratio": 0.016913748977596624,
+    "rows": [
+      {
+        "False": 73055647,
+        "True": 1205096
+      },
+      {
+        "False": 73429786,
+        "True": 2586338
+      },
+      {
+        "False": 72471396,
+        "True": 1225763
+      },
+      {
+        "False": 84291204,
+        "True": 1147429
+      },
+      {
+        "False": 67463920,
+        "True": 2221157
+      }
+    ]
+  },
+  "evidence_sha256": {
+    "docs/m0r135_support_protocol.md": "c0b7e96e5e8c2931132ae6675195f1481b77af58ce5b27975cca934a01c6c6ca",
+    "docs/m0r135_support_review.md": "accd21fd45c1db32c16d15dbe632eff686c1cb29f547e8cb91f56778c36bf589",
+    "evidence/M0R135-cost.json": "753be2fe9af01105c5dcac4cb4f3555d1c5e4d76f50a1eeabb114bc0b5a4977e",
+    "evidence/M0R135-support.json": "25969c19b6305717a9fe0bd008488d43fe964b5651152cb015f19b3bb85b0fbe",
+    "evidence/m0r135-selected-preopt.log": "02b2f3fc93de31451ad87c4a745821887872cbbec296564a815ed4065e295634",
+    "evidence/m0r135-selected.log": "e224e62aacc675c552d794b15c6fb7eeac191ae1e3e98a01e64294c0a3a0f15c",
+    "src/spherical_support_candidate.py": "22c70e1e642ded07f7a1d5749e1d409682c60234946b97fd5474e7d0aa752250",
+    "tests/test_m0r135_support.py": "7372637fd360f970a33edb3feb590c8c47d0bffbb0d0ff1f0dc8560f59f2b289",
+    "tools/experiment_m0r135_support.py": "aa7a98cbbb88b129267e869af7ac41a8c15cb3d76445cea94061ecfef155490d"
+  },
+  "known_rows": 11659,
+  "max_allocation_reference_difference_ng": 1,
+  "max_area_relative_error": 3.0516987501610506e-13,
+  "max_coverage_relative_residual": 4.671248530625825e-15,
+  "parent": "94c80044341cc22b344842e59e1298ca1b3a7c56",
+  "replay_identical": true,
+  "rows": 17478,
+  "status": "BOUNDED_READ_ONLY_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 29,
+    "new": 6,
+    "passed_unique": 35,
+    "pre_post": true
+  },
+  "version": "M0R135-support"
+}
