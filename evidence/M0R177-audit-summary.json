@@ -1,0 +1,309 @@
+{
+  "batches": [
+    {
+      "module": "164_biomass",
+      "seconds": "7.736",
+      "sha256": "6f435f287c2d908ebb55f03adb3b6605614dc4bf6c8fc44792dd3d9e2fb63f6b",
+      "tests": [
+        "test_m0r164_biomass.StagedBiomass.test_growth_and_event",
+        "test_m0r164_biomass.StagedBiomass.test_guard_reentry",
+        "test_m0r164_biomass.StagedBiomass.test_isolation",
+        "test_m0r164_biomass.StagedBiomass.test_no_same_stage_credit",
+        "test_m0r164_biomass.StagedBiomass.test_science",
+        "test_m0r164_biomass.StagedBiomass.test_stale_time_basis",
+        "test_m0r164_biomass.StagedBiomass.test_unsupported_heat_nutrients_duplicate"
+      ]
+    },
+    {
+      "module": "163_aquifer_river",
+      "seconds": "5.707",
+      "sha256": "75c98296144f76d83c8e3ee876fd977b16f58889e1ad75a1e737811900421468",
+      "tests": [
+        "test_m0r163_aquifer_river.AquiferRiver.test_bidirectional",
+        "test_m0r163_aquifer_river.AquiferRiver.test_binding_time_and_schema",
+        "test_m0r163_aquifer_river.AquiferRiver.test_capacity_and_closed",
+        "test_m0r163_aquifer_river.AquiferRiver.test_finite_and_no_same_stage_reuse",
+        "test_m0r163_aquifer_river.AquiferRiver.test_science",
+        "test_m0r163_aquifer_river.AquiferRiver.test_unsupported_and_isolation"
+      ]
+    },
+    {
+      "module": "162_runoff",
+      "seconds": "3.901",
+      "sha256": "9b2d8b516d1cfcf8d01ae8d54e591e6aa036c8c102be2db4500df27b1dbd00f3",
+      "tests": [
+        "test_m0r162_runoff.StagedRunoff.test_binding_and_time",
+        "test_m0r162_runoff.StagedRunoff.test_donor_and_closed",
+        "test_m0r162_runoff.StagedRunoff.test_pulse",
+        "test_m0r162_runoff.StagedRunoff.test_replay_and_isolation",
+        "test_m0r162_runoff.StagedRunoff.test_science",
+        "test_m0r162_runoff.StagedRunoff.test_unsupported"
+      ]
+    },
+    {
+      "module": "160_water",
+      "seconds": "2.340",
+      "sha256": "0f0f20fc069af5e73d12459ec12c105d78bbc71f99f9580499900e1544227a02",
+      "tests": [
+        "test_m0r160_water.StagedWater.test_exact_projection_and_pin",
+        "test_m0r160_water.StagedWater.test_identity_and_clock",
+        "test_m0r160_water.StagedWater.test_positive_heat_no_infiltration_is_separate",
+        "test_m0r160_water.StagedWater.test_pulse_and_two_versions",
+        "test_m0r160_water.StagedWater.test_science",
+        "test_m0r160_water.StagedWater.test_unsupported_budgets"
+      ]
+    },
+    {
+      "module": "159_domain",
+      "seconds": "0.201",
+      "sha256": "d34335114619831570590342201b0c306969aa6d79e8684f8b6fdaf7b9f8a8ec",
+      "tests": [
+        "test_m0r159_domain.LocalDomain.test_compiler_alias_writer_and_units",
+        "test_m0r159_domain.LocalDomain.test_no_duplicate_and_area",
+        "test_m0r159_domain.LocalDomain.test_projection_isolation",
+        "test_m0r159_domain.LocalDomain.test_science",
+        "test_m0r159_domain.LocalDomain.test_stale_foreign_and_tampered",
+        "test_m0r159_domain.LocalDomain.test_unique_stock_and_alias"
+      ]
+    },
+    {
+      "module": "156_biomass",
+      "seconds": "0.163",
+      "sha256": "248582ab8dc29ad98f06ac94261bb1390c27dbafed8729fc8fb89003dba87aef",
+      "tests": [
+        "test_m0r156_biomass.Biomass.test_aggregate_overdraw",
+        "test_m0r156_biomass.Biomass.test_competition",
+        "test_m0r156_biomass.Biomass.test_no_same_window",
+        "test_m0r156_biomass.Biomass.test_projection_and_support",
+        "test_m0r156_biomass.Biomass.test_science",
+        "test_m0r156_biomass.Biomass.test_stale_and_duplicate"
+      ]
+    },
+    {
+      "module": "142_soil_nutrient",
+      "seconds": "0.103",
+      "sha256": "2bb72d1d8cf7fd2c86cbcbf12f7dcb11b0ac8a0b4d4144c8183d7e46fa61da71",
+      "tests": [
+        "test_m0r142_soil_nutrient.Nutrient.test_competing_and_no_reuse",
+        "test_m0r142_soil_nutrient.Nutrient.test_dry",
+        "test_m0r142_soil_nutrient.Nutrient.test_immutable",
+        "test_m0r142_soil_nutrient.Nutrient.test_invalid",
+        "test_m0r142_soil_nutrient.Nutrient.test_overflow",
+        "test_m0r142_soil_nutrient.Nutrient.test_science"
+      ]
+    }
+  ],
+  "commands": [
+    "python -m unittest -v test_m0r164_biomass",
+    "python -m unittest -v test_m0r163_aquifer_river",
+    "python -m unittest -v test_m0r162_runoff",
+    "python -m unittest -v test_m0r160_water",
+    "python -m unittest -v test_m0r159_domain",
+    "python -m unittest -v test_m0r156_biomass",
+    "python -m unittest -v test_m0r142_soil_nutrient",
+    "python -m unittest -v test_m0r177_regression_audit",
+    "python tools/audit_m0r177_regression.py --logs <log-directory>"
+  ],
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": ".:tests",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "sqlite": "3.46.1"
+  },
+  "exit_codes": {
+    "142_soil_nutrient": 0,
+    "156_biomass": 0,
+    "159_domain": 0,
+    "160_water": 0,
+    "162_runoff": 0,
+    "163_aquifer_river": 0,
+    "164_biomass": 0,
+    "audit_and_replay": 0,
+    "audit_tests": 0
+  },
+  "formal": {
+    "E299": "BLOCKED",
+    "E_NOT_RUN": 331,
+    "M1_original_convergence_error_percent": 15.72,
+    "PLAY_NOT_RUN": 13
+  },
+  "gates": [
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "M1 original refinement",
+      "reason": "15.72% > 10% original criterion; later finer pair cannot supersede",
+      "source": "docs/m1e_alpha4_gate_review.md",
+      "source_sha256": "64e2c6b86eee3eb14454a2214065bf4d308e0c701dce7cae01aed5c87a99ea86",
+      "status": "FAIL"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "M2 admission",
+      "reason": "M0/M1 incomplete; no promotion",
+      "source": "docs/m0r34_gate_review.md",
+      "source_sha256": "4c6d2f51bbc9c1e1432286767beccd8bb0f503b3f24c819b0c20e970177d435c",
+      "status": "NOT_ADMITTED"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "E299 playtest release",
+      "reason": "Original E299 execution NOT_RUN; 13 PLAY NOT_RUN",
+      "source": "docs/m0r34_gate_review.md",
+      "source_sha256": "4c6d2f51bbc9c1e1432286767beccd8bb0f503b3f24c819b0c20e970177d435c",
+      "status": "BLOCKED"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "M81 independent Thacker time convergence",
+      "reason": "Three reference resolutions fail frozen monotonic gate",
+      "source": "docs/m0r81_w04_review.md",
+      "source_sha256": "c5bd9cb100a348da81dbd8a6cca535e1e617fb9df34374407d36a093586dc4b5",
+      "status": "FAIL"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "T04 axial discharge",
+      "reason": "5/6 series; axial nonmonotone both original and common-core",
+      "source": "docs/m0r90_t04_review.md",
+      "source_sha256": "4e64be876866779aaff58b1a2b4c81bff13cff741e9c3d7ed1325c72eee0f9f8",
+      "status": "PARTIAL_FAIL"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "Hydrology W04",
+      "reason": "No authoritative schema19 replacement; accepted cap / wet-dry gaps retained",
+      "source": "docs/m0r86_w04_review.md",
+      "source_sha256": "6d936b098fa9872c4fcc9605cc9758df8e93d2d635e11322e661258bc2dee710",
+      "status": "OPEN"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "T06 terrain feedback",
+      "reason": "Flat solver lake-at-rest negative controls fail; no well-balanced mixed terrain",
+      "source": "docs/m0r97_t06_review.md",
+      "source_sha256": "0dc641aefdf3720cfc99fa99859a2fa2609e79a79b44a0692d2a9b81d74a6074",
+      "status": "BLOCKED"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "E140",
+      "reason": "Formal source register unchanged",
+      "source": "validation/v0.11/64_Unified_Validation_Register.csv",
+      "source_sha256": "41a29935948314365e7278c13ce7c5a9d9a788f6472fedac03acd5e01eee6a54",
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "DEM",
+      "reason": "No actual DEM raster intake; synthetic supports not data",
+      "source": "docs/m0r49_dem_review.md",
+      "source_sha256": "6a3c3d9a4893b7e0baf129b7db6a33bfc08e5687ea3d86f97da8ad28fb1e5216",
+      "status": "BLOCKED_NETWORK"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "M170 complete second cycle",
+      "reason": "LAND N/P and event deficit; 7000ng vs 10000ng spacing",
+      "source": "docs/m0r170_reentry_review.md",
+      "source_sha256": "956fd3a57eece1e9572bd81164c09b50243603720482eaade3e02a0f48d22824",
+      "status": "BLOCKED"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "M165/M171 time refinement",
+      "reason": "Original 1ng stall and 1000000/750000 ng discrepancy; candidate rain-only carry not integrated",
+      "source": "docs/m0r171_rain_remainder_review.md",
+      "source_sha256": "c4c49e616b192eed6c5b363b7e35440e72e24b1d5c94ffbb86069dbd09632dfa",
+      "status": "UNRESOLVED"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "M169 cap provenance",
+      "reason": "No persistent cap authority or phase mapping",
+      "source": "docs/m0r169_nutrient_review.md",
+      "source_sha256": "34bf634edb51fba715f242b027e8326973803de78c243c768076f9443a4b2533",
+      "status": "UNRESOLVED"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "M173 hydraulic support",
+      "reason": "One explicitly declared wetted contact only",
+      "source": "docs/m0r173_head_review.md",
+      "source_sha256": "415489f4ba0bef18f03b7c8cae16fdf5ebaf22ba1ed8efb361da78a8464a4624",
+      "status": "BOUNDED_ONLY"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "M174 constituent transport",
+      "reason": "Mouth-only declared ideal basis; no nonzero upstream or true thermodynamics",
+      "source": "docs/m0r174_constituent_review.md",
+      "source_sha256": "8c7fd6376f7d725bd66aefea3316aee4806166807c63872f580189b37e44c2e9",
+      "status": "BOUNDED_ONLY"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "M175 durability",
+      "reason": "Trusted local opt-in full replay, no concurrent writers / real power failure",
+      "source": "docs/m0r175_history_review.md",
+      "source_sha256": "37e9114e88b06ee8a1e9b20fd7f3ba3fe62e862e2bfe8462b002da707e8be6e5",
+      "status": "BOUNDED_ONLY"
+    },
+    {
+      "evidence": "HISTORICAL_READBACK_NOT_NEW_RUN",
+      "gate": "M176 raster",
+      "reason": "Declared local support only; no true DEM or graphical renderer",
+      "source": "docs/m0r176_raster_review.md",
+      "source_sha256": "c948ba067410bd6adf6490a211540a9c8aed1493445df2f4b82cafaa4da6ed74",
+      "status": "BOUNDED_ONLY"
+    }
+  ],
+  "historical_interruption_retained": true,
+  "optimization": {
+    "adopted": "bounded per-module execution and strict automatic identity/duplicate/count checks",
+    "scope": "audit workflow, not physics or performance gate",
+    "speed_comparison": "NOT_RUN; no equivalent fresh single-batch measurement; no runtime speed claim"
+  },
+  "original_v011_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "raw_sha256": "0336d34a80af2558725b17a78cb4e5ffd0edbacfba221f1359006d30e0cd70d2",
+  "recovered_original_selected": 43,
+  "registers": {
+    "64_Unified_Validation_Register.csv": {
+      "count": 331,
+      "sha256": "41a29935948314365e7278c13ce7c5a9d9a788f6472fedac03acd5e01eee6a54",
+      "status": {
+        "NOT_RUN": 331
+      }
+    },
+    "75_Draft_Validation_Trace.csv": {
+      "count": 88,
+      "sha256": "1958722da2b3012f890f19a3456e701b76e64de30049e72bc32172680c2c99ef",
+      "status": {
+        "NOT_RUN": 88
+      }
+    },
+    "76_v0.11_Validation_Families.csv": {
+      "count": 31,
+      "sha256": "e24a1f2191ff140f8e8a47924d1f8036ac0c34e6ebb91a121e3cad128d1d4ed5",
+      "status": {
+        "NOT_RUN": 31
+      }
+    },
+    "77_Independent_Playtest_Register.csv": {
+      "count": 13,
+      "sha256": "413291308b2d92adc3c0ba2978d6787153ab2e4d860be7bb6d925f39544f8cb0",
+      "status": {
+        "NOT_RUN": 13
+      }
+    }
+  },
+  "replays_equal": 2,
+  "scope": "SELECTED_REGRESSION_RECOVERED_NOT_FORMAL_ADMISSION",
+  "selected_seconds": "20.151",
+  "tests": {
+    "dependency": 43,
+    "full_suite": false,
+    "new": 4,
+    "passed": 47
+  }
+}
