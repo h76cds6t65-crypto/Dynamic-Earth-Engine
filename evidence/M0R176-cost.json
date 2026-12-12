@@ -1,0 +1,1 @@
+{"adopted":true,"calls_per_side":5,"cols":32,"faster_pairs":5,"median_ratio":0.17606746869419132,"pairs_ns":[{"False":18507428,"True":3258556},{"False":19779569,"True":3153401},{"False":18408051,"True":3378234},{"False":18401380,"True":3439646},{"False":46689015,"True":3466527}],"requests_per_call":8,"rows":32}

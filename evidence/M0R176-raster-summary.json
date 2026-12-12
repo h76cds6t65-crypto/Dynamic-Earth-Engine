@@ -1,0 +1,53 @@
+{
+  "cases": 4,
+  "commits": 8,
+  "cost": {
+    "adopted": true,
+    "calls_per_side": 5,
+    "cols": 32,
+    "faster_pairs": 5,
+    "median_ratio": 0.17606746869419132,
+    "pairs_ns": [
+      {
+        "False": 18507428,
+        "True": 3258556
+      },
+      {
+        "False": 19779569,
+        "True": 3153401
+      },
+      {
+        "False": 18408051,
+        "True": 3378234
+      },
+      {
+        "False": 18401380,
+        "True": 3439646
+      },
+      {
+        "False": 46689015,
+        "True": 3466527
+      }
+    ],
+    "requests_per_call": 8,
+    "rows": 32
+  },
+  "db_unchanged": 4,
+  "missing": 4,
+  "native_stages": 56,
+  "original_v011_sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+  "pixels": 8099,
+  "random_cases": 200,
+  "raw_sha256": "035628f86f3982d6b5d268036ae5f4e9e7e6964e680bc0c532425612b336fbe5",
+  "rejected": 40,
+  "replays_equal": 4,
+  "scope": "PASS_BOUNDED_COMMITTED_SUPPORT_RASTER_NOT_ACTIVATED",
+  "snapshots": 12,
+  "tests": {
+    "dependency": 9,
+    "full_suite": false,
+    "new": 4,
+    "passed": 13
+  },
+  "views": 72
+}

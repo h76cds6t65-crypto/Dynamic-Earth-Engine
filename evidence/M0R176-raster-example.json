@@ -1,0 +1,160 @@
+{
+  "anchor_pixels": {
+    "land/A": [
+      1,
+      0
+    ],
+    "land/B": [
+      3,
+      1
+    ],
+    "river/inlet": null,
+    "river/mouth": null
+  },
+  "capture_pin": "cf62d5ace5fec2a8178032b6b2e33532a087639094620fc9c1c5374a71a09c98",
+  "cols": 3,
+  "declaration_pin": "ac135e4c8f12c2ef32e5152918739eea48900da8cfad463b23d7f3f1a637ab35",
+  "domain": [
+    "m172-2",
+    "cart-nm",
+    "column",
+    "ns",
+    "genesis",
+    100
+  ],
+  "footprint_owners": [
+    "land/surface",
+    "land/soil"
+  ],
+  "head": "98062e500c764855740f3f7c176c75e59cdf62f66e8d00491792dfbd6b057727",
+  "identity": "14fa8b06b2098580150581ac13c46ea72dc6173006c7ad3b5afec1d606176f26",
+  "interval_evidence": [],
+  "land_overlap_numerators": [
+    [
+      100000000000000,
+      100000000000000,
+      100000000000000
+    ],
+    [
+      100000000000000,
+      100000000000000,
+      100000000000000
+    ],
+    [
+      100000000000000,
+      100000000000000,
+      100000000000000
+    ],
+    [
+      100000000000000,
+      100000000000000,
+      100000000000000
+    ],
+    [
+      100000000000000,
+      100000000000000,
+      100000000000000
+    ],
+    [
+      100000000000000,
+      100000000000000,
+      100000000000000
+    ],
+    [
+      100000000000000,
+      100000000000000,
+      100000000000000
+    ]
+  ],
+  "pixel_area_denominator": 100000000000000,
+  "rect": [
+    0,
+    -2000000,
+    10000000,
+    10000000
+  ],
+  "registration": "half_open_pixel_area",
+  "row_order": "south_to_north",
+  "rows": 7,
+  "scope": "LOCAL_DECLARED_SUPPORT_RASTER_NOT_TERRAIN",
+  "seq": 0,
+  "state_pin": "f7e4f8e46c794635b507f7e291366029b9a0c84e55b3b1d4797c11932a46fbaf",
+  "stocks": [
+    {
+      "id": "land/vapor",
+      "kind": "free",
+      "spatial_support": null,
+      "water_ng": 0
+    },
+    {
+      "id": "land/cloud",
+      "kind": "free",
+      "spatial_support": null,
+      "water_ng": 0
+    },
+    {
+      "id": "land/surface",
+      "kind": "free",
+      "spatial_support": "declared",
+      "water_ng": 100
+    },
+    {
+      "id": "land/soil",
+      "kind": "free",
+      "spatial_support": "declared",
+      "water_ng": 2000000000
+    },
+    {
+      "id": "land/A",
+      "kind": "free",
+      "spatial_support": "declared",
+      "water_ng": 200
+    },
+    {
+      "id": "land/B",
+      "kind": "free",
+      "spatial_support": "declared",
+      "water_ng": 200
+    },
+    {
+      "id": "land/pumped",
+      "kind": "free",
+      "spatial_support": null,
+      "water_ng": 0
+    },
+    {
+      "id": "river/inlet",
+      "kind": "free",
+      "spatial_support": "declared",
+      "water_ng": 0
+    },
+    {
+      "id": "river/mouth",
+      "kind": "free",
+      "spatial_support": "declared",
+      "water_ng": 0
+    },
+    {
+      "id": "ocean/upper",
+      "kind": "free",
+      "spatial_support": null,
+      "water_ng": 1000
+    },
+    {
+      "id": "ocean/lower",
+      "kind": "free",
+      "spatial_support": null,
+      "water_ng": 1000
+    },
+    {
+      "id": "plant/bound",
+      "kind": "bound",
+      "spatial_support": null,
+      "water_ng": 2800
+    }
+  ],
+  "terminal": false,
+  "tick": 0,
+  "version": 0,
+  "whole_stocks": true
+}
