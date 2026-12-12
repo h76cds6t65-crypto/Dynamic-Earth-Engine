@@ -1,0 +1,56 @@
+{
+  "cases": 207,
+  "cost": {
+    "adopted": true,
+    "calls_per_side": 100,
+    "faster_pairs": 5,
+    "median_ratio": 0.6072825406297737,
+    "pairs_ns": [
+      {
+        "False": 39051042,
+        "True": 23715016
+      },
+      {
+        "False": 33764841,
+        "True": 20945696
+      },
+      {
+        "False": 35845636,
+        "True": 20720095
+      },
+      {
+        "False": 34077872,
+        "True": 21134730
+      },
+      {
+        "False": 37548460,
+        "True": 20554066
+      }
+    ],
+    "queries_per_call": 207
+  },
+  "fractional_liquid_cases": 138,
+  "initial_phase_counts": {
+    "ice": 19,
+    "liquid": 47,
+    "plateau": 141
+  },
+  "native_cases": 80,
+  "nonzero_native_unused": 79,
+  "raw_sha256": "7c86d12a25a581933cb7d2d03585ae2646df5bc6985676737df789ae5a417d5c",
+  "rejected": 8,
+  "replays_equal": 2,
+  "residuals": {
+    "enthalpy": "0 exact",
+    "mass": "0 exact"
+  },
+  "scope": "isolated synthetic pure-water phase equilibrium diagnostic; no native stock migration or coupling",
+  "screen": "PASS_BOUNDED_PURE_WATER_ENTHALPY_NOT_FORMAL_ADMISSION",
+  "test_log_sha256": "b94da3b24abc99cb3fe31bfcf0f1e4291e8de0e110bd700556e4491a33e7c812",
+  "tests": {
+    "dependency": 6,
+    "full_suite": false,
+    "new": 5,
+    "passed": 11
+  }
+}
