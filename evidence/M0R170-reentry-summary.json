@@ -1,0 +1,246 @@
+{
+  "cases": 6,
+  "cases_detail": [
+    {
+      "audit": {
+        "authority": false,
+        "cumulative_ng": 0,
+        "event": null,
+        "event_deficit": null,
+        "future_cap_authority": false,
+        "land_np_pmol": {
+          "N": 0,
+          "P": 0
+        },
+        "new_event_deficit_range": null,
+        "phase_matches_last_declared_caps": true,
+        "pin": "6b7af50c5b2c9a636d70f938c04c0617780bfcbdcf5b77b3383db0768b4f9559",
+        "plant_bound_water_ng": 9800,
+        "scope": "TERMINAL_READ_ONLY_DIAGNOSTIC_NOT_REENTRY",
+        "second_cycle": "BLOCKED",
+        "terminal": true,
+        "tick": 14000000000,
+        "unknown_aquifer_river_ocean_np": true,
+        "version": 14
+      },
+      "case": 0,
+      "hypothesis": null,
+      "native_rejection": "event deficit",
+      "terminal_rejection": "terminal biomass state; reentry blocked"
+    },
+    {
+      "audit": {
+        "authority": false,
+        "cumulative_ng": 0,
+        "event": [
+          2000000000,
+          0,
+          200000
+        ],
+        "event_deficit": 200000,
+        "future_cap_authority": false,
+        "land_np_pmol": {
+          "N": 7500,
+          "P": 5000
+        },
+        "new_event_deficit_range": null,
+        "phase_matches_last_declared_caps": true,
+        "pin": "8dd1eea406d8255b7ac6f9e0df44086bbddeb8abf5210455e649be1c19ff61bd",
+        "plant_bound_water_ng": 2800,
+        "scope": "TERMINAL_READ_ONLY_DIAGNOSTIC_NOT_REENTRY",
+        "second_cycle": "BLOCKED",
+        "terminal": true,
+        "tick": 14000000000,
+        "unknown_aquifer_river_ocean_np": true,
+        "version": 14
+      },
+      "case": 1,
+      "hypothesis": {
+        "accepted_ng": 0,
+        "proposal_pin": "85a90365056d855d5e5d940f228796d0defe11b60aa1b80a50c37de3b99c70fe",
+        "residual": {
+          "N_pmol": 0,
+          "P_pmol": 0,
+          "water_ng": 0
+        }
+      },
+      "native_rejection": "unsupported nutrient transport",
+      "terminal_rejection": "terminal biomass state; reentry blocked"
+    },
+    {
+      "audit": {
+        "authority": false,
+        "cumulative_ng": 0,
+        "event": null,
+        "event_deficit": null,
+        "future_cap_authority": false,
+        "land_np_pmol": {
+          "N": 0,
+          "P": 0
+        },
+        "new_event_deficit_range": null,
+        "phase_matches_last_declared_caps": true,
+        "pin": "8db81014b3fdd710a62464cce738ae277d44115d449d4614cd5fc97ead3c3ba1",
+        "plant_bound_water_ng": 9800,
+        "scope": "TERMINAL_READ_ONLY_DIAGNOSTIC_NOT_REENTRY",
+        "second_cycle": "BLOCKED",
+        "terminal": true,
+        "tick": 14000000000,
+        "unknown_aquifer_river_ocean_np": true,
+        "version": 14
+      },
+      "case": 2,
+      "hypothesis": null,
+      "native_rejection": "event deficit",
+      "terminal_rejection": "terminal biomass state; reentry blocked"
+    },
+    {
+      "audit": {
+        "authority": false,
+        "cumulative_ng": 0,
+        "event": [
+          2000000000,
+          0,
+          200000
+        ],
+        "event_deficit": 200000,
+        "future_cap_authority": false,
+        "land_np_pmol": {
+          "N": 7500,
+          "P": 5000
+        },
+        "new_event_deficit_range": null,
+        "phase_matches_last_declared_caps": true,
+        "pin": "323a88b987a13ce63de22e4eaafa1010d4f8125f7c4e2649befe6acccc95ad85",
+        "plant_bound_water_ng": 2800,
+        "scope": "TERMINAL_READ_ONLY_DIAGNOSTIC_NOT_REENTRY",
+        "second_cycle": "BLOCKED",
+        "terminal": true,
+        "tick": 14000000000,
+        "unknown_aquifer_river_ocean_np": true,
+        "version": 14
+      },
+      "case": 3,
+      "hypothesis": {
+        "accepted_ng": 0,
+        "proposal_pin": "1dc30b819aa7511ab20f127672be3ceb215c4ca239c7260edc21db41d9fb69e3",
+        "residual": {
+          "N_pmol": 0,
+          "P_pmol": 0,
+          "water_ng": 0
+        }
+      },
+      "native_rejection": "unsupported nutrient transport",
+      "terminal_rejection": "terminal biomass state; reentry blocked"
+    },
+    {
+      "audit": {
+        "authority": false,
+        "cumulative_ng": 200,
+        "event": null,
+        "event_deficit": null,
+        "future_cap_authority": false,
+        "land_np_pmol": {
+          "N": 0,
+          "P": 0
+        },
+        "new_event_deficit_range": null,
+        "phase_matches_last_declared_caps": true,
+        "pin": "bfb85636fae84efa255423badbd35d2fa2b0b766aa2029f18c24a4e24c159940",
+        "plant_bound_water_ng": 9800,
+        "scope": "TERMINAL_READ_ONLY_DIAGNOSTIC_NOT_REENTRY",
+        "second_cycle": "BLOCKED",
+        "terminal": true,
+        "tick": 14000000000,
+        "unknown_aquifer_river_ocean_np": true,
+        "version": 14
+      },
+      "case": 4,
+      "hypothesis": null,
+      "native_rejection": "event deficit",
+      "terminal_rejection": "terminal biomass state; reentry blocked"
+    },
+    {
+      "audit": {
+        "authority": false,
+        "cumulative_ng": 200,
+        "event": [
+          2000000000,
+          200,
+          200000
+        ],
+        "event_deficit": 200000,
+        "future_cap_authority": false,
+        "land_np_pmol": {
+          "N": 7500,
+          "P": 5000
+        },
+        "new_event_deficit_range": null,
+        "phase_matches_last_declared_caps": true,
+        "pin": "e75eebf75ecf08b5aa6b4cdfe09e1ecc03547de5312c394ee23feadd833cc8e8",
+        "plant_bound_water_ng": 2800,
+        "scope": "TERMINAL_READ_ONLY_DIAGNOSTIC_NOT_REENTRY",
+        "second_cycle": "BLOCKED",
+        "terminal": true,
+        "tick": 14000000000,
+        "unknown_aquifer_river_ocean_np": true,
+        "version": 14
+      },
+      "case": 5,
+      "hypothesis": {
+        "accepted_ng": 100,
+        "proposal_pin": "2964d0c214a9ecffd5c6091d38e649d8cd9836d070f9e78fdbea374ddfdf36ea",
+        "residual": {
+          "N_pmol": 0,
+          "P_pmol": 0,
+          "water_ng": 0
+        }
+      },
+      "native_rejection": "unsupported nutrient transport",
+      "terminal_rejection": "terminal biomass state; reentry blocked"
+    }
+  ],
+  "commits": 12,
+  "cost": {
+    "adopted": true,
+    "calls_per_side": 10000,
+    "faster_pairs": 5,
+    "median_ratio": 0.38286215930037737,
+    "pairs_ns": [
+      {
+        "False": 26080331,
+        "True": 9735228
+      },
+      {
+        "False": 43255034,
+        "True": 9638112
+      },
+      {
+        "False": 23996225,
+        "True": 9419162
+      },
+      {
+        "False": 24736343,
+        "True": 10258828
+      },
+      {
+        "False": 24781360,
+        "True": 9487845
+      }
+    ]
+  },
+  "durable_rejects": 6,
+  "exact_retries": 12,
+  "hypotheses": 3,
+  "native_event_rejects": 3,
+  "native_np_rejects": 3,
+  "native_stages": 84,
+  "new_tests": 4,
+  "positive_hypotheses": 1,
+  "raw_sha256": "9ec316ff33a9939afe48104da0a19a885c4cb66357c9d0dbb3097084a265bda3",
+  "replays_equal": 2,
+  "source_rows_unchanged": 6,
+  "status": "BLOCKED_FULL_REENTRY_DIAGNOSTIC_PASS",
+  "test_log_sha256": "0269d61da54a813b0481305848507b0b41747879843a746df388ca5d471fc050",
+  "tests": 16
+}
