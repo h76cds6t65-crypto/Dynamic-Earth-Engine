@@ -1,0 +1,84 @@
+{
+  "artifacts": {
+    "M0R156-biomass-cost.json": "81ae42c3ba67eb5705e12c26ef4549066e7942f128b63fc0f4f42d27f7f7f381",
+    "M0R156-biomass-raw.json": "0539a7c09086431fa3b115962b2f9751f55cab38a5ed11b00f33ee26d24ecf7d",
+    "M0R156-initial.log": "206c56bef8137d4efd8b28013bc6aefdf85103240e8d1c2c1d9141307293199a",
+    "M0R156-new-tests.log": "82f8bd5d83f672b4284bbb51e110397b9eb0e9b53000bd426474c7852e0ed641",
+    "M0R156-preliminary-failure.log": "26c7df2b4261952f9c8e7a0cd397f4f9a920b00020828e9e76e19d7255e8210c",
+    "M0R156-science.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "M0R156-selected-tests.log": "9b8f0620f3199b36ad7a4c4c1d47ecf3d7e6cb3a028c1a18d7edecfde67fe29d"
+  },
+  "cases": 206,
+  "commands": [
+    "PYTHONPATH=. python -m tools.experiment_m0r156_biomass --output evidence/M0R156-biomass-raw.json",
+    "PYTHONPATH=. python -m unittest tests.test_m0r156_biomass -v",
+    "PYTHONPATH=. python -m tools.experiment_m0r156_biomass --cost --output evidence/M0R156-biomass-cost.json",
+    "PYTHONPATH=. python -m unittest -v tests.test_m0r156_biomass tests.test_m0r126_ecology tests.test_m0r142_soil_nutrient tests.test_m0r143_element tests.test_m0r149_semantic tests.test_m0r_chemistry tests.test_m0r_catchment_exchange tests.test_m0r_solute tests.test_m0r_water_cycle",
+    "PYTHONHASHSEED=12/34 repeat science command"
+  ],
+  "cost": {
+    "adopted": false,
+    "faster_pairs": 3,
+    "median_ratio": 0.9994137840797185,
+    "pairs": [
+      {
+        "direct_ns": 30574562,
+        "ratio": 0.36757960361426995,
+        "scan_ns": 83178070
+      },
+      {
+        "direct_ns": 23411458,
+        "ratio": 1.0058060307226466,
+        "scan_ns": 23276315
+      },
+      {
+        "direct_ns": 23220140,
+        "ratio": 0.9994137840797185,
+        "scan_ns": 23233760
+      },
+      {
+        "direct_ns": 24730087,
+        "ratio": 1.0820625378315822,
+        "scan_ns": 22854582
+      },
+      {
+        "direct_ns": 21235961,
+        "ratio": 0.8722699309896683,
+        "scan_ns": 24345630
+      }
+    ]
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+  },
+  "formal": "NOT_RUN",
+  "growth_groups": 851,
+  "historical_fixture_failure": "M115 aggregate donor overdraw; generator corrected and dedicated rejection test added",
+  "nonzero_growth": 132,
+  "parent": "6614defd8d4760551324ea67324df66ee6c37fe7",
+  "replays": {
+    "count": 3,
+    "hash_seeds": [
+      "default",
+      12,
+      34
+    ],
+    "sha256": "0539a7c09086431fa3b115962b2f9751f55cab38a5ed11b00f33ee26d24ecf7d"
+  },
+  "residuals": {
+    "C": 0,
+    "N": 0,
+    "P": 0,
+    "other": 0,
+    "water": 0
+  },
+  "scope": "PASS_BOUNDED_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 50,
+    "full_suite": false,
+    "new": 6,
+    "passed": 56
+  },
+  "version": "M0R156-biomass"
+}
