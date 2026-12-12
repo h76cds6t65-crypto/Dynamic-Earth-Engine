@@ -1,0 +1,40 @@
+test_competition (tests.test_m0r136_mineral.Mineral.test_competition) ... ok
+test_immutable (tests.test_m0r136_mineral.Mineral.test_immutable) ... ok
+test_invalid (tests.test_m0r136_mineral.Mineral.test_invalid) ... ok
+test_science (tests.test_m0r136_mineral.Mineral.test_science) ... ok
+test_survey (tests.test_m0r136_mineral.Mineral.test_survey) ... ok
+test_unknown (tests.test_m0r136_mineral.Mineral.test_unknown) ... ok
+test_branch_and_reverse (tests.test_m0r_catchment_exchange.Catchment.test_branch_and_reverse) ... ok
+test_finite_chain (tests.test_m0r_catchment_exchange.Catchment.test_finite_chain) ... ok
+test_rain (tests.test_m0r_catchment_exchange.Catchment.test_rain) ... ok
+test_reject (tests.test_m0r_catchment_exchange.Catchment.test_reject) ... ok
+test_seeded (tests.test_m0r_catchment_exchange.Catchment.test_seeded) ... ok
+test_zero (tests.test_m0r_catchment_exchange.Catchment.test_zero) ... ok
+test_duplicate (tests.test_m0r124_weathering.Weathering.test_duplicate) ... ok
+test_explicit (tests.test_m0r124_weathering.Weathering.test_explicit) ... ok
+test_geometry (tests.test_m0r124_weathering.Weathering.test_geometry) ... ok
+test_no_same_window_and_invalid_route (tests.test_m0r124_weathering.Weathering.test_no_same_window_and_invalid_route) ... ok
+test_overdraw (tests.test_m0r124_weathering.Weathering.test_overdraw) ... ok
+test_seeded (tests.test_m0r124_weathering.Weathering.test_seeded) ... ok
+test_bad_migrations (tests.test_m0r126_ecology.EcologyResources.test_bad_migrations) ... ok
+test_bad_schema_and_time (tests.test_m0r126_ecology.EcologyResources.test_bad_schema_and_time) ... ok
+test_capacity_not_migration_gate (tests.test_m0r126_ecology.EcologyResources.test_capacity_not_migration_gate) ... ok
+test_combined_overdraw (tests.test_m0r126_ecology.EcologyResources.test_combined_overdraw) ... ok
+test_explicit (tests.test_m0r126_ecology.EcologyResources.test_explicit) ... ok
+test_no_mutation_and_order (tests.test_m0r126_ecology.EcologyResources.test_no_mutation_and_order) ... ok
+test_no_same_window_detritus (tests.test_m0r126_ecology.EcologyResources.test_no_same_window_detritus) ... ok
+test_science (tests.test_m0r126_ecology.EcologyResources.test_science) ... ok
+test_budget_boundary (tests.test_m0r_civilization_store.Persistence.test_budget_boundary) ... ok
+test_concurrent_same_head (tests.test_m0r_civilization_store.Persistence.test_concurrent_same_head) ... ok
+test_concurrent_same_id (tests.test_m0r_civilization_store.Persistence.test_concurrent_same_id) ... ok
+test_conflict_stale_invalid_atomic (tests.test_m0r_civilization_store.Persistence.test_conflict_stale_invalid_atomic) ... ok
+test_process_exit_before_commit_and_after_commit (tests.test_m0r_civilization_store.Persistence.test_process_exit_before_commit_and_after_commit) ... ok
+test_rollback_pin_and_create (tests.test_m0r_civilization_store.Persistence.test_rollback_pin_and_create) ... ok
+test_sql_abort_rolls_back (tests.test_m0r_civilization_store.Persistence.test_sql_abort_rolls_back) ... ok
+test_tamper_and_wrong_context (tests.test_m0r_civilization_store.Persistence.test_tamper_and_wrong_context) ... ok
+test_three_seasons_reopen_exact (tests.test_m0r_civilization_store.Persistence.test_three_seasons_reopen_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 1.909s
+
+OK
