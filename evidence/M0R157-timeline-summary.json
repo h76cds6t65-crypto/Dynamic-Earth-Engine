@@ -1,0 +1,106 @@
+{
+  "camera_views": 78,
+  "commands": {
+    "cost": "PYTHONPATH=.:tests PYTHONDONTWRITEBYTECODE=1 python -m tools.experiment_m0r157_timeline cost",
+    "science": "PYTHONPATH=.:tests PYTHONDONTWRITEBYTECODE=1 python -m tools.experiment_m0r157_timeline",
+    "selected": "PYTHONPATH=.:tests PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_m0r157_timeline test_m0r152_durable test_m0r148_scheduler test_m0r147_compound test_m0r154_map test_m0r154_snapshot test_m0r_evolution_view test_m0r_exposure_time test_m0r_peak_retention test_m0r127_lifecycle test_m0r155_estuary test_m0r156_biomass"
+  },
+  "commit_links": 8,
+  "cost": {
+    "adopt": true,
+    "faster": 5,
+    "median_ratio": 0.3052030097998584,
+    "pairs_ns": [
+      {
+        "False": 147995067,
+        "True": 45279030
+      },
+      {
+        "False": 150596522,
+        "True": 45535335
+      },
+      {
+        "False": 181503849,
+        "True": 50049440
+      },
+      {
+        "False": 153707629,
+        "True": 46912031
+      },
+      {
+        "False": 153547640,
+        "True": 48780566
+      }
+    ],
+    "queries": 1000,
+    "rows": 3218
+  },
+  "cost_sha256": "b8480f956693a6a7297b6d3dec94ece8851b0e5d6f04a159f6eede5f757313c6",
+  "counts": {
+    "commit": 12,
+    "event": 2,
+    "interval": 1973,
+    "point": 1243
+  },
+  "durable": [
+    {
+      "commits": 3,
+      "exits": [
+        81,
+        82
+      ],
+      "final_pin": "30511e3311fd2e320b1ef6eaa32281d74b711d249a544ec0aca09a28da66711a",
+      "seed": 152
+    },
+    {
+      "commits": 3,
+      "exits": [
+        81,
+        82
+      ],
+      "final_pin": "79cacec9664a5cfd8f5e73c68d4952952e36408d7f0c42c7be7ef38a1c061cf2",
+      "seed": 153
+    },
+    {
+      "commits": 3,
+      "exits": [
+        81,
+        82
+      ],
+      "final_pin": "bf777461f3941cf6e55605d3eb8e0cfd3ce3bb6a027310152130a6d9bbe5589d",
+      "seed": 154
+    },
+    {
+      "commits": 3,
+      "exits": [
+        81,
+        82
+      ],
+      "final_pin": "f57086189d06c564a285488302e031b91dbf9ef64fedbfeea468d78925c50a85",
+      "seed": 155
+    }
+  ],
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+  },
+  "final_replay_equal": true,
+  "matched": 1061,
+  "new_tests": 6,
+  "physical_bindings": 0,
+  "queries": 1000,
+  "raw_sha256": "8c90bb84af788b4cf45e8b2f29d4f7e25ef896fe6276606caecc26b70c72cfb7",
+  "records": 3230,
+  "scope": "source-isolated exact time and verified commit dependencies, not common physics",
+  "seeded_fixtures": 200,
+  "selected_tests": 63,
+  "status": {
+    "KNOWN": 3128,
+    "MISSING": 100,
+    "QUARANTINED": 2
+  },
+  "status_screen": "PASS_BOUNDED_READ_ONLY_NOT_ACTIVATED",
+  "streams": 1134,
+  "support_pins": 311,
+  "unknown": 259
+}
