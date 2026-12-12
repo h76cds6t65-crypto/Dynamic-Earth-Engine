@@ -1,0 +1,51 @@
+{
+  "archive_only": {
+    "evidence/M0R161-energy-raw.json": "029978cd1584f33ac6263cb72eecad921b201f9ca827f264671c14c4bf4c1872",
+    "evidence/m0r161-energy-tests.log": "5ea50c89af3dc2d5ca120bfa2c9e29d2e6517bd354ac404e9fe09953d59c6c3f",
+    "evidence/m0r161-energy.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "cases": 205,
+  "cost": {
+    "adopt": false,
+    "calls_per_side": 100,
+    "faster": 5,
+    "median_ratio": 0.9553257871392499,
+    "pairs_ns": [
+      {
+        "False": 44484380,
+        "True": 42566276
+      },
+      {
+        "False": 47643037,
+        "True": 43158721
+      },
+      {
+        "False": 41655082,
+        "True": 39794174
+      },
+      {
+        "False": 44161253,
+        "True": 41414639
+      },
+      {
+        "False": 44353724,
+        "True": 43626217
+      }
+    ]
+  },
+  "max_energy_residual_j": 2.772214671153961e-07,
+  "max_thermal_error_j": 2.771848812699318e-07,
+  "nonzero_latent": 202,
+  "parent": "97b4d99da5d58a4c97c234308c95d5fe72ef0832",
+  "replays_equal": 2,
+  "scope": "DECLARED_1M2_EFFECTIVE_HEAT_ONLY_NO_INFILTRATION",
+  "screen": "PASS_BOUNDED_STAGED_ENERGY_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 55,
+    "full_suite": false,
+    "new": 6,
+    "passed": 61
+  },
+  "version": "M0R161-energy",
+  "water_residual_ng": 0
+}
