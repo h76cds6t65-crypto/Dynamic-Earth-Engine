@@ -1,0 +1,63 @@
+{
+  "aggregate_cells": 1815,
+  "cases": 136,
+  "cost": {
+    "adopted": true,
+    "calls_per_side": 10,
+    "faster_pairs": 5,
+    "median_ratio": 0.02600041243187753,
+    "pairs_ns": [
+      {
+        "False": 1442233011,
+        "True": 38111420
+      },
+      {
+        "False": 1473572838,
+        "True": 37347621
+      },
+      {
+        "False": 1449766695,
+        "True": 37694532
+      },
+      {
+        "False": 1473913745,
+        "True": 37794614
+      },
+      {
+        "False": 1438428109,
+        "True": 38296143
+      }
+    ],
+    "queries_per_call": 256
+  },
+  "face_checks": 39020,
+  "inward": 68,
+  "maxima": {
+    "cumulative_residual": 7.172715067020295e-19,
+    "drift": 0.0,
+    "flux_error": 5.564725635124306e-12,
+    "interface_error": 2.101420290602884e-16,
+    "step_residual": 3.586357533510148e-20
+  },
+  "maximum_material_contrast": 1000,
+  "outward": 64,
+  "raw_sha256": "7f7cf171b5bb4b8323cc6d55c8975673c9f88cbe7b325e46a131b5814e2d6a64",
+  "refinement_max_rate_error": {
+    "1": 1.2832275575447107e-12,
+    "2": 1.107869684765241e-12,
+    "4": 2.8086799255749984e-12,
+    "8": 5.564725635124306e-12
+  },
+  "rejected_operations": 15,
+  "replays_equal": 3,
+  "scope": "synthetic steady heterogeneous shells, no native changes or formal admission",
+  "seeded_cases": 30,
+  "steps": 2720,
+  "tests": {
+    "dependency": 26,
+    "full_suite": false,
+    "new": 5,
+    "passed": 31
+  },
+  "zero": 4
+}
