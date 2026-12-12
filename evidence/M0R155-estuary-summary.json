@@ -1,0 +1,71 @@
+{
+  "cases": 205,
+  "cost": {
+    "adopted": true,
+    "faster_pairs": 5,
+    "median_ratio": 0.13817415788685292,
+    "samples": [
+      {
+        "prepared_ns": 4762922,
+        "ratio": 0.14624747190846496,
+        "rebuild_ns": 32567551
+      },
+      {
+        "prepared_ns": 4018674,
+        "ratio": 0.13218610128835823,
+        "rebuild_ns": 30401638
+      },
+      {
+        "prepared_ns": 4090952,
+        "ratio": 0.13817415788685292,
+        "rebuild_ns": 29607215
+      },
+      {
+        "prepared_ns": 4006426,
+        "ratio": 0.1254505649732109,
+        "rebuild_ns": 31936293
+      },
+      {
+        "prepared_ns": 4520368,
+        "ratio": 0.14853421805203637,
+        "rebuild_ns": 30433176
+      }
+    ],
+    "scope": "20 independent hypothetical queries; 256 chain nodes plus lake; includes prior-receipt validation and preparation; not engine step speed"
+  },
+  "explicit": 5,
+  "formal": "W10/E136 W11/E137 W13/E139 OPT NOT_RUN",
+  "max_rounding": "4812/4813",
+  "nonzero_export": 203,
+  "parent": "7347ca9f5ed54a049bc97cb796b553798503268f",
+  "physical_binding": "DECLARED_SYNTHETIC_TERMINAL_ONLY",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "residuals": {
+    "alkalinity_peq": 0,
+    "dic_pmol_c": 0,
+    "heat_nj": 0,
+    "nitrate_pmol": 0,
+    "o2_pmol": 0,
+    "phosphate_pmol": 0,
+    "salt_ng": 0,
+    "water_ng": 0
+  },
+  "science_replays_identical": 3,
+  "seeded": 200,
+  "sha256": {
+    "M0R155-estuary-cost.json": "6264eabea847891c0e2461f8979f4486f412d384cb706d5a898491f23f8d2df7",
+    "M0R155-estuary-raw.json": "0581ac6d4fb625590944963ece5d44066e7f096dfc7f9f5b1500215e40e8ef65",
+    "M0R155-new-tests.log": "be1d284907233930cfb299176d281b62d1f6eda33589920c4b9b92e930008a07",
+    "M0R155-postopt-tests.log": "77d5a2df18337d653b0ec70669b044674b2ad48fde6c8e83f525cc7ad57ac4cf",
+    "M0R155-selected-tests.log": "77d5a2df18337d653b0ec70669b044674b2ad48fde6c8e83f525cc7ad57ac4cf"
+  },
+  "status": "PASS_BOUNDED_NOT_ACTIVATED",
+  "tests": {
+    "dependency": 42,
+    "full_suite": false,
+    "new": 5,
+    "two_selected_runs_after_cost": true,
+    "unique": 47
+  }
+}
