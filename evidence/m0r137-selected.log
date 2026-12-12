@@ -1,0 +1,41 @@
+test_holdout_frozen (tests.test_m0r137_observation.Observation.test_holdout_frozen) ... ok
+test_immutable (tests.test_m0r137_observation.Observation.test_immutable) ... ok
+test_missing_calibration (tests.test_m0r137_observation.Observation.test_missing_calibration) ... ok
+test_rejections (tests.test_m0r137_observation.Observation.test_rejections) ... ok
+test_science (tests.test_m0r137_observation.Observation.test_science) ... ok
+test_zero (tests.test_m0r137_observation.Observation.test_zero) ... ok
+test_cache_and_invalid (test_m0r_observation_intake.ObservationIntake.test_cache_and_invalid) ... ok
+test_depth_insensitivity_retained (test_m0r_observation_intake.ObservationIntake.test_depth_insensitivity_retained) ... ok
+test_malformed_and_duplicate (test_m0r_observation_intake.ObservationIntake.test_malformed_and_duplicate) ... ok
+test_measured_rows (test_m0r_observation_intake.ObservationIntake.test_measured_rows) ... ok
+test_native_quantization (test_m0r_observation_intake.ObservationIntake.test_native_quantization) ... ok
+test_observation_svg (test_m0r_observation_intake.ObservationIntake.test_observation_svg) ... ok
+test_rational_head_reference (test_m0r_observation_intake.ObservationIntake.test_rational_head_reference) ... ok
+test_all_missing (test_m0r_dem_intake.DEM.test_all_missing) ... ok
+test_centers (test_m0r_dem_intake.DEM.test_centers) ... ok
+test_datum_gate (test_m0r_dem_intake.DEM.test_datum_gate) ... ok
+test_fixture (test_m0r_dem_intake.DEM.test_fixture) ... ok
+test_hash (test_m0r_dem_intake.DEM.test_hash) ... ok
+test_malformed (test_m0r_dem_intake.DEM.test_malformed) ... ok
+test_metadata (test_m0r_dem_intake.DEM.test_metadata) ... ok
+test_gap (test_m0r_exposure_time.Exposure.test_gap) ... ok
+test_invalid (test_m0r_exposure_time.Exposure.test_invalid) ... ok
+test_order_and_immutable (test_m0r_exposure_time.Exposure.test_order_and_immutable) ... ok
+test_science (test_m0r_exposure_time.Exposure.test_science) ... ok
+test_threshold_and_dry_break (test_m0r_exposure_time.Exposure.test_threshold_and_dry_break) ... ok
+test_unknown_and_zero (test_m0r_exposure_time.Exposure.test_unknown_and_zero) ... ok
+test_bad_band (test_m0r125_subsurface.Subsurface.test_bad_band) ... ok
+test_bad_rows (test_m0r125_subsurface.Subsurface.test_bad_rows) ... ok
+test_binding (test_m0r125_subsurface.Subsurface.test_binding) ... ok
+test_historical_unknown (test_m0r125_subsurface.Subsurface.test_historical_unknown) ... ok
+test_invalid_support (test_m0r125_subsurface.Subsurface.test_invalid_support) ... ok
+test_no_synthetic_to_historical (test_m0r125_subsurface.Subsurface.test_no_synthetic_to_historical) ... ok
+test_render (test_m0r125_subsurface.Subsurface.test_render) ... ok
+test_science (test_m0r125_subsurface.Subsurface.test_science) ... ok
+test_unknown_vs_zero (test_m0r125_subsurface.Subsurface.test_unknown_vs_zero) ... ok
+test_zoom_return (test_m0r125_subsurface.Subsurface.test_zoom_return) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.734s
+
+OK
