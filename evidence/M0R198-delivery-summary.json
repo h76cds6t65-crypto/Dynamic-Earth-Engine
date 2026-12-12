@@ -1,0 +1,307 @@
+{
+  "commits": 16,
+  "cost": {
+    "admitted_opt_ins": [
+      "sparse",
+      "joined"
+    ],
+    "bytes": [
+      1352506,
+      96781
+    ],
+    "results": {
+      "joined_captured": {
+        "baseline": "sparse",
+        "candidate": "joined",
+        "faster_pairs": 4,
+        "median_ratio": 0.8981624620312465,
+        "pairs_ns": [
+          {
+            "joined": 11129398,
+            "sparse": 11838211
+          },
+          {
+            "joined": 31393149,
+            "sparse": 12408083
+          },
+          {
+            "joined": 10667069,
+            "sparse": 12302502
+          },
+          {
+            "joined": 10615702,
+            "sparse": 12094939
+          },
+          {
+            "joined": 10619458,
+            "sparse": 11823538
+          }
+        ],
+        "peak_bytes": {
+          "joined": 4353712,
+          "sparse": 4472080
+        },
+        "screen": true
+      },
+      "joined_fresh": {
+        "baseline": "sparse",
+        "candidate": "joined",
+        "faster_pairs": 5,
+        "median_ratio": 0.947016345295491,
+        "pairs_ns": [
+          {
+            "joined": 42782011,
+            "sparse": 45060055
+          },
+          {
+            "joined": 42367243,
+            "sparse": 45352387
+          },
+          {
+            "joined": 42564812,
+            "sparse": 45423525
+          },
+          {
+            "joined": 42995953,
+            "sparse": 44507669
+          },
+          {
+            "joined": 42137265,
+            "sparse": 44494760
+          }
+        ],
+        "peak_bytes": {
+          "joined": 4433399,
+          "sparse": 4546943
+        },
+        "screen": true
+      },
+      "sparse_captured": {
+        "baseline": "standard",
+        "candidate": "sparse",
+        "faster_pairs": 5,
+        "median_ratio": 0.29835388689245096,
+        "pairs_ns": [
+          {
+            "sparse": 12292858,
+            "standard": 41202272
+          },
+          {
+            "sparse": 11880484,
+            "standard": 39778269
+          },
+          {
+            "sparse": 11854545,
+            "standard": 40037059
+          },
+          {
+            "sparse": 11457324,
+            "standard": 39319055
+          },
+          {
+            "sparse": 13576709,
+            "standard": 40826023
+          }
+        ],
+        "peak_bytes": {
+          "sparse": 4472080,
+          "standard": 6523502
+        },
+        "screen": true
+      },
+      "sparse_fresh": {
+        "baseline": "standard",
+        "candidate": "sparse",
+        "faster_pairs": 5,
+        "median_ratio": 0.6173458609588096,
+        "pairs_ns": [
+          {
+            "sparse": 47375376,
+            "standard": 75416887
+          },
+          {
+            "sparse": 50146987,
+            "standard": 81229972
+          },
+          {
+            "sparse": 44038230,
+            "standard": 71700507
+          },
+          {
+            "sparse": 44143678,
+            "standard": 73231223
+          },
+          {
+            "sparse": 48754361,
+            "standard": 74137954
+          }
+        ],
+        "peak_bytes": {
+          "sparse": 4546943,
+          "standard": 6598069
+        },
+        "screen": true
+      }
+    },
+    "sha256": [
+      "243cbe568e1aa389b4c027a43062490185280a319d54babad226caccc5b55a63",
+      "3051c4e045ca0ac3c7311361da7e8bf7425eaf6553157c1b6883424883904a49"
+    ]
+  },
+  "db_unchanged": 8,
+  "direct": {
+    "admitted_opt_ins": [
+      "joined"
+    ],
+    "bytes": [
+      1352506,
+      96781
+    ],
+    "results": {
+      "joined_captured": {
+        "baseline": "standard",
+        "candidate": "joined",
+        "faster_pairs": 10,
+        "median_ratio": 0.26242288801263564,
+        "pairs_ns": [
+          {
+            "joined": 11515081,
+            "standard": 40959420
+          },
+          {
+            "joined": 10884687,
+            "standard": 40554608
+          },
+          {
+            "joined": 10415248,
+            "standard": 41124211
+          },
+          {
+            "joined": 11358664,
+            "standard": 40843706
+          },
+          {
+            "joined": 10885048,
+            "standard": 39750062
+          },
+          {
+            "joined": 10844507,
+            "standard": 52646872
+          },
+          {
+            "joined": 11234316,
+            "standard": 43167439
+          },
+          {
+            "joined": 11151451,
+            "standard": 46039647
+          },
+          {
+            "joined": 10414151,
+            "standard": 40575457
+          },
+          {
+            "joined": 10874834,
+            "standard": 41099766
+          }
+        ],
+        "peak_bytes": {
+          "joined": 4353712,
+          "standard": 6523502
+        },
+        "screen": true
+      },
+      "joined_fresh": {
+        "baseline": "standard",
+        "candidate": "joined",
+        "faster_pairs": 10,
+        "median_ratio": 0.5720387279989965,
+        "pairs_ns": [
+          {
+            "joined": 47497616,
+            "standard": 84774760
+          },
+          {
+            "joined": 46643135,
+            "standard": 80708691
+          },
+          {
+            "joined": 44437239,
+            "standard": 79121342
+          },
+          {
+            "joined": 44107861,
+            "standard": 81630355
+          },
+          {
+            "joined": 46265122,
+            "standard": 77152785
+          },
+          {
+            "joined": 43815169,
+            "standard": 73740976
+          },
+          {
+            "joined": 42437075,
+            "standard": 75572676
+          },
+          {
+            "joined": 67715736,
+            "standard": 79168883
+          },
+          {
+            "joined": 44310948,
+            "standard": 76091010
+          },
+          {
+            "joined": 43346830,
+            "standard": 76563153
+          }
+        ],
+        "peak_bytes": {
+          "joined": 4433399,
+          "standard": 6598069
+        },
+        "screen": true
+      }
+    },
+    "sha256": [
+      "243cbe568e1aa389b4c027a43062490185280a319d54babad226caccc5b55a63",
+      "3051c4e045ca0ac3c7311361da7e8bf7425eaf6553157c1b6883424883904a49"
+    ]
+  },
+  "domains": 8,
+  "evidence": {
+    "evidence/M0R198-delivery-cost.json": "b7cd6b84d57a9cc115c4aaee7da6fb30cef669909c9d42933330908108d4f219",
+    "evidence/M0R198-delivery-direct-cost.json": "ec14ef661f2764cfaec83bb04c839baef6228f624eb96a4d31069920a243544e",
+    "evidence/M0R198-delivery-final.json": "90b7fe0afe85dd995484ef6310f3bfd07fd1c74a7c7a828853a24049f983f494",
+    "evidence/M0R198-delivery-raw.json": "90b7fe0afe85dd995484ef6310f3bfd07fd1c74a7c7a828853a24049f983f494",
+    "evidence/M0R198-delivery-replay.json": "90b7fe0afe85dd995484ef6310f3bfd07fd1c74a7c7a828853a24049f983f494",
+    "evidence/M0R198-delivery-tests.log": "2e7c1261cdb948fc677aa25229af50b0af6976accb2ce1dd22337490753c48ad"
+  },
+  "output_signatures": [
+    [
+      "8551b7714c2aa279dfcbbd54f868f4e06619627a242e0ac2e82ad0427bf70865",
+      "3051c4e045ca0ac3c7311361da7e8bf7425eaf6553157c1b6883424883904a49"
+    ],
+    [
+      "243cbe568e1aa389b4c027a43062490185280a319d54babad226caccc5b55a63",
+      "3051c4e045ca0ac3c7311361da7e8bf7425eaf6553157c1b6883424883904a49"
+    ]
+  ],
+  "python": "3.12.16",
+  "raw_sha256": "90b7fe0afe85dd995484ef6310f3bfd07fd1c74a7c7a828853a24049f983f494",
+  "rejected": 9,
+  "replays_equal": 2,
+  "screen": "PASS_BOUNDED_MATCHED_DELIVERY",
+  "snapshots": 24,
+  "stages": 112,
+  "test_log_sha256": "2e7c1261cdb948fc677aa25229af50b0af6976accb2ce1dd22337490753c48ad",
+  "tests": {
+    "dependency": 6,
+    "full_suite": false,
+    "new": 2,
+    "passed": 8
+  },
+  "views": 18
+}

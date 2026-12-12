@@ -1,0 +1,75 @@
+{
+  "cost": {
+    "adopted": true,
+    "child_high_water_kib": 46820,
+    "faster_pairs": 5,
+    "median_ratio": 0.45322361353601653,
+    "pairs_ns": [
+      {
+        "1": 3015694962,
+        "4": 1366784168
+      },
+      {
+        "1": 3161002953,
+        "4": 1365505329
+      },
+      {
+        "1": 3038211461,
+        "4": 1521547748
+      },
+      {
+        "1": 3110175664,
+        "4": 1393725370
+      },
+      {
+        "1": 2988865767,
+        "4": 1359977568
+      }
+    ],
+    "parent_rss_kib": 46820
+  },
+  "damaged_reexecuted": "test_m0r131_vertical",
+  "evidence": {
+    "evidence/M0R197-batches-cost.json": "ced186ede029928e58b60b38b78f998c3e8189b794894adae3e0a9f4833a7b46",
+    "evidence/M0R197-batches-initial-tests.log": "e3652676fdd0438a7335a3d74e570c4374ef3ccd05a4196eae8a965921f6bfed",
+    "evidence/M0R197-batches-raw.json": "674b950a558c2054edd0e54490f2e707e1e4a50d5bc7a49d2855a70e0242b78c",
+    "evidence/M0R197-batches-replay.json": "674b950a558c2054edd0e54490f2e707e1e4a50d5bc7a49d2855a70e0242b78c",
+    "evidence/M0R197-batches-sweeps.zip": "22210acfd0ad5d75c8619a8ff91afa17fe27d14218be57c4d192e93fdac3193a",
+    "evidence/M0R197-batches-tests.log": "30434d730a9c6cdb297f956e564bd56304a73b531ea5507a47cbe16f1b92f472"
+  },
+  "executed_after_resume": 9,
+  "identity": "7beb7b24a821656e354689649681f79d2d15b7081e0d8048d1b475c311242c8e",
+  "names": [
+    "test_m0r131_vertical",
+    "test_m0r132_atmosphere",
+    "test_m0r133_gravity",
+    "test_m0r135_support",
+    "test_m0r137_observation",
+    "test_m0r140_dissolved",
+    "test_m0r144_plate",
+    "test_m0r155_estuary",
+    "test_m0r169_nutrient",
+    "test_m0r179_deficit",
+    "test_m0r190_enthalpy",
+    "test_m0r192_basis"
+  ],
+  "output_records": 13,
+  "passed": 62,
+  "python": "3.12.16",
+  "raw_sha256": "674b950a558c2054edd0e54490f2e707e1e4a50d5bc7a49d2855a70e0242b78c",
+  "replays_equal": 2,
+  "reused": [
+    "test_m0r132_atmosphere",
+    "test_m0r133_gravity",
+    "test_m0r135_support"
+  ],
+  "screen": "PASS_SELECTED_RESUME_NOT_FULL_SUITE",
+  "stopped_after": 4,
+  "test_log_sha256": "30434d730a9c6cdb297f956e564bd56304a73b531ea5507a47cbe16f1b92f472",
+  "tests": {
+    "dependency": 7,
+    "full_suite": false,
+    "new": 5,
+    "passed": 12
+  }
+}

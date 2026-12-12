@@ -13,7 +13,8 @@ def fixture(name):
 
 def io():
     try:
-        return {k:int(v) for k,v in (l.split(':') for l in open('/proc/self/io')) if k in ('read_bytes','write_bytes')}
+        with open('/proc/self/io', encoding='ascii') as stats:
+            return {k:int(v) for k,v in (line.split(':') for line in stats) if k in ('read_bytes','write_bytes')}
     except OSError: return None
 
 

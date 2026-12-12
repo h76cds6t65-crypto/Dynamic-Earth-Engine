@@ -1,0 +1,61 @@
+{
+  "cases": 4,
+  "cost": {
+    "adopted": true,
+    "faster_pairs": 5,
+    "median_ratio": 0.24877152279469036,
+    "pairs_ns": [
+      {
+        "False": 3400447,
+        "True": 995431
+      },
+      {
+        "False": 3017150,
+        "True": 750581
+      },
+      {
+        "False": 3297012,
+        "True": 776331
+      },
+      {
+        "False": 2855486,
+        "True": 746296
+      },
+      {
+        "False": 3141347,
+        "True": 763632
+      }
+    ],
+    "peak_bytes": {
+      "False": 512465,
+      "True": 286885
+    }
+  },
+  "db_unchanged": 32,
+  "evidence": {
+    "evidence/M0R195-regional-cost.json": "6100dc372188293f5d42b3a8cb1665335fafba288c57d26d05893801154c8c3f",
+    "evidence/M0R195-regional-raw.json": "d20ce8b560873288aab119d73a6c4545d79af530c05c428fe9acf1f72203eeca",
+    "evidence/M0R195-regional-replay.json": "d20ce8b560873288aab119d73a6c4545d79af530c05c428fe9acf1f72203eeca",
+    "evidence/M0R195-regional-tests.log": "23bc16fee2c195177c54417bc35ec9c9286b3c33a03f51f687047ae73d64ef3d"
+  },
+  "python": "3.12.16",
+  "raw_sha256": "d20ce8b560873288aab119d73a6c4545d79af530c05c428fe9acf1f72203eeca",
+  "rejected": 10,
+  "replays_equal": 2,
+  "screen": "PASS_BOUNDED_READ_ONLY_VISIBILITY",
+  "test_log_sha256": "23bc16fee2c195177c54417bc35ec9c9286b3c33a03f51f687047ae73d64ef3d",
+  "tests": {
+    "dependency": 8,
+    "full_suite": false,
+    "new": 3,
+    "passed": 11
+  },
+  "totals": {
+    "camera_changes": 216,
+    "hidden": 366,
+    "nonzero_deltas": 242,
+    "unknown": 1260,
+    "views": 30,
+    "visible": 894
+  }
+}

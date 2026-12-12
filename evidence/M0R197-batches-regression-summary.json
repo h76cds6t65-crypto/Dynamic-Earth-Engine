@@ -1,0 +1,90 @@
+{
+  "archive_sha256": "22210acfd0ad5d75c8619a8ff91afa17fe27d14218be57c4d192e93fdac3193a",
+  "final": {
+    "additional_ok_in_failed_modules": 8,
+    "blocked_by_missing_rasterio": [
+      "test_exact",
+      "test_window",
+      "test_wrong_hash",
+      "test_bad_grid",
+      "test_bounds_datum",
+      "test_replay"
+    ],
+    "complete_module_tests_passed": 1772,
+    "exit": 1,
+    "failed": [
+      "test_m0r_w03_2d.TwoD.test_shear",
+      "test_m0r_w04_ritter.Ritter2D.test_oblique_gate"
+    ],
+    "full_suite_pass": false,
+    "identity_sha256": "dc08c5b7aacb6466f489ea2cbe33075bd8bb4a75a113e57e5fb176648a0be81e",
+    "input": "cdf7d62c6b3201542fb587d9bb3438d826955b02b8a83aa8a00e4c8420a0837c",
+    "modules": 236,
+    "problems": {
+      "test_m0r_dem_raster": {
+        "exit": 1,
+        "sha256": "21a4b1c35b2a099d57b64f39255b8f0ca2cc0a53ec138df56df0745043f12df7",
+        "status": "IMPORT_BLOCKED"
+      },
+      "test_m0r_w03_2d": {
+        "exit": 1,
+        "sha256": "dc954e5fd2f285971e9bd595d7b9884a6aa1c2ab4b6ac39d51660e3720051e55",
+        "status": "INCOMPLETE_OR_FAILED"
+      },
+      "test_m0r_w04_ritter": {
+        "exit": 1,
+        "sha256": "e52f5183274ba93d20e9b12f0c46f69528437a683c64b0175231d9be7e86ef94",
+        "status": "INCOMPLETE_OR_FAILED"
+      }
+    },
+    "successful_modules": 233,
+    "wall_ns": 52517418653,
+    "workers": 4
+  },
+  "initial": {
+    "additional_ok_in_failed_modules": 8,
+    "blocked_by_missing_rasterio": [
+      "test_exact",
+      "test_window",
+      "test_wrong_hash",
+      "test_bad_grid",
+      "test_bounds_datum",
+      "test_replay"
+    ],
+    "complete_module_tests_passed": 1766,
+    "exit": 1,
+    "failed": [
+      "test_m0r_w03_2d.TwoD.test_shear",
+      "test_m0r_w04_ritter.Ritter2D.test_oblique_gate"
+    ],
+    "full_suite_pass": false,
+    "identity_sha256": "fce8db6133f62ff2d4a127ebcb14316ca969e48fc47f837da089fc441ca40a03",
+    "input": "8fda4ab0580a397f9589013365c19d5fdfabb31aa259936685eb5bb7d22479b3",
+    "modules": 235,
+    "problems": {
+      "test_m0r_dem_raster": {
+        "exit": 1,
+        "sha256": "725052460c0c8f763b12d9a6e4809e69a67f4bd3f176c9566b05e47ecc2ad517",
+        "status": "IMPORT_BLOCKED"
+      },
+      "test_m0r_w03_2d": {
+        "exit": 1,
+        "sha256": "61ac9de90021254e1984ddef0c4b6f1dfbf96df21c9c0f6fa69ab90fe3a254f8",
+        "status": "INCOMPLETE_OR_FAILED"
+      },
+      "test_m0r_w04_cost": {
+        "exit": 0,
+        "sha256": "23f9ba53f9c3201dd52b20f3ab66e6a23ee4923023b319e5cc48c96dea9eca0f",
+        "status": "INCOMPLETE_OR_FAILED"
+      },
+      "test_m0r_w04_ritter": {
+        "exit": 1,
+        "sha256": "2fe40a1409d385c89a6b37f790ecca7396f324d5f0766aeb831e7db1519fc9d6",
+        "status": "INCOMPLETE_OR_FAILED"
+      }
+    },
+    "successful_modules": 231,
+    "wall_ns": 53474998698,
+    "workers": 4
+  }
+}

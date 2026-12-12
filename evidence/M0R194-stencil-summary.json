@@ -1,0 +1,166 @@
+{
+  "cases": 18,
+  "core_checks": 10080,
+  "cost": {
+    "adopted": true,
+    "cells": 160,
+    "faster_pairs": 5,
+    "median_ratio": 0.011387855345566881,
+    "pairs_ns": [
+      {
+        "False": 7348123,
+        "True": 92760
+      },
+      {
+        "False": 7615887,
+        "True": 67001
+      },
+      {
+        "False": 8001331,
+        "True": 91118
+      },
+      {
+        "False": 7448865,
+        "True": 65669
+      },
+      {
+        "False": 7581916,
+        "True": 89696
+      }
+    ],
+    "peak_bytes": {
+      "False": 156288,
+      "True": 16344
+    }
+  },
+  "evidence": {
+    "evidence/M0R194-stencil-cost.json": "ff68361251b10c583aa03fba4e346d345b66bcf65084662be97109c91b41f13a",
+    "evidence/M0R194-stencil-final.json": "4cdde91a4eb27f146fbf7339ee6cce0249301d7f32049588d406228370faa965",
+    "evidence/M0R194-stencil-initial.log": "dac6ebe063c9b0436cf37ddb79f24487bdd70fab47046abd943b5ae5bb967bbf",
+    "evidence/M0R194-stencil-raw.json": "4cdde91a4eb27f146fbf7339ee6cce0249301d7f32049588d406228370faa965",
+    "evidence/M0R194-stencil-replay.json": "4cdde91a4eb27f146fbf7339ee6cce0249301d7f32049588d406228370faa965",
+    "evidence/M0R194-stencil-tests.log": "6bb3aa3398abacc7963f869956cdd46dd383b264f25d17a3169980499160fc51",
+    "evidence/M0R194-stencil-uncached-cost.json": "d1e6333f063e094209968ac0110747b38f6540f9ddb273aa40b8e54590692c1c",
+    "evidence/M0R194-stencil-uncached-tests.log": "f0dc931a3a10b25dad0081d2f962ef1d7061521aa916c2af305cbe90dcf0c954"
+  },
+  "max_cfl": 0.10567571830930475,
+  "max_prediction_error": 2.6158065498845613e-15,
+  "max_residual": 0.0,
+  "min_h": 0.19994841383118994,
+  "python": "3.12.16",
+  "raw_sha256": "4cdde91a4eb27f146fbf7339ee6cce0249301d7f32049588d406228370faa965",
+  "replays_equal": 2,
+  "screen": "DISCRETE_DIAGNOSTIC_MATCH_SPATIAL_INCONSISTENCY_M184_FAIL_RETAINED",
+  "sequences": [
+    {
+      "kind": "square",
+      "linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native": [
+        0.04999999999999926,
+        0.024999999999998832,
+        0.012499999999997295
+      ],
+      "slope": [
+        4,
+        0
+      ]
+    },
+    {
+      "kind": "full",
+      "linear": [
+        0.33333333333333337,
+        0.33333333333333337,
+        0.33333333333333337
+      ],
+      "native": [
+        0.3277777777777778,
+        0.33055555555555743,
+        0.33194444444444365
+      ],
+      "slope": [
+        4,
+        0
+      ]
+    },
+    {
+      "kind": "mixed",
+      "linear": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "native": [
+        0.5000000000000001,
+        0.5000000000000002,
+        0.49999999999999967
+      ],
+      "slope": [
+        4,
+        0
+      ]
+    },
+    {
+      "kind": "square",
+      "linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native": [
+        0.04589389937671393,
+        0.022946949688356064,
+        0.0114734748441768
+      ],
+      "slope": [
+        4,
+        3
+      ]
+    },
+    {
+      "kind": "full",
+      "linear": [
+        0.33333333333333337,
+        0.33333333333333337,
+        0.33333333333333337
+      ],
+      "native": [
+        0.32913140992666146,
+        0.3310174080015936,
+        0.33212220468691583
+      ],
+      "slope": [
+        4,
+        3
+      ]
+    },
+    {
+      "kind": "mixed",
+      "linear": [
+        0.5369695779774848,
+        0.5369695779774848,
+        0.5369695779774848
+      ],
+      "native": [
+        0.5299328712017451,
+        0.5333897623088637,
+        0.5351647958706657
+      ],
+      "slope": [
+        4,
+        3
+      ]
+    }
+  ],
+  "steps": 36,
+  "test_log_sha256": "6bb3aa3398abacc7963f869956cdd46dd383b264f25d17a3169980499160fc51",
+  "tests": {
+    "dependency": 18,
+    "full_suite": false,
+    "new": 5,
+    "passed": 23
+  }
+}
