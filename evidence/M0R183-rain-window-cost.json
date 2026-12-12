@@ -1,0 +1,1 @@
+{"adopted":true,"calls_per_side":1200,"faster_pairs":4,"median_ratio":0.7436795374219496,"pairs_ns":[{"False":29830728,"True":22184502},{"False":28251708,"True":22036759},{"False":45254698,"True":19524322},{"False":27674087,"True":31386453},{"False":30729542,"True":20317488}],"scope":"audit-only temporary projection copying; not native physics"}

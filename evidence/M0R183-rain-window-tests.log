@@ -1,0 +1,21 @@
+test_clock_gap_and_small_stall (test_m0r183_rain_window.RainWindow.test_clock_gap_and_small_stall) ... ok
+test_credit_and_copy_equivalence (test_m0r183_rain_window.RainWindow.test_credit_and_copy_equivalence) ... ok
+test_dry_and_mixed_duration (test_m0r183_rain_window.RainWindow.test_dry_and_mixed_duration) ... ok
+test_large_discrete_failure (test_m0r183_rain_window.RainWindow.test_large_discrete_failure) ... ok
+test_bound (test_m0r171_rain_remainder.RainCarry.test_bound) ... ok
+test_checkpoint_and_stale (test_m0r171_rain_remainder.RainCarry.test_checkpoint_and_stale) ... ok
+test_finite_and_dry (test_m0r171_rain_remainder.RainCarry.test_finite_and_dry) ... ok
+test_reject_unsupported (test_m0r171_rain_remainder.RainCarry.test_reject_unsupported) ... ok
+test_stall_and_split (test_m0r171_rain_remainder.RainCarry.test_stall_and_split) ... ok
+test_variable_forcing_and_restart (test_m0r171_rain_remainder.RainCarry.test_variable_forcing_and_restart) ... ok
+test_exact_projection_and_pin (test_m0r160_water.StagedWater.test_exact_projection_and_pin) ... ok
+test_identity_and_clock (test_m0r160_water.StagedWater.test_identity_and_clock) ... ok
+test_positive_heat_no_infiltration_is_separate (test_m0r160_water.StagedWater.test_positive_heat_no_infiltration_is_separate) ... ok
+test_pulse_and_two_versions (test_m0r160_water.StagedWater.test_pulse_and_two_versions) ... ok
+test_science (test_m0r160_water.StagedWater.test_science) ... ok
+test_unsupported_budgets (test_m0r160_water.StagedWater.test_unsupported_budgets) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.266s
+
+OK
