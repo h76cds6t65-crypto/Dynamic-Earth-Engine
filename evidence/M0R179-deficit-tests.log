@@ -1,0 +1,17 @@
+test_actual_history (test_m0r179_deficit.Deficit.test_actual_history) ... ok
+test_existing_event (test_m0r179_deficit.Deficit.test_existing_event) ... ok
+test_growth (test_m0r179_deficit.Deficit.test_growth) ... ok
+test_reference (test_m0r179_deficit.Deficit.test_reference) ... ok
+test_saturation_fraction (test_m0r179_deficit.Deficit.test_saturation_fraction) ... ok
+test_exact_integer_interval (test_m0r170_reentry.ReentryAudit.test_exact_integer_interval) ... ok
+test_invalid_input (test_m0r170_reentry.ReentryAudit.test_invalid_input) ... ok
+test_terminal_worlds (test_m0r170_reentry.ReentryAudit.test_terminal_worlds) ... ok
+test_unrepresentable_growth_deficit (test_m0r170_reentry.ReentryAudit.test_unrepresentable_growth_deficit) ... ok
+test_binding_and_event (test_m0r153_soil_aquifer.SoilAquifer.test_binding_and_event) ... ok
+test_capacity_and_start_donor (test_m0r153_soil_aquifer.SoilAquifer.test_capacity_and_start_donor) ... ok
+test_science (test_m0r153_soil_aquifer.SoilAquifer.test_science) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.835s
+
+OK
