@@ -1,0 +1,52 @@
+{
+  "commits": 8,
+  "cost": {
+    "adopted": true,
+    "calls_per_side": 3,
+    "faster_pairs": 5,
+    "median_ratio": 0.34306938485855676,
+    "pairs_ns": [
+      {
+        "False": 51598161,
+        "True": 18186648
+      },
+      {
+        "False": 50802251,
+        "True": 17428697
+      },
+      {
+        "False": 111001345,
+        "True": 21654505
+      },
+      {
+        "False": 49291215,
+        "True": 18695695
+      },
+      {
+        "False": 56182450,
+        "True": 18048309
+      }
+    ],
+    "requests_per_call": 6
+  },
+  "db_unchanged": 4,
+  "domains": 4,
+  "native_stages": 56,
+  "pixels": 929,
+  "random_cases": 30,
+  "rejected": 12,
+  "replays_equal": true,
+  "science_sha256": "9026f5d8fd6175de78ec7b733aa6b2c785ecf581e5744ee36354ea3e73905c70",
+  "scope": "bounded read-only synthetic multi-domain support; no runtime",
+  "selected_tests": 17,
+  "snapshots": 12,
+  "subset_views": 36,
+  "test_modules": [
+    "test_m0r167_committed_map",
+    "test_m0r172_geometry",
+    "test_m0r176_raster",
+    "test_m0r182_multidomain",
+    "test_m0r186_multiraster"
+  ],
+  "views": 48
+}
