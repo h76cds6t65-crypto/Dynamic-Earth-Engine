@@ -1,0 +1,29 @@
+test_core_and_boundary (test_m0r184_slope.Slope.test_core_and_boundary) ... ok
+test_core_excludes_outside (test_m0r184_slope.Slope.test_core_excludes_outside) ... ok
+test_exact_continuum_residual (test_m0r184_slope.Slope.test_exact_continuum_residual) ... ok
+test_index_reference (test_m0r184_slope.Slope.test_index_reference) ... ok
+test_bad_bed (test_m0r128_mixed_terrain.MixedTerrain.test_bad_bed) ... ok
+test_cache_equality (test_m0r128_mixed_terrain.MixedTerrain.test_cache_equality) ... ok
+test_flat_equivalence (test_m0r128_mixed_terrain.MixedTerrain.test_flat_equivalence) ... ok
+test_nonflat_ledger (test_m0r128_mixed_terrain.MixedTerrain.test_nonflat_ledger) ... ok
+test_original (test_m0r128_mixed_terrain.MixedTerrain.test_original) ... ok
+test_rest_all (test_m0r128_mixed_terrain.MixedTerrain.test_rest_all) ... ok
+test_unsafe_step (test_m0r128_mixed_terrain.MixedTerrain.test_unsafe_step) ... ok
+test_cache_and_no_mutation (test_m0r_t03_exchange.T03.test_cache_and_no_mutation) ... ok
+test_complete (test_m0r_t03_exchange.T03.test_complete) ... ok
+test_dry (test_m0r_t03_exchange.T03.test_dry) ... ok
+test_invalid_states (test_m0r_t03_exchange.T03.test_invalid_states) ... ok
+test_unsafe_step (test_m0r_t03_exchange.T03.test_unsafe_step) ... ok
+test_wall_and_cell_exchange (test_m0r_t03_exchange.T03.test_wall_and_cell_exchange) ... ok
+test_all_dry (test_m0r_swe_topography.Topography.test_all_dry) ... ok
+test_dry_barrier (test_m0r_swe_topography.Topography.test_dry_barrier) ... ok
+test_dynamic_smoke (test_m0r_swe_topography.Topography.test_dynamic_smoke) ... ok
+test_flat_face_reuse (test_m0r_swe_topography.Topography.test_flat_face_reuse) ... ok
+test_invalid (test_m0r_swe_topography.Topography.test_invalid) ... ok
+test_replay (test_m0r_swe_topography.Topography.test_replay) ... ok
+test_wet_lake (test_m0r_swe_topography.Topography.test_wet_lake) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.570s
+
+OK

@@ -1,0 +1,1 @@
+{"adopted":true,"calls_per_arm":3,"faster_pairs":5,"median_ratio":0.015879667444575193,"pairs_ns":[{"False":258458715,"True":4187072},{"False":259702720,"True":3963636},{"False":268567113,"True":4366132},{"False":263909062,"True":3885668},{"False":265505938,"True":4216146}],"scope":"diagnostic key lookup, not solver"}
