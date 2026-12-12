@@ -530,3 +530,6 @@ M0R172 新建合成幾何支撐候選已發布並讀回：4新世界、8提交�
 
 
 2026-12-13 M0R198 已發布，M189–198 第九批十項皆有有界結果。八域地圖與時間軸 9 個 64² 視窗，直接十對中位耗時比含完整重演 .57204、已有快照 .26242，兩組輸出逐位元相同，僅明示選用。M197 新增可接續分批回歸。236 個模組實跑嘗試，1780 項通過、M53/M57 兩項歷史失敗、M50 另六項缺 rasterio 未執行。M194 已定位混合網格初始空間不一致，M184 未修復。先核對 M34 與 M198 封存，再看 [第十批路線](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6456e2a3ed0dc2891f80bb8694fe0d574986da03/docs/ROADMAP_ADAPTIVE_BATCH10_523.md) 和 [回歸流程](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6456e2a3ed0dc2891f80bb8694fe0d574986da03/docs/m0r197_batches_review.md)。下一步 M199 仿射共用面重構前置，M34 verified 與所有原門檻保留。
+
+
+2026-12-13 M0R203 已發佈第十批前五項，先核對 M34 與 M203。94 項去重選定測試通過。M199 全濕仿射前置通過，M200 六組最細相對誤差皆小於 3.5e−15，但三尺度嚴格遞減 0/6，保留失敗。M201 逐筆重演、M202 同位置重訪與 M203 鹽分餘數均為有界研究。鹽分停滯由 153 步減為 113 步，93 步變差，單位鹽反覆換邊。未改原生物理及預設行為。下一步按[第十批路線](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/12642a5ea17f20cafd7e0291e3496b7e3d83be88/docs/ROADMAP_ADAPTIVE_BATCH10_523.md)進行 M204 多密度顆粒比容與孔隙。M34 verified 和歷史阻斷全部保留。
