@@ -1,0 +1,54 @@
+{
+  "cost": {
+    "adopt": true,
+    "faster_pairs": 4,
+    "median_ratio": 0.7524683813019378,
+    "rows": [
+      {
+        "False": 328115028,
+        "True": 246896184
+      },
+      {
+        "False": 312228244,
+        "True": 352986353
+      },
+      {
+        "False": 363508876,
+        "True": 253280471
+      },
+      {
+        "False": 331602546,
+        "True": 306862706
+      },
+      {
+        "False": 399737743,
+        "True": 262860033
+      }
+    ]
+  },
+  "evidence_sha256": {
+    "docs/m0r131_vertical_protocol.md": "a76ff8e407866e58eab32f5361853a2d2bed59f7735766a543919991d0f658a6",
+    "docs/m0r131_vertical_review.md": "d07aea64a0d71c2b28691dba3e87423f0de505cb93c5edcbd47ca0a200406b39",
+    "evidence/M0R131-cost.json": "40d8b535d29f556feac4a75204b5398c91bd06cf3e3805474631d8bb3d55a878",
+    "evidence/M0R131-vertical.json": "f5207e1f0b71910bf44fa842793f3239722018de73e0509550ffd3cdac38206d",
+    "evidence/m0r131-selected-preopt.log": "87ac3d4cda70226f3e4b528052dfc121a705e4044690ccff8ef1c4c226181c3a",
+    "evidence/m0r131-selected.log": "31e640bbbb662dc3df2fc22eff44811b5a2114ab65e58b8d179ebc606bf11715",
+    "src/vertical_view_candidate.py": "12f9c19b5d3f06591d1e4936adebeb9492def997823c7e1b9ee3cd1f433322f0",
+    "tests/test_m0r131_vertical.py": "4d2d00b80304b118867a774dfb66d9c6aa9f5de1b69895e9e6bd5df6db0b3b2f",
+    "tools/experiment_m0r131_vertical.py": "8df4740422798947c04b0099d7e1d4b39b63eb7664b3597eb00db6e7b3714785"
+  },
+  "historical_frames": 26,
+  "next": "W08/E134 fixed-gravity isothermal hydrostatic profile after publication; original gates unchanged.",
+  "parent": "e0b7708f200b47221e9f9f6ce9c667a91b8ef1b9",
+  "replay_identical": true,
+  "status": "BOUNDED_READ_ONLY_NOT_ACTIVATED",
+  "synthetic_cases": 400,
+  "tests": {
+    "dependency": 28,
+    "new": 5,
+    "passed_unique": 33,
+    "pre_post": true
+  },
+  "version": "M0R131-vertical",
+  "views": 426
+}

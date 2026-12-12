@@ -1,0 +1,38 @@
+test_immutable (tests.test_m0r131_vertical.Vertical.test_immutable) ... ok
+test_independent_cases (tests.test_m0r131_vertical.Vertical.test_independent_cases) ... ok
+test_invalid (tests.test_m0r131_vertical.Vertical.test_invalid) ... ok
+test_science (tests.test_m0r131_vertical.Vertical.test_science) ... ok
+test_zero_and_geometry (tests.test_m0r131_vertical.Vertical.test_zero_and_geometry) ... ok
+test_bad_band (tests.test_m0r125_subsurface.Subsurface.test_bad_band) ... ok
+test_bad_rows (tests.test_m0r125_subsurface.Subsurface.test_bad_rows) ... ok
+test_binding (tests.test_m0r125_subsurface.Subsurface.test_binding) ... ok
+test_historical_unknown (tests.test_m0r125_subsurface.Subsurface.test_historical_unknown) ... ok
+test_invalid_support (tests.test_m0r125_subsurface.Subsurface.test_invalid_support) ... ok
+test_no_synthetic_to_historical (tests.test_m0r125_subsurface.Subsurface.test_no_synthetic_to_historical) ... ok
+test_render (tests.test_m0r125_subsurface.Subsurface.test_render) ... ok
+test_science (tests.test_m0r125_subsurface.Subsurface.test_science) ... ok
+test_unknown_vs_zero (tests.test_m0r125_subsurface.Subsurface.test_unknown_vs_zero) ... ok
+test_zoom_return (tests.test_m0r125_subsurface.Subsurface.test_zoom_return) ... ok
+test_civil_water_and_registry (tests.test_m0r_evolution_view.EvolutionView.test_civil_water_and_registry) ... ok
+test_exact_seek_and_immutability (tests.test_m0r_evolution_view.EvolutionView.test_exact_seek_and_immutability) ... ok
+test_frames_and_support (tests.test_m0r_evolution_view.EvolutionView.test_frames_and_support) ... ok
+test_missing_and_mixed (tests.test_m0r_evolution_view.EvolutionView.test_missing_and_mixed) ... ok
+test_observation_wrong_world (tests.test_m0r_evolution_view.EvolutionView.test_observation_wrong_world) ... ok
+test_tamper_rejected (tests.test_m0r_evolution_view.EvolutionView.test_tamper_rejected) ... ok
+test_competing_and_overflow (tests.test_m0r_ozone.Ozone.test_competing_and_overflow) ... ok
+test_immutable_and_order (tests.test_m0r_ozone.Ozone.test_immutable_and_order) ... ok
+test_invalid (tests.test_m0r_ozone.Ozone.test_invalid) ... ok
+test_no_same_window_reuse (tests.test_m0r_ozone.Ozone.test_no_same_window_reuse) ... ok
+test_science (tests.test_m0r_ozone.Ozone.test_science) ... ok
+test_stoichiometry (tests.test_m0r_ozone.Ozone.test_stoichiometry) ... ok
+test_immutable_and_dry_river (tests.test_m0r_ocean_layers.OceanLayers.test_immutable_and_dry_river) ... ok
+test_invalid (tests.test_m0r_ocean_layers.OceanLayers.test_invalid) ... ok
+test_mixing_and_dilution (tests.test_m0r_ocean_layers.OceanLayers.test_mixing_and_dilution) ... ok
+test_reject_competing_donors (tests.test_m0r_ocean_layers.OceanLayers.test_reject_competing_donors) ... ok
+test_science (tests.test_m0r_ocean_layers.OceanLayers.test_science) ... ok
+test_signed_heat (tests.test_m0r_ocean_layers.OceanLayers.test_signed_heat) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 6.437s
+
+OK
