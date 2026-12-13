@@ -1,5 +1,9 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-14｜[M268 海岸出口分時對帳](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/437bb4c2efdadc2354350fd504768de2b680a3e4/docs/m0r268_outlet_review.md)
+
+目前公開檢查點為 `437bb4c2efdadc2354350fd504768de2b680a3e4`，包含下方稽核及新增七個檔案。由 M267 完整封存出發時，使用 LATEST.json 的 public_checkpoint 所列 **20 個**公開新增檔案及目前公開清單。兩次分時報告相同，另 12 項檢查通過。0.6875 秒時泥沙出口差距達 21.986 kg，最後五段抵銷 1.878 kg。按整秒或細時間窗分解，水量項占比變化很大，不據此調整參數。先恢復封存及補驗 M265，後續對照前 0.25 秒的供給格事件順序。M34 基線、M267 私有封存、正式缺口與 M1 失敗不變。
+
 ## 2026-12-14｜[M268 公開稽核與輸運對照](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/b05e1b94e5321f2800853fc095e391588a3f7a06/docs/m0r268_gap_review.md)
 
 已回讀開發分支 `b05e1b94e5321f2800853fc095e391588a3f7a06`。正式完整基線仍是 M34。最近的完整研究封存鏈仍到 M267，請讀 LATEST.json 的 `work_in_progress.archive` 及 `public_checkpoint`。先核對 M34、M226、M227 至 M267 共 43 包與 1178＋3239 筆校驗。最後一包用下方指定的 12,696 bytes 版本。依 M268 公開清單加入 13 個新增檔，保留 M267 私有清單。本次主機斷線，43 包只核對識別碼、名稱及大小，原生 Python 及私包逐檔複驗待補。
