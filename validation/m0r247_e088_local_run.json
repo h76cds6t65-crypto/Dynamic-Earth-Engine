@@ -1,0 +1,52 @@
+{
+  "execution_actor": "ChatGPT local engineering runner (not independent acceptance owner)",
+  "field_owner": "HYD: abstract water ledger g",
+  "fixture": "100000000g donor; 70000000g internal and 60000000g external request; separate 30000g receiver opening; input explicitly ledgered",
+  "formal_remaining": [
+    "versioned original acceptance registration with authorized responsible reviewer",
+    "LC07 independent clean environment still separately open",
+    "scope is local abstract stock, not full ecological runtime or independent module identity"
+  ],
+  "formal_status": "NOT_RUN",
+  "id": "E088",
+  "local_criterion": "PASS",
+  "original_condition": "100 噸庫存對 130 噸需求，分配總量不超庫存",
+  "raw_log_refs": [
+    "evidence/m0r247_raw/commands.txt",
+    "evidence/m0r247_raw/environment.txt",
+    "evidence/m0r247_raw/science1.json",
+    "evidence/m0r247_raw/science2.json",
+    "evidence/m0r247_raw/tests.log",
+    "evidence/m0r247_raw/admission.json",
+    "evidence/m0r247_raw/cost.json"
+  ],
+  "result": {
+    "allocated_g": 100000000,
+    "demand_g": 130000000,
+    "ledger_residual_g": 0,
+    "overcommit_rejections": 2,
+    "selected_tests": 47,
+    "stock_g": 100000000,
+    "unmet_g": 30000000,
+    "worlds": 2
+  },
+  "run_id": "M0R247-E088-local-01",
+  "scope": "abstract native HYD ledger; no independent acceptance owner or host, ecology kinetics not tested",
+  "seed": 247,
+  "source_commit": "d3f31472f703a0f45877e83fc3ea419afcf4563e",
+  "source_pins": {
+    "docs/m0r247_e088_protocol.md": "d4f3a6465d6a680b3866e4b4a3cd32e3070dab9875402792019275c5e06ffbd4",
+    "src/core_recovery_audit.py": "7bdca559892a408db10870bd518c7a38ce6cd1870e14d5c184c9c20b943279fb",
+    "src/coupling.py": "e1c6b677f2b67b339c1770e98c1f02c1a533410298405c04c3db83c575b846e1",
+    "src/m0_v19.py": "4e20e09df4374601eb04a5de4f57bec9c940c3fe29ca414aa81f9bd2efd7148c",
+    "src/owner_contract.py": "7b919a154d73d78e2273967285128b1bb33ea614bb9f4c19756aebbd72a1dbbe",
+    "src/road_villages.py": "4a227f58c040bc173a5b26dcbf40df29fe92fd7efa5ee45ff9c1348a8346b457",
+    "tests/test_m0r247_e088.py": "6da239ad40ee6e72160abe4757dc8ab0047dfc91faa30038b21e9948d076848a",
+    "tools/experiment_m0r02.py": "2a906e5c189c67b3c6579a0e96208e71e03beca13668b15f05a2f2d7d132a81a",
+    "tools/experiment_m0r247_e088.py": "3389e63561e1873d96eb3f0167fc59b9d90c25ce8e5ef76a85a59f51306055a1",
+    "validation/v0.11/64_Unified_Validation_Register.csv": "41a29935948314365e7278c13ce7c5a9d9a788f6472fedac03acd5e01eee6a54"
+  },
+  "stage": "M0",
+  "tolerance_g": 0,
+  "units": "integer grams; 1 metric tonne = 1000000 g"
+}
