@@ -1,0 +1,61 @@
+{
+  "closed_ref_m2": 510065621724088.5,
+  "closed_rel": 1.2253325324836014e-16,
+  "cost": {
+    "median_ratio": 0.48648274154484783,
+    "mpmath": "1.3.0",
+    "pairs_ns": [
+      [
+        18201426,
+        8667165
+      ],
+      [
+        16996634,
+        8629059
+      ],
+      [
+        18591621,
+        8431228
+      ],
+      [
+        17889988,
+        8780051
+      ],
+      [
+        17205190,
+        8370028
+      ]
+    ],
+    "peaks": [
+      523688,
+      530200
+    ],
+    "python": "3.13.5",
+    "wins": 5
+  },
+  "global_area_m2": 510065621724088.44,
+  "grids": [
+    [
+      10,
+      648,
+      2.450665064967203e-16
+    ],
+    [
+      2,
+      16200,
+      1.2253325324836014e-16
+    ]
+  ],
+  "max_parent": 2.8108286053341157e-16,
+  "max_ref": 6.166830670439399e-16,
+  "max_split": 5.513110706841391e-16,
+  "new_tests": 4,
+  "parent_cases": 648,
+  "reference_cases": 110,
+  "science_replays_equal": 2,
+  "science_sha256": "722373b746d29caa9dd8cc4d2a613acfbfde39df0fffd6103487756db1de126e",
+  "scope": "bounded nominal WGS84 geodetic rectangle area only; no formal promotion",
+  "sphere_rel": 0.0,
+  "split_cases": 80,
+  "tests_pass": 47
+}
