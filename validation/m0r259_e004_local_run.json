@@ -1,0 +1,17 @@
+{
+  "formal": "NOT_RUN",
+  "id": "E004",
+  "local": "LOCAL_CRITERION_PASS_FIXTURE",
+  "owner": "PENDING_OWNER_ASSIGNMENT",
+  "protocol": "docs/m0r259_e004_protocol.md",
+  "review": "docs/m0r259_e004_review.md",
+  "scope": "nominal WGS84 radial cube area candidate, not runtime authority",
+  "summary": "evidence/M0R259-e004-summary.json",
+  "tests": {
+    "full_suite": false,
+    "historical": 39,
+    "new": 3,
+    "passed": 42
+  },
+  "tolerance_rel": 1e-10
+}

@@ -1,0 +1,156 @@
+{
+  "benchmark": {
+    "median_ratio": 0.07652033505826136,
+    "pairs_ns": [
+      [
+        204090834,
+        15617099
+      ],
+      [
+        327370031,
+        16074612
+      ],
+      [
+        472831661,
+        30593206
+      ],
+      [
+        193908998,
+        17823345
+      ],
+      [
+        194287491,
+        16596839
+      ]
+    ],
+    "peaks": [
+      201208,
+      80376
+    ],
+    "python": "3.13.5",
+    "select_optional": true,
+    "wins": 5
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "python": "3.13.5",
+    "scipy": "1.17.0"
+  },
+  "formal": "NOT_RUN",
+  "limits": [
+    "no physical terrain surface",
+    "no native authority or stock remap",
+    "no independent host",
+    "M1 original sediment failure unchanged"
+  ],
+  "local": "LOCAL_CRITERION_PASS_FIXTURE",
+  "parent": "ecffb75131d4e9f15fb15b38ca6cd5147d500494",
+  "parents_verified": 4279,
+  "science": {
+    "cells": 8190,
+    "geodetic_total_m2": 510065621724088.44,
+    "grids": [
+      {
+        "area_m2": 510065621724090.25,
+        "cells": 6,
+        "global_rel": 3.430931090954084e-15,
+        "max_m2": 85115804601741.33,
+        "min_m2": 84801201658562.47,
+        "n": 1,
+        "sphere_cell_max_rel": 3.3010053674844677e-15,
+        "sphere_global_rel": 3.3010053674844677e-15
+      },
+      {
+        "area_m2": 510065621724090.25,
+        "cells": 24,
+        "global_rel": 3.430931090954084e-15,
+        "max_m2": 21278951150435.332,
+        "min_m2": 21200300414640.617,
+        "n": 2,
+        "sphere_cell_max_rel": 3.3010053674844677e-15,
+        "sphere_global_rel": 3.3010053674844677e-15
+      },
+      {
+        "area_m2": 510065621724090.25,
+        "cells": 96,
+        "global_rel": 3.430931090954084e-15,
+        "max_m2": 8187902283507.083,
+        "min_m2": 3302867818528.46,
+        "n": 4,
+        "sphere_cell_max_rel": 7.629983737413315e-15,
+        "sphere_global_rel": 3.423264825539448e-15
+      },
+      {
+        "area_m2": 510065621724088.6,
+        "cells": 384,
+        "global_rel": 2.450665064967203e-16,
+        "max_m2": 2394051044247.3477,
+        "min_m2": 631648376627.3553,
+        "n": 8,
+        "sphere_cell_max_rel": 3.763479873830407e-15,
+        "sphere_global_rel": 1.222594580549803e-16
+      },
+      {
+        "area_m2": 510065621724088.6,
+        "cells": 1536,
+        "global_rel": 2.450665064967203e-16,
+        "max_m2": 625859112886.3761,
+        "min_m2": 138568905839.35156,
+        "n": 16,
+        "sphere_cell_max_rel": 2.0431830682750707e-14,
+        "sphere_global_rel": 1.222594580549803e-16
+      },
+      {
+        "area_m2": 510065621724088.6,
+        "cells": 6144,
+        "global_rel": 2.450665064967203e-16,
+        "max_m2": 158289417521.10583,
+        "min_m2": 32495790028.551693,
+        "n": 32,
+        "sphere_cell_max_rel": 1.5030729195540056e-13,
+        "sphere_global_rel": 1.222594580549803e-16
+      }
+    ],
+    "max_reference_rel": 7.513943788011163e-15,
+    "reference_total_m2": 510065621724088.5,
+    "splits": [
+      [
+        1,
+        6,
+        0.0
+      ],
+      [
+        2,
+        24,
+        0.0
+      ],
+      [
+        4,
+        96,
+        7.394674838995057e-15
+      ],
+      [
+        8,
+        384,
+        1.9325675014283476e-16
+      ],
+      [
+        16,
+        1536,
+        2.2277106450174507e-16
+      ]
+    ],
+    "topology_cells": 510,
+    "wrong_equal_max_rel": 1.5547461085332193,
+    "wrong_sphere_rel": 0.002239460224473735
+  },
+  "science_sha256": "6cc63edb6e3094a52ca28333e962cc5cb0ff4b0ed7813cb6a5b009a0d11f4eee",
+  "scope": "nominal WGS84 radial cube area candidate, not runtime authority",
+  "tests": {
+    "full_suite": false,
+    "historical": 39,
+    "new": 3,
+    "passed": 42
+  },
+  "version": "M0R259-e004"
+}
