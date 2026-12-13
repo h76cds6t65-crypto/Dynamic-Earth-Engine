@@ -1,0 +1,50 @@
+{
+  "benchmark": {
+    "median_ratio": 0.09893123690262912,
+    "pairs_ns": [
+      [
+        181842711,
+        17424040
+      ],
+      [
+        191076266,
+        19292421
+      ],
+      [
+        296454398,
+        42681609
+      ],
+      [
+        463452972,
+        39570545
+      ],
+      [
+        196782337,
+        19467920
+      ]
+    ],
+    "peaks": [
+      4876044,
+      4849798
+    ],
+    "queries": 10,
+    "wins": 5
+  },
+  "formal": "NOT_RUN",
+  "identical_science_runs": 2,
+  "next": "E016 camera independence",
+  "parent": "f6753a242386ae64d91399df8d0506ad91ebdc00",
+  "parent_payloads_unchanged": 4363,
+  "python": "3.13.5",
+  "science": {
+    "max_error_m": 4.6559023303440484e-10,
+    "rejections": 21,
+    "selection_pairs": 1200,
+    "snapshots": 2,
+    "stable_ids": 200
+  },
+  "scope": "Synthetic GEO10 pinned snapshots; no renderer or native global authority.",
+  "selected_tests": 34,
+  "status": "LOCAL_PASS_FIXTURE",
+  "version": "M0R264-e015"
+}
