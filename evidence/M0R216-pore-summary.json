@@ -1,0 +1,54 @@
+{
+  "cases": 309,
+  "cost": {
+    "faster_pairs": 5,
+    "median_ratio": 0.8673924154473815,
+    "pairs_ns": [
+      {
+        "False": 165523593,
+        "True": 126280409
+      },
+      {
+        "False": 142042999,
+        "True": 123207020
+      },
+      {
+        "False": 210361789,
+        "True": 136947377
+      },
+      {
+        "False": 160717119,
+        "True": 143682856
+      },
+      {
+        "False": 159527407,
+        "True": 154969912
+      }
+    ],
+    "peak_bytes": {
+      "False": 9252748,
+      "True": 9263552
+    },
+    "screen": true
+  },
+  "displacement_roles": 231,
+  "exhaustive": 1372,
+  "python": "3.13.5",
+  "raw_sha256": {
+    "evidence/M0R216-cost.json": "9e7094ca212524d743572eb756338a39865b420bd6b2811dfad58d548a09ef48",
+    "evidence/M0R216-replay.json": "c830e26bce38d1f53a2d31284111d2d5aef89247dc7850443c1a3a4a2a3f4727",
+    "evidence/M0R216-science.json": "c830e26bce38d1f53a2d31284111d2d5aef89247dc7850443c1a3a4a2a3f4727",
+    "evidence/M0R216-science.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/M0R216-tests.log": "2bb0b5488b80717dcdeb7b2e47cc7bc4584c5624ce4fc361434d5225f2ece569"
+  },
+  "refill_roles": 507,
+  "role_checks": 927,
+  "science_replays_equal": 2,
+  "scope": "BOUNDED_DIAGNOSTIC_PASS_NOT_PROMOTED",
+  "tests": {
+    "full_suite": false,
+    "new": 4,
+    "passed": 18
+  },
+  "unmet_roles": 446
+}
