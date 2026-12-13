@@ -1,0 +1,75 @@
+{
+  "limits": [
+    "same grid independent code only",
+    "no EGM2008 or ETOPO2022 admission",
+    "no upstream byte authentication or raw grid distribution",
+    "no native or runtime changes",
+    "no full suite"
+  ],
+  "matched": {
+    "decision": "OPT_IN_REPEATED_SITE_ONLY",
+    "equal": true,
+    "median_ratio": 0.32600761419729196,
+    "pairs_ns": [
+      [
+        11807942,
+        3849479
+      ],
+      [
+        12140435,
+        4235602
+      ],
+      [
+        12113445,
+        4272247
+      ],
+      [
+        11869543,
+        3861306
+      ],
+      [
+        11549429,
+        3764864
+      ]
+    ],
+    "peaks": [
+      261760,
+      265160
+    ],
+    "python": "3.13.5",
+    "ratios": [
+      0.32600761419729196,
+      0.34888387442459845,
+      0.3526863745202129,
+      0.3253121034230214,
+      0.32597836654954976
+    ],
+    "wins": 5
+  },
+  "parent_archives": 19,
+  "parent_payloads_unchanged": 3976,
+  "science": {
+    "grid_sha256": "c02a6eb70a7a78efebe5adf3ade626eb75390e170bb8b3f36136a2c28f5326a0",
+    "max_reference_difference_m": 1.8189894035458565e-12,
+    "max_roundtrip_m": 0.0,
+    "origin_undulation_m": 17.161579132080078,
+    "points": 817,
+    "pole_checks": 722,
+    "proj": "9.5.1",
+    "pyproj": "3.7.2",
+    "reference_comparisons": 4902,
+    "roundtrips": 2451,
+    "sample_undulation_range_m": [
+      -100.50226063333803,
+      81.03679656982422
+    ],
+    "seam_checks": 181
+  },
+  "science_replays": 2,
+  "status": "PASS_BOUNDED_EGM96_ONLY",
+  "tests": {
+    "new": 5,
+    "passed": 18,
+    "selected": 18
+  }
+}
