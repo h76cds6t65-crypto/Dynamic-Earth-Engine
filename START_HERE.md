@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M267（2026-12-14）
+依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M267。M267 增量12696 bytes，SHA256 eed508ed43b54ef9fae1be875ee09385647fc13c714585e80e3ec964489689c5，16 筆新增校驗；檔案庫因同名採 M0R267_e018_DELTA(1).zip，已逐位元組回讀。禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3223筆後核對3239筆及合併 SHA256 b7bcadbc7281586ae75833501968c6aaf53d5881a0bde676f9c5970b0f99679b。E018 固定混合濕網格實際T03通量、子步同步與被動泥沙 LOCAL_PASS_FIXTURE_PARTIAL_SCOPE；720步、2880粗細通量、40697核對、23選定測試、兩次科學輸出一致，4非靜止時間細化及6離散參考對照通過。非完整AMR reflux或權威全球整合，formal NOT_RUN。下一步 M268 准入缺口綜合稽核；M34正式基線不變，原始M1 FAIL及M265重播逾時保留。
+
 ## 最新恢復路徑：M266（2026-12-14）
 依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M266。M266 增量7960 bytes，SHA256 345d650456c96dc9f4b9bcac2dd648ee09f541d926c9da00877df495807f9382，11 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3212筆後核對3223筆及合併 SHA256 ac2d2d0893754c92dd848e7db2b7b66330eabbd4d692d782d3482c5aea0ee5a7。E017 一層 T01/T05 多格水泥沙重映射 LOCAL_PASS_FIXTURE_PARTIAL_SCOPE，240批轉換、1440個別轉換、37440精確核對、28選定測試、兩次科學輸出一致；碳與正式准入 NOT_RUN。索引方案中位比例1.05406，0/5較快，不採用。下一步 M267 原始 E018 粗細邊界通量及子步同步。M34 正式基線不變，原始 M1 FAIL、M265重播逾時保留。
 
