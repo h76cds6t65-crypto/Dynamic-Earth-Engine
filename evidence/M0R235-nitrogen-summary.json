@@ -1,0 +1,59 @@
+{
+  "element_residual_pmol": 0,
+  "matched": {
+    "decision": "OPT_IN_DIAGNOSTIC_ONLY",
+    "median": 0.1718247118171438,
+    "pairs": [
+      [
+        0.06435325800001124,
+        0.011218320000011772
+      ],
+      [
+        0.06713820000001647,
+        0.01103175299999748
+      ],
+      [
+        0.06468965899998125,
+        0.011172592999997732
+      ],
+      [
+        0.0664578970000207,
+        0.011419109000001981
+      ],
+      [
+        0.07029378300001099,
+        0.01094530500000701
+      ]
+    ],
+    "peaks": [
+      3384312,
+      3384024
+    ],
+    "wins": 5
+  },
+  "max_finest_normalized_l1": 0.005801103657115357,
+  "max_integer_discrete_l1_pmol": 121.84308263455127,
+  "parent": "fe79197f8d6f82c4f20aeb83f8bb9c248668345d",
+  "raw_sha256": {
+    "validation/M0R235/cost.json": "1a7e973da1f42eabe8bb7bb02b1b443d45c499e25dec8e7e40c91305a0906ee0",
+    "validation/M0R235/initial_cost.json": "28a9bac4a83465e350460e9a68d981d8613b89b879cbbed348a91dac356677c1",
+    "validation/M0R235/initial_experiment.py": "4a4b568cd1f823b4a63373789b2454dd45bd2bc20287a0f2607e033511e0b100",
+    "validation/M0R235/initial_science.json": "2127dda33b86894a32638e731fea47600e71a4a2b413fe546cc41600e707f961",
+    "validation/M0R235/initial_tests.log": "9a4bf4305f26ce3b33ee8ea8b81d3ec40b9586e12a0457992b7b29febf50aa8a",
+    "validation/M0R235/science1.json": "2127dda33b86894a32638e731fea47600e71a4a2b413fe546cc41600e707f961",
+    "validation/M0R235/science2.json": "2127dda33b86894a32638e731fea47600e71a4a2b413fe546cc41600e707f961",
+    "validation/M0R235/tests.log": "a3625fada2f76c60e45cabd36bcda15377057228b7d424e1af06b76482d5faa6"
+  },
+  "runs": 75,
+  "scope": "synthetic prescribed elemental nitrogen rates; no energy, chemistry, physical reentry, runtime or formal admission",
+  "stationary": 2,
+  "status": "PASS_BOUNDED_BRANCHING_N",
+  "steps": 1860,
+  "strict_refinement": 13,
+  "tests": {
+    "new": 4,
+    "passed": 30,
+    "scope": "selected"
+  },
+  "version": "M0R235-nitrogen"
+}
