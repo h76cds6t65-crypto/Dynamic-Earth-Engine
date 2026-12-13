@@ -1,0 +1,65 @@
+{
+  "actual_missing_source": true,
+  "benchmark": {
+    "median_ms": {
+      "2x2": 669.40243,
+      "serial": 670.309438
+    },
+    "samples_ms": {
+      "2x2": [
+        712.055022,
+        669.40243,
+        717.430763,
+        635.30383,
+        609.692064
+      ],
+      "serial": [
+        625.7323,
+        648.388569,
+        738.477577,
+        670.309438,
+        702.004403
+      ]
+    },
+    "scope": "same-host constrained launch plus fixture",
+    "serial_over_partition": 1.001354951758989,
+    "serial_wins": 2
+  },
+  "exact_results": true,
+  "formal": "NOT_RUN",
+  "full_E321": "NOT_RUN",
+  "independent_host": "BLOCKED",
+  "kernel_probes_per_profile": 7,
+  "limitations": [
+    "same host and system stdlib",
+    "not full network namespace or hostile sandbox",
+    "simulated missing dependencies",
+    "not physical low-end machine",
+    "LC03 not run",
+    "no formal approval"
+  ],
+  "local": "LOCAL_PASS_FIXTURE",
+  "low_as_bytes": 134217728,
+  "low_cpu": 1,
+  "native_commits_per_profile": 2,
+  "new_tests": 3,
+  "next": "M258 original E002/E003",
+  "optimization_decision": "NO_MEASURED_BENEFIT_KEEP_DEFAULT",
+  "original": "LC07/E321",
+  "parent": "3408e0a57d6edb65286882f5374e779cd64ef5cd",
+  "parent_archives": 32,
+  "parent_payloads": 4244,
+  "post_test_unchanged": 4244,
+  "pre_filter_socket_created": 3,
+  "profiles": 4,
+  "rejection_profiles": 4,
+  "retries_per_profile": 2,
+  "science_replays": 2,
+  "science_sha256": "56fa8108bb3bb37083a32dfed08965393070d971c5999584fbb72133c148c673",
+  "simulated_missing_dependencies": [
+    "sqlite3",
+    "libseccomp.so.2"
+  ],
+  "tests": 21,
+  "version": "M0R257-lc07"
+}
