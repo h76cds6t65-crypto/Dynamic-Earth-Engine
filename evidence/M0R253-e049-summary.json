@@ -1,0 +1,153 @@
+{
+  "ids": [
+    "E049"
+  ],
+  "status": "LOCAL_PASS_FIXTURE_PARTIAL_RUNTIME",
+  "formal": "NOT_RUN",
+  "parent": "904f9b7996660940dd4cf30ee7066b3b2a2c9334",
+  "seed": 253049,
+  "worlds": 4,
+  "policies": [
+    null,
+    [
+      64,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      7,
+      4
+    ]
+  ],
+  "commits": 60,
+  "retries": 60,
+  "residual_checks": 1340,
+  "overlap_observations": 4,
+  "worker_faults": 4,
+  "reopens": 4,
+  "recover_copies": 4,
+  "selected_tests": 28,
+  "tolerance": "exact zero",
+  "limitations": [
+    "bounded same native civil profile",
+    "overlapping thread entry not simultaneous CPU execution",
+    "no distributed or independent host",
+    "no native activation",
+    "formal NOT_RUN"
+  ],
+  "bench": [
+    {
+      "n": 2,
+      "partitions": 64,
+      "workers": 1,
+      "pairs_ns": [
+        [
+          1218289,
+          102603
+        ],
+        [
+          507813,
+          934396
+        ],
+        [
+          429941,
+          133915
+        ],
+        [
+          547478,
+          99865
+        ],
+        [
+          422572,
+          107575
+        ]
+      ],
+      "median_ratio": 0.25457200193103185,
+      "wins": 4,
+      "peaks": [
+        592,
+        192
+      ],
+      "opt_in": true
+    },
+    {
+      "n": 1,
+      "partitions": 64,
+      "workers": 4,
+      "pairs_ns": [
+        [
+          53480603,
+          99329
+        ],
+        [
+          38723143,
+          86843
+        ],
+        [
+          33111443,
+          148023
+        ],
+        [
+          35087445,
+          178026
+        ],
+        [
+          26712573,
+          91736
+        ]
+      ],
+      "median_ratio": 0.003434188088133629,
+      "wins": 5,
+      "peaks": [
+        9692,
+        192
+      ],
+      "opt_in": true
+    },
+    {
+      "n": 128,
+      "partitions": 7,
+      "workers": 4,
+      "pairs_ns": [
+        [
+          125195611,
+          120976463
+        ],
+        [
+          153275395,
+          136362646
+        ],
+        [
+          118133585,
+          112588364
+        ],
+        [
+          118817281,
+          98453582
+        ],
+        [
+          110228229,
+          95693087
+        ]
+      ],
+      "median_ratio": 0.8896577692721,
+      "wins": 5,
+      "peaks": [
+        31362,
+        31202
+      ],
+      "opt_in": true
+    }
+  ],
+  "science_replays": 2,
+  "unchanged_parent_payloads": 4169,
+  "final": {
+    "checkpoint19": "8264dcba95b9c3b8e5b78e66f7113568d8a9130394c20c32eccca48edf3af712",
+    "journal19": "d1153726571d420017d026295225320055290b854ff9dfc2d4a1ccac256d3a5d",
+    "outbox19": "2dba808f929eb990e1ac4afe5e0abeac87b2795fc87ce5cec2099d9b4ef34fef",
+    "state19": "073b9c02cd01feb4a225a51bec7b0564dd4db18aa78ad1794e6a7aa6d24f04da"
+  }
+}

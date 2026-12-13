@@ -1,0 +1,41 @@
+{
+  "ids": [
+    "E049"
+  ],
+  "status": "LOCAL_PASS_FIXTURE_PARTIAL_RUNTIME",
+  "formal": "NOT_RUN",
+  "parent": "904f9b7996660940dd4cf30ee7066b3b2a2c9334",
+  "seed": 253049,
+  "worlds": 4,
+  "policies": [
+    null,
+    [
+      64,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      7,
+      4
+    ]
+  ],
+  "commits": 60,
+  "retries": 60,
+  "residual_checks": 1340,
+  "overlap_observations": 4,
+  "worker_faults": 4,
+  "reopens": 4,
+  "recover_copies": 4,
+  "selected_tests": 28,
+  "tolerance": "exact zero",
+  "limitations": [
+    "bounded same native civil profile",
+    "overlapping thread entry not simultaneous CPU execution",
+    "no distributed or independent host",
+    "no native activation",
+    "formal NOT_RUN"
+  ]
+}
