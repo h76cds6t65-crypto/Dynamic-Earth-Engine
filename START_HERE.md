@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M247（2026-12-13）
+使用者確認工程重心逐步轉回正式准入；先讀研究提交的 docs/ADMISSION_FIRST_POLICY.md，再依 LATEST.json 最新封存鏈核對 M34、M226 和 M227–M247。M247 增量 50595 bytes，SHA256 d3a5e8a7c362d847fd7022660fb0fdf8b85312a5954fa2e4fc9d4e9017d6473e，19 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2858筆後核對2877筆及合併 SHA256 c5e4f5bc6229b5abc9aef81ef8c39b8b6a239e6bcb364a67c67720ab5499750f。E088 原始本機數值條件 PASS，formal NOT_RUN；下一步 M248 准入優先整合回歸，M34 正式基線不變。
+
 ## 最新恢復路徑：M246（2026-12-13）
 依 LATEST.json 最新封存鏈核對 M34、M226 和 M227–M246。M246 增量 25806 bytes，SHA256 e7765d3f7e4835b679fe8b9294518ff8b32d07325879b28788857233b9f41ab5，21 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2837筆後核對2858筆及合併 SHA256 83b325da3eac6784cede789d7620a01d2b6b7f6daf56e2f08f10b0f9da54ac8c。下一步 M247，M34 正式基線不變。M246 原始 M1 15.7249% FAIL，異質指標不可替代正式准入。
 
