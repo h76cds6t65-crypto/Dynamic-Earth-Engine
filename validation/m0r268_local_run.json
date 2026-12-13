@@ -1,0 +1,65 @@
+{
+  "version": "M0R268-gap-audit",
+  "status": "PUBLIC_CHECKPOINT_ONLY",
+  "parent": "ceb43bf9b61ee63dae30b75c6946132034d8cafd",
+  "parent_tree": "689e807b8b457a83ffe7bd6344e76dbe1fcbf912",
+  "handoff_before": "fe051aa6f077705bf8200dcc06f33f0f565708e4",
+  "parent_public_manifest_sha256": "c94556fdf5f5ed2739c0dccad8894ad876e8dbe09d9c67c0935ad2801a5b3f26",
+  "baseline": "M0R-34-alpha1",
+  "authority_changes": 0,
+  "formal_changes": 0,
+  "formal_admission": "BLOCKED",
+  "archive_metadata": {
+    "name_id_size_matches": 43,
+    "declared_base_checks": 1178,
+    "declared_supplemental_checks": 3239,
+    "private_bytes_verified_this_run": false
+  },
+  "registers": {
+    "E_NOT_RUN": 331,
+    "PLAY_NOT_RUN": 13,
+    "prerequisites_open": 44,
+    "focus": 26
+  },
+  "source_pins": 183,
+  "protocol_sha256": "caf2716313586190056198335e5d0f3b16c28815ef8df5bd67144476073324b7",
+  "report_sha256": "9f1f35ed41c34f143a9936aa81386c9fd030ff0dd565b2510b7b9993927b29da",
+  "identical_reports": 2,
+  "tests": {
+    "passed": 20,
+    "checks": [
+      "quoted fields and CRLF",
+      "malformed table",
+      "duplicate or absent identity",
+      "changed registry",
+      "missing registry",
+      "altered external index",
+      "conflicting digest on cached path",
+      "convergence threshold equality and strict shrink",
+      "exact kg to ng",
+      "canonical integer ledger",
+      "fixture bounds",
+      "uniform tracer concentration",
+      "deterministic ng ties",
+      "no mixing across dry or marine diagonal",
+      "synthetic camera join out of order",
+      "camera missing or duplicate",
+      "camera controls",
+      "camera dispatch and argument rejection",
+      "indexed and scanned audit",
+      "reproduce all pinned outputs including negative screen"
+    ],
+    "camera": "synthetic join controls only"
+  },
+  "execution": "Isolated JavaScript V8 module bodies with injected pinned file reads and SHA-256. Original M1e state/receipt digests 3/3 and M261 hydraulic trajectories 2/2 matched. JS control tests use simulated stage records for camera join only.",
+  "not_run": [
+    "native Node CLI and filesystem adapter",
+    "restored Python suite",
+    "M265 native segmented rerun",
+    "independent LC07 clean host",
+    "peak memory",
+    "full Earth runtime or FPS"
+  ],
+  "prior_timeout": "M265 full repeat TIMEOUT retained",
+  "next": "Restore original 43 archives with SHA-256 and manifest checks, verify private guidance, replay M265 by world. Compare effective common-time water transfers and arrival paths before proposing a new coupled physics candidate."
+}

@@ -1,0 +1,126 @@
+{
+  "execution": "One isolated V8 runtime, Date.now wall ms, injected in-memory public UTF-8 and SHA-256 callback. No OS disk or network time included.",
+  "configuration": "one warm-up per path, five alternating matched pairs, time-only screen <=0.95 median and 4/5 wins, no memory qualification",
+  "verification": {
+    "pairs": [
+      {
+        "reference": {
+          "ms": 2406,
+          "work": 366
+        },
+        "candidate": {
+          "ms": 1182,
+          "work": 183
+        }
+      },
+      {
+        "candidate": {
+          "ms": 1148,
+          "work": 183
+        },
+        "reference": {
+          "ms": 2405,
+          "work": 366
+        }
+      },
+      {
+        "reference": {
+          "ms": 2404,
+          "work": 366
+        },
+        "candidate": {
+          "ms": 1152,
+          "work": 183
+        }
+      },
+      {
+        "candidate": {
+          "ms": 1199,
+          "work": 183
+        },
+        "reference": {
+          "ms": 2373,
+          "work": 366
+        }
+      },
+      {
+        "reference": {
+          "ms": 2396,
+          "work": 366
+        },
+        "candidate": {
+          "ms": 1191,
+          "work": 183
+        }
+      }
+    ],
+    "baselineWork": 366,
+    "candidateWork": 183,
+    "wins": 5,
+    "medianRatio": 0.4912718204488778,
+    "peakMemory": "NOT_RUN",
+    "decision": "EXPERIMENTAL",
+    "work": "Per-call pinned content verifications. Includes rechecking the caller digest on every index hit."
+  },
+  "passive": {
+    "pairs": [
+      {
+        "reference": {
+          "ms": 219,
+          "work": 796092
+        },
+        "candidate": {
+          "ms": 81,
+          "work": 120676
+        }
+      },
+      {
+        "candidate": {
+          "ms": 75,
+          "work": 120676
+        },
+        "reference": {
+          "ms": 213,
+          "work": 796092
+        }
+      },
+      {
+        "reference": {
+          "ms": 228,
+          "work": 796092
+        },
+        "candidate": {
+          "ms": 79,
+          "work": 120676
+        }
+      },
+      {
+        "candidate": {
+          "ms": 79,
+          "work": 120676
+        },
+        "reference": {
+          "ms": 228,
+          "work": 796092
+        }
+      },
+      {
+        "reference": {
+          "ms": 229,
+          "work": 796092
+        },
+        "candidate": {
+          "ms": 80,
+          "work": 120676
+        }
+      }
+    ],
+    "baselineWork": 796092,
+    "candidateWork": 120676,
+    "wins": 5,
+    "medianRatio": 0.34934497816593885,
+    "peakMemory": "NOT_RUN",
+    "decision": "EXPERIMENTAL",
+    "work": "Nonmarine edge inspections including sparse index construction. Fixed original factor-4 trajectory, 22 sources, 64 steps, 1x1 pooling."
+  }
+}

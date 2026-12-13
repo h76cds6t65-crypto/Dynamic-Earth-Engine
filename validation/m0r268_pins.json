@@ -1,0 +1,433 @@
+{
+  "parent": "ceb43bf9b61ee63dae30b75c6946132034d8cafd",
+  "tableNames": [
+    "validation/v0.11/64_Unified_Validation_Register.csv",
+    "validation/v0.11/75_Draft_Validation_Trace.csv",
+    "validation/v0.11/76_v0.11_Validation_Families.csv",
+    "validation/v0.11/77_Independent_Playtest_Register.csv"
+  ],
+  "files": {
+    "docs/ADMISSION_FIRST_POLICY.md": "62cd9a10efef15fa1d8609c228646dd0f7facd27077fc129112350782c0384bc",
+    "docs/alpha5_gate_review.md": "9690913fdf0409bca41287efee074c9ea7fc25b1e72000aee1805e9e9e71479a",
+    "docs/m0r01_gate_review.md": "e341a3949e7c1e2806ae41baaa00486217286f2365a76a1a2448a9e56acc9417",
+    "docs/m0r02_gate_review.md": "386488cd0907ffcf7821b2c16195913492cc39badda1524bc9892521f39db825",
+    "docs/m0r06_gate_review.md": "77aabf829da245d8c64f9c1d56397f0f4f5d933882d25afef5c96a99f4eb61ee",
+    "docs/m0r07_gate_review.md": "83d09511de95258a6fac6eeefd1f10d72ea46add8bb829d01f59ad370ba227bd",
+    "docs/m0r08_gate_review.md": "f8aecb5cd0feb36e99bdd3330d001aff5e1f75884aa37fa41c68c63172626020",
+    "docs/m0r10_gate_review.md": "654f8306a02471f4916c3230e4410dcfeff3b63ce4d5d733c1122d448083ffac",
+    "docs/m0r11_gate_review.md": "0e7d157c1f21f69bca8672e8d70b8d47f4d5eae7140fe2300381b1dd552ccc6b",
+    "docs/m0r128_mixed_terrain_review.md": "8a77c30ac1bf6c3cfb86a3b8ed4443843981faddefbdab8644c726d798fdad66",
+    "docs/m0r135_support_review.md": "accd21fd45c1db32c16d15dbe632eff686c1cb29f547e8cb91f56778c36bf589",
+    "docs/m0r148_scheduler_review.md": "e99466d8ffe5f86b0339392e1409798db5f0363bcd453cba65ec2dc42d7b4622",
+    "docs/m0r149_semantic_review.md": "1f8d140c381ae5c2688ebb7f8760f672cd075a9a45a44eada05fe4e73e5e2132",
+    "docs/m0r152_durable_review.md": "3a64eb81a216011b0a3af68d7f6f990a5ee34b0eb7d65a4879c28251a3da007a",
+    "docs/m0r159_domain_review.md": "be378040d7b64f0570fe94b8d4e3c17ce16da27ee46f572767f26888cc02c16c",
+    "docs/m0r164_biomass_review.md": "8e4470d014d051f3a8d16928ce4a2fc4209a31efc43309c88a1374d9af0d984d",
+    "docs/m0r166_physical_durable_review.md": "5bd39ac76f79e3a940a49d9aff3ce3094d432ee190cf2ed84323752f2f4ac76b",
+    "docs/m0r17_gate_review.md": "25fff8de3521c53f0d0e9196cd7099a7a77df577ec7804b4e0de9ec105ff8433",
+    "docs/m0r187_replay_review.md": "a5348bda6391fc731a122e93e86babe85dd0aa9224ea2193385a3a544eb4e67e",
+    "docs/m0r18_gate_review.md": "be4620e55104d4c7d88d5cad950542d2d49bd61a4376d266ba0ac9bab99bb622",
+    "docs/m0r195_regional_review.md": "7e17ee1177c6a9e9eb3444996f4c1c6b502734953f4c1d5a4410cab381ff9fe8",
+    "docs/m0r19_gate_review.md": "292ebc49d8df392c965a3ddaf297f440d2dfdf45cc3c336c81d6dd3a9436328c",
+    "docs/m0r205_environment_review.md": "9158c5840667008f80bfa48ec7f9811389ef835cfd6fea505f31ad89d4bbdaca",
+    "docs/m0r206_membership_review.md": "10f2865aaf29792a9721fdb076d4c1833e89bbc71ee34de88f02c4c9e7ef1e39",
+    "docs/m0r20_gate_review.md": "067b47ea419d43a5a1ad20636cc9855fa7f6399b2a98dcb5aba5173a199ff9b3",
+    "docs/m0r211_vortex_review.md": "70f8009e2600467833a6ac908eadbc1f9b2228f4c51ce5a4d9835996ca43accc",
+    "docs/m0r212_batch_review.md": "33c8ff615f2c757020000750a672647791583bdc41408117d5c175afd9a7778f",
+    "docs/m0r214_support_review.md": "e975d13a51c92eba02e0f5bc7b377909f8d83bab5ac78a281f6ffee7a466de4a",
+    "docs/m0r216_pore_review.md": "af67e8434f8993ae9f220c940f25532d206e7b3fca27b4835a74afa5f04b0f51",
+    "docs/m0r217_activity_review.md": "9d7914e86a8c7d8b97e850dca379b3671644e799910d837bb1bf182b6d025a61",
+    "docs/m0r218_integrated_review.md": "2aa171083b259784907bf4a10a411a2de99a68ffd59d65ed430dd8b4460af11f",
+    "docs/m0r219_gate_review.md": "51d17e8aa1a17c0f961c68f6a331dd925e89a009c970f143d4007509bda0c5cf",
+    "docs/m0r21_gate_review.md": "2ec13170b7fb5766e84c0f0ebab940f83dd2239cee5850c1862a0e501314dcc2",
+    "docs/m0r22_gate_review.md": "a3b0685b98728c4ead13190aa17c47919d20126726ff3aca6359fdcb774e1205",
+    "docs/m0r23_gate_review.md": "8dc8e6c02fcf43fe1deff44a1a301e47f6ae47d5b35ad0220db59c9d9c2d035c",
+    "docs/m0r246_contract_review.md": "f3d3702561f196dda8073cf66232e9087d1aeb6eb58929ae38a10b62f1fd96c3",
+    "docs/m0r247_e088_review.md": "da79100e66332659718f974c6b3824a52b06e568c6f02ede98f3d39bc0876db4",
+    "docs/m0r248_integration_review.md": "64dafd3611d5418f636aee5ab93320474ece05d4525a051178e52ac50e9cc1e3",
+    "docs/m0r249_authority_review.md": "8c3d901c7a4b4d5b80757446f2421ee788986a2323b4e799ac371c4147fe2348",
+    "docs/m0r250_ingress_review.md": "528b2b540b7950f158313458d4895ac82b4ea80e69a8b42585057d9c5c9d6c0f",
+    "docs/m0r251_e047_review.md": "a9fff682f38b9942542e2faafe0164a03cb2c5843d1704807230574b06ca0e66",
+    "docs/m0r252_e048_review.md": "d1798d78e8eaa2f7c80b1f19da14585a965266cdc74f9d879f02ca35e23237c9",
+    "docs/m0r253_e049_review.md": "7e7d33841c3e48781f1584b032d5cc393827c8e27ee4f7de09d8734e3b3ba72f",
+    "docs/m0r254_e281_review.md": "b0ed4f739b11c6d504f27f63ab2ea0de1deae874c47cb2e15582c978cec65b71",
+    "docs/m0r255_e283_review.md": "1c59a70b9e0eaf05c5b539085a833a962544cbb0274f4535d635fc97c9db18ae",
+    "docs/m0r256_e284_review.md": "463d7bb9673ec8a82817a8b37846b48bd412354429f12dbb808e017aa501d5c4",
+    "docs/m0r257_lc07_review.md": "cf62ac09987da3e75c4c79b62fcfe79c778b785d421ab0fe578b991a1146aadf",
+    "docs/m0r258_e002_e003_review.md": "253faf9acf1603541fa69e453ace1045e31de771ee8d26762bdba529ea979464",
+    "docs/m0r259_e004_review.md": "1fe51d7869b2a5c2bd6f88b677fbb51235c875a08410d7ef7025463350c3158c",
+    "docs/m0r260_e005_e006_protocol.md": "52c3e6c076d77d7d555e4537a732b382e1ecda712864a10534b192fa0de7ac59",
+    "docs/m0r260_e005_e006_review.md": "a735564825f8e3b3f513f32976fc7f29fd015465c895f574ac74f1ea5bcea37c",
+    "docs/m0r261_transport_protocol.md": "9d28f12644d9c40b6cf993e7595c64bfbb5dd37c23e96c4371fe943dbec6c456",
+    "docs/m0r261_transport_review.md": "b252295b363c4e274da91f914b46e7fcd76f061a7705e889bf3f47298eb61f5b",
+    "docs/m0r262_e013_protocol.md": "7fdb0cce1029636e8c34445c7b7bcfcf3957e2a94383142430f881183442eabe",
+    "docs/m0r262_e013_review.md": "9a7c66c80b998ba3615e0148168fbf39967237b56f44305a6576eb4e4c406d5a",
+    "docs/m0r263_e014_protocol.md": "4af26676a24854a392eeaf8863053dd854f8c4fdeebb887da4f74fa8b2d790b7",
+    "docs/m0r263_e014_review.md": "9d06df638211e65dc786b0e998479d326b30edce54d2ddc556cdb048117fead6",
+    "docs/m0r264_e015_protocol.md": "dcd434f8167a3f540733de85fbedddd58d8ee02245e5e399289b1337f1750f75",
+    "docs/m0r264_e015_review.md": "1372392fb9ef89f0a964251a50db2c607ff97016e5f3ac87916f58d795040f1b",
+    "docs/m0r265_e016_protocol.md": "9fc4691fe7eafce7d2c953e8434c5e7ff99456e9213413cbfa61e5cb0b8d4b52",
+    "docs/m0r265_e016_review.md": "63955c64bc79912b789d5b832014ded7f9d86f349dfd11f8f78f877b641a52a2",
+    "docs/m0r266_e017_protocol.md": "2cedea4111fbcb771c54d8dc4f6f6280254a87104747a2711fa73f49077eef7d",
+    "docs/m0r266_e017_review.md": "645e4b8ad56dd85a317e6bac6eb00e7a665f7ef09cdcf6daf2cf87d28cad1fcb",
+    "docs/m0r267_e018_protocol.md": "5ad62176de3bac6bbae850ad6b817cffa16a3b9a22e51e35c7a256d3743e4fc8",
+    "docs/m0r267_e018_review.md": "1687d1248345c6b497b851d5410dbca574249ca3202bc56bc0970fbe61cf2df0",
+    "docs/m0r28_gate_review.md": "27abf66cfb2452e41e88c2f6880000e2cd1694abc2dbc4d593c770710dd32e1e",
+    "docs/m0r29_gate_review.md": "d12869ec858b54960c58b78a2f2dd934d295864de5a2f99de6a79ab79afdc249",
+    "docs/m0r69_geo04_review.md": "97c35058186c10530159f97de03985bb53a83016ea4885596ad37085d65a6ee3",
+    "docs/m0r70_geo04_body_review.md": "06b168f5cc73f2f406c740f9375ef5ab05396e6c31f33d30e5ac3a4551ffc286",
+    "docs/m0r77_geo08_review.md": "40a36466074558bcf7a2e6c3292cf2df9b7aa5669e05d878d7d69b963df0ab1b",
+    "docs/m0r79_geo10_review.md": "afa5cbda8d250c10965adc0ceed62037987ae76dc4f44ae717bbd2f31a6a6779",
+    "docs/m0r81_w04_review.md": "c5bd9cb100a348da81dbd8a6cca535e1e617fb9df34374407d36a093586dc4b5",
+    "docs/m0r86_w04_review.md": "6d936b098fa9872c4fcc9605cc9758df8e93d2d635e11322e661258bc2dee710",
+    "docs/m0r90_t04_review.md": "4e64be876866779aaff58b1a2b4c81bff13cff741e9c3d7ed1325c72eee0f9f8",
+    "docs/m0r93_t05_review.md": "cd6713b39118404cf1b5e1186667af5e207d221e7334a2804f9222b341754d00",
+    "docs/m1b_gate_review.md": "b0039161f8d4db37c06d7bf9c377f5b267bd11a57a584b2eb433d62ecb8bfe8f",
+    "docs/m1e_alpha4_gate_review.md": "64e2c6b86eee3eb14454a2214065bf4d308e0c701dce7cae01aed5c87a99ea86",
+    "docs/m1e_alpha5_fixture.md": "4d1b2f16cd79f95212b8e5ba7eae286db3c10ff0513e8dd3d1a8611ce29b214c",
+    "docs/m1e_alpha5_gate_review.md": "6e7950ec52d8fcb936818b83db2c3ed1ec2a9aab8de51850fa090e3f9521d072",
+    "docs/m1e_alpha9_gate_review.md": "a8f62aee616221f30d7c9a6432c2d3d26649f9af3965c76c5e4180c539d960c1",
+    "docs/m2c_alpha2_gate_review.md": "eb51d63e877dc54418449580c9b777fe4d24b2513fd743f1e98d522d965e3031",
+    "docs/m2e_gate_review.md": "eaf82c28221e7c94d982386f484c097e66c65c6f11bbb5374ffeb7ea244bc047",
+    "docs/m2f_gate_review.md": "7b2a600c9dc0d9dc5beb9998a71b92373aaf51ec5c2682a5885aae45f8679aa7",
+    "docs/m3a01_gate_review.md": "3456fab256286f42ba0e08d0f4d47820854ed8c59738ddfe5159dd7b79d104da",
+    "docs/m3a04_gate_review.md": "e6f19969042995c79c4f4a7b2047463a2b33ff2477705f0771600f9fc34d0deb",
+    "docs/m3a05_gate_review.md": "892a6fb920b9b5bbda9595c31b5db204fabe645dd5e9c8c1a6b19a90c674bde5",
+    "docs/m3b01_gate_review.md": "619e3c405a23ea7312f9d9c1657134d5b85a85ee168c731e1551f7bbd1b377ad",
+    "docs/m3b02_gate_review.md": "a49d1f1d1e0cd41715a54d6e3f61d1cf05e4a4d7beb3805b991f68fe87648ebe",
+    "docs/m3b03_gate_review.md": "1f70ca988c38b32d239ada56d70383c7a1ba6f64dc013357b07e4da67d760c30",
+    "evidence/M0-alpha5-clean01.log": "08cd4895f2afd3befbe96c3997d39be04bbe96eb28dc3010899208b7c2f69aec",
+    "evidence/M0R246-contract-summary.json": "37f21f5b8358f33b62177ba568af886de55cd088dab961af60460500f211c5a5",
+    "evidence/M0R247-e088-summary.json": "56ae23eb4500131948d12129e887c25a0a7ef06318871598a868f7ce0aff1051",
+    "evidence/M0R248-integration-summary.json": "a48c9c3cceee24ab6f2d8fcdc144f100d7e949e5f8cb71c34e4c0fb2f64cafe4",
+    "evidence/M0R249-authority-summary.json": "4e6f46545f72175e9c8539d2021599110e9e8200e72e6a783a639e3cac87b14a",
+    "evidence/M0R250-ingress-summary.json": "5829d84cd697786ecc101bd4e7ffe0ec7e712c4c4c41304f7fa564f6c85ac198",
+    "evidence/M0R251-e047-summary.json": "cba37a61572a24263cdb24961e9532b04950119c7478f4773980077f9bcf417f",
+    "evidence/M0R252-e048-summary.json": "c610ea566d3eb403945c9cc5fba675e9f5f60c8a3067dd6119bb38ac24c39246",
+    "evidence/M0R253-e049-summary.json": "5e8ce4cfd605322603ced2b65cc29e68566123ef5bab253b9764f90a0fd9a996",
+    "evidence/M0R254-e281-summary.json": "049efdf94c7b6883d096fa4ad04b0cda3b217a42d0b043e09daf57706a2d0eae",
+    "evidence/M0R255-e283-summary.json": "03ea1331f305b1ef0010df6d987fe76e79dec22e2a1d54fa16b487a392955400",
+    "evidence/M0R256-e284-summary.json": "b2e9ff654b93708f72b4f0f43e3104a152f1db7a66afb163902143a8f8970c5b",
+    "evidence/M0R257-lc07-summary.json": "ac5f55b50900073379ecd361fc4cf530819c9e55cc0f17b1bb84b66fa08eb9d9",
+    "evidence/M0R258-e002-e003-summary.json": "1e4f1c0ea1b6faad08ae67f220916bd282c5c0c5ff745923cc2ef6c3d4becd72",
+    "evidence/M0R259-e004-summary.json": "76948503f8794fc1c7132106bf0b3c708bcc731a7f7feb434780074d649801c6",
+    "evidence/M0R260-e005-e006-summary.json": "2520324422900da7c5b58c5599facae952b3162f89ab20ed5978e01c1597ef6e",
+    "evidence/M0R261-transport-summary.json": "0e4045adbc99fdb8c464902d90dc7f513d8577995917425239c3a506d7ae5bb7",
+    "evidence/M0R262-e013-summary.json": "bb4e18be84243c21a2a8ba5dd1a3ca9ed0cf0f2b796ec4c1518934ef2d599555",
+    "evidence/M0R28-experiment.json": "8bcecf54afba2acd8d9bd6bb3373318c29a6fdfaa6b99afb2fd970cc719b21cf",
+    "evidence/M1b-coast-sequence.json": "c59c8b281689be224c4910f9b35372f79b64cfce900cfa20f5bdb702e104b541",
+    "evidence/M1e-alpha4-comparison-run02.json": "977fb706de96e7564773cdb8aeb28c973046f60be44997c4687e32db48f6140f",
+    "evidence/M1e-alpha5-experiment-run01.json": "219cfe483d111494d94ac39ab9e50822414dd43dcbf2fea65522218f1244c8de",
+    "evidence/M1e-alpha9-experiment.json": "5f760559d204574f4e8b8466fbdc0946bb8f68c33b19861af8a9b05b56471672",
+    "evidence/M2c-alpha2-experiment.json": "15454150eaa27c3d8d9660b51a05fc4f241b80477ebff98e1038ef0b7cd3a29f",
+    "evidence/M2e-experiment.json": "4840017b5a66db759212fb751f7b53307db66aff4ec796170067603834d518c7",
+    "evidence/M2f-experiment.json": "3bd546ae087602a0ec74d809bfa8b657d2c098e2eb0160cacec1d1896a688f8b",
+    "evidence/M3a05-experiment.json": "e926e0dc53a98c24934da0752de3b19c1db2002d957f1be9aff4c6f3eeb5a63b",
+    "evidence/M3b01-experiment.json": "784b530eb34d1066563a7e1e95bd5794e64d8aa11f5db83f257cd61e9a322a58",
+    "evidence/M3b02-experiment.json": "23f80d6ea4c8858904b33b09e72811705d4bbc314bcebf24cd61105fcb67901c",
+    "evidence/M3b03-experiment-rerun.json": "10ae79673d19055676ef781f26bf77696139d19518ac2642222e7dee9a187d2e",
+    "evidence/m3a04-target-run01.log": "dec7c36b414fbd2bd22183074f73772a47a29ce74e42c9a4994e452f0fd663b9",
+    "src/admission_audit.py": "2f53e4153f729bab6deec14264fb3e423c9a9b92730d078a94946933263bc969",
+    "src/coastal_reference.py": "b0395936026aa172f5f8e5110052f6f057260f67b6658dcb762366ae7de16fe1",
+    "src/coastal_refinement.py": "f3bdfb01756858b4bc75cac3db58bb597bfa6550199adf1d577a478e760c1723",
+    "src/coastal_spill_candidate.py": "1687dbf2c4dce59fa2e6710caa575fd7af8fbc0ef1611fe93eb1d46106f6fcac",
+    "src/e013_pair.py": "fc8083bbd4bfc87d21c5772cb62dde6647567af5cece1d4fc1bb9bee8e27304d",
+    "src/e014_seam_vector.py": "3ec9e69ee4139363a5f0e6eb11bc09c49a42e4d39a3bb0cec212659a13409049",
+    "src/e015_selection.py": "ad3c3c0f7a400a2c6e426f3fe776361a100bd533a06c9deb01f5e1de1231c00c",
+    "src/e016_camera_observer.py": "ddea01dbfca7959fe3f8bfe665e144d75a5631541659415aada47f975303859d",
+    "src/e017_batch_remap.py": "a87a87dc2b74b7166f6e7d57af0ba0f4506d562955426f2d2f99a9b719fd8bcd",
+    "src/e018_subcycle.py": "98486ba3d13e8cf408e233b771d1ce11f2e8cb56e6ef5e6e6b30877f0e0404a2",
+    "src/globe_local_candidate.py": "8c2bb007578d157b6df8de3de086ad4dc293a7cfeca4ba839603f5ade5b38df2",
+    "src/m0.py": "de9e79dbc43ea770ac112e441d06ad873f8696efaf884335ada7d9154264a0f0",
+    "src/m0_v19.py": "4e20e09df4374601eb04a5de4f57bec9c940c3fe29ca414aa81f9bd2efd7148c",
+    "src/natural.py": "d4a324021fe3960056380733325f3bb3d9e2aac257b4cb079b08aaa5f8fbadfc",
+    "src/sediment.py": "1dbf36b7b43b3109dddfd5c832eea85cf04cb17855c77cd2482bcdebe7433596",
+    "src/sediment_replay.py": "481f90b5e6a31334ba0004858d73f7b1dacb7a63eab6381274230aa49dc1036b",
+    "src/spatial.py": "397578d3fcb370a831997fa92ff417be44e945bb1e78e5bce418224252b0a5a1",
+    "src/terrain_bundle_candidate.py": "2b0e119451940f82e9201d001453d9d4d96b7b5369cc152300b05afe3cf209ba",
+    "tests/test_m0r263_e014.py": "d2bbdc02193c729723fca9db9044ce8b27ddb28151340a6f7f9b8f52b2a0ea4e",
+    "tests/test_m0r264_e015.py": "8eeb31a012ad9f9a80a94769dcd3567173e6637eccfcefa198d3f2996a1ce268",
+    "tests/test_m0r265_e016.py": "779415c97c656c59df411d543b912e62c940e4d3a27ce033ac212b908e928c7e",
+    "tests/test_m0r266_e017.py": "b7032166b1db48bb762663c8135f374844f2d4efad41af0a68380e42983e2306",
+    "tests/test_m0r267_e018.py": "1bd4d6728de8051d2f68863acaeecb5b42653508b4b95369e68be81d86fb9906",
+    "tools/audit_m0r219_gates.py": "e13793d931cdc18cf3d16d1123c6d5340c045fd7bf9773e9afa53cd5188e2ab3",
+    "tools/audit_m0r246_contract.py": "6ef5bc9790b28d0b60ee4dbf8af5b5dcc6eeb9ceee42fb6674f809c3f8f3bbe6",
+    "tools/benchmark_m0r265_e016_short.py": "2603262bcbe0fcadafb4e24211453e5ec270cb8f92ef0ac5afbfde0e767fb808",
+    "tools/experiment_coastal_refinement.py": "426df2bc311926a4c078a4afa1ccea3a442e834c2259c91a2e7c37b56ffa1e63",
+    "tools/experiment_m0r251_e047.py": "3b34ffb58efc6b26fe54dc712fd03d80c7bccb35e0f9ccdc9c9cc66d33a7e4e7",
+    "tools/experiment_m0r260_e005_e006.py": "d9ac3edd94e52f53115d88eb0414d70c06c662f141ea933e1f30b53593752084",
+    "tools/experiment_m0r261_transport.py": "3efc51135c5f8bcabd1c717be80ec69832ba1f9033f4aab6557b348141bbe113",
+    "tools/experiment_m0r263_e014.py": "0e360406eb262b4767cda5c8d2afad75b60e88506e9e87660c4c30367476817c",
+    "tools/experiment_m0r264_e015.py": "8f4b5761bb4efa9b2df535d21624fab8e9d47e7e52c6407a6ab0e892ea04dbe1",
+    "tools/experiment_m0r265_e016.py": "ff0899bc2202dfbad88b98e549b975c758f1c5c7896015ee1be2507405f09d72",
+    "tools/experiment_m0r266_e017.py": "0f453bfa79bb4d200cc6462d82385f905a53dac94150edbef7e5d1bf9ac7c711",
+    "tools/experiment_m0r267_e018.py": "f1bee1228d01bde4f0977d11627ddb01b566a5348e3b12f2fb483f2870c63888",
+    "tools/experiment_m0r79_global_local.py": "990a86700d46e04887bb712e4bd80faebf03861d431eae796dd783a3bc284b20",
+    "validation/m0r219_evidence_index.json": "7d6540f8f8002c0d1310576914edec0a3671a80dc8dcd9673ef2a636e4dec544",
+    "validation/m0r247_e088_local_run.json": "e7f380891478771ef8204f00e5d27ccdcf662cf5f32ed8831b5649dbd498670e",
+    "validation/m0r248_integration_local_run.json": "2813d7e9283af1d8fb352f0cb5ff4200383ae004f1ffc85a3062a4b2e864016f",
+    "validation/m0r249_authority_local_run.json": "8cbb14fbddaf22ba50692698b3e55f2de215b12c13fabc7735a9c784b6c55159",
+    "validation/m0r250_ingress_local_run.json": "bd33c954ae62b1ff8f10ad9d1f9cfbbc0e4d0faa569147912d6f58ae7edc8349",
+    "validation/m0r251_e047_local_run.json": "220fc67d6d6b0917a2f8e04370faa69cc708dcd9a3b885b1c4cf8a5d9ad98d02",
+    "validation/m0r252_e048_local_run.json": "e59f8be273d76271235970c8de1615a7cbbcb6312caa4474ad434b07d2a32a49",
+    "validation/m0r253_e049_local_run.json": "34eb2ff2ca51b6722ca031ec25298bdf6b72780a17f3c4a9785faa206a55336e",
+    "validation/m0r254_e281_local_run.json": "8f79c52dcd8251b92918fd7e8bb53f267f5568dff645052aea4138181157d097",
+    "validation/m0r255_e283_local_run.json": "8e4c2c6e1975fdbc3f733c4757754908449a290013f39bfce720e59f6ffb35ae",
+    "validation/m0r256_e284_local_run.json": "b2e9ff654b93708f72b4f0f43e3104a152f1db7a66afb163902143a8f8970c5b",
+    "validation/m0r257_lc07_local_run.json": "ac5f55b50900073379ecd361fc4cf530819c9e55cc0f17b1bb84b66fa08eb9d9",
+    "validation/m0r258_e002_e003_local_run.json": "fe44bbd4176bb825c6b48e71bf2762792b65c0ac188628dff750938fa33d6a21",
+    "validation/m0r259_e004_local_run.json": "74bcb3dec5ae6c6324e686846fd34e42c4163523929ed05b46f70d619ad73797",
+    "validation/m0r260_e005_e006_local_run.json": "4d86da246eb3b65098d0be846633e91067a9860f88d832d0e1ff8e3e1f84b4ca",
+    "validation/m0r261_transport_local_run.json": "bc3ddb741114adba241501dfd7e06cb3749afd08a5898afb6bca6c1c91e74730",
+    "validation/m0r262_e013_local_run.json": "8675f25bcd79372b76332feaf8bbad1380dc0fcecfe5797f39a5a73a51925bf5",
+    "validation/m0r263_e014_local_run.json": "59227ef35c3b96e75b400bdb0d23d9fc051ed00915d8022c6679b54c3b168bce",
+    "validation/m0r264_e015_local_run.json": "bebed33f37e0c12e33cf4ec5e5a978e6682bec5693388d8b63e3f5c59e730c64",
+    "validation/m0r265_e016_local_run.json": "35976bd24b9fff3e11af77cef8c6bdf3e567047329e2e519be916acecf5c0d13",
+    "validation/m0r266_e017_local_run.json": "7f2dd33bd2dbcefd381f7874f2f3e6b2a95aac22f7058bad2b0cb994cda82dc0",
+    "validation/m0r267_e018_local_run.json": "bf50ff7d15d1d9c09d2d6245e0ddc5d711107db4182bfd577c31e495dce1db58",
+    "validation/m3c01_candidates.json": "2b56b9af6c87a9c69341baa919f5de4da9a5e8ceb96f9d974ee579ec497ae7ba",
+    "validation/v0.11/64_Unified_Validation_Register.csv": "41a29935948314365e7278c13ce7c5a9d9a788f6472fedac03acd5e01eee6a54",
+    "validation/v0.11/75_Draft_Validation_Trace.csv": "1958722da2b3012f890f19a3456e701b76e64de30049e72bc32172680c2c99ef",
+    "validation/v0.11/76_v0.11_Validation_Families.csv": "e24a1f2191ff140f8e8a47924d1f8036ac0c34e6ebb91a121e3cad128d1d4ed5",
+    "validation/v0.11/77_Independent_Playtest_Register.csv": "413291308b2d92adc3c0ba2978d6787153ab2e4d860be7bb6d925f39544f8cb0"
+  },
+  "runs": {
+    "247": "validation/m0r247_e088_local_run.json",
+    "248": "validation/m0r248_integration_local_run.json",
+    "249": "validation/m0r249_authority_local_run.json",
+    "250": "validation/m0r250_ingress_local_run.json",
+    "251": "validation/m0r251_e047_local_run.json",
+    "252": "validation/m0r252_e048_local_run.json",
+    "253": "validation/m0r253_e049_local_run.json",
+    "254": "validation/m0r254_e281_local_run.json",
+    "255": "validation/m0r255_e283_local_run.json",
+    "256": "validation/m0r256_e284_local_run.json",
+    "257": "validation/m0r257_lc07_local_run.json",
+    "258": "validation/m0r258_e002_e003_local_run.json",
+    "259": "validation/m0r259_e004_local_run.json",
+    "260": "validation/m0r260_e005_e006_local_run.json",
+    "261": "validation/m0r261_transport_local_run.json",
+    "262": "validation/m0r262_e013_local_run.json",
+    "263": "validation/m0r263_e014_local_run.json",
+    "264": "validation/m0r264_e015_local_run.json",
+    "265": "validation/m0r265_e016_local_run.json",
+    "266": "validation/m0r266_e017_local_run.json",
+    "267": "validation/m0r267_e018_local_run.json"
+  },
+  "rows": [
+    {
+      "id": "E009",
+      "ns": [
+        248
+      ],
+      "limited": false,
+      "gap": "重送與回復限 M248 原生配置交易。"
+    },
+    {
+      "id": "E010",
+      "ns": [
+        248
+      ],
+      "limited": false,
+      "gap": "進程中斷與恢復限既定階段，跨主機待驗。"
+    },
+    {
+      "id": "E041",
+      "ns": [
+        249,
+        250
+      ],
+      "limited": true,
+      "gap": "舊入口仍可直達核心，封裝檢查僅涵蓋候選入口。"
+    },
+    {
+      "id": "E046",
+      "ns": [
+        249,
+        250
+      ],
+      "limited": true,
+      "gap": "主機端固定權責表，完整模組寫入路徑待驗。"
+    },
+    {
+      "id": "E047",
+      "ns": [
+        251
+      ],
+      "limited": false,
+      "gap": "兩個村落的合成流程，完整跨模組接入待驗。"
+    },
+    {
+      "id": "E048",
+      "ns": [
+        252
+      ],
+      "limited": true,
+      "gap": "重播保存編譯後命令，未持久化原始延遲信封。"
+    },
+    {
+      "id": "E049",
+      "ns": [
+        253
+      ],
+      "limited": true,
+      "gap": "有界單機測試，未證實真正多核心同時執行。"
+    },
+    {
+      "id": "E088",
+      "ns": [
+        247,
+        248
+      ],
+      "limited": false,
+      "gap": "100 噸與 130 噸配置案例，正式審核待辦。"
+    },
+    {
+      "id": "E281",
+      "ns": [
+        254
+      ],
+      "limited": true,
+      "gap": "有限閱讀入口與規則差異檢查。"
+    },
+    {
+      "id": "E282",
+      "ns": [
+        249,
+        250
+      ],
+      "limited": true,
+      "gap": "既有原始入口仍存在，權威邊界未全面套用。"
+    },
+    {
+      "id": "E283",
+      "ns": [
+        255
+      ],
+      "limited": true,
+      "gap": "錨定時間匯出，未接管原生深時間排程。"
+    },
+    {
+      "id": "E284",
+      "ns": [
+        256
+      ],
+      "limited": true,
+      "gap": "讀取前後重播核對，原子移動參照系待驗。"
+    },
+    {
+      "id": "E290",
+      "ns": [
+        248
+      ],
+      "limited": false,
+      "gap": "單機中斷與重試限 M248 合成配置。"
+    },
+    {
+      "id": "E291",
+      "ns": [
+        248
+      ],
+      "limited": false,
+      "gap": "舊租約與重送限原生測試範圍。"
+    },
+    {
+      "id": "LC07",
+      "ns": [
+        257
+      ],
+      "limited": true,
+      "gap": "同機低資源與離線驗證，獨立乾淨主機受阻。"
+    },
+    {
+      "id": "E002",
+      "ns": [
+        258
+      ],
+      "limited": true,
+      "gap": "合成盆地與固定海洋種子。"
+    },
+    {
+      "id": "E003",
+      "ns": [
+        258
+      ],
+      "limited": true,
+      "gap": "固定地形與種子的有限升降歷程。"
+    },
+    {
+      "id": "E004",
+      "ns": [
+        259
+      ],
+      "limited": true,
+      "gap": "名義橢球面積，未整合全球權威地形。"
+    },
+    {
+      "id": "E005",
+      "ns": [
+        260,
+        261
+      ],
+      "limited": true,
+      "gap": "封閉坡面守恆通過，動態海岸出口收斂失敗。"
+    },
+    {
+      "id": "E006",
+      "ns": [
+        260,
+        261
+      ],
+      "limited": true,
+      "gap": "坡面侵蝕及堆積方向通過，動態出口收斂失敗。"
+    },
+    {
+      "id": "E013",
+      "ns": [
+        262
+      ],
+      "limited": true,
+      "gap": "同機 PROJ 名義框架，測量地理精度待驗。"
+    },
+    {
+      "id": "E014",
+      "ns": [
+        263
+      ],
+      "limited": true,
+      "gap": "固定接縫同點向量變換，跨點平行移動待驗。"
+    },
+    {
+      "id": "E015",
+      "ns": [
+        264
+      ],
+      "limited": true,
+      "gap": "固定合成發佈快照選取，完整即時視圖待驗。"
+    },
+    {
+      "id": "E016",
+      "ns": [
+        265
+      ],
+      "limited": true,
+      "gap": "原生四路只有一次完整實跑，第二次逾時，全回歸未跑。"
+    },
+    {
+      "id": "E017",
+      "ns": [
+        266
+      ],
+      "limited": true,
+      "gap": "單層水與泥沙，碳未跑，原生動態細化待驗。"
+    },
+    {
+      "id": "E018",
+      "ns": [
+        267
+      ],
+      "limited": true,
+      "gap": "固定全濕混合網格、被動泥沙，動態 AMR 通量修正待驗。"
+    }
+  ]
+}

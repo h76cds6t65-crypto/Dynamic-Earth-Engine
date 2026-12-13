@@ -1,0 +1,1685 @@
+{
+  "audit": {
+    "parent": "ceb43bf9b61ee63dae30b75c6946132034d8cafd",
+    "admission": "BLOCKED",
+    "formalChanges": 0,
+    "formalE": {
+      "NOT_RUN": 331
+    },
+    "formalPLAY": {
+      "NOT_RUN": 13
+    },
+    "draftRows": 88,
+    "open": [
+      "E009",
+      "E010",
+      "E041",
+      "E046",
+      "E047",
+      "E048",
+      "E049",
+      "E088",
+      "E281",
+      "E282",
+      "E283",
+      "E284",
+      "E290",
+      "E291",
+      "LC07",
+      "E002",
+      "E003",
+      "E004",
+      "E005",
+      "E006",
+      "E013",
+      "E014",
+      "E015",
+      "E016",
+      "E017",
+      "E018",
+      "E028",
+      "E029",
+      "E030",
+      "E031",
+      "E032",
+      "E033",
+      "E034",
+      "E035",
+      "E036",
+      "E037",
+      "E038",
+      "E039",
+      "E040",
+      "E119",
+      "E173",
+      "E174",
+      "E304",
+      "E299"
+    ],
+    "stages": {
+      "M0": [
+        "E009",
+        "E010",
+        "E041",
+        "E046",
+        "E047",
+        "E048",
+        "E049",
+        "E088",
+        "E281",
+        "E282",
+        "E283",
+        "E284",
+        "E290",
+        "E291",
+        "LC07"
+      ],
+      "M1": [
+        "E002",
+        "E003",
+        "E004",
+        "E005",
+        "E006",
+        "E013",
+        "E014",
+        "E015",
+        "E016",
+        "E017",
+        "E018"
+      ],
+      "M2": [
+        "E028",
+        "E029",
+        "E030",
+        "E031",
+        "E032",
+        "E033",
+        "E034",
+        "E035",
+        "E036",
+        "E037",
+        "E038",
+        "E039",
+        "E040",
+        "E119",
+        "E173",
+        "E174",
+        "E304"
+      ],
+      "M3c": [
+        "E299"
+      ]
+    },
+    "pinned": 183,
+    "citations": 233,
+    "distinctReferences": 67,
+    "coupled": {
+      "status": "FAIL",
+      "relative_error": 0.15724904642722426,
+      "threshold": 0.1
+    },
+    "cameraRepeat": "TIMEOUT",
+    "independentHost": "BLOCKED",
+    "carbonE017": "NOT_RUN",
+    "matrix": [
+      {
+        "id": "E009",
+        "stage": "M0",
+        "criterion": "重送不重複計帳，失敗可回復",
+        "local": "PASS_FIXTURE",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r248_integration_local_run.json"
+        ],
+        "gap": "重送與回復限 M248 原生配置交易。"
+      },
+      {
+        "id": "E010",
+        "stage": "M0",
+        "criterion": "連續與中斷恢復結果在約定容差內",
+        "local": "PASS_FIXTURE",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r248_integration_local_run.json"
+        ],
+        "gap": "進程中斷與恢復限既定階段，跨主機待驗。"
+      },
+      {
+        "id": "E041",
+        "stage": "M0",
+        "criterion": "拒絕不合規單位、版本、依賴、時空支撐",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r249_authority_local_run.json",
+          "validation/m0r250_ingress_local_run.json"
+        ],
+        "gap": "舊入口仍可直達核心，封裝檢查僅涵蓋候選入口。"
+      },
+      {
+        "id": "E046",
+        "stage": "M0",
+        "criterion": "兩模組競爭同一欄位，非 owner 寫入被拒且無副作用",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r249_authority_local_run.json",
+          "validation/m0r250_ingress_local_run.json"
+        ],
+        "gap": "主機端固定權責表，完整模組寫入路徑待驗。"
+      },
+      {
+        "id": "E047",
+        "stage": "M0",
+        "criterion": "糧食、人口、貨物、自然儲庫雙側對帳，重送不重複",
+        "local": "PASS_FIXTURE",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r251_e047_local_run.json"
+        ],
+        "gap": "兩個村落的合成流程，完整跨模組接入待驗。"
+      },
+      {
+        "id": "E048",
+        "stage": "M0",
+        "criterion": "依賴循環需延遲/迭代策略；無策略拒絕，失敗回滾",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r252_e048_local_run.json"
+        ],
+        "gap": "重播保存編譯後命令，未持久化原始延遲信封。"
+      },
+      {
+        "id": "E049",
+        "stage": "M0",
+        "criterion": "固定初值與 seed，不同執行緒/分區結果符合預登記容差",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r253_e049_local_run.json"
+        ],
+        "gap": "有界單機測試，未證實真正多核心同時執行。"
+      },
+      {
+        "id": "E088",
+        "stage": "M0",
+        "criterion": "100 噸庫存對 130 噸需求，分配總量不超庫存",
+        "local": "PASS_FIXTURE",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r247_e088_local_run.json",
+          "validation/m0r248_integration_local_run.json"
+        ],
+        "gap": "100 噸與 130 噸配置案例，正式審核待辦。"
+      },
+      {
+        "id": "E281",
+        "stage": "M0",
+        "criterion": "明示優先與差異；舊原文可取，未列衝突拒絕",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "MISSING",
+        "references": [
+          "validation/m0r254_e281_local_run.json"
+        ],
+        "gap": "有限閱讀入口與規則差異檢查。"
+      },
+      {
+        "id": "E282",
+        "stage": "M0",
+        "criterion": "僅owner提案可提交；單位/版本缺失拒絕",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r249_authority_local_run.json",
+          "validation/m0r250_ingress_local_run.json"
+        ],
+        "gap": "既有原始入口仍存在，權威邊界未全面套用。"
+      },
+      {
+        "id": "E283",
+        "stage": "M0",
+        "criterion": "可區分次序、無溢位，存讀精度達預登記容差",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "MISSING",
+        "references": [
+          "validation/m0r255_e283_local_run.json"
+        ],
+        "gap": "錨定時間匯出，未接管原生深時間排程。"
+      },
+      {
+        "id": "E284",
+        "stage": "M0",
+        "criterion": "局部厘米位移不丟失，速度轉換及逆轉符合容差",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "MISSING",
+        "references": [
+          "validation/m0r256_e284_local_run.json"
+        ],
+        "gap": "讀取前後重播核對，原子移動參照系待驗。"
+      },
+      {
+        "id": "E290",
+        "stage": "M0",
+        "criterion": "同payload回舊結果；衝突拒絕、庫存不重扣",
+        "local": "PASS_FIXTURE",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r248_integration_local_run.json"
+        ],
+        "gap": "單機中斷與重試限 M248 合成配置。"
+      },
+      {
+        "id": "E291",
+        "stage": "M0",
+        "criterion": "僅一次有效交易；過期lease拒絕；恢復回執可重送",
+        "local": "PASS_FIXTURE",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r248_integration_local_run.json"
+        ],
+        "gap": "舊租約與重送限原生測試範圍。"
+      },
+      {
+        "id": "LC07",
+        "stage": "M0",
+        "criterion": "LC07 independent clean environment and offline reproducibility",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING",
+        "tolerance": "PENDING",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r257_lc07_local_run.json"
+        ],
+        "gap": "同機低資源與離線驗證，獨立乾淨主機受阻。"
+      },
+      {
+        "id": "E002",
+        "stage": "M1",
+        "criterion": "合成孤立盆地不被標為海，打開通道後可連通",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r258_e002_e003_local_run.json"
+        ],
+        "gap": "合成盆地與固定海洋種子。"
+      },
+      {
+        "id": "E003",
+        "stage": "M1",
+        "criterion": "固定地形及海洋種子下，海面升高時海域不縮小",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r258_e002_e003_local_run.json"
+        ],
+        "gap": "固定地形與種子的有限升降歷程。"
+      },
+      {
+        "id": "E004",
+        "stage": "M1",
+        "criterion": "使用真實格網面積，全球合計對照參考橢球",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "MISSING",
+        "references": [
+          "validation/m0r259_e004_local_run.json"
+        ],
+        "gap": "名義橢球面積，未整合全球權威地形。"
+      },
+      {
+        "id": "E005",
+        "stage": "M1",
+        "criterion": "封閉合成水域/泥沙測試殘差在預先登記容差內",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "BLOCKED_LOCAL",
+        "references": [
+          "validation/m0r260_e005_e006_local_run.json",
+          "validation/m0r261_transport_local_run.json"
+        ],
+        "gap": "封閉坡面守恆通過，動態海岸出口收斂失敗。"
+      },
+      {
+        "id": "E006",
+        "stage": "M1",
+        "criterion": "合成坡面侵蝕及下游堆積方向正確",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "BLOCKED_LOCAL",
+        "references": [
+          "validation/m0r260_e005_e006_local_run.json",
+          "validation/m0r261_transport_local_run.json"
+        ],
+        "gap": "坡面侵蝕及堆積方向通過，動態出口收斂失敗。"
+      },
+      {
+        "id": "E013",
+        "stage": "M1",
+        "criterion": "參考點往返、距離、方向及高緯/日期線案例符合預登記容差",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "MISSING",
+        "references": [
+          "validation/m0r262_e013_local_run.json"
+        ],
+        "gap": "同機 PROJ 名義框架，測量地理精度待驗。"
+      },
+      {
+        "id": "E014",
+        "stage": "M1",
+        "criterion": "六面接縫、角點鄰接、面積、向量變換無漏格或重覆計量",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "MISSING",
+        "references": [
+          "validation/m0r263_e014_local_run.json"
+        ],
+        "gap": "固定接縫同點向量變換，跨點平行移動待驗。"
+      },
+      {
+        "id": "E015",
+        "stage": "M1",
+        "criterion": "同一選取位置、物件 ID、版本與時間不變，重投影誤差受控",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "MISSING",
+        "references": [
+          "validation/m0r264_e015_local_run.json"
+        ],
+        "gap": "固定合成發佈快照選取，完整即時視圖待驗。"
+      },
+      {
+        "id": "E016",
+        "stage": "M1",
+        "criterion": "固定初值與事件序列，不同鏡頭路徑的權威結果一致或在預定容差內",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r265_e016_local_run.json"
+        ],
+        "gap": "原生四路只有一次完整實跑，第二次逾時，全回歸未跑。"
+      },
+      {
+        "id": "E017",
+        "stage": "M1",
+        "criterion": "水/泥沙/碳等廣延量殘差符合容差，正值與約束維持",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r266_e017_local_run.json"
+        ],
+        "gap": "單層水與泥沙，碳未跑，原生動態細化待驗。"
+      },
+      {
+        "id": "E018",
+        "stage": "M1",
+        "criterion": "通量對帳、時間子步同步，無雙重入帳；合成輸運對照參考解",
+        "local": "PARTIAL",
+        "formal": "NOT_RUN",
+        "open": true,
+        "owner": "PENDING_OWNER_ASSIGNMENT",
+        "tolerance": "PENDING_PRE_REGISTRATION",
+        "historical": "PARTIAL_LOCAL",
+        "references": [
+          "validation/m0r267_e018_local_run.json"
+        ],
+        "gap": "固定全濕混合網格、被動泥沙，動態 AMR 通量修正待驗。"
+      }
+    ]
+  },
+  "coast": [
+    {
+      "factor": 1,
+      "steps": 4,
+      "side_mm": 1000,
+      "dt_ns": 250000000,
+      "divisor": 4,
+      "state_hash": "26d4874518757d345da93e1e901e791349ad4ad13bd8901721ea541007324727",
+      "receipt_hash": "f60884ddd47c93cc00ea40bf43d31ce55247db674bb430afeb05c52235ebc8b4",
+      "trajectory_sha256": "d90a063e3e935e12868f13cffe22f1f2beee64054cd2f96ce5ee3b65f4fcb9ad",
+      "export_ng": "65736230969114",
+      "gross_erosion_ng": "310406797544937",
+      "water_out_ng": "2812865940513608",
+      "water_residual_ng": "0",
+      "solid_residual_ng": "0"
+    },
+    {
+      "factor": 2,
+      "steps": 16,
+      "side_mm": 500,
+      "dt_ns": 62500000,
+      "divisor": 4,
+      "state_hash": "812d781f68d839ad1fd1cd8c2978d71f3efc1917924a4de1c71ee7fa49017316",
+      "receipt_hash": "cc881eb431f9f8a028b694b3c08af2f51a7c5f05bf200a150259c0d31c6a0850",
+      "trajectory_sha256": "2769edf5268668d50dfa6f0180b062eab62c567d1e0ff38b20bff31e3da4c5a1",
+      "export_ng": "107766397529105",
+      "gross_erosion_ng": "278910004237666",
+      "water_out_ng": "4096464146690463",
+      "water_residual_ng": "0",
+      "solid_residual_ng": "0"
+    },
+    {
+      "factor": 4,
+      "steps": 64,
+      "side_mm": 250,
+      "dt_ns": 15625000,
+      "divisor": 4,
+      "state_hash": "f02027f4efaa366f8b439360651401d773e900a5235e0e946d3c487a5f99002b",
+      "receipt_hash": "8c172c037943e2bafc6b4197e4584c8a1b5f6c993075dc1a9388ccdc4c57d083",
+      "trajectory_sha256": "6f2b778cb98ac86fc675404557314ec8ad146e2572a0b221aad1487d066a1375",
+      "export_ng": "127874548313755",
+      "gross_erosion_ng": "240081729997144",
+      "water_out_ng": "4762083473402394",
+      "water_residual_ng": "0",
+      "solid_residual_ng": "0"
+    }
+  ],
+  "gate": {
+    "gap_ng": "20108150784650",
+    "previous_ng": "42030166559991",
+    "denominator_ng": "127874548313755",
+    "threshold": "1/10",
+    "strictShrink": true,
+    "passed": false
+  },
+  "passive": {
+    "sources": 22,
+    "coarse_ng": "1289517654591",
+    "fine_ng": "1510043653712",
+    "rows": [
+      {
+        "height": 1,
+        "span": 1,
+        "export_ng": "1510043653712",
+        "delta_fine_ng": "0",
+        "delta_coarse_ng": "220525999121",
+        "increased": 0,
+        "decreased": 0,
+        "sources": [
+          {
+            "id": "r0c2",
+            "change_ng": "0",
+            "quarters": [
+              "170444282424",
+              "262814674786",
+              "329632747648",
+              "384578407916"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r0c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "868",
+              "89726",
+              "1555615"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r0c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c1",
+            "change_ng": "0",
+            "quarters": [
+              "312628420012",
+              "456445958224",
+              "548834521495",
+              "617520071012"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c2",
+            "change_ng": "0",
+            "quarters": [
+              "4798528051",
+              "21039494634",
+              "42470209265",
+              "65864405723"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "122",
+              "6040"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c0",
+            "change_ng": "0",
+            "quarters": [
+              "170452685255",
+              "262957611883",
+              "330117376460",
+              "385572162217"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c1",
+            "change_ng": "0",
+            "quarters": [
+              "4113372837",
+              "18038340438",
+              "36422180290",
+              "56504884575"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c2",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "136",
+              "7496"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c0",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "1208",
+              "122980",
+              "2151166"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c1",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "31",
+              "1952"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c2",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c0",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c1",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c2",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          }
+        ]
+      },
+      {
+        "height": 1,
+        "span": 2,
+        "export_ng": "1506698914032",
+        "delta_fine_ng": "-3344739680",
+        "delta_coarse_ng": "217181259441",
+        "increased": 5,
+        "decreased": 5,
+        "sources": [
+          {
+            "id": "r0c2",
+            "change_ng": "7962204456",
+            "quarters": [
+              "171473770012",
+              "266663461136",
+              "336011253036",
+              "392540612372"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r0c3",
+            "change_ng": "106328258",
+            "quarters": [
+              "6833",
+              "1231125",
+              "19066410",
+              "107883873"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r0c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c1",
+            "change_ng": "10102502449",
+            "quarters": [
+              "313746019522",
+              "460933447111",
+              "556651072642",
+              "627622573461"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c2",
+            "change_ng": "-7453609642",
+            "quarters": [
+              "3771993109",
+              "17247975819",
+              "36315540892",
+              "58410796081"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c3",
+            "change_ng": "1908935",
+            "quarters": [
+              "2",
+              "4274",
+              "180875",
+              "1914975"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c0",
+            "change_ng": "-38901805",
+            "quarters": [
+              "170452454694",
+              "262951894551",
+              "330096761101",
+              "385533260412"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c1",
+            "change_ng": "-14025761755",
+            "quarters": [
+              "2620457177",
+              "12000831240",
+              "25777318103",
+              "42479122820"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c2",
+            "change_ng": "608847",
+            "quarters": [
+              "0",
+              "1216",
+              "55344",
+              "616343"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c0",
+            "change_ng": "-18004",
+            "quarters": [
+              "0",
+              "1192",
+              "121734",
+              "2133162"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c1",
+            "change_ng": "-1419",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "533"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c2",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c0",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c1",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c2",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          }
+        ]
+      },
+      {
+        "height": 2,
+        "span": 1,
+        "export_ng": "1508905142491",
+        "delta_fine_ng": "-1138511221",
+        "delta_coarse_ng": "219387487900",
+        "increased": 6,
+        "decreased": 5,
+        "sources": [
+          {
+            "id": "r0c2",
+            "change_ng": "-71774084",
+            "quarters": [
+              "170444022377",
+              "262807095821",
+              "329600664829",
+              "384506633832"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r0c3",
+            "change_ng": "-21372",
+            "quarters": [
+              "0",
+              "856",
+              "88407",
+              "1534243"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r0c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c1",
+            "change_ng": "9335935962",
+            "quarters": [
+              "313718904535",
+              "460729241280",
+              "556167416148",
+              "626856006974"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c2",
+            "change_ng": "-13003565512",
+            "quarters": [
+              "3341797489",
+              "15274988618",
+              "32472157085",
+              "52860840211"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c3",
+            "change_ng": "-4571",
+            "quarters": [
+              "0",
+              "0",
+              "12",
+              "1469"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c0",
+            "change_ng": "5635611513",
+            "quarters": [
+              "171409480573",
+              "266242078379",
+              "335102270319",
+              "391207773730"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c1",
+            "change_ng": "-3179503277",
+            "quarters": [
+              "3478537267",
+              "15909268135",
+              "33343328724",
+              "53325381298"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c2",
+            "change_ng": "916604",
+            "quarters": [
+              "0",
+              "1876",
+              "84360",
+              "924100"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c0",
+            "change_ng": "142835647",
+            "quarters": [
+              "11013",
+              "1662698",
+              "25557199",
+              "144986813"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c1",
+            "change_ng": "1047033",
+            "quarters": [
+              "0",
+              "2424",
+              "99659",
+              "1048985"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c2",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c0",
+            "change_ng": "10836",
+            "quarters": [
+              "0",
+              "0",
+              "277",
+              "10836"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c1",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c2",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          }
+        ]
+      },
+      {
+        "height": 2,
+        "span": 2,
+        "export_ng": "1505285492605",
+        "delta_fine_ng": "-4758161107",
+        "delta_coarse_ng": "215767838014",
+        "increased": 9,
+        "decreased": 2,
+        "sources": [
+          {
+            "id": "r0c2",
+            "change_ng": "8390506547",
+            "quarters": [
+              "171489410149",
+              "266784589683",
+              "336289176186",
+              "392968914463"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r0c3",
+            "change_ng": "106480099",
+            "quarters": [
+              "6832",
+              "1231885",
+              "19088413",
+              "108035714"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r0c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c1",
+            "change_ng": "20510717893",
+            "quarters": [
+              "314873380761",
+              "465527146534",
+              "564696860619",
+              "638030788905"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c2",
+            "change_ng": "-21606263667",
+            "quarters": [
+              "2275460164",
+              "11158694249",
+              "25566985433",
+              "44258142056"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c3",
+            "change_ng": "618132",
+            "quarters": [
+              "0",
+              "974",
+              "49840",
+              "624172"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r1c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c0",
+            "change_ng": "5843552948",
+            "quarters": [
+              "171422692300",
+              "266327090437",
+              "335265302509",
+              "391415715165"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c1",
+            "change_ng": "-18147616269",
+            "quarters": [
+              "1951393435",
+              "9593460040",
+              "22066300201",
+              "38357268306"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c2",
+            "change_ng": "680762",
+            "quarters": [
+              "0",
+              "918",
+              "53097",
+              "688258"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r2c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c0",
+            "change_ng": "142821314",
+            "quarters": [
+              "11017",
+              "1662826",
+              "25559143",
+              "144972480"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c1",
+            "change_ng": "330991",
+            "quarters": [
+              "0",
+              "517",
+              "26424",
+              "332943"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c2",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r3c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c0",
+            "change_ng": "10143",
+            "quarters": [
+              "0",
+              "0",
+              "260",
+              "10143"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c1",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c2",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c3",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          },
+          {
+            "id": "r4c4",
+            "change_ng": "0",
+            "quarters": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "dry_ng": "0",
+            "reset_ng": "0"
+          }
+        ]
+      }
+    ]
+  }
+}
