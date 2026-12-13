@@ -1,0 +1,278 @@
+{
+  "cost": {
+    "calls_per_side": 4500,
+    "median_ratio": 0.49220553927140037,
+    "opt_in": true,
+    "pairs_ns": [
+      {
+        "False": 11270705,
+        "True": 5880363
+      },
+      {
+        "False": 12252170,
+        "True": 5843969
+      },
+      {
+        "False": 11486182,
+        "True": 5464110
+      },
+      {
+        "False": 10882834,
+        "True": 5379987
+      },
+      {
+        "False": 10866050,
+        "True": 5348330
+      }
+    ],
+    "peak_bytes": [
+      48528,
+      48528
+    ],
+    "wins": 5
+  },
+  "decision": "BLOCKED_ROTATE_M227",
+  "empty_cases": 162,
+  "exhaustive_counts": 9653,
+  "native": [
+    {
+      "authority": false,
+      "case": 0,
+      "clock": [
+        14,
+        14000000000
+      ],
+      "event": null,
+      "finite_resources": {
+        "authority": false,
+        "count": 0,
+        "first": null,
+        "last": null,
+        "max_packets": 0
+      },
+      "finite_upper_bound": 0,
+      "free_inventory": {
+        "C": 131250,
+        "N": 0,
+        "P": 0,
+        "other": 1665,
+        "water": 1999993000
+      },
+      "packet_ng": 1400,
+      "pin": "6b7af50c5b2c9a636d70f938c04c0617780bfcbdcf5b77b3383db0768b4f9559",
+      "soil_ng": 1999993000,
+      "terminal_errors": {
+        "durable": "terminal biomass state; reentry blocked",
+        "legacy_deficit": "event deficit",
+        "native": "event deficit",
+        "rational_deficit": "explicit deficit required",
+        "stale": "stale source or outside support",
+        "unknown_pin": "untrusted source pin"
+      },
+      "water_only": {
+        "authority": false,
+        "count": 28571,
+        "first": 45,
+        "last": 1428545,
+        "max_packets": 1428566
+      },
+      "water_only_upper_bound": 1428566
+    },
+    {
+      "authority": false,
+      "case": 1,
+      "clock": [
+        14,
+        14000000000
+      ],
+      "event": [
+        2000000000,
+        0,
+        200000
+      ],
+      "finite_upper_bound": 5,
+      "free_inventory": {
+        "C": 262500,
+        "N": 7500,
+        "P": 5000,
+        "other": 3330,
+        "water": 2000000000
+      },
+      "packet_ng": 1400,
+      "pin": "8dd1eea406d8255b7ac6f9e0df44086bbddeb8abf5210455e649be1c19ff61bd",
+      "soil_ng": 2000000000,
+      "status": "EXISTING_EVENT_PRESERVED_NO_FRESH_SEARCH",
+      "terminal_errors": {
+        "durable": "terminal biomass state; reentry blocked",
+        "native": "unsupported nutrient transport",
+        "stale": "stale source or outside support",
+        "unknown_pin": "untrusted source pin"
+      },
+      "water_only_upper_bound": 1428571
+    },
+    {
+      "authority": false,
+      "case": 2,
+      "clock": [
+        14,
+        14000000000
+      ],
+      "event": null,
+      "finite_resources": {
+        "authority": false,
+        "count": 0,
+        "first": null,
+        "last": null,
+        "max_packets": 0
+      },
+      "finite_upper_bound": 0,
+      "free_inventory": {
+        "C": 131250,
+        "N": 0,
+        "P": 0,
+        "other": 1665,
+        "water": 1999993000
+      },
+      "packet_ng": 1400,
+      "pin": "8db81014b3fdd710a62464cce738ae277d44115d449d4614cd5fc97ead3c3ba1",
+      "soil_ng": 1999993000,
+      "terminal_errors": {
+        "durable": "terminal biomass state; reentry blocked",
+        "legacy_deficit": "event deficit",
+        "native": "event deficit",
+        "rational_deficit": "explicit deficit required",
+        "stale": "stale source or outside support",
+        "unknown_pin": "untrusted source pin"
+      },
+      "water_only": {
+        "authority": false,
+        "count": 28571,
+        "first": 45,
+        "last": 1428545,
+        "max_packets": 1428566
+      },
+      "water_only_upper_bound": 1428566
+    },
+    {
+      "authority": false,
+      "case": 3,
+      "clock": [
+        14,
+        14000000000
+      ],
+      "event": [
+        2000000000,
+        0,
+        200000
+      ],
+      "finite_upper_bound": 5,
+      "free_inventory": {
+        "C": 262500,
+        "N": 7500,
+        "P": 5000,
+        "other": 3330,
+        "water": 2000000000
+      },
+      "packet_ng": 1400,
+      "pin": "323a88b987a13ce63de22e4eaafa1010d4f8125f7c4e2649befe6acccc95ad85",
+      "soil_ng": 2000000000,
+      "status": "EXISTING_EVENT_PRESERVED_NO_FRESH_SEARCH",
+      "terminal_errors": {
+        "durable": "terminal biomass state; reentry blocked",
+        "native": "unsupported nutrient transport",
+        "stale": "stale source or outside support",
+        "unknown_pin": "untrusted source pin"
+      },
+      "water_only_upper_bound": 1428571
+    },
+    {
+      "authority": false,
+      "case": 4,
+      "clock": [
+        14,
+        14000000000
+      ],
+      "event": null,
+      "finite_resources": {
+        "authority": false,
+        "count": 0,
+        "first": null,
+        "last": null,
+        "max_packets": 0
+      },
+      "finite_upper_bound": 0,
+      "free_inventory": {
+        "C": 131250,
+        "N": 0,
+        "P": 0,
+        "other": 1665,
+        "water": 1999993200
+      },
+      "packet_ng": 1400,
+      "pin": "bfb85636fae84efa255423badbd35d2fa2b0b766aa2029f18c24a4e24c159940",
+      "soil_ng": 1999993200,
+      "terminal_errors": {
+        "durable": "terminal biomass state; reentry blocked",
+        "legacy_deficit": "event deficit",
+        "native": "event deficit",
+        "rational_deficit": "explicit deficit required",
+        "stale": "stale source or outside support",
+        "unknown_pin": "untrusted source pin"
+      },
+      "water_only": {
+        "authority": false,
+        "count": 28571,
+        "first": 38,
+        "last": 1428538,
+        "max_packets": 1428566
+      },
+      "water_only_upper_bound": 1428566
+    },
+    {
+      "authority": false,
+      "case": 5,
+      "clock": [
+        14,
+        14000000000
+      ],
+      "event": [
+        2000000000,
+        200,
+        200000
+      ],
+      "finite_upper_bound": 5,
+      "free_inventory": {
+        "C": 262500,
+        "N": 7500,
+        "P": 5000,
+        "other": 3330,
+        "water": 2000000200
+      },
+      "packet_ng": 1400,
+      "pin": "e75eebf75ecf08b5aa6b4cdfe09e1ecc03547de5312c394ee23feadd833cc8e8",
+      "soil_ng": 2000000200,
+      "status": "EXISTING_EVENT_PRESERVED_NO_FRESH_SEARCH",
+      "terminal_errors": {
+        "durable": "terminal biomass state; reentry blocked",
+        "native": "unsupported nutrient transport",
+        "stale": "stale source or outside support",
+        "unknown_pin": "untrusted source pin"
+      },
+      "water_only_upper_bound": 1428571
+    }
+  ],
+  "native_commits": 12,
+  "native_histories": 6,
+  "native_rejections": 30,
+  "native_stages": 84,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "raw_sha256": "2537cc3815816c71fdfb040f78def26e72c438b57698eede2421695e05786c0b",
+  "science_replays_equal": 2,
+  "scope": "NECESSARY_CONDITION_ONLY",
+  "synthetic_cases": 300,
+  "tests": {
+    "full_suite": false,
+    "new": 4,
+    "passed": 15
+  }
+}
