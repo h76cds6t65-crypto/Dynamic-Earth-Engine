@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M257（2026-12-13）
+依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M257。M257 增量19533 bytes，SHA256 225a2482d6cc49b472afd83aa5b642f54bfc4f010de284af184219120fc7b842，20 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3066筆後核對3086筆及合併 SHA256 7fcc68f7ea26df9ad8c25b984362a97e5ee17c10ec0c62ea8d7d2e9054cd2a65。LC07 本機核心 socket syscall 拒絕及低資源 LOCAL_PASS_FIXTURE、獨立主機 BLOCKED、formal NOT_RUN；4配置、每配置7核心探針、單CPU/128MiB位址空間、21選定回歸。未取得完整網路命名空間或獨立主機，下一步 M258 原始 M1 E002/E003 海洋連通與單調性，保留 M1 原 FAIL 及所有 M0 缺口。M34 正式基線不變。
+
 ## 最新恢復路徑：M256（2026-12-13）
 依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M256。M256 增量17351 bytes，SHA256 94ca928f4df12ee0f4f2356d6d6386ec935e5347d60702197be50e6f70f9e80d，19 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3047筆後核對3066筆及合併 SHA256 dfeda3a65500a90888ec79549c4fe847847b8e973652f4ec0ba0fd143308cf50。E284 原生靜態投影錨定合成移動房間 LOCAL_PASS_FIXTURE、完整框架權威 PARTIAL、formal NOT_RUN；2世界、4提交與重送、6快照、756精確核對、28拒絕、39選定回歸。原生移動框架未啟用，下一步 M257 原始 LC07 乾淨環境/缺依賴/離線/低配，區分本機隔離及獨立主機證據。M34 正式基線不變。
 
