@@ -1,0 +1,1 @@
+Initial audit correctly rejected the alpha4 raw JSON because the manually transcribed digest omitted five characters (initial code and stderr retained). Corrected only the pin using the already verified parent SHA256SUMS record, not the historical source or threshold. Re-execute the frozen protocol.

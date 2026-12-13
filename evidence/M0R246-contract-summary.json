@@ -1,0 +1,223 @@
+{
+  "limitations": [
+    "registered metric identities only, not generic scientific or source authentication",
+    "original local M1 numeric screen FAIL; formal E005/E006 remain NOT_RUN",
+    "no new physical experiment or runtime admission",
+    "arithmetic microbenchmark only"
+  ],
+  "matched": {
+    "adopt": true,
+    "cases_per_arm": 1006,
+    "median_ratio": 0.2709084988282339,
+    "pairs_ns": [
+      {
+        "False": 2128428,
+        "True": 444720
+      },
+      {
+        "False": 1713162,
+        "True": 457138
+      },
+      {
+        "False": 1890595,
+        "True": 530297
+      },
+      {
+        "False": 1624471,
+        "True": 440083
+      },
+      {
+        "False": 1612452,
+        "True": 476337
+      }
+    ],
+    "peaks": [
+      9264,
+      9264
+    ],
+    "wins": 5
+  },
+  "parent": "11448f8c6a2439c91e8754b5ee972be61e2ff39c",
+  "parent_payloads": 4015,
+  "post_test_unchanged": 4015,
+  "raw_sha256": {
+    "baseline_tests.log": "a4c36329aeef186ec45b9aa3d522ddbc441c5a21ff1b07efccb69462e9279f7c",
+    "commands.txt": "49952f59de9c11659e06219312fa71096f404400c64176ccd24c530d581b7321",
+    "cost.json": "7e6396ac1a2781986b64acdfed5e5a90452237495c8a4c9e4d4a1e47dfe3c5d2",
+    "environment.txt": "e589053601da9b738caf27df5e0fc937db88187b4acd84a1d5c72a5245f4b49d",
+    "initial.err": "b1936aa774032551ad70fc213112fb66fb62278e4d1a0a5c7fcdaca40dd0e197",
+    "initial.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "initial_audit.py": "178b2a862c448fe471aa6cff6e96c3a70ad9805e86dc0c828310cad6e7234bc3",
+    "postcheck.log": "39fa2bcfeb2ee8d844e7991b84df524d7c4bf1f7e3039770068d212ee2b4286b",
+    "restore.log": "f3d7a5e83541172bca2777665d7fbfec6e51e4bdb5b7eaa1f517b0ed348f4772",
+    "restore.py": "5b2903e227e9a1fdb55095a7c047dbab1caa890226cf971536922b608d049182",
+    "science1.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science1.json": "62646e21d7528b82d3bd284396eecd6ed55eaad19e0ad08caa5e9b6f0b39a5eb",
+    "science2.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science2.json": "62646e21d7528b82d3bd284396eecd6ed55eaad19e0ad08caa5e9b6f0b39a5eb",
+    "tests.log": "904ad44638166eb067d809f24121cb9e2ea95151d04e21382205eff33fc3b7d8"
+  },
+  "science": {
+    "admission": "BLOCKED",
+    "comparator_cases": 1006,
+    "cross_archive_rows": 3,
+    "formal_E": {
+      "NOT_RUN": 331
+    },
+    "formal_PLAY": {
+      "NOT_RUN": 13
+    },
+    "formal_promotion": false,
+    "identity_rejections": 63,
+    "metrics": {
+      "dry": {
+        "comparison": "finest",
+        "computed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "fixture": "periodic_dry_Ritter_boost",
+        "metric": "exact_dry_cell_count",
+        "operator": "W04_RK2",
+        "reference": [
+          192,
+          192,
+          192,
+          96,
+          96,
+          96
+        ],
+        "scope": "bounded_dry_topology",
+        "source": "M243",
+        "status": "PARTIAL_FAIL_BOUNDED",
+        "unit": "cells"
+      },
+      "energy": {
+        "cases": 600,
+        "comparison": "600",
+        "fixture": "static_two_saturated_columns",
+        "metric": "positive_unadjusted_gap_cases",
+        "operator": "integer_energy_minimum",
+        "positive": 457,
+        "scope": "static_only",
+        "source": "M245",
+        "status": "PASS_BOUNDED_SATURATED_STATIC_ONLY",
+        "unit": "cases"
+      },
+      "fine": {
+        "comparison": "2/4/8",
+        "difference_ng": 4629077849473,
+        "fixture": "abrupt_5m_5000_to_0mm_1s",
+        "masses_ng": [
+          107766397529105,
+          127874548313755,
+          123245470464282
+        ],
+        "metric": "finer_relative_export_and_shrinking_difference",
+        "operator": "face_head_rate_sediment",
+        "previous_difference_ng": 20108150784650,
+        "relative": "4629077849473/123245470464282",
+        "relative_percent": 3.7559821322720026,
+        "scope": "exploratory_only",
+        "screen": "PASS",
+        "source": "M1e-alpha5",
+        "unit": "ng"
+      },
+      "half": {
+        "comparison": "8:dt/half_dt",
+        "fixture": "abrupt_5m_5000_to_0mm_1s",
+        "metric": "fixed_grid_time_sensitivity",
+        "operator": "face_head_rate_sediment",
+        "relative_percent": 0.19969005265294523,
+        "scope": "exploratory_only",
+        "source": "M1e-alpha5",
+        "unit": "ng"
+      },
+      "original": {
+        "comparison": "1/2/4",
+        "difference_ng": 20108150784650,
+        "fixture": "abrupt_5m_5000_to_0mm_1s",
+        "masses_ng": [
+          65736230969114,
+          107766397529105,
+          127874548313755
+        ],
+        "metric": "finer_relative_export_and_shrinking_difference",
+        "operator": "face_head_rate_sediment",
+        "previous_difference_ng": 42030166559991,
+        "relative": "4021630156930/25574909662751",
+        "relative_percent": 15.724904642722432,
+        "scope": "historical_M1_numeric_screen",
+        "screen": "FAIL",
+        "source": "M1e-alpha5",
+        "unit": "ng"
+      },
+      "split": {
+        "comparison": "1/2/4",
+        "difference_ng": 23488461732808,
+        "fixture": "abrupt_5m_5000_to_0mm_1s",
+        "masses_ng": [
+          54020704402397,
+          103406527204731,
+          126894988937539
+        ],
+        "metric": "finer_relative_export_and_shrinking_difference",
+        "operator": "split_rate_sediment",
+        "previous_difference_ng": 49385822802334,
+        "relative": "23488461732808/126894988937539",
+        "relative_percent": 18.51015704360842,
+        "scope": "alternative_candidate_only",
+        "screen": "FAIL",
+        "source": "M28",
+        "unit": "ng"
+      },
+      "split_fine": {
+        "comparison": "2/4/8",
+        "difference_ng": 3879562900357,
+        "fixture": "abrupt_5m_5000_to_0mm_1s",
+        "masses_ng": [
+          103406527204731,
+          126894988937539,
+          123015426037182
+        ],
+        "metric": "finer_relative_export_and_shrinking_difference",
+        "operator": "split_rate_sediment",
+        "previous_difference_ng": 23488461732808,
+        "relative": "3879562900357/123015426037182",
+        "relative_percent": 3.1537206554764796,
+        "scope": "exploratory_only",
+        "screen": "PASS",
+        "source": "M28",
+        "unit": "ng"
+      },
+      "wave": {
+        "comparison": "spatial_finest",
+        "fixture": "fully_wet_periodic_standing",
+        "max_finest_relative": 0.08217438582064904,
+        "metric": "normalized_vector_L1",
+        "operator": "nonlinear_Rusanov",
+        "scope": "linearized_reference_only",
+        "source": "M239",
+        "unit": "dimensionless"
+      }
+    },
+    "open_prerequisites": 44,
+    "original_conditions": {
+      "E005": "封閉合成水域/泥沙測試殘差在預先登記容差內",
+      "E006": "合成坡面侵蝕及下游堆積方向正確"
+    },
+    "pinned_files": 17
+  },
+  "science_replays_equal": true,
+  "status": "PASS_BOUNDED_METRIC_CONTRACT_ONLY",
+  "tests": {
+    "historical": 28,
+    "new": 6,
+    "passed": 34,
+    "selected": 34
+  }
+}
