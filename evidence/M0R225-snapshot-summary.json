@@ -1,0 +1,65 @@
+{
+  "barriers": 6,
+  "cost": {
+    "adopt": true,
+    "digest": "9d9713115b9d8c6948004574f0e8feab34934258f66a0e71727d8a0aa162197d",
+    "median_ratio": 0.9492114198980046,
+    "pairs_ns": [
+      {
+        "False": 32914060,
+        "True": 29574917
+      },
+      {
+        "False": 31818708,
+        "True": 30202681
+      },
+      {
+        "False": 30351054,
+        "True": 29214417
+      },
+      {
+        "False": 30674846,
+        "True": 27705135
+      },
+      {
+        "False": 29692129,
+        "True": 29324488
+      }
+    ],
+    "peaks": {
+      "False": 809964,
+      "True": 810956
+    },
+    "wins": 5
+  },
+  "domains": [
+    2,
+    4
+  ],
+  "hit_points": 66,
+  "initial_failure": "M191 interval; preserved",
+  "known_positive_fragments": 18,
+  "known_zero_fragments": 45,
+  "native_commits": 18,
+  "new_tests": 3,
+  "outside": 114,
+  "partial_revisit_equal": 2,
+  "point_observations": 270,
+  "raw_sha256": {
+    "cost.json": "9165cdb57b22155eb04ad9bb9d4736390a248820152fcdd20c4cfcf0f727020b",
+    "first.err": "6c31ed0ee08c28d72d9da7f16f5fb34f78bebff02700604babd08827955bab54",
+    "first.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "initial_experiment.py": "1eba2ed1642ee4ab6f1b025b0133e6d7fab535c36110fc6c3f8b4fb74d0be03c",
+    "initial_src.py": "f0e2d22e8076be0250846e695315a236695f5165849949549a5289c36e703038",
+    "science1.json": "a9c66cb4c05b63423ffd3fc0e6e1ba73e16810cd3e91b8e8f465f266847d6e52",
+    "science2.json": "a9c66cb4c05b63423ffd3fc0e6e1ba73e16810cd3e91b8e8f465f266847d6e52",
+    "tests.log": "e6cca5d9ba956756fca21405f5924b5bc52ce7f1fd39491d3400703b030dd6f8"
+  },
+  "rejections": 32,
+  "science_replays_equal": 2,
+  "scope": "synthetic declared metadata, no physical authority or DEM",
+  "status": "BOUNDED_READ_ONLY_PUBLICATION_LINK_PASS_NOT_PROMOTED",
+  "tests": 16,
+  "unknown_stock_fragments": 18,
+  "unknown_support": 90
+}
