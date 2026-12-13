@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M259（2026-12-13）
+依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M259。M259 增量14781 bytes，SHA256 10177ea70b7ce6a9c5504464dd925de39ed86aa1a77ccb44d95f7fd14f415aed，16 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3101筆後核對3117筆及合併 SHA256 9beaf11d98a7b4ce9236621b30c85f9969ec7694cfb253658c8a16ed9e7659fa。E004 WGS84 名義徑向立方橢球面積 LOCAL_CRITERION_PASS_FIXTURE、formal NOT_RUN；8190格、2046父格加總、24獨立積分、42選定回歸。非原生權威幾何或地形實面積。下一步 M260 原始 E005/E006 水泥沙守恆與侵蝕沉積，先重現 M1 原始收斂 FAIL，不改門檻。M34 正式基線不變。
+
 ## 最新恢復路徑：M258（2026-12-13）
 依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M258。M258 增量18450 bytes，SHA256 3f690f7f034dd990aa69ce8fb7060667787a307b621b67283669f3c9ae993d90，15 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3086筆後核對3101筆及合併 SHA256 63bba89a001eddcc58491909619fc83bcc88c66c51e7c7cc07d9056c87942803。E002/E003 原生固定地形與指定海面 LOCAL_CRITERIA_PASS_FIXTURE、formal NOT_RUN；2世界、18提交與重送、194精確核對、8拒絕、32選定回歸。合成開通道僅純海域遮罩；未取得權威地形編輯或完整海洋水量耦合。下一步 M259 原始 E004 全球格網面積，保留 M1 原 FAIL 及 M0 缺口。M34 正式基線不變。
 
