@@ -1,0 +1,95 @@
+{
+  "benchmark": {
+    "adopt": true,
+    "median_ratio": 0.011113134790192828,
+    "peaks": [
+      151424,
+      124116
+    ],
+    "requests": 300,
+    "rows": [
+      {
+        "False": 202186861,
+        "True": 3024477
+      },
+      {
+        "False": 203361239,
+        "True": 1862207
+      },
+      {
+        "False": 198026435,
+        "True": 1998263
+      },
+      {
+        "False": 203402914,
+        "True": 2260444
+      },
+      {
+        "False": 204533524,
+        "True": 2358421
+      }
+    ],
+    "scope": "immutable digest diagnostic only; not integrated",
+    "wins": 5
+  },
+  "commits": 18,
+  "final_stocks": [
+    {
+      "grain": {
+        "A": 11986,
+        "B": 8014
+      },
+      "water": {
+        "A": 69988,
+        "B": 30012
+      }
+    },
+    {
+      "grain": {
+        "A": 11993,
+        "B": 8007
+      },
+      "water": {
+        "A": 69984,
+        "B": 30016
+      }
+    },
+    {
+      "grain": {
+        "A": 11986,
+        "B": 8014
+      },
+      "water": {
+        "A": 69987,
+        "B": 30013
+      }
+    }
+  ],
+  "formal": "NOT_RUN",
+  "historical_tests": 35,
+  "id": "E048",
+  "late_rollbacks": 18,
+  "limitations": [
+    "trusted host only",
+    "native replay sees compiled commands, original delay envelope not persisted",
+    "no general iteration or graph scheduler",
+    "no independent host or formal promotion",
+    "optimized diagnostic not integrated"
+  ],
+  "new_tests": 3,
+  "parent": "c75f6fd9af9720308a17d6d8ecdb4627a79a02d6",
+  "parent_payloads": 4150,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "post_test_unchanged": 4150,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "rejections": 120,
+  "reopened_retries": 6,
+  "retries": 18,
+  "science_replays": 2,
+  "scope": "two owners fixed 250ms synthetic integer transfers; previous-step means opening committed stock; no arbitrary graph or iteration solver",
+  "selected_tests": 38,
+  "sqlite": "3.46.1",
+  "status": "LOCAL_PASS_FIXTURE_DELAY_CANDIDATE_PARTIAL",
+  "strategies": 3,
+  "world_count": 6
+}
