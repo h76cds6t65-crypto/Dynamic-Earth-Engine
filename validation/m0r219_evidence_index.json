@@ -1,0 +1,536 @@
+[
+  {
+    "id": "E009",
+    "category": "transaction",
+    "scope": "M01/M152/M166/M212 show bounded transaction, retries and process exits; batch atomic boundaries differ; current original full lease/crash fixture, independent clean host and owner/tolerance signoff remain.",
+    "references": [
+      {
+        "path": "docs/m0r01_gate_review.md",
+        "sha256": "e341a3949e7c1e2806ae41baaa00486217286f2365a76a1a2448a9e56acc9417"
+      },
+      {
+        "path": "docs/m0r152_durable_review.md",
+        "sha256": "3a64eb81a216011b0a3af68d7f6f990a5ee34b0eb7d65a4879c28251a3da007a"
+      },
+      {
+        "path": "docs/m0r166_physical_durable_review.md",
+        "sha256": "5bd39ac76f79e3a940a49d9aff3ce3094d432ee190cf2ed84323752f2f4ac76b"
+      },
+      {
+        "path": "docs/m0r212_batch_review.md",
+        "sha256": "33c8ff615f2c757020000750a672647791583bdc41408117d5c175afd9a7778f"
+      }
+    ]
+  },
+  {
+    "id": "E010",
+    "category": "transaction",
+    "scope": "M01/M152/M166/M212 show bounded transaction, retries and process exits; batch atomic boundaries differ; current original full lease/crash fixture, independent clean host and owner/tolerance signoff remain.",
+    "references": [
+      {
+        "path": "docs/m0r01_gate_review.md",
+        "sha256": "e341a3949e7c1e2806ae41baaa00486217286f2365a76a1a2448a9e56acc9417"
+      },
+      {
+        "path": "docs/m0r152_durable_review.md",
+        "sha256": "3a64eb81a216011b0a3af68d7f6f990a5ee34b0eb7d65a4879c28251a3da007a"
+      },
+      {
+        "path": "docs/m0r166_physical_durable_review.md",
+        "sha256": "5bd39ac76f79e3a940a49d9aff3ce3094d432ee190cf2ed84323752f2f4ac76b"
+      },
+      {
+        "path": "docs/m0r212_batch_review.md",
+        "sha256": "33c8ff615f2c757020000750a672647791583bdc41408117d5c175afd9a7778f"
+      }
+    ]
+  },
+  {
+    "id": "E290",
+    "category": "transaction",
+    "scope": "M01/M152/M166/M212 show bounded transaction, retries and process exits; batch atomic boundaries differ; current original full lease/crash fixture, independent clean host and owner/tolerance signoff remain.",
+    "references": [
+      {
+        "path": "docs/m0r01_gate_review.md",
+        "sha256": "e341a3949e7c1e2806ae41baaa00486217286f2365a76a1a2448a9e56acc9417"
+      },
+      {
+        "path": "docs/m0r152_durable_review.md",
+        "sha256": "3a64eb81a216011b0a3af68d7f6f990a5ee34b0eb7d65a4879c28251a3da007a"
+      },
+      {
+        "path": "docs/m0r166_physical_durable_review.md",
+        "sha256": "5bd39ac76f79e3a940a49d9aff3ce3094d432ee190cf2ed84323752f2f4ac76b"
+      },
+      {
+        "path": "docs/m0r212_batch_review.md",
+        "sha256": "33c8ff615f2c757020000750a672647791583bdc41408117d5c175afd9a7778f"
+      }
+    ]
+  },
+  {
+    "id": "E291",
+    "category": "transaction",
+    "scope": "M01/M152/M166/M212 show bounded transaction, retries and process exits; batch atomic boundaries differ; current original full lease/crash fixture, independent clean host and owner/tolerance signoff remain.",
+    "references": [
+      {
+        "path": "docs/m0r01_gate_review.md",
+        "sha256": "e341a3949e7c1e2806ae41baaa00486217286f2365a76a1a2448a9e56acc9417"
+      },
+      {
+        "path": "docs/m0r152_durable_review.md",
+        "sha256": "3a64eb81a216011b0a3af68d7f6f990a5ee34b0eb7d65a4879c28251a3da007a"
+      },
+      {
+        "path": "docs/m0r166_physical_durable_review.md",
+        "sha256": "5bd39ac76f79e3a940a49d9aff3ce3094d432ee190cf2ed84323752f2f4ac76b"
+      },
+      {
+        "path": "docs/m0r212_batch_review.md",
+        "sha256": "33c8ff615f2c757020000750a672647791583bdc41408117d5c175afd9a7778f"
+      }
+    ]
+  },
+  {
+    "id": "E041",
+    "category": "ownership",
+    "scope": "M02/M149 isolated registry and M17/M19 inventory, M159 declared native binding; arbitrary competing modules, field units/versions and runtime ownership acceptance not established.",
+    "references": [
+      {
+        "path": "docs/m0r02_gate_review.md",
+        "sha256": "386488cd0907ffcf7821b2c16195913492cc39badda1524bc9892521f39db825"
+      },
+      {
+        "path": "docs/m0r17_gate_review.md",
+        "sha256": "25fff8de3521c53f0d0e9196cd7099a7a77df577ec7804b4e0de9ec105ff8433"
+      },
+      {
+        "path": "docs/m0r19_gate_review.md",
+        "sha256": "292ebc49d8df392c965a3ddaf297f440d2dfdf45cc3c336c81d6dd3a9436328c"
+      },
+      {
+        "path": "docs/m0r149_semantic_review.md",
+        "sha256": "1f8d140c381ae5c2688ebb7f8760f672cd075a9a45a44eada05fe4e73e5e2132"
+      },
+      {
+        "path": "docs/m0r159_domain_review.md",
+        "sha256": "be378040d7b64f0570fe94b8d4e3c17ce16da27ee46f572767f26888cc02c16c"
+      }
+    ]
+  },
+  {
+    "id": "E046",
+    "category": "ownership",
+    "scope": "M02/M149 isolated registry and M17/M19 inventory, M159 declared native binding; arbitrary competing modules, field units/versions and runtime ownership acceptance not established.",
+    "references": [
+      {
+        "path": "docs/m0r02_gate_review.md",
+        "sha256": "386488cd0907ffcf7821b2c16195913492cc39badda1524bc9892521f39db825"
+      },
+      {
+        "path": "docs/m0r17_gate_review.md",
+        "sha256": "25fff8de3521c53f0d0e9196cd7099a7a77df577ec7804b4e0de9ec105ff8433"
+      },
+      {
+        "path": "docs/m0r19_gate_review.md",
+        "sha256": "292ebc49d8df392c965a3ddaf297f440d2dfdf45cc3c336c81d6dd3a9436328c"
+      },
+      {
+        "path": "docs/m0r149_semantic_review.md",
+        "sha256": "1f8d140c381ae5c2688ebb7f8760f672cd075a9a45a44eada05fe4e73e5e2132"
+      },
+      {
+        "path": "docs/m0r159_domain_review.md",
+        "sha256": "be378040d7b64f0570fe94b8d4e3c17ce16da27ee46f572767f26888cc02c16c"
+      }
+    ]
+  },
+  {
+    "id": "E282",
+    "category": "ownership",
+    "scope": "M02/M149 isolated registry and M17/M19 inventory, M159 declared native binding; arbitrary competing modules, field units/versions and runtime ownership acceptance not established.",
+    "references": [
+      {
+        "path": "docs/m0r02_gate_review.md",
+        "sha256": "386488cd0907ffcf7821b2c16195913492cc39badda1524bc9892521f39db825"
+      },
+      {
+        "path": "docs/m0r17_gate_review.md",
+        "sha256": "25fff8de3521c53f0d0e9196cd7099a7a77df577ec7804b4e0de9ec105ff8433"
+      },
+      {
+        "path": "docs/m0r19_gate_review.md",
+        "sha256": "292ebc49d8df392c965a3ddaf297f440d2dfdf45cc3c336c81d6dd3a9436328c"
+      },
+      {
+        "path": "docs/m0r149_semantic_review.md",
+        "sha256": "1f8d140c381ae5c2688ebb7f8760f672cd075a9a45a44eada05fe4e73e5e2132"
+      },
+      {
+        "path": "docs/m0r159_domain_review.md",
+        "sha256": "be378040d7b64f0570fe94b8d4e3c17ce16da27ee46f572767f26888cc02c16c"
+      }
+    ]
+  },
+  {
+    "id": "E047",
+    "category": "cross-ledger",
+    "scope": "M18 staged CIV/HYD/MAP/trade and M166 bounded native water/biomass receipts; original simultaneous food/population/goods/natural all-ledger fixture and authority not established.",
+    "references": [
+      {
+        "path": "docs/m0r18_gate_review.md",
+        "sha256": "be4620e55104d4c7d88d5cad950542d2d49bd61a4376d266ba0ac9bab99bb622"
+      },
+      {
+        "path": "docs/m0r166_physical_durable_review.md",
+        "sha256": "5bd39ac76f79e3a940a49d9aff3ce3094d432ee190cf2ed84323752f2f4ac76b"
+      },
+      {
+        "path": "docs/m0r218_integrated_review.md",
+        "sha256": "2aa171083b259784907bf4a10a411a2de99a68ffd59d65ed430dd8b4460af11f"
+      }
+    ]
+  },
+  {
+    "id": "E048",
+    "category": "scheduler",
+    "scope": "M149 DAG rejection and M148/M217 declared scheduling, no arbitrary cycle delay/iteration policy or authoritative common-world physical time.",
+    "references": [
+      {
+        "path": "docs/m0r149_semantic_review.md",
+        "sha256": "1f8d140c381ae5c2688ebb7f8760f672cd075a9a45a44eada05fe4e73e5e2132"
+      },
+      {
+        "path": "docs/m0r148_scheduler_review.md",
+        "sha256": "e99466d8ffe5f86b0339392e1409798db5f0363bcd453cba65ec2dc42d7b4622"
+      },
+      {
+        "path": "docs/m0r217_activity_review.md",
+        "sha256": "9d7914e86a8c7d8b97e850dca379b3671644e799910d837bb1bf182b6d025a61"
+      }
+    ]
+  },
+  {
+    "id": "E049",
+    "category": "parallel",
+    "scope": "M10/M20 bounded partitioned hydraulic/CIV execution; original cross-module thread/partition/seed equivalence still requires registered fixture and independent host.",
+    "references": [
+      {
+        "path": "docs/m0r06_gate_review.md",
+        "sha256": "77aabf829da245d8c64f9c1d56397f0f4f5d933882d25afef5c96a99f4eb61ee"
+      },
+      {
+        "path": "docs/m0r10_gate_review.md",
+        "sha256": "654f8306a02471f4916c3230e4410dcfeff3b63ce4d5d733c1122d448083ffac"
+      },
+      {
+        "path": "docs/m0r20_gate_review.md",
+        "sha256": "067b47ea419d43a5a1ad20636cc9855fa7f6399b2a98dcb5aba5173a199ff9b3"
+      }
+    ]
+  },
+  {
+    "id": "E088",
+    "category": "resource",
+    "scope": "M02 abstract stock and M164 finite biomass illustrate bounded competition, not the original 100t/130t contention fixture.",
+    "references": [
+      {
+        "path": "docs/m0r02_gate_review.md",
+        "sha256": "386488cd0907ffcf7821b2c16195913492cc39badda1524bc9892521f39db825"
+      },
+      {
+        "path": "docs/m0r164_biomass_review.md",
+        "sha256": "8e4470d014d051f3a8d16928ce4a2fc4209a31efc43309c88a1374d9af0d984d"
+      }
+    ]
+  },
+  {
+    "id": "E281",
+    "category": "spec",
+    "scope": "M06/M11 archive-backed precedence candidate; not formal integration-wide conflict acceptance, original authority rule remains.",
+    "references": [
+      {
+        "path": "docs/m0r06_gate_review.md",
+        "sha256": "77aabf829da245d8c64f9c1d56397f0f4f5d933882d25afef5c96a99f4eb61ee"
+      },
+      {
+        "path": "docs/m0r11_gate_review.md",
+        "sha256": "0e7d157c1f21f69bca8672e8d70b8d47f4d5eae7140fe2300381b1dd552ccc6b"
+      }
+    ]
+  },
+  {
+    "id": "E283",
+    "category": "clock",
+    "scope": "M07/M22 exact billion-year millisecond distinction with SQLite reopen and mapped stamp; native shared deep-time clock and formal registered save/load acceptance remain unverified.",
+    "references": [
+      {
+        "path": "docs/m0r07_gate_review.md",
+        "sha256": "83d09511de95258a6fac6eeefd1f10d72ea46add8bb829d01f59ad370ba227bd"
+      },
+      {
+        "path": "docs/m0r22_gate_review.md",
+        "sha256": "a3b0685b98728c4ead13190aa17c47919d20126726ff3aca6359fdcb774e1205"
+      }
+    ]
+  },
+  {
+    "id": "E284",
+    "category": "frame",
+    "scope": "M07 exact rational nested moving/rotating snapshot positions/velocities (36 frame pairs, 1cm at 10^25m), M22 static WGS84 mapping; no native continuous frame integration or formal registered original acceptance.",
+    "references": [
+      {
+        "path": "docs/m0r07_gate_review.md",
+        "sha256": "83d09511de95258a6fac6eeefd1f10d72ea46add8bb829d01f59ad370ba227bd"
+      },
+      {
+        "path": "docs/m0r22_gate_review.md",
+        "sha256": "a3b0685b98728c4ead13190aa17c47919d20126726ff3aca6359fdcb774e1205"
+      }
+    ]
+  },
+  {
+    "id": "LC07",
+    "category": "environment",
+    "scope": "M21 same-host clean subprocess and M205 installed package reproducibility; independent clean host, low-spec/no-network scope unverified.",
+    "references": [
+      {
+        "path": "docs/m0r21_gate_review.md",
+        "sha256": "2ec13170b7fb5766e84c0f0ebab940f83dd2239cee5850c1862a0e501314dcc2"
+      },
+      {
+        "path": "docs/m0r205_environment_review.md",
+        "sha256": "9158c5840667008f80bfa48ec7f9811389ef835cfd6fea505f31ad89d4bbdaca"
+      }
+    ]
+  },
+  {
+    "id": "E002",
+    "category": "coast",
+    "scope": "M08 coastal ownership and M29 snapshots, M69/M70 display geometry; prescribed sea level is not coupled mass closure; original current fixture and registered thresholds still required.",
+    "references": [
+      {
+        "path": "docs/m0r08_gate_review.md",
+        "sha256": "f8aecb5cd0feb36e99bdd3330d001aff5e1f75884aa37fa41c68c63172626020"
+      },
+      {
+        "path": "docs/m0r29_gate_review.md",
+        "sha256": "d12869ec858b54960c58b78a2f2dd934d295864de5a2f99de6a79ab79afdc249"
+      },
+      {
+        "path": "docs/m0r69_geo04_review.md",
+        "sha256": "97c35058186c10530159f97de03985bb53a83016ea4885596ad37085d65a6ee3"
+      },
+      {
+        "path": "docs/m0r70_geo04_body_review.md",
+        "sha256": "06b168f5cc73f2f406c740f9375ef5ab05396e6c31f33d30e5ac3a4551ffc286"
+      }
+    ]
+  },
+  {
+    "id": "E003",
+    "category": "coast",
+    "scope": "M08 coastal ownership and M29 snapshots, M69/M70 display geometry; prescribed sea level is not coupled mass closure; original current fixture and registered thresholds still required.",
+    "references": [
+      {
+        "path": "docs/m0r08_gate_review.md",
+        "sha256": "f8aecb5cd0feb36e99bdd3330d001aff5e1f75884aa37fa41c68c63172626020"
+      },
+      {
+        "path": "docs/m0r29_gate_review.md",
+        "sha256": "d12869ec858b54960c58b78a2f2dd934d295864de5a2f99de6a79ab79afdc249"
+      },
+      {
+        "path": "docs/m0r69_geo04_review.md",
+        "sha256": "97c35058186c10530159f97de03985bb53a83016ea4885596ad37085d65a6ee3"
+      },
+      {
+        "path": "docs/m0r70_geo04_body_review.md",
+        "sha256": "06b168f5cc73f2f406c740f9375ef5ab05396e6c31f33d30e5ac3a4551ffc286"
+      }
+    ]
+  },
+  {
+    "id": "E004",
+    "category": "geodesy",
+    "scope": "M77 nominal sphere area and M135 spherical supports, not reference ellipsoid or physical grid area.",
+    "references": [
+      {
+        "path": "docs/m0r77_geo08_review.md",
+        "sha256": "40a36466074558bcf7a2e6c3292cf2df9b7aa5669e05d878d7d69b963df0ab1b"
+      },
+      {
+        "path": "docs/m0r135_support_review.md",
+        "sha256": "accd21fd45c1db32c16d15dbe632eff686c1cb29f547e8cb91f56778c36bf589"
+      }
+    ]
+  },
+  {
+    "id": "E005",
+    "category": "water-sediment",
+    "scope": "M23 original baseline reproduced, M28 failure, M128 static balance, M211 q only, M216 finite pore controls; original coupled coastal refinement 15.7249% >10%, no native water/solid/morphology convergence or field admission.",
+    "references": [
+      {
+        "path": "docs/m0r23_gate_review.md",
+        "sha256": "8dc8e6c02fcf43fe1deff44a1a301e47f6ae47d5b35ad0220db59c9d9c2d035c"
+      },
+      {
+        "path": "docs/m0r28_gate_review.md",
+        "sha256": "27abf66cfb2452e41e88c2f6880000e2cd1694abc2dbc4d593c770710dd32e1e"
+      },
+      {
+        "path": "docs/m0r128_mixed_terrain_review.md",
+        "sha256": "8a77c30ac1bf6c3cfb86a3b8ed4443843981faddefbdab8644c726d798fdad66"
+      },
+      {
+        "path": "docs/m0r211_vortex_review.md",
+        "sha256": "70f8009e2600467833a6ac908eadbc1f9b2228f4c51ce5a4d9835996ca43accc"
+      },
+      {
+        "path": "docs/m0r216_pore_review.md",
+        "sha256": "af67e8434f8993ae9f220c940f25532d206e7b3fca27b4835a74afa5f04b0f51"
+      }
+    ]
+  },
+  {
+    "id": "E006",
+    "category": "water-sediment",
+    "scope": "M23 original baseline reproduced, M28 failure, M128 static balance, M211 q only, M216 finite pore controls; original coupled coastal refinement 15.7249% >10%, no native water/solid/morphology convergence or field admission.",
+    "references": [
+      {
+        "path": "docs/m0r23_gate_review.md",
+        "sha256": "8dc8e6c02fcf43fe1deff44a1a301e47f6ae47d5b35ad0220db59c9d9c2d035c"
+      },
+      {
+        "path": "docs/m0r28_gate_review.md",
+        "sha256": "27abf66cfb2452e41e88c2f6880000e2cd1694abc2dbc4d593c770710dd32e1e"
+      },
+      {
+        "path": "docs/m0r128_mixed_terrain_review.md",
+        "sha256": "8a77c30ac1bf6c3cfb86a3b8ed4443843981faddefbdab8644c726d798fdad66"
+      },
+      {
+        "path": "docs/m0r211_vortex_review.md",
+        "sha256": "70f8009e2600467833a6ac908eadbc1f9b2228f4c51ce5a4d9835996ca43accc"
+      },
+      {
+        "path": "docs/m0r216_pore_review.md",
+        "sha256": "af67e8434f8993ae9f220c940f25532d206e7b3fca27b4835a74afa5f04b0f51"
+      }
+    ]
+  },
+  {
+    "id": "E013",
+    "category": "geodesy",
+    "scope": "M22 WGS84 nominal ellipsoid analytic/local roundtrip controls include high latitudes, poles and date line; external realization, full inverse geodetic coordinates and formal registered acceptance remain unverified. M77 nominal globe not ellipsoid authority.",
+    "references": [
+      {
+        "path": "docs/m0r22_gate_review.md",
+        "sha256": "a3b0685b98728c4ead13190aa17c47919d20126726ff3aca6359fdcb774e1205"
+      },
+      {
+        "path": "docs/m0r77_geo08_review.md",
+        "sha256": "40a36466074558bcf7a2e6c3292cf2df9b7aa5669e05d878d7d69b963df0ab1b"
+      }
+    ]
+  },
+  {
+    "id": "E014",
+    "category": "geodesy",
+    "scope": "M77 closed lat/lon nominal sphere, M206/M214 rotated support; no six-face adjacency/area/vector conservation.",
+    "references": [
+      {
+        "path": "docs/m0r77_geo08_review.md",
+        "sha256": "40a36466074558bcf7a2e6c3292cf2df9b7aa5669e05d878d7d69b963df0ab1b"
+      },
+      {
+        "path": "docs/m0r206_membership_review.md",
+        "sha256": "10f2865aaf29792a9721fdb076d4c1833e89bbc71ee34de88f02c4c9e7ef1e39"
+      },
+      {
+        "path": "docs/m0r214_support_review.md",
+        "sha256": "e975d13a51c92eba02e0f5bc7b377909f8d83bab5ac78a281f6ffee7a466de4a"
+      }
+    ]
+  },
+  {
+    "id": "E015",
+    "category": "projection",
+    "scope": "M79 global-local and M214 versioned declaration; full original sphere/plane interactive ID/time/position and error acceptance unrun.",
+    "references": [
+      {
+        "path": "docs/m0r79_geo10_review.md",
+        "sha256": "afa5cbda8d250c10965adc0ceed62037987ae76dc4f44ae717bbd2f31a6a6779"
+      },
+      {
+        "path": "docs/m0r214_support_review.md",
+        "sha256": "e975d13a51c92eba02e0f5bc7b377909f8d83bab5ac78a281f6ffee7a466de4a"
+      }
+    ]
+  },
+  {
+    "id": "E016",
+    "category": "camera",
+    "scope": "M187 replay and M195/M217 bounded observations/declared transfers; no full authoritative autonomous physical camera-path fixture.",
+    "references": [
+      {
+        "path": "docs/m0r187_replay_review.md",
+        "sha256": "a5348bda6391fc731a122e93e86babe85dd0aa9224ea2193385a3a544eb4e67e"
+      },
+      {
+        "path": "docs/m0r195_regional_review.md",
+        "sha256": "7e17ee1177c6a9e9eb3444996f4c1c6b502734953f4c1d5a4410cab381ff9fe8"
+      },
+      {
+        "path": "docs/m0r217_activity_review.md",
+        "sha256": "9d7914e86a8c7d8b97e850dca379b3671644e799910d837bb1bf182b6d025a61"
+      }
+    ]
+  },
+  {
+    "id": "E017",
+    "category": "AMR",
+    "scope": "M93 prescribed remap, M90 T04 axial failure, M81 temporal failure, M86 schema19 incompatible; no autonomous AMR, carbon/solid/water full conservation and unequal-time reflux.",
+    "references": [
+      {
+        "path": "docs/m0r93_t05_review.md",
+        "sha256": "cd6713b39118404cf1b5e1186667af5e207d221e7334a2804f9222b341754d00"
+      },
+      {
+        "path": "docs/m0r90_t04_review.md",
+        "sha256": "4e64be876866779aaff58b1a2b4c81bff13cff741e9c3d7ed1325c72eee0f9f8"
+      },
+      {
+        "path": "docs/m0r81_w04_review.md",
+        "sha256": "c5bd9cb100a348da81dbd8a6cca535e1e617fb9df34374407d36a093586dc4b5"
+      },
+      {
+        "path": "docs/m0r86_w04_review.md",
+        "sha256": "6d936b098fa9872c4fcc9605cc9758df8e93d2d635e11322e661258bc2dee710"
+      }
+    ]
+  },
+  {
+    "id": "E018",
+    "category": "AMR",
+    "scope": "M93 prescribed remap, M90 T04 axial failure, M81 temporal failure, M86 schema19 incompatible; no autonomous AMR, carbon/solid/water full conservation and unequal-time reflux.",
+    "references": [
+      {
+        "path": "docs/m0r93_t05_review.md",
+        "sha256": "cd6713b39118404cf1b5e1186667af5e207d221e7334a2804f9222b341754d00"
+      },
+      {
+        "path": "docs/m0r90_t04_review.md",
+        "sha256": "4e64be876866779aaff58b1a2b4c81bff13cff741e9c3d7ed1325c72eee0f9f8"
+      },
+      {
+        "path": "docs/m0r81_w04_review.md",
+        "sha256": "c5bd9cb100a348da81dbd8a6cca535e1e617fb9df34374407d36a093586dc4b5"
+      },
+      {
+        "path": "docs/m0r86_w04_review.md",
+        "sha256": "6d936b098fa9872c4fcc9605cc9758df8e93d2d635e11322e661258bc2dee710"
+      }
+    ]
+  }
+]

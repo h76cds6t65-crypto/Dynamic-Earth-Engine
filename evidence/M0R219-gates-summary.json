@@ -1,0 +1,131 @@
+{
+  "admission": "BLOCKED",
+  "cost": {
+    "median_ratio": 0.4764554869364078,
+    "pairs": [
+      {
+        "False": {
+          "ns": 6034080,
+          "reads": 88
+        },
+        "True": {
+          "ns": 2631546,
+          "reads": 42
+        }
+      },
+      {
+        "False": {
+          "ns": 5098154,
+          "reads": 88
+        },
+        "True": {
+          "ns": 2468388,
+          "reads": 42
+        }
+      },
+      {
+        "False": {
+          "ns": 4851441,
+          "reads": 88
+        },
+        "True": {
+          "ns": 2639717,
+          "reads": 42
+        }
+      },
+      {
+        "False": {
+          "ns": 5552134,
+          "reads": 88
+        },
+        "True": {
+          "ns": 2437242,
+          "reads": 42
+        }
+      },
+      {
+        "False": {
+          "ns": 4918938,
+          "reads": 88
+        },
+        "True": {
+          "ns": 2343655,
+          "reads": 42
+        }
+      }
+    ],
+    "pass_screen": true,
+    "scope": "supplemental review hash reads only, warm local process, not engine",
+    "wins": 5
+  },
+  "focused_rows": 26,
+  "formal_E": {
+    "NOT_RUN": 331
+  },
+  "formal_PLAY": {
+    "NOT_RUN": 13
+  },
+  "indexed_reads": 42,
+  "limitations": "Historical review evidence only; not all 218 versions individually reread or science rerun; full suite and independent clean host NOT_RUN; no engine speed claim.",
+  "new_physical_runs": 0,
+  "new_tests": 6,
+  "next": "M220: preregister independent smooth pre-shock flat-bed simple-wave characteristic reference if compatible; no repeat of M184/M200/M211; separate fixed-dx dt and fixed-dt dx; otherwise rotate.",
+  "open_prerequisites": [
+    "E009",
+    "E010",
+    "E041",
+    "E046",
+    "E047",
+    "E048",
+    "E049",
+    "E088",
+    "E281",
+    "E282",
+    "E283",
+    "E284",
+    "E290",
+    "E291",
+    "E002",
+    "E003",
+    "E004",
+    "E005",
+    "E006",
+    "E013",
+    "E014",
+    "E015",
+    "E016",
+    "E017",
+    "E018",
+    "E028",
+    "E029",
+    "E030",
+    "E031",
+    "E032",
+    "E033",
+    "E034",
+    "E035",
+    "E036",
+    "E037",
+    "E038",
+    "E039",
+    "E040",
+    "E119",
+    "E173",
+    "E174",
+    "E304",
+    "LC07",
+    "E299"
+  ],
+  "parent": "96f612e9763d3f370baae1b49529706ddb820c43",
+  "reference_index_sha256": "7d6540f8f8002c0d1310576914edec0a3671a80dc8dcd9673ef2a636e4dec544",
+  "required_counts": {
+    "M0": 14,
+    "M1": 11,
+    "M2": 17
+  },
+  "scan_reads": 88,
+  "science_replays_equal": 2,
+  "selected_tests": 21,
+  "status": "BOUNDED_GATE_AUDIT_NOT_PROMOTED",
+  "unique_supplemental_refs": 42
+}
