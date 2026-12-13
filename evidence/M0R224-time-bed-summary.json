@@ -1,0 +1,217 @@
+{
+  "controls": [
+    {
+      "drift": 1.734723475976807e-18,
+      "receipt": "3006b408fa50223b1d556c34b24a56adca810c56199658f1d09797e19868be45",
+      "s": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "drift": 1.3891340334970526e-17,
+      "receipt": "bffbc25e69a750032f2d6a3e3821a3f28c95108bbbbec9a0fe98844e0340eec2",
+      "s": [
+        0.04,
+        0.03
+      ]
+    }
+  ],
+  "cost": {
+    "arch": "x86_64",
+    "baseline": "repeated",
+    "candidate": "once",
+    "eligible": true,
+    "faster_pairs": 5,
+    "first_in_process_ns": {
+      "once": 4255752,
+      "repeated": 9609500
+    },
+    "median_ratio": 0.42294281368767833,
+    "os": "Linux",
+    "pairs_ns": [
+      {
+        "once": 3887566,
+        "repeated": 10671372
+      },
+      {
+        "once": 4596766,
+        "repeated": 9533115
+      },
+      {
+        "once": 3944933,
+        "repeated": 9676121
+      },
+      {
+        "once": 4211544,
+        "repeated": 9957715
+      },
+      {
+        "once": 4027778,
+        "repeated": 9184769
+      }
+    ],
+    "peak_bytes": {
+      "once": 1151912,
+      "repeated": 1262992
+    },
+    "peak_ratio": 0.9120501159152236,
+    "python": "3.13.5",
+    "stats": {
+      "once": {
+        "p50_ns": 4027778,
+        "p95_small_sample_ns": 4596766,
+        "stdev_ns": 286323.33274953335
+      },
+      "repeated": {
+        "p50_ns": 9676121,
+        "p95_small_sample_ns": 10671372,
+        "stdev_ns": 558824.509292318
+      }
+    }
+  },
+  "max_cfl": 0.21642387109745614,
+  "max_h": 0.0,
+  "max_ledger": 4.336808689942018e-19,
+  "max_stage": 3.2526065174565133e-19,
+  "min_h": 0.1999966661625427,
+  "raw_sha256": {
+    "cost.json": "eaa480850d3574a578de5fb7436350bc286aef630d4b868cf1d0639f8d61618f",
+    "replay.json": "eb5b51e60d4ec965a7bd1d0323884c411880042bab949509099768332a84f4bc",
+    "replay.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science.json": "eb5b51e60d4ec965a7bd1d0323884c411880042bab949509099768332a84f4bc",
+    "science.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests.log": "9f7f7e8d71adfbe21648fd35c78dfa3961674119d51524a1b0e71118e1e790fc"
+  },
+  "runs": 36,
+  "scope": "Externally prescribed fully wet affine slopes; temporal integration only; no sediment or bed work energy closure, terrain feedback or runtime admission.",
+  "screen": "BOUNDED_PRESCRIBED_TIME_BED_PASS_NOT_PROMOTED",
+  "screens": [
+    {
+      "a": [
+        0.04,
+        0.03
+      ],
+      "kind": "square",
+      "law": "quad",
+      "left": [
+        0.00010963037717713099,
+        6.851898573570687e-05,
+        3.76854421546388e-05
+      ],
+      "mid": [
+        2.7407594294282748e-05,
+        6.8518985735707005e-06,
+        1.7129746433926724e-06
+      ],
+      "passed": true,
+      "ref": 0.00015925940725746785
+    },
+    {
+      "a": [
+        -0.03,
+        0.04
+      ],
+      "kind": "square",
+      "law": "quad",
+      "left": [
+        9.363854975382737e-05,
+        5.8524093596142105e-05,
+        3.218825147787814e-05
+      ],
+      "mid": [
+        2.3409637438456845e-05,
+        5.852409359614203e-06,
+        1.4631023399035583e-06
+      ],
+      "passed": true,
+      "ref": 0.00011790152670767245
+    },
+    {
+      "a": [
+        0.04,
+        0.03
+      ],
+      "kind": "mixed",
+      "law": "quad",
+      "left": [
+        0.00010963037717713099,
+        6.851898573570687e-05,
+        3.768544215463879e-05
+      ],
+      "mid": [
+        2.7407594294282748e-05,
+        6.8518985735707005e-06,
+        1.7129746433926707e-06
+      ],
+      "passed": true,
+      "ref": 0.00015925940725746785
+    },
+    {
+      "a": [
+        0.04,
+        0.03
+      ],
+      "kind": "mixed",
+      "law": "reverse",
+      "left": [
+        0.00019620000000000003,
+        9.810000000000001e-05,
+        4.905e-05
+      ],
+      "mid": [
+        0.0,
+        2.4373527100033297e-19,
+        5.044781968995086e-19
+      ],
+      "passed": true,
+      "ref": 0.0
+    },
+    {
+      "a": [
+        -0.03,
+        0.04
+      ],
+      "kind": "mixed",
+      "law": "quad",
+      "left": [
+        9.363854975382737e-05,
+        5.8524093596142105e-05,
+        3.218825147787814e-05
+      ],
+      "mid": [
+        2.3409637438456845e-05,
+        5.852409359614204e-06,
+        1.4631023399035573e-06
+      ],
+      "passed": true,
+      "ref": 0.00011790152670767245
+    },
+    {
+      "a": [
+        -0.03,
+        0.04
+      ],
+      "kind": "mixed",
+      "law": "reverse",
+      "left": [
+        0.00019620000000000003,
+        9.810000000000001e-05,
+        4.905e-05
+      ],
+      "mid": [
+        0.0,
+        2.4373527100033297e-19,
+        5.044781968995086e-19
+      ],
+      "passed": true,
+      "ref": 0.0
+    }
+  ],
+  "steps": 84,
+  "tests": {
+    "full_suite": false,
+    "new": 4,
+    "selected_passed": 21
+  }
+}
