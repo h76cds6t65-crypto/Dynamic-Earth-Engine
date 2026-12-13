@@ -1,0 +1,96 @@
+{
+  "allocation": [
+    50,
+    20,
+    30
+  ],
+  "archives": 13,
+  "cost": {
+    "median_ratio": 0.9967845342999123,
+    "pairs_ns": [
+      {
+        "indexed": 37467902,
+        "reference": 37235154
+      },
+      {
+        "indexed": 36494700,
+        "reference": 36612426
+      },
+      {
+        "indexed": 38852807,
+        "reference": 40767894
+      },
+      {
+        "indexed": 39768694,
+        "reference": 36714558
+      },
+      {
+        "indexed": 36434040,
+        "reference": 36612045
+      }
+    ],
+    "peak_bytes": {
+      "indexed": 40690,
+      "reference": 39218
+    },
+    "screen": false,
+    "wins": 3,
+    "workload": "100 repeated full audits of same 16 actual logs per call"
+  },
+  "formal_promotion": false,
+  "full_suite": false,
+  "next": "M239",
+  "optimization": "NOT_ADOPTED",
+  "parent": "4a85f7f3aa81be0d8f63e62048da2c1cd0b22662",
+  "parent_checks": 3872,
+  "raw_evidence_sha256": {
+    "validation/M0R238/cost.json": "b92bfec589918ac70c42f27461a567f269550252d9504bed0009d8b880e1acb4",
+    "validation/M0R238/exit_codes.txt": "11d19f8859ac835a6e23a86684b93fca99151dd6841a8798aa8202fecca6072b",
+    "validation/M0R238/new_tests.log": "54c2ee653b5de400450672456b1ed060dc278798b82ada0a953139efc927ed95",
+    "validation/M0R238/post_regression_integrity.json": "4cd5f069ea38f1c6ec07fc1fabe2e04f7f35ac71e428bbbecf5a77b93cc68c23",
+    "validation/M0R238/restore.json": "d4d2f03e042e2d3c3f84d77dc570a994a80e79d41e2e50b31d93bbc72b8fba88",
+    "validation/M0R238/science1.json": "c8b64874d78879b1c2a96c4bedf49b04d7621cd0af9d9c45fa7dcd02705e6265",
+    "validation/M0R238/science2.json": "c8b64874d78879b1c2a96c4bedf49b04d7621cd0af9d9c45fa7dcd02705e6265",
+    "validation/M0R238/test_m0r218_integrated.log": "91147fdb58469ecfe02597ef96bf909e18ec9abded97b6b76aa6fa32908bdab3",
+    "validation/M0R238/test_m0r223_common_time.log": "3a85866636b3f649eb65d8e4b33c1fb03926fc1a125cb7ad3a5e5462c32beab8",
+    "validation/M0R238/test_m0r225_snapshot.log": "c409745d4569e7ebb615eed6207cdaee8d6c228b858ad48c721b2a991764f83c",
+    "validation/M0R238/test_m0r228_recovery.log": "913b6691a4cae8e7ded8aea17871f2ae9ca6443e93d8aa3e50201e811411f332",
+    "validation/M0R238/test_m0r229_ellipsoid.log": "1ccbb3aa45b69e558747d13a403145ca742efa1350f3c65c05a613a9231938d3",
+    "validation/M0R238/test_m0r230_shear.log": "628c688181d17e1bfe4b22547cc3662ca09f996a36086491f21f37250b123004",
+    "validation/M0R238/test_m0r231_pockets.log": "ec127991dfeb60f554527b0f40a9a8439128a9bc3b13050270ddfd4af0a6e898",
+    "validation/M0R238/test_m0r232_request.log": "63765ad42c7121f3e67ed197eee371b46b6d2ee14e2a09f042c2faf1eeb5d902",
+    "validation/M0R238/test_m0r233_work.log": "74e27937aff1d7e3eb40b68f99c8bf28fba512291aa4b5bfe23c93743be8e5a1",
+    "validation/M0R238/test_m0r234_support.log": "e2125077d0283d268d91407d2c8e69b07c3b1b31e471bf31da8620d8724073d9",
+    "validation/M0R238/test_m0r235_nitrogen.log": "767fdb45ba9769c7c10bd975c7f5d3efecdc9c715084b2917eb3ef19727194db",
+    "validation/M0R238/test_m0r236_chain.log": "d49b31a0f3c2e39761827d9f23d540a05754aaf92af8d2a74e04b400b0ee88ee",
+    "validation/M0R238/test_m0r237_recycle.log": "1178ef1f9affab17b79fed602bd3748aa7af8f21a34c2d65fa0f9c769f393441",
+    "validation/M0R238/test_m0r_w03_2d.log": "a022e24634e973890f494f0f545cbb61b5939a82b8f778b71e6399e8624949be",
+    "validation/M0R238/test_m0r_w04_ritter.log": "36dc5f1a817e65e4d4f6f772c16c3bd3f5a237afdaaeb6fedfb645c74f36e8bb",
+    "validation/M0R238/test_m3c_admission.log": "a2cfd0f21ac0f6c51c478767fc969c0402ea139832d73edd19211cae856f0f3e"
+  },
+  "regression": {
+    "batch13": [
+      40,
+      40
+    ],
+    "failed": 2,
+    "failures": [
+      "test_m0r_w03_2d.TwoD.test_shear",
+      "test_m0r_w04_ritter.Ritter2D.test_oblique_gate"
+    ],
+    "historical": [
+      8,
+      10
+    ],
+    "integration": [
+      28,
+      28
+    ],
+    "new_tests": 4,
+    "passed": 76,
+    "selected": 78,
+    "total_passed": 80,
+    "total_selected": 82
+  },
+  "replays_identical": true
+}
