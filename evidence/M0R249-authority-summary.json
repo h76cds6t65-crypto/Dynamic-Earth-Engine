@@ -1,0 +1,124 @@
+{
+  "adapter_rejections": 76,
+  "direct": {
+    "receipt_hash": "41a78b8f139b5839a8909c2512b3b871ef75118821bb898b6ff3cf4392ae2f71",
+    "rejections": {
+      "noncoordinator": "coordinator required",
+      "wrong_native_owner": "field ownership/unit/frame"
+    },
+    "trusted_raw_accepts_without_adapter_metadata": true
+  },
+  "final_stock": {
+    "grain": {
+      "A": 11996,
+      "B": 8004
+    },
+    "water": {
+      "A": 69980,
+      "B": 30020
+    }
+  },
+  "fingerprints": {
+    "checkpoints": "943c1937005bdae0aaa127bcb1c05eae7a967c16316fb88ae5a1dc4fc1815f96",
+    "journal": "c750f850cbe2b62ed957d2bf09bf279f19406b08c355b4613d75265e22dbfab6",
+    "outbox": "a70f775953dc2fc3a01ea7452e8e4f3a468fda3edeb597e156ae70a794827b4d",
+    "state": "4341ccaa1ba07a0d72c0be9e6ac65344e2750551e29234b783239796ac88b06f"
+  },
+  "formal": "NOT_RUN",
+  "full_authority": "PARTIAL",
+  "legal_steps": 4,
+  "limits": [
+    "trusted host adapter abstract eight fields only",
+    "raw coordinator bypass remains",
+    "no full suite or independent host",
+    "formal registers unchanged"
+  ],
+  "local_scope": [
+    "E041",
+    "E046",
+    "E282"
+  ],
+  "matched": {
+    "adopt": true,
+    "comparisons": 36,
+    "median_ratio": 0.5167682742699197,
+    "pairs_ns": [
+      {
+        "False": 36462335,
+        "True": 19711909
+      },
+      {
+        "False": 36712285,
+        "True": 18688130
+      },
+      {
+        "False": 37006581,
+        "True": 19123827
+      },
+      {
+        "False": 36167648,
+        "True": 26964306
+      },
+      {
+        "False": 53450133,
+        "True": 19306307
+      }
+    ],
+    "peaks": [
+      216022,
+      232787
+    ],
+    "wins": 5
+  },
+  "native_rejections": 2,
+  "parent": "62c2206a9f5daac67e2eba7131051326850bfc01",
+  "parent_payloads": 4073,
+  "post_test_unchanged": 4073,
+  "raw_sha256": {
+    "commands.txt": "ffb238584a982b1cc18a8e97ac5488424e463fae791082f68714993755ce4268",
+    "cost.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cost.json": "6fb7f0ba6c72979408bff5e4f96ebd1468f620064ae0fbfef5309fdceb7c78d4",
+    "environment.txt": "6f9b21e5400335e7cbfa96f1ccda9bbcb4fd334cea0e332692913c6f078335c3",
+    "postcheck.log": "2d33048113237cf59c64dc565d59d4b8d38a21196817dd4dab6e9f97e16f16bb",
+    "protocol_pre_run.sha256": "d31eb424e478c66c4b5308c1742330c14e3633df0534b3b06fca91953aaf7282",
+    "restore.log": "f660f522eab1511c1a41ab43ee6b62a719faed1342a85c2fc85fad3633b4d19c",
+    "restore.py": "a561ca3ca83f28d869e016747b7567aef23c6b4f28ba2d990d563a8ccd00b992",
+    "science1.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science1.json": "64adbbdf32b240ef90860035a07d5ece99355a14948c6f684f32cb3e91cb3765",
+    "science2.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science2.json": "64adbbdf32b240ef90860035a07d5ece99355a14948c6f684f32cb3e91cb3765",
+    "tests.log": "e76c71afe9a89292bc6244952fa64ffbaf1f19da5df9f1c9037c6db4738489fd",
+    "tests_batch1.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "tests_batch1.log": "0807c5823a6afe1798a77ffe3695fcea915a784daacb6ca4f72591bcbcbbfadf",
+    "tests_batch2.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "tests_batch2.log": "834bf27e7515d451297739d9eac2e511857df2557ac67a344c0508a259a164fc",
+    "tests_batch3.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "tests_batch3.log": "0c419455890b66def3444db80ed16aa0ec224b59add7c771dccebc83c572682b",
+    "warning_corrected.log": "f29c1bfe6cc68f826e6992958d5e873bd7e8945c38c92ccdf524eb2e384153a7",
+    "warning_probe.log": "6304edc2807e2d13688da7a8c5589945b18f61b34d272af23cf064960c8c4d27"
+  },
+  "reopens": 2,
+  "retries": 4,
+  "rotations": 2,
+  "science_replays_equal": true,
+  "status": "PARTIAL_AUTHORITY_INTEGRATION_LOCAL_PASS_FIXTURE",
+  "tests": {
+    "batches": [
+      35,
+      31,
+      6
+    ],
+    "historical": 69,
+    "m248_crash_allocation_not_completed_this_turn": true,
+    "new": 3,
+    "passed": 72,
+    "timed_out_initial": true
+  },
+  "warning": {
+    "corrected_versioned_test_pass": true,
+    "exact_previous_warning_origin_unconfirmed": true,
+    "original_preserved": true,
+    "reproduced_at": "tests/test_m0r_deep_frame.py:58"
+  },
+  "worlds": 2
+}

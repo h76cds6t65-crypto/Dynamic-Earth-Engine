@@ -1,0 +1,454 @@
+{
+  "formal_status": "NOT_RUN",
+  "full_authority": "PARTIAL",
+  "local_fixture": "PASS_FIXTURE",
+  "original_ids": [
+    "E041",
+    "E046",
+    "E282"
+  ],
+  "owner": "schema19 trusted host adapter (local execution only; formal owner unassigned)",
+  "science": {
+    "direct": {
+      "receipt_hash": "41a78b8f139b5839a8909c2512b3b871ef75118821bb898b6ff3cf4392ae2f71",
+      "rejections": {
+        "noncoordinator": "coordinator required",
+        "wrong_native_owner": "field ownership/unit/frame"
+      },
+      "trusted_raw_accepts_without_adapter_metadata": true
+    },
+    "formal": "NOT_RUN",
+    "local_scope": "trusted_host_abstract_ledger_only",
+    "rejections": 76,
+    "worlds": [
+      {
+        "fingerprints": {
+          "checkpoints": "943c1937005bdae0aaa127bcb1c05eae7a967c16316fb88ae5a1dc4fc1815f96",
+          "journal": "c750f850cbe2b62ed957d2bf09bf279f19406b08c355b4613d75265e22dbfab6",
+          "outbox": "a70f775953dc2fc3a01ea7452e8e4f3a468fda3edeb597e156ae70a794827b4d",
+          "state": "4341ccaa1ba07a0d72c0be9e6ac65344e2750551e29234b783239796ac88b06f"
+        },
+        "journal_rows": 3,
+        "rejections": [
+          [
+            0,
+            "missing_version",
+            "fields"
+          ],
+          [
+            0,
+            "missing_source",
+            "fields"
+          ],
+          [
+            0,
+            "missing_target",
+            "fields"
+          ],
+          [
+            0,
+            "wrong_version",
+            "field version"
+          ],
+          [
+            0,
+            "wrong_source",
+            "source/target version"
+          ],
+          [
+            0,
+            "wrong_target",
+            "source/target version"
+          ],
+          [
+            0,
+            "wrong_support",
+            "spatial support"
+          ],
+          [
+            0,
+            "wrong_interval",
+            "interval mismatch"
+          ],
+          [
+            0,
+            "wrong_schema",
+            "world/schema"
+          ],
+          [
+            0,
+            "missing_producer",
+            "fields"
+          ],
+          [
+            0,
+            "missing_unit",
+            "fields"
+          ],
+          [
+            0,
+            "wrong_unit",
+            "field ownership/unit/frame"
+          ],
+          [
+            0,
+            "wrong_frame",
+            "field ownership/unit/frame"
+          ],
+          [
+            0,
+            "civ_competes_water",
+            "field ownership/unit/frame"
+          ],
+          [
+            0,
+            "hyd_competes_grain",
+            "field ownership/unit/frame"
+          ],
+          [
+            0,
+            "wrong_caller",
+            "producer mismatch"
+          ],
+          [
+            0,
+            "unknown_dependency",
+            "unknown dependency"
+          ],
+          [
+            0,
+            "cycle",
+            "dependency cycle"
+          ],
+          [
+            0,
+            "late_staged_read",
+            "staged read precondition"
+          ],
+          [
+            1,
+            "missing_version",
+            "fields"
+          ],
+          [
+            1,
+            "missing_source",
+            "fields"
+          ],
+          [
+            1,
+            "missing_target",
+            "fields"
+          ],
+          [
+            1,
+            "wrong_version",
+            "field version"
+          ],
+          [
+            1,
+            "wrong_source",
+            "source/target version"
+          ],
+          [
+            1,
+            "wrong_target",
+            "source/target version"
+          ],
+          [
+            1,
+            "wrong_support",
+            "spatial support"
+          ],
+          [
+            1,
+            "wrong_interval",
+            "interval mismatch"
+          ],
+          [
+            1,
+            "wrong_schema",
+            "world/schema"
+          ],
+          [
+            1,
+            "missing_producer",
+            "fields"
+          ],
+          [
+            1,
+            "missing_unit",
+            "fields"
+          ],
+          [
+            1,
+            "wrong_unit",
+            "field ownership/unit/frame"
+          ],
+          [
+            1,
+            "wrong_frame",
+            "field ownership/unit/frame"
+          ],
+          [
+            1,
+            "civ_competes_water",
+            "field ownership/unit/frame"
+          ],
+          [
+            1,
+            "hyd_competes_grain",
+            "field ownership/unit/frame"
+          ],
+          [
+            1,
+            "wrong_caller",
+            "producer mismatch"
+          ],
+          [
+            1,
+            "unknown_dependency",
+            "unknown dependency"
+          ],
+          [
+            1,
+            "cycle",
+            "dependency cycle"
+          ],
+          [
+            1,
+            "late_staged_read",
+            "staged read precondition"
+          ]
+        ],
+        "stock": {
+          "grain": {
+            "A": 11996,
+            "B": 8004
+          },
+          "water": {
+            "A": 69980,
+            "B": 30020
+          }
+        }
+      },
+      {
+        "fingerprints": {
+          "checkpoints": "943c1937005bdae0aaa127bcb1c05eae7a967c16316fb88ae5a1dc4fc1815f96",
+          "journal": "c750f850cbe2b62ed957d2bf09bf279f19406b08c355b4613d75265e22dbfab6",
+          "outbox": "a70f775953dc2fc3a01ea7452e8e4f3a468fda3edeb597e156ae70a794827b4d",
+          "state": "4341ccaa1ba07a0d72c0be9e6ac65344e2750551e29234b783239796ac88b06f"
+        },
+        "journal_rows": 3,
+        "rejections": [
+          [
+            0,
+            "missing_version",
+            "fields"
+          ],
+          [
+            0,
+            "missing_source",
+            "fields"
+          ],
+          [
+            0,
+            "missing_target",
+            "fields"
+          ],
+          [
+            0,
+            "wrong_version",
+            "field version"
+          ],
+          [
+            0,
+            "wrong_source",
+            "source/target version"
+          ],
+          [
+            0,
+            "wrong_target",
+            "source/target version"
+          ],
+          [
+            0,
+            "wrong_support",
+            "spatial support"
+          ],
+          [
+            0,
+            "wrong_interval",
+            "interval mismatch"
+          ],
+          [
+            0,
+            "wrong_schema",
+            "world/schema"
+          ],
+          [
+            0,
+            "missing_producer",
+            "fields"
+          ],
+          [
+            0,
+            "missing_unit",
+            "fields"
+          ],
+          [
+            0,
+            "wrong_unit",
+            "field ownership/unit/frame"
+          ],
+          [
+            0,
+            "wrong_frame",
+            "field ownership/unit/frame"
+          ],
+          [
+            0,
+            "civ_competes_water",
+            "field ownership/unit/frame"
+          ],
+          [
+            0,
+            "hyd_competes_grain",
+            "field ownership/unit/frame"
+          ],
+          [
+            0,
+            "wrong_caller",
+            "producer mismatch"
+          ],
+          [
+            0,
+            "unknown_dependency",
+            "unknown dependency"
+          ],
+          [
+            0,
+            "cycle",
+            "dependency cycle"
+          ],
+          [
+            0,
+            "late_staged_read",
+            "staged read precondition"
+          ],
+          [
+            1,
+            "missing_version",
+            "fields"
+          ],
+          [
+            1,
+            "missing_source",
+            "fields"
+          ],
+          [
+            1,
+            "missing_target",
+            "fields"
+          ],
+          [
+            1,
+            "wrong_version",
+            "field version"
+          ],
+          [
+            1,
+            "wrong_source",
+            "source/target version"
+          ],
+          [
+            1,
+            "wrong_target",
+            "source/target version"
+          ],
+          [
+            1,
+            "wrong_support",
+            "spatial support"
+          ],
+          [
+            1,
+            "wrong_interval",
+            "interval mismatch"
+          ],
+          [
+            1,
+            "wrong_schema",
+            "world/schema"
+          ],
+          [
+            1,
+            "missing_producer",
+            "fields"
+          ],
+          [
+            1,
+            "missing_unit",
+            "fields"
+          ],
+          [
+            1,
+            "wrong_unit",
+            "field ownership/unit/frame"
+          ],
+          [
+            1,
+            "wrong_frame",
+            "field ownership/unit/frame"
+          ],
+          [
+            1,
+            "civ_competes_water",
+            "field ownership/unit/frame"
+          ],
+          [
+            1,
+            "hyd_competes_grain",
+            "field ownership/unit/frame"
+          ],
+          [
+            1,
+            "wrong_caller",
+            "producer mismatch"
+          ],
+          [
+            1,
+            "unknown_dependency",
+            "unknown dependency"
+          ],
+          [
+            1,
+            "cycle",
+            "dependency cycle"
+          ],
+          [
+            1,
+            "late_staged_read",
+            "staged read precondition"
+          ]
+        ],
+        "stock": {
+          "grain": {
+            "A": 11996,
+            "B": 8004
+          },
+          "water": {
+            "A": 69980,
+            "B": 30020
+          }
+        }
+      }
+    ]
+  },
+  "warning": {
+    "corrected_versioned_test_pass": true,
+    "exact_previous_warning_origin_unconfirmed": true,
+    "original_preserved": true,
+    "reproduced_at": "tests/test_m0r_deep_frame.py:58"
+  }
+}
