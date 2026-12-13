@@ -1,0 +1,890 @@
+{
+  "additional_fresh_key_duplicate_dispatch_rejection": 1,
+  "benchmark": [
+    {
+      "eligible": true,
+      "loops": 100,
+      "median_ns": [
+        6974140,
+        773296
+      ],
+      "output_hash": "0c7bbc0ee8329d3c0cc85d53e6d8bccd25eaee27ca83b34c72320322ec30730a",
+      "peaks_bytes": [
+        3548,
+        1144
+      ],
+      "ratio": 0.11088048132099441,
+      "raw_ns": [
+        [
+          6974140,
+          6916099,
+          8202339,
+          9010221,
+          6659013
+        ],
+        [
+          633937,
+          887712,
+          786567,
+          703784,
+          773296
+        ]
+      ],
+      "rows": 11,
+      "scope": "evidence only",
+      "wins": 5
+    },
+    {
+      "eligible": true,
+      "loops": 10,
+      "median_ns": [
+        24710729,
+        765345
+      ],
+      "output_hash": "c7830c678ba2f3ee3ec742cba79d766c9dd28b8fc7657151f57637af8f492e8a",
+      "peaks_bytes": [
+        29292,
+        14032
+      ],
+      "ratio": 0.03097217407062333,
+      "raw_ns": [
+        [
+          23215412,
+          25732994,
+          23750105,
+          25701659,
+          24710729
+        ],
+        [
+          765345,
+          551067,
+          902583,
+          1066920,
+          598680
+        ]
+      ],
+      "rows": 110,
+      "scope": "evidence only",
+      "wins": 5
+    },
+    {
+      "eligible": true,
+      "loops": 1,
+      "median_ns": [
+        216579770,
+        949613
+      ],
+      "output_hash": "c2382e6787a594ba2e0693abc0d9cd30ea41cc920183ce2be7eb6a2d655b1fee",
+      "peaks_bytes": [
+        380752,
+        250496
+      ],
+      "ratio": 0.004384587720265841,
+      "raw_ns": [
+        [
+          226089320,
+          211085337,
+          216579770,
+          215095986,
+          252615080
+        ],
+        [
+          2003268,
+          915691,
+          972815,
+          949613,
+          814144
+        ]
+      ],
+      "rows": 1100,
+      "scope": "evidence only",
+      "wins": 5
+    }
+  ],
+  "commands": [
+    "PYTHONPATH=. python -m tools.experiment_m0r251_e047 (twice)",
+    "PYTHONPATH=. python -m tools.benchmark_m0r251_e047 /mnt/data/m251_science1.json",
+    "PYTHONPATH=. python -m unittest -v tests.test_m0r251_e047 tests.test_m0r_cycle_envelope tests.test_m0r_trade_envelope tests.test_m0r_land_envelope",
+    "PYTHONPATH=.:tests python -m unittest -v test_m0r_civil_partition test_m0r_land_population test_m0r250_ingress"
+  ],
+  "commits": 22,
+  "environment": {
+    "machine": "x86_64",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "sqlite": "3.46.1"
+  },
+  "final_cargo_g": 0,
+  "final_fingerprints": {
+    "checkpoints": "fcf3e27781e68c85bf769c14885682cd0a88c33ee63516f9517f36a6f6ea5161",
+    "journal": "282c878c1d09abf5f00060063bcb8b145d2cd3096bdd2fbcadd381c0020c6d4d",
+    "outbox": "0c2fba0a471d3400dec5fa06fd108054950138c7e694c00753450b8fd5c618f3",
+    "state": "0e0d15ade70022c500c08697c298df90fa91be9bf672b20a0e14e6bc5931e525"
+  },
+  "final_population": {
+    "A": 4,
+    "B": 3
+  },
+  "final_tokens": {
+    "A": 23,
+    "B": 17
+  },
+  "formal": "NOT_RUN",
+  "independent_mutation_rejections": 6,
+  "new_tests": 3,
+  "parent": "53519f0cde0f38e61aa58783b1b4bffa1648134b",
+  "per_world_residual_checks": 335,
+  "prefixes": [
+    {
+      "cargo_g": 0,
+      "delta": {
+        "A": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        },
+        "B": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        }
+      },
+      "index": 0,
+      "op": "build",
+      "population": {
+        "A": 3,
+        "B": 4
+      },
+      "residual": {
+        "A.births": 0,
+        "A.deaths": 0,
+        "A.food_demand": 0,
+        "A.grain": 0,
+        "A.inbound": 0,
+        "A.irrigation_recipe": 0,
+        "A.no_cycle": 0,
+        "A.outbound": 0,
+        "A.person_cycles": 0,
+        "A.population": 0,
+        "A.tokens": 0,
+        "B.births": 0,
+        "B.deaths": 0,
+        "B.food_demand": 0,
+        "B.grain": 0,
+        "B.inbound": 0,
+        "B.irrigation_recipe": 0,
+        "B.no_cycle": 0,
+        "B.outbound": 0,
+        "B.person_cycles": 0,
+        "B.population": 0,
+        "B.tokens": 0,
+        "cargo": 0,
+        "grain_global": 0,
+        "irrigation_cross": 0,
+        "migration": 0,
+        "solid": 0,
+        "water": 0
+      },
+      "solid_ng": 20000000000000000,
+      "state_hash": "8fda10e13d12e5c04ede5c599edb6ace88abfef83ad90b7ac9300f5ce1f27af7",
+      "tokens": {
+        "A": 20,
+        "B": 20
+      },
+      "water_ng": 3000100000000000
+    },
+    {
+      "cargo_g": 0,
+      "delta": {
+        "A": {
+          "consumed_g": 3,
+          "grain_g": -1,
+          "harvest_g": 2,
+          "irrigation_ng": 4000000000,
+          "population": 0,
+          "shortage_g": 0
+        },
+        "B": {
+          "consumed_g": 4,
+          "grain_g": 3,
+          "harvest_g": 7,
+          "irrigation_ng": 14000000000,
+          "population": 0,
+          "shortage_g": 0
+        }
+      },
+      "index": 1,
+      "op": "step",
+      "population": {
+        "A": 3,
+        "B": 4
+      },
+      "residual": {
+        "A.births": 0,
+        "A.deaths": 0,
+        "A.food_demand": 0,
+        "A.grain": 0,
+        "A.inbound": 0,
+        "A.irrigation_recipe": 0,
+        "A.outbound": 0,
+        "A.person_cycles": 0,
+        "A.population": 0,
+        "A.receipt.consumed_g": 0,
+        "A.receipt.harvest_g": 0,
+        "A.receipt.irrigation_ng": 0,
+        "A.receipt.shortage_g": 0,
+        "A.tokens": 0,
+        "B.births": 0,
+        "B.deaths": 0,
+        "B.food_demand": 0,
+        "B.grain": 0,
+        "B.inbound": 0,
+        "B.irrigation_recipe": 0,
+        "B.outbound": 0,
+        "B.person_cycles": 0,
+        "B.population": 0,
+        "B.receipt.consumed_g": 0,
+        "B.receipt.harvest_g": 0,
+        "B.receipt.irrigation_ng": 0,
+        "B.receipt.shortage_g": 0,
+        "B.tokens": 0,
+        "cargo": 0,
+        "grain_global": 0,
+        "irrigation_cross": 0,
+        "migration": 0,
+        "receipt_food_sink": 0,
+        "receipt_food_source": 0,
+        "receipt_water": 0,
+        "solid": 0,
+        "water": 0
+      },
+      "solid_ng": 19999999941871650,
+      "state_hash": "f880ddda62d856197ed73ce7df335e86e4df1e3d5f89a5283772b4977677bc41",
+      "tokens": {
+        "A": 20,
+        "B": 20
+      },
+      "water_ng": 3000124628173833
+    },
+    {
+      "cargo_g": 0,
+      "delta": {
+        "A": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 1,
+          "shortage_g": 0
+        },
+        "B": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": -1,
+          "shortage_g": 0
+        }
+      },
+      "index": 2,
+      "op": "migrate",
+      "population": {
+        "A": 4,
+        "B": 3
+      },
+      "residual": {
+        "A.births": 0,
+        "A.deaths": 0,
+        "A.food_demand": 0,
+        "A.grain": 0,
+        "A.inbound": 0,
+        "A.irrigation_recipe": 0,
+        "A.no_cycle": 0,
+        "A.outbound": 0,
+        "A.person_cycles": 0,
+        "A.population": 0,
+        "A.tokens": 0,
+        "B.births": 0,
+        "B.deaths": 0,
+        "B.food_demand": 0,
+        "B.grain": 0,
+        "B.inbound": 0,
+        "B.irrigation_recipe": 0,
+        "B.no_cycle": 0,
+        "B.outbound": 0,
+        "B.person_cycles": 0,
+        "B.population": 0,
+        "B.tokens": 0,
+        "cargo": 0,
+        "grain_global": 0,
+        "irrigation_cross": 0,
+        "migration": 0,
+        "solid": 0,
+        "water": 0
+      },
+      "solid_ng": 19999999941871650,
+      "state_hash": "37bfd93a8245a8525a7e32ea2c1b1b23111ba2210d322cc90516ff0e3c93e355",
+      "tokens": {
+        "A": 20,
+        "B": 20
+      },
+      "water_ng": 3000124628173833
+    },
+    {
+      "cargo_g": 0,
+      "delta": {
+        "A": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 1,
+          "shortage_g": 0
+        },
+        "B": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        }
+      },
+      "index": 3,
+      "op": "birth",
+      "population": {
+        "A": 5,
+        "B": 3
+      },
+      "residual": {
+        "A.births": 0,
+        "A.deaths": 0,
+        "A.food_demand": 0,
+        "A.grain": 0,
+        "A.inbound": 0,
+        "A.irrigation_recipe": 0,
+        "A.no_cycle": 0,
+        "A.outbound": 0,
+        "A.person_cycles": 0,
+        "A.population": 0,
+        "A.tokens": 0,
+        "B.births": 0,
+        "B.deaths": 0,
+        "B.food_demand": 0,
+        "B.grain": 0,
+        "B.inbound": 0,
+        "B.irrigation_recipe": 0,
+        "B.no_cycle": 0,
+        "B.outbound": 0,
+        "B.person_cycles": 0,
+        "B.population": 0,
+        "B.tokens": 0,
+        "cargo": 0,
+        "grain_global": 0,
+        "irrigation_cross": 0,
+        "migration": 0,
+        "solid": 0,
+        "water": 0
+      },
+      "solid_ng": 19999999941871650,
+      "state_hash": "a9431bce0b6d2924354877c005e15da6d46b632ace8179bb9c76f8322db98f1b",
+      "tokens": {
+        "A": 20,
+        "B": 20
+      },
+      "water_ng": 3000124628173833
+    },
+    {
+      "cargo_g": 0,
+      "delta": {
+        "A": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        },
+        "B": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        }
+      },
+      "index": 4,
+      "op": "mature",
+      "population": {
+        "A": 5,
+        "B": 3
+      },
+      "residual": {
+        "A.births": 0,
+        "A.deaths": 0,
+        "A.food_demand": 0,
+        "A.grain": 0,
+        "A.inbound": 0,
+        "A.irrigation_recipe": 0,
+        "A.no_cycle": 0,
+        "A.outbound": 0,
+        "A.person_cycles": 0,
+        "A.population": 0,
+        "A.tokens": 0,
+        "B.births": 0,
+        "B.deaths": 0,
+        "B.food_demand": 0,
+        "B.grain": 0,
+        "B.inbound": 0,
+        "B.irrigation_recipe": 0,
+        "B.no_cycle": 0,
+        "B.outbound": 0,
+        "B.person_cycles": 0,
+        "B.population": 0,
+        "B.tokens": 0,
+        "cargo": 0,
+        "grain_global": 0,
+        "irrigation_cross": 0,
+        "migration": 0,
+        "solid": 0,
+        "water": 0
+      },
+      "solid_ng": 19999999941871650,
+      "state_hash": "f038e4ae262f884e9d010365fb6e2f9639bb72813cd382ffe904a9b39590ede0",
+      "tokens": {
+        "A": 20,
+        "B": 20
+      },
+      "water_ng": 3000124628173833
+    },
+    {
+      "cargo_g": 0,
+      "delta": {
+        "A": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": -1,
+          "shortage_g": 0
+        },
+        "B": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        }
+      },
+      "index": 5,
+      "op": "death",
+      "population": {
+        "A": 4,
+        "B": 3
+      },
+      "residual": {
+        "A.births": 0,
+        "A.deaths": 0,
+        "A.food_demand": 0,
+        "A.grain": 0,
+        "A.inbound": 0,
+        "A.irrigation_recipe": 0,
+        "A.no_cycle": 0,
+        "A.outbound": 0,
+        "A.person_cycles": 0,
+        "A.population": 0,
+        "A.tokens": 0,
+        "B.births": 0,
+        "B.deaths": 0,
+        "B.food_demand": 0,
+        "B.grain": 0,
+        "B.inbound": 0,
+        "B.irrigation_recipe": 0,
+        "B.no_cycle": 0,
+        "B.outbound": 0,
+        "B.person_cycles": 0,
+        "B.population": 0,
+        "B.tokens": 0,
+        "cargo": 0,
+        "grain_global": 0,
+        "irrigation_cross": 0,
+        "migration": 0,
+        "solid": 0,
+        "water": 0
+      },
+      "solid_ng": 19999999941871650,
+      "state_hash": "671c7ad68d39dac2150aee1c53bc25d16fcc3f2f0769955c05785a1ed48ebf2e",
+      "tokens": {
+        "A": 20,
+        "B": 20
+      },
+      "water_ng": 3000124628173833
+    },
+    {
+      "cargo_g": 0,
+      "delta": {
+        "A": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        },
+        "B": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        }
+      },
+      "index": 6,
+      "op": "offer",
+      "population": {
+        "A": 4,
+        "B": 3
+      },
+      "residual": {
+        "A.births": 0,
+        "A.deaths": 0,
+        "A.food_demand": 0,
+        "A.grain": 0,
+        "A.inbound": 0,
+        "A.irrigation_recipe": 0,
+        "A.no_cycle": 0,
+        "A.outbound": 0,
+        "A.person_cycles": 0,
+        "A.population": 0,
+        "A.tokens": 0,
+        "B.births": 0,
+        "B.deaths": 0,
+        "B.food_demand": 0,
+        "B.grain": 0,
+        "B.inbound": 0,
+        "B.irrigation_recipe": 0,
+        "B.no_cycle": 0,
+        "B.outbound": 0,
+        "B.person_cycles": 0,
+        "B.population": 0,
+        "B.tokens": 0,
+        "cargo": 0,
+        "grain_global": 0,
+        "irrigation_cross": 0,
+        "migration": 0,
+        "solid": 0,
+        "water": 0
+      },
+      "solid_ng": 19999999941871650,
+      "state_hash": "b44294676e70748880dc3d50f6161bd23d446dd3667900a3da0f54d154de6c0c",
+      "tokens": {
+        "A": 20,
+        "B": 20
+      },
+      "water_ng": 3000124628173833
+    },
+    {
+      "cargo_g": 0,
+      "delta": {
+        "A": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        },
+        "B": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        }
+      },
+      "index": 7,
+      "op": "accept",
+      "population": {
+        "A": 4,
+        "B": 3
+      },
+      "residual": {
+        "A.births": 0,
+        "A.deaths": 0,
+        "A.food_demand": 0,
+        "A.grain": 0,
+        "A.inbound": 0,
+        "A.irrigation_recipe": 0,
+        "A.no_cycle": 0,
+        "A.outbound": 0,
+        "A.person_cycles": 0,
+        "A.population": 0,
+        "A.tokens": 0,
+        "B.births": 0,
+        "B.deaths": 0,
+        "B.food_demand": 0,
+        "B.grain": 0,
+        "B.inbound": 0,
+        "B.irrigation_recipe": 0,
+        "B.no_cycle": 0,
+        "B.outbound": 0,
+        "B.person_cycles": 0,
+        "B.population": 0,
+        "B.tokens": 0,
+        "cargo": 0,
+        "grain_global": 0,
+        "irrigation_cross": 0,
+        "migration": 0,
+        "solid": 0,
+        "water": 0
+      },
+      "solid_ng": 19999999941871650,
+      "state_hash": "7a17255b6ba44b81691616492e930e1963fb9e31775ebd9a885c25dfad99f047",
+      "tokens": {
+        "A": 20,
+        "B": 20
+      },
+      "water_ng": 3000124628173833
+    },
+    {
+      "cargo_g": 2,
+      "delta": {
+        "A": {
+          "consumed_g": 0,
+          "grain_g": -2,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        },
+        "B": {
+          "consumed_g": 0,
+          "grain_g": 0,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        }
+      },
+      "index": 8,
+      "op": "dispatch",
+      "population": {
+        "A": 4,
+        "B": 3
+      },
+      "residual": {
+        "A.births": 0,
+        "A.deaths": 0,
+        "A.food_demand": 0,
+        "A.grain": 0,
+        "A.inbound": 0,
+        "A.irrigation_recipe": 0,
+        "A.no_cycle": 0,
+        "A.outbound": 0,
+        "A.person_cycles": 0,
+        "A.population": 0,
+        "A.tokens": 0,
+        "B.births": 0,
+        "B.deaths": 0,
+        "B.food_demand": 0,
+        "B.grain": 0,
+        "B.inbound": 0,
+        "B.irrigation_recipe": 0,
+        "B.no_cycle": 0,
+        "B.outbound": 0,
+        "B.person_cycles": 0,
+        "B.population": 0,
+        "B.tokens": 0,
+        "cargo": 0,
+        "grain_global": 0,
+        "irrigation_cross": 0,
+        "migration": 0,
+        "solid": 0,
+        "water": 0
+      },
+      "solid_ng": 19999999941871650,
+      "state_hash": "07e1f936997bc104c346453dc22d5003a1e447ab3ff22f452535834969be981d",
+      "tokens": {
+        "A": 20,
+        "B": 20
+      },
+      "water_ng": 3000124628173833
+    },
+    {
+      "cargo_g": 2,
+      "delta": {
+        "A": {
+          "consumed_g": 4,
+          "grain_g": -2,
+          "harvest_g": 2,
+          "irrigation_ng": 4000000000,
+          "population": 0,
+          "shortage_g": 0
+        },
+        "B": {
+          "consumed_g": 3,
+          "grain_g": -2,
+          "harvest_g": 1,
+          "irrigation_ng": 2000000000,
+          "population": 0,
+          "shortage_g": 0
+        }
+      },
+      "index": 9,
+      "op": "step",
+      "population": {
+        "A": 4,
+        "B": 3
+      },
+      "residual": {
+        "A.births": 0,
+        "A.deaths": 0,
+        "A.food_demand": 0,
+        "A.grain": 0,
+        "A.inbound": 0,
+        "A.irrigation_recipe": 0,
+        "A.outbound": 0,
+        "A.person_cycles": 0,
+        "A.population": 0,
+        "A.receipt.consumed_g": 0,
+        "A.receipt.harvest_g": 0,
+        "A.receipt.irrigation_ng": 0,
+        "A.receipt.shortage_g": 0,
+        "A.tokens": 0,
+        "B.births": 0,
+        "B.deaths": 0,
+        "B.food_demand": 0,
+        "B.grain": 0,
+        "B.inbound": 0,
+        "B.irrigation_recipe": 0,
+        "B.outbound": 0,
+        "B.person_cycles": 0,
+        "B.population": 0,
+        "B.receipt.consumed_g": 0,
+        "B.receipt.harvest_g": 0,
+        "B.receipt.irrigation_ng": 0,
+        "B.receipt.shortage_g": 0,
+        "B.tokens": 0,
+        "cargo": 0,
+        "grain_global": 0,
+        "irrigation_cross": 0,
+        "migration": 0,
+        "receipt_food_sink": 0,
+        "receipt_food_source": 0,
+        "receipt_water": 0,
+        "solid": 0,
+        "water": 0
+      },
+      "solid_ng": 19999999895545553,
+      "state_hash": "624cbf66c6cf968f424f7e9a5a68cbe8ce3226b40c58259a59b332f11e8300a0",
+      "tokens": {
+        "A": 20,
+        "B": 20
+      },
+      "water_ng": 3000166516821875
+    },
+    {
+      "cargo_g": 0,
+      "delta": {
+        "A": {
+          "consumed_g": 4,
+          "grain_g": -3,
+          "harvest_g": 1,
+          "irrigation_ng": 2000000000,
+          "population": 0,
+          "shortage_g": 0
+        },
+        "B": {
+          "consumed_g": 3,
+          "grain_g": -1,
+          "harvest_g": 0,
+          "irrigation_ng": 0,
+          "population": 0,
+          "shortage_g": 0
+        }
+      },
+      "index": 10,
+      "op": "step",
+      "population": {
+        "A": 4,
+        "B": 3
+      },
+      "residual": {
+        "A.births": 0,
+        "A.deaths": 0,
+        "A.food_demand": 0,
+        "A.grain": 0,
+        "A.inbound": 0,
+        "A.irrigation_recipe": 0,
+        "A.outbound": 0,
+        "A.person_cycles": 0,
+        "A.population": 0,
+        "A.receipt.consumed_g": 0,
+        "A.receipt.harvest_g": 0,
+        "A.receipt.irrigation_ng": 0,
+        "A.receipt.shortage_g": 0,
+        "A.tokens": 0,
+        "B.births": 0,
+        "B.deaths": 0,
+        "B.food_demand": 0,
+        "B.grain": 0,
+        "B.inbound": 0,
+        "B.irrigation_recipe": 0,
+        "B.outbound": 0,
+        "B.person_cycles": 0,
+        "B.population": 0,
+        "B.receipt.consumed_g": 0,
+        "B.receipt.harvest_g": 0,
+        "B.receipt.irrigation_ng": 0,
+        "B.receipt.shortage_g": 0,
+        "B.tokens": 0,
+        "cargo": 0,
+        "grain_global": 0,
+        "irrigation_cross": 0,
+        "migration": 0,
+        "receipt_food_sink": 0,
+        "receipt_food_source": 0,
+        "receipt_water": 0,
+        "solid": 0,
+        "water": 0
+      },
+      "solid_ng": 19999999863264014,
+      "state_hash": "0e0d15ade70022c500c08697c298df90fa91be9bf672b20a0e14e6bc5931e525",
+      "tokens": {
+        "A": 23,
+        "B": 17
+      },
+      "water_ng": 3000213591746391
+    }
+  ],
+  "recovery_copies": 2,
+  "regression_initial_error": "test_m0r_civil_partition imported top-level test_m0r_cycle_envelope; PYTHONPATH=. omitted tests; initial batch excluded; rerun with PYTHONPATH=.:tests 18/18 passed",
+  "rejections": 14,
+  "reopens": 2,
+  "residual_checks": 670,
+  "restored_outer_archives": 26,
+  "retries": 22,
+  "science_repeats_identical": true,
+  "science_sha256": "fc5badcb939bf76ea04794251f82d59b4d16a50a9df88450c3f15cceca0b29c5",
+  "scope": "native schema19 integrated synthetic E047 fixture",
+  "tests": 50,
+  "totals": {
+    "consumed_g": 21,
+    "grain_g": -8,
+    "harvest_g": 13,
+    "irrigation_ng": 26000000000,
+    "shortage_g": 0
+  },
+  "unchanged_parent_payloads": 4134,
+  "worlds": 2
+}

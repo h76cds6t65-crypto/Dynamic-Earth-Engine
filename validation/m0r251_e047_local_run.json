@@ -1,0 +1,31 @@
+{
+  "additional_fresh_key_duplicate_dispatch_rejection": 1,
+  "commits": 22,
+  "formal": "NOT_RUN",
+  "id": "E047",
+  "independent_mutation_rejections": 6,
+  "limitations": [
+    "synthetic native two-village fixture only",
+    "no universal module ingress rollout or full original envelope persistence",
+    "no agronomic, demographic, biogeochemical closure or independent host",
+    "formal owner/pre-registration process and LC07 outstanding"
+  ],
+  "parent": "53519f0cde0f38e61aa58783b1b4bffa1648134b",
+  "recovery_copies": 2,
+  "rejections": 14,
+  "reopens": 2,
+  "residual_checks": 670,
+  "retries": 22,
+  "science_sha256": "fc5badcb939bf76ea04794251f82d59b4d16a50a9df88450c3f15cceca0b29c5",
+  "scope": "native schema19 integrated synthetic E047 fixture",
+  "status": "LOCAL_CRITERION_PASS_FIXTURE",
+  "tests": 50,
+  "totals": {
+    "consumed_g": 21,
+    "grain_g": -8,
+    "harvest_g": 13,
+    "irrigation_ng": 26000000000,
+    "shortage_g": 0
+  },
+  "worlds": 2
+}
