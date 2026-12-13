@@ -1,0 +1,21 @@
+{
+  "version": "M0R261-transport",
+  "criteria": [
+    {
+      "id": "E005",
+      "status": "LOCAL_DIAGNOSTIC_ORIGINAL_DYNAMIC_FAIL",
+      "formal": "NOT_RUN",
+      "prior_closed_fixture": "LOCAL_PASS_FIXTURE"
+    },
+    {
+      "id": "E006",
+      "status": "LOCAL_DIAGNOSTIC_ORIGINAL_DYNAMIC_FAIL",
+      "formal": "NOT_RUN",
+      "prior_closed_fixture": "LOCAL_PASS_FIXTURE"
+    }
+  ],
+  "original_relative": 0.15724904642722426,
+  "threshold": 0.1,
+  "passive_relative": 0.1460394860631356,
+  "summary": "evidence/M0R261-transport-summary.json"
+}

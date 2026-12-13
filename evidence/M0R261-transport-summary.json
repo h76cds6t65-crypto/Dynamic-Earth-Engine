@@ -1,0 +1,142 @@
+{
+  "version": "M0R261-transport",
+  "parent": "da6a4ad0bb89c52f6b952d2291d7e919df52f494",
+  "original_relative": 0.15724904642722426,
+  "original_gate": "FAIL",
+  "threshold": 0.1,
+  "replay": [
+    {
+      "cell_steps": 1600,
+      "export_ng": 107766397529105,
+      "final_suspension_ng": 170564425616944,
+      "trajectory_sha256": "2769edf5268668d50dfa6f0180b062eab62c567d1e0ff38b20bff31e3da4c5a1"
+    },
+    {
+      "cell_steps": 25600,
+      "export_ng": 127874548313755,
+      "final_suspension_ng": 111723164730509,
+      "trajectory_sha256": "6f2b778cb98ac86fc675404557314ec8ad146e2572a0b221aad1487d066a1375"
+    }
+  ],
+  "eligible_sources": [
+    "r0c2",
+    "r0c3",
+    "r0c4",
+    "r1c1",
+    "r1c2",
+    "r1c3",
+    "r1c4",
+    "r2c0",
+    "r2c1",
+    "r2c2",
+    "r2c3",
+    "r2c4",
+    "r3c0",
+    "r3c1",
+    "r3c2",
+    "r3c3",
+    "r3c4",
+    "r4c0",
+    "r4c1",
+    "r4c2",
+    "r4c3",
+    "r4c4"
+  ],
+  "pulse_initial_kg": 22,
+  "passive_exports_ng": [
+    1289517654591,
+    1510043653712
+  ],
+  "passive_relative": 0.1460394860631356,
+  "source_delta_ng": {
+    "r0c2": 43819998316,
+    "r0c3": -91071752,
+    "r0c4": 0,
+    "r1c1": 48477482935,
+    "r1c2": 45128866657,
+    "r1c3": -113376,
+    "r1c4": 0,
+    "r2c0": 44773085239,
+    "r2c1": 38539835873,
+    "r2c2": -154598,
+    "r2c3": 0,
+    "r2c4": 0,
+    "r3c0": -121855407,
+    "r3c1": -70392,
+    "r3c2": 0,
+    "r3c3": 0,
+    "r3c4": 0,
+    "r4c0": -4374,
+    "r4c1": 0,
+    "r4c2": 0,
+    "r4c3": 0,
+    "r4c4": 0
+  },
+  "controls": [
+    [
+      2,
+      "r1c1"
+    ],
+    [
+      2,
+      "r1c2"
+    ],
+    [
+      2,
+      "r4c4"
+    ],
+    [
+      4,
+      "r1c1"
+    ],
+    [
+      4,
+      "r1c2"
+    ],
+    [
+      4,
+      "r4c4"
+    ]
+  ],
+  "passive_source_steps": 1760,
+  "science_sha256": "419073878464e4f82fd89a55a24625dde83e2c072428298c6874b07b4b3f4f79",
+  "science_replays": 2,
+  "tests": 30,
+  "benchmark": {
+    "pairs": [
+      {
+        "False": 61217117,
+        "True": 51263859,
+        "sha256": "cd72ca282fc6e1d9219bcee6d2036d1f37631cf2cef9987f7f781d093751304d"
+      },
+      {
+        "True": 41179946,
+        "False": 57770113,
+        "sha256": "cd72ca282fc6e1d9219bcee6d2036d1f37631cf2cef9987f7f781d093751304d"
+      },
+      {
+        "False": 52804342,
+        "True": 47389478,
+        "sha256": "cd72ca282fc6e1d9219bcee6d2036d1f37631cf2cef9987f7f781d093751304d"
+      },
+      {
+        "True": 44087828,
+        "False": 59110007,
+        "sha256": "cd72ca282fc6e1d9219bcee6d2036d1f37631cf2cef9987f7f781d093751304d"
+      },
+      {
+        "False": 62057366,
+        "True": 54294949,
+        "sha256": "cd72ca282fc6e1d9219bcee6d2036d1f37631cf2cef9987f7f781d093751304d"
+      }
+    ],
+    "median_ratio": 0.8374105399311764,
+    "wins": 5,
+    "sources": 22,
+    "frames": 16,
+    "memory_measured": false
+  },
+  "parent_payloads": 4314,
+  "formal": "NOT_RUN",
+  "scope": "diagnostic only; no physical correction or causal identification; stop repeated study pending independent actionable evidence"
+}
