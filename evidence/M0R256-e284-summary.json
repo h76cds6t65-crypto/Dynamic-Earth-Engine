@@ -1,0 +1,95 @@
+{
+  "benchmark": {
+    "exact": true,
+    "median_ratio": 0.5070684084530178,
+    "pairs_ns": [
+      [
+        108977591,
+        50869773
+      ],
+      [
+        110689274,
+        56127034
+      ],
+      [
+        101075655,
+        57867159
+      ],
+      [
+        119978069,
+        60873737
+      ],
+      [
+        123617324,
+        45459144
+      ]
+    ],
+    "peaks": [
+      315352,
+      320176
+    ],
+    "requests": 600,
+    "scope": "candidate two-route compilation including setup; not installed",
+    "wins": 5
+  },
+  "formal": "NOT_RUN",
+  "full_scope": "PARTIAL",
+  "id": "E284",
+  "initial_failure": "nested SQLite BEGIN; retained and corrected; protocol amendment",
+  "limitations": [
+    "bracketed replay checks, not single atomic transaction or hostile/ABA proof",
+    "no active moving frame or continuous rotation integration",
+    "no real ephemeris/ECEF cosmic bridge",
+    "independent host NOT_RUN"
+  ],
+  "parent": "7268c019ddcdbb22f188c1cf1d4e158ebb1dc04a",
+  "parent_payloads": 4225,
+  "post_test_unchanged": 4225,
+  "replays_identical": true,
+  "science": {
+    "checks": 756,
+    "commits": 4,
+    "recover_copies": 2,
+    "rejections": 28,
+    "reopens": 2,
+    "results": [
+      {
+        "checks": 378,
+        "commits": 2,
+        "head": "f7881c73fbcb6d84163abfbaf4ecb6a4b445d4f506b73e002acd8f7d06fed7aa",
+        "pins": [
+          "9109b5da5622f565366b0a058fabfd097bd25a0aef36ebb84813721261c8c733",
+          "bfc2ff3d402622416e8063e91ac91966d210aade72ea6c7a64437bee6fae30ad",
+          "433a7974250f29cf83dbc179b9d3934f32851c5ceed903ef10e84e384b6e849a"
+        ],
+        "rejections": 14,
+        "retries": 2
+      },
+      {
+        "checks": 378,
+        "commits": 2,
+        "head": "f7881c73fbcb6d84163abfbaf4ecb6a4b445d4f506b73e002acd8f7d06fed7aa",
+        "pins": [
+          "9109b5da5622f565366b0a058fabfd097bd25a0aef36ebb84813721261c8c733",
+          "bfc2ff3d402622416e8063e91ac91966d210aade72ea6c7a64437bee6fae30ad",
+          "433a7974250f29cf83dbc179b9d3934f32851c5ceed903ef10e84e384b6e849a"
+        ],
+        "rejections": 14,
+        "retries": 2
+      }
+    ],
+    "retries": 4,
+    "scope": "read-only synthetic instantaneous moving room bound to native static projection; no native moving frame activation",
+    "snapshots": 6,
+    "worlds": 2
+  },
+  "science_sha256": "1376164708f2ebaf873f7b225a2a53fde5b86a4fea48848ae53a636823d6f3c8",
+  "status": "LOCAL_PASS_FIXTURE",
+  "tests": {
+    "historical": 36,
+    "intervening_commit_rejected": true,
+    "new": 3,
+    "passed": 39,
+    "scope": "selected not full suite"
+  }
+}
