@@ -1,0 +1,57 @@
+{
+  "cost": {
+    "adopt": true,
+    "median_ratio": 0.29533677574261313,
+    "pairs": [
+      {
+        "False": 0.15991491399972801,
+        "True": 0.04634443600025406
+      },
+      {
+        "False": 0.15478843199980474,
+        "True": 0.0452031990002979
+      },
+      {
+        "False": 0.1541391549999389,
+        "True": 0.046735751000142045
+      },
+      {
+        "False": 0.15730834699979823,
+        "True": 0.04645894000032058
+      },
+      {
+        "False": 0.1568206659999305,
+        "True": 0.05712199699974008
+      }
+    ],
+    "peaks": [
+      1866672,
+      1572616
+    ],
+    "wins": 5
+  },
+  "exact_external_ledger_checks": 2605,
+  "gaps": 189,
+  "grids": 120,
+  "grids_with_gaps": 84,
+  "max_gap_mm3": 1367,
+  "parent": "6179452980fbece7ffdabd798563f9b59924f25d",
+  "parent_archives": 16,
+  "parent_payloads": 3933,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "post_test_unchanged": 3933,
+  "protocol_sha256": "a60d13e77bc7453caa26ca7cf4ef59a3c1b00ef13cc09d3478b8fb997a7c3d70",
+  "python": "3.13.5",
+  "queries": 2605,
+  "science_replays": 2,
+  "science_sha256": "cfe3be49c292f58efcd2e6bc1f1aa4dfff5b321d90944961e08f3568b165382e",
+  "scope": "static four-neighbor columns, declared ocean seeds, strict depth, rational volume; no flow, transient equilibration, DEM, physical stock remap or formal promotion",
+  "status": "PASS_BOUNDED_STATIC_CONNECTIVITY",
+  "tests": {
+    "historical": 40,
+    "new": 5,
+    "passed": 45,
+    "scope": "selected"
+  },
+  "version": "M0R241-spill"
+}
