@@ -1,0 +1,154 @@
+{
+  "cost": {
+    "median_ratio": 0.14390119550346922,
+    "n": 32,
+    "pairs": [
+      {
+        "direct": 54396563,
+        "oracle": 53604572
+      },
+      {
+        "direct": 9034405,
+        "oracle": 62782001
+      },
+      {
+        "direct": 9257267,
+        "oracle": 97593724
+      },
+      {
+        "direct": 8825374,
+        "oracle": 51929816
+      },
+      {
+        "direct": 8859475,
+        "oracle": 92156802
+      }
+    ],
+    "peaks": {
+      "direct": 3203992,
+      "oracle": 9762040
+    },
+    "wins": 4
+  },
+  "decision": "OPT_IN_DIAGNOSTIC_ONLY",
+  "parent": "43c315fb9d9f046ad672ee35059ae710b7c070e2",
+  "parent_payloads": 3919,
+  "replays": 2,
+  "science": [
+    {
+      "cells": 6,
+      "center_roundtrips": 6,
+      "child_directed_checks": 96,
+      "cross_face": 24,
+      "directed_checks": 24,
+      "edges": 12,
+      "euler": 2,
+      "n": 1,
+      "parent_edges": 24,
+      "table_sha256": "881538f918364c515197a4b0468463435061a3da193c955db396ca143bf102dd",
+      "vertex_level_checks": 24,
+      "vertices": 8
+    },
+    {
+      "cells": 24,
+      "center_roundtrips": 24,
+      "child_directed_checks": 384,
+      "cross_face": 48,
+      "directed_checks": 96,
+      "edges": 48,
+      "euler": 2,
+      "n": 2,
+      "parent_edges": 96,
+      "table_sha256": "d0ce80aec06bd7789a7b0f35777cd7ee5aaf5c0ac38da3da2a3189461c6398cc",
+      "vertex_level_checks": 54,
+      "vertices": 26
+    },
+    {
+      "cells": 54,
+      "center_roundtrips": 54,
+      "child_directed_checks": 864,
+      "cross_face": 72,
+      "directed_checks": 216,
+      "edges": 108,
+      "euler": 2,
+      "n": 3,
+      "parent_edges": 216,
+      "table_sha256": "1aff702f0d682775fea1f52b6beedaeae704e67acd9c218398196831efbcd26a",
+      "vertex_level_checks": 96,
+      "vertices": 56
+    },
+    {
+      "cells": 96,
+      "center_roundtrips": 96,
+      "child_directed_checks": 1536,
+      "cross_face": 96,
+      "directed_checks": 384,
+      "edges": 192,
+      "euler": 2,
+      "n": 4,
+      "parent_edges": 384,
+      "table_sha256": "7cc06e6e483263e0380c865381cf9e4312099dba37a7bb22ba83546523cab8f6",
+      "vertex_level_checks": 150,
+      "vertices": 98
+    },
+    {
+      "cells": 294,
+      "center_roundtrips": 294,
+      "child_directed_checks": 4704,
+      "cross_face": 168,
+      "directed_checks": 1176,
+      "edges": 588,
+      "euler": 2,
+      "n": 7,
+      "parent_edges": 1176,
+      "table_sha256": "328558dd5cc516ba97c4277046456abcf8a7ff3d86cd0949fdb3f74f2aa6f878",
+      "vertex_level_checks": 384,
+      "vertices": 296
+    },
+    {
+      "cells": 1536,
+      "center_roundtrips": 1536,
+      "child_directed_checks": 24576,
+      "cross_face": 384,
+      "directed_checks": 6144,
+      "edges": 3072,
+      "euler": 2,
+      "n": 16,
+      "parent_edges": 6144,
+      "table_sha256": "31e98e99b2f518581a1a1ac6e556260ebdc50506df8c8ae5ae3f86a06af46f2f",
+      "vertex_level_checks": 1734,
+      "vertices": 1538
+    },
+    {
+      "cells": 6144,
+      "center_roundtrips": 6144,
+      "child_directed_checks": 98304,
+      "cross_face": 768,
+      "directed_checks": 24576,
+      "edges": 12288,
+      "euler": 2,
+      "n": 32,
+      "parent_edges": 24576,
+      "table_sha256": "5d6c95517d935491921b26a6fe80ddab3328c6fefcb49ad05187e0c8594747fb",
+      "vertex_level_checks": 6534,
+      "vertices": 6146
+    }
+  ],
+  "scope": "nominal static cube; no physical metric, vectors, AMR or admission",
+  "status": "PASS_BOUNDED_CUBE_TOPOLOGY",
+  "tests": {
+    "historical": 32,
+    "new": 5,
+    "passed": 37,
+    "scope": "selected only"
+  },
+  "totals": {
+    "cells": 8154,
+    "center_roundtrips": 8154,
+    "child_directed_checks": 130464,
+    "cross_face": 1560,
+    "directed_checks": 32616,
+    "parent_edges": 32616,
+    "vertex_level_checks": 8976
+  }
+}
