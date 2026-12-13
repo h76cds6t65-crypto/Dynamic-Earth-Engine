@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M263（2026-12-14）
+依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M263。M263 增量9496 bytes，SHA256 cdfbd947f4d7ba0587d8caeec9dc36b3ef630aae4f918f1763e6138c261430c5，13 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3172筆後核對3185筆及合併 SHA256 89637b6b6606dad523c76b424b249f5593916206df008c102b03665a55de2297。E014 同點名義球面跨面向量 LOCAL_PASS_FIXTURE，formal NOT_RUN；732接縫邊、48角點、65880向量核對、44選定回歸，未證明權威庫存所有權或跨點傳輸。下一步 M264 原始 E015 球面與平面識別，再 E016–018。M34 正式基線不變，原始 M1 FAIL 保留。
+
 ## 最新恢復路徑：M262（2026-12-13）
 依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M262。M262 增量16102 bytes，SHA256 56e8a9a8b536ecfcf4053bb4f621d0e9516ca994685672c6d861366d60acd279，18 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3154筆後核對3172筆及合併 SHA256 c89809ad9b8e04f24db127b17094f6332ad4441f99ffc6d998be185d6cef0c07。E013 名義 WGS84 EarthLocal 配對與 PROJ 獨立數值對照 LOCAL_CRITERION_PASS_FIXTURE，formal NOT_RUN；8框架配對、72位移、656核對、7拒絕、42選定回歸。非實測地理精度或權威 ECEF/cosmic 橋接。下一步 M263 原始 E014 球面網格拓撲，再 E015–018。M34 正式基線不變，原始 M1 FAIL 保留。
 
