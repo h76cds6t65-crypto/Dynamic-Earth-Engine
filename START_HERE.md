@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M254（2026-12-13）
+依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M254。M254 增量23975 bytes，SHA256 33aef583a05c41db715913c3bfe96fdad8002c44e44e81f36af476e473d8ead3，18 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3011筆後核對3029筆及合併 SHA256 35f5790634d5cdf774174ef3e8e4dca0753524faf85a6cf97c3c628f3da17db9。E281 有界歷史來源優先序 LOCAL_PASS_FIXTURE、完整語義及權威整合 PARTIAL、formal NOT_RUN；23映射含2新增F01、73原始來源核對、23雙向差異、276拒絕、21選定回歸。下一步 M255 原始 E283 深時間範圍及序列化；保留缺失獨立歷史封存及所有既有缺口。M34 正式基線不變。
+
 ## 最新恢復路徑：M253（2026-12-13）
 依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M253。M253 增量18937 bytes，SHA256 b2706eea6e0741739e3276666119bb80cdb1980954a99b2a44707e26b473d55f，20 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在2991筆後核對3011筆及合併 SHA256 ace5ebfde4f505b70daf1db2993d742f967f16a92f638e14a96eb4dcb3ddb9d5。E049 原生 HYD/CIV 有界分區 LOCAL_PASS_FIXTURE、完整並行 PARTIAL、formal NOT_RUN；4世界、60提交、1340零殘差核對、4真實執行緒重疊觀察、4故障回滾、28選定回歸。下一步 M254 原始 E281 來源優先序；保留 M250/M252 及完整並行缺口。M34 正式基線不變。
 
