@@ -555,3 +555,6 @@ M0R172 新建合成幾何支撐候選已發布並讀回：4新世界、8提交�
 最新研究提交 [M211](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/c1d33266cff15af24b053a0696e8f8384c9d502c/docs/m0r211_vortex_review.md) 已上傳並逐檔讀回。正式完整基線仍為 M0R-34-alpha1。按 LATEST.json 取得 M34 與 M211 累積補充包即可恢復。兩包分別有 1,178 與 2,322 筆內部校驗。另有七個歷史公開專屬檔案留在 Git。使用者的 [GEO08B 全球地形](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/c1d33266cff15af24b053a0696e8f8384c9d502c/docs/geo08b_m208_review.md) 已整合，勿再套用舊 M170 補丁。只能讀取地形，未接入水流或淹水判定。
 
 M204–208 科學輸出重算相同。M209 交易雜湊重用未達標。M210 已獨立檢查精確赤字與時窗，終止後再進入仍受阻。M211 旋轉流的六組 q 誤差均隨網格細化下降，水深只有兩組。完整回歸 1,866 通過、2 個原有失敗、0 跳過。保留 M53、M57、M184、M200 與全部原始門檻。下一步依 [原始批次計畫](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/c1d33266cff15af24b053a0696e8f8384c9d502c/docs/ROADMAP_ADAPTIVE_BATCH11_514.md) 做 M212，核對同一實際域的多提交成本與安全批次前置條件。保留所有重演與故障驗證。
+
+
+2026-12-13 M0R212 批次交易前置已發布並讀回：四歷史61提交374階段，24實際程序中斷，96拒絕觀測，16選定測試；M175長歷史組合測試逾時保留，非全回歸。批次共同邊界等價但耐久可見性不同，不啟用正式批次；延後head寫入未達門檻，NOT_ADOPTED。依LATEST.json取得M34及M212累積補充包（1178及2337內部校驗）；下一步M213，保留原門檻與M34 verified。
