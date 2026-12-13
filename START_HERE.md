@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M253（2026-12-13）
+依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M253。M253 增量18937 bytes，SHA256 b2706eea6e0741739e3276666119bb80cdb1980954a99b2a44707e26b473d55f，20 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在2991筆後核對3011筆及合併 SHA256 ace5ebfde4f505b70daf1db2993d742f967f16a92f638e14a96eb4dcb3ddb9d5。E049 原生 HYD/CIV 有界分區 LOCAL_PASS_FIXTURE、完整並行 PARTIAL、formal NOT_RUN；4世界、60提交、1340零殘差核對、4真實執行緒重疊觀察、4故障回滾、28選定回歸。下一步 M254 原始 E281 來源優先序；保留 M250/M252 及完整並行缺口。M34 正式基線不變。
+
 ## 最新恢復路徑：M252（2026-12-13）
 依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M252。恢復須選取真正根目錄 SHA256SUMS.txt，不能誤用內嵌歷史證據清單；上一輪錯誤已保留。M252 增量 18377 bytes，SHA256 2aaeda706473978ef3103b3941a0e20ece6495e82c9880248d96408194c1c644，19 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在2972筆後核對2991筆及合併 SHA256 0dc7eae18f57b1fa8bafa9110a9d4ecf31f06ed684f0bf326dbd9a45c31575ff。E048 固定雙權威模組延遲循環 LOCAL_PASS_FIXTURE，完整排程 PARTIAL、formal NOT_RUN；3種策略、6世界、18提交、120拒絕觀察含18故障回滾、38選定回歸。下一步 M253 原始 E049 並行可重現，保留一般循環、完整封包及入口部署缺口。M34 正式基線不變。
 
