@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M250（2026-12-13）
+依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M250。M250 增量 30189 bytes，SHA256 9f32bf71e9fd2300fd124e8b5a5a32e1e9c0276228af1e9dcf168895cabdcf22，34 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2922筆後核對2956筆及合併 SHA256 9fbfaa378b0b10dda8561b7b0d82f021a738261229d31a059393a04e7fbf6775。E041/E046/E282 版本化受控入口 PASS_FIXTURE、全系統部署 PARTIAL、formal NOT_RUN；102 次攔截、28 項選定回歸，索引查詢已納入候選入口。下一步 M251 E047 原始跨帳本整合；保留舊入口部署與完整封包持久化缺口。M34 正式基線不變。
+
 ## 最新恢復路徑：M249（2026-12-13）
 依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M249。M249 增量 23818 bytes，SHA256 5eff0d873c6bb1e2075e1f93abd9bb45efe7ed852ca706873f5f79d7dc216c38，27 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2895筆後核對2922筆及合併 SHA256 affcad578b01673442520b3a48943623cfa294d31f354aae029b1d5e9ba9b212。E041/E046/E282 受信任轉接器限定情境 PASS、完整入口 PARTIAL、formal NOT_RUN；72 項分批回歸通過，原始 SQLite 警告重現並新增明確關閉連線的版本化修正測試。下一步 M250 優先強制模組入口相容性整合；M34 正式基線不變。
 
