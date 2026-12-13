@@ -1,0 +1,82 @@
+{
+  "parent": "b05e1b94e5321f2800853fc095e391588a3f7a06",
+  "method": "Isolated V8, injected frozen reference inputs, ng and ns, Date.now wall ms, eight complete paired factor-2/4 account constructions per timed call, all six groupings per construction. No solver timing included.",
+  "same_science_reports": 2,
+  "sha256": "12d18c0eb57b67413e6e04384519c10fcb41bab8151be41084977bef34de0b4f",
+  "checks": [
+    "constant ratio",
+    "constant water",
+    "only fine",
+    "only coarse",
+    "both dry",
+    "dry sediment",
+    "swapped tracks",
+    "missing",
+    "reordered",
+    "duplicate",
+    "clock",
+    "all six exact ledgers"
+  ],
+  "timings": {
+    "pairs": [
+      {
+        "reference": {
+          "ms": 874,
+          "work": 138240
+        },
+        "candidate": {
+          "ms": 854,
+          "work": 55296
+        }
+      },
+      {
+        "candidate": {
+          "ms": 880,
+          "work": 55296
+        },
+        "reference": {
+          "ms": 886,
+          "work": 138240
+        }
+      },
+      {
+        "reference": {
+          "ms": 881,
+          "work": 138240
+        },
+        "candidate": {
+          "ms": 859,
+          "work": 55296
+        }
+      },
+      {
+        "candidate": {
+          "ms": 892,
+          "work": 55296
+        },
+        "reference": {
+          "ms": 905,
+          "work": 138240
+        }
+      },
+      {
+        "reference": {
+          "ms": 868,
+          "work": 138240
+        },
+        "candidate": {
+          "ms": 860,
+          "work": 55296
+        }
+      }
+    ],
+    "baselineWork": 138240,
+    "candidateWork": 55296,
+    "wins": 5,
+    "medianRatio": 0.9856353591160221,
+    "peakMemory": "NOT_RUN",
+    "decision": "EXPERIMENTAL"
+  },
+  "decision": "No default change. Median time ratio above 0.95, memory NOT_RUN.",
+  "formal_changes": 0
+}

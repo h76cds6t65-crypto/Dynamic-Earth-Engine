@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="705" viewBox="0 0 1100 705" role="img" aria-labelledby="title desc">
+<title id="title">Fine minus coarse outlet mass by common time window</title>
+<desc id="desc">Water turns negative in window 8. Sediment turns negative in window 12. The sediment gap peaks at 21.986 kg by 687.5 ms.</desc>
+<rect width="1100" height="705" fill="#f9faf7"/>
+<g font-family="system-ui, sans-serif" fill="#172e41">
+<text x="50" y="42" font-size="15" font-weight="650" text-anchor="start">DYNAMIC EARTH ENGINE    /    M268    /    M1e-alpha5</text>
+<text x="50" y="82" font-size="30" font-weight="700" text-anchor="start">The water gap reverses before the sediment gap</text>
+<text x="50" y="110" font-size="16" font-weight="400" text-anchor="start">Exported mass in each 62.5 ms window. Fine (250 mm) minus coarse (500 mm), summed across four outlets.</text>
+<text x="50" y="159" font-size="19" font-weight="650" text-anchor="start">Water difference (kg)</text>
+<path d="M106 310 H1020" stroke="#617681"/>
+<text x="95" y="315" font-size="13" font-weight="400" text-anchor="end">0</text>
+<path d="M106 272 H1020" stroke="#d4dede"/>
+<text x="95" y="277" font-size="13" font-weight="400" text-anchor="end">100</text>
+<path d="M106 234 H1020" stroke="#d4dede"/>
+<text x="95" y="239" font-size="13" font-weight="400" text-anchor="end">200</text>
+<path d="M106 196 H1020" stroke="#d4dede"/>
+<text x="95" y="201" font-size="13" font-weight="400" text-anchor="end">300</text>
+<rect x="116" y="186.58010418471267" width="37" height="123.41989581528733" fill="#06776e"><title>Window 1: 324.78919951 kg</title></rect>
+<text x="134.5" y="179.58010418471267" font-size="12" font-weight="500" text-anchor="middle">324.8</text>
+<rect x="172.5" y="237.78432342592714" width="37" height="72.21567657407286" fill="#06776e"><title>Window 2: 190.04125414 kg</title></rect>
+<text x="191" y="230.78432342592714" font-size="12" font-weight="500" text-anchor="middle">190.0</text>
+<rect x="229" y="268.1081361378112" width="37" height="41.8918638621888" fill="#06776e"><title>Window 3: 110.24174701 kg</title></rect>
+<text x="247.5" y="261.1081361378112" font-size="12" font-weight="500" text-anchor="middle">110.2</text>
+<rect x="285.5" y="286.38431485660976" width="37" height="23.61568514339026" fill="#06776e"><title>Window 4: 62.14653985 kg</title></rect>
+<text x="304" y="279.38431485660976" font-size="12" font-weight="500" text-anchor="middle">62.1</text>
+<rect x="342" y="297.5186780196788" width="37" height="12.481321980321201" fill="#06776e"><title>Window 5: 32.84558416 kg</title></rect>
+<text x="360.5" y="290.5186780196788" font-size="12" font-weight="500" text-anchor="middle">32.8</text>
+<rect x="398.5" y="304.3324144210799" width="37" height="5.6675855789201" fill="#06776e"><title>Window 6: 14.91469889 kg</title></rect>
+<text x="417" y="297.3324144210799" font-size="12" font-weight="500" text-anchor="middle">14.9</text>
+<rect x="455" y="308.4894247015556" width="37" height="1.51057529844438" fill="#06776e"><title>Window 7: 3.97519815 kg</title></rect>
+<text x="473.5" y="301.4894247015556" font-size="12" font-weight="500" text-anchor="middle">4.0</text>
+<rect x="511.5" y="310" width="37" height="0.98697776390266" fill="#b14929"><title>Window 8: -2.59730991 kg</title></rect>
+<text x="530" y="328.98697776390264" font-size="12" font-weight="500" text-anchor="middle">-2.6</text>
+<rect x="568" y="310" width="37" height="2.4415064143323604" fill="#b14929"><title>Window 9: -6.42501688 kg</title></rect>
+<text x="586.5" y="330.44150641433237" font-size="12" font-weight="500" text-anchor="middle">-6.4</text>
+<rect x="624.5" y="310" width="37" height="3.24143676996432" fill="#b14929"><title>Window 10: -8.53009676 kg</title></rect>
+<text x="643" y="331.2414367699643" font-size="12" font-weight="500" text-anchor="middle">-8.5</text>
+<rect x="681" y="310" width="37" height="3.6253726639022004" fill="#b14929"><title>Window 11: -9.54045438 kg</title></rect>
+<text x="699.5" y="331.6253726639022" font-size="12" font-weight="500" text-anchor="middle">-9.5</text>
+<rect x="737.5" y="310" width="37" height="3.7475768182813" fill="#b14929"><title>Window 12: -9.86204426 kg</title></rect>
+<text x="756" y="331.7475768182813" font-size="12" font-weight="500" text-anchor="middle">-9.9</text>
+<rect x="794" y="310" width="37" height="3.7093770152427" fill="#b14929"><title>Window 13: -9.76151846 kg</title></rect>
+<text x="812.5" y="331.7093770152427" font-size="12" font-weight="500" text-anchor="middle">-9.8</text>
+<rect x="850.5" y="310" width="37" height="3.5730451838364" fill="#b14929"><title>Window 14: -9.40275048 kg</title></rect>
+<text x="869" y="331.5730451838364" font-size="12" font-weight="500" text-anchor="middle">-9.4</text>
+<rect x="907" y="310" width="37" height="3.38051458105488" fill="#b14929"><title>Window 15: -8.89609100 kg</title></rect>
+<text x="925.5" y="331.38051458105485" font-size="12" font-weight="500" text-anchor="middle">-8.9</text>
+<rect x="963.5" y="310" width="37" height="3.1614528915743203" fill="#b14929"><title>Window 16: -8.31961287 kg</title></rect>
+<text x="982" y="331.1614528915743" font-size="12" font-weight="500" text-anchor="middle">-8.3</text>
+<text x="50" y="379" font-size="19" font-weight="650" text-anchor="start">Sediment difference (kg)</text>
+<path d="M106 562 H1020" stroke="#d4dede"/>
+<text x="95" y="567" font-size="13" font-weight="400" text-anchor="end">-1</text>
+<path d="M106 530 H1020" stroke="#617681"/>
+<text x="95" y="535" font-size="13" font-weight="400" text-anchor="end">0</text>
+<path d="M106 498 H1020" stroke="#d4dede"/>
+<text x="95" y="503" font-size="13" font-weight="400" text-anchor="end">1</text>
+<path d="M106 466 H1020" stroke="#d4dede"/>
+<text x="95" y="471" font-size="13" font-weight="400" text-anchor="end">2</text>
+<path d="M106 434 H1020" stroke="#d4dede"/>
+<text x="95" y="439" font-size="13" font-weight="400" text-anchor="end">3</text>
+<rect x="116" y="482.672349037216" width="37" height="47.327650962784" fill="#06776e"><title>Window 1: 1.47898909 kg</title></rect>
+<text x="134.5" y="475.672349037216" font-size="12" font-weight="500" text-anchor="middle">1.48</text>
+<rect x="172.5" y="427.475354199488" width="37" height="102.524645800512" fill="#06776e"><title>Window 2: 3.20389518 kg</title></rect>
+<text x="191" y="420.475354199488" font-size="12" font-weight="500" text-anchor="middle">3.20</text>
+<rect x="229" y="414.140932890144" width="37" height="115.859067109856" fill="#06776e"><title>Window 3: 3.62059585 kg</title></rect>
+<text x="247.5" y="407.140932890144" font-size="12" font-weight="500" text-anchor="middle">3.62</text>
+<rect x="285.5" y="420.539126865024" width="37" height="109.460873134976" fill="#06776e"><title>Window 4: 3.42065229 kg</title></rect>
+<text x="304" y="413.539126865024" font-size="12" font-weight="500" text-anchor="middle">3.42</text>
+<rect x="342" y="435.40163362464" width="37" height="94.59836637536" fill="#06776e"><title>Window 5: 2.95619895 kg</title></rect>
+<text x="360.5" y="428.40163362464" font-size="12" font-weight="500" text-anchor="middle">2.96</text>
+<rect x="398.5" y="453.002060114816" width="37" height="76.997939885184" fill="#06776e"><title>Window 6: 2.40618562 kg</title></rect>
+<text x="417" y="446.002060114816" font-size="12" font-weight="500" text-anchor="middle">2.41</text>
+<rect x="455" y="470.50208286816" width="37" height="59.49791713184" fill="#06776e"><title>Window 7: 1.85930991 kg</title></rect>
+<text x="473.5" y="463.50208286816" font-size="12" font-weight="500" text-anchor="middle">1.86</text>
+<rect x="511.5" y="486.565925301472" width="37" height="43.434074698528" fill="#06776e"><title>Window 8: 1.35731483 kg</title></rect>
+<text x="530" y="479.565925301472" font-size="12" font-weight="500" text-anchor="middle">1.36</text>
+<rect x="568" y="500.66786185232" width="37" height="29.33213814768" fill="#06776e"><title>Window 9: 0.91662932 kg</title></rect>
+<text x="586.5" y="493.66786185232" font-size="12" font-weight="500" text-anchor="middle">0.92</text>
+<rect x="624.5" y="512.70491684704" width="37" height="17.29508315296" fill="#06776e"><title>Window 10: 0.54047135 kg</title></rect>
+<text x="643" y="505.70491684703995" font-size="12" font-weight="500" text-anchor="middle">0.54</text>
+<rect x="681" y="522.769848751328" width="37" height="7.230151248672" fill="#06776e"><title>Window 11: 0.22594223 kg</title></rect>
+<text x="699.5" y="515.769848751328" font-size="12" font-weight="500" text-anchor="middle">0.23</text>
+<rect x="737.5" y="530" width="37" height="1.05026248272" fill="#b14929"><title>Window 12: -0.03282070 kg</title></rect>
+<text x="756" y="549.05026248272" font-size="12" font-weight="500" text-anchor="middle">-0.03</text>
+<rect x="794" y="530" width="37" height="7.775063190752" fill="#b14929"><title>Window 13: -0.24297072 kg</title></rect>
+<text x="812.5" y="555.775063190752" font-size="12" font-weight="500" text-anchor="middle">-0.24</text>
+<rect x="850.5" y="530" width="37" height="13.157195996" fill="#b14929"><title>Window 14: -0.41116237 kg</title></rect>
+<text x="869" y="561.157195996" font-size="12" font-weight="500" text-anchor="middle">-0.41</text>
+<rect x="907" y="530" width="37" height="17.405087139488" fill="#b14929"><title>Window 15: -0.54390897 kg</title></rect>
+<text x="925.5" y="565.405087139488" font-size="12" font-weight="500" text-anchor="middle">-0.54</text>
+<rect x="963.5" y="530" width="37" height="20.709473730592" fill="#b14929"><title>Window 16: -0.64717105 kg</title></rect>
+<text x="982" y="568.709473730592" font-size="12" font-weight="500" text-anchor="middle">-0.65</text>
+<text x="106" y="595" font-size="14" font-weight="450" text-anchor="middle">0</text>
+<text x="219" y="595" font-size="14" font-weight="450" text-anchor="middle">125</text>
+<text x="332" y="595" font-size="14" font-weight="450" text-anchor="middle">250</text>
+<text x="445" y="595" font-size="14" font-weight="450" text-anchor="middle">375</text>
+<text x="558" y="595" font-size="14" font-weight="450" text-anchor="middle">500</text>
+<text x="671" y="595" font-size="14" font-weight="450" text-anchor="middle">625</text>
+<text x="784" y="595" font-size="14" font-weight="450" text-anchor="middle">750</text>
+<text x="897" y="595" font-size="14" font-weight="450" text-anchor="middle">875</text>
+<text x="1010" y="595" font-size="14" font-weight="450" text-anchor="middle">1000</text>
+<text x="558" y="624" font-size="15" font-weight="550" text-anchor="middle">Elapsed time (ms)</text>
+<text x="50" y="662" font-size="17" font-weight="650" text-anchor="start">Accumulated sediment gap     20.303 kg at 500 ms     /     21.986 kg at 687.5 ms     /     20.108 kg at 1 s</text>
+<text x="50" y="688" font-size="14" font-weight="400" text-anchor="start">Synthetic coupled trajectory. A sign change between intervals does not establish causal delay.</text>
+</g></svg>
