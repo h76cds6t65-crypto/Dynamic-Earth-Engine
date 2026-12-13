@@ -1,0 +1,94 @@
+{
+  "benchmark": {
+    "distinct": 17,
+    "median_ratio": 0.12315912838394627,
+    "pairs": [
+      {
+        "False": 30722584,
+        "True": 2329792
+      },
+      {
+        "False": 13319344,
+        "True": 1483535
+      },
+      {
+        "False": 16308511,
+        "True": 2008542
+      },
+      {
+        "False": 9999966,
+        "True": 1518436
+      },
+      {
+        "False": 11596103,
+        "True": 1447708
+      }
+    ],
+    "peaks": [
+      885160,
+      166952
+    ],
+    "rows": 10000,
+    "wins": 5
+  },
+  "formal": "NOT_RUN",
+  "parent_payloads": 4207,
+  "science": {
+    "checks": 232,
+    "commits": 10,
+    "offsets": [
+      "0",
+      "31557600000000000000000000",
+      "435494880000000000000000000",
+      "999999999999999999999998000000"
+    ],
+    "recover_copies": 2,
+    "rejections": 92,
+    "reopens": 2,
+    "results": [
+      {
+        "checks": 116,
+        "commits": 5,
+        "pins": [
+          "d972ff8b4d693b291d53bb43e3bf45d2334ff8e480c3da080677cfe44f496534",
+          "e825e36e5ca91cb4bba05f7205d327b1a5aa2510b4c7db1cec077feb3701d0d1",
+          "b637176e63c9e3a95321ba18a92dbfc66b19d8015e03c5eb593b369e4418afe4",
+          "e33a7ed384239929d47fe1d624c8635f7fbc383afe4d3bd915ee0936e323f554"
+        ],
+        "rejected": 46,
+        "retries": 5,
+        "snapshot": "923975724026b6f326d01187c83d556a987b6c8134ff971e28f9ec1c56529ba7",
+        "water": {
+          "A": 69994,
+          "B": 30006
+        }
+      },
+      {
+        "checks": 116,
+        "commits": 5,
+        "pins": [
+          "d972ff8b4d693b291d53bb43e3bf45d2334ff8e480c3da080677cfe44f496534",
+          "e825e36e5ca91cb4bba05f7205d327b1a5aa2510b4c7db1cec077feb3701d0d1",
+          "b637176e63c9e3a95321ba18a92dbfc66b19d8015e03c5eb593b369e4418afe4",
+          "e33a7ed384239929d47fe1d624c8635f7fbc383afe4d3bd915ee0936e323f554"
+        ],
+        "rejected": 46,
+        "retries": 5,
+        "snapshot": "923975724026b6f326d01187c83d556a987b6c8134ff971e28f9ec1c56529ba7",
+        "water": {
+          "A": 69994,
+          "B": 30006
+        }
+      }
+    ],
+    "retries": 10,
+    "scope": "synthetic read-only anchored export; native time remains local",
+    "worlds": 2
+  },
+  "tests": {
+    "historical": 36,
+    "new": 3,
+    "passed": 39
+  },
+  "unchanged_parent_payloads": 4207
+}

@@ -1,0 +1,10 @@
+{
+  "id": "E283",
+  "status": "LOCAL_PASS_FIXTURE_PARTIAL",
+  "formal": "NOT_RUN",
+  "commits": 10,
+  "checks": 232,
+  "rejections": 92,
+  "scope": "verified native receipt read-only anchored synthetic export; native deep-time scheduling not implemented",
+  "tests": 39
+}
