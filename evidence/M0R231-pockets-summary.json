@@ -1,0 +1,55 @@
+{
+  "aggregation_gap_cases": 25,
+  "cases": 1008,
+  "crest_equal_above": [
+    2,
+    1
+  ],
+  "disconnected_cases": 274,
+  "exact_geometry_matches": 1008,
+  "exact_ledger_matches": 1008,
+  "latest_verified": "M0R-34-alpha1",
+  "max_integer_gap_ng": 2,
+  "next": "M232 independent common-time publication and recovery prerequisite",
+  "pockets": 1227,
+  "reference_cache": {
+    "adopt": true,
+    "median_ratio": 0.050096333910576336,
+    "pairs": [
+      [
+        0.1371509679997871,
+        0.007252479000044332
+      ],
+      [
+        0.13931172000002334,
+        0.0068127050001294265
+      ],
+      [
+        0.13531216199999108,
+        0.006984715000044162
+      ],
+      [
+        0.1364139449999584,
+        0.006788138000047184
+      ],
+      [
+        0.13703326099994229,
+        0.006864863999908266
+      ]
+    ],
+    "peaks": [
+      1060360,
+      52772
+    ],
+    "wins": 5
+  },
+  "same_volume_mm3": "1/2",
+  "same_volume_topology": [
+    2,
+    1
+  ],
+  "science_sha256": "4481655203de74bc45886f5f6df17b06d129be5d29c346aac63165e37eb436cd",
+  "selected_tests_passed": 10,
+  "status": "PASS_BOUNDED_STATIC_TOPOLOGY",
+  "sub_ng_pockets": 255
+}
