@@ -1,0 +1,50 @@
+{
+  "benchmark": {
+    "median_ratio": 1.0540605616507541,
+    "pairs_ns": [
+      [
+        14966597,
+        17524784
+      ],
+      [
+        10934073,
+        11312520
+      ],
+      [
+        10557308,
+        11128042
+      ],
+      [
+        14361313,
+        14579489
+      ],
+      [
+        11662458,
+        16335918
+      ]
+    ],
+    "peaks": [
+      234000,
+      248680
+    ],
+    "wins": 0
+  },
+  "decision": "NOT_ADOPTED",
+  "formal": "NOT_RUN",
+  "identical_science_runs": 2,
+  "next": "M267 E018",
+  "parent": "6d31221bfcb2c6d7d4821d5522d15a5c3212c1c0",
+  "parent_payloads_unchanged": 4390,
+  "science": {
+    "exact_scalar_checks": 37440,
+    "histories": 40,
+    "owner_transitions": 1440,
+    "peak_active_cells": 45,
+    "rejections": 5,
+    "transitions": 240
+  },
+  "scope": "T01/T05 one-level water/sediment remap only, carbon NOT_RUN",
+  "selected_tests": 28,
+  "status": "LOCAL_PASS_FIXTURE_PARTIAL_SCOPE",
+  "version": "M0R266-e017"
+}
