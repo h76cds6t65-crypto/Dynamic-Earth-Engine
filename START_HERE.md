@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M252（2026-12-13）
+依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M252。恢復須選取真正根目錄 SHA256SUMS.txt，不能誤用內嵌歷史證據清單；上一輪錯誤已保留。M252 增量 18377 bytes，SHA256 2aaeda706473978ef3103b3941a0e20ece6495e82c9880248d96408194c1c644，19 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在2972筆後核對2991筆及合併 SHA256 0dc7eae18f57b1fa8bafa9110a9d4ecf31f06ed684f0bf326dbd9a45c31575ff。E048 固定雙權威模組延遲循環 LOCAL_PASS_FIXTURE，完整排程 PARTIAL、formal NOT_RUN；3種策略、6世界、18提交、120拒絕觀察含18故障回滾、38選定回歸。下一步 M253 原始 E049 並行可重現，保留一般循環、完整封包及入口部署缺口。M34 正式基線不變。
+
 ## 最新恢復路徑：M251（2026-12-13）
 依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M251。M251 增量 123254 bytes，SHA256 e15c77858d9d85e80546729620f75291f263ea424b9b48b2e263d768897782d6，16 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2956筆後核對2972筆及合併 SHA256 67bdc02e02dd22219a812dbf5bd2494bf3149326767acac0ce1b7229c06582a5。E047 同一 native schema19 世界四帳本整合 LOCAL_CRITERION_PASS_FIXTURE，670項精確殘差核對、22次重送、50項選定回歸，formal NOT_RUN；下一步 M252 原始 E048 排程與依賴循環。保留 M250 完整入口部署/原封包持久化缺口，M34 正式基線不變。LATEST.json 的舊遞迴歷史改為固定舊 handoff 提交 9d6853192b9fdd27d903d21006075460aeee09d3 的 JSON 路徑引用，原歷史仍完整可讀，不影響封存鏈。
 
