@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M255（2026-12-13）
+依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M255。M255 增量15948 bytes，SHA256 b24bc2781089b1eb0734ac62c6294beb43724f8d93ccd233e0ff9d8cd1c996ec，18 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3029筆後核對3047筆及合併 SHA256 a77e3f4a3f050f778d980f9668c24331d969da3873178ef5609d6506db4668a8。E283 原生回執唯讀合成深時間映射 LOCAL_PASS_FIXTURE、完整原生深時間排程 PARTIAL、formal NOT_RUN；2世界、10提交與重送、232精確核對、92拒絕、39選定回歸。原生時鐘仍為0–2ms，不能冒稱宇宙演化；下一步 M256 原始 E284 相對框架精度，再 LC07。M34 正式基線不變。
+
 ## 最新恢復路徑：M254（2026-12-13）
 依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M254。M254 增量23975 bytes，SHA256 33aef583a05c41db715913c3bfe96fdad8002c44e44e81f36af476e473d8ead3，18 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3011筆後核對3029筆及合併 SHA256 35f5790634d5cdf774174ef3e8e4dca0753524faf85a6cf97c3c628f3da17db9。E281 有界歷史來源優先序 LOCAL_PASS_FIXTURE、完整語義及權威整合 PARTIAL、formal NOT_RUN；23映射含2新增F01、73原始來源核對、23雙向差異、276拒絕、21選定回歸。下一步 M255 原始 E283 深時間範圍及序列化；保留缺失獨立歷史封存及所有既有缺口。M34 正式基線不變。
 
