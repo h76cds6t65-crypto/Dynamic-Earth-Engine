@@ -1,0 +1,79 @@
+{
+  "barriers": 960,
+  "cases": 80,
+  "cost": {
+    "dense": {
+      "median_ratio": 0.9347579537598293,
+      "pairs_ns": [
+        {
+          "False": 20110048,
+          "True": 18998394
+        },
+        {
+          "False": 16626885,
+          "True": 15542113
+        },
+        {
+          "False": 17146685,
+          "True": 15580181
+        },
+        {
+          "False": 15071708,
+          "True": 15489316
+        },
+        {
+          "False": 15420497,
+          "True": 15091933
+        }
+      ],
+      "pass_screen": true,
+      "peak_bytes": [
+        8331364,
+        6451564
+      ],
+      "wins": 4
+    },
+    "sparse": {
+      "median_ratio": 0.5506023772213438,
+      "pairs_ns": [
+        {
+          "False": 5394167,
+          "True": 33869499
+        },
+        {
+          "False": 2936117,
+          "True": 1586587
+        },
+        {
+          "False": 3506402,
+          "True": 2111200
+        },
+        {
+          "False": 2816101,
+          "True": 1565937
+        },
+        {
+          "False": 2851219,
+          "True": 1616633
+        }
+      ],
+      "pass_screen": true,
+      "peak_bytes": [
+        469444,
+        361156
+      ],
+      "wins": 4
+    }
+  },
+  "limitations": "Declared discrete toy transfer law only; zero declared rate not unknown activity; no native integration, physical error control, durable restart, global speed or formal promotion.",
+  "new_tests": 4,
+  "parent": "43077d33e5f803025d953c2b6bacf556bc518394",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "receipts": 13534,
+  "residual_ng": 0,
+  "science_replays_equal": 2,
+  "selected_tests": 8,
+  "status": "BOUNDED_ACTIVITY_PASS_NOT_PROMOTED",
+  "zero_actual": 3082
+}
