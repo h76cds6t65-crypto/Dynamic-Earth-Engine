@@ -1,0 +1,55 @@
+{
+  "archives": 42,
+  "benchmark": {
+    "median_ratio": 0.21177844974556004,
+    "pairs_ns": [
+      [
+        31197197,
+        7370837
+      ],
+      [
+        29825504,
+        6316399
+      ],
+      [
+        30300698,
+        6152296
+      ],
+      [
+        30237584,
+        6410769
+      ],
+      [
+        30315781,
+        6118316
+      ]
+    ],
+    "peaks": [
+      9296,
+      7352
+    ],
+    "receipts": 800,
+    "wins": 5
+  },
+  "formal": "NOT_RUN",
+  "identical_science_runs": 2,
+  "max_reference_sediment_kg": 9.8104614290577e-18,
+  "max_reference_water_m3": 8.00217219210115e-17,
+  "next": "M268 original M0/M1 gap audit",
+  "parent": "f3e66bd9dc7d17ed4c0e49cb89f8c908c1070884",
+  "parent_payloads_unchanged": 4401,
+  "reference_cases": 6,
+  "science": {
+    "exact_or_state_checks": 40697,
+    "max_cfl": 0.029638481183300522,
+    "mixed_receipts": 2880,
+    "nonzero_mixed_receipts": 2832,
+    "rejections": 4,
+    "steps": 720
+  },
+  "scope": "Fixed mixed wet flat mesh, T03 numerical flux, passive sediment, no native authority",
+  "selected_tests": 23,
+  "status": "LOCAL_PASS_FIXTURE_PARTIAL_SCOPE",
+  "temporal_screens": 4,
+  "version": "M0R267-e018"
+}
