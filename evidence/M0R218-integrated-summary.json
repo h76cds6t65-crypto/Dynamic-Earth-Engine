@@ -1,0 +1,230 @@
+{
+  "allocation": [
+    60,
+    10,
+    30
+  ],
+  "cases": [
+    {
+      "commits": 12,
+      "domains": 4,
+      "signature": {
+        "history": [
+          [
+            "34ac75231480f474b8263a7a9a1cc3ada438bf039f1f8c3a532705fb35d45c52",
+            "f65b80b5cc616dfec51b5386d5ab74109e4c08049dc2220d2608a417c86812d6"
+          ],
+          [
+            "66f48dec5ae428f7956a19810d4a3b6aecdbe8149a6c765043012085efbd03dd",
+            "1c50508aac9332c0c289450647794adf051e7aa07503817d894f25e31def925c"
+          ],
+          [
+            "be65563f3bd1a726680c3a292839f1342bfdd50809843ed19cb554cb10fb055e",
+            "34fc5ea171c3bd3cad015970a5650a7741c36bfc405c0dfa147eeaa43db58aed"
+          ],
+          [
+            "1d33f6a1e0c88a46ff212b5af0b51b7cc427936ff0e8495dbe7f68ad17bfe2c8",
+            "20059d976696640e25c0c8dcd2ec5211efae2ab689fe1eea1bd88cbec9c2e0c7"
+          ]
+        ],
+        "output": [
+          "2eb5fdd518524585b71e5e8480f14daf6ead4d7f303e81fdb848365fd818aaf3",
+          "4b22388b8519b8303dfe8e1386f07816c05ff3246c5699a801863fb9c16ce9b9"
+        ]
+      },
+      "stages": 80,
+      "views": 9,
+      "water_per_domain": 2
+    },
+    {
+      "commits": 36,
+      "domains": 4,
+      "signature": {
+        "history": [
+          [
+            "eb51b3ce5434e082f78e0bd891ff283d3bd8665a2ede95dd00efcf7ae354d35e",
+            "3320d685f4e5322611f6d44abc8e99f1acfaeab4116be2663004ed3466934d18"
+          ],
+          [
+            "3ae521e54f5a9da6528fd5c304081e31071eccd1096522a6f0faebe6f66523c3",
+            "5b5d4f57476a088c56488b479bb6f3e9743b0fed9ced1921f05bcab7c5abc0d0"
+          ],
+          [
+            "ca292275330cb3351ba1e8f8ef187a593c4cf7c06233bf567b92830b210bc986",
+            "1eba09b6f9722c5b984df866d96da0fc09fda07eb22a5e7c15b17cee370ac6d5"
+          ],
+          [
+            "3df04d4f866b9f5510191fb4519d915bf7f04f27639ebd43a87033394180e49f",
+            "1204281e8a24a6021fd3b9bbe32f5b162d0eee6e64c9b44dba1ba1687c1ca4dd"
+          ]
+        ],
+        "output": [
+          "5de2e9d526dae14af56ec38d0870199043959ef3b0fddda7af354a632c176299",
+          "2ad17e28e31d926882afc26f26df5f9c5afce37f8936a1b55aa1ba889c24c2b7"
+        ]
+      },
+      "stages": 224,
+      "views": 9,
+      "water_per_domain": 8
+    },
+    {
+      "commits": 72,
+      "domains": 8,
+      "signature": {
+        "history": [
+          [
+            "eb51b3ce5434e082f78e0bd891ff283d3bd8665a2ede95dd00efcf7ae354d35e",
+            "3320d685f4e5322611f6d44abc8e99f1acfaeab4116be2663004ed3466934d18"
+          ],
+          [
+            "3ae521e54f5a9da6528fd5c304081e31071eccd1096522a6f0faebe6f66523c3",
+            "5b5d4f57476a088c56488b479bb6f3e9743b0fed9ced1921f05bcab7c5abc0d0"
+          ],
+          [
+            "ca292275330cb3351ba1e8f8ef187a593c4cf7c06233bf567b92830b210bc986",
+            "1eba09b6f9722c5b984df866d96da0fc09fda07eb22a5e7c15b17cee370ac6d5"
+          ],
+          [
+            "3df04d4f866b9f5510191fb4519d915bf7f04f27639ebd43a87033394180e49f",
+            "1204281e8a24a6021fd3b9bbe32f5b162d0eee6e64c9b44dba1ba1687c1ca4dd"
+          ],
+          [
+            "dbd42ef8cbe5875a85c10dd687bb6dbf3d105b380c4bb0402a5cb8e34ff0ea63",
+            "20ae6c1ff406083ccd41ce868dd55b5ac1734e375188618dc5c613854341f6ef"
+          ],
+          [
+            "ed1d7eca07ff06731bd15ae11a1fc558f03ba2aafd7668cd902da96a60b31d0e",
+            "5ddfbe2834583b82e5e261237830b558d122650b953d0815bfecddda2f8e533e"
+          ],
+          [
+            "408e2364788cf244f48142ee802ffa03ec16f1979688220a3e9688844ffb310d",
+            "453832d9d516f8632c6c02ef302d7a7011759905c662fdd07756d53379ab39c2"
+          ],
+          [
+            "85a32bcb5a06f61ff6de65854a1b26c10e41fb9afd35181de1d30be8dff4a181",
+            "5dba642822be14aad313f8828982825b9e30555d4d487d349d4a1ab60b0168e5"
+          ]
+        ],
+        "output": [
+          "f4c84507c7a94a7a023a1f33068f23d69b762df5088232640d8437fcc296e52d",
+          "67b6319953bad9badfbd0dcb7f6519e1a85653cc0d16bdcedcccd68fc2d32dff"
+        ]
+      },
+      "stages": 448,
+      "views": 9,
+      "water_per_domain": 8
+    }
+  ],
+  "commits": 120,
+  "cost": [
+    {
+      "comparisons": {
+        "joined_wire": {
+          "ratio": 1.0564069859284524,
+          "screen": false,
+          "wins": 1
+        },
+        "standard_joined": {
+          "ratio": 0.9220444251706591,
+          "screen": false,
+          "wins": 5
+        },
+        "standard_wire": {
+          "ratio": 0.9860438776090991,
+          "screen": false,
+          "wins": 3
+        }
+      },
+      "domains": 4,
+      "medians_ms": {
+        "joined": 363.591448,
+        "standard": 394.331811,
+        "wire": 380.318296
+      },
+      "peak_status": "NOT_COMPLETED_TIMEOUT",
+      "setup_share": 0.7002313767926367,
+      "water_per_domain": 2
+    },
+    {
+      "comparisons": {
+        "joined_wire": {
+          "ratio": 0.9788951663129345,
+          "screen": false,
+          "wins": 4
+        },
+        "standard_joined": {
+          "ratio": 0.952127933772215,
+          "screen": false,
+          "wins": 5
+        },
+        "standard_wire": {
+          "ratio": 0.9474802263027384,
+          "screen": false,
+          "wins": 5
+        }
+      },
+      "domains": 4,
+      "medians_ms": {
+        "joined": 857.649172,
+        "standard": 899.11407,
+        "wire": 827.983683
+      },
+      "peak_status": "NOT_COMPLETED_TIMEOUT",
+      "setup_share": 0.7274616117742838,
+      "water_per_domain": 8
+    },
+    {
+      "comparisons": {
+        "joined_wire": {
+          "ratio": 0.983918904960185,
+          "screen": false,
+          "wins": 3
+        },
+        "standard_joined": {
+          "ratio": 0.9792030151249994,
+          "screen": false,
+          "wins": 4
+        },
+        "standard_wire": {
+          "ratio": 0.9648904899643255,
+          "screen": false,
+          "wins": 4
+        }
+      },
+      "domains": 8,
+      "medians_ms": {
+        "joined": 1726.034128,
+        "standard": 1762.692824,
+        "wire": 1708.682635
+      },
+      "peak_status": "NOT_COMPLETED_TIMEOUT",
+      "setup_share": 0.7247788445663728,
+      "water_per_domain": 8
+    }
+  ],
+  "limits": "independent synthetic domains, no global atomic world; memory trace timeout; no formal admission",
+  "new_tests": 2,
+  "next": "M219",
+  "parent": "504a95299e1a3eba5094b35387e7886e497da6fe",
+  "raw_sha256": {
+    "evidence/M0R218-cost-4-2.json": "2a80c6950b3c07d935c41bda9f878134f876032febd4deffcc10062897c4ed52",
+    "evidence/M0R218-cost-4-8.json": "4ddd8f5ef93b8896b14d018a814106c4dc6f3cf78bf775e7da4d581a6ddbc26f",
+    "evidence/M0R218-cost-8-8-timeout.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/M0R218-cost-8-8.json": "3c1b8a24bcd9ff9b6e2531597ad794117ad47a55c3d729903c9d4d93d26482f9",
+    "evidence/M0R218-cost-timeout.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/M0R218-cost-timeout.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/M0R218-cost-timeout.txt": "eecbe7aad1a65da40f5da4ad81d968e36712febded396f0ebed67eb4c2d180cc",
+    "evidence/M0R218-initial-failure.stderr": "7fdd05fc4856d1793019dd2b38ed8f1e236b0f52f63e03d05fe33bbc60868750",
+    "evidence/M0R218-initial-failure.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/M0R218-replay.json": "abf9e7c4b60102f4dcb1010376e4dcea4f5f7ba647cd0c767df328b19c5b9a38",
+    "evidence/M0R218-replay.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/M0R218-science.json": "abf9e7c4b60102f4dcb1010376e4dcea4f5f7ba647cd0c767df328b19c5b9a38",
+    "evidence/M0R218-science.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/M0R218-tests.log": "c92089c4042e7f79b6439c94bcb0e25fe7ca2be728c103776563beaf5c6089ee"
+  },
+  "science_replays_equal": 2,
+  "selected_tests": 8,
+  "stages": 752,
+  "status": "BOUNDED_WORKFLOW_MATCH_COST_NOT_ADOPTED",
+  "views": 27
+}
