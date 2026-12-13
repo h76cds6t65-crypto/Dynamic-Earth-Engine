@@ -1,0 +1,77 @@
+{
+  "authority_boundaries": 48,
+  "commits": 44,
+  "exact_retries": 44,
+  "formal": "NOT_RUN",
+  "full_benchmark": "NOT_RUN",
+  "full_regression": "NOT_RUN",
+  "full_science_completed": 1,
+  "full_science_repeat": "TIMEOUT",
+  "modes": {
+    "demand": {
+      "authority_hash": "19c0ffad4abffcd0e29511cfac0653c27721341f8b010a3f37d7b25735d538b7",
+      "publications": 5,
+      "rejections": 10,
+      "residuals": 335,
+      "views": 9
+    },
+    "fixed": {
+      "authority_hash": "19c0ffad4abffcd0e29511cfac0653c27721341f8b010a3f37d7b25735d538b7",
+      "publications": 12,
+      "rejections": 24,
+      "residuals": 335,
+      "views": 12
+    },
+    "moving": {
+      "authority_hash": "19c0ffad4abffcd0e29511cfac0653c27721341f8b010a3f37d7b25735d538b7",
+      "publications": 12,
+      "rejections": 10,
+      "residuals": 335,
+      "views": 9
+    },
+    "none": {
+      "authority_hash": "19c0ffad4abffcd0e29511cfac0653c27721341f8b010a3f37d7b25735d538b7",
+      "publications": 0,
+      "rejections": 0,
+      "residuals": 335,
+      "views": 0
+    }
+  },
+  "moving_view_hash": "e1ad77d6bd7deb4833c04bab1bb85d3b98aa323546af1b85b3608a617563f9d7",
+  "negative_control_different": true,
+  "next": "E017 AMR refinement/coarsening",
+  "parent": "f109c6c0540841c824bf4ffdbde4cd7cf1ca977b",
+  "parent_payloads_unchanged": 4375,
+  "scope": "Synchronous diagnostic single civil schema19 authority per path; not deployed or actual camera scheduler.",
+  "selected_tests": 4,
+  "short_benchmark": {
+    "median_ratio": 0.8543605690423192,
+    "memory": "NOT_RUN",
+    "pairs_ns": [
+      [
+        1937217326,
+        1655082097
+      ],
+      [
+        1966862381,
+        1626205157
+      ],
+      [
+        1832679996,
+        1582756475
+      ],
+      [
+        1896255642,
+        1570184098
+      ],
+      [
+        2085459564,
+        1867463491
+      ]
+    ],
+    "queries": 2,
+    "wins": 5
+  },
+  "status": "LOCAL_PASS_FIXTURE_SINGLE_FULL_RUN_REPLAY_TIMEOUT",
+  "version": "M0R265-e016"
+}
