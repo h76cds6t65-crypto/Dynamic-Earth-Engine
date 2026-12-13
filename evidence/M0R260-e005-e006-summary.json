@@ -1,0 +1,63 @@
+{
+  "version": "M0R260-e005-e006",
+  "formal": "NOT_RUN",
+  "local_closed_E005": "PASS_FIXTURE",
+  "local_slope_E006": "PASS_FIXTURE",
+  "original_M1": "FAIL",
+  "original_relative_error": 0.15724904642722426,
+  "original_exports_kg": [
+    65.736230969114,
+    107.766397529105,
+    127.874548313755
+  ],
+  "half_step_exports_kg": [
+    103.593696255548,
+    126.796731628433
+  ],
+  "half_step_relative_error": 0.18299395477226899,
+  "delta_ng": {
+    "deposited": -95164138737,
+    "eroded": -38828274240522,
+    "final_suspension": -58841260886435,
+    "reconcile_export": 0,
+    "transport_export": 20108150784650
+  },
+  "cell_step_checks": 81700,
+  "closed_net_bed_change_ng": {
+    "r0c0": -23774327348070,
+    "r0c1": -1046495995656,
+    "r0c2": 46438263030
+  },
+  "closed_water_residual_ng": 0,
+  "closed_solid_residual_ng": 0,
+  "tests_passed": 47,
+  "science_replays": 2,
+  "benchmark": {
+    "pairs_ns": [
+      {
+        "False": 1264656408,
+        "True": 556991305
+      },
+      {
+        "True": 409795331,
+        "False": 837305926
+      },
+      {
+        "False": 895797641,
+        "True": 452143015
+      },
+      {
+        "True": 515438369,
+        "False": 962755950
+      },
+      {
+        "False": 1083891716,
+        "True": 530515070
+      }
+    ],
+    "median_ratio": 0.4894539391423857,
+    "wins": 5,
+    "scope": "audit membership index, not solver acceleration"
+  },
+  "scope": "isolated historical operator; not native coupled authority; failure remains"
+}

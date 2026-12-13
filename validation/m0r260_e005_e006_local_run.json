@@ -1,0 +1,23 @@
+{
+  "version": "M0R260-e005-e006",
+  "criteria": [
+    {
+      "id": "E005",
+      "status": "LOCAL_PASS_FIXTURE",
+      "formal": "NOT_RUN",
+      "evidence": "closed 1x3 exact water/solid balance"
+    },
+    {
+      "id": "E006",
+      "status": "LOCAL_PASS_FIXTURE",
+      "formal": "NOT_RUN",
+      "evidence": "first downhill transport, upstream erosion and downstream deposition"
+    }
+  ],
+  "original_coupled_convergence": {
+    "status": "FAIL",
+    "relative_error": 0.15724904642722426,
+    "threshold": 0.1
+  },
+  "summary": "evidence/M0R260-e005-e006-summary.json"
+}
