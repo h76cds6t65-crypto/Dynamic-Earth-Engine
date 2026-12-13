@@ -1,0 +1,92 @@
+{
+  "limitations": [
+    "initial fixture rejection retained",
+    "no inferred erosion, transport rate, total energy or momentum closure",
+    "no formal admission"
+  ],
+  "matched": {
+    "decision": "OPT_IN_REPEATED_GEOMETRY_ONLY",
+    "median_ratio": 0.909872829116917,
+    "pairs": [
+      [
+        0.0996983459999683,
+        0.05292770300002303
+      ],
+      [
+        0.053742882999813446,
+        0.048899188999939724
+      ],
+      [
+        0.05552750000015294,
+        0.04799002099980498
+      ],
+      [
+        0.05007068700001582,
+        0.049621640999930605
+      ],
+      [
+        0.05856772299989643,
+        0.05352747699998872
+      ]
+    ],
+    "peaks": [
+      806732,
+      810844
+    ],
+    "ratios": [
+      0.5308784460681009,
+      0.909872829116917,
+      0.864256827692095,
+      0.9910317587596695,
+      0.9139415749538936
+    ],
+    "wins": 5
+  },
+  "parent": "4ccdfc1dbfcd30590cc92d9c19ec7b327d3d97a0",
+  "parent_payloads": 3993,
+  "post_test_unchanged": 3993,
+  "raw_sha256": {
+    "commands.txt": "1b5d7b1df1e1480c114423d163b0a5b20ea79cb93ce6bd127a8ef34721a93a4c",
+    "cost.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cost.json": "30371b2f2fbd799085d64e00b4d8fbb5b0d3371b72beff549345082dffa04885",
+    "environment.txt": "696785a981cb1dc40ef74f1398dcaf1ea00ec39d9e2daa13047323e4ba206d4d",
+    "experiment_initial.py": "40f6a77d8dc5d85cfa858dbe5d21b64ba94bde9dfa87e090f0f5808956bf2aef",
+    "initial.err": "8349247971416fba23cdd4d324fd20cc843aa7a4eeb5b93a797ad40dea2445fd",
+    "initial.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "postcheck.log": "a142a44d45f50778c90e36749c2a3a8727c81c3b78523cc1875f3fa31926b136",
+    "restore.log": "9a50a02c270b8a7e77089304da08eb2a2a275ef24acbee8958f4d06171821888",
+    "restore.py": "f27a0a7165193c603e7bf4e55d133e7a80e4579180f40e559f8921f3d5d6a270",
+    "science1.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science1.json": "541a5eb1f57689a105d7c40793871870b4927b64da08e49d7ed9d6bd7636e456",
+    "science2.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science2.json": "541a5eb1f57689a105d7c40793871870b4927b64da08e49d7ed9d6bd7636e456",
+    "tests.log": "561e93a970d9a266081b3d831bfc78250f4f2b6119ac44ffcfb9082bf6fd600c"
+  },
+  "science": {
+    "cases": 600,
+    "datum_checks": 600,
+    "endpoints": 1200,
+    "energy_checks": 1200,
+    "exhaustive_allocations": 21194,
+    "max_gap_J": "715148999973513/100000000000000000",
+    "max_stage_quantum_mm": "1/1000000",
+    "negative_delta": 173,
+    "neighbor_checks": 2400,
+    "positive_delta": 245,
+    "positive_unadjusted_gap": 457,
+    "rejects": 8,
+    "zero_delta": 182,
+    "zero_surface_endpoints": 0,
+    "zero_unadjusted_gap": 143
+  },
+  "science_replays_equal": true,
+  "scope": "two fully submerged connected columns, fixed porosity/same solid, imposed pore-water co-transfer; not coupled dynamics",
+  "status": "PASS_BOUNDED_SATURATED_STATIC_ONLY",
+  "tests": {
+    "historical": 13,
+    "new": 6,
+    "passed": 19,
+    "selected": 19
+  },
+  "version": "M0R245-saturated"
+}
