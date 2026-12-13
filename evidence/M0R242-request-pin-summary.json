@@ -1,0 +1,88 @@
+{
+  "all_rejections": 39,
+  "barriers": 6,
+  "cost": {
+    "adopted": true,
+    "median_ratio": 0.08471501641980177,
+    "pairs_ns": [
+      {
+        "False": 274122265,
+        "True": 23725397
+      },
+      {
+        "False": 266005343,
+        "True": 22534647
+      },
+      {
+        "False": 286893757,
+        "True": 23205073
+      },
+      {
+        "False": 269207424,
+        "True": 22199384
+      },
+      {
+        "False": 267873607,
+        "True": 24603187
+      }
+    ],
+    "peak_bytes": [
+      1442183,
+      941414
+    ],
+    "wins": 5
+  },
+  "decision": "OPT_IN_QUIESCENT_BATCH_ONLY",
+  "domains": [
+    2,
+    4
+  ],
+  "formal_gates": "unchanged, no full suite, no activation",
+  "new_tests": 5,
+  "old_audit_counterexamples": [
+    {
+      "domains": 2,
+      "kind": "rename",
+      "result": "external request ownership mismatch"
+    },
+    {
+      "domains": 2,
+      "kind": "swap",
+      "result": "external request ownership mismatch"
+    },
+    {
+      "domains": 2,
+      "kind": "reconstructed",
+      "result": "external request ownership mismatch"
+    },
+    {
+      "domains": 4,
+      "kind": "rename",
+      "result": "external request ownership mismatch"
+    },
+    {
+      "domains": 4,
+      "kind": "swap",
+      "result": "external request ownership mismatch"
+    },
+    {
+      "domains": 4,
+      "kind": "reconstructed",
+      "result": "external request ownership mismatch"
+    }
+  ],
+  "other_rejections": 33,
+  "parent": "d08ba49a189e4c59a2999e3b6b6a97c0f86a9d72",
+  "parent_archives": 17,
+  "parent_payloads": 3944,
+  "parent_unchanged": 3944,
+  "process_exits": 5,
+  "read_observations": 28,
+  "reference_histories": 2,
+  "reference_native_commits": 18,
+  "science_replays": 2,
+  "science_sha256": "19f4fca53972d7a98bfe9785f8a22c147a1dd400f6ac37075924539c9b68c4dd",
+  "scope": "trusted external complete ordered IDs, publication pin, quiescent exclusive local store; no authentication or distributed atomicity",
+  "selected_tests": 17,
+  "version": "M0R242-request-pin"
+}
