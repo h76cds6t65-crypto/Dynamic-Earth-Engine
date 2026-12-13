@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M243（2026-12-13）
+依 LATEST.json 最新封存鏈核對 M34、M226 和 M227–M243。M243 增量 51105 bytes，SHA256 b45e6f8940094921fdc9a814824393a43d7566ee8ea3d9dee6fc63ed5aac5588，15 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2783筆後核對2798筆及合併 SHA256 ab644a08040da13cb5089fba3aa8a37cfcb390210683403103e70ddc07dc3480。下一步 M244，M34 正式基線不變。
+
 ## 最新恢復路徑：M242（2026-12-13）
 依 LATEST.json 最新封存鏈核對 M34、M226 和 M227–M242。M242 增量 192965 bytes，SHA256 6333d50896289b048dcd52afd530e2ad3333bfea89202a6470b758c1c0a3e3a9，17 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2766筆後核對2783筆及合併 SHA256 f510a8ee617bee47ef957f367f89d6729faa95a528cd5705ab0ea4aff7095d7a。下一步 M243，M34 正式基線不變。
 
