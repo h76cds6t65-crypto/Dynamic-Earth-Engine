@@ -1,0 +1,16 @@
+{
+  "id": "E013",
+  "status": "LOCAL_CRITERION_PASS_FIXTURE",
+  "formal": "NOT_RUN",
+  "protocol": "docs/m0r262_e013_protocol.md",
+  "summary": "evidence/M0R262-e013-summary.json",
+  "tolerances": {
+    "m": 1e-07,
+    "rad": 1e-07,
+    "basis": 1e-14
+  },
+  "checks": 656,
+  "rejections": 7,
+  "tests": 42,
+  "independent_host": "BLOCKED"
+}

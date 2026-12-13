@@ -1,0 +1,209 @@
+{
+  "benchmark": {
+    "median_paired_ratio": 0.6088049418577423,
+    "peaks_bytes": [
+      209648,
+      219240
+    ],
+    "queries": 1440,
+    "scope": "fixed validated pair reuse only, setup included; no engine speed claim",
+    "times_ns": [
+      {
+        "False": 28385830,
+        "True": 17363247
+      },
+      {
+        "False": 34042322,
+        "True": 17945437
+      },
+      {
+        "False": 33770733,
+        "True": 17928194
+      },
+      {
+        "False": 28291385,
+        "True": 17223935
+      },
+      {
+        "False": 21203840,
+        "True": 17982642
+      }
+    ],
+    "wins": 5
+  },
+  "formal_status": "NOT_RUN",
+  "limitations": [
+    "nominal reference ellipsoid only",
+    "no independent host or surveyed points",
+    "no authoritative ECEF/cosmic bridge",
+    "PROJ network disabled, not OS isolation",
+    "optional prepared pair not installed"
+  ],
+  "local_status": "LOCAL_CRITERION_PASS_FIXTURE",
+  "new_tests": 3,
+  "next": "E014",
+  "original_ids": [
+    "E013"
+  ],
+  "parent_archives": 37,
+  "parent_payloads": 4332,
+  "postcheck_unchanged": 4332,
+  "science": {
+    "checks": {
+      "basis_dot": 144,
+      "direction_rad": 48,
+      "ecef": 72,
+      "handedness": 16,
+      "origin": 16,
+      "reference_roundtrip": 72,
+      "source_chord": 72,
+      "source_roundtrip": 72,
+      "target_chord": 72,
+      "target_enu": 72
+    },
+    "max_errors": {
+      "basis_dot": 1.1102230246251565e-16,
+      "direction_rad": 3.8294059193731e-11,
+      "ecef": 9.313225746154785e-10,
+      "handedness": 1.1102230246251565e-16,
+      "origin": 3.9186209248144716e-10,
+      "reference_roundtrip": 1.2946215315057241e-09,
+      "source_chord": 3.774477761592232e-10,
+      "source_roundtrip": 3.817901550462466e-10,
+      "target_chord": 7.275957614183426e-12,
+      "target_enu": 9.171756687464949e-10
+    },
+    "network_enabled": false,
+    "pairs": [
+      {
+        "anchors": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.1,
+            10.0
+          ]
+        ],
+        "samples": 9
+      },
+      {
+        "anchors": [
+          [
+            45.0,
+            45.0,
+            100.0
+          ],
+          [
+            45.05,
+            45.1,
+            130.0
+          ]
+        ],
+        "samples": 9
+      },
+      {
+        "anchors": [
+          [
+            22.75,
+            121.1,
+            25.0
+          ],
+          [
+            22.8,
+            121.15,
+            50.0
+          ]
+        ],
+        "samples": 9
+      },
+      {
+        "anchors": [
+          [
+            89.9,
+            30.0,
+            0.0
+          ],
+          [
+            89.95,
+            120.0,
+            0.0
+          ]
+        ],
+        "samples": 9
+      },
+      {
+        "anchors": [
+          [
+            -89.9,
+            -60.0,
+            -100.0
+          ],
+          [
+            -89.95,
+            -150.0,
+            -50.0
+          ]
+        ],
+        "samples": 9
+      },
+      {
+        "anchors": [
+          [
+            10.0,
+            179.99,
+            20.0
+          ],
+          [
+            10.0,
+            -179.99,
+            25.0
+          ]
+        ],
+        "samples": 9
+      },
+      {
+        "anchors": [
+          [
+            90.0,
+            0.0,
+            0.0
+          ],
+          [
+            90.0,
+            90.0,
+            0.0
+          ]
+        ],
+        "samples": 9
+      },
+      {
+        "anchors": [
+          [
+            -90.0,
+            -180.0,
+            0.0
+          ],
+          [
+            -90.0,
+            -90.0,
+            0.0
+          ]
+        ],
+        "samples": 9
+      }
+    ],
+    "proj": "9.5.1",
+    "pyproj": "3.7.2",
+    "rejections": 7,
+    "scope": "nominal WGS84, same-host independent numerical PROJ path",
+    "total_checks": 656
+  },
+  "science_replays": 2,
+  "science_sha256": "f8f500a9770f8b6e93cd43c58a37af873eb10240d992025b6092074d42452a96",
+  "selected_tests": 42,
+  "version": "M0R262-e013"
+}
