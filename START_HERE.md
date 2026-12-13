@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M258（2026-12-13）
+依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M258。M258 增量18450 bytes，SHA256 3f690f7f034dd990aa69ce8fb7060667787a307b621b67283669f3c9ae993d90，15 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3086筆後核對3101筆及合併 SHA256 63bba89a001eddcc58491909619fc83bcc88c66c51e7c7cc07d9056c87942803。E002/E003 原生固定地形與指定海面 LOCAL_CRITERIA_PASS_FIXTURE、formal NOT_RUN；2世界、18提交與重送、194精確核對、8拒絕、32選定回歸。合成開通道僅純海域遮罩；未取得權威地形編輯或完整海洋水量耦合。下一步 M259 原始 E004 全球格網面積，保留 M1 原 FAIL 及 M0 缺口。M34 正式基線不變。
+
 ## 最新恢復路徑：M257（2026-12-13）
 依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M257。M257 增量19533 bytes，SHA256 225a2482d6cc49b472afd83aa5b642f54bfc4f010de284af184219120fc7b842，20 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3066筆後核對3086筆及合併 SHA256 7fcc68f7ea26df9ad8c25b984362a97e5ee17c10ec0c62ea8d7d2e9054cd2a65。LC07 本機核心 socket syscall 拒絕及低資源 LOCAL_PASS_FIXTURE、獨立主機 BLOCKED、formal NOT_RUN；4配置、每配置7核心探針、單CPU/128MiB位址空間、21選定回歸。未取得完整網路命名空間或獨立主機，下一步 M258 原始 M1 E002/E003 海洋連通與單調性，保留 M1 原 FAIL 及所有 M0 缺口。M34 正式基線不變。
 
