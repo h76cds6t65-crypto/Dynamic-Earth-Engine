@@ -1,0 +1,46 @@
+{
+  "full_trial": "TIMEOUT",
+  "latest_verified": "M0R-34-alpha1",
+  "max_depth_mae": 0.00030577856909422274,
+  "max_residual": 1.3877787807814457e-15,
+  "min_h": 0.99949321360701,
+  "next": "M231 conditional distinct dry/water control",
+  "passed_sequences": 8,
+  "quadrature_max": 1.828629804245807e-07,
+  "reference_cache": {
+    "adopt": true,
+    "median_ratio": 0.37104283720823705,
+    "pairs": [
+      [
+        0.006105467999987013,
+        0.0023225169999250284
+      ],
+      [
+        0.005074362000073052,
+        0.0018658980000054726
+      ],
+      [
+        0.005000460000019302,
+        0.0018823020000127144
+      ],
+      [
+        0.004954780999923969,
+        0.0018384359999572553
+      ],
+      [
+        0.005261194000013347,
+        0.0019301739999946221
+      ]
+    ],
+    "peaks": [
+      1845552,
+      186160
+    ],
+    "wins": 5
+  },
+  "runs": 24,
+  "science_sha256": "315652d18abe6768c75d602e7fa6d178b52ecee8ba123c07d5f3ed755913f48d",
+  "selected_tests_passed": 8,
+  "status": "PASS_BOUNDED_SMALL_FULL_TIMEOUT",
+  "steps": 56
+}
