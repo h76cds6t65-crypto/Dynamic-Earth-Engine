@@ -1,0 +1,119 @@
+{
+  "fixture": {
+    "allocated_g": 100000000,
+    "conflict_rejections": 3,
+    "crash_exits": 7,
+    "exact_prefixes": 6,
+    "final_hashes": {
+      "checkpoints": "72ab08e675f86007aff89ffc817d395d7cc122ca195b9dd1584c7ea5deb5c2ca",
+      "journal": "9ba63e1951191d46bee7893784774bc67fa95a2e81c861994e325c3ee16bf9b0",
+      "outbox": "46bbaa2db3dfabbc5c50386d54fcd325e89a0eab4833b382b3695e2a96d491c2",
+      "state": "c328725f0adc78e19b823b37c1efc06bf8a39b791e7edd5843248ec6bfba74d4"
+    },
+    "inbox_hash": "fe6363a626248656897da413b3f09f5f221ad65b05d0479fc94cbabfa534bfc2",
+    "inbox_rows": 3,
+    "overcommit": "flux exceeds unreserved inventory",
+    "recover_copy_equal": true,
+    "residual_g": 0,
+    "retries": 3,
+    "stale_rejections": 3
+  },
+  "formal_E": {
+    "NOT_RUN": 331
+  },
+  "formal_PLAY": {
+    "NOT_RUN": 13
+  },
+  "formal_gate_changes": 0,
+  "limitations": [
+    "M219 prior scopes not reclassified by this run",
+    "authorization and independent LC07 host remain open",
+    "native transaction fixture, not physical multi-module world",
+    "no full regression suite",
+    "original execution environment not separately captured",
+    "unclosed SQLite connection ResourceWarning in selected regression; origin not established; investigate"
+  ],
+  "local_scope": {
+    "E009": "PASS_FIXTURE",
+    "E010": "PASS_FIXTURE",
+    "E088": "PASS_FIXTURE",
+    "E290": "PASS_FIXTURE",
+    "E291": "PASS_FIXTURE"
+  },
+  "matched": {
+    "adopt": true,
+    "median_ratio": 0.4900687511603149,
+    "pairs_ns": [
+      {
+        "False": 1374015695,
+        "True": 726373000
+      },
+      {
+        "False": 1363240565,
+        "True": 738584633
+      },
+      {
+        "False": 1446794782,
+        "True": 709028912
+      },
+      {
+        "False": 1479322759,
+        "True": 703736524
+      },
+      {
+        "False": 1533881895,
+        "True": 697150665
+      }
+    ],
+    "peaks": [
+      9601846,
+      8409345
+    ],
+    "scope": "quiescent evidence snapshot only; no native speedup",
+    "wins": 5
+  },
+  "open_prerequisites": 44,
+  "parent": "e1d70e07e833a1cc17e8e39dc8d46e717184a692",
+  "parent_archives": 23,
+  "parent_payloads": 4055,
+  "post_test_unchanged": 4055,
+  "raw_sha256": {
+    "validation/M0R248/cost.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "validation/M0R248/cost.json": "87ecfbc427c469f418a5cd860b6a4a84e6c92d22b25ea45c66c6352a2a106969",
+    "validation/M0R248/postcheck.log": "0b4ec770ea4ce02b257eae0724156216ffbeba6ac74af63ad3c661208e661958",
+    "validation/M0R248/reproduction.txt": "34eeab6cb775c97c89929556e1e48511403349f9a471ed4dc6672cea893c8284",
+    "validation/M0R248/restore.log": "804a22d82dd6b56f7936960305f924a48bb67a5e8a03cc0ea363380504b5c907",
+    "validation/M0R248/restore.py": "b8e2a42d10cc6985b36f4a480f216cc24b48db03e9ff0873e73276050bec4332",
+    "validation/M0R248/science1.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "validation/M0R248/science1.json": "07bf9f0d879f9e02024613c027cdeefde71ca6e4f57c464b95e25dd433ac2327",
+    "validation/M0R248/science2.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "validation/M0R248/science2.json": "07bf9f0d879f9e02024613c027cdeefde71ca6e4f57c464b95e25dd433ac2327",
+    "validation/M0R248/tests.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "validation/M0R248/tests.log": "e1303e5f52059f2b12dd9f2d5ad396aed7fa123b07c249d4033530d88dbc7764"
+  },
+  "science_replays_equal": true,
+  "status": "LOCAL_PASS_FIXTURE_5_FORMAL_NOT_RUN",
+  "tests": {
+    "duration_s": 42.061,
+    "historical": 110,
+    "modules": [
+      "test_lc07_reproduce",
+      "test_m0r223_common_time",
+      "test_m0r246_contract",
+      "test_m0r247_e088",
+      "test_m0r248_integration",
+      "test_m0r_civil_partition",
+      "test_m0r_deep_frame",
+      "test_m0r_frame_mapping",
+      "test_m0r_historical_precedence",
+      "test_m0r_lease_envelope",
+      "test_m0r_owner",
+      "test_m0r_recovery",
+      "test_m3c_admission"
+    ],
+    "new": 2,
+    "passed": 112,
+    "resource_warning": "unclosed SQLite connection; allocation origin unknown",
+    "scope": "selected, not full suite"
+  }
+}

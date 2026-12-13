@@ -1,0 +1,271 @@
+{
+  "formal_changes": 0,
+  "gate_review": [
+    {
+      "category": "transaction",
+      "formal_status": "NOT_RUN",
+      "id": "E009",
+      "local_disposition": "PASS_FIXTURE",
+      "next": "authorized registration and independent environment review; no wider scope claim",
+      "prior_scope": "M01/M152/M166/M212 show bounded transaction, retries and process exits; batch atomic boundaries differ; current original full lease/crash fixture, independent clean host and owner/tolerance signoff remain."
+    },
+    {
+      "category": "transaction",
+      "formal_status": "NOT_RUN",
+      "id": "E010",
+      "local_disposition": "PASS_FIXTURE",
+      "next": "authorized registration and independent environment review; no wider scope claim",
+      "prior_scope": "M01/M152/M166/M212 show bounded transaction, retries and process exits; batch atomic boundaries differ; current original full lease/crash fixture, independent clean host and owner/tolerance signoff remain."
+    },
+    {
+      "category": "transaction",
+      "formal_status": "NOT_RUN",
+      "id": "E290",
+      "local_disposition": "PASS_FIXTURE",
+      "next": "authorized registration and independent environment review; no wider scope claim",
+      "prior_scope": "M01/M152/M166/M212 show bounded transaction, retries and process exits; batch atomic boundaries differ; current original full lease/crash fixture, independent clean host and owner/tolerance signoff remain."
+    },
+    {
+      "category": "transaction",
+      "formal_status": "NOT_RUN",
+      "id": "E291",
+      "local_disposition": "PASS_FIXTURE",
+      "next": "authorized registration and independent environment review; no wider scope claim",
+      "prior_scope": "M01/M152/M166/M212 show bounded transaction, retries and process exits; batch atomic boundaries differ; current original full lease/crash fixture, independent clean host and owner/tolerance signoff remain."
+    },
+    {
+      "category": "ownership",
+      "formal_status": "NOT_RUN",
+      "id": "E041",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M02/M149 isolated registry and M17/M19 inventory, M159 declared native binding; arbitrary competing modules, field units/versions and runtime ownership acceptance not established."
+    },
+    {
+      "category": "ownership",
+      "formal_status": "NOT_RUN",
+      "id": "E046",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M02/M149 isolated registry and M17/M19 inventory, M159 declared native binding; arbitrary competing modules, field units/versions and runtime ownership acceptance not established."
+    },
+    {
+      "category": "ownership",
+      "formal_status": "NOT_RUN",
+      "id": "E282",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M02/M149 isolated registry and M17/M19 inventory, M159 declared native binding; arbitrary competing modules, field units/versions and runtime ownership acceptance not established."
+    },
+    {
+      "category": "cross-ledger",
+      "formal_status": "NOT_RUN",
+      "id": "E047",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M18 staged CIV/HYD/MAP/trade and M166 bounded native water/biomass receipts; original simultaneous food/population/goods/natural all-ledger fixture and authority not established."
+    },
+    {
+      "category": "scheduler",
+      "formal_status": "NOT_RUN",
+      "id": "E048",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M149 DAG rejection and M148/M217 declared scheduling, no arbitrary cycle delay/iteration policy or authoritative common-world physical time."
+    },
+    {
+      "category": "parallel",
+      "formal_status": "NOT_RUN",
+      "id": "E049",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M10/M20 bounded partitioned hydraulic/CIV execution; original cross-module thread/partition/seed equivalence still requires registered fixture and independent host."
+    },
+    {
+      "category": "resource",
+      "formal_status": "NOT_RUN",
+      "id": "E088",
+      "local_disposition": "PASS_FIXTURE",
+      "next": "authorized registration and independent environment review; no wider scope claim",
+      "prior_scope": "M02 abstract stock and M164 finite biomass illustrate bounded competition, not the original 100t/130t contention fixture."
+    },
+    {
+      "category": "spec",
+      "formal_status": "NOT_RUN",
+      "id": "E281",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M06/M11 archive-backed precedence candidate; not formal integration-wide conflict acceptance, original authority rule remains."
+    },
+    {
+      "category": "clock",
+      "formal_status": "NOT_RUN",
+      "id": "E283",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M07/M22 exact billion-year millisecond distinction with SQLite reopen and mapped stamp; native shared deep-time clock and formal registered save/load acceptance remain unverified."
+    },
+    {
+      "category": "frame",
+      "formal_status": "NOT_RUN",
+      "id": "E284",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M07 exact rational nested moving/rotating snapshot positions/velocities (36 frame pairs, 1cm at 10^25m), M22 static WGS84 mapping; no native continuous frame integration or formal registered original acceptance."
+    },
+    {
+      "category": "environment",
+      "formal_status": "NOT_RUN",
+      "id": "LC07",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M21 same-host clean subprocess and M205 installed package reproducibility; independent clean host, low-spec/no-network scope unverified."
+    },
+    {
+      "category": "coast",
+      "formal_status": "NOT_RUN",
+      "id": "E002",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M08 coastal ownership and M29 snapshots, M69/M70 display geometry; prescribed sea level is not coupled mass closure; original current fixture and registered thresholds still required."
+    },
+    {
+      "category": "coast",
+      "formal_status": "NOT_RUN",
+      "id": "E003",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M08 coastal ownership and M29 snapshots, M69/M70 display geometry; prescribed sea level is not coupled mass closure; original current fixture and registered thresholds still required."
+    },
+    {
+      "category": "geodesy",
+      "formal_status": "NOT_RUN",
+      "id": "E004",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M77 nominal sphere area and M135 spherical supports, not reference ellipsoid or physical grid area."
+    },
+    {
+      "category": "water-sediment",
+      "formal_status": "NOT_RUN",
+      "id": "E005",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M23 original baseline reproduced, M28 failure, M128 static balance, M211 q only, M216 finite pore controls; original coupled coastal refinement 15.7249% >10%, no native water/solid/morphology convergence or field admission."
+    },
+    {
+      "category": "water-sediment",
+      "formal_status": "NOT_RUN",
+      "id": "E006",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M23 original baseline reproduced, M28 failure, M128 static balance, M211 q only, M216 finite pore controls; original coupled coastal refinement 15.7249% >10%, no native water/solid/morphology convergence or field admission."
+    },
+    {
+      "category": "geodesy",
+      "formal_status": "NOT_RUN",
+      "id": "E013",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M22 WGS84 nominal ellipsoid analytic/local roundtrip controls include high latitudes, poles and date line; external realization, full inverse geodetic coordinates and formal registered acceptance remain unverified. M77 nominal globe not ellipsoid authority."
+    },
+    {
+      "category": "geodesy",
+      "formal_status": "NOT_RUN",
+      "id": "E014",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M77 closed lat/lon nominal sphere, M206/M214 rotated support; no six-face adjacency/area/vector conservation."
+    },
+    {
+      "category": "projection",
+      "formal_status": "NOT_RUN",
+      "id": "E015",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M79 global-local and M214 versioned declaration; full original sphere/plane interactive ID/time/position and error acceptance unrun."
+    },
+    {
+      "category": "camera",
+      "formal_status": "NOT_RUN",
+      "id": "E016",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M187 replay and M195/M217 bounded observations/declared transfers; no full authoritative autonomous physical camera-path fixture."
+    },
+    {
+      "category": "AMR",
+      "formal_status": "NOT_RUN",
+      "id": "E017",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M93 prescribed remap, M90 T04 axial failure, M81 temporal failure, M86 schema19 incompatible; no autonomous AMR, carbon/solid/water full conservation and unequal-time reflux."
+    },
+    {
+      "category": "AMR",
+      "formal_status": "NOT_RUN",
+      "id": "E018",
+      "local_disposition": "EXISTING_EVIDENCE_REQUIRES_SCOPE_REVIEW",
+      "next": "reuse original scoped evidence; direct native fixture if compatible",
+      "prior_scope": "M93 prescribed remap, M90 T04 axial failure, M81 temporal failure, M86 schema19 incompatible; no autonomous AMR, carbon/solid/water full conservation and unequal-time reflux."
+    }
+  ],
+  "limitations": [
+    "M219 prior scopes not reclassified by this run",
+    "authorization and independent LC07 host remain open",
+    "native transaction fixture, not physical multi-module world",
+    "no full regression suite",
+    "original execution environment not separately captured",
+    "unclosed SQLite connection ResourceWarning in selected regression; origin not established; investigate"
+  ],
+  "local_results": {
+    "E009": {
+      "evidence": "validation/M0R248/science1.json",
+      "formal_status": "NOT_RUN",
+      "id": "E009",
+      "local_status": "PASS_FIXTURE",
+      "original_condition": "重送不重複計帳，失敗可回復",
+      "scope": "M248 native schema19 100t/130t integrated resource and transaction recovery fixture only"
+    },
+    "E010": {
+      "evidence": "validation/M0R248/science1.json",
+      "formal_status": "NOT_RUN",
+      "id": "E010",
+      "local_status": "PASS_FIXTURE",
+      "original_condition": "連續與中斷恢復結果在約定容差內",
+      "scope": "M248 native schema19 100t/130t integrated resource and transaction recovery fixture only"
+    },
+    "E088": {
+      "evidence": "validation/M0R248/science1.json",
+      "formal_status": "NOT_RUN",
+      "id": "E088",
+      "local_status": "PASS_FIXTURE",
+      "original_condition": "100 噸庫存對 130 噸需求，分配總量不超庫存",
+      "scope": "M248 native schema19 100t/130t integrated resource and transaction recovery fixture only"
+    },
+    "E290": {
+      "evidence": "validation/M0R248/science1.json",
+      "formal_status": "NOT_RUN",
+      "id": "E290",
+      "local_status": "PASS_FIXTURE",
+      "original_condition": "同payload回舊結果；衝突拒絕、庫存不重扣",
+      "scope": "M248 native schema19 100t/130t integrated resource and transaction recovery fixture only"
+    },
+    "E291": {
+      "evidence": "validation/M0R248/science1.json",
+      "formal_status": "NOT_RUN",
+      "id": "E291",
+      "local_status": "PASS_FIXTURE",
+      "original_condition": "僅一次有效交易；過期lease拒絕；恢復回執可重送",
+      "scope": "M248 native schema19 100t/130t integrated resource and transaction recovery fixture only"
+    }
+  },
+  "next": [
+    "E041",
+    "E046",
+    "E282"
+  ],
+  "original_register_sha256": "41a29935948314365e7278c13ce7c5a9d9a788f6472fedac03acd5e01eee6a54",
+  "parent": "e1d70e07e833a1cc17e8e39dc8d46e717184a692",
+  "protocol": "docs/m0r248_integration_protocol.md"
+}
