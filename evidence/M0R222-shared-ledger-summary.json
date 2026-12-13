@@ -1,0 +1,63 @@
+{
+  "cost": {
+    "adopt_opt_in": true,
+    "median_ratio": 0.9105609777117675,
+    "pairs": [
+      [
+        338394605,
+        273134607
+      ],
+      [
+        312717933,
+        257555894
+      ],
+      [
+        289710904,
+        263799444
+      ],
+      [
+        281805857,
+        258952820
+      ],
+      [
+        282856277,
+        265025302
+      ]
+    ],
+    "peak_bytes": [
+      536936,
+      529392
+    ],
+    "wins": 5
+  },
+  "matched": {
+    "cases": 240,
+    "dry_children": 48,
+    "hetero_noncommuting": 96,
+    "nonzero_faces": 704,
+    "uniform": 120,
+    "water_solid_residual": 0
+  },
+  "raw_sha256": {
+    "cost.json": "7f410a4dfad762ff54b78e39bcee9d550485f24d47c46e913b0185de32847db8",
+    "initial.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "initial_science.json": "715533035bd8cdd9df1d7133137bccb3307d144e4a9ffce77bc56534b14a77c5",
+    "initial_source.py": "3a031d08de71294b8d21f3f7911726da1ed92d9e5a3e0a55a43e6bef378c7887",
+    "replay.json": "715533035bd8cdd9df1d7133137bccb3307d144e4a9ffce77bc56534b14a77c5",
+    "science.json": "715533035bd8cdd9df1d7133137bccb3307d144e4a9ffce77bc56534b14a77c5",
+    "tests.log": "a391c341bc9513e60f142d2b09d90959f1123b95ac1565588853aa8e4099857d"
+  },
+  "rejections": [
+    "donor budget",
+    "donor budget",
+    "wall water",
+    "water mismatch"
+  ],
+  "science_replays_equal": 2,
+  "screen": "BOUNDED_PRESCRIBED_LEDGER_PASS_HETEROGENEOUS_NONCOMMUTATION",
+  "tests": {
+    "full_suite": false,
+    "new": 4,
+    "passed": 33
+  }
+}
