@@ -1,0 +1,20 @@
+{
+  "ids": [
+    "E281"
+  ],
+  "status": "LOCAL_PASS_FIXTURE_PARTIAL_SCOPE",
+  "formal": "NOT_RUN",
+  "parent": "34cfaa7187616a977accad3cac54f3ba85876e56",
+  "rules": 23,
+  "new_f01": 2,
+  "source_checks": 73,
+  "bidirectional_diffs": 23,
+  "rejections": 276,
+  "tests": 21,
+  "limitations": [
+    "bounded reading-entry engineering correspondence",
+    "no automatic semantic or scientific authority resolution",
+    "missing v0.03\u20130.09 independent archives",
+    "no independent reviewer or formal admission"
+  ]
+}
