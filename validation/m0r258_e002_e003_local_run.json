@@ -1,0 +1,253 @@
+{
+  "benchmark": {
+    "cells": 400,
+    "exact": true,
+    "levels": 121,
+    "median_ratio": 0.16799097445125166,
+    "pairs": [
+      {
+        "new": 2356632,
+        "old": 14679552
+      },
+      {
+        "new": 3455538,
+        "old": 14652019
+      },
+      {
+        "new": 7529263,
+        "old": 22611351
+      },
+      {
+        "new": 4666459,
+        "old": 27778034
+      },
+      {
+        "new": 2727148,
+        "old": 29545538
+      }
+    ],
+    "peaks": [
+      209752,
+      164288
+    ],
+    "wins": 5
+  },
+  "formal": {
+    "E002": "NOT_RUN",
+    "E003": "NOT_RUN"
+  },
+  "initial_failure": "wrong MAP patch intercepted historical replay; corrected to new level 2002; log retained",
+  "limits": [
+    "prescribed sea level",
+    "same-level terrain edit pure mask only",
+    "independent host not run",
+    "full coupled ocean/shore not validated"
+  ],
+  "local": {
+    "E002": "LOCAL_CRITERION_PASS_FIXTURE",
+    "E003": "LOCAL_CRITERION_PASS_FIXTURE"
+  },
+  "original_m1_sediment_fail_percent": 15.7249046,
+  "parent": "e00a3a1ab64938f40973d98593c20ad7ba447608",
+  "parent_archives": 33,
+  "parent_payloads": 4264,
+  "post_test_unchanged": 4264,
+  "science": {
+    "checks": 194,
+    "commits": 18,
+    "recovery_copies": 2,
+    "rejections": 8,
+    "reopens": 2,
+    "results": [
+      {
+        "checks": 97,
+        "head": "bd88bc283fa95d417b9f5722cfdb3c2a5cc8ec4fe429719ae1383133fa3d9f7b",
+        "rejections": 4,
+        "rows": [
+          {
+            "area_mm2": 3000000,
+            "basin_marine": false,
+            "cells": 12,
+            "level_mm": -1000,
+            "receipt": "d2022e55b901830e737ae016e1fe24924ed5bf81efe4695c0dbf8cecf72bb5c6",
+            "state": "97f9027e2312d3b73d16d5f9dc41e79cf4b933ec1fb56f17edcf44a79b811095"
+          },
+          {
+            "area_mm2": 3000000,
+            "basin_marine": false,
+            "cells": 12,
+            "level_mm": -999,
+            "receipt": "efb592ccfd34863f3584ed2eea7d169736233485ce4bba45fd414f5372929b55",
+            "state": "5ea927338b9480b4ac1f7ef0ad865511dc424ef5cd3269bbf0b19d1ff373e1e6"
+          },
+          {
+            "area_mm2": 3000000,
+            "basin_marine": false,
+            "cells": 12,
+            "level_mm": 0,
+            "receipt": "d4e09a303ae0fb5899ce0795029dcf297b0a38af4b1f59c0351a8f61753ef195",
+            "state": "8a8b5294f02ec891f75b45daf7bbaf1ecfcaaa5fa173fef6bbed8bff9772570c"
+          },
+          {
+            "area_mm2": 3000000,
+            "basin_marine": false,
+            "cells": 12,
+            "level_mm": 999,
+            "receipt": "193c72aff76ca0977a2231a37692a8779dcb2675a44b82377c9890c63914cbfb",
+            "state": "fbd89903aa35456088dd0fb9b252f159f5587f2606532d068f35154305afee59"
+          },
+          {
+            "area_mm2": 4000000,
+            "basin_marine": false,
+            "cells": 16,
+            "level_mm": 1000,
+            "receipt": "625742b0e27b7ba47841f324ea26898678b8a25952947f2e745352b5e505ae6e",
+            "state": "c68fa8912dcfd58d944db1dabbed6c97daaf91e8ee8dc5a0bb132f1bc6e961b6"
+          },
+          {
+            "area_mm2": 4000000,
+            "basin_marine": false,
+            "cells": 16,
+            "level_mm": 1999,
+            "receipt": "c384fb0ff3d4a4167383f914d63d230cd244dfa8018c130514b340444f650649",
+            "state": "886d647018ecf935211e6995416bbb86da61ef6a168ad17112f91925754fb4e3"
+          },
+          {
+            "area_mm2": 10000000,
+            "basin_marine": true,
+            "cells": 40,
+            "level_mm": 2000,
+            "receipt": "4500cb6fbaefa156159622c19291c57b308201f94f0e4810fba06b1dd7b6057b",
+            "state": "63ff756c90975effd5084b839ef0469be42eb4663f506805e53a3694bcafa8ea"
+          },
+          {
+            "area_mm2": 10000000,
+            "basin_marine": true,
+            "cells": 40,
+            "level_mm": 2001,
+            "receipt": "9269f7ff61c6bc8e535719b0d1fe7606d76dc5034c01950e750145289a551c1c",
+            "state": "7beeaf801ce66a799fbaef401f2175ed95e17fbddc79c2b10961dfb745f0f9e8"
+          },
+          {
+            "area_mm2": 3000000,
+            "basin_marine": false,
+            "cells": 12,
+            "level_mm": 0,
+            "receipt": "e53cc97a13cd8047aed871c9bae9482122b6a1717e01098cd159d935515931c6",
+            "state": "2e66ea8f81263e9d89020ed0164390fc55b480a68a07315377917c68719b43bc"
+          }
+        ]
+      },
+      {
+        "checks": 97,
+        "head": "bd88bc283fa95d417b9f5722cfdb3c2a5cc8ec4fe429719ae1383133fa3d9f7b",
+        "rejections": 4,
+        "rows": [
+          {
+            "area_mm2": 3000000,
+            "basin_marine": false,
+            "cells": 12,
+            "level_mm": -1000,
+            "receipt": "d2022e55b901830e737ae016e1fe24924ed5bf81efe4695c0dbf8cecf72bb5c6",
+            "state": "97f9027e2312d3b73d16d5f9dc41e79cf4b933ec1fb56f17edcf44a79b811095"
+          },
+          {
+            "area_mm2": 3000000,
+            "basin_marine": false,
+            "cells": 12,
+            "level_mm": -999,
+            "receipt": "efb592ccfd34863f3584ed2eea7d169736233485ce4bba45fd414f5372929b55",
+            "state": "5ea927338b9480b4ac1f7ef0ad865511dc424ef5cd3269bbf0b19d1ff373e1e6"
+          },
+          {
+            "area_mm2": 3000000,
+            "basin_marine": false,
+            "cells": 12,
+            "level_mm": 0,
+            "receipt": "d4e09a303ae0fb5899ce0795029dcf297b0a38af4b1f59c0351a8f61753ef195",
+            "state": "8a8b5294f02ec891f75b45daf7bbaf1ecfcaaa5fa173fef6bbed8bff9772570c"
+          },
+          {
+            "area_mm2": 3000000,
+            "basin_marine": false,
+            "cells": 12,
+            "level_mm": 999,
+            "receipt": "193c72aff76ca0977a2231a37692a8779dcb2675a44b82377c9890c63914cbfb",
+            "state": "fbd89903aa35456088dd0fb9b252f159f5587f2606532d068f35154305afee59"
+          },
+          {
+            "area_mm2": 4000000,
+            "basin_marine": false,
+            "cells": 16,
+            "level_mm": 1000,
+            "receipt": "625742b0e27b7ba47841f324ea26898678b8a25952947f2e745352b5e505ae6e",
+            "state": "c68fa8912dcfd58d944db1dabbed6c97daaf91e8ee8dc5a0bb132f1bc6e961b6"
+          },
+          {
+            "area_mm2": 4000000,
+            "basin_marine": false,
+            "cells": 16,
+            "level_mm": 1999,
+            "receipt": "c384fb0ff3d4a4167383f914d63d230cd244dfa8018c130514b340444f650649",
+            "state": "886d647018ecf935211e6995416bbb86da61ef6a168ad17112f91925754fb4e3"
+          },
+          {
+            "area_mm2": 10000000,
+            "basin_marine": true,
+            "cells": 40,
+            "level_mm": 2000,
+            "receipt": "4500cb6fbaefa156159622c19291c57b308201f94f0e4810fba06b1dd7b6057b",
+            "state": "63ff756c90975effd5084b839ef0469be42eb4663f506805e53a3694bcafa8ea"
+          },
+          {
+            "area_mm2": 10000000,
+            "basin_marine": true,
+            "cells": 40,
+            "level_mm": 2001,
+            "receipt": "9269f7ff61c6bc8e535719b0d1fe7606d76dc5034c01950e750145289a551c1c",
+            "state": "7beeaf801ce66a799fbaef401f2175ed95e17fbddc79c2b10961dfb745f0f9e8"
+          },
+          {
+            "area_mm2": 3000000,
+            "basin_marine": false,
+            "cells": 12,
+            "level_mm": 0,
+            "receipt": "e53cc97a13cd8047aed871c9bae9482122b6a1717e01098cd159d935515931c6",
+            "state": "2e66ea8f81263e9d89020ed0164390fc55b480a68a07315377917c68719b43bc"
+          }
+        ]
+      }
+    ],
+    "retries": 18,
+    "synthetic": [
+      {
+        "mask": [
+          "r0c0",
+          "r0c1",
+          "r1c0"
+        ],
+        "opened": false
+      },
+      {
+        "mask": [
+          "r0c0",
+          "r0c1",
+          "r1c0",
+          "r1c1",
+          "r1c2",
+          "r2c2"
+        ],
+        "opened": true
+      }
+    ],
+    "worlds": 2
+  },
+  "science_sha256": "6de1bbbb0709b5a8d88800f32bbbbb3d32ceb15bafaffa2f111428aa548ff44d",
+  "tests": {
+    "historical": 29,
+    "new": 3,
+    "passed": 32,
+    "scope": "selected"
+  },
+  "version": "M0R258-e002-e003"
+}
