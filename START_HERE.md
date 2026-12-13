@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M251（2026-12-13）
+依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M251。M251 增量 123254 bytes，SHA256 e15c77858d9d85e80546729620f75291f263ea424b9b48b2e263d768897782d6，16 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2956筆後核對2972筆及合併 SHA256 67bdc02e02dd22219a812dbf5bd2494bf3149326767acac0ce1b7229c06582a5。E047 同一 native schema19 世界四帳本整合 LOCAL_CRITERION_PASS_FIXTURE，670項精確殘差核對、22次重送、50項選定回歸，formal NOT_RUN；下一步 M252 原始 E048 排程與依賴循環。保留 M250 完整入口部署/原封包持久化缺口，M34 正式基線不變。LATEST.json 的舊遞迴歷史改為固定舊 handoff 提交 9d6853192b9fdd27d903d21006075460aeee09d3 的 JSON 路徑引用，原歷史仍完整可讀，不影響封存鏈。
+
 ## 最新恢復路徑：M250（2026-12-13）
 依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M250。M250 增量 30189 bytes，SHA256 9f32bf71e9fd2300fd124e8b5a5a32e1e9c0276228af1e9dcf168895cabdcf22，34 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2922筆後核對2956筆及合併 SHA256 9fbfaa378b0b10dda8561b7b0d82f021a738261229d31a059393a04e7fbf6775。E041/E046/E282 版本化受控入口 PASS_FIXTURE、全系統部署 PARTIAL、formal NOT_RUN；102 次攔截、28 項選定回歸，索引查詢已納入候選入口。下一步 M251 E047 原始跨帳本整合；保留舊入口部署與完整封包持久化缺口。M34 正式基線不變。
 
