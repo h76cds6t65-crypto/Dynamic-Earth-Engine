@@ -1,0 +1,23 @@
+{
+  "formal": "NOT_RUN",
+  "ids": [
+    "E041",
+    "E046",
+    "E282"
+  ],
+  "legal_steps": 4,
+  "limitations": [
+    "trusted host boundary only",
+    "native raw and legacy routes retained",
+    "full original envelope not persisted",
+    "no independent host or activation"
+  ],
+  "parent": "65ca28b38fbbf6aedfb6ced8cd84765af5527f80",
+  "recover_copies": 2,
+  "rejections": 102,
+  "reopens": 2,
+  "retries": 4,
+  "scope": "versioned host-owned schema19 candidate; trusted raw core remains",
+  "status": "LOCAL_PASS_FIXTURE_CANDIDATE_PARTIAL_ROLLOUT",
+  "worlds": 2
+}
