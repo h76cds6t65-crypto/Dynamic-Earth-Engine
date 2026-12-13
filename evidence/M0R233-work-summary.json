@@ -1,0 +1,54 @@
+{
+  "cases": 504,
+  "coefficient_cache": {
+    "adopt": true,
+    "median_ratio": 0.8931861454369359,
+    "pairs": [
+      [
+        0.01367748600023333,
+        0.012216540999816061
+      ],
+      [
+        0.014078279999921506,
+        0.01222491299995454
+      ],
+      [
+        0.01345393800011152,
+        0.013051571000232798
+      ],
+      [
+        0.013490623000052437,
+        0.012196489999951154
+      ],
+      [
+        0.01370936300008907,
+        0.012207365999984177
+      ]
+    ],
+    "peaks": [
+      574212,
+      575692
+    ],
+    "wins": 5
+  },
+  "datum_checks": 504,
+  "exact_column_checks": 1008,
+  "exact_total_checks": 504,
+  "exhausted_endpoints": 6,
+  "invalid_rejected": 4,
+  "latest_verified": "M0R-34-alpha1",
+  "max_omitted_j": "11113453719/32000",
+  "max_omitted_j_float": 347295.42871875,
+  "negative_delta": 238,
+  "next": "M234 independent geography/support prerequisite",
+  "nonzero_displacement": 1004,
+  "omitted_work_counterexamples": 501,
+  "order_attribution_diff": 502,
+  "positive_delta": 264,
+  "reversal_checks": 504,
+  "science_replays": 2,
+  "science_sha256": "3a3a20ca6b49ed9a284120dcbc8ebb817cee2b43738205aab762fc8cd53e546d",
+  "selected_tests_passed": 13,
+  "split_path_checks": 504,
+  "status": "PASS_BOUNDED_PRESCRIBED_POTENTIAL"
+}
