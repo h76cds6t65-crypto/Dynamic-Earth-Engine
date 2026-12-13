@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M260（2026-12-13）
+依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M260。M260 增量20929 bytes，SHA256 052867f10e2e1016abc329c7de1c29bb83e7a7e08a273a23a45de23a3e8adaca，19 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3117筆後核對3136筆及合併 SHA256 da8b52972d15cfb94b90123e58769484177a7f7ef30723cfbbdf5b209daaeb84。E005/E006 封閉三格坡面 LOCAL_PASS_FIXTURE，原始 M1 潮退收斂15.7249046% FAIL 精確重現；半步18.2994%仍FAIL，81700格步收支核對、47選定回歸，formal NOT_RUN。下一步 M261 凍結水流軌跡、定位泥沙輸送差異，保留失敗；無可行新證據則轉 E013–018。M34 正式基線不變。
+
 ## 最新恢復路徑：M259（2026-12-13）
 依准入優先章程及 LATEST.json 核對 M34、M226 和 M227–M259。M259 增量14781 bytes，SHA256 10177ea70b7ce6a9c5504464dd925de39ed86aa1a77ccb44d95f7fd14f415aed，16 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，接在3101筆後核對3117筆及合併 SHA256 9beaf11d98a7b4ce9236621b30c85f9969ec7694cfb253658c8a16ed9e7659fa。E004 WGS84 名義徑向立方橢球面積 LOCAL_CRITERION_PASS_FIXTURE、formal NOT_RUN；8190格、2046父格加總、24獨立積分、42選定回歸。非原生權威幾何或地形實面積。下一步 M260 原始 E005/E006 水泥沙守恆與侵蝕沉積，先重現 M1 原始收斂 FAIL，不改門檻。M34 正式基線不變。
 
