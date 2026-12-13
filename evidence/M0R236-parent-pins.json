@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Dynamic_Earth_Engine_M0R34_alpha1.zip",
+    "kind": "base",
+    "bytes": 24828585,
+    "sha256": "e1cea81c6030f84b2dad68dcfdcea564abe6e303b5d3572ae4849598fccf9a20",
+    "checks": 1178
+  },
+  {
+    "name": "M0R226_packet_LOCAL.zip",
+    "kind": "cumulative",
+    "bytes": 156883365,
+    "sha256": "ea34340f7a7d4a14ee2977a4188574a55bfbad1f9ec1119305e78eb24e70d1d7",
+    "checks": 2522
+  },
+  {
+    "name": "M0R227_ring_DELTA.zip",
+    "kind": "delta",
+    "bytes": 128340,
+    "sha256": "8cf4532fc58f637e63e4cae46abe4ff403c472683d29d58bee5c75f5f454a20a",
+    "checks": 11,
+    "merged": "d1035ae59e3bff524683fc6eb53d7e9f448b7ba1f7a76c1fa9c1e1060f9c16c7"
+  },
+  {
+    "name": "M0R228_batch12_DELTA.zip",
+    "kind": "delta",
+    "bytes": 54813,
+    "sha256": "d031b8a358dcab39d4a4a884bc46ed5a549644bd134070e3024d8b3018502141",
+    "checks": 38,
+    "merged": "93f4fb98a947130957e707f825dc7e1eb9823febec36c622f2a86bb1c65865f3"
+  },
+  {
+    "name": "M0R229_ellipsoid_DELTA.zip",
+    "kind": "delta",
+    "bytes": 26221,
+    "sha256": "eefe7a06f20daced2bf2c33ac7737529245340d0817d2b3c70468c94370fb2e1",
+    "checks": 14,
+    "merged": "9a036ef8e8a8c17a2e0c9e83d5a7716d4157814e9ec1fd9987e5386c4bf7718e"
+  },
+  {
+    "name": "M0R230_shear_DELTA.zip",
+    "kind": "delta",
+    "bytes": 11616,
+    "sha256": "3d4dff29322f5204dfadf551dfb07e8c752229c3c8b48d151ab61ff8291e2566",
+    "checks": 17,
+    "merged": "db339c1f34ef28e5c81abd7d3878f9feab9efc9bc6dfda18d51e9736141a3a7c"
+  },
+  {
+    "name": "M0R231_pockets_DELTA.zip",
+    "kind": "delta",
+    "bytes": 8710,
+    "sha256": "2b0761c5fcccc0937a7ef9bed88d7d19df6cf794c8e5f9f717863f0c47f4448e",
+    "checks": 10,
+    "merged": "2be1b07574dcf279c99b20b3116568736c24b1b5749ae4b6de0d7ac9f8edbbed"
+  },
+  {
+    "name": "M0R232_request_DELTA.zip",
+    "kind": "delta",
+    "bytes": 25448,
+    "sha256": "85b1c14b80a395306302b77e0bfaf20ea97e10d5d0b7cb025881fe52088ff736",
+    "checks": 13,
+    "merged": "c3e477500c0ec07d64bcd580033d84351cfcf6b58d2d0cfc0638a8afefe8afe6"
+  },
+  {
+    "name": "M0R233_work_DELTA.zip",
+    "kind": "delta",
+    "bytes": 9205,
+    "sha256": "0c8c8c965e8df2c072944acab4d9675a0dffd83f9fc4020c78bc51a3c8364867",
+    "checks": 10,
+    "merged": "90e8dae3939d4eca460564377253513ffa83533b12b65e5c4a755e0720ccd7d1"
+  },
+  {
+    "name": "M0R234_support_DELTA.zip",
+    "kind": "delta",
+    "bytes": 11782,
+    "sha256": "4a0c3e801764f164ec50bd1a8e97c3fa75d248c80ac18c70cff15e2f7a0442ea",
+    "checks": 16,
+    "merged": "c5627b23c60702ff48410842b87973f257810a84126c8cac1af2d5d6183f5725"
+  },
+  {
+    "name": "M0R235_nitrogen_DELTA.zip",
+    "kind": "delta",
+    "bytes": 199478,
+    "sha256": "5f5e146adcc8364da9d8554c3cff364b8a9151211e0ad61b4586512df121489a",
+    "checks": 15,
+    "merged": "17923d1b3862c65c09a85bd46e8b8da8057e0183c813db69bc80c233fe48640b"
+  }
+]
