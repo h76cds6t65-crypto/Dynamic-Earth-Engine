@@ -1,0 +1,187 @@
+{
+  "commits": 61,
+  "cost": [
+    {
+      "commits": 2,
+      "defer_group_median": 0.9942908465959065,
+      "defer_peak_ratio": 0.9997736991235555,
+      "defer_wins": 3,
+      "group_serial_median": 0.9927937186905922,
+      "pairs_ns": [
+        {
+          "defer": 37369330,
+          "group": 45840954,
+          "serial": 38300439
+        },
+        {
+          "defer": 31502066,
+          "group": 43152741,
+          "serial": 43465969
+        },
+        {
+          "defer": 41693262,
+          "group": 41932662,
+          "serial": 38551038
+        },
+        {
+          "defer": 33118637,
+          "group": 32916568,
+          "serial": 33711665
+        },
+        {
+          "defer": 33564947,
+          "group": 32176342,
+          "serial": 33087511
+        }
+      ],
+      "python_peaks": {
+        "defer": 424118,
+        "group": 424214,
+        "serial": 424449
+      }
+    },
+    {
+      "commits": 9,
+      "defer_group_median": 0.9883570819805038,
+      "defer_peak_ratio": 0.9991269975047328,
+      "defer_wins": 3,
+      "group_serial_median": 0.8747785715212296,
+      "pairs_ns": [
+        {
+          "defer": 77041436,
+          "group": 80854759,
+          "serial": 92428829
+        },
+        {
+          "defer": 76607933,
+          "group": 77510380,
+          "serial": 88766449
+        },
+        {
+          "defer": 91258242,
+          "group": 85357018,
+          "serial": 101775123
+        },
+        {
+          "defer": 82266574,
+          "group": 85255668,
+          "serial": 94533671
+        },
+        {
+          "defer": 92276460,
+          "group": 79896986,
+          "serial": 91135090
+        }
+      ],
+      "python_peaks": {
+        "defer": 1025447,
+        "group": 1026343,
+        "serial": 1027970
+      }
+    },
+    {
+      "commits": 17,
+      "defer_group_median": 0.9613916558163929,
+      "defer_peak_ratio": 0.9992663964220523,
+      "defer_wins": 5,
+      "group_serial_median": 0.8763995338197609,
+      "pairs_ns": [
+        {
+          "defer": 158733784,
+          "group": 207917162,
+          "serial": 189807107
+        },
+        {
+          "defer": 157338629,
+          "group": 163657161,
+          "serial": 186738074
+        },
+        {
+          "defer": 154763007,
+          "group": 158742127,
+          "serial": 193697991
+        },
+        {
+          "defer": 154006538,
+          "group": 156832921,
+          "serial": 180790742
+        },
+        {
+          "defer": 152737519,
+          "group": 203714862,
+          "serial": 185456147
+        }
+      ],
+      "python_peaks": {
+        "defer": 1961473,
+        "group": 1962913,
+        "serial": 1965636
+      }
+    },
+    {
+      "commits": 33,
+      "defer_group_median": 1.0055068320644378,
+      "defer_peak_ratio": 0.9999631444311389,
+      "defer_wins": 2,
+      "group_serial_median": 0.8332929701778746,
+      "pairs_ns": [
+        {
+          "defer": 246158978,
+          "group": 253368260,
+          "serial": 291335619
+        },
+        {
+          "defer": 248843963,
+          "group": 247481126,
+          "serial": 298764700
+        },
+        {
+          "defer": 246056828,
+          "group": 242345564,
+          "serial": 322688230
+        },
+        {
+          "defer": 265203212,
+          "group": 267710687,
+          "serial": 310174507
+        },
+        {
+          "defer": 369584861,
+          "group": 255776444,
+          "serial": 306946600
+        }
+      ],
+      "python_peaks": {
+        "defer": 3255833,
+        "group": 3255953,
+        "serial": 3256076
+      }
+    }
+  ],
+  "decision": "Neither candidate enabled; deferred head failed frozen screen. Atomic batching changes durability boundary; no production adoption.",
+  "fixtures": 4,
+  "full_suite": false,
+  "native_stages": 374,
+  "new_tests": 3,
+  "next": "M213 after publication",
+  "parent": "c1d33266cff15af24b053a0696e8f8384c9d502c",
+  "partial_attempt": "M175 long history timed out; preserved tests.log",
+  "process_exits": 24,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "raw_sha256": {
+    "cost.json": "74a3e0cda9f5ce5a28a5bc8f6fb97dcf85b2e03055a959631c74ae3f0bc6d117",
+    "cost.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "extra.log": "95e5f2813acbe9924a26035275556fb18f7905f554d64103fd70adc376c4ba9a",
+    "science1.json": "47a487647a14856d67c2d7d669ba4fcfae88e0292ccb4d50fb0ea64aace71df3",
+    "science1.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science2.json": "47a487647a14856d67c2d7d669ba4fcfae88e0292ccb4d50fb0ea64aace71df3",
+    "science2.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "selected.log": "179ab9f5d3052cf329cf67871d268df6f1e5c98bb0a2eade4a8f6eff53a9bd82",
+    "tests.log": "61aa4fc6c0cce2a8724ccb7af912d771a7d51289d8f2a8ba2581049949f38d09"
+  },
+  "rejections": 96,
+  "science_replays_equal": true,
+  "screen": "BOUNDED_ATOMIC_GROUP_PASS_DEFER_NOT_ADOPTED",
+  "selected_passed": 16,
+  "sqlite": "3.46.1"
+}
