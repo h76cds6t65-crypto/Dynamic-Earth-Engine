@@ -1,0 +1,58 @@
+{
+  "cost": {
+    "median_ratio": 0.48808276196962475,
+    "pairs": [
+      {
+        "False": 7242235,
+        "True": 4038697
+      },
+      {
+        "False": 7681296,
+        "True": 4359049
+      },
+      {
+        "False": 8135603,
+        "True": 3804529
+      },
+      {
+        "False": 7668933,
+        "True": 3743074
+      },
+      {
+        "False": 8738984,
+        "True": 4127940
+      }
+    ],
+    "pass_screen": true,
+    "peak_bytes": [
+      64672,
+      71896
+    ],
+    "wins": 5
+  },
+  "limitations": "Two translated signed waves, fully wet periodic strip only; temporal reference same solver; no dry front, oblique accuracy, native runtime, formal admission, full suite or global speed. Reference-only opt-in.",
+  "max_cfl": 0.3362414272876524,
+  "max_finest_depth_rel": 8.87190608883909e-05,
+  "max_finest_discharge_rel": 0.0007777228897656329,
+  "max_finest_temporal_depth_rel": 2.511203728950816e-06,
+  "max_finest_temporal_discharge_rel": 2.3174572044212738e-05,
+  "max_ledger": 2.7755575615628914e-17,
+  "min_h": 0.08258190541510313,
+  "new_tests": 5,
+  "original_combined_screen": "FAIL_CFL_REJECT_12_STEPS",
+  "parent": "222b66a3e0c52f8033b9d789564f9167bb2099cc",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "reference_max": {
+    "integral_residual": 5.551115123125783e-17,
+    "pde_max": 2.484124017598788e-10,
+    "quadrature_max": 1.2628786905111156e-15
+  },
+  "replays_equal": 2,
+  "runs": 14,
+  "selected_tests": 14,
+  "spatial_pass": 4,
+  "status": "INITIAL_CFL_REJECT_SUPPLEMENT_BOUNDED_PASS_NOT_PROMOTED",
+  "steps": 1680,
+  "temporal_self_pass": 4
+}
