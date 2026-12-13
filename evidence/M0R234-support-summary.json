@@ -1,0 +1,49 @@
+{
+  "all_unknown": 1,
+  "cost": {
+    "adopt": true,
+    "median_ratio": 0.007468195066575715,
+    "pairs": [
+      [
+        0.28468594100013433,
+        0.0021369659998526913
+      ],
+      [
+        0.29312102599988066,
+        0.0021890850002819207
+      ],
+      [
+        0.2879949769999257,
+        0.002362187000017002
+      ],
+      [
+        0.30434913899989624,
+        0.0020004910002171528
+      ],
+      [
+        0.29073679000021,
+        0.00200430899985804
+      ]
+    ],
+    "peaks": [
+      1817608,
+      98424
+    ],
+    "wins": 5
+  },
+  "initial_identity_failure_retained": true,
+  "invalidations": 33,
+  "known_zero": 35,
+  "latest_verified": "M0R-34-alpha1",
+  "next": "M235 independent water/air/soil/vegetation interface",
+  "oracle_checks": 432,
+  "parents": 36,
+  "rejections": 14,
+  "reused": 399,
+  "same_summary_changed_version": true,
+  "science_replays": 2,
+  "science_sha256": "ce6a7d271a92dd5c7645cdb3f43fea49bf120ea906c5835e7a123a1e2334bd5b",
+  "selected_tests_passed": 15,
+  "status": "PASS_BOUNDED_ALIGNED_SUPPORT",
+  "transitions": 12
+}
