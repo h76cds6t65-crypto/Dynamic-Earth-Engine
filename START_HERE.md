@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M245（2026-12-13）
+依 LATEST.json 最新封存鏈核對 M34、M226 和 M227–M245。M245 增量 19210 bytes，SHA256 800c8328552816ce0bc6bd4793ea85b81af803ab5cec81a1228dc785080827e3，22 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2815筆後核對2837筆及合併 SHA256 a1e38c2c5499f5aa74b8df7497d79a47998de7beff78cd378585185c27586f93。下一步 M246，M34 正式基線不變。M245 飽和河床有界靜態診斷不代表動態水流或地形反饋准入。
+
 ## 最新恢復路徑：M244（2026-12-13）
 依 LATEST.json 最新封存鏈核對 M34、M226 和 M227–M244。M244 增量 14562 bytes，SHA256 34d51251cadc4735dd260bf1fb3fd1a32effbb5e0a906be1d98c1229fdbc7e1d，17 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2798筆後核對2815筆及合併 SHA256 cf8e4a8a60281aa40a66f3b994efaa3281ebcbd1a9006fe558250f2643aa6f8d。下一步 M245，M34 正式基線不變。EGM96 診斷不代表 EGM2008 或 ETOPO2022 准入。
 
