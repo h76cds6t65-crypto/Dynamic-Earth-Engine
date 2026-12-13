@@ -1,0 +1,54 @@
+{
+  "benchmark": {
+    "distinct": 792,
+    "median_ratio": 0.2702679509537553,
+    "optional_screen": true,
+    "peaks": [
+      650216,
+      988640
+    ],
+    "queries": 5760,
+    "timings_ns": [
+      [
+        99177341,
+        30135699
+      ],
+      [
+        114216767,
+        29208159
+      ],
+      [
+        98969045,
+        26748161
+      ],
+      [
+        119160677,
+        25747336
+      ],
+      [
+        121268076,
+        32774904
+      ]
+    ],
+    "wins": 5
+  },
+  "formal": "NOT_RUN",
+  "identical_science_runs": 2,
+  "next": "E015 sphere-plane identity",
+  "parent": "e6ac5dbf2ea810d06d5b134ee421ff0747255bd2",
+  "parent_payloads_unchanged": 4350,
+  "science": {
+    "corner_checks": 240,
+    "corners": 48,
+    "edges": 732,
+    "matrix_checks": 8784,
+    "max_error": 7.105427357601002e-15,
+    "negative_identity_max": 11.532488098467118,
+    "rejections": 5,
+    "vector_checks": 65880
+  },
+  "scope": "Same point nominal spherical chart only, no authority or stock ownership; M34 and M1 FAIL unchanged.",
+  "selected_tests": 44,
+  "status": "LOCAL_PASS_FIXTURE",
+  "version": "M0R263-e014"
+}
