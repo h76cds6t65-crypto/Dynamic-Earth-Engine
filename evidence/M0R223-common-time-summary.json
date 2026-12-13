@@ -1,0 +1,167 @@
+{
+  "actual_process_exits": 8,
+  "all_zero_residual": true,
+  "barriers": 6,
+  "cases": 2,
+  "cost": {
+    "adopted": false,
+    "median_ratio": 1.032510848711615,
+    "pairs_ns": [
+      {
+        "False": 19027872,
+        "True": 20379911
+      },
+      {
+        "False": 19597301,
+        "True": 19862972
+      },
+      {
+        "False": 19724462,
+        "True": 20365721
+      },
+      {
+        "False": 19237818,
+        "True": 20100951
+      },
+      {
+        "False": 19833097,
+        "True": 19950022
+      }
+    ],
+    "peak_bytes": [
+      431641,
+      431257
+    ],
+    "wins": 0
+  },
+  "domains": [
+    2,
+    4
+  ],
+  "records": [
+    {
+      "barriers": 3,
+      "commits": 6,
+      "domains": 2,
+      "faults": [
+        {
+          "counts": [
+            1,
+            1
+          ],
+          "exit": 81,
+          "moment": "intent"
+        },
+        {
+          "counts": [
+            1,
+            2
+          ],
+          "exit": 82,
+          "moment": "first"
+        },
+        {
+          "counts": [
+            2,
+            2
+          ],
+          "exit": 83,
+          "moment": "all"
+        },
+        {
+          "counts": [
+            2,
+            2
+          ],
+          "exit": 84,
+          "moment": "publish"
+        }
+      ],
+      "ledger_pin": "3a7988e818968328518308d26b6515985630eb9915737036bf362cbb6a8ebeef",
+      "rejections": [
+        "complete known activity roster",
+        "known water command required",
+        "stale state",
+        "external plan pin",
+        "complete known activity roster",
+        "common time mismatch",
+        "duplicate native command id",
+        "unique domain identity",
+        "publication mismatch"
+      ],
+      "stages": 36
+    },
+    {
+      "barriers": 3,
+      "commits": 12,
+      "domains": 4,
+      "faults": [
+        {
+          "counts": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "exit": 81,
+          "moment": "intent"
+        },
+        {
+          "counts": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "exit": 82,
+          "moment": "first"
+        },
+        {
+          "counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "exit": 83,
+          "moment": "all"
+        },
+        {
+          "counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "exit": 84,
+          "moment": "publish"
+        }
+      ],
+      "ledger_pin": "6edf33eec333003f3067f437bc9baeca5acd6bd3d47198a5e7cd285fe51eac6e",
+      "rejections": [
+        "complete known activity roster",
+        "known water command required",
+        "stale state",
+        "external plan pin",
+        "complete known activity roster",
+        "common time mismatch",
+        "duplicate native command id",
+        "unique domain identity",
+        "publication mismatch"
+      ],
+      "stages": 72
+    }
+  ],
+  "recovered_histories": 8,
+  "reference_native_commits": 18,
+  "reference_stages": 108,
+  "rejection_observations": 18,
+  "science_replays_equal": 2,
+  "science_sha256": "1c1be02cd8e2c885c65a5ac2db37804dd600af258a561a07ea29d97c8d6d7f59",
+  "scope": "isolated native water-only common-time publication prerequisite; single trusted coordinator; not global atomic physical transaction",
+  "tests": {
+    "full_suite": false,
+    "new": 5,
+    "selected_passed": 19
+  }
+}
