@@ -1,5 +1,9 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M236（2026-12-13）
+依 LATEST.json 最新封存鏈核對 M34、M226 和 M227–M236。M236 增量 14737 bytes，SHA256 99dc0e5bbd3c4e60be6969eca7920e500b717c0a6489a7367f30a745f756d262，16 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2666筆後核對2682筆及合併 SHA256 7b48e4e6d5d15531e9bda721b4e70fed54c003f16b0baad2cb3ba5a12158d547。M236 新增 ZIP 前置檢查為可選工具，不取代原本恢復驗證。下一步 M237，M34 正式基線不變。
+
+
 ## 最新恢復路徑：M235（2026-12-13）
 依 LATEST.json 最新封存鏈，核對 M34、M226 及 M227–M235 增量。M235 增量 199478 bytes，SHA256 5f5e146adcc8364da9d8554c3cff364b8a9151211e0ad61b4586512df121489a，15 筆新增校驗；不覆蓋舊檔，排除根清單與 DELTA_RESTORE.json。將 M235 清單接在 M234 的2651筆後，核對2666筆及合併清單 SHA256 17923d1b3862c65c09a85bd46e8b8da8057e0183c813db69bc80c233fe48640b。下一步 M236，歷史保留，M34 正式基線不變。
 
@@ -654,3 +658,7 @@ M0R234-support fe79197f8d6f82c4f20aeb83f8bb9c248668345d, parent 8b0adff26bcd708e
 
 ## M0R235 publication readback
 M0R235-nitrogen 04eab286ad6f1a9dffd8c97d1b4484b217d86711, parent fe79197f8d6f82c4f20aeb83f8bb9c248668345d, tree 540bf269cdc9c061f32ada6c0916b7884e592446. All 10 parent archives outer and 1178+2651 inner checks, original v0.11 matched. Synthetic prescribed elemental N branching: 75 runs/1860 steps,13 strict refinement,2 stationary controls, max finest normalized L1 .005801103657115357, exact integer N ledger. 30 selected tests incl4 new, two identical science outputs. Initial clock assertion strengthened to enumerate all receipt indices; initial evidence retained, output unchanged. Arithmetic median .1718247118171438,5/5 wins, traced peaks3384312->3384024, opt-in only. 7 public additions and manifest readback match, 2586 entries retain 2579 prior. 15 archive additions; M0R235_nitrogen_DELTA.zip 199478 bytes SHA256 5f5e146adcc8364da9d8554c3cff364b8a9151211e0ad61b4586512df121489a, Library byte-identical readback, merged2666 manifest SHA256 17923d1b3862c65c09a85bd46e8b8da8057e0183c813db69bc80c233fe48640b. Restore M34+M226+M227–M235 chain. Next M236 independent long incremental recovery integrity and rejection. No chemical species, energy closure, measured rate, physical reentry, native/runtime activation or full suite. M34 verified and all prior blockers unchanged. No main/force/paid compute.
+
+
+## M0R236 publication readback
+M0R236-chain 0124a71daee5b3435ba50e59a007d89cfebc06f8, parent 04eab286ad6f1a9dffd8c97d1b4484b217d86711, tree 130079d057cbdf3141c15f55a7232e1fb7ea3355. Eleven parent archives with pinned outer hashes and 1178+2666 inner checks, original v0.11 matched; independent extraction oracle, two identical outputs. 8 selected tests (5 new,3 historical),17 rejection subcases. Initial cost command timed out and was retained; segmented identical workload five paired calls and separate traced peaks completed; median .7671228254750404,5/5 wins,183502670->8181375 bytes; optional preflight tool only. Trusted complete ordered pins/quiescent local ZIPs; no hostile extraction sandbox, case-insensitive filesystem contract, concurrent mutation, atomic install or scientific promotion. Eight public additions read back plus manifest,2594 entries preserve2586 prior. 16 archive additions; M0R236_chain_DELTA.zip 14737 bytes SHA256 99dc0e5bbd3c4e60be6969eca7920e500b717c0a6489a7367f30a745f756d262, Library readback byte-identical; merged2682 manifest SHA256 7b48e4e6d5d15531e9bda721b4e70fed54c003f16b0baad2cb3ba5a12158d547. Restore M34+M226+M227–M236. Next M237 conditional distinct compatible natural reference or rotate M238. M34 verified and original gates/history unchanged. No main/force/paid compute/runtime.
