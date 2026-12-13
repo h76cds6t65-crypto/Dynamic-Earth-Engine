@@ -1,0 +1,72 @@
+{
+  "allocation": {
+    "old": [
+      60,
+      10,
+      30
+    ],
+    "provisional": [
+      50,
+      20,
+      30
+    ]
+  },
+  "cost": {
+    "median_ratio": 0.8117750273253543,
+    "pairs_ns": [
+      {
+        "read": 545117584,
+        "stream": 436982417
+      },
+      {
+        "read": 562606301,
+        "stream": 449660111
+      },
+      {
+        "read": 495233060,
+        "stream": 451255808
+      },
+      {
+        "read": 519261332,
+        "stream": 435020498
+      },
+      {
+        "read": 545320467,
+        "stream": 442677537
+      }
+    ],
+    "peak_bytes": {
+      "read": 70155166,
+      "stream": 2026339
+    },
+    "screen": true,
+    "wins": 5
+  },
+  "formal_gate_change": false,
+  "limitations": "Selected regressions only; known failures retained; no concurrent mutation safety, archive extraction sandbox, scientific admission or global performance; cost protocol frozen before new verifier only.",
+  "next": "M229 distinct independent original geometry prerequisite or rotate",
+  "optimization": "optional streaming verifier; no native change",
+  "parent": "92f8c4b59654f42931e5b801c038c8327c77fa17",
+  "recovery": {
+    "bytes": 473813799,
+    "entries": 3711,
+    "result_sha256": "42e43fe87d9006c631d5a97190f8405e7daa6723775499f72d2bbe2e2ef89f15"
+  },
+  "science_replays_equal": 2,
+  "status": "BOUNDED_BATCH12_CLOSEOUT_SELECTED_REGRESSION_HISTORICAL_FAILURES_RETAINED",
+  "tests": {
+    "batch12_modules": 39,
+    "failed": [
+      "test_m0r_w03_2d.TwoD.test_shear",
+      "test_m0r_w04_ritter.Ritter2D.test_oblique_gate"
+    ],
+    "full_suite": false,
+    "historical_fail": 2,
+    "historical_pass": 8,
+    "initial_loader_errors": 9,
+    "integration_admission": 17,
+    "new": 3,
+    "passed": 67,
+    "total": 69
+  }
+}
