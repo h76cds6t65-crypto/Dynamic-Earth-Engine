@@ -1,0 +1,102 @@
+{
+  "additional_rejections": 10,
+  "baseline_commits": 6,
+  "faults": [
+    {
+      "conflict": "target already owned or gap",
+      "counts": {
+        "d0": 1,
+        "d1": 1
+      },
+      "exit": 85,
+      "moment": "request",
+      "observed": 1
+    },
+    {
+      "conflict": "target already owned or gap",
+      "counts": {
+        "d0": 1,
+        "d1": 1
+      },
+      "exit": 81,
+      "moment": "intent",
+      "observed": 1
+    },
+    {
+      "conflict": "target already owned or gap",
+      "counts": {
+        "d0": 2,
+        "d1": 1
+      },
+      "exit": 82,
+      "moment": "first",
+      "observed": 1
+    },
+    {
+      "conflict": "target already owned or gap",
+      "counts": {
+        "d0": 2,
+        "d1": 2
+      },
+      "exit": 83,
+      "moment": "all",
+      "observed": 1
+    },
+    {
+      "conflict": "target already owned or gap",
+      "counts": {
+        "d0": 2,
+        "d1": 2
+      },
+      "exit": 84,
+      "moment": "publish",
+      "observed": 2
+    }
+  ],
+  "latest_verified": "M0R-34-alpha1",
+  "logical_pin": "4b90c174cacbb35b517f87c1cffad101db8e08e69da99512ebd23e804e71d8f3",
+  "lookup_cost": {
+    "adopt": false,
+    "median_ratio": 1.0030594259771057,
+    "pairs": [
+      [
+        0.029271830999960002,
+        0.029361386000118728
+      ],
+      [
+        0.029269766999959757,
+        0.030845238999972935
+      ],
+      [
+        0.029183387999864863,
+        0.02956737699992118
+      ],
+      [
+        0.03013533400007873,
+        0.02880362399992009
+      ],
+      [
+        0.029662359999974797,
+        0.029663390999985495
+      ]
+    ],
+    "peaks": [
+      358589,
+      359133
+    ],
+    "wins": 1
+  },
+  "next": "M233 independent finite exchange/terrain/energy prerequisite",
+  "recovered_histories": 5,
+  "rejections": [
+    "request id conflict",
+    "target already owned or gap",
+    "target sequence",
+    "request plan pin",
+    "target sequence"
+  ],
+  "science_replays": 2,
+  "science_sha256": "ff1d739580bc5e5d16784b6b4f596c752ae60cd440c0763760c03b436ff69571",
+  "selected_tests_passed": 9,
+  "status": "PASS_BOUNDED_EXTERNAL_RETRY"
+}
