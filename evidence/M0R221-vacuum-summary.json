@@ -1,0 +1,133 @@
+{
+  "analytic_dry_width_m": 0.08,
+  "boundary_difference": [
+    0.0,
+    0.0
+  ],
+  "boundary_pass": true,
+  "cost": {
+    "median_ratio": 0.567012042137456,
+    "pairs": [
+      {
+        "False": 2935623,
+        "True": 2587099
+      },
+      {
+        "False": 3189549,
+        "True": 39175514
+      },
+      {
+        "False": 3120230,
+        "True": 1647902
+      },
+      {
+        "False": 3122565,
+        "True": 1604986
+      },
+      {
+        "False": 2992492,
+        "True": 1696779
+      }
+    ],
+    "pass_screen": true,
+    "peak_bytes": [
+      460664,
+      304632
+    ],
+    "wins": 4
+  },
+  "formal_gate_change": false,
+  "next": "M222 independent T04/T05 finite water/sediment shared ledger compatibility",
+  "numerical_threshold_dry_width_m": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "optimization": "reference mirror explicit opt-in only; no native changes",
+  "parent": "bd39c94131297536da85a47438566a8d44054994",
+  "reference": {
+    "pde": 1.1102230246251565e-09,
+    "quadrature": 2.168404344971009e-18,
+    "symmetry": 0.0
+  },
+  "runs": [
+    {
+      "caps": 0,
+      "errors": [
+        0.11094545974128094,
+        0.03852836298484987
+      ],
+      "exact_dry": 0,
+      "ledger": 1.3877787807814457e-17,
+      "max_cfl": 0.12357452497279918,
+      "min_h": 0.009248070007528362,
+      "n": 32,
+      "rejections": 0,
+      "steps": 55,
+      "threshold_dry_width": 0.0,
+      "width": 1.0
+    },
+    {
+      "caps": 0,
+      "errors": [
+        0.06754005420740825,
+        0.03525775153969453
+      ],
+      "exact_dry": 0,
+      "ledger": 1.3877787807814457e-17,
+      "max_cfl": 0.13392186735344289,
+      "min_h": 0.004122370940245493,
+      "n": 64,
+      "rejections": 0,
+      "steps": 107,
+      "threshold_dry_width": 0.0,
+      "width": 1.0
+    },
+    {
+      "caps": 0,
+      "errors": [
+        0.05246848189005585,
+        0.033375610177913025
+      ],
+      "exact_dry": 0,
+      "ledger": 1.3877787807814457e-17,
+      "max_cfl": 0.13446233383166284,
+      "min_h": 0.0020596162537105446,
+      "n": 128,
+      "rejections": 0,
+      "steps": 210,
+      "threshold_dry_width": 0.0,
+      "width": 1.0
+    },
+    {
+      "caps": 0,
+      "errors": [
+        0.05246848189005585,
+        0.033375610177913025
+      ],
+      "exact_dry": 0,
+      "ledger": 0.0,
+      "max_cfl": 0.13446233383166284,
+      "min_h": 0.0020596162537105446,
+      "n": 256,
+      "rejections": 0,
+      "steps": 210,
+      "threshold_dry_width": 0.0,
+      "width": 2.0
+    }
+  ],
+  "science_replays_equal": 2,
+  "science_sha256": "cc590ad0fa60cffa2dd0e1d7efc3b1651d51b9504777c6a14ea505cb020f0569",
+  "spatial_pass": [
+    true,
+    true
+  ],
+  "status": "BOUNDED_CONSERVATION_CONVERGENCE_PASS_DRY_TOPOLOGY_NOT_REPRODUCED",
+  "steps": 582,
+  "tests": {
+    "full_suite": false,
+    "new": 4,
+    "selected_passed": 18
+  }
+}
