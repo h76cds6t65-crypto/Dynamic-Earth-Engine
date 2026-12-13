@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 最新恢復路徑：M248（2026-12-13）
+依使用者確認的准入優先章程 docs/ADMISSION_FIRST_POLICY.md，依 LATEST.json 最新封存鏈核對 M34、M226 和 M227–M248。M248 增量 55382 bytes，SHA256 0796d77d52468921b3436898b2c2ab6d2514862b2216fe45a80b56206e44b1ea，18 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2877筆後核對2895筆及合併 SHA256 045d8cc4196fb3be0e4b84ebaa43363fc172ac35d57bd647b1b924b0d16e66eb。E009/E010/E088/E290/E291 本機特定情境 PASS、formal NOT_RUN，112 項選定回歸通過，SQLite 未關閉連線警告保留待查。下一步 M249 原始 E041/E046/E282 權威模組相容及寫入所有權；M34 正式基線不變。
+
 ## 最新恢復路徑：M247（2026-12-13）
 使用者確認工程重心逐步轉回正式准入；先讀研究提交的 docs/ADMISSION_FIRST_POLICY.md，再依 LATEST.json 最新封存鏈核對 M34、M226 和 M227–M247。M247 增量 50595 bytes，SHA256 d3a5e8a7c362d847fd7022660fb0fdf8b85312a5954fa2e4fc9d4e9017d6473e，19 筆新增校驗；禁止覆蓋，排除根清單與 DELTA_RESTORE.json，將增量清單接在2858筆後核對2877筆及合併 SHA256 c5e4f5bc6229b5abc9aef81ef8c39b8b6a239e6bcb364a67c67720ab5499750f。E088 原始本機數值條件 PASS，formal NOT_RUN；下一步 M248 准入優先整合回歸，M34 正式基線不變。
 
