@@ -34,14 +34,21 @@ def subcycle_bed(mesh,x,dt,steps,bed,*,ratio=2):
     return _subcycle(mesh,x,dt,steps,ratio,tuple(map(float,bed)))
 
 
-def _subcycle(mesh,x,dt,steps,ratio,bed):
+def uniform_bed_diagnostic(mesh,x,dt,steps,bed):
+    """R03 uniform all-coarse control; original mixed API remains unchanged."""
+    if any('/t' in k for k in mesh.keys) or len(bed)!=len(mesh.keys) or any(type(v) is not F for v in bed):
+        raise ValueError('uniform diagnostic geometry/bed')
+    return _subcycle(mesh,x,dt,steps,1,tuple(map(float,bed)),uniform=True)
+
+
+def _subcycle(mesh,x,dt,steps,ratio,bed,*,uniform=False):
     """Resume exact extensive state at a completed sync boundary."""
     x=tuple(tuple(row) for row in x)
     if len(x)!=len(mesh.keys) or any(len(a)!=4 or any(type(v) is not F for v in a) or a[0]<0 or a[3]<0 or (not a[0] and any(a[1:])) for a in x):
         raise ValueError('exact extensive stock')
     if type(dt) is not F or dt<=0 or type(steps) is not int or steps<=0 or type(ratio) is not int or ratio<=0 or steps%ratio:raise ValueError('time')
     fine=tuple('/t' in k for k in mesh.keys)
-    if not any(fine) or all(fine):raise ValueError('mixed mesh required')
+    if not uniform and (not any(fine) or all(fine)):raise ValueError('mixed mesh required')
     p=hydro(mesh,x);log=[]
     for k in range(steps):
         rate,flux=rates(mesh,p,9.81) if bed is None else bed_rates(mesh,p,bed,9.81)
