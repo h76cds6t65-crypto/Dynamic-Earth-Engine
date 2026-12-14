@@ -1,0 +1,12 @@
+{
+  "scope": "research only",
+  "commit": "ab378987c4d918e0959753ef7ec1f3de686b7003",
+  "files": {
+    "docs/m0r268_bedload_active_protocol.md": "63310faad89a84bd2733c4d77879557c7b99dad3",
+    "docs/m0r268_bedload_active_amendment.md": "8b0c100316d500c7c4acc9f9c0f02076c2d0b2af",
+    "tools/m0r268_bedload_active.cjs": "4e13b220b0d19058e9b25ba5affe225b4a570910",
+    "validation/m0r268_bedload_active_science.json": "c75ffcea8c70fbb7e1606f6d5821d0b00a852ef4",
+    "validation/m0r268_bedload_active_cost.json": "49dec0c642545646dc763d2d380ad6e688492021",
+    "docs/m0r268_bedload_active_review.md": "cb4d7474c653fc702201ff637314efdee76cb465"
+  }
+}
