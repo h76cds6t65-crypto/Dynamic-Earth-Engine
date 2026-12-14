@@ -1,0 +1,21 @@
+"use strict";
+const fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto");
+const raw=fs.readFileSync(path.join(__dirname,"m0r268_material_registry.js"));
+if(crypto.createHash("sha256").update(raw).digest("hex")!=="7a060081d86e8342acafc61514c7629406f6b679e67732e49a0b7d58a93a2c53")throw Error("kernel pin");
+let source=raw.toString("utf8"),start=source.indexOf("function configurableFactory(config,cached=true){"),end=source.indexOf("function science()",start),body=source.slice(start,end);
+function replace(a,b){if(body.split(a).length!==2)throw Error("kernel transform "+a);body=body.replace(a,b)}
+replace("function configurableFactory(config,cached=true){","function configurableFactory(config,cached=true,dx=.25,initialPorosity=.25,ocean=[]){");
+replace("const DX=.25,area=DX*DX,vec=","const DX=dx,area=DX*DX,vec=");
+replace("phi=[.25,.4,.5]","phi=[initialPorosity,.4,.5]");
+replace("let c=s[i];if(c.h){let tauMag","let c=s[i];if(c.h&&!ocean[i]){let tauMag");
+replace("if(m&&s[i].h&&mag>0)for","if(!ocean[a]&&!ocean[b]&&m&&s[i].h&&mag>0)for");
+replace("let local=[0,0],next=s.map","let dry=[],local=[0,0],next=s.map");
+replace("if(v===0&&S.some(Boolean)){[a,b,g]","if(v===0&&S.some(Boolean)){dry.push({i,S:S.slice()});[a,b,g]");
+replace("return {next,F,rows,imp,res,local,gross,directionB,directionT,cross,calls,hydroCalls,skipped}","return {next,F,rows,imp,res,local,gross,directionB,directionT,cross,calls,hydroCalls,skipped,dry}");
+source=source.slice(0,start)+body+source.slice(end);
+const input=JSON.parse(fs.readFileSync(0,"utf8"));
+if(![5,10,20].includes(input.n)||input.dx!==5/input.n||input.initialPorosity!==1-1600/2650||!Number.isSafeInteger(input.dt_ns)||input.dt_ns<=0||!Number.isSafeInteger(input.epoch)||input.ocean.length!==input.n**2||!input.ocean.every(x=>typeof x==="boolean"))throw Error("coast support");
+const factory=new Function(source+"\nreturn configurableFactory;")();
+const engine=factory(input.config,input.cached,input.dx,input.initialPorosity,input.ocean);
+const result=engine.step2(input.cells,input.n,input.dt_ns/1e9,input.epoch,input.cached,input.inject===true);
+process.stdout.write(JSON.stringify({result,propertyCalls:engine.ctx.calls()}));
