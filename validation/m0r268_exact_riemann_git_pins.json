@@ -1,0 +1,12 @@
+{
+  "scope": "isolated research; failed screen retained; not root manifest replacement",
+  "commit": "61c82b498d926af99dcfec44bee4797767de1f1b",
+  "files": {
+    "docs/m0r268_exact_riemann_protocol.md": "fd1406ab956b6dacaa1d508f2e45d5e1de6ca2e2",
+    "docs/m0r268_exact_riemann_amendment.md": "f29646bea0a43f1f28eff897d9651e0b4e89650d",
+    "tools/m0r268_exact_riemann.cjs": "c86750210e0261986b157585fdec4d8d6e1a797c",
+    "validation/m0r268_exact_riemann_science.json": "271c2e3d3af3d43f1e24f75e6c5c4030563e1a74",
+    "validation/m0r268_exact_riemann_cost.json": "639615ddee7be5ee7c9b19e66016007417304e8a",
+    "docs/m0r268_exact_riemann_review.md": "7917bda99a5fc856af3baf59e6c261c1bd33602c"
+  }
+}
