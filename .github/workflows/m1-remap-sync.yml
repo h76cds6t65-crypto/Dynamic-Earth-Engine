@@ -1,0 +1,44 @@
+name: M1 remap and sync integration
+on:
+  push:
+    branches: [dev/m1-coast-rebuild-sync]
+    paths:
+      - '.github/workflows/m1-remap-sync.yml'
+      - 'src/m1_remap_columns.py'
+      - 'src/m1_tracer_sync.py'
+      - 'tools/experiment_m1_remap_sync.py'
+      - 'tests/test_m1_remap_sync.py'
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONPATH: .:tools:tests
+      PYTHONHASHSEED: '0'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run science twice and check identical results
+        run: |
+          python3 -V
+          node -v
+          python3 -c 'import sys; assert __debug__; print(sys.platform)'
+          python3 tools/experiment_m1_remap_sync.py | tee "$RUNNER_TEMP/a.json"
+          python3 tools/experiment_m1_remap_sync.py > "$RUNNER_TEMP/b.json"
+          cmp "$RUNNER_TEMP/a.json" "$RUNNER_TEMP/b.json"
+          sha256sum "$RUNNER_TEMP/a.json" "$RUNNER_TEMP/b.json"
+        shell: bash
+      - name: Negative controls and prior regressions
+        if: always()
+        run: |
+          python3 -m unittest -v test_m1_remap_sync test_m0r266_e017 test_m0r267_e018 \
+            test_m0r143_element test_m0r_t01_mixed test_m0r_t03_exchange \
+            test_m0r_t05_remap test_m0r_t05_sync test_m0r_t06_sediment \
+            test_m1_authority_bridge test_m1_coast_durable test_m0r_m1_baseline
+      - name: Matched workload
+        if: always()
+        run: python3 tools/experiment_m1_remap_sync.py --bench
