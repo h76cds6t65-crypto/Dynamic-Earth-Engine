@@ -82,7 +82,6 @@ def science():
             cases.append(dict(mask=sorted(mask),kind=kind,net_flux_low_error_ng=float(err[0]),net_flux_candidate_error_ng=float(err[1]),stock_low_error_ng=float(err[2]),stock_candidate_error_ng=float(err[3]),stock_worse_windows=worse,constant_tracer_defect_ng=float(tracer_defect) if kind!='pulse' else None,constant_tracer_defect_windows=tracer_windows if kind!='pulse' else None))
     return dict(cases=cases,physical_steps=steps,windows=windows,mixed_direction_channels=channels,applied_channels=applied,unresolved_channels=unresolved,opposite_net_pairs=opposite,formal='NOT_RUN',r02='NOT_ACTIVATED',**controls())
 
-
 if __name__=='__main__':
     result=science()
     if len(sys.argv)>1:result['legacy_equivalence_cases']=legacy(sys.argv[1])
