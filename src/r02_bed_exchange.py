@@ -10,11 +10,11 @@ from src.mixed_morph_candidate import local_source
 from src.r01_topology_continuation import audit_scan
 
 
-def source(mesh, x, bed, dt, *, material=Material(), cached=True):
+def source(mesh, x, bed, dt, *, material=Material(), cached=True, wetdry=False):
     if (type(dt) is not F or dt<=0 or type(cached) is not bool or
-        len(x)!=len(mesh.keys) or len(bed)!=len(x) or
+        type(wetdry) is not bool or len(x)!=len(mesh.keys) or len(bed)!=len(x) or
         any(type(b) is not F or b<0 for b in bed) or
-        any(len(v)!=4 or any(type(a) is not F for a in v) or v[0]<=0 or v[3]<0 for v in x)):
+        any(len(v)!=4 or any(type(a) is not F for a in v) or v[0]<0 or (not wetdry and not v[0]) or (not v[0] and any(v[1:])) or v[3]<0 for v in x)):
         raise ValueError('source domain')
     cols={}; decisions={}; cache={}; evals=0
     for k,a,v,b in zip(mesh.keys,mesh.areas,x,bed,strict=True):
@@ -24,7 +24,8 @@ def source(mesh, x, bed, dt, *, material=Material(), cached=True):
             decision=stress(key,material);evals+=1
             if cached:cache[key]=decision
         else:decision=cache[key]
-        if decision.status!='SUPPORTED':raise ValueError(decision.status)
+        if decision.status!='SUPPORTED' and not (wetdry and decision.status in ('DRY','UNSUPPORTED_SHALLOW')):raise ValueError(decision.status)
+        if wetdry and h and qx*qx+qy*qy>(material.max_speed*h)**2:raise ValueError('UNSUPPORTED_SPEED')
         decisions[k]=decision
         cols[k]=Column(a,h,b,v[3],F(0),F(1600),decision.erosion)
     rec,counts,unsafe=local_source(cols,dt,cached=cached)
