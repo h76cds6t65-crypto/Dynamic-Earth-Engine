@@ -24,7 +24,8 @@ function face(h,q,H,Q){
  }
  const curve=(k,a,b)=>k<=a?2*(Math.sqrt(G*k)-b):(k-a)*Math.sqrt(G/2)*Math.hypot(1/Math.sqrt(k),1/Math.sqrt(a))
  const f=k=>curve(k,h,c)+curve(k,H,d)+v-u
- let lo=0,hi=Math.max(h,H),tries=0
+ // For k>=max(h,H), the smaller-depth shock term alone bounds compression.
+ let lo=0,hi=Math.max(h,H)+Math.max(0,u-v)*Math.sqrt(Math.min(h,H))*Math.sqrt(2/G),tries=0
  while(f(hi)<0){hi*=2;ok(Number.isFinite(hi)&&++tries<160,'root bracket')}
  for(let i=0;i<160&&hi-lo>hi*1e-13;i++){
   const mid=(lo+hi)/2;if(f(mid)>0)hi=mid;else lo=mid
