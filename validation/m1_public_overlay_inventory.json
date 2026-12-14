@@ -1,0 +1,1539 @@
+{
+  "schema": 1,
+  "parent": "cedc03cff994f7e3a15b0be8de2a059044b81295",
+  "base": "437bb4c2efdadc2354350fd504768de2b680a3e4",
+  "baseManifestBlob": "ca9eb62086d28b26b48ece3d60a290c026656f12",
+  "original20": [
+    {
+      "path": "docs/m0r268_gap_review.md",
+      "size": 6473,
+      "blob": "9a03bf1b47903055795fb6425d66db4a986bf580",
+      "sha256": "f8ac8f68afb0f472678665e344f66017179ab6465f34af1ebc3d7ff441308ec1"
+    },
+    {
+      "path": "docs/m0r268_outlet_protocol.md",
+      "size": 1907,
+      "blob": "07c401559052edf0b3107aeead8579a91f694e6a",
+      "sha256": "8876276d7c0609937bd53fe1d5e57af5d6872410ee879481b1e46687acc71bee"
+    },
+    {
+      "path": "docs/m0r268_outlet_review.md",
+      "size": 3127,
+      "blob": "82fa0a817c2667ce9470588659562a723d46bead",
+      "sha256": "b33cb8e65f8ea277e0901776c9cc9ee3b389c40641ae5e7bf50177b5ca1e47a5"
+    },
+    {
+      "path": "docs/m0r268_outlets.svg",
+      "size": 10922,
+      "blob": "c6c9976e538cb3e7764ed2fb90e674a76eeaa67c",
+      "sha256": "46808f209f95973beb921cc248a5905748555a685a117901f0a36b59ee02af22"
+    },
+    {
+      "path": "docs/m0r268_protocol.md",
+      "size": 3097,
+      "blob": "322171242fdada976eaf1b21c71f2e76289371aa",
+      "sha256": "caf2716313586190056198335e5d0f3b16c28815ef8df5bd67144476073324b7"
+    },
+    {
+      "path": "tests/m0r268.test.cjs",
+      "size": 5541,
+      "blob": "819e46699b62a73f167ac0c8d608de982f1f3226",
+      "sha256": "d104f7c732db503cc3b59d176d71b023581c337c7da89695ab26e2ac277a3b85"
+    },
+    {
+      "path": "tools/m0r268_audit.cjs",
+      "size": 6636,
+      "blob": "8c3dea7c23287121ff0a434e7435b984edb5affd",
+      "sha256": "841f3113f8706fb4fd3c47a0901692c813fb7418e2a5cd32e4b0ab8790f69ae4"
+    },
+    {
+      "path": "tools/m0r268_camera.cjs",
+      "size": 4766,
+      "blob": "283b31cba9ac58fe119c0c44fd5eb561821eebd2",
+      "sha256": "c502c99d16453be5def556c0ba1260a0af20324375bb6b36b1fa895ee6aa05d3"
+    },
+    {
+      "path": "tools/m0r268_coast.cjs",
+      "size": 6919,
+      "blob": "a3e9b0ce1a2822faaf8d4cf518e12d722d7b8ae7",
+      "sha256": "032a16fca23f00500d500090b01202a244aa8f48dbd0b74f3ca4a07f54b49dd9"
+    },
+    {
+      "path": "tools/m0r268_outlet.cjs",
+      "size": 7208,
+      "blob": "4f61e16d73f7e2bd027786c6738fdf41c73464bc",
+      "sha256": "a59f58684d2ea592342cb1b22655f51e58aea61c91cea460a3421f7678193814"
+    },
+    {
+      "path": "tools/m0r268_pairs.cjs",
+      "size": 968,
+      "blob": "961c47b21c802699669e772cfdd67311ba3f3bd4",
+      "sha256": "645f74f3b9fc28687f29291360dd7bd6f5dbb139395a7551805236593dfe6d9f"
+    },
+    {
+      "path": "tools/m0r268_pulses.cjs",
+      "size": 6227,
+      "blob": "09024a1410318c49b7e9322571dc9a8f0b41e269",
+      "sha256": "0392c6976f941c203d460935f1bb5a15da0705d79e5be933edb14416837aaf4d"
+    },
+    {
+      "path": "tools/replay_m0r268.cjs",
+      "size": 3421,
+      "blob": "73561799af0c327180224c50f904665ab47abf70",
+      "sha256": "367c0a8802bcbc299e2cec2f374775e5bd4a2cfb202bcf93337d501a0d0ad825"
+    },
+    {
+      "path": "tools/replay_m0r268_outlets.cjs",
+      "size": 5000,
+      "blob": "743e2d1df60c2c5445ef085bfa1dde7da2de0481",
+      "sha256": "570ce9feae5a361a53f7fb907f1c86b21a9485161347560d59e500a44f2f19b7"
+    },
+    {
+      "path": "validation/m0r268_cost.json",
+      "size": 2721,
+      "blob": "fb5d54fd65c0aac0bb097dbaba74b87b8ead10a4",
+      "sha256": "615a32aed4d38af5b995720d549d796f8c1ca0c9d8273fb41484110f2e4b076c"
+    },
+    {
+      "path": "validation/m0r268_local_run.json",
+      "size": 2587,
+      "blob": "67b7c7772216c585781c1601f43cc7ecd91c80a6",
+      "sha256": "b2249e4c7675f1314baf8204d57886a8fb80a7ac9d1a9d3136610049d15dbd91"
+    },
+    {
+      "path": "validation/m0r268_outlet_run.json",
+      "size": 1831,
+      "blob": "9031809ce45643da936d56d9dc1e62c271cb7e7e",
+      "sha256": "2d2ced98825fa2ed62a578664a691e91c92478a0b12b4d8af730525e216f03bd"
+    },
+    {
+      "path": "validation/m0r268_outlets.json",
+      "size": 25232,
+      "blob": "d74c2dd8ee74717216167a05ce04b0a5c9ebe451",
+      "sha256": "12d18c0eb57b67413e6e04384519c10fcb41bab8151be41084977bef34de0b4f"
+    },
+    {
+      "path": "validation/m0r268_pins.json",
+      "size": 25212,
+      "blob": "f921018017f50b1fece767fdcf6551496808d4da",
+      "sha256": "36e5f8f462bc5f9f8fd733a4f8259d9fbb94d2c7b9038249ff3b29da7ab2b7f0"
+    },
+    {
+      "path": "validation/m0r268_science.json",
+      "size": 42515,
+      "blob": "a1dd99c262c6a0d0a2aa046c956d68f488e53ad4",
+      "sha256": "9f1f35ed41c34f143a9936aa81386c9fd030ff0dd565b2510b7b9993927b29da"
+    }
+  ],
+  "subsequent": [
+    {
+      "path": "SHA256SUMS.txt",
+      "size": 274121,
+      "blob": "d0875ac4c12fe4ece4678faaeab24420586481d4",
+      "kind": "changed",
+      "priorBlob": "ca9eb62086d28b26b48ece3d60a290c026656f12"
+    },
+    {
+      "path": "docs/m0r268_2d_mixed_protocol.md",
+      "size": 1891,
+      "blob": "a57f1b9bd5b72f674d015f4df16a13a83546edf8",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_2d_mixed_review.md",
+      "size": 5079,
+      "blob": "c4c47242d056428cc99b366fec13504d22b402ff",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_2d_moving_protocol.md",
+      "size": 1527,
+      "blob": "026dc627b71aeb6ff68382c2452173575a4a7b4d",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_2d_moving_review.md",
+      "size": 4223,
+      "blob": "27c9873482fe983d9158727960c41cf4b3db4e80",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_adaptive_hydro_protocol.md",
+      "size": 2572,
+      "blob": "50eef90f95787b7afb02e63d2c6554ac36af8254",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_adaptive_hydro_review.md",
+      "size": 7294,
+      "blob": "278c05d10e8b74041cf4040e992577b81b54a168",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_adaptive_hydro_tracer_addendum.md",
+      "size": 1159,
+      "blob": "3ceb3e7975ece0ed0ef0157a5dc1f9c8b115d7c2",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_adaptive_nonuniform_protocol.md",
+      "size": 2985,
+      "blob": "13a40167f9fd3eb6f1c933d908629bcb325299ef",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_adaptive_nonuniform_review.md",
+      "size": 4831,
+      "blob": "85bdea2f949078882762738f1a389f0d99b1a506",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_adaptive_time_sync_protocol.md",
+      "size": 2231,
+      "blob": "7a3c35e2b16c41e13f5204fc2c9aba97c84788d6",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_adaptive_time_sync_review.md",
+      "size": 5929,
+      "blob": "906dbeba68ead7583d04950812cb64f72ae4abd2",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_bedload_active_amendment.md",
+      "size": 501,
+      "blob": "8b0c100316d500c7c4acc9f9c0f02076c2d0b2af",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_bedload_active_protocol.md",
+      "size": 2552,
+      "blob": "63310faad89a84bd2733c4d77879557c7b99dad3",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_bedload_active_review.md",
+      "size": 5225,
+      "blob": "cb4d7474c653fc702201ff637314efdee76cb465",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_closure_candidates_protocol.md",
+      "size": 2674,
+      "blob": "f2bfb2ba495aab749302db6f602574e72c394e99",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_closure_candidates_review.md",
+      "size": 5276,
+      "blob": "39a68c669a4d8b291f70dfe39611c9c5ce43a65c",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_common_flow_protocol.md",
+      "size": 1115,
+      "blob": "4b18e11406081883594bb1082467dc78e9acf842",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_common_flow_review.md",
+      "size": 3582,
+      "blob": "0436a75af3eabed65e3eebba13aba77682d52d0a",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_compartment_momentum_protocol.md",
+      "size": 1961,
+      "blob": "d62da0ea1d84c141ab0b6d7043484ee23942bd04",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_compartment_momentum_review.md",
+      "size": 4204,
+      "blob": "313275060571b4dbf80fdf7f03784c6bec5e6815",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_connected_subgrid_protocol.md",
+      "size": 3513,
+      "blob": "e2de1a039a241f350c4a462de590507e0e5ecc09",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_connected_subgrid_review.md",
+      "size": 5024,
+      "blob": "38f8fad0d0e89baac3273895da1f318b91cd62aa",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_dynamic_tide_protocol.md",
+      "size": 2015,
+      "blob": "50562a86f4f1beb2d0b188831c6fab64c3bb70b0",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_dynamic_tide_review.md",
+      "size": 3679,
+      "blob": "2ca85cbf93a4c5f373921f4cc2ad985141639787",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_exact_riemann_amendment.md",
+      "size": 853,
+      "blob": "f29646bea0a43f1f28eff897d9651e0b4e89650d",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_exact_riemann_protocol.md",
+      "size": 2323,
+      "blob": "fd1406ab956b6dacaa1d508f2e45d5e1de6ca2e2",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_exact_riemann_review.md",
+      "size": 4001,
+      "blob": "7917bda99a5fc856af3baf59e6c261c1bd33602c",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_exner_pore_protocol.md",
+      "size": 2381,
+      "blob": "f6a03c4336a1a877563416736423d14d2379f379",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_exner_pore_review.md",
+      "size": 5520,
+      "blob": "c19b0c95740e5441ed740de0071d047a6be770ac",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_external_sediment_protocol.md",
+      "size": 2529,
+      "blob": "72f4c04d1b6b7b5cae1fda92e32baead598f6fe3",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_external_sediment_review.md",
+      "size": 4282,
+      "blob": "7d26ccec2edc3f59afbf82b3bb2a9af1d337d42e",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_grain_exchange_protocol.md",
+      "size": 2369,
+      "blob": "4e2dc5c3cc6c285fefa4446c36016241782e70d2",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_grain_exchange_review.md",
+      "size": 4852,
+      "blob": "ef49e9e7c7be5fa71b10e46df00b638052a01a4b",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_grain_hydro_protocol.md",
+      "size": 2818,
+      "blob": "ff771f234bad17dfd44ce8083aba727d7fde6df5",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_grain_hydro_review.md",
+      "size": 5678,
+      "blob": "2da5f8de0c9271a87f800c36de6d3e6e56e0ef07",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_joint_budget_protocol.md",
+      "size": 2409,
+      "blob": "572e4003444b51b883d6e906ec20fb0799471a87",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_joint_budget_review.md",
+      "size": 5231,
+      "blob": "65cbb95ad4b94da29d05023bc8431f71942e1295",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_joint_hydro_protocol.md",
+      "size": 2122,
+      "blob": "7f4a95d9f27f64127c05aa441e778f027a077a7c",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_joint_hydro_review.md",
+      "size": 5356,
+      "blob": "f1f4a3dddafe55eb4eefcebed7d176c230a875fe",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_layered_remap_fix.md",
+      "size": 550,
+      "blob": "30c77d9c0983e080357abb99df15ff47b593629a",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_layered_remap_protocol.md",
+      "size": 1819,
+      "blob": "da2a3e7f1c8cec357ed92902fcabe04c692809a0",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_layered_remap_review.md",
+      "size": 4111,
+      "blob": "690ac5b8990ac8a885fa259af2bd7487e391484a",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_material_registry_protocol.md",
+      "size": 2476,
+      "blob": "ba2e3f9d4a13fa38f2fb653816f70f6bd1db35d3",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_material_registry_review.md",
+      "size": 5112,
+      "blob": "9c20c64419e85b15f9bd393b2a1f94a2aac51052",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_mixed_moving_protocol.md",
+      "size": 1224,
+      "blob": "3df1143cc92d8b7ad0dc5571999e0889d7286a97",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_mixed_moving_review.md",
+      "size": 4126,
+      "blob": "48f4d643858298dc5443b5766cd607373a4253a5",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_multicrest_protocol.md",
+      "size": 2418,
+      "blob": "fb02665f139578fbbd7c1b16d221a6853759bb06",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_multicrest_review.md",
+      "size": 4779,
+      "blob": "325268aa3f0d9d3fc18606a0b443df612c10cb2f",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_multirate_moving_protocol.md",
+      "size": 1700,
+      "blob": "a49e0d8fa35e45860641903c80c7dbabc8996d47",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_multirate_moving_review.md",
+      "size": 5192,
+      "blob": "72cea12ad2ba841e775f7d2aa952ddf6c0c45e1d",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_muscl_ssp_protocol.md",
+      "size": 1895,
+      "blob": "62655e5e7f309532716582d77aee1ce6975b6ecb",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_muscl_ssp_review.md",
+      "size": 3644,
+      "blob": "3913c64be8912e98a662c34cef06a8a9f384c9ba",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_native_protocol.md",
+      "size": 1997,
+      "blob": "ca515e9dd5cf9b875a4ca28678c9604a213282e9",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_native_review.md",
+      "size": 3573,
+      "blob": "2c6e48f584e331352030abf92fbdd9b87f76012b",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_oblique_reference_protocol.md",
+      "size": 2048,
+      "blob": "f7008f3c679778f33cb8331652aee5330d8b905d",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_oblique_reference_review.md",
+      "size": 4499,
+      "blob": "6c951e54d46119fa4e04692af9de8d22da61a0d4",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_projection_amendment.md",
+      "size": 921,
+      "blob": "2bf1821993c5464953161789bc5871a3aaebba40",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_projection_protocol.md",
+      "size": 1848,
+      "blob": "b45602b9eb692a73bc6466061b5af8ef0e861f9f",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_projection_review.md",
+      "size": 3580,
+      "blob": "77272e329c6ca530f69ab1897386088829f06c3d",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_ritter_amendment.md",
+      "size": 1013,
+      "blob": "fcf23ebef4173cd3750f0428f076d0ae7b9c6c14",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_ritter_protocol.md",
+      "size": 2136,
+      "blob": "41a2f2170ba14340687419ddb1b23311dc9c6e6b",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_ritter_review.md",
+      "size": 3857,
+      "blob": "e126a2cb0524590a7eac7bf235234cd284d51837",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_stratified_volume_protocol.md",
+      "size": 2045,
+      "blob": "761d15ef44b77fa7a50913052ccdf90fb1035c1b",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_stratified_volume_review.md",
+      "size": 4508,
+      "blob": "80cc162b4db6c82558d4e8d2faabbf3ad7eb04a2",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_subgrid_fill_spill_protocol.md",
+      "size": 2524,
+      "blob": "2c0abbf4dd5ad9198844a3ade42de16d295ae6c3",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_subgrid_fill_spill_review.md",
+      "size": 4853,
+      "blob": "403a649fc8323e3ad98c0b2e6e09f36694cfa82e",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_subgrid_pressure_protocol.md",
+      "size": 2127,
+      "blob": "90cff0a34a72844fa26f6acb382fe98af43dd1ca",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_subgrid_pressure_review.md",
+      "size": 4966,
+      "blob": "04b71cb82db91ec46b985a4dabdae5d5fb9193ee",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_time_window_protocol.md",
+      "size": 1845,
+      "blob": "0d0b5001647d6839863dfd8967c843cd69649331",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_time_window_review.md",
+      "size": 3350,
+      "blob": "ec189455c12f7f63ae9afe55ef3f78775a5b4d84",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_wetdry_open_addendum.md",
+      "size": 978,
+      "blob": "6fff095cd39a273fbf2bcc5454f1e1ae0eb46fb1",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_wetdry_open_protocol.md",
+      "size": 2313,
+      "blob": "a437d1fd08575cfe9a573416de5486df07c25a6a",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m0r268_wetdry_open_review.md",
+      "size": 6831,
+      "blob": "272c0d1885498c091e39a51b75846c594895f320",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m1_formal_attempt_20261214_protocol.md",
+      "size": 1584,
+      "blob": "57133a4e9b9177c18810ee822042fc03535a82cb",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m1_formal_attempt_20261214_review.md",
+      "size": 5425,
+      "blob": "82e601433a317d287406b6629f1082f76958f81e",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m1_recovery_multipath_amendment.md",
+      "size": 1681,
+      "blob": "08dbee76659c645035f8198e2e65cf481643ab1d",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m1_recovery_multipath_protocol.md",
+      "size": 1731,
+      "blob": "a389ac6986f5b862bf7e6946ca420db209fbf45e",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "docs/m1_recovery_multipath_review.md",
+      "size": 5303,
+      "blob": "a6112b49b6cd89da235cfa07041dc99c43a97d85",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tests/test_m0r268_native.py",
+      "size": 895,
+      "blob": "cfaec098b20705f266e0af089dcdee7e989cada0",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tests/test_m1_recovery_multipath.py",
+      "size": 6338,
+      "blob": "b84a99e43eabe30599931238396bace155358af6",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_2d_mixed.js",
+      "size": 37029,
+      "blob": "fba55c31c12401ad017974ea6488f8caf872bdfc",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_2d_moving.js",
+      "size": 33916,
+      "blob": "d583e265c55669e7258135b95399d2b8f3c42633",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_adaptive_hydro.py",
+      "size": 8874,
+      "blob": "6759ed6b811a0a2e70f697336164775219d19ef3",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_adaptive_hydro_tracer.py",
+      "size": 1122,
+      "blob": "6b073f130ea78b1304401b37f27401aa2bff6e5f",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_adaptive_nonuniform.cjs",
+      "size": 7619,
+      "blob": "91998e7ab9dfba11f3a4ee3440a3ee531e66a144",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_adaptive_time_sync.py",
+      "size": 8173,
+      "blob": "28f48dd29c84b84eccb6c96a08f9f2475abe681b",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_bedload_active.cjs",
+      "size": 7561,
+      "blob": "4e13b220b0d19058e9b25ba5affe225b4a570910",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_closure_candidates.js",
+      "size": 4779,
+      "blob": "5728710a4a7af9e281b4cbe3971129ca7023a40d",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_common_flow.py",
+      "size": 3308,
+      "blob": "c3e93bd726ba677c255b19d899eb3a86b4b23069",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_compartment_momentum.py",
+      "size": 8186,
+      "blob": "0812d58d5c8550b9a6c62fb4fbf3b91bec894fef",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_connected_subgrid.cjs",
+      "size": 8419,
+      "blob": "b7742b6d55875f123c0e9c025d0c8cd910db99fd",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_dynamic_tide.py",
+      "size": 8293,
+      "blob": "95eaea594bac6ff627bc5d1834af1d388dc9e4f0",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_exact_riemann.cjs",
+      "size": 7299,
+      "blob": "c86750210e0261986b157585fdec4d8d6e1a797c",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_exner_pore.py",
+      "size": 7784,
+      "blob": "dba9e0cb872849a96a3820eabeedeeeca90bc61c",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_external_sediment.js",
+      "size": 5445,
+      "blob": "c230e75a7d0130e3b5bdb2d8790bc445e44274ae",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_grain_exchange.cjs",
+      "size": 4476,
+      "blob": "986cfdcc69a12322c292ad1475013b89a5e8be9d",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_grain_hydro.py",
+      "size": 7635,
+      "blob": "f420e61d32e46b0e33c78b18b47d509611b5495e",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_joint_budget.cjs",
+      "size": 6436,
+      "blob": "1e233bafb2a697fd24ba0d7744a8cd76cce6c148",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_joint_hydro.py",
+      "size": 7263,
+      "blob": "a1d54d02df418e7d9c9bf83eead4fabdc9274c14",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_layered_remap.js",
+      "size": 23914,
+      "blob": "3838122a0a5d0d3e4e5aac8df46c1346e43d0f56",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_material_registry.js",
+      "size": 30814,
+      "blob": "9f1e130a1613baaaee41b8a272f7f1740fc966f2",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_mixed_moving.js",
+      "size": 9757,
+      "blob": "6a1502647edced6a15212cb0960ef8630ee452a0",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_multicrest.py",
+      "size": 7560,
+      "blob": "c26e962b5eceef9e448dcc239f36ca311ed49b61",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_multirate_moving.js",
+      "size": 16203,
+      "blob": "5edbfd06ad4d4bdcfb37cc41e48051386caf528f",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_muscl_ssp.cjs",
+      "size": 5776,
+      "blob": "41930a5ab9018be8018bb72f026fe8a73367ef24",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_native_camera.py",
+      "size": 1172,
+      "blob": "eb8ef8bc4137e24cbcab3e31b9058dd7ac1f1680",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_native_order.py",
+      "size": 5216,
+      "blob": "458532327162fee1f6f0d6022b1b84b26ff0d311",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_oblique_reference.js",
+      "size": 40758,
+      "blob": "b488bfbc74ec4e6daf556033b343342ff0215166",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_projection.cjs",
+      "size": 7131,
+      "blob": "c71baee3eebb4a95574c5c7192baa909de7be564",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_ritter.cjs",
+      "size": 5403,
+      "blob": "e2d407584995f76f2146e728862d5bf8a8e0254e",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_stratified_volume.cjs",
+      "size": 7181,
+      "blob": "a53aca8d9276ab842af1bad36f7a9dad08314235",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_subgrid_fill_spill.cjs",
+      "size": 6711,
+      "blob": "1fd1eb4c1b778a25aaa738d611cc43fe2782d858",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_subgrid_pressure.py",
+      "size": 6617,
+      "blob": "b0d6cd321266a298b2749a9f29dd74405788f080",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_time_window.cjs",
+      "size": 7260,
+      "blob": "3f7f869a021453c1c98ba699bebe6f139489dc28",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_wetdry_cycle.py",
+      "size": 1371,
+      "blob": "4c9a81e5c17ceae71c5c20f9e5ebd736ff795187",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m0r268_wetdry_open.py",
+      "size": 9009,
+      "blob": "59b38861d1f638ef6079e138b4a70a2e6700c753",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m1_recovery_multipath.py",
+      "size": 10994,
+      "blob": "ba9ee4a81e502db55245e62fb0d53cb7dc48b905",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_2d_mixed_v8.json",
+      "size": 6155,
+      "blob": "3b76d2a7309bf18f39991728de044626822531ea",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_2d_moving_v8.json",
+      "size": 10488,
+      "blob": "d7bf3863c03e335e67ecd1a21b6b448f0e37ca88",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_adaptive_hydro_cost.json",
+      "size": 171,
+      "blob": "dc3c6b0cc93412b156e454da3da0b95e2be22e4f",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_adaptive_hydro_git_pins.json",
+      "size": 981,
+      "blob": "f072b484c6d2b9511beeb80ed653d52a32ef234c",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_adaptive_hydro_science.json.gz.b64",
+      "size": 5737,
+      "blob": "0ab1a38079ece25f705cd1370a9c51f87ba436f3",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_adaptive_hydro_tracer.json",
+      "size": 2026,
+      "blob": "cfce287939e6c6d43ed5de5ddada2778a4e47242",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_adaptive_nonuniform_cost.json",
+      "size": 123,
+      "blob": "028e076d1da200a8a2d9138754df2498aa5fb716",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_adaptive_nonuniform_git_pins.json",
+      "size": 622,
+      "blob": "74cb7e92e4762e8e5bcf0fbb7db836b4a79b7e9a",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_adaptive_nonuniform_science.json",
+      "size": 57767,
+      "blob": "345d49733499f4b3e541afeaa19b01097c1c6b5d",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_adaptive_time_sync_cost.json",
+      "size": 191,
+      "blob": "f72a2b54a6cfb5036a95030d9d0ba1120183624b",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_adaptive_time_sync_git_pins.json",
+      "size": 719,
+      "blob": "1463b9f5638319b0cebdaaacc69303ac754716d7",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_adaptive_time_sync_science.json.gz.b64",
+      "size": 9653,
+      "blob": "57273e28d16aa9c1e391656afde9a93ac3003f24",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_bedload_active_cost.json",
+      "size": 117,
+      "blob": "49dec0c642545646dc763d2d380ad6e688492021",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_bedload_active_git_pins.json",
+      "size": 647,
+      "blob": "125a212872ad87a0a66a57b59a4bc89003841b08",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_bedload_active_science.json",
+      "size": 605266,
+      "blob": "c75ffcea8c70fbb7e1606f6d5821d0b00a852ef4",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_closure_candidates_v8.json",
+      "size": 18339,
+      "blob": "0a4d7cac837e75a2f3d1a7f465afc7131777602f",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_compartment_momentum_cost.json",
+      "size": 191,
+      "blob": "8099d8858622543aead587cc4ee7e18ed0389dcd",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_compartment_momentum_git_pins.json",
+      "size": 626,
+      "blob": "339b69580e4a0e0294e610fdf1bacddf1ca7a7e0",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_compartment_momentum_science.json",
+      "size": 5731,
+      "blob": "ae4e96f3bf8f229ecaf90d180a77c4bca6b0f0a0",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_connected_subgrid_cost.json",
+      "size": 158,
+      "blob": "4f2bbdc95b3d53ca45a1977c234b65f506d2a35b",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_connected_subgrid_git_pins.json",
+      "size": 612,
+      "blob": "3539613946417311cc7328c217327e2bc77a593c",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_connected_subgrid_science.json",
+      "size": 26932,
+      "blob": "43533d788a93729052d78943c2f9b9cc4cb36a3a",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_dynamic_tide_cost.json",
+      "size": 214,
+      "blob": "66ecdfb9e414a3fada279e1aa6924d3a7bac606b",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_dynamic_tide_git_pins.json",
+      "size": 783,
+      "blob": "28a90e507067ba0da5e5433ce09c2e14b70c1d3e",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_dynamic_tide_science.json",
+      "size": 5707,
+      "blob": "80a821b2a5bf276cf9ad2fbf8e254ad0a4c19bd8",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_exact_riemann_cost.json",
+      "size": 238,
+      "blob": "639615ddee7be5ee7c9b19e66016007417304e8a",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_exact_riemann_git_pins.json",
+      "size": 700,
+      "blob": "7015246704e2d3739b0961b06b06ce433222535e",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_exact_riemann_science.json",
+      "size": 95196,
+      "blob": "271c2e3d3af3d43f1e24f75e6c5c4030563e1a74",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_exner_pore_cost.json",
+      "size": 210,
+      "blob": "18b0ccd22b0f6592d53ccf7c8bedb94d913a8d87",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_exner_pore_git_pins.json",
+      "size": 546,
+      "blob": "2be5cf4a1abf4cf50c18df3a7cf9a5cb604024a6",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_exner_pore_science.json",
+      "size": 2858,
+      "blob": "a5f50d37b58f9b14074b268e06cd434f01723b32",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_external_sediment_v8.json",
+      "size": 6731,
+      "blob": "9c2e4460f188fb8b2540d6bf80d5a4510a5a8aae",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_grain_exchange_cost.json",
+      "size": 154,
+      "blob": "ca20f80b12862895b5dc9c9ce6afc0513e600da2",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_grain_exchange_git_pins.json",
+      "size": 597,
+      "blob": "31067031371724bffe0df53a937089e36083b1eb",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_grain_exchange_science.json",
+      "size": 34270,
+      "blob": "b8fcd5b9b54e07f2542725f0c640a0855d676038",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_grain_hydro_cost.json",
+      "size": 182,
+      "blob": "80eeee31172d5894c91c1a9580069640eb9ff82b",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_grain_hydro_git_pins.json",
+      "size": 692,
+      "blob": "2b2fb608e8083201dca53c0a042cf14f502c7d73",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_grain_hydro_summary.json",
+      "size": 4411,
+      "blob": "fb0bebae9ed2fbe7aeb4ecb9489f5b22025c8495",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_joint_budget_cost.json",
+      "size": 123,
+      "blob": "c009e77485eee90219438a81baa306de6e203e46",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_joint_budget_git_pins.json",
+      "size": 557,
+      "blob": "52242591353db6ccd99ee92c24f42dc174b6e199",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_joint_budget_science.json",
+      "size": 51338,
+      "blob": "aa8fe160c38c06e13aaee12220a6dd1b6a47ed90",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_joint_hydro_cost.json",
+      "size": 182,
+      "blob": "a64608c70e8ca57067122a534470b0ef9e7c23be",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_joint_hydro_git_pins.json",
+      "size": 551,
+      "blob": "54d959efb5afbff35dc037eefde5668345620d09",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_joint_hydro_science.json",
+      "size": 4798,
+      "blob": "bebdc8ece9694f2b7e80877ddb8d8b7b3b3c5874",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_layered_remap_fixed_v8.json",
+      "size": 4668,
+      "blob": "db8a6752f7742722d15a5161b879c0dfbb05be92",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_layered_remap_v8.json",
+      "size": 373,
+      "blob": "b32c0339724c34838f1fa50e6890383eb8dab61d",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_material_registry_v8.json",
+      "size": 6485,
+      "blob": "fb4b3b845c54b9f43d2c17b1ca445f433f58700e",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_mixed_moving_v8.json",
+      "size": 306813,
+      "blob": "9695cd927114d5b87dbeb0b8d96068d230a04178",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_multicrest_cost.json",
+      "size": 171,
+      "blob": "99972a7080db2954b9e62e68f383e43542756d4f",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_multicrest_git_pins.json",
+      "size": 576,
+      "blob": "fe2b5bbe36e1e5226c11b3483de9b692548ae999",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_multicrest_science.json",
+      "size": 1114,
+      "blob": "a91f84c6ee5d955154bff5c853bc9225ccd503dc",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_multirate_moving_v8.json",
+      "size": 497050,
+      "blob": "1e7196ca05ad534e2ff05a2a2ff01f82e2e14972",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_muscl_ssp_cost.json",
+      "size": 133,
+      "blob": "0d34952a21d6a553098a8e53d325ad524efd47c0",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_muscl_ssp_git_pins.json",
+      "size": 590,
+      "blob": "152e8574d9892208bc058960745a3d02afb0aa08",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_muscl_ssp_science.json",
+      "size": 125594,
+      "blob": "41481baddb4b7a83feb310ed3aa1b3093d1d661b",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_native_local_run.json",
+      "size": 10629,
+      "blob": "dbe8da025a4104de09e21b9e84719021d16fb1d6",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_oblique_reference_v8.json",
+      "size": 16216,
+      "blob": "2117b9c11c59e355174d0a4bf7c6fd68b8ce3de1",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_projection_cost.json",
+      "size": 228,
+      "blob": "74861401f3dc3e751452013039abc77ff2b0e6aa",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_projection_git_pins.json",
+      "size": 782,
+      "blob": "41c92c5ced6d2c16b78710594394a292807dee62",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_projection_science.json",
+      "size": 129050,
+      "blob": "978b7bcba45449e454709e42390b07f751316d3f",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_ritter_cost.json",
+      "size": 123,
+      "blob": "e3bf0e82237e7fd81dc98f56e4a5ba6284f36dfc",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_ritter_git_pins.json",
+      "size": 658,
+      "blob": "b1a2999477fd85fc5e77db557514503028dd2731",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_ritter_science.json",
+      "size": 80311,
+      "blob": "1f89cc783a90494c05f4dda0b820650552131023",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_stratified_volume_cost.json",
+      "size": 113,
+      "blob": "75cc106ddc9f6ccbb65aa96ee11cad380bbce986",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_stratified_volume_git_pins.json",
+      "size": 582,
+      "blob": "67bf6b6c4d3fa95f58b4215147c97f731b3020a8",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_stratified_volume_science.json",
+      "size": 19755,
+      "blob": "f1a871a10e32300aceb5a91634618aa0136b7f5f",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_subgrid_fill_spill_cost.json",
+      "size": 120,
+      "blob": "9df0b8094d0b37f4f4da0c6a85cc4d4629704ca2",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_subgrid_fill_spill_git_pins.json",
+      "size": 617,
+      "blob": "0043ca6a72d1b39836d542cd42c64fdab1c8fc7b",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_subgrid_fill_spill_science.json",
+      "size": 5216,
+      "blob": "78a7479d70a13946b16a6d7b948e62e6526626be",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_subgrid_pressure_cost.json",
+      "size": 207,
+      "blob": "59dfed53b4b5ae1b7d50fb0163a475a81d51bb25",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_subgrid_pressure_git_pins.json",
+      "size": 713,
+      "blob": "8a27b886a403e4118141190be4b4e4763e94b6ff",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_subgrid_pressure_historical_tests.txt",
+      "size": 624,
+      "blob": "d5b51968fc396159ed6076ec4c2412a1eda54a2e",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_subgrid_pressure_science.json",
+      "size": 4418,
+      "blob": "e8db4313abe9ec138bdb43293badf4b8a721ee1d",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_time_window_cost.json",
+      "size": 124,
+      "blob": "58313766ec175f5d8c077e5af85c249508fd02cd",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_time_window_git_pins.json",
+      "size": 678,
+      "blob": "e492e312cef8fb741f6a2b1e9e513dcf2a81f7dd",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_time_window_science.json",
+      "size": 143353,
+      "blob": "5f8c0da0e57b263cc7d90567ee8b2b076a1db5de",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_wetdry_cycle.json",
+      "size": 241,
+      "blob": "f17729879dd7d274c8d9614089f14e884de16e2e",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_wetdry_open_cost.json",
+      "size": 172,
+      "blob": "677e3dd40b5d536e72519a0ea4ca057eee8bffeb",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_wetdry_open_git_pins.json",
+      "size": 805,
+      "blob": "09e0945a34bd0299ce5c4402821156e728aaed17",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_wetdry_open_science.json",
+      "size": 4563,
+      "blob": "4f9d09b301f7921d67d0eea3d0c5d9f31e29d533",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m1_formal_attempt_20261214.json",
+      "size": 15833,
+      "blob": "f99682572c783707ae38bd1f132ed6330eb56faf",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m1_recovery_archive_pins.json",
+      "size": 12666,
+      "blob": "3d93cc7809f7d9cc19f92581b63eef768ac78dbc",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m1_recovery_native_summary.json",
+      "size": 2699,
+      "blob": "10a5b70c95ca41d23928175d478eba2265fef057",
+      "kind": "added",
+      "priorBlob": null
+    }
+  ],
+  "removed": [],
+  "scope": "Pinned GitHub tree and original manifest inventory; not native content verification"
+}
