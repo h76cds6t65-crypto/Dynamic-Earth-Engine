@@ -1,0 +1,23 @@
+# R01 cross-series bridge — native scoped result 2026-12-14
+User-approved policy: 不同研究系列應當相互提供成果，而不是彼此獨立、重複建造。 See docs/cross_series_reuse_policy.md preregistered at 60787e6a604c972f62881277260d5504694fafaf.
+Parent 4f1e0eb9bd2f5b2e72ef10539aacb7f376a690ac. Native direct Git DNS failed. Selective restoration: 579 Python files from M226 archive (outer SHA256 ea34340f7a7d4a14ee2977a4188574a55bfbad1f9ec1119305e78eb24e70d1d7), 3 from M266 (345d650456c96dc9f4b9bcac2dd648ee09f541d926c9da00877df495807f9382), 4 from correct M267 (eed508ed43b54ef9fae1be875ee09385647fc13c714585e80e3ec964489689c5), each checked against archive manifest. Sixteen original source/test Git blobs verified against M267 and current candidate branch. No full archive-chain restoration claim. Original 3 test methods (E017 plus E018 original discrete comparator) passed, 6.116s not benchmark. New native science executed three times, last two stdout byte-identical. Reproduce: PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=.:tests python -m unittest -q test_m0r267_e018 test_m0r266_e017; PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python -m tools.experiment_r01_e018_bridge.
+Actual reuse: T01 geometry/edge index; T02/T03 existing flux via E018; T06 original comparator; E018 signed Fraction kg receipts; T05 Stock/State and E017 remap. No second solver or ledger. Canonical coarse->fine direction, twice-mm endpoints, topology hash and caller epoch, integral ns relative time window; preserve positive/negative exact gross flux separately and signed net integer+remainder. Read-only per-cell exact sediment reconstruction on ALL faces, no reapplying transferred stocks. Project final water/solid stocks to existing State/Stock (nominal water density1000 kg/m3, zero bed stock because original passive fixture has no bed evolution); 24 original E017 additional refinements at completed window, 216 scalar stock checks across integer/debt/exact for water/suspension/zero solid, no losses. 720 original E018 steps, 2208 mixed windows, 824 windows with negative-direction gross flow (not necessarily within-window reversals), 2196 with noninteger net ng, 4 rejection controls (missing receipt, changed mass, nonintegral ns, incomplete group). No speed claim.
+Limitations: fixed fully wet flat geometry, whole-edge mixed faces, no true multi-strip AMR, no coarse/fine independent reference pair or ACSCS correction, no actual bed/carbon, no dynamic coarsening or post-remap physical continuation yet. No globally unique receipt id, durable deduplication, authenticated log, absolute clock/epoch binding to authority; topology hash is local Python repr, not canonical cross-runtime schema. Separate projection may redistribute aggregate integer vs debt representation relative to other projections, exact sum conserved; E017 preserves all three across tested remap. No production activation or formal admission. R02 remains NOT_ACTIVATED. Next: E017-to-E018 continuation at explicit new epoch/time with old topology invalidation, actual multi-strip geometry in shared T01 extension and common-support comparator; only then evaluate bounded ACSCS on distinct low/reference fluxes. R03/R05/R10/R18/R21/T07 support as useful, not new duplicate implementations. Original M1/Astra, M34, LATEST, main, runtime, CSV, root manifest, 10% gate and strict shrink/full independent replay unchanged.
+New code blobs native == remote: b1aa3a50e279d97b857fed3abcc25495accc7ef0, ef2eabf8215dfdcd5aff4350b5d93496ba950a94, ed1c2a5a0ec7ced3c12a4411bd93caadc5f65bb2.
+## Dependency pins
+src/mixed_mesh_candidate.py 365f03f5969e2197b0e40479c8998aca2a7e1ac3
+src/mixed_exchange_candidate.py 587206aca918cda6a79db93550edf2d0523dd1c8
+src/mixed_flux_candidate.py 9bc11ee74fcbeae3c39884e849b76656ca39d999
+src/e018_subcycle.py 4d6e277e908e6f840d6700dd8b1c146a68636da2
+src/swe_2d_candidate.py 42b72d60debacbd584e441179dd17f076674dac6
+src/mixed_remap_candidate.py 17104297e9a731b9012b4e2449cdac692395d474
+src/mixed_sediment_candidate.py 2052f67bafdee5fdecc67daef79555a41d1a8874
+src/swe_reference_candidate.py f5cd11c9e9addf2e111981e3a4ff322747ada662
+src/swe_topography_candidate.py 742fad67acb07a5c0bb20082c326ac0adc4b1606
+src/swe_wetdry_limits.py 810122be983c1fa42e8343f2e6e8c99af2a927be
+src/e017_batch_remap.py 5442bcba7d6fd6997a119a7ae83e24c1eee5352b
+tools/experiment_m0r267_e018.py 328d38b2e113540391f1491d5f0a975ef3a968b0
+tools/check_m0r267_reference.py db1cf771bf334f3d74def085e01b615813e28967
+tests/test_m0r267_e018.py c71dd8bdbf65d7343081c77c004dbe234d00c7fb
+tests/test_m0r266_e017.py 90ccf05876f4db5c2935414abd1344de1cc1bda4
+tools/experiment_m0r266_e017.py 272484fb960b921d090a83e96e9dc4a81160aae1
