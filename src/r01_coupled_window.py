@@ -31,12 +31,19 @@ def aggregate_fused(mesh, run):
     return tuple(out)
 
 
-def cap(slack,change):
+def cap_division(slack,change):
     require(slack>=0,'infeasible baseline')
     return min(F(1),slack/-change) if change<0 else F(1)
 
 
-def coupled(s,low,ref,window_ns):
+def cap(slack,change):
+    require(slack>=0,'infeasible baseline')
+    if change>=0 or slack>=-change:
+        return F(1)
+    return slack/-change
+
+
+def coupled(s,low,ref,window_ns,*,all_interior=False):
     require(len(low.log)*low.dt_ns==len(ref.log)*ref.dt_ns==window_ns,'one window')
     compare(s,low,ref,window_ns)
     m=s.mesh; x=low.initial; base=low.log[-1][1]
@@ -45,6 +52,8 @@ def coupled(s,low,ref,window_ns):
     l,r=aggregate_fused(m,low),aggregate_fused(m,ref)
     strips={k for _,_,_,k,_ in s.strips}
     chosen={k for k in strips if any(abs(a-b)*NG>=1 for a,b in zip(l[k][1][2:],r[k][1][2:]))}
+    if all_interior:
+        chosen={k for k,(_,j,_,_) in enumerate(m.faces) if j is not None}
     delta=[[F(0)]*4 for _ in x]; gross=[[F(0)]*2 for _ in x]; dg=[[F(0)]*2 for _ in x]
     reconstructed=[list(v) for v in x]
     for k,(i,j,_,_) in enumerate(m.faces):
