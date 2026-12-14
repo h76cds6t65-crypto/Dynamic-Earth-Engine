@@ -1,0 +1,12 @@
+{
+  "scope": "isolated research, failed screen retained; not root manifest replacement",
+  "commit": "c19f17cab9b92bb46877cf5ab6318221cbfac19b",
+  "files": {
+    "docs/m0r268_ritter_protocol.md": "41a2f2170ba14340687419ddb1b23311dc9c6e6b",
+    "docs/m0r268_ritter_amendment.md": "fcf23ebef4173cd3750f0428f076d0ae7b9c6c14",
+    "tools/m0r268_ritter.cjs": "e2d407584995f76f2146e728862d5bf8a8e0254e",
+    "validation/m0r268_ritter_science.json": "1f89cc783a90494c05f4dda0b820650552131023",
+    "validation/m0r268_ritter_cost.json": "e3bf0e82237e7fd81dc98f56e4a5ba6284f36dfc",
+    "docs/m0r268_ritter_review.md": "e126a2cb0524590a7eac7bf235234cd284d51837"
+  }
+}
