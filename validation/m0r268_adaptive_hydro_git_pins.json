@@ -1,0 +1,15 @@
+{
+  "scope": "research supplement only; no root manifest replacement",
+  "commit": "201f9de1402ca46984cbba602e2a642d8031a59d",
+  "files": {
+    "docs/m0r268_adaptive_hydro_protocol.md": "50eef90f95787b7afb02e63d2c6554ac36af8254",
+    "tools/m0r268_adaptive_hydro.py": "6759ed6b811a0a2e70f697336164775219d19ef3",
+    "validation/m0r268_adaptive_hydro_science.json.gz.b64": "0ab1a38079ece25f705cd1370a9c51f87ba436f3",
+    "validation/m0r268_adaptive_hydro_cost.json": "dc3c6b0cc93412b156e454da3da0b95e2be22e4f",
+    "docs/m0r268_adaptive_hydro_tracer_addendum.md": "3ceb3e7975ece0ed0ef0157a5dc1f9c8b115d7c2",
+    "tools/m0r268_adaptive_hydro_tracer.py": "6b073f130ea78b1304401b37f27401aa2bff6e5f",
+    "validation/m0r268_adaptive_hydro_tracer.json": "cfce287939e6c6d43ed5de5ddada2778a4e47242",
+    "docs/m0r268_adaptive_hydro_review.md": "278c05d10e8b74041cf4040e992577b81b54a168"
+  },
+  "decoded_science_sha256": "3f3c03791befb089186110d5ba374cc296b6558b1cc3fa8806bbb6155fca10e2"
+}
