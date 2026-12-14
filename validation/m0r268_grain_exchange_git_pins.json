@@ -1,0 +1,11 @@
+{
+  "scope": "research supplement only; no root manifest replacement",
+  "commit": "abe18f7d7dc4780ab28daf80248cf88eed265855",
+  "files": {
+    "docs/m0r268_grain_exchange_protocol.md": "4e2dc5c3cc6c285fefa4446c36016241782e70d2",
+    "tools/m0r268_grain_exchange.cjs": "986cfdcc69a12322c292ad1475013b89a5e8be9d",
+    "validation/m0r268_grain_exchange_science.json": "b8fcd5b9b54e07f2542725f0c640a0855d676038",
+    "validation/m0r268_grain_exchange_cost.json": "ca20f80b12862895b5dc9c9ce6afc0513e600da2",
+    "docs/m0r268_grain_exchange_review.md": "ef49e9e7c7be5fa71b10e46df00b638052a01a4b"
+  }
+}
