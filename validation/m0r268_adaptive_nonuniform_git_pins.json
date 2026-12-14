@@ -1,0 +1,11 @@
+{
+  "scope": "research supplement only; no root manifest replacement",
+  "commit": "32581b53763ba62a89ef6394ae6745c5f05a6eaf",
+  "files": {
+    "docs/m0r268_adaptive_nonuniform_protocol.md": "13a40167f9fd3eb6f1c933d908629bcb325299ef",
+    "tools/m0r268_adaptive_nonuniform.cjs": "91998e7ab9dfba11f3a4ee3440a3ee531e66a144",
+    "validation/m0r268_adaptive_nonuniform_science.json": "345d49733499f4b3e541afeaa19b01097c1c6b5d",
+    "validation/m0r268_adaptive_nonuniform_cost.json": "028e076d1da200a8a2d9138754df2498aa5fb716",
+    "docs/m0r268_adaptive_nonuniform_review.md": "85bdea2f949078882762738f1a389f0d99b1a506"
+  }
+}
