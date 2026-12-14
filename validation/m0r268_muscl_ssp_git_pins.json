@@ -1,0 +1,11 @@
+{
+  "scope": "isolated research; failed screen retained; not root manifest replacement",
+  "commit": "4b4c237e8e203ed2bf1be27ae9cd42d03a016cb5",
+  "files": {
+    "docs/m0r268_muscl_ssp_protocol.md": "62655e5e7f309532716582d77aee1ce6975b6ecb",
+    "tools/m0r268_muscl_ssp.cjs": "41930a5ab9018be8018bb72f026fe8a73367ef24",
+    "validation/m0r268_muscl_ssp_science.json": "41481baddb4b7a83feb310ed3aa1b3093d1d661b",
+    "validation/m0r268_muscl_ssp_cost.json": "0d34952a21d6a553098a8e53d325ad524efd47c0",
+    "docs/m0r268_muscl_ssp_review.md": "3913c64be8912e98a662c34cef06a8a9f384c9ba"
+  }
+}
