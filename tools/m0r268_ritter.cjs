@@ -9,7 +9,8 @@ function wave(h,q){
 }
 function face(h,q,H,Q){
  const [u,c]=wave(h,q),[v,d]=wave(H,Q)
- if(!h&&!H)return [0,0,0]
+ // Suppress unresolvable floating-point tail at the FACE, not in cell stocks.
+ if(h<1e-280&&H<1e-280)return [0,0,Math.max(abs(u)+2*c,abs(v)+2*d)]
  const sl=!h?v-2*d:!H?u-c:Math.min(u-c,v-d)
  const sr=!h?v+d:!H?u+2*c:Math.max(u+c,v+d)
  const fl=q*u+.5*G*h*h,fr=Q*v+.5*G*H*H
@@ -41,7 +42,7 @@ function run(n,shared){
   const [w,p,speed]=face(h[a],q[a],h[b],q[b]);evals++
   const j=w>=0?a:b
   ok(h[j]>0||w===0,'dry donor')
-  return [w,p,h[j]>0?w*s[j]/h[j]:0,speed]
+  return [w,p,h[j]>0?w*(s[j]/h[j]):0,speed]
  }
  while(t<T){
   let f, left,right
