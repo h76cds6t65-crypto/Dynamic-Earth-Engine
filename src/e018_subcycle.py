@@ -19,10 +19,18 @@ def hydro(mesh,x):
 
 
 def subcycle(mesh,u,stock,dt,steps,*,ratio=2):
+    return subcycle_exact(mesh,extensive(mesh,u,stock),dt,steps,ratio=ratio)
+
+
+def subcycle_exact(mesh,x,dt,steps,*,ratio=2):
+    """Resume exact extensive state at a completed sync boundary."""
+    x=tuple(tuple(row) for row in x)
+    if len(x)!=len(mesh.keys) or any(len(a)!=4 or any(type(v) is not F for v in a) or a[0]<0 or a[3]<0 or (not a[0] and any(a[1:])) for a in x):
+        raise ValueError('exact extensive stock')
     if type(dt) is not F or dt<=0 or type(steps) is not int or steps<=0 or type(ratio) is not int or ratio<=0 or steps%ratio:raise ValueError('time')
     fine=tuple('/t' in k for k in mesh.keys)
     if not any(fine) or all(fine):raise ValueError('mixed mesh required')
-    x=extensive(mesh,u,stock);p=hydro(mesh,x);log=[]
+    p=hydro(mesh,x);log=[]
     for k in range(steps):
         rate,flux=rates(mesh,p,9.81)
         if float(dt)*rate>.4:raise ValueError('CFL')
