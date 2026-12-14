@@ -1,0 +1,1 @@
+{"input_intervals": [80, 120], "median_ratio": 0.043731031847277536, "output_strips": 160, "pairs_ns": [[10680496, 887611], [9498931, 453796], [9149283, 390170], [10158788, 456089], [9391729, 410710], [9438700, 376960], [9390587, 409438]], "peaks_bytes": [131872, 16552], "repetitions": 10, "scope": "interval intersection only; extraction and stitching excluded", "wins": 7}
