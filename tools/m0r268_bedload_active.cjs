@@ -27,21 +27,22 @@ function step(s,faces,dt,indexed){
   const req=D.map((d,k)=>{capCalls++;return mass[a]?dt*capacity(tau,d,width)*(A[a][k]/mass[a]):0})
   const row={id,a,b,req};rows.push(row);if(indexed)by[a].push(row)
  }
- const next=A.map(a=>a.slice()),sub=B.map(a=>a.slice()),exported=nz(),receipts=[],limits=[]
+ const remaining=A.map(a=>a.slice()),incoming=A.map(()=>nz()),sub=B.map(a=>a.slice()),exported=nz(),receipts=[],limits=[]
  for(let a=0;a<N;a++){
   const r=indexed?by[a]:rows.filter(x=>x.a===a)
   const requested=D.map((_,k)=>sum(r.map(x=>x.req[k])))
   const f=requested.map((x,k)=>x>A[a][k]?A[a][k]/x:1)
   const spent=nz()
   for(const x of r){
-   const m=x.req.map((v,k)=>Math.min(v*f[k],Math.max(0,A[a][k]-spent[k])))
-   for(let k=0;k<K;k++){spent[k]+=m[k];if(x.b>=0)next[x.b][k]+=m[k];else exported[k]+=m[k]}
+   const m=x.req.map((v,k)=>Math.min(v*f[k],remaining[a][k]))
+   for(let k=0;k<K;k++){spent[k]+=m[k];remaining[a][k]-=m[k];if(x.b>=0)incoming[x.b][k]+=m[k];else exported[k]+=m[k]}
    receipts.push({id:x.id,a,b:x.b,m})
   }
-  for(let k=0;k<K;k++){next[a][k]-=spent[k];ok(spent[k]<=A[a][k]+1e-12&&next[a][k]>=-1e-12,'opening stock')}
+  for(let k=0;k<K;k++){ok(spent[k]<=A[a][k]+1e-12&&remaining[a][k]>=0,'opening stock')}
   limits.push(f.filter(x=>x<1).length)
  }
  // Sync-only mixing; no second spending of received or replenished stock.
+ const next=remaining.map((a,i)=>a.map((v,k)=>v+incoming[i][k]))
  let fill=0,bury=0
  for(let i=0;i<N;i++){
   const m=sum(next[i]),b=sum(sub[i]),delta=target[i]-m
