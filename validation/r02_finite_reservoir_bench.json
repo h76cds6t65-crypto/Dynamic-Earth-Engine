@@ -1,0 +1,1 @@
+{"batches": 8, "domain_windows": 16, "median_ratio": 0.007499336872007025, "pairs_ns": [[26677058, 235546], [35610836, 178659], [27438317, 251359], [26056611, 177958], [26419838, 226632], [32324795, 177989], [28795346, 215946]], "peaks_bytes": [37548, 13316], "scope": "aggregate already audited ledgers only; first audit retained", "wins": 7}
