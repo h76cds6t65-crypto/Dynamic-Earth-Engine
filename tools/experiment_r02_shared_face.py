@@ -42,5 +42,4 @@ def science():
             rows.append(dict(mask=sorted(mask),kind=kind,axis=axis,**stats,max_cfl=max(v[-1] for v in result[1]),wet_after=sum(v[0]>0 for v in result[0])))
     return dict(scope='local partition schedule on same mesh, synchronous closed fixed bed',cases=rows,reference_steps=64,partition_steps=128,rejections=rejections,formal='NOT_RUN')
 
-
 if __name__=='__main__':print(json.dumps(science(),sort_keys=True))
