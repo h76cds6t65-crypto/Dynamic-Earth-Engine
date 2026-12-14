@@ -1,0 +1,56 @@
+name: M1 public overlay pinned export
+on:
+  push:
+    branches: [dev/m1-overlay-batch-transport]
+    paths: ['.github/workflows/m1-public-overlay-export.yml']
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: e79e42ea0faed03d02ab1ff249ab47636eadf774
+          persist-credentials: false
+      - name: Verify and export public bytes only
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, zipfile
+          root=pathlib.Path('.')
+          def blob(raw):
+              return hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+          raw=(root/'validation/m1_public_overlay_inventory.json').read_bytes()
+          assert blob(raw)=='3085af2cbf82d06b9995cd556ee3cd2d4ef3d7af'
+          inv=json.loads(raw)
+          pins=inv['original20']+[x for x in inv['subsequent'] if x['kind']=='added']
+          assert len(pins)==len({p['path'] for p in pins})==220
+          def put(z,name,raw):
+              info=zipfile.ZipInfo(name,(1980,1,1,0,0,0))
+              info.compress_type=zipfile.ZIP_DEFLATED
+              info.external_attr=0o100644<<16
+              z.writestr(info,raw)
+          out=pathlib.Path('public-overlay.zip')
+          with zipfile.ZipFile(out,'w') as z:
+              for p in sorted(pins,key=lambda x:x['path']):
+                  path=pathlib.PurePosixPath(p['path'])
+                  assert not path.is_absolute() and '..' not in path.parts and path.as_posix()==p['path']
+                  assert path.as_posix()!='SHA256SUMS.txt'
+                  src=root/path
+                  assert src.is_file() and not src.is_symlink()
+                  data=src.read_bytes()
+                  assert len(data)==p['size'] and blob(data)==p['blob'],p['path']
+                  if 'sha256' in p: assert hashlib.sha256(data).hexdigest()==p['sha256']
+                  put(z,'payload/'+p['path'],data)
+              put(z,'inventory.json',raw)
+          print('sha256',hashlib.sha256(out.read_bytes()).hexdigest(),'bytes',out.stat().st_size,'files',len(pins))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m1-public-overlay-pinned
+          path: public-overlay.zip
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
