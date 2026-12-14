@@ -1,0 +1,341 @@
+{
+  "archive_recovery": {
+    "base": 1178,
+    "merged_manifest_sha256": "b7bcadbc7281586ae75833501968c6aaf53d5881a0bde676f9c5970b0f99679b",
+    "outer": 43,
+    "public_overlay_native": "NOT_RUN",
+    "supplement": 3239,
+    "unchanged": 4417
+  },
+  "camera": {
+    "boundaries": 48,
+    "commits": 44,
+    "formal": "NOT_RUN",
+    "prior_timeout": "RETAINED",
+    "residuals": 1340,
+    "retries": 44,
+    "segments": [
+      {
+        "authority_hash": "19c0ffad4abffcd0e29511cfac0653c27721341f8b010a3f37d7b25735d538b7",
+        "exact_reference_match": true,
+        "mode": "none",
+        "publications": 0,
+        "rejections": 0,
+        "residuals": 335,
+        "source_sha": "b4905990479daaa9ba10f69b101ebb6ccb9580ab470a7ca836a49acac7727d93",
+        "view_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "views": 0
+      },
+      {
+        "authority_hash": "19c0ffad4abffcd0e29511cfac0653c27721341f8b010a3f37d7b25735d538b7",
+        "exact_reference_match": true,
+        "mode": "fixed",
+        "publications": 12,
+        "rejections": 24,
+        "residuals": 335,
+        "source_sha": "b4905990479daaa9ba10f69b101ebb6ccb9580ab470a7ca836a49acac7727d93",
+        "view_hash": "8613900c098a905c24f096d6ee826471ce34aad9d92d2fbf98412708899b253d",
+        "views": 12
+      },
+      {
+        "authority_hash": "19c0ffad4abffcd0e29511cfac0653c27721341f8b010a3f37d7b25735d538b7",
+        "exact_reference_match": true,
+        "mode": "moving",
+        "publications": 12,
+        "rejections": 10,
+        "residuals": 335,
+        "source_sha": "b4905990479daaa9ba10f69b101ebb6ccb9580ab470a7ca836a49acac7727d93",
+        "view_hash": "e1ad77d6bd7deb4833c04bab1bb85d3b98aa323546af1b85b3608a617563f9d7",
+        "views": 9
+      },
+      {
+        "authority_hash": "19c0ffad4abffcd0e29511cfac0653c27721341f8b010a3f37d7b25735d538b7",
+        "exact_reference_match": true,
+        "mode": "demand",
+        "publications": 5,
+        "rejections": 10,
+        "residuals": 335,
+        "source_sha": "b4905990479daaa9ba10f69b101ebb6ccb9580ab470a7ca836a49acac7727d93",
+        "view_hash": "e1ad77d6bd7deb4833c04bab1bb85d3b98aa323546af1b85b3608a617563f9d7",
+        "views": 9
+      },
+      {
+        "authority_hash": "623e8ad9ca13a880fb49138bae7188d9d5de7c4885c6a5a4b7f66e356ecb5eea",
+        "different": true,
+        "mode": "negative"
+      }
+    ],
+    "view_rejections": 44
+  },
+  "formal": {
+    "admission": "BLOCKED",
+    "engineering": {
+      "NOT_RUN": 331
+    },
+    "open": 44,
+    "original_m1_relative": 0.15724904642722426,
+    "play": {
+      "NOT_RUN": 13
+    }
+  },
+  "order": {
+    "benchmark": {
+      "frames": 16,
+      "median_ratio": 0.1510402442616894,
+      "pairs_ns": [
+        [
+          3310388,
+          579220
+        ],
+        [
+          3352800,
+          468745
+        ],
+        [
+          3072115,
+          464013
+        ],
+        [
+          3613815,
+          448127
+        ],
+        [
+          3212429,
+          493907
+        ]
+      ],
+      "peaks": [
+        9752,
+        7384
+      ],
+      "wins": 5
+    },
+    "decision": "NOT_ADOPTED",
+    "delayed_gap_ng": 14655496060935,
+    "early_gap_ng": 11724132406504,
+    "identical_science_runs": 2,
+    "results": [
+      {
+        "delayed_export_ng": 8841309865571,
+        "early_export_ng": 13918071820152,
+        "factor": 2,
+        "steps": 4,
+        "trajectory": "2769edf5268668d50dfa6f0180b062eab62c567d1e0ff38b20bff31e3da4c5a1",
+        "windows": [
+          {
+            "delayed": {
+              "deposited": 4241071426,
+              "erosion": 20312503906248,
+              "export": 0,
+              "new_source": 0,
+              "old_source": 0,
+              "reconcile": 0,
+              "suspension": 20308262834822,
+              "water": 406250078125000
+            },
+            "early": {
+              "deposited": 3906249999,
+              "erosion": 20312503906248,
+              "export": 1660156555172,
+              "new_source": 1660156555172,
+              "old_source": 0,
+              "reconcile": 0,
+              "suspension": 18648441101077,
+              "water": 406250078125000
+            },
+            "end_ns": 62500000,
+            "order_delta_ng": -1660156555172
+          },
+          {
+            "delayed": {
+              "deposited": 8649828064,
+              "erosion": 19634968627919,
+              "export": 1659821733744,
+              "new_source": 0,
+              "old_source": 1659821733744,
+              "reconcile": 0,
+              "suspension": 38274759900933,
+              "water": 373047025146480
+            },
+            "early": {
+              "deposited": 7981031048,
+              "erosion": 19634968627919,
+              "export": 3027430063242,
+              "new_source": 1520166601178,
+              "old_source": 1507263462064,
+              "reconcile": 0,
+              "suspension": 35247998634706,
+              "water": 373047025146480
+            },
+            "end_ns": 125000000,
+            "order_delta_ng": -1367608329498
+          },
+          {
+            "delayed": {
+              "deposited": 13184391501,
+              "erosion": 19056023332586,
+              "export": 3027600421182,
+              "new_source": 0,
+              "old_source": 3027600421182,
+              "reconcile": 0,
+              "suspension": 54289998420836,
+              "water": 344123996124263
+            },
+            "early": {
+              "deposited": 12185626707,
+              "erosion": 19056023332586,
+              "export": 4152633636567,
+              "new_source": 1398695836426,
+              "old_source": 2753937800141,
+              "reconcile": 0,
+              "suspension": 50139202704018,
+              "water": 344123996124263
+            },
+            "end_ns": 187500000,
+            "order_delta_ng": -1125033215385
+          },
+          {
+            "delayed": {
+              "deposited": 17807067271,
+              "erosion": 18557728276505,
+              "export": 4153887710645,
+              "new_source": 0,
+              "old_source": 4153887710645,
+              "reconcile": 0,
+              "suspension": 68676031919425,
+              "water": 318848781933780
+            },
+            "early": {
+              "deposited": 16485320229,
+              "erosion": 18557728276505,
+              "export": 5077851565171,
+              "new_source": 1292968201157,
+              "old_source": 3784883364014,
+              "reconcile": 0,
+              "suspension": 63602594095123,
+              "water": 318848781933780
+            },
+            "end_ns": 250000000,
+            "order_delta_ng": -923963854526
+          }
+        ]
+      },
+      {
+        "delayed_export_ng": 23496805926506,
+        "early_export_ng": 25642204226656,
+        "factor": 4,
+        "steps": 16,
+        "trajectory": "6f2b778cb98ac86fc675404557314ec8ad146e2572a0b221aad1487d066a1375",
+        "windows": [
+          {
+            "delayed": {
+              "deposited": 2701354538,
+              "erosion": 19401015433765,
+              "export": 1980313392313,
+              "new_source": 0,
+              "old_source": 1980313392313,
+              "reconcile": 0,
+              "suspension": 17418000686914,
+              "water": 731039277638914
+            },
+            "early": {
+              "deposited": 2516601887,
+              "erosion": 19401015433765,
+              "export": 3139145647759,
+              "new_source": 1312897043332,
+              "old_source": 1826248604427,
+              "reconcile": 0,
+              "suspension": 16259353184119,
+              "water": 731039277638914
+            },
+            "end_ns": 62500000,
+            "order_delta_ng": -1158832255446
+          },
+          {
+            "delayed": {
+              "deposited": 7223857156,
+              "erosion": 17548837960455,
+              "export": 5646875327470,
+              "new_source": 0,
+              "old_source": 5646875327470,
+              "reconcile": 0,
+              "suspension": 29312739462743,
+              "water": 563088279288777
+            },
+            "early": {
+              "deposited": 6759104035,
+              "erosion": 17548837960455,
+              "export": 6231325244508,
+              "new_source": 1003851083014,
+              "old_source": 5227474161494,
+              "reconcile": 0,
+              "suspension": 27570106796031,
+              "water": 563088279288777
+            },
+            "end_ns": 125000000,
+            "order_delta_ng": -584449917038
+          },
+          {
+            "delayed": {
+              "deposited": 11752305909,
+              "erosion": 16386799034807,
+              "export": 7491934612266,
+              "new_source": 0,
+              "old_source": 7491934612266,
+              "reconcile": 0,
+              "suspension": 38195851579375,
+              "water": 454365743130023
+            },
+            "early": {
+              "deposited": 11044961628,
+              "erosion": 16386799034807,
+              "export": 7773229483750,
+              "new_source": 807866722228,
+              "old_source": 6965362761522,
+              "reconcile": 0,
+              "suspension": 36172631385460,
+              "water": 454365743130023
+            },
+            "end_ns": 187500000,
+            "order_delta_ng": -281294871484
+          },
+          {
+            "delayed": {
+              "deposited": 16081794630,
+              "erosion": 15631658147041,
+              "export": 8377682594457,
+              "new_source": 0,
+              "old_source": 8377682594457,
+              "reconcile": 0,
+              "suspension": 45433745337329,
+              "water": 380995321784807
+            },
+            "early": {
+              "deposited": 15179971530,
+              "erosion": 15631658147041,
+              "export": 8498503850639,
+              "new_source": 677334483016,
+              "old_source": 7821169367623,
+              "reconcile": 0,
+              "suspension": 43290605710332,
+              "water": 380995321784807
+            },
+            "end_ns": 250000000,
+            "order_delta_ng": -120821256182
+          }
+        ]
+      }
+    ],
+    "scope": "matched flow within resolution; no causal full-gap attribution"
+  },
+  "parent": "437bb4c2efdadc2354350fd504768de2b680a3e4",
+  "prior_public_node_cli": "NOT_RUN",
+  "private_parent": "ceb43bf9b61ee63dae30b75c6946132034d8cafd",
+  "status": "NATIVE_RECOVERY_AND_ORDER_DIAGNOSTIC_ONLY",
+  "tests": {
+    "new": 2,
+    "passed": 26,
+    "scope": "selected"
+  },
+  "version": "M0R268-native-addendum"
+}
