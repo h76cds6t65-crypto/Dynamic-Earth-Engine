@@ -63,6 +63,32 @@ def subcycle_open(mesh,x,dt,steps,bed,boundary,*,cached_boundary=False):
     return _subcycle(mesh,x,dt,steps,1,tuple(map(float,bed)),boundary=dict(boundary),bed_exact=tuple(bed),cached_boundary=cached_boundary)
 
 
+def exact_receipt(x,i,j,L,left,right,dt,incoming=None):
+    """One canonical physical receipt, shared by global and regional updates."""
+    w=tuple(dt*F(L)*F(v) for v in left);s=F(0);donor=None
+    if j is None:
+        if incoming is not None:
+            if w[0]<0:s=w[0]*incoming
+            elif w[0]>0:donor=i
+        elif w[0]:raise ArithmeticError('wall mass')
+    elif w[0]:donor=i if w[0]>0 else j
+    if donor is not None:
+        if not x[donor][0]:raise ValueError('dry donor')
+        s=w[0]*x[donor][3]/x[donor][0]
+    z=w+(s,)
+    if right is None:return z,z,donor
+    r=tuple(dt*F(L)*F(v) for v in right)
+    if r[0]!=w[0]:raise ArithmeticError('sided water mismatch')
+    return z,r+(s,),donor
+
+
+def finish_exact(x,delta,outgoing):
+    if any(o>a[0] for o,a in zip(outgoing,x,strict=True)):raise ValueError('donor budget')
+    new=tuple(tuple(a+b for a,b in zip(row,d,strict=True)) for row,d in zip(x,delta,strict=True))
+    if any(a[0]<0 or a[3]<0 or (not a[0] and any(a[1:])) for a in new):raise ArithmeticError('positivity')
+    return new
+
+
 def _subcycle(mesh,x,dt,steps,ratio,bed,*,uniform=False,boundary=None,bed_exact=None,cached_boundary=True,bed_rate_fn=bed_rates):
     """Resume exact extensive state at a completed sync boundary."""
     x=tuple(tuple(row) for row in x)
@@ -81,36 +107,13 @@ def _subcycle(mesh,x,dt,steps,ratio,bed,*,uniform=False,boundary=None,bed_exact=
         for face_id,(row,face) in enumerate(zip(flux,mesh.faces,strict=True)):
             i,j,L,f,*right=row
             if (i,j)!=face[:2]:raise ArithmeticError('face identity')
-            w=tuple(dt*F(L)*F(v) for v in f)
-            s=F(0)
-            if j is None:
-                if boundary and face_id in boundary:
-                    if w[0]<0:s=w[0]*boundary[face_id][1]
-                    elif w[0]>0:
-                        outgoing[i]+=w[0]
-                        if not x[i][0]:raise ValueError('dry donor')
-                        s=w[0]*x[i][3]/x[i][0]
-                elif w[0]:raise ArithmeticError('wall mass')
-            elif w[0]:
-                donor=i if w[0]>0 else j
-                outgoing[donor]+=abs(w[0])
-                if not x[donor][0]:raise ValueError('dry donor')
-                s=w[0]*x[donor][3]/x[donor][0]
-            z=w+(s,)
-            if bed is None:
-                zr=z
-                receipts.append((i,j,z))
-            else:
-                r=tuple(dt*F(L)*F(v) for v in right[0])
-                if r[0]!=w[0]:raise ArithmeticError('sided water mismatch')
-                zr=r+(s,)
-                receipts.append((i,j,z,zr))
+            z,zr,donor=exact_receipt(x,i,j,L,f,right[0] if bed is not None else None,dt,boundary[face_id][1] if boundary and face_id in boundary else None)
+            if donor is not None:outgoing[donor]+=abs(z[0])
+            receipts.append((i,j,z) if bed is None else (i,j,z,zr))
             for d,v in enumerate(z):
                 delta[i][d]-=v
                 if j is not None:delta[j][d]+=zr[d]
-        if any(o>a[0] for o,a in zip(outgoing,x)):raise ValueError('donor budget')
-        new=tuple(tuple(a+b for a,b in zip(row,d)) for row,d in zip(x,delta))
-        if any(a[0]<0 or a[3]<0 or (not a[0] and any(a[1:])) for a in new):raise ArithmeticError('positivity')
+        new=finish_exact(x,delta,outgoing)
         q=hydro(mesh,new);p=tuple(v if f or (k+1)%ratio==0 else old for f,v,old in zip(fine,q,p))
         log.append((x,new,tuple(receipts),p,float(dt)*rate));x=new
     return x,tuple(log)
