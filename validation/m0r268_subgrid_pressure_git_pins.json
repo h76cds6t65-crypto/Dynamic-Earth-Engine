@@ -1,0 +1,12 @@
+{
+  "scope": "research supplement only; no root manifest replacement",
+  "commit": "0a05d8154afc8a014399de51e5962c01d93213cd",
+  "files": {
+    "docs/m0r268_subgrid_pressure_protocol.md": "90cff0a34a72844fa26f6acb382fe98af43dd1ca",
+    "tools/m0r268_subgrid_pressure.py": "b0d6cd321266a298b2749a9f29dd74405788f080",
+    "validation/m0r268_subgrid_pressure_science.json": "e8db4313abe9ec138bdb43293badf4b8a721ee1d",
+    "validation/m0r268_subgrid_pressure_cost.json": "59dfed53b4b5ae1b7d50fb0163a475a81d51bb25",
+    "validation/m0r268_subgrid_pressure_historical_tests.txt": "d5b51968fc396159ed6076ec4c2412a1eda54a2e",
+    "docs/m0r268_subgrid_pressure_review.md": "04b71cb82db91ec46b985a4dabdae5d5fb9193ee"
+  }
+}
