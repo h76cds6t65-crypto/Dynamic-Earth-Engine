@@ -1,0 +1,248 @@
+{
+  "status": "REMOTE_CAPSULE_READBACK_PASS",
+  "scope": "26 distinct public paths, V8 fixed-Huffman decoding, native material subset separately validated",
+  "groups": [
+    {
+      "path": "validation/m1_overlay_base_capsule_01.json",
+      "capsuleBlob": "cb37d201a49ace5c43b640f25e0b61884183caba",
+      "count": 5,
+      "raw": 25526,
+      "encoded": 17600,
+      "plain64": 34044,
+      "rows": [
+        {
+          "path": "docs/m0r268_gap_review.md",
+          "raw": 6473,
+          "encoded": 5868,
+          "sha256": "f8ac8f68afb0f472678665e344f66017179ab6465f34af1ebc3d7ff441308ec1",
+          "blob": "9a03bf1b47903055795fb6425d66db4a986bf580"
+        },
+        {
+          "path": "docs/m0r268_outlet_protocol.md",
+          "raw": 1907,
+          "encoded": 1776,
+          "sha256": "8876276d7c0609937bd53fe1d5e57af5d6872410ee879481b1e46687acc71bee",
+          "blob": "07c401559052edf0b3107aeead8579a91f694e6a"
+        },
+        {
+          "path": "docs/m0r268_outlet_review.md",
+          "raw": 3127,
+          "encoded": 3044,
+          "sha256": "b33cb8e65f8ea277e0901776c9cc9ee3b389c40641ae5e7bf50177b5ca1e47a5",
+          "blob": "82fa0a817c2667ce9470588659562a723d46bead"
+        },
+        {
+          "path": "docs/m0r268_outlets.svg",
+          "raw": 10922,
+          "encoded": 4096,
+          "sha256": "46808f209f95973beb921cc248a5905748555a685a117901f0a36b59ee02af22",
+          "blob": "c6c9976e538cb3e7764ed2fb90e674a76eeaa67c"
+        },
+        {
+          "path": "docs/m0r268_protocol.md",
+          "raw": 3097,
+          "encoded": 2816,
+          "sha256": "caf2716313586190056198335e5d0f3b16c28815ef8df5bd67144476073324b7",
+          "blob": "322171242fdada976eaf1b21c71f2e76289371aa"
+        }
+      ]
+    },
+    {
+      "path": "validation/m1_overlay_base_capsule_02.json",
+      "capsuleBlob": "a39ff000b45c9da4189c180be4c002e0a7620d15",
+      "count": 5,
+      "raw": 31070,
+      "encoded": 21348,
+      "plain64": 41432,
+      "rows": [
+        {
+          "path": "tests/m0r268.test.cjs",
+          "raw": 5541,
+          "encoded": 3792,
+          "sha256": "d104f7c732db503cc3b59d176d71b023581c337c7da89695ab26e2ac277a3b85",
+          "blob": "819e46699b62a73f167ac0c8d608de982f1f3226"
+        },
+        {
+          "path": "tools/m0r268_audit.cjs",
+          "raw": 6636,
+          "encoded": 4408,
+          "sha256": "841f3113f8706fb4fd3c47a0901692c813fb7418e2a5cd32e4b0ab8790f69ae4",
+          "blob": "8c3dea7c23287121ff0a434e7435b984edb5affd"
+        },
+        {
+          "path": "tools/m0r268_camera.cjs",
+          "raw": 4766,
+          "encoded": 3908,
+          "sha256": "c502c99d16453be5def556c0ba1260a0af20324375bb6b36b1fa895ee6aa05d3",
+          "blob": "283b31cba9ac58fe119c0c44fd5eb561821eebd2"
+        },
+        {
+          "path": "tools/m0r268_coast.cjs",
+          "raw": 6919,
+          "encoded": 4512,
+          "sha256": "032a16fca23f00500d500090b01202a244aa8f48dbd0b74f3ca4a07f54b49dd9",
+          "blob": "a3e9b0ce1a2822faaf8d4cf518e12d722d7b8ae7"
+        },
+        {
+          "path": "tools/m0r268_outlet.cjs",
+          "raw": 7208,
+          "encoded": 4728,
+          "sha256": "a59f58684d2ea592342cb1b22655f51e58aea61c91cea460a3421f7678193814",
+          "blob": "4f61e16d73f7e2bd027786c6738fdf41c73464bc"
+        }
+      ]
+    },
+    {
+      "path": "validation/m1_overlay_base_capsule_03.json",
+      "capsuleBlob": "7535bbfa39c6b02962d4e59e8775afdc353a4377",
+      "count": 5,
+      "raw": 18337,
+      "encoded": 11916,
+      "plain64": 24456,
+      "rows": [
+        {
+          "path": "tools/m0r268_pairs.cjs",
+          "raw": 968,
+          "encoded": 840,
+          "sha256": "645f74f3b9fc28687f29291360dd7bd6f5dbb139395a7551805236593dfe6d9f",
+          "blob": "961c47b21c802699669e772cfdd67311ba3f3bd4"
+        },
+        {
+          "path": "tools/m0r268_pulses.cjs",
+          "raw": 6227,
+          "encoded": 3712,
+          "sha256": "0392c6976f941c203d460935f1bb5a15da0705d79e5be933edb14416837aaf4d",
+          "blob": "09024a1410318c49b7e9322571dc9a8f0b41e269"
+        },
+        {
+          "path": "tools/replay_m0r268.cjs",
+          "raw": 3421,
+          "encoded": 2488,
+          "sha256": "367c0a8802bcbc299e2cec2f374775e5bd4a2cfb202bcf93337d501a0d0ad825",
+          "blob": "73561799af0c327180224c50f904665ab47abf70"
+        },
+        {
+          "path": "tools/replay_m0r268_outlets.cjs",
+          "raw": 5000,
+          "encoded": 3768,
+          "sha256": "570ce9feae5a361a53f7fb907f1c86b21a9485161347560d59e500a44f2f19b7",
+          "blob": "743e2d1df60c2c5445ef085bfa1dde7da2de0481"
+        },
+        {
+          "path": "validation/m0r268_cost.json",
+          "raw": 2721,
+          "encoded": 1108,
+          "sha256": "615a32aed4d38af5b995720d549d796f8c1ca0c9d8273fb41484110f2e4b076c",
+          "blob": "fb5d54fd65c0aac0bb097dbaba74b87b8ead10a4"
+        }
+      ]
+    },
+    {
+      "path": "validation/m1_overlay_base_capsule_04.json",
+      "capsuleBlob": "67ff74f97d27de364ae5dfdc066e7d57f000aa65",
+      "count": 5,
+      "raw": 97377,
+      "encoded": 40220,
+      "plain64": 129844,
+      "rows": [
+        {
+          "path": "validation/m0r268_local_run.json",
+          "raw": 2587,
+          "encoded": 2364,
+          "sha256": "b2249e4c7675f1314baf8204d57886a8fb80a7ac9d1a9d3136610049d15dbd91",
+          "blob": "67b7c7772216c585781c1601f43cc7ecd91c80a6"
+        },
+        {
+          "path": "validation/m0r268_outlet_run.json",
+          "raw": 1831,
+          "encoded": 1060,
+          "sha256": "2d2ced98825fa2ed62a578664a691e91c92478a0b12b4d8af730525e216f03bd",
+          "blob": "9031809ce45643da936d56d9dc1e62c271cb7e7e"
+        },
+        {
+          "path": "validation/m0r268_outlets.json",
+          "raw": 25232,
+          "encoded": 8588,
+          "sha256": "12d18c0eb57b67413e6e04384519c10fcb41bab8151be41084977bef34de0b4f",
+          "blob": "d74c2dd8ee74717216167a05ce04b0a5c9ebe451"
+        },
+        {
+          "path": "validation/m0r268_pins.json",
+          "raw": 25212,
+          "encoded": 18696,
+          "sha256": "36e5f8f462bc5f9f8fd733a4f8259d9fbb94d2c7b9038249ff3b29da7ab2b7f0",
+          "blob": "f921018017f50b1fece767fdcf6551496808d4da"
+        },
+        {
+          "path": "validation/m0r268_science.json",
+          "raw": 42515,
+          "encoded": 9512,
+          "sha256": "9f1f35ed41c34f143a9936aa81386c9fd030ff0dd565b2510b7b9993927b29da",
+          "blob": "a1dd99c262c6a0d0a2aa046c956d68f488e53ad4"
+        }
+      ]
+    },
+    {
+      "path": "validation/m1_public_material_capsule.json",
+      "capsuleBlob": "3b435f59db8d349d9413daa1c9e3672ead69dcfc",
+      "count": 1,
+      "raw": 30814,
+      "encoded": 12544,
+      "plain64": 41088,
+      "rows": [
+        {
+          "path": "tools/m0r268_material_registry.js",
+          "raw": 30814,
+          "encoded": 12544,
+          "sha256": "7a060081d86e8342acafc61514c7629406f6b679e67732e49a0b7d58a93a2c53",
+          "blob": "9f1e130a1613baaaee41b8a272f7f1740fc966f2"
+        }
+      ]
+    },
+    {
+      "path": "validation/m1_overlay_subset_capsule_02.json",
+      "capsuleBlob": "0ad0c332c7bd5bf05d2c3f7537b75f4bf155a0f6",
+      "count": 5,
+      "raw": 39182,
+      "encoded": 21944,
+      "plain64": 52248,
+      "rows": [
+        {
+          "path": "validation/m0r268_material_registry_v8.json",
+          "raw": 6485,
+          "encoded": 2352,
+          "sha256": "af8e3b33311b5d9ac748e494282da61e64ea79a673e0309db4eb986e264032ae",
+          "blob": "fb4b3b845c54b9f43d2c17b1ca445f433f58700e"
+        },
+        {
+          "path": "tools/m1_recovery_multipath.py",
+          "raw": 10994,
+          "encoded": 6128,
+          "sha256": "3d5d93a7b88392b91d49fad48f0ecd3721f8b1f10bf85dec1e2817349eabea0d",
+          "blob": "ba9ee4a81e502db55245e62fb0d53cb7dc48b905"
+        },
+        {
+          "path": "tests/test_m1_recovery_multipath.py",
+          "raw": 6338,
+          "encoded": 3032,
+          "sha256": "169958a251844e8681e16c32cfb8f6f30573f3c375337dd083c60c493a8161de",
+          "blob": "b84a99e43eabe30599931238396bace155358af6"
+        },
+        {
+          "path": "validation/m1_recovery_native_summary.json",
+          "raw": 2699,
+          "encoded": 1960,
+          "sha256": "0ad3abf658216c3da0f80bcbcaab8ca209425153366feeb2bda83f9722e4125f",
+          "blob": "10a5b70c95ca41d23928175d478eba2265fef057"
+        },
+        {
+          "path": "validation/m1_recovery_archive_pins.json",
+          "raw": 12666,
+          "encoded": 8472,
+          "sha256": "ec6002ac9a8249cc6297b029bfad5b274951a506f6416e04f19135da2e2f6f40",
+          "blob": "3d93cc7809f7d9cc19f92581b63eef768ac78dbc"
+        }
+      ]
+    }
+  ]
+}
