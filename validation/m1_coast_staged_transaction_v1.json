@@ -1,0 +1,134 @@
+{
+  "status": "INCOMPLETE_GATE_NOT_EVALUATED",
+  "previous_ticks_ns": [
+    590000000,
+    330000000,
+    200000000
+  ],
+  "ticks_ns": [
+    600000000,
+    350000000,
+    220000000
+  ],
+  "cumulative_replayed_prefix_ns": [
+    330000000,
+    150000000,
+    170000000
+  ],
+  "new_steps": 50,
+  "total_steps": 1170,
+  "rows": [
+    {
+      "factor": 1,
+      "tick": 600000000,
+      "steps": 600,
+      "new_steps": 10,
+      "version": 62,
+      "db_bytes": 13594624,
+      "db_sha256": "b42f91304353cd2a2d3a900436074668b61a0bfd110b2c88c13e5f7c30537264",
+      "state_hash": "fa98308d0b80c45790cab1d78d8767b90f4058c8b7a660dd077d4c5962667554",
+      "chain": "b276e70362653ccba9a47caf10e03cbb85f87b5f2583cebd06d50b517d3eaa7f",
+      "solid_out_ng": 852726802910688,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "prior_prefix_exact": true
+    },
+    {
+      "factor": 2,
+      "tick": 350000000,
+      "steps": 350,
+      "new_steps": 20,
+      "version": 37,
+      "db_bytes": 30167040,
+      "db_sha256": "c216a5c105c5dea3422b89f0d8f18c327ca2756c9167d449df107e31a6720f01",
+      "state_hash": "0978d87a6248f5fd9a55a0ef8a4114413136d38375d55f1bd36d5480b24f087f",
+      "chain": "7116f5ade281886036d2faaaf69a9c6f37d92fde411bacada92529c79fb956ff",
+      "solid_out_ng": 407559634001504,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "prior_prefix_exact": true
+    },
+    {
+      "factor": 4,
+      "tick": 220000000,
+      "steps": 220,
+      "new_steps": 20,
+      "version": 24,
+      "db_bytes": 75005952,
+      "db_sha256": "a6b6212cc2f1157e83ed3348f7900a59808595f279de06ea449768c643d53aa2",
+      "state_hash": "dc950925a41ef15d2a9aba876d17e0dae3ba98634dfb12d6c3083cdf61fe98d8",
+      "chain": "bafdbb9de0fffcbdff0e2216d48b3684b5e2900c4af1a44178a6c8cff1f6d764",
+      "solid_out_ng": 205574184506481,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "prior_prefix_exact": true
+    }
+  ],
+  "common_time": {
+    "ns": 220000000,
+    "common_samples": 221,
+    "exports_ng": [
+      32330994200687,
+      93470228557125,
+      205574184506481
+    ],
+    "diagnostic_relative": 0.5453211755088917,
+    "strict_shrink": false,
+    "gate_pass": null
+  },
+  "controls": {
+    "coarse_direct_vs_staged_exact": true,
+    "coarse_direct_seconds": 3.4324292930014053,
+    "coarse_staged_seconds": 2.1439223139987007,
+    "coarse_stage_sha256": "2ba1c890bdc4012513b859913b5613115ccce8c237b092a5c3fad7705932238f",
+    "guards": [
+      "bad_pin",
+      "partial_publish",
+      "wrong_binding"
+    ],
+    "fine200_210_direct_vs_staged_exact": true,
+    "fine210_db_sha256": "99de21b2c0e5b7ad2aba3706da49f144534f8904ba759ecd4c639556e9925d70",
+    "fine210_stage_sha256": "3e0ef9356b185fdf4aa71aef77d70ab5e069c00eb97ff9e06f29a0bd9089621a",
+    "fine_direct_seconds": 9.039356479001071,
+    "forced_exit": {
+      "exit_code": 87,
+      "pending_ns": 212000000,
+      "committed_ns": 210000000,
+      "stage_sha256": "34f687cc4c85ddada136a92ab8874e0597ffebce9f80ad1a62da3d95cad66f47",
+      "source_db_unchanged": true,
+      "resumed_and_committed_ns": 220000000,
+      "final_stage_sha256": "48fd817169f0a68efaf0b799c03b0da4909af8eabf8dfb51eeece3f90d48a893"
+    }
+  },
+  "backup": {
+    "base_archive_sha256": "61aa615de79978b18aa770eda4eefd1559df32f71c68e9968859a59b7323c3b1",
+    "full": {
+      "name": "M1_coast_candidate_staged_v1_20261214.zip",
+      "bytes": 27693799,
+      "sha256": "854bb65783b6be01fbd65a4cf6476c165e6af571b3ab873597fc550cf78cfb7c",
+      "payloads": 26,
+      "library_status": "REJECTED_STORAGE_LIMIT"
+    },
+    "delta": {
+      "name": "M1_coast_candidate_staged_v1_DELTA_20261214.zip",
+      "bytes": 3058518,
+      "sha256": "749a2b050c7ddf506a1f585a1b7400ce58bc575706f7ad7fc48829892c597ca2",
+      "reconstructed_payloads": 27,
+      "exact_byte_comparison": true,
+      "library_roundtrip_exact": true,
+      "changed_blocks": [
+        89,
+        477,
+        1793,
+        932
+      ]
+    }
+  },
+  "source_blobs": {
+    "resume_v5": "2c7286db711caf19748880d0635ee743722c6ef1",
+    "stage": "bf95374be70d1195aa725d70c51cbc0492fa3c48",
+    "delta": "e4db745fa72bb3971bedeec6b15df18b9b9ca767"
+  },
+  "native_summary_blob": "6dd7e81b3221abaddcbb2bcbb2143ccf553bb4d4",
+  "formal_changes": 0
+}
