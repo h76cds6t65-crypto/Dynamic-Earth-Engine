@@ -1,0 +1,135 @@
+{
+  "cache": {
+    "calls": [
+      345,
+      5
+    ],
+    "trace_exact": true
+  },
+  "formal_changes": 0,
+  "full_gate": "NOT_RUN",
+  "retry": {
+    "accepted_ns": 500000,
+    "opening_immutable": true,
+    "preflight_ns": 579057,
+    "preflight_rejects": [],
+    "rejected_ns": [
+      1000000
+    ],
+    "scope": "constructed 300m/s opening, not original scenario"
+  },
+  "rows": [
+    {
+      "checkpoint": "7f128d98a562645d9697360e0d81ae1af5504fbc984ce6b1fd69c25bca86144b",
+      "commands": 4,
+      "dt_ns": [
+        1000000,
+        1000000,
+        500001,
+        1000000,
+        1000000,
+        499999
+      ],
+      "face_rows": 360,
+      "factor": 1,
+      "gross_ng": {
+        "B": 0,
+        "D": 0,
+        "E": 0,
+        "T": 0,
+        "dry": 0
+      },
+      "max_momentum_residual": 2.7755575615628914e-17,
+      "max_projection_ng": 1.5,
+      "outbox": 4,
+      "receipts": [
+        "8f33c7af2c7d7ce392423c0e39ab2467c4cafc050506d543a211822f3ed3ca14",
+        "6044939910b067a14283747e410b4be77d34a07183aca5230afff9650dae592e",
+        "30ae17e7c548cd24a801769697fd84dd0dfb44b7afffd710cda084f380010509",
+        "36d9ae2e8587e2114e3850e84e6f5a4d815b36d984eb0fe82dfa941af7a1f2bf"
+      ],
+      "rejections": 0,
+      "solid_out_ng": 0,
+      "solid_residual_ng": 0,
+      "solid_rows": 607,
+      "state": "a2bd33abbdbc3bcf673fa156c84e99a750088a974836daa83d58655902cc9788",
+      "tick": 5000000,
+      "water_residual_ng": 0
+    },
+    {
+      "checkpoint": "cc8a74f1259d7e1aeb009d9deeff3c64aa09fbd534a96688b35b1b91af413c3c",
+      "commands": 4,
+      "dt_ns": [
+        1000000,
+        1000000,
+        500001,
+        1000000,
+        1000000,
+        499999
+      ],
+      "face_rows": 1320,
+      "factor": 2,
+      "gross_ng": {
+        "B": 0,
+        "D": 0,
+        "E": 0,
+        "T": 0,
+        "dry": 0
+      },
+      "max_momentum_residual": 5.551115123125783e-17,
+      "max_projection_ng": 2.0,
+      "outbox": 4,
+      "receipts": [
+        "fb38df0112e8c4d36828ac681c77b600fc6426c2258b93ff8a9a64be2ac4f0e4",
+        "ed823f43781b24a1bcf9fd2b66bac7f1017d18b90a3546376f5c60393625523d",
+        "1c147e4e86ce8fe3fd0b880991467b87297023b26b1ff8db058257016d4977b5",
+        "373cb465185705d4f7b1b8f2d86d6041dd4ed31db6a7fb83fe29bd3f2b8904ed"
+      ],
+      "rejections": 0,
+      "solid_out_ng": 0,
+      "solid_residual_ng": 0,
+      "solid_rows": 2398,
+      "state": "e0ab8ba14460d33ff3d52eeb28f3a85fdcb358d12ccea939c44e5124c8262d8f",
+      "tick": 5000000,
+      "water_residual_ng": 0
+    },
+    {
+      "checkpoint": "22863304f5849e9701b70dbfd5566839cc61a142ca95ff522bf91a9477724e74",
+      "commands": 4,
+      "dt_ns": [
+        1000000,
+        1000000,
+        500001,
+        1000000,
+        1000000,
+        499999
+      ],
+      "face_rows": 5040,
+      "factor": 4,
+      "gross_ng": {
+        "B": 0,
+        "D": 0,
+        "E": 0,
+        "T": 0,
+        "dry": 0
+      },
+      "max_momentum_residual": 8.326672684688674e-17,
+      "max_projection_ng": 1.78125,
+      "outbox": 4,
+      "receipts": [
+        "c22b3f406a8642bf14e412e4fd0e963f5e5b0e4ee400a2aafb66b784ff388a77",
+        "727c360575e56821fc4c8e2c710d1d7ff37afd419266d2552ccb41c20a2d64db",
+        "9fd032b6bc1b6907c5ce90768cd392dde4ae0a63cc4d5818dddceeea924efa3a",
+        "e12d303feab7b74f28f0926e24acde5495b13e6d89c952de664df88e71ecc2a3"
+      ],
+      "rejections": 0,
+      "solid_out_ng": 0,
+      "solid_residual_ng": 0,
+      "solid_rows": 8110,
+      "state": "0d2d918f3520434c520e2a2e85bf298d1339acb20db6640b585edc1e493863c9",
+      "tick": 5000000,
+      "water_residual_ng": 0
+    }
+  ],
+  "status": "LOCAL_DURABLE_COAST_PASS_NOT_ACTIVATED"
+}
