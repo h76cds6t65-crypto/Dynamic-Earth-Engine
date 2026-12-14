@@ -63,7 +63,7 @@ def subcycle_open(mesh,x,dt,steps,bed,boundary,*,cached_boundary=False):
     return _subcycle(mesh,x,dt,steps,1,tuple(map(float,bed)),boundary=dict(boundary),bed_exact=tuple(bed),cached_boundary=cached_boundary)
 
 
-def _subcycle(mesh,x,dt,steps,ratio,bed,*,uniform=False,boundary=None,bed_exact=None,cached_boundary=True):
+def _subcycle(mesh,x,dt,steps,ratio,bed,*,uniform=False,boundary=None,bed_exact=None,cached_boundary=True,bed_rate_fn=bed_rates):
     """Resume exact extensive state at a completed sync boundary."""
     x=tuple(tuple(row) for row in x)
     if len(x)!=len(mesh.keys) or any(len(a)!=4 or any(type(v) is not F for v in a) or a[0]<0 or a[3]<0 or (not a[0] and any(a[1:])) for a in x):
@@ -75,7 +75,7 @@ def _subcycle(mesh,x,dt,steps,ratio,bed,*,uniform=False,boundary=None,bed_exact=
     ghosts=ghost_states(mesh,bed_exact,boundary) if boundary and cached_boundary else None
     for k in range(steps):
         if boundary and not cached_boundary:ghosts=ghost_states(mesh,bed_exact,boundary)
-        rate,flux=rates(mesh,p,9.81) if bed is None else bed_rates(mesh,p,bed,9.81,ghosts=ghosts)
+        rate,flux=rates(mesh,p,9.81) if bed is None else bed_rate_fn(mesh,p,bed,9.81,ghosts=ghosts)
         if float(dt)*rate>.4:raise ValueError('CFL')
         delta=[[F(0)]*4 for _ in x];outgoing=[F(0)]*len(x);receipts=[]
         for face_id,(row,face) in enumerate(zip(flux,mesh.faces,strict=True)):
