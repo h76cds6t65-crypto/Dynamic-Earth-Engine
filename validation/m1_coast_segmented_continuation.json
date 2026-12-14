@@ -1,0 +1,129 @@
+{
+  "status": "INCOMPLETE_GATE_NOT_EVALUATED",
+  "opening": {
+    "prior_backup_sha256": "b7b65284f9491855aa15976c972c740bee0514fb0dcbdf6d66df9d5bb1d1f61a",
+    "payloads_verified": 16,
+    "parallel_full_replay": "TOOL_TIMEOUT_NO_NEW_COMMAND",
+    "all_processes_stopped": true
+  },
+  "segmented": {
+    "scope": "factor4 only; cumulative across sessions, not a new independent full replay",
+    "anchor_tick_ns": 50000000,
+    "anchor_archive_sha256": "18d10bad89ed76931c5ff3a9f3ce9d97b692d7bdeddc03e2d22503cd8e6e4f40",
+    "target_db_sha256": "3fb4c5794b79e1882289d99751101be76d57c91abd029dd1062ad19162b64692",
+    "target_tick_ns": 130000000,
+    "commands": 8,
+    "steps": 80,
+    "exact_receipts": true,
+    "exact_final_state": true,
+    "batches": [
+      {
+        "tick": 60000000,
+        "commands": 1,
+        "seconds": 4.932492373000059
+      },
+      {
+        "tick": 80000000,
+        "commands": 2,
+        "seconds": 10.049690240000018
+      },
+      {
+        "tick": 100000000,
+        "commands": 2,
+        "seconds": 11.68537034899964
+      },
+      {
+        "tick": 120000000,
+        "commands": 2,
+        "seconds": 11.846980288999475
+      },
+      {
+        "tick": 130000000,
+        "commands": 1,
+        "seconds": 6.603966242999377
+      }
+    ],
+    "certificate_sha256": "98531ef40077b2e66b1d4cce5d1a15e7096aad495c01b0c909655f70a795a112",
+    "guards": [
+      "certificate digest",
+      "certificate state/chain (state)",
+      "certificate state/chain (chain)",
+      "certificate scope",
+      "certificate history",
+      "archive/database pin"
+    ],
+    "guard_first_batch": "TOOL_TIMEOUT; rerun in bounded batches",
+    "state_control_first_attempt": "ocean target rejected; changed test to physically valid wet land state to isolate state hash"
+  },
+  "extension": {
+    "scope": "only exact-pinned research opening of fresh factor4 DB; unchanged World.execute",
+    "opening_guards": [
+      "external certificate pin",
+      "destination exists",
+      "archive/database pin"
+    ],
+    "new_steps": 30,
+    "commands": 3,
+    "seconds": 29.05805265500021,
+    "water_residual_ng": 0,
+    "solid_residual_ng": 0,
+    "cfl_retries": 0,
+    "export_ng": [
+      50257016532433,
+      62983406031184,
+      77515430612736
+    ],
+    "ticks_ns": [
+      140000000,
+      150000000,
+      160000000
+    ],
+    "failure": null,
+    "full_new_history_replay": "NOT_RUN"
+  },
+  "diagnostic": {
+    "ticks_ns": [
+      530000000,
+      300000000,
+      160000000
+    ],
+    "total_steps": 990,
+    "faces": 232200,
+    "solid_rows": 527762,
+    "common_samples": 161,
+    "common_time_ns": 160000000,
+    "exports_ng": [
+      9258970007809,
+      30058777931193,
+      77515430612736
+    ],
+    "relative": 0.6122220093007616,
+    "strict_shrink": false,
+    "gate_pass": null
+  },
+  "fine": {
+    "db_sha256": "aa939c47409c66d924dc9258c3b41acf0add0c4f97f21435f9b55d00aa32a106",
+    "db_bytes": 53911552,
+    "version": 18,
+    "state_hash": "9daf1a6e2029dfc6eb7b1b95a4c33acca31cd3abfb932cc93af4d23178f0bfa9",
+    "chain": "06c8230344dd0d2d1856b651c872e1f55d088dc177d07652602eb4c4315cdc69",
+    "max_projection_ng": 2.455718994140625,
+    "max_momentum_residual": 2.220446049250313e-16
+  },
+  "backup": {
+    "name": "M1_coast_candidate_segmented_20261214.zip",
+    "payloads": 29,
+    "bytes": 18625880,
+    "raw_bytes": 135300103,
+    "sha256": "5a138d22eb2e722aea2db9e9669bfcc938bad50f2ad0dda77d17d3627d16d8b5",
+    "library_roundtrip_exact": true,
+    "prior_backups_retained": true
+  },
+  "source_blobs": {
+    "segments": "5fd4f5305eec74af46aa69f33b9e7d9fd5ace28d",
+    "guards": "9dfd47d34fef67241d3db2c8d0e410932f41dc12",
+    "opening": "09b44769fa974eff00b843146663c1bb63382ea4"
+  },
+  "formal_changes": 0,
+  "authority_activation": "NOT_RUN"
+}
