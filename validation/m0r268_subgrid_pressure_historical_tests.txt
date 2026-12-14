@@ -1,0 +1,12 @@
+test_all_dry (test_m0r_swe_topography.Topography.test_all_dry) ... ok
+test_dry_barrier (test_m0r_swe_topography.Topography.test_dry_barrier) ... ok
+test_dynamic_smoke (test_m0r_swe_topography.Topography.test_dynamic_smoke) ... ok
+test_flat_face_reuse (test_m0r_swe_topography.Topography.test_flat_face_reuse) ... ok
+test_invalid (test_m0r_swe_topography.Topography.test_invalid) ... ok
+test_replay (test_m0r_swe_topography.Topography.test_replay) ... ok
+test_wet_lake (test_m0r_swe_topography.Topography.test_wet_lake) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.036s
+
+OK
