@@ -1,6 +1,6 @@
 """Research-only sequential nonflat bed and finite pore feedback on fan8."""
 from fractions import Fraction as F
-from src.e018_subcycle import subcycle_bed, validate_boundary
+from src.e018_subcycle import subcycle_bed, subcycle_open, validate_boundary
 from src.r02_bed_exchange import source
 from src.r02_exner_volume import geometry
 from src.pore_water_candidate import local_capacity_exchange
@@ -89,13 +89,25 @@ def advance_wetdry(mesh,x,bed,pore,datum,dt,*,material=Material(),cached=True,re
     return _advance(mesh,x,bed,pore,datum,dt,material,cached,True,reuse_geometry)
 
 
-def _advance(mesh,x,bed,pore,datum,dt,material,cached,wetdry,reuse_geometry):
+def advance_open(mesh,x,bed,pore,datum,dt,boundary,*,material=Material(),cached=True,cached_boundary=False):
+    """Prescribed exterior stage with sequential bed and pore feedback."""
+    validate_boundary(mesh,boundary)
+    return _advance(mesh,x,bed,pore,datum,dt,material,cached,True,False,boundary=dict(boundary),cached_boundary=cached_boundary)
+
+
+def _advance(mesh,x,bed,pore,datum,dt,material,cached,wetdry,reuse_geometry,*,boundary=None,cached_boundary=False):
     g0=bed_geometry(mesh,bed,datum,cached=cached)
     if len(pore)!=len(bed) or any(type(p) is not F or not 0<=p<=g[1] for p,g in zip(pore,g0)):
         raise ValueError('initial pore stock')
     z0=tuple(g[0] for g in g0)
-    moved,log=subcycle_bed(mesh,x,dt,2,z0,ratio=1 if wetdry else 2)
-    wall,force,checks=audit_sided(mesh,log)
+    if boundary is None:
+        moved,log=subcycle_bed(mesh,x,dt,2,z0,ratio=1 if wetdry else 2)
+        wall,force,checks=audit_sided(mesh,log)
+        net=gross=(F(0),)*4
+    else:
+        moved,log=subcycle_open(mesh,x,dt,2,z0,boundary,cached_boundary=cached_boundary)
+        wall,force,checks,net,gross=audit_sided(mesh,log,boundary=boundary)
+        if gross[0]-gross[1]!=net[0] or gross[2]-gross[3]!=net[3]:raise ArithmeticError('open gross closure')
     y,b,rec,decisions,_,_=source(mesh,moved,bed,2*dt,material=material,cached=cached,wetdry=wetdry)
     g1=bed_geometry(mesh,b,datum,cached=cached)
     out=[];ps=[];prs=[];dry_deposits=[];b=list(b)
@@ -122,10 +134,11 @@ def _advance(mesh,x,bed,pore,datum,dt,material,cached,wetdry,reuse_geometry):
             g1=bed_geometry(mesh,b,datum,cached=cached)
         if any(not 0<=p<=g[1] for p,g in zip(ps,g1)):raise ArithmeticError('final pore capacity')
         if any(z[0]-a[0]!=(r.deposited-r.eroded+d)/(1600*F(area)) for z,a,r,d,area in zip(g1,g0,(rec[k] for k in mesh.keys),dry_deposits,mesh.areas)):raise ArithmeticError('dry Exner closure')
-    if sum(v[0] for v in out)+sum(ps)!=sum(v[0] for v in x)+sum(pore):raise ArithmeticError('water closure')
-    if sum(v[3] for v in out)+sum(b)!=sum(v[3] for v in x)+sum(bed):raise ArithmeticError('solid closure')
+    if sum(v[0] for v in out)+sum(ps)!=sum(v[0] for v in x)+sum(pore)+net[0]:raise ArithmeticError('water closure')
+    if sum(v[3] for v in out)+sum(b)!=sum(v[3] for v in x)+sum(bed)+net[3]:raise ArithmeticError('solid closure')
     for d in range(2):
-        if sum(v[d+1] for v in out)-sum(v[d+1] for v in x)!=wall[d]+force[d]-sum(p[d+2] for p in prs):
+        if sum(v[d+1] for v in out)-sum(v[d+1] for v in x)!=wall[d]+force[d]+net[d+1]-sum(p[d+2] for p in prs):
             raise ArithmeticError('momentum ledger')
     result=out,b,ps,log,rec,prs,z0,tuple(g[0] for g in g1),wall,force,checks
-    return result+(tuple(dry_deposits),tuple(decisions[k].status for k in mesh.keys)) if wetdry else result
+    if wetdry:result+=(tuple(dry_deposits),tuple(decisions[k].status for k in mesh.keys))
+    return result+(net,gross) if boundary is not None else result
