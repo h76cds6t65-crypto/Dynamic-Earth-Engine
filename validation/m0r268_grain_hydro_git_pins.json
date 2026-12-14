@@ -1,0 +1,12 @@
+{
+  "scope": "research supplement; raw science local only; no root manifest replacement",
+  "commit": "68d1a0fca41dd662453eb8785229a1f789cf5736",
+  "files": {
+    "docs/m0r268_grain_hydro_protocol.md": "ff771f234bad17dfd44ce8083aba727d7fde6df5",
+    "tools/m0r268_grain_hydro.py": "f420e61d32e46b0e33c78b18b47d509611b5495e",
+    "validation/m0r268_grain_hydro_summary.json": "fb0bebae9ed2fbe7aeb4ecb9489f5b22025c8495",
+    "validation/m0r268_grain_hydro_cost.json": "80eeee31172d5894c91c1a9580069640eb9ff82b",
+    "docs/m0r268_grain_hydro_review.md": "2da5f8de0c9271a87f800c36de6d3e6e56e0ef07"
+  },
+  "raw_science_sha256": "aa4f3a8b951677f663e16e3db9d7e8e85a559a64a55a376646c78feb1f900486"
+}
