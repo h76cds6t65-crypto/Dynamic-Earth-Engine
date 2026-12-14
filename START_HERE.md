@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-14｜M1 第三步續：雙流程v4（細格交易時間瓶頸）
+固定提交 [79d4eca13ff3](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/79d4eca13ff30da74c40362e3c3fc9321af83e18)，分支 dev/m1-coast-research-resume-v4。上一輪v3報告/交接完成，原19 payload全驗。新570/320/200→590/330/200ms新增30步總1120，水固0ng，三DB讀唯核對SQLite/chain/outbox/head/舊journal prefix吻合；物理prefix330/150/170ms不變。並行短預算exit124，開庫2.91/6.67/13.89s；細格獨立重試開庫7.02s仍exit124且DB與200ms原件完全相同；無新物理拒絕。共同200ms差56.5576%不變，1s未判定。備份引擎/M1_coast_candidate_research_v4_20261214.zip 18486628bytes SHA256 61aa615de79978b18aa770eda4eefd1559df32f71c68e9968859a59b7323c3b1，16 payload與Library副本cmp吻合。v4程式Git blob等原生。下一步不重複同一超時，另預註冊10ms原子交易內步分段暫存與等價/中斷測試（未正式提交不計進度），或可用更長原生執行；保留正式獨立全replay及10%門檻。不調參，M34/LATEST/main/runtime/CSV/root及正式狀態不變。見[報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/79d4eca13ff30da74c40362e3c3fc9321af83e18/docs/m1_coast_research_resume_v4_review.md)。
+
 ## 2026-12-14｜M1 第三步續：雙流程v3（使用者同意；局部運算）
 固定提交 [04fc16c5e03e](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/04fc16c5e03efb712786e91a05a857042b1caae2)，分支 dev/m1-coast-research-resume-v3。上輪530/300/180→570/320/200ms新增80步總1090，水固0ng；研究開庫精確外部pin+結構/chain/庫存檢查，不是物理重播，四拒絕控制。獨立累積物理prefix330/150/170ms，fine160→170實跑10步吻合、續180中斷。200ms共同出口22.493431693469/67.265729477453/154.838744092580kg，相對56.5576%、strict shrink false，非1s門檻。新備份引擎/M1_coast_candidate_research_v3_20261214.zip 15688634bytes SHA256 bc7134dc6e0868d1143d17767ff737712aae3e4544826a8e3f7e3d392201db75，本輪重新驗19payload/Library副本；三DB pins見報告。下一步沿雙流程續至1s、獨立完整驗收保留，不調參，不混淆執行與重播。見[報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/04fc16c5e03efb712786e91a05a857042b1caae2/docs/m1_coast_research_resume_v3_review.md)。
 
