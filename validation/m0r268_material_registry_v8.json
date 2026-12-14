@@ -1,0 +1,300 @@
+{
+  "replay": true,
+  "legacy": [
+    {
+      "kind": "diag",
+      "steps": 16,
+      "receipts": 12480,
+      "faces": 1344,
+      "exact": true,
+      "max": [
+        6.661338147750939e-16,
+        2.8449465006019636e-16,
+        1.9905951886833861e-16,
+        8.326672684688674e-17,
+        5.551115123125783e-17,
+        1.1102230246251565e-16,
+        5.551115123125783e-17,
+        8.326672684688674e-17
+      ]
+    },
+    {
+      "kind": "rest",
+      "steps": 8,
+      "receipts": 5396,
+      "faces": 672,
+      "exact": true,
+      "max": [
+        0,
+        6.162975822039155e-33,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "name": "three",
+      "count": 3,
+      "steps": 16,
+      "receipts": 8256,
+      "faces": 1344,
+      "max": [
+        4.440892098500626e-16,
+        2.671474153004283e-16,
+        1.8604909279851256e-16,
+        8.326672684688674e-17,
+        5.551115123125783e-17,
+        8.326672684688674e-17
+      ],
+      "gross": {
+        "E": 0.009511405469592312,
+        "D": 0.0002066156937928345,
+        "B": 0.005715518480017779,
+        "T": 0.0032010256374461086
+      },
+      "bedChange": 0.0000036908322064484883,
+      "calls": [
+        5376,
+        3
+      ],
+      "materialMass": [
+        {
+          "id": "quartz",
+          "before": 0.14400000000000002,
+          "after": 0.14400000000000002
+        },
+        {
+          "id": "heavy",
+          "before": 0.151425,
+          "after": 0.15142499999999998
+        },
+        {
+          "id": "silt",
+          "before": 0.15885000000000002,
+          "after": 0.15885
+        }
+      ],
+      "exactCache": true
+    },
+    {
+      "name": "seven",
+      "count": 7,
+      "steps": 16,
+      "receipts": 19584,
+      "faces": 1344,
+      "max": [
+        2.220446049250313e-16,
+        2.498001805406602e-16,
+        1.2576745200831851e-16,
+        5.551115123125783e-17,
+        5.551115123125783e-17,
+        8.326672684688674e-17,
+        5.551115123125783e-17,
+        1.1102230246251565e-16,
+        8.326672684688674e-17,
+        8.326672684688674e-17
+      ],
+      "gross": {
+        "E": 0.019183723855371242,
+        "D": 0.0005843817049750538,
+        "B": 0.009185319894652422,
+        "T": 0.009510014380975066
+      },
+      "bedChange": 0.000007086180984317708,
+      "calls": [
+        12864,
+        7
+      ],
+      "materialMass": [
+        {
+          "id": "quartz",
+          "before": 0.14400000000000002,
+          "after": 0.14399999999999996
+        },
+        {
+          "id": "heavy",
+          "before": 0.151425,
+          "after": 0.15142500000000003
+        },
+        {
+          "id": "silt",
+          "before": 0.15885000000000002,
+          "after": 0.15885000000000002
+        },
+        {
+          "id": "angular",
+          "before": 0.166275,
+          "after": 0.16627499999999998
+        },
+        {
+          "id": "fine",
+          "before": 0.1737,
+          "after": 0.17369999999999997
+        },
+        {
+          "id": "medium",
+          "before": 0.18112500000000006,
+          "after": 0.18112499999999998
+        },
+        {
+          "id": "coarse",
+          "before": 0.18855,
+          "after": 0.18855
+        }
+      ],
+      "exactCache": true
+    },
+    {
+      "name": "alternative",
+      "count": 7,
+      "steps": 16,
+      "receipts": 19584,
+      "faces": 1344,
+      "max": [
+        6.661338147750939e-16,
+        3.608224830031759e-16,
+        1.8474805019152996e-16,
+        5.551115123125783e-17,
+        5.551115123125783e-17,
+        5.551115123125783e-17,
+        8.326672684688674e-17,
+        8.326672684688674e-17,
+        1.1102230246251565e-16,
+        1.1102230246251565e-16
+      ],
+      "gross": {
+        "E": 0.01913469421847995,
+        "D": 0.0033137687505711447,
+        "B": 0.010549342887668279,
+        "T": 0.00940015160956566
+      },
+      "bedChange": 0.0000068006291113458656,
+      "calls": [
+        12864,
+        7
+      ],
+      "materialMass": [
+        {
+          "id": "quartz",
+          "before": 0.14400000000000002,
+          "after": 0.144
+        },
+        {
+          "id": "heavy",
+          "before": 0.151425,
+          "after": 0.151425
+        },
+        {
+          "id": "silt",
+          "before": 0.15885000000000002,
+          "after": 0.15885
+        },
+        {
+          "id": "angular",
+          "before": 0.166275,
+          "after": 0.16627500000000003
+        },
+        {
+          "id": "fine",
+          "before": 0.1737,
+          "after": 0.1737
+        },
+        {
+          "id": "medium",
+          "before": 0.18112500000000006,
+          "after": 0.18112499999999995
+        },
+        {
+          "id": "coarse",
+          "before": 0.18855,
+          "after": 0.18855000000000005
+        }
+      ],
+      "exactCache": true
+    }
+  ],
+  "analytic": {
+    "h": 2.0540007994796174e-17,
+    "z": 1.3047119801798906e-20,
+    "S": 4.0679088164132795e-20
+  },
+  "order": {
+    "h": 0,
+    "q": 0,
+    "z": 1.0842021724855044e-19,
+    "p": 1.0164395367051604e-20,
+    "material": 1.734723475976807e-18
+  },
+  "rejections": [
+    {
+      "name": "duplicate ID",
+      "error": "material id"
+    },
+    {
+      "name": "zero diameter",
+      "error": "material properties"
+    },
+    {
+      "name": "neutral density",
+      "error": "material properties"
+    },
+    {
+      "name": "negative viscosity",
+      "error": "fluid"
+    },
+    {
+      "name": "shape",
+      "error": "material properties"
+    },
+    {
+      "name": "unknown formula",
+      "error": "formula id"
+    },
+    {
+      "name": "nonfinite",
+      "error": "material properties"
+    },
+    {
+      "name": "empty",
+      "error": "material count"
+    },
+    {
+      "name": "wrong stock length",
+      "error": "suspension schema"
+    },
+    {
+      "name": "negative packet",
+      "error": "packet schema"
+    },
+    {
+      "name": "nonfinite stock",
+      "error": "suspension schema"
+    },
+    {
+      "name": "wrong checkpoint",
+      "error": "checkpoint config"
+    },
+    {
+      "name": "CFL",
+      "error": "CFL"
+    },
+    {
+      "name": "duplicate receipt",
+      "error": "receipt identity"
+    }
+  ],
+  "sensitivity": {
+    "quartz": 0.09798779449587723,
+    "heavy": 0.1338896368354742,
+    "angular": 0.08503279078503839,
+    "doubleNu": 0.07907207340109174
+  },
+  "checkpointExact": true,
+  "immutable": true,
+  "status": "LOCAL_ENGINEERING_PASS_NOT_PHYSICAL_VALIDATION"
+}
