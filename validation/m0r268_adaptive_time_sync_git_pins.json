@@ -1,0 +1,12 @@
+{
+  "scope": "research supplement only; no root manifest replacement",
+  "commit": "70eb0644d8b70038be7dca7921e9dccbd5a7beea",
+  "files": {
+    "docs/m0r268_adaptive_time_sync_protocol.md": "7a3c35e2b16c41e13f5204fc2c9aba97c84788d6",
+    "tools/m0r268_adaptive_time_sync.py": "28f48dd29c84b84eccb6c96a08f9f2475abe681b",
+    "validation/m0r268_adaptive_time_sync_science.json.gz.b64": "57273e28d16aa9c1e391656afde9a93ac3003f24",
+    "validation/m0r268_adaptive_time_sync_cost.json": "f72a2b54a6cfb5036a95030d9d0ba1120183624b",
+    "docs/m0r268_adaptive_time_sync_review.md": "906dbeba68ead7583d04950812cb64f72ae4abd2"
+  },
+  "decoded_science_sha256": "8a6e3b1399bb905421ab42d712a9036a17c96be5b4905fb136cf8f3f5235193c"
+}
