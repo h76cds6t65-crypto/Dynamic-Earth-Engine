@@ -1,0 +1,11 @@
+{
+  "scope": "research supplement only",
+  "commit": "f5be87fc35cc380f0f9d7527d8d57a0684e2bf35",
+  "files": {
+    "docs/m0r268_joint_hydro_protocol.md": "7f4a95d9f27f64127c05aa441e778f027a077a7c",
+    "tools/m0r268_joint_hydro.py": "a1d54d02df418e7d9c9bf83eead4fabdc9274c14",
+    "validation/m0r268_joint_hydro_science.json": "bebdc8ece9694f2b7e80877ddb8d8b7b3b3c5874",
+    "validation/m0r268_joint_hydro_cost.json": "a64608c70e8ca57067122a534470b0ef9e7c23be",
+    "docs/m0r268_joint_hydro_review.md": "f1f4a3dddafe55eb4eefcebed7d176c230a875fe"
+  }
+}
