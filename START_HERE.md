@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-14｜M268 MUSCL＋SSPRK2 高階重構（研究旁支；前緣仍失敗）
+固定提交 [6021d6cba175](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/6021d6cba17551a465dc2e12067a75f7a6c1b58b)，分支 `dev/m0r-268-ritter-muscl-ssp`。五個研究檔與獨立清單已回讀，兩次隔離V8科學輸出一致。100/200/400/800格水深、流量及前緣誤差均逐次下降；800格水深L1 .170547%、流量 .907381%、流速MAE .00460657m/s，前緣.180569m仍超.15m，整體FAIL。400格CFL .25/.125/.0625前緣均.249319m；縮時步未改善前緣。拒絕無效階段並減半時間步，不裁切庫存；浮點帳本容許內，均勻示蹤物精確，5控制通過。共享面400格1204000→603505次，配對中位耗時比.614047、5/5快，記憶體未測；未跨求解器測速。三輪前緣研究均保留FAIL，暫停平床前緣重複研究，轉非平床靜水平衡／hydrostatic reconstruction，包含乾濕格、壓力與地形源項平衡；日後再回前緣做獨立方法或事前固定更細網格測試，不改門檻。先前完整封存/原生Node待補，本輪未重測DNS。M34基線、原M1 15.7249% FAIL、44前置及全部正式限制保留，LATEST與根清單不變。見[研究報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6021d6cba17551a465dc2e12067a75f7a6c1b58b/docs/m0r268_muscl_ssp_review.md)。
+
 ## 2026-12-14｜M268 精確 Riemann 對照（研究旁支；前緣仍失敗）
 固定提交 [b3a6f93f14e2](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/b3a6f93f14e22652d5ef70a003f9883c69fc1f0a)，分支 `dev/m0r-268-ritter-exact-riemann`。六個研究檔與獨立清單已回讀。原始極淺水求根區間失敗保留，推導上界後全四解析度完成；原HLL歷史結果精確重現，兩次精確候選隔離V8輸出一致。800格水深L1 .661078%、流量3.139457%、流速MAE .0238953m/s均通過；前緣.293069→.243069m仍超.15m，整體FAIL；解析格平均採樣誤差僅.005569m，非主要差距。10解析/通量檢查、3非法拒絕，浮點守恆殘差容許內，均勻示蹤物精確。共享面400格188800→94636次，配對中位耗時比.508578、5/5快；共享精確求解對HLL耗時比5.437126，記憶體未測。精確Riemann只保留為參考不替換正式核心。下一步停止一階波速調參，事前固定正性保持高階重構/SSP時間步或前緣方法，同門檻測試並獨立檢查時間細化；若缺新證據則轉獨立地形靜水平衡，不阻塞其他模組。先前完整封存/原生Node仍待補，DNS此前阻礙未解、本輪未重測。M34基線、原M1 15.7249% FAIL、44前置及所有正式限制保留，LATEST與根清單不變。見[研究報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/b3a6f93f14e22652d5ef70a003f9883c69fc1f0a/docs/m0r268_exact_riemann_review.md)。
 
