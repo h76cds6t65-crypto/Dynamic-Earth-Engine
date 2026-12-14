@@ -1,0 +1,163 @@
+{
+  "status": "CANDIDATE_GATE_INCOMPLETE",
+  "criterion": {
+    "duration_ns": 1000000000,
+    "threshold": 0.1,
+    "strict_shrink": true,
+    "positive_finer_export": true,
+    "evaluated": false,
+    "historical_fail_relative": 0.15724904642722426
+  },
+  "first_attempt": {
+    "status": "TOOL_INTERRUPTED",
+    "committed_ticks_ns": [
+      120000000,
+      90000000,
+      40000000
+    ]
+  },
+  "resume": {
+    "status": "TIME_BUDGET_INCOMPLETE",
+    "per_process_budget_seconds": 25,
+    "all_opening_full_replays_exact": true,
+    "rows": [
+      {
+        "factor": 1,
+        "tick_ns": 330000000,
+        "version": 35,
+        "journal": 35,
+        "outbox": 35,
+        "steps": 330,
+        "faces": 19800,
+        "solid_rows": 38189,
+        "nonzero": 9862,
+        "solid_out_ng": 136362870839407,
+        "gross_ng": {
+          "B": 482289882727,
+          "D": 1702714676449,
+          "E": 465847822918494,
+          "T": 155309656675266,
+          "dry": 0
+        },
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "cfl_retries": 0,
+        "max_projection_ng": 2,
+        "max_momentum_residual": 7.424616477180734e-16,
+        "chain": "e0ea2b73a79972d4fb3e97b7405ebda5b222e70f08987458edac4e7557ebe27e",
+        "state_hash": "610cf3f08c2425630e7ed59031d6f845b0730359994e46bb6bc8198a900d9afd",
+        "sqlite_bytes": 7323648,
+        "sqlite_sha256": "87d0464f1e4c152926b021c9664847bb5a8e95abeef9673ca19ac105e8d6981c",
+        "failure": null
+      },
+      {
+        "factor": 2,
+        "tick_ns": 150000000,
+        "version": 17,
+        "journal": 17,
+        "outbox": 17,
+        "steps": 150,
+        "faces": 33000,
+        "solid_rows": 73779,
+        "nonzero": 8577,
+        "solid_out_ng": 23596640952086,
+        "gross_ng": {
+          "B": 235928360960,
+          "D": 151604469386,
+          "E": 97722861521972,
+          "T": 29399119790750,
+          "dry": 0
+        },
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "cfl_retries": 0,
+        "max_projection_ng": 2.251953125,
+        "max_momentum_residual": 2.0122792321330962e-16,
+        "chain": "e4eae2fe8ea461dd12733306d3c38d5c0fe5e3fd6aa522813e73ee3e23545753",
+        "state_hash": "19f7234aa250c8355880f027fbc8eb4a48403bab23c406bc7a24b3fa846c58ca",
+        "sqlite_bytes": 12640256,
+        "sqlite_sha256": "c3e701983580970b6c38f1dcb9cd4adc9adf3eb1dd09a52825e62f92e7ea8764",
+        "failure": null
+      },
+      {
+        "factor": 4,
+        "tick_ns": 50000000,
+        "version": 7,
+        "journal": 7,
+        "outbox": 7,
+        "steps": 50,
+        "faces": 42000,
+        "solid_rows": 93917,
+        "nonzero": 4040,
+        "solid_out_ng": 1040211437848,
+        "gross_ng": {
+          "B": 17661712828,
+          "D": 3044777610,
+          "E": 6829044976133,
+          "T": 1177712208866,
+          "dry": 0
+        },
+        "water_residual_ng": 0,
+        "solid_residual_ng": 0,
+        "cfl_retries": 0,
+        "max_projection_ng": 1.859375,
+        "max_momentum_residual": 2.220446049250313e-16,
+        "chain": "291bf5196f14b7ba3603882f3db22cc3f2588bf076bbc223e403f878843f5d21",
+        "state_hash": "c88ada011dc8d93c4873ce889459cdaf8c608e647bbfad78ed0a762a972d1b87",
+        "sqlite_bytes": 16076800,
+        "sqlite_sha256": "3b2dae6af7684aaf97c102d037e327a5151d7a02e7155f7e80f6230eaf9dfc3a",
+        "failure": null
+      }
+    ],
+    "final_structural_integrity_all": true,
+    "final_full_physics_replay": "NOT_RUN"
+  },
+  "transport": {
+    "scope": "single paired timing per factor, 5 accepted steps plus 5 raw worker calls per route; same raw outputs and states/receipts",
+    "rows": [
+      {
+        "factor": 1,
+        "requests": 10,
+        "one_shot_seconds": 1.3878838549999273,
+        "persistent_seconds": 0.23591122699963307,
+        "trace_hash": "7eb791cf795163d8b29ef6e6a18ebc81797d0e6065dee02d4501702b3c14e45b"
+      },
+      {
+        "factor": 2,
+        "requests": 10,
+        "one_shot_seconds": 1.8574555019995387,
+        "persistent_seconds": 0.516083917999822,
+        "trace_hash": "c1452ba2191b93d225a9fe70b43aa20dd86d5c305306c0bcf7ae0d8b9e7b242d"
+      },
+      {
+        "factor": 4,
+        "requests": 10,
+        "one_shot_seconds": 2.5877409830000033,
+        "persistent_seconds": 1.8717952189999778,
+        "trace_hash": "a42103fa47155756886ddd8884f7892e0dd8e2b12ef467c3d139ba51ad2071dc"
+      }
+    ],
+    "raw_trace_exact": true,
+    "cfl_exact": true,
+    "accepted_ns": 500000,
+    "rejected_ns": [
+      1000000
+    ]
+  },
+  "backup": {
+    "library_name": "M1_coast_candidate_partial_20261214.zip",
+    "bytes": 4660993,
+    "raw_bytes": 36062586,
+    "payloads": 21,
+    "sha256": "18d10bad89ed76931c5ff3a9f3ce9d97b692d7bdeddc03e2d22503cd8e6e4f40",
+    "library_roundtrip_exact": true
+  },
+  "sources": {
+    "original": "c8ba07bdc9153e5b74109140b0550b7773d3c01e",
+    "transport": "e2ec63ff4d90c010b7ec2ffb4000d0edd019b04b",
+    "test": "54ba393a7d3689355ea9b4a1de0a1adc47fd0b53",
+    "resume": "82b7292ade17b34b6acbebf5774e5f5ffc381a3d"
+  },
+  "formal_changes": 0,
+  "authority_activation": "NOT_RUN"
+}
