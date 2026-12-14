@@ -23,5 +23,4 @@ def benchmark():
         tracemalloc.start();run(c);peaks.append(tracemalloc.get_traced_memory()[1]);tracemalloc.stop()
     return dict(scope='partition rates only; cached plan setup excluded',snapshots=len(data),pairs_ns=pairs,median_ratio=statistics.median(b/a for a,b in pairs),wins=sum(b<a for a,b in pairs),peaks_bytes=peaks)
 
-
 if __name__=='__main__':print(json.dumps(benchmark(),sort_keys=True))
