@@ -1,0 +1,11 @@
+{
+  "scope": "research supplement only; no root manifest replacement",
+  "commit": "953779a97317d38b0d16ac14ecf0c7bc0669deb8",
+  "files": {
+    "docs/m0r268_multicrest_protocol.md": "fb02665f139578fbbd7c1b16d221a6853759bb06",
+    "tools/m0r268_multicrest.py": "c26e962b5eceef9e448dcc239f36ca311ed49b61",
+    "validation/m0r268_multicrest_science.json": "a91f84c6ee5d955154bff5c853bc9225ccd503dc",
+    "validation/m0r268_multicrest_cost.json": "99972a7080db2954b9e62e68f383e43542756d4f",
+    "docs/m0r268_multicrest_review.md": "325268aa3f0d9d3fc18606a0b443df612c10cb2f"
+  }
+}
