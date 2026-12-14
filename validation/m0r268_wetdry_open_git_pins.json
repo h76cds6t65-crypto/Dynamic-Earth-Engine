@@ -1,0 +1,14 @@
+{
+  "scope": "research supplement only",
+  "commit": "d2e97af25fbea21086eadf9cb9dce976642b0795",
+  "files": {
+    "docs/m0r268_wetdry_open_protocol.md": "a437d1fd08575cfe9a573416de5486df07c25a6a",
+    "docs/m0r268_wetdry_open_addendum.md": "6fff095cd39a273fbf2bcc5454f1e1ae0eb46fb1",
+    "tools/m0r268_wetdry_open.py": "59b38861d1f638ef6079e138b4a70a2e6700c753",
+    "tools/m0r268_wetdry_cycle.py": "4c9a81e5c17ceae71c5c20f9e5ebd736ff795187",
+    "validation/m0r268_wetdry_open_science.json": "4f9d09b301f7921d67d0eea3d0c5d9f31e29d533",
+    "validation/m0r268_wetdry_open_cost.json": "677e3dd40b5d536e72519a0ea4ca057eee8bffeb",
+    "validation/m0r268_wetdry_cycle.json": "f17729879dd7d274c8d9614089f14e884de16e2e",
+    "docs/m0r268_wetdry_open_review.md": "272c0d1885498c091e39a51b75846c594895f320"
+  }
+}
