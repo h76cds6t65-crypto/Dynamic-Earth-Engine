@@ -1,0 +1,79 @@
+{
+  "status": "PINNED_NATIVE_RESEARCH_PAYLOAD_RESTORED",
+  "scope": "44 native archives plus frozen public overlay through cedc03cff994f7e3a15b0be8de2a059044b81295; not Git checkout or activated authority",
+  "workflow": {
+    "commit": "6d65a537c32f57905f519b79c2b689838d42d394",
+    "run": 49229991559,
+    "job": 151451420212,
+    "artifact": 16724463221,
+    "conclusion": "success",
+    "permissions": "contents: read",
+    "scope": "public packaging only",
+    "outerBytes": 981690,
+    "outerSHA256": "bb215dfdba7fcca59de47ae7078a724218a544e776804f8808ed757ee0a977c0",
+    "innerBytes": 981540,
+    "innerSHA256": "59c0b44c9231229f4cbda11ced2de2ea30ddc3a05f0c14c367851fdc8bba4909",
+    "libraryBackupName": "M1_public_overlay_cedc03cf_ARTIFACT.zip",
+    "libraryReadbackExact": true
+  },
+  "native": {
+    "python": "3.13.5",
+    "node": "v22.16.0",
+    "archiveCount": 44,
+    "basePayloads": 4450,
+    "overlayExpected": 220,
+    "overlayRestored": 220,
+    "previouslyAvailableMatches": 12,
+    "archiveOverlap": 6,
+    "newUniquePaths": 214,
+    "integratedPayloads": 4664,
+    "baseAfterTestsVerified": 4450,
+    "overlayAfterTestsVerified": 220,
+    "integratedAfterTestsVerified": 4664,
+    "missing": 0,
+    "extra": 0,
+    "changed": 0,
+    "rootManifest": "SEPARATE_METADATA_NOT_OVERWRITTEN",
+    "inventoryBlob": "3085af2cbf82d06b9995cd556ee3cd2d4ef3d7af",
+    "fullRestoreReportSHA256": "3e04287e89038a17fe816a003263427580ede08acaa57cfb2ce0eb046f706cee",
+    "tests": {
+      "batchRestore": 8,
+      "historicalNode": 20,
+      "outletLedger": 12
+    },
+    "historicalNodeTestsSHA256": "a8accad5e17f51cc95595f02b6f12c7e6119594bd2fbff44962c8e7d1ca7b1fc",
+    "scienceReplayCount": 2,
+    "scienceByteExact": true,
+    "scienceSHA256": "9f1f35ed41c34f143a9936aa81386c9fd030ff0dd565b2510b7b9993927b29da",
+    "outletReplayCount": 2,
+    "outletReplayIdentical": true,
+    "outletPinnedBinsAndSVG": true,
+    "outletWrappedSHA256": "0178623b33576044a88341aa03f74a3b43dcbcfab3c7ecd2809d23301e1c7fb8",
+    "gate": {
+      "gap_ng": "20108150784650",
+      "previous_ng": "42030166559991",
+      "denominator_ng": "127874548313755",
+      "threshold": "1/10",
+      "strictShrink": true,
+      "passed": false
+    },
+    "admission": "BLOCKED"
+  },
+  "optimization": {
+    "rawPayloadBytes": 3175708,
+    "artifactBytes": 981690,
+    "byteReductionFraction": 0.6908752316018979,
+    "scope": "ZIP including pinned inventory and outer wrapper vs uncompressed public payload; no speed/RSS benchmark"
+  },
+  "toolBlobs": {
+    "restore": "a9c5175c8f7d2b4b7e644cf53bd73b10fcfe417c",
+    "tests": "6d99f892b8bdd71f41cd66cb430f59cd9f129bc0"
+  },
+  "failures": [
+    "native git DNS failure exit128",
+    "direct public codeload download unavailable"
+  ],
+  "formalChanges": 0,
+  "authorityActivation": "NOT_RUN",
+  "next": "Versioned native authoritative candidate bridge; same historical M1 gate; E017/E018; LC07 and formal owner/tolerance review"
+}
