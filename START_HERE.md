@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-14｜次網格第四階段：多高度出口分層限流（局部通過）
+固定提交 [2ed28fc86937](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/2ed28fc8693753a7fde629adc5831114dbddc0fe)，分支 `dev/m0r-268-multicrest-drain`。五個研究檔與獨立清單已回讀。原生Python 3.13.5重驗3歷史檔SHA256、7靜水測試通過；新精確Fraction分層限流兩次輸出一致。240隨機案例、4155出口請求/4034限流、6648巢狀容量及公平性核對、6手算與5拒絕控制；逐層參考與PAVA完全相等且排列不變。高低出口手算舊1/1→新2/6，守恆；4水體同時交換以開步庫存為限，無乾格示蹤殘留。直接調用原face取得水量請求，小dt不限制、故意超大dt限流；僅水/被動示蹤物入帳，未更新動量，非SWE穩定性證明。128出口PAVA配對耗時比.064575、5/5較快，tracemalloc峰55640→69552 bytes，記憶體增加，僅局部可選候選。暫停孤立限流研究；下一步分量獨立水位與截面實際共享水、示蹤及雙側動量通量、牆床衝量整合，拒絕不安全時間步，不能直接縮放壓力。再接E017/E018真實非均勻庫存重映射與同步。原M1 15.7249% FAIL、Ritter .180569m FAIL、M34與正式44前置不變。Git DNS仍失敗，完整封存/舊Node待補，LATEST及根清單不變。見[研究報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/2ed28fc8693753a7fde629adc5831114dbddc0fe/docs/m0r268_multicrest_review.md)。
+
 ## 2026-12-14｜次網格第三階段：原始靜水重構＋截面動量接口（局部通過）
 固定提交 [22d1d24d941a](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/22d1d24d941a92980cdc86736574413b3c114313)，分支 `dev/m0r-268-subgrid-pressure`。六個研究檔與獨立清單已回讀。由連接器文本原生恢復三個歷史檔並逐SHA256/Git blob核對，原始靜水重構7測試全通過；原生Python 3.13.5執行新接口兩次科學輸出位元組一致。直接調用原始face，8組、每實作528步；全濕/部分濕/全乾/山脊隔離4靜止案例零漂移零流量，原始複製截面動態對照最大差5.55e-17、鏡像零差；解析截面壓力符合、通水截面.625。水與示蹤物殘差在此浮點案例為零，含牆/床衝量動量最大4.44e-16，均勻濃度零差。32格×64重複細片快取40128→1881原始face呼叫，中位耗時比.340726、5/5較快、tracemalloc峰117520→115664 bytes，僅局部。此為單一連通截面共水位/速度假設，不是任意多分量、動態AMR或外部收斂；多高度出口限流尚待補。下一步獨立多門檻供體限制與分量水位實際通量，保留非均勻泥沙庫存後接E017/E018動態細化與同步。原始M1 15.7249% FAIL、Ritter .180569m FAIL、M34及正式44前置不變。原生Git DNS再測失敗，僅3歷史檔局部恢復，完整封存及既往Node待補，LATEST/根清單不變。見[研究報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/22d1d24d941a92980cdc86736574413b3c114313/docs/m0r268_subgrid_pressure_review.md)。
 
