@@ -1,0 +1,11 @@
+{
+  "scope": "research supplement only; no root manifest replacement",
+  "commit": "f9557172918dcc696a016e6da649c443e9ccc53e",
+  "files": {
+    "docs/m0r268_connected_subgrid_protocol.md": "e2de1a039a241f350c4a462de590507e0e5ecc09",
+    "tools/m0r268_connected_subgrid.cjs": "b7742b6d55875f123c0e9c025d0c8cd910db99fd",
+    "validation/m0r268_connected_subgrid_science.json": "43533d788a93729052d78943c2f9b9cc4cb36a3a",
+    "validation/m0r268_connected_subgrid_cost.json": "4f2bbdc95b3d53ca45a1977c234b65f506d2a35b",
+    "docs/m0r268_connected_subgrid_review.md": "38f8fad0d0e89baac3273895da1f318b91cd62aa"
+  }
+}
