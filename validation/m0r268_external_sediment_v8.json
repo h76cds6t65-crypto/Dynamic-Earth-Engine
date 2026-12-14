@@ -1,0 +1,279 @@
+{
+  "replay": true,
+  "parentBlob": "b488bfbc74ec4e6daf556033b343342ff0215166",
+  "settling": {
+    "rows": [
+      {
+        "id": 10,
+        "mm": 0.45,
+        "obs": 56,
+        "pred": 63.94359066704033,
+        "relative": 0.14184983334000595,
+        "nearestMM": 0.5,
+        "nearestPred": 71.04963526271746
+      },
+      {
+        "id": 11,
+        "mm": 0.45,
+        "obs": 56,
+        "pred": 63.94359066704033,
+        "relative": 0.14184983334000595,
+        "nearestMM": 0.5,
+        "nearestPred": 71.04963526271746
+      },
+      {
+        "id": 12,
+        "mm": 0.33,
+        "obs": 37,
+        "pred": 45.32891705822021,
+        "relative": 0.22510586643838415,
+        "nearestMM": 0.25,
+        "nearestPred": 31.840486844610197
+      },
+      {
+        "id": 13,
+        "mm": 0.33,
+        "obs": 37,
+        "pred": 45.32891705822021,
+        "relative": 0.22510586643838415,
+        "nearestMM": 0.25,
+        "nearestPred": 31.840486844610197
+      },
+      {
+        "id": 14,
+        "mm": 0.29,
+        "obs": 30.3,
+        "pred": 38.66521615641956,
+        "relative": 0.27607974113595907,
+        "nearestMM": 0.25,
+        "nearestPred": 31.840486844610197
+      }
+    ],
+    "unique": [
+      {
+        "id": 11,
+        "mm": 0.45,
+        "obs": 56,
+        "pred": 63.94359066704033,
+        "relative": 0.14184983334000595,
+        "nearestMM": 0.5,
+        "nearestPred": 71.04963526271746
+      },
+      {
+        "id": 13,
+        "mm": 0.33,
+        "obs": 37,
+        "pred": 45.32891705822021,
+        "relative": 0.22510586643838415,
+        "nearestMM": 0.25,
+        "nearestPred": 31.840486844610197
+      },
+      {
+        "id": 14,
+        "mm": 0.29,
+        "obs": 30.3,
+        "pred": 38.66521615641956,
+        "relative": 0.27607974113595907,
+        "nearestMM": 0.25,
+        "nearestPred": 31.840486844610197
+      }
+    ],
+    "MAPE": 0.2143451469714497,
+    "MAE_mm_s": 8.212574627226703,
+    "maxRelative": 0.27607974113595907,
+    "calls": [
+      5,
+      3
+    ],
+    "pass": false
+  },
+  "bedload": {
+    "rows": [
+      {
+        "id": 1,
+        "theta": 0.0414,
+        "gm": 0.043,
+        "obs": 0.000178,
+        "pred": 0,
+        "relative": -1,
+        "ratio": 0,
+        "pred_g_s": 0,
+        "tableIntensityFromMass": 0.00017824244273783484,
+        "nearestMM": 1,
+        "nativeTheta": 0.033120000000000004,
+        "nativeMass_g_s": 0,
+        "pass": false
+      },
+      {
+        "id": 2,
+        "theta": 0.0446,
+        "gm": 0.101,
+        "obs": 0.00042,
+        "pred": 0,
+        "relative": -1,
+        "ratio": 0,
+        "pred_g_s": 0,
+        "tableIntensityFromMass": 0.00041866248177956566,
+        "nearestMM": 1,
+        "nativeTheta": 0.03568,
+        "nativeMass_g_s": 0,
+        "pass": false
+      },
+      {
+        "id": 3,
+        "theta": 0.0504,
+        "gm": 0.364,
+        "obs": 0.00151,
+        "pred": 0.00010718999999999966,
+        "relative": -0.9290132450331128,
+        "ratio": 0.07098675496688718,
+        "pred_g_s": 0.025858992556443538,
+        "tableIntensityFromMass": 0.0015088430036412069,
+        "nearestMM": 1,
+        "nativeTheta": 0.04032000000000001,
+        "nativeMass_g_s": 0,
+        "pass": false
+      },
+      {
+        "id": 4,
+        "theta": 0.051,
+        "gm": 0.413,
+        "obs": 0.00171,
+        "pred": 0.0002306361582666504,
+        "relative": -0.8651250536452336,
+        "ratio": 0.13487494635476632,
+        "pred_g_s": 0.05563969306711509,
+        "tableIntensityFromMass": 0.0017119564849005999,
+        "nearestMM": 1,
+        "nativeTheta": 0.0408,
+        "nativeMass_g_s": 0,
+        "pass": false
+      },
+      {
+        "id": 5,
+        "theta": 0.0523,
+        "gm": 0.529,
+        "obs": 0.00219,
+        "pred": 0.0005882034314758788,
+        "relative": -0.7314139582301924,
+        "ratio": 0.26858604176980766,
+        "pred_g_s": 0.14190081310018982,
+        "tableIntensityFromMass": 0.002192796562984062,
+        "nearestMM": 1,
+        "nativeTheta": 0.04184000000000001,
+        "nativeMass_g_s": 0,
+        "pass": false
+      },
+      {
+        "id": 6,
+        "theta": 0.0579,
+        "gm": 1.307,
+        "obs": 0.00542,
+        "pred": 0.003056394685507746,
+        "relative": -0.43608954141923506,
+        "ratio": 0.5639104585807649,
+        "pred_g_s": 0.7373382537745932,
+        "tableIntensityFromMass": 0.005417741224612795,
+        "nearestMM": 1,
+        "nativeTheta": 0.046320000000000014,
+        "nativeMass_g_s": 0,
+        "pass": true
+      },
+      {
+        "id": 7,
+        "theta": 0.06,
+        "gm": 1.794,
+        "obs": 0.00744,
+        "pred": 0.004271441426790257,
+        "relative": -0.4258815286572236,
+        "ratio": 0.5741184713427764,
+        "pred_g_s": 1.0304615361568632,
+        "tableIntensityFromMass": 0.007436440517945948,
+        "nearestMM": 1,
+        "nativeTheta": 0.04800000000000001,
+        "nativeMass_g_s": 0,
+        "pass": true
+      },
+      {
+        "id": 8,
+        "theta": 0.0624,
+        "gm": 2.438,
+        "obs": 0.0101,
+        "pred": 0.005816678662269386,
+        "relative": -0.4240912215574866,
+        "ratio": 0.5759087784425134,
+        "pred_g_s": 1.4032414425865143,
+        "tableIntensityFromMass": 0.010105931985926546,
+        "nearestMM": 1,
+        "nativeTheta": 0.049920000000000006,
+        "nativeMass_g_s": 0.011520910215228176,
+        "pass": true
+      }
+    ],
+    "MAPE": 0.7264518185678104,
+    "MAE": 0.0018621819544612605,
+    "passed": 3,
+    "zero": 2,
+    "pass": false
+  },
+  "native": [
+    0.0032541438352681955,
+    0.01105907783823699,
+    0.031840486844610195,
+    0.07104963526271746,
+    0.12627836618496305
+  ],
+  "capacityEquivalence": [
+    {
+      "d": 0.0005,
+      "tau": 0.2,
+      "a": 0,
+      "b": 0
+    },
+    {
+      "d": 0.0005,
+      "tau": 0.8,
+      "a": 0.005187637565376382,
+      "b": 0.005187637565376381
+    },
+    {
+      "d": 0.0005,
+      "tau": 1.2,
+      "a": 0.014689827910502398,
+      "b": 0.014689827910502395
+    },
+    {
+      "d": 0.0005,
+      "tau": 3,
+      "a": 0.08613687713918095,
+      "b": 0.08613687713918095
+    },
+    {
+      "d": 0.001,
+      "tau": 0.2,
+      "a": 0,
+      "b": 0
+    },
+    {
+      "d": 0.001,
+      "tau": 0.8,
+      "a": 0,
+      "b": 0
+    },
+    {
+      "d": 0.001,
+      "tau": 1.2,
+      "a": 0.005175642706023095,
+      "b": 0.005175642706023095
+    },
+    {
+      "d": 0.001,
+      "tau": 3,
+      "a": 0.06701200540625066,
+      "b": 0.06701200540625066
+    }
+  ],
+  "transientStatus": "RAW_NOT_ACQUIRED",
+  "overall": "EXTERNAL_CONSTITUTIVE_SCREEN_FAIL",
+  "scope": "Continuous diameter constitutive relation only, not coupled solver or transient calibration"
+}
