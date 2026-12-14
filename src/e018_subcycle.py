@@ -41,7 +41,29 @@ def uniform_bed_diagnostic(mesh,x,dt,steps,bed):
     return _subcycle(mesh,x,dt,steps,1,tuple(map(float,bed)),uniform=True)
 
 
-def _subcycle(mesh,x,dt,steps,ratio,bed,*,uniform=False):
+def validate_boundary(mesh,boundary):
+    if type(boundary) is not dict or not boundary:
+        raise ValueError('explicit open boundary required')
+    for k,v in boundary.items():
+        if type(k) is not int or not 0<=k<len(mesh.faces) or mesh.faces[k][1] is not None:
+            raise ValueError('open face identity')
+        if type(v) is not tuple or len(v)!=2 or any(type(q) is not F for q in v) or v[1]<0:
+            raise ValueError('stage/concentration units')
+
+
+def ghost_states(mesh,bed,boundary):
+    return {k:(float(max(F(0),stage-bed[mesh.faces[k][0]])),0.,0.) for k,(stage,_) in boundary.items()}
+
+
+def subcycle_open(mesh,x,dt,steps,bed,boundary,*,cached_boundary=False):
+    """Prescribed stage, zero exterior velocity, synchronous mixed-grid diagnostic."""
+    if len(bed)!=len(mesh.keys) or any(type(v) is not F for v in bed) or type(cached_boundary) is not bool:
+        raise ValueError('bed shape/units')
+    validate_boundary(mesh,boundary)
+    return _subcycle(mesh,x,dt,steps,1,tuple(map(float,bed)),boundary=dict(boundary),bed_exact=tuple(bed),cached_boundary=cached_boundary)
+
+
+def _subcycle(mesh,x,dt,steps,ratio,bed,*,uniform=False,boundary=None,bed_exact=None,cached_boundary=True):
     """Resume exact extensive state at a completed sync boundary."""
     x=tuple(tuple(row) for row in x)
     if len(x)!=len(mesh.keys) or any(len(a)!=4 or any(type(v) is not F for v in a) or a[0]<0 or a[3]<0 or (not a[0] and any(a[1:])) for a in x):
@@ -50,17 +72,25 @@ def _subcycle(mesh,x,dt,steps,ratio,bed,*,uniform=False):
     fine=tuple('/t' in k for k in mesh.keys)
     if not uniform and (not any(fine) or all(fine)):raise ValueError('mixed mesh required')
     p=hydro(mesh,x);log=[]
+    ghosts=ghost_states(mesh,bed_exact,boundary) if boundary and cached_boundary else None
     for k in range(steps):
-        rate,flux=rates(mesh,p,9.81) if bed is None else bed_rates(mesh,p,bed,9.81)
+        if boundary and not cached_boundary:ghosts=ghost_states(mesh,bed_exact,boundary)
+        rate,flux=rates(mesh,p,9.81) if bed is None else bed_rates(mesh,p,bed,9.81,ghosts=ghosts)
         if float(dt)*rate>.4:raise ValueError('CFL')
         delta=[[F(0)]*4 for _ in x];outgoing=[F(0)]*len(x);receipts=[]
-        for row,face in zip(flux,mesh.faces,strict=True):
+        for face_id,(row,face) in enumerate(zip(flux,mesh.faces,strict=True)):
             i,j,L,f,*right=row
             if (i,j)!=face[:2]:raise ArithmeticError('face identity')
             w=tuple(dt*F(L)*F(v) for v in f)
             s=F(0)
             if j is None:
-                if w[0]:raise ArithmeticError('wall mass')
+                if boundary and face_id in boundary:
+                    if w[0]<0:s=w[0]*boundary[face_id][1]
+                    elif w[0]>0:
+                        outgoing[i]+=w[0]
+                        if not x[i][0]:raise ValueError('dry donor')
+                        s=w[0]*x[i][3]/x[i][0]
+                elif w[0]:raise ArithmeticError('wall mass')
             elif w[0]:
                 donor=i if w[0]>0 else j
                 outgoing[donor]+=abs(w[0])
