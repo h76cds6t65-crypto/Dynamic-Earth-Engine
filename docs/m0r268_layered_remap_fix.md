@@ -1,0 +1,2 @@
+# Correction after original failed test
+Original source and failure pinned at 2df609f2c238891e634aa1f1f5c4798974f3352f. The group validation compared only endpoint component labels. A deliberately injected interior label at index 3 was not rejected, so the rollback control failed. Change only the group membership guard to check every child label against the first. Keep original six rejection controls, exact reconstruction and all numerical gates unchanged. Re-execute original protocol twice and retain both source versions and failure evidence.
