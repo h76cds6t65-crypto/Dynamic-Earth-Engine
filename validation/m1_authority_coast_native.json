@@ -1,0 +1,247 @@
+{
+  "cache": {
+    "property_calls": [
+      345,
+      5
+    ],
+    "trace_exact": true
+  },
+  "dry_control": {
+    "dry_deposit_ng": 898549200,
+    "receipt": "b3c8c4f341a8b6da9b004471115ae286f3155d9d4b60c6f9d6d438c3cd76a033",
+    "rows": [
+      {
+        "amount_ng": 49522,
+        "axis": -1,
+        "i": 19,
+        "j": 19,
+        "kind": "dry"
+      },
+      {
+        "amount_ng": 49523,
+        "axis": -1,
+        "i": 23,
+        "j": 23,
+        "kind": "dry"
+      },
+      {
+        "amount_ng": 898450155,
+        "axis": -1,
+        "i": 24,
+        "j": 24,
+        "kind": "dry"
+      }
+    ],
+    "wet_to_dry": 2
+  },
+  "export_control": {
+    "receipt": "a606a5447a4ead80f169989a51aeaa641f00620c274d7e7be93f5c7d13bd588d",
+    "sea_in_ng": 0,
+    "sea_out_ng": 38523596301337,
+    "solid_out_ng": 3012471
+  },
+  "formal_changes": 0,
+  "rain_control": {
+    "first_ng": 27160320,
+    "first_remainder": 220000000,
+    "second_ng": 27160672,
+    "second_remainder": 88000000
+  },
+  "rejections": [
+    "duplicate face",
+    "excess duration",
+    "invalid level",
+    "missing receipt",
+    "CFL"
+  ],
+  "rows": [
+    {
+      "drop_disconnected": 22,
+      "dry": 0,
+      "dt_ns": 1000000,
+      "external": {
+        "rain": 1100000000,
+        "sea_in": 0,
+        "sea_out": 186420722060928,
+        "solid_out": 0
+      },
+      "face_rows": 300,
+      "factor": 1,
+      "final": [
+        50766410566618322,
+        20000000000000000
+      ],
+      "gross_ng": {
+        "B": 0,
+        "D": 0,
+        "E": 0,
+        "T": 0,
+        "dry": 0
+      },
+      "initial": [
+        3594439622641510,
+        20000000000000000
+      ],
+      "initial_boundary": {
+        "rain": 0,
+        "sea_in": 62358390566037740,
+        "sea_out": 15000000000000000,
+        "solid_out": 0
+      },
+      "max_momentum_residual": 6.245004513516506e-17,
+      "max_projection_ng": 2.0,
+      "raise_connected": 22,
+      "solid_rows": 489,
+      "steps": 5,
+      "trace": [
+        [
+          "b03127042ddd2ab362ad99b5b3edd36022d82d3ea04337c42aeb8f05a8001812",
+          "0462c9b05f8838c3837f5b46abeff75c7df8e49adff031c6a96e523f50a0587e"
+        ],
+        [
+          "f660d1b7e5e04e5c77ec4c8abc890fe6ab04bd45249d41b966209b46af03a2f4",
+          "fd6710058f6446c14c3ca10ef1288f015a45539b16676ab3408bf8422618ef6b"
+        ],
+        [
+          "fcb5e94b285f31d792771e7672076a0534c29756351e19db67b093c4dfb468ec",
+          "5f224818bb18acbb1dbece709bb63a0590a609d3ea7f64d31f3a89fa8dbe0b00"
+        ],
+        [
+          "7fe81b0085a2254eafdf81f614672c7265996dc7a771324d259594c89c313086",
+          "94f4fab45b4c490893f6b8e6033db15f1b5ce02e0ddc724189bf7d1c2546254b"
+        ],
+        [
+          "4e0b4bcebcb20361204e53cedf8394a357f84c2e44db9cf00d8e9662abaedc89",
+          "8462ed42663a3a926e727e4c62175a1b0a3adde195b8f28f32cff2a3c523e7db"
+        ]
+      ],
+      "wet": 3
+    },
+    {
+      "drop_disconnected": 88,
+      "dry": 0,
+      "dt_ns": 1000000,
+      "external": {
+        "rain": 1100000000,
+        "sea_in": 0,
+        "sea_out": 185895216770449,
+        "solid_out": 0
+      },
+      "face_rows": 1100,
+      "factor": 2,
+      "final": [
+        50766936071908751,
+        20000000000000000
+      ],
+      "gross_ng": {
+        "B": 0,
+        "D": 0,
+        "E": 0,
+        "T": 0,
+        "dry": 0
+      },
+      "initial": [
+        3594439622641504,
+        20000000000000000
+      ],
+      "initial_boundary": {
+        "rain": 0,
+        "sea_in": 62358390566037696,
+        "sea_out": 15000000000000000,
+        "solid_out": 0
+      },
+      "max_momentum_residual": 4.163336342344337e-17,
+      "max_projection_ng": 1.75,
+      "raise_connected": 88,
+      "solid_rows": 1915,
+      "steps": 5,
+      "trace": [
+        [
+          "7e307328e7bca528df4c06046ecc880720af0396cc8a1364b924ac05334cc562",
+          "ba283aabfdc5a119cb85d0525b933f0c85116f81cbd139aa508191f1d05d1978"
+        ],
+        [
+          "fb5bbdf68dbe4c18266b1493e01449196c54e4c32917b71d42bf8a022a4c047c",
+          "7eb802773d12551c2057d7f1308c1aaa38fa03680726bf07f5820b55f79ed4a2"
+        ],
+        [
+          "7fe515a582c706be5bccdde1407bf6aa65d973c228c0d218522b89ce2a0643d7",
+          "5d109afa19800df0f1bc068e49bf5fc858026bbafbde3c20f2834f2e869d5830"
+        ],
+        [
+          "aa591b71352e15fa0cd18b2f1367a69fbd344a9bc5c6c0af8302404ac2c43536",
+          "83adfe7c1a69614c7260d6ab48038e174bd138b80230ee8e3b5485dca1cfc2a5"
+        ],
+        [
+          "8ca6686578183f0cd2efcbc03a18869e9a12004d7c4def4bc4d5fb1d68a2adc8",
+          "d5ca2ea4e382fd98d3f5a823bb866c291f25bff2e5182a9539589ebae37dcf5c"
+        ]
+      ],
+      "wet": 12
+    },
+    {
+      "drop_disconnected": 352,
+      "dry": 0,
+      "dt_ns": 1000000,
+      "external": {
+        "rain": 1100000000,
+        "sea_in": 0,
+        "sea_out": 184899954535465,
+        "solid_out": 0
+      },
+      "face_rows": 4200,
+      "factor": 4,
+      "final": [
+        50767931334143735,
+        20000000000000000
+      ],
+      "gross_ng": {
+        "B": 0,
+        "D": 0,
+        "E": 0,
+        "T": 0,
+        "dry": 0
+      },
+      "initial": [
+        3594439622641504,
+        20000000000000000
+      ],
+      "initial_boundary": {
+        "rain": 0,
+        "sea_in": 62358390566037696,
+        "sea_out": 15000000000000000,
+        "solid_out": 0
+      },
+      "max_momentum_residual": 1.1796119636642288e-16,
+      "max_projection_ng": 1.375,
+      "raise_connected": 352,
+      "solid_rows": 6451,
+      "steps": 5,
+      "trace": [
+        [
+          "ed5b8d4c2e8f1f10209540d1d52c14b389f3c141441119f2194daccd39a18b52",
+          "d54267ec1aaa978476d4ddb73ea2eba3f95030987af252c0d29a47defe7de67f"
+        ],
+        [
+          "f357ededd23171a00697649e9ef28a22ea78bf946ff3ac56a9bfb67387295584",
+          "ffb1a747d76ca6687b92adf01cc042a2345c091f59b9d6d658171855da2a7e2d"
+        ],
+        [
+          "e0b659512450bcd1dc965c1c5f59285f29805bd2d379bbd06ac6c5984ea20465",
+          "afb329300a0d77c7af69b625ac83353258a18e0467d04bca34e7a3928256b4ca"
+        ],
+        [
+          "8da577c0f8730d6de13bbe4d34d098697358d6f077cd00fd02b8ab109341c0c6",
+          "443a1e4280a623c9d5c19ef5bd631a71de012dc9225b11eb8b45803619a7a059"
+        ],
+        [
+          "d193103625d791fe02266d8d62b69210b330f8ea218c73ab731cbe44d5b085dd",
+          "f40ff8b7e4997995530eceed559c2acb5790e79283ba53c1e2eb98c165a98961"
+        ]
+      ],
+      "wet": 48
+    }
+  ],
+  "scope": "five 1ms steps per factor; constructed export/dry/rain controls separate; original 1s gate NOT_RUN",
+  "status": "LOCAL_COAST_ADAPTER_PASS_NOT_ACTIVATED"
+}
