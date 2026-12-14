@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-14｜次網格第五階段：獨立分量動量及多高度通量整合（局部通過）
+固定提交 [496b4b63bba2](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/496b4b63bba281b63d8d7ac8a49ecf15facf0739)，分支 `dev/m0r-268-compartment-momentum`。五研究檔與獨立清單已回讀，原生Python3.13.5兩次新科學輸出一致、3歷史檔SHA256核對及原7靜水測試通過。10組672接受步/實作，4靜止案例498步零水量漂移、最大動量8.41e-17；分支多出口獨立庫存、牆床衝量、均勻/非均勻示蹤及鏡像通過；原單條帶求解器差1.11e-16。水/動量/示蹤物帳本最大2.22e-16/1.55e-15/1.11e-16，均勻C精確。拒絕超大dt與3合成巢狀容量控制通過，真實動態案例未觸發重試，仍需壓力情況補驗；不可縮放壓力。CFL細化僅敏感性、非收斂證明。3欄×128重複細片呼叫9216→280，耗時比.577547、5/5較快、tracemalloc峰146328→134392 bytes；局部候選。固定縱向幾何、各分量內共同水位速度，不是任意2D或動態拓樸。下一步非均勻庫存真實split/merge及E017/E018通量同步，保持互不連通所有權、保留未觸發拒絕及外部收斂驗收。原M1 15.7249% FAIL、Ritter .180569m FAIL、M34、44正式前置不變；Git DNS仍失敗，完整封存及舊Node待補，LATEST/根清單不變。見[研究報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/496b4b63bba281b63d8d7ac8a49ecf15facf0739/docs/m0r268_compartment_momentum_review.md)。
+
 ## 2026-12-14｜次網格第四階段：多高度出口分層限流（局部通過）
 固定提交 [2ed28fc86937](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/2ed28fc8693753a7fde629adc5831114dbddc0fe)，分支 `dev/m0r-268-multicrest-drain`。五個研究檔與獨立清單已回讀。原生Python 3.13.5重驗3歷史檔SHA256、7靜水測試通過；新精確Fraction分層限流兩次輸出一致。240隨機案例、4155出口請求/4034限流、6648巢狀容量及公平性核對、6手算與5拒絕控制；逐層參考與PAVA完全相等且排列不變。高低出口手算舊1/1→新2/6，守恆；4水體同時交換以開步庫存為限，無乾格示蹤殘留。直接調用原face取得水量請求，小dt不限制、故意超大dt限流；僅水/被動示蹤物入帳，未更新動量，非SWE穩定性證明。128出口PAVA配對耗時比.064575、5/5較快，tracemalloc峰55640→69552 bytes，記憶體增加，僅局部可選候選。暫停孤立限流研究；下一步分量獨立水位與截面實際共享水、示蹤及雙側動量通量、牆床衝量整合，拒絕不安全時間步，不能直接縮放壓力。再接E017/E018真實非均勻庫存重映射與同步。原M1 15.7249% FAIL、Ritter .180569m FAIL、M34與正式44前置不變。Git DNS仍失敗，完整封存/舊Node待補，LATEST及根清單不變。見[研究報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/2ed28fc8693753a7fde629adc5831114dbddc0fe/docs/m0r268_multicrest_review.md)。
 
