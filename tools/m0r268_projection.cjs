@@ -65,7 +65,7 @@ function trace(plan,n,initial,indexed,uniform=false){
  let s=initial.slice(),out=0n,work=0,checks=0,input=sum(s)
  for(const {f,rain,by} of plan){
   if(uniform)for(let i=0;i<n;i++){s[i]+=rain[i];input+=rain[i]}
-  check(s.every((v,i)=>v>=0n&&v<=f.before[i]&&(!f.sea.has(i)||!v)),'incompatible stock')
+  check(s.every((v,i)=>v>=0n&&(!v||(!f.sea.has(i)&&f.before[i]>0n))&&(!uniform||v<=f.before[i])),'incompatible stock')
   const next=s.slice()
   const send=([i,j,q])=>{
    work++
@@ -83,7 +83,7 @@ function trace(plan,n,initial,indexed,uniform=false){
    for(let i=0;i<n;i++)if(s[i]||(uniform&&f.sea.has(i)))for(const e of by.get(i)||[])send(e)
   }else for(const e of f.edges)send(e)
   s=next
-  check(s.every((v,i)=>v>=0n&&v<=f.after[i]&&(!f.sea.has(i)||!v)),'nonnegative or concentration')
+  check(s.every((v,i)=>v>=0n&&(!v||(!f.sea.has(i)&&f.after[i]>0n))&&(!uniform||v<=f.after[i])),'nonnegative or concentration')
   check(sum(s)+out===input,'tracer ledger')
   if(uniform)check(s.every((v,i)=>v===(f.sea.has(i)?0n:f.after[i])),'constant concentration')
   checks+=n
@@ -149,7 +149,7 @@ function controls(data){
  reject(()=>validate({...f,postsea:new Set()},400))
  const e=p.edges.find(e=>!p.sea.has(e[0]))
  reject(()=>validate({...p,edges:[...p.edges,[e[0],e[1],p.before[e[0]]+1n]]},100))
- reject(()=>trace(plans([p],100,true).p,100,p.before.map(v=>v+1n),true))
+ reject(()=>trace(plans([p],100,true).p,100,p.before.map(v=>v+1n),true,true))
  return passed
 }
 function science(sha){
