@@ -1,0 +1,152 @@
+{
+  "status": "TIME_BUDGET_INCOMPLETE",
+  "prior": {
+    "backup_sha256": "18d10bad89ed76931c5ff3a9f3ce9d97b692d7bdeddc03e2d22503cd8e6e4f40",
+    "payloads_verified": 21,
+    "source_pins_verified": true,
+    "full_opening_physics_replay_steps": 530
+  },
+  "budget_seconds_per_process": 95,
+  "all_processes_stopped": true,
+  "new_steps": 380,
+  "total_steps": 960,
+  "total_face_rows": 207000,
+  "total_solid_rows": 466432,
+  "rows": [
+    {
+      "factor": 1,
+      "tick": 530000000,
+      "resumed_from_ns": 330000000,
+      "version": 55,
+      "journal": 55,
+      "outbox": 55,
+      "opening_replay_exact": true,
+      "solid_out_ng": 604252891689487,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "stats": {
+        "steps": 530,
+        "faces": 31800,
+        "solid_rows": 61389,
+        "nonzero": 24660,
+        "retries": 0,
+        "gross": {
+          "B": 2241350201916,
+          "D": 10792340896355,
+          "E": 1615679007045747,
+          "T": 774850390942627,
+          "dry": 0
+        },
+        "max_projection_ng": 2.3125,
+        "max_momentum_residual": 9.610368056911511e-16
+      },
+      "chain": "2bd82e4bb1fd437233888a0941920472872351cc84f157378cb39643a8ef0d0d",
+      "state_hash": "197e93abe6480d0d665de3186f82d164e6d912ffa5cc473a0aee219babb2988a",
+      "db_bytes": 11960320,
+      "db_sha256": "71a147e56c0d84b5cabdd9a2a7b60f0cb57affc7994e02a2c550e940059e850c",
+      "failure": null
+    },
+    {
+      "factor": 2,
+      "tick": 300000000,
+      "resumed_from_ns": 150000000,
+      "version": 32,
+      "journal": 32,
+      "outbox": 32,
+      "opening_replay_exact": true,
+      "solid_out_ng": 256336121107968,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "stats": {
+        "steps": 300,
+        "faces": 66000,
+        "solid_rows": 148179,
+        "nonzero": 32404,
+        "retries": 0,
+        "gross": {
+          "B": 2592779585014,
+          "D": 2271877750861,
+          "E": 670188520336245,
+          "T": 381391614652920,
+          "dry": 0
+        },
+        "max_projection_ng": 2.5234375,
+        "max_momentum_residual": 3.608224830031759e-16
+      },
+      "chain": "72d363263aeec9c60126e468f1c1fd999553c5c166c794cdbc1aa49180f0d906",
+      "state_hash": "45a34f0b7e267822b9e81f4f984898f641778472a7249a7a6312a0ac12fa6669",
+      "db_bytes": 25726976,
+      "db_sha256": "eb60f56271b4043d93b904b1f0093512ace4ab0f12a1fc4e7830df1f44f148f7",
+      "failure": null
+    },
+    {
+      "factor": 4,
+      "tick": 130000000,
+      "resumed_from_ns": 50000000,
+      "version": 15,
+      "journal": 15,
+      "outbox": 15,
+      "opening_replay_exact": true,
+      "solid_out_ng": 39262733439712,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "stats": {
+        "steps": 130,
+        "faces": 109200,
+        "solid_rows": 256864,
+        "nonzero": 25092,
+        "retries": 0,
+        "gross": {
+          "B": 807277018848,
+          "D": 174112896020,
+          "E": 117349777703557,
+          "T": 56915527709058,
+          "dry": 0
+        },
+        "max_projection_ng": 2.455718994140625,
+        "max_momentum_residual": 2.220446049250313e-16
+      },
+      "chain": "4ff01e8bfa1350d6da90c8ec4cb65ec60387a307c9683369bf77fc18d4a499ff",
+      "state_hash": "dc7b6a7fd4b36da46f9c1a4cbf12efd0ac03690cce74d0e015ecde6ce7997e7c",
+      "db_bytes": 43458560,
+      "db_sha256": "3fb4c5794b79e1882289d99751101be76d57c91abd029dd1062ad19162b64692",
+      "failure": null
+    }
+  ],
+  "diagnostics": {
+    "common_samples": 131,
+    "common_time_ns": 130000000,
+    "exports_ng": [
+      3852339194538,
+      13601119378173,
+      39262733439712
+    ],
+    "diagnostic_relative": 0.653587048414305,
+    "diagnostic_strict_shrink": false,
+    "gate_pass": null,
+    "scope": "structural integrity, chain, journal/outbox and cumulative receipt reconstruction; not physics replay"
+  },
+  "profile": {
+    "factor": 4,
+    "start_ns": 130000000,
+    "steps": 3,
+    "scope": "isolated noncommitting cProfile sample, not benchmark",
+    "advance_seconds": 2.325,
+    "worker_seconds": 1.423,
+    "request_seconds": 1.164,
+    "select_seconds": 0.967,
+    "project_seconds": 0.56,
+    "verify_seconds": 0.258,
+    "function_calls": 636112
+  },
+  "backup": {
+    "name": "M1_coast_candidate_continuation_20261214.zip",
+    "bytes": 11251915,
+    "raw_bytes": 81173985,
+    "payloads": 16,
+    "sha256": "b7b65284f9491855aa15976c972c740bee0514fb0dcbdf6d66df9d5bb1d1f61a",
+    "library_roundtrip_exact": true
+  },
+  "final_extended_full_physics_replay": "NOT_RUN",
+  "formal_changes": 0
+}
