@@ -1,0 +1,99 @@
+{
+  "status": "INCOMPLETE_GATE_NOT_EVALUATED",
+  "prior_archive": {
+    "sha256": "bc7134dc6e0868d1143d17767ff737712aae3e4544826a8e3f7e3d392201db75",
+    "payloads": 19
+  },
+  "new_steps": 30,
+  "total_steps": 1120,
+  "verified_physics_prefix_ns": [
+    330000000,
+    150000000,
+    170000000
+  ],
+  "rows": [
+    {
+      "factor": 1,
+      "tick": 590000000,
+      "previous_tick": 570000000,
+      "version": 61,
+      "steps": 590,
+      "new_steps": 20,
+      "state_hash": "1d8a312b2f8ec9d1bd8be92f35eec6ee00d2b83e9fbadd499adb8ce4ad23d007",
+      "chain": "a3a8ac0bcbd47f7d02ba5f9d5f604d050a74520b63a66f63a686b8f851e615f1",
+      "db_sha256": "eaefb8ba96c5cc0f4c26e06a7a4d2e39e04ead12f1751eda46e2b48de96ec8bd",
+      "db_bytes": 13365248,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "solid_out_ng": 815640322959594,
+      "prefix_exact": true
+    },
+    {
+      "factor": 2,
+      "tick": 330000000,
+      "previous_tick": 320000000,
+      "version": 35,
+      "steps": 330,
+      "new_steps": 10,
+      "state_hash": "001138c372a7729d96dc756f9da0ef223eb7bf91f1f183d8f9340891d60b4654",
+      "chain": "35ba06f4896c255823a3d9222ba885aef9265ffac4016d51c7b6048c0b3d7b4a",
+      "db_sha256": "0ea2105752563832459627967d347a3b6e6b1b364ca9f5caff707f0a738f4bbe",
+      "db_bytes": 28385280,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "solid_out_ng": 342956156128991,
+      "prefix_exact": true
+    },
+    {
+      "factor": 4,
+      "tick": 200000000,
+      "previous_tick": 200000000,
+      "version": 22,
+      "steps": 200,
+      "new_steps": 0,
+      "state_hash": "face5b33bc7eebac2f781e0ec60229964a7a86c43348cbda9addf5bfe0fdf2f8",
+      "chain": "bfd5f269760c239d4fc5171eaf697134c971fd8a897544b48f88dec1c88298c3",
+      "db_sha256": "1f4a869d855493a68078dd6b37f5b214f248301294dede1ec61a1ba02aff4521",
+      "db_bytes": 67948544,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "solid_out_ng": 154838744092580,
+      "prefix_exact": true
+    }
+  ],
+  "attempts": {
+    "parallel": {
+      "soft_seconds": 12,
+      "outer_timeout_seconds": 28,
+      "exit_codes": [
+        124,
+        124,
+        124
+      ],
+      "open_seconds": [
+        2.913458612,
+        6.668311173,
+        13.89401887
+      ]
+    },
+    "fine_solo": {
+      "soft_seconds": 17,
+      "outer_timeout_seconds": 25,
+      "exit_code": 124,
+      "open_seconds": 7.016643928,
+      "db_exact_unchanged": true
+    },
+    "all_processes_stopped": true,
+    "scope": "time budget interruptions, not new physics rejection"
+  },
+  "archive": {
+    "name": "M1_coast_candidate_research_v4_20261214.zip",
+    "bytes": 18486628,
+    "sha256": "61aa615de79978b18aa770eda4eefd1559df32f71c68e9968859a59b7323c3b1",
+    "payloads": 16,
+    "library_roundtrip_exact": true
+  },
+  "native_summary_blob": "a2cb9137e85026c9c97e10cc5464405fc06c898c",
+  "source_blob": "2488fc8c1568a2825a5f7153c6997ab6b2a4b2c9",
+  "formal_changes": 0
+}
