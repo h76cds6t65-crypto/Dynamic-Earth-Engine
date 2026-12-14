@@ -1,0 +1,266 @@
+{
+  "science": {
+    "original": [
+      {
+        "factor": 2,
+        "steps": 16,
+        "side_mm": 500,
+        "dt_ns": 62500000,
+        "divisor": 4,
+        "state_hash": "812d781f68d839ad1fd1cd8c2978d71f3efc1917924a4de1c71ee7fa49017316",
+        "receipt_hash": "cc881eb431f9f8a028b694b3c08af2f51a7c5f05bf200a150259c0d31c6a0850",
+        "trajectory_sha256": "2769edf5268668d50dfa6f0180b062eab62c567d1e0ff38b20bff31e3da4c5a1",
+        "export_ng": "107766397529105",
+        "gross_erosion_ng": "278910004237666",
+        "water_out_ng": "4096464146690463",
+        "water_residual_ng": "0",
+        "solid_residual_ng": "0"
+      },
+      {
+        "factor": 4,
+        "steps": 64,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "divisor": 4,
+        "state_hash": "f02027f4efaa366f8b439360651401d773e900a5235e0e946d3c487a5f99002b",
+        "receipt_hash": "8c172c037943e2bafc6b4197e4584c8a1b5f6c993075dc1a9388ccdc4c57d083",
+        "trajectory_sha256": "6f2b778cb98ac86fc675404557314ec8ad146e2572a0b221aad1487d066a1375",
+        "export_ng": "127874548313755",
+        "gross_erosion_ng": "240081729997144",
+        "water_out_ng": "4762083473402394",
+        "water_residual_ng": "0",
+        "solid_residual_ng": "0"
+      }
+    ],
+    "projection": {
+      "checks": 5632,
+      "internal": 18607,
+      "cross": 17579,
+      "opposed": 1024,
+      "frames": 64
+    },
+    "uniform": [
+      {
+        "checks": 25600,
+        "dry": 0,
+        "wet": 0,
+        "reset": 0,
+        "newLand": 0,
+        "inputs": "43000220000000000",
+        "outputs": "4762083473402394",
+        "final": "38238136526597606"
+      },
+      {
+        "checks": 6400,
+        "dry": 0,
+        "wet": 0,
+        "reset": 0,
+        "newLand": 0,
+        "inputs": "43000220000000000",
+        "outputs": "4762083473402394",
+        "final": "38238136526597606"
+      }
+    ],
+    "controls": {
+      "u": {
+        "checks": 6,
+        "dry": 1,
+        "wet": 2,
+        "reset": 1,
+        "newLand": 1,
+        "inputs": "25",
+        "outputs": "10",
+        "final": "15"
+      },
+      "rejected": 2
+    },
+    "passive": {
+      "coarse_ng": "1289517654591",
+      "fine_ng": "1510043653712",
+      "projected_ng": "1505285493777",
+      "sources": [
+        {
+          "id": "r0c2",
+          "coarse": "340758409600",
+          "fine": "384578407916",
+          "projected": "392968914558"
+        },
+        {
+          "id": "r0c3",
+          "coarse": "92627367",
+          "fine": "1555615",
+          "projected": "108035778"
+        },
+        {
+          "id": "r0c4",
+          "coarse": "0",
+          "fine": "0",
+          "projected": "0"
+        },
+        {
+          "id": "r1c1",
+          "coarse": "569042588077",
+          "fine": "617520071012",
+          "projected": "638030789012"
+        },
+        {
+          "id": "r1c2",
+          "coarse": "20735539066",
+          "fine": "65864405723",
+          "projected": "44258142243"
+        },
+        {
+          "id": "r1c3",
+          "coarse": "119416",
+          "fine": "6040",
+          "projected": "624272"
+        },
+        {
+          "id": "r1c4",
+          "coarse": "0",
+          "fine": "0",
+          "projected": "0"
+        },
+        {
+          "id": "r2c0",
+          "coarse": "340799076978",
+          "fine": "385572162217",
+          "projected": "391415715257"
+        },
+        {
+          "id": "r2c1",
+          "coarse": "17965048702",
+          "fine": "56504884575",
+          "projected": "38357268483"
+        },
+        {
+          "id": "r2c2",
+          "coarse": "162094",
+          "fine": "7496",
+          "projected": "688418"
+        },
+        {
+          "id": "r2c3",
+          "coarse": "0",
+          "fine": "0",
+          "projected": "0"
+        },
+        {
+          "id": "r2c4",
+          "coarse": "0",
+          "fine": "0",
+          "projected": "0"
+        },
+        {
+          "id": "r3c0",
+          "coarse": "124006573",
+          "fine": "2151166",
+          "projected": "144972540"
+        },
+        {
+          "id": "r3c1",
+          "coarse": "72344",
+          "fine": "1952",
+          "projected": "333042"
+        },
+        {
+          "id": "r3c2",
+          "coarse": "0",
+          "fine": "0",
+          "projected": "0"
+        },
+        {
+          "id": "r3c3",
+          "coarse": "0",
+          "fine": "0",
+          "projected": "0"
+        },
+        {
+          "id": "r3c4",
+          "coarse": "0",
+          "fine": "0",
+          "projected": "0"
+        },
+        {
+          "id": "r4c0",
+          "coarse": "4374",
+          "fine": "0",
+          "projected": "10174"
+        },
+        {
+          "id": "r4c1",
+          "coarse": "0",
+          "fine": "0",
+          "projected": "0"
+        },
+        {
+          "id": "r4c2",
+          "coarse": "0",
+          "fine": "0",
+          "projected": "0"
+        },
+        {
+          "id": "r4c3",
+          "coarse": "0",
+          "fine": "0",
+          "projected": "0"
+        },
+        {
+          "id": "r4c4",
+          "coarse": "0",
+          "fine": "0",
+          "projected": "0"
+        }
+      ]
+    }
+  },
+  "cost": {
+    "pairs_ms": [
+      [
+        307,
+        80
+      ],
+      [
+        307,
+        80
+      ],
+      [
+        307,
+        80
+      ],
+      [
+        308,
+        79
+      ],
+      [
+        299,
+        77
+      ]
+    ],
+    "projections_per_sample": 3,
+    "median_ratio": 0.26058631921824105,
+    "wins": 5,
+    "memory": "NOT_RUN"
+  },
+  "pins": [
+    {
+      "path": "tools/m0r268_coast.cjs",
+      "sha256": "032a16fca23f00500d500090b01202a244aa8f48dbd0b74f3ca4a07f54b49dd9"
+    },
+    {
+      "path": "tools/m0r268_pulses.cjs",
+      "sha256": "0392c6976f941c203d460935f1bb5a15da0705d79e5be933edb14416837aaf4d"
+    },
+    {
+      "path": "validation/m0r268_science.json",
+      "sha256": "9f1f35ed41c34f143a9936aa81386c9fd030ff0dd565b2510b7b9993927b29da"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "sha256": "4f03bf2effb8d812865d53e05f3763d5548444b1fbba6b5a1c79eadd76dc60a0"
+    }
+  ],
+  "scope": "V8 in-memory execution with pinned coastal and pulse source; audit check shim equivalent, not native CLI; full 20-path restore and full original tests NOT_RUN",
+  "formal": "NOT_RUN",
+  "M1": "FAIL 15.7249046% > 10%"
+}
