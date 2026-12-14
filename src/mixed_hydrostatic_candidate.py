@@ -4,6 +4,15 @@ from src.mixed_exchange_candidate import geometry,ghost,signal
 from src.mixed_flux_candidate import _state
 from src.swe_2d_candidate import normal_face
 
+def face_flux(l,r,zl,zr,f,g):
+    def local(v):
+        h,x,y=v;return h,f.nx*x+f.ny*y,-f.ny*x+f.nx*y
+    def world(v):
+        m,n,t=v;return m,f.nx*n-f.ny*t,f.ny*n+f.nx*t
+    a,b=normal_face(local(l),local(r),zl,zr,g);left,right=world(a),world(b)
+    if a[0]!=b[0] or a[2]!=b[2] or not all(isfinite(x) for x in left+right):raise ArithmeticError('inconsistent shared flux')
+    return left,right,max(signal(l,f,g),signal(r,f,g))
+
 def rates(mesh,u,z,g,*,ghosts=None):
     ghosts={} if ghosts is None else ghosts
     if any(type(k) is not int or not 0<=k<len(mesh.faces) or mesh.faces[k][1] is not None for k in ghosts):raise ValueError('boundary face')
@@ -13,14 +22,9 @@ def rates(mesh,u,z,g,*,ghosts=None):
     speeds=[[] for _ in u]; faces=[]
     for k,(i,j,L,f) in enumerate(mesh.faces):
         l=u[i];r=u[j] if j is not None else (ghosts[k] if k in ghosts else ghost(l,f));zl=z[i];zr=z[j] if j is not None else zl
-        def local(v):
-            h,x,y=v;return h,f.nx*x+f.ny*y,-f.ny*x+f.nx*y
-        def world(v):
-            m,n,t=v;return m,f.nx*n-f.ny*t,f.ny*n+f.nx*t
-        a,b=normal_face(local(l),local(r),zl,zr,g);left,right=world(a),world(b)
-        if a[0]!=b[0] or a[2]!=b[2] or not all(isfinite(x) for x in left+right):raise ArithmeticError('inconsistent shared flux')
+        left,right,s=face_flux(l,r,zl,zr,f,g)
         if j is None and k not in ghosts and left[0]!=0:raise ArithmeticError('wall mass')
-        s=max(signal(l,f,g),signal(r,f,g));speeds[i].append(L*s)
+        speeds[i].append(L*s)
         if j is not None:speeds[j].append(L*s)
         faces.append((i,j,L,left,right))
     rate=max(fsum(s)/a for s,a in zip(speeds,mesh.areas))
