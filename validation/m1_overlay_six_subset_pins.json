@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "parent": "cedc03cff994f7e3a15b0be8de2a059044b81295",
+  "base": "437bb4c2efdadc2354350fd504768de2b680a3e4",
+  "original20": [],
+  "subsequent": [
+    {
+      "path": "tools/m0r268_material_registry.js",
+      "size": 30814,
+      "blob": "9f1e130a1613baaaee41b8a272f7f1740fc966f2",
+      "sha256": "7a060081d86e8342acafc61514c7629406f6b679e67732e49a0b7d58a93a2c53",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m0r268_material_registry_v8.json",
+      "size": 6485,
+      "blob": "fb4b3b845c54b9f43d2c17b1ca445f433f58700e",
+      "sha256": "af8e3b33311b5d9ac748e494282da61e64ea79a673e0309db4eb986e264032ae",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tools/m1_recovery_multipath.py",
+      "size": 10994,
+      "blob": "ba9ee4a81e502db55245e62fb0d53cb7dc48b905",
+      "sha256": "3d5d93a7b88392b91d49fad48f0ecd3721f8b1f10bf85dec1e2817349eabea0d",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "tests/test_m1_recovery_multipath.py",
+      "size": 6338,
+      "blob": "b84a99e43eabe30599931238396bace155358af6",
+      "sha256": "169958a251844e8681e16c32cfb8f6f30573f3c375337dd083c60c493a8161de",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m1_recovery_native_summary.json",
+      "size": 2699,
+      "blob": "10a5b70c95ca41d23928175d478eba2265fef057",
+      "sha256": "0ad3abf658216c3da0f80bcbcaab8ca209425153366feeb2bda83f9722e4125f",
+      "kind": "added",
+      "priorBlob": null
+    },
+    {
+      "path": "validation/m1_recovery_archive_pins.json",
+      "size": 12666,
+      "blob": "3d93cc7809f7d9cc19f92581b63eef768ac78dbc",
+      "sha256": "ec6002ac9a8249cc6297b029bfad5b274951a506f6416e04f19135da2e2f6f40",
+      "kind": "added",
+      "priorBlob": null
+    }
+  ],
+  "scope": "SIX_FILE_SUBSET_ONLY; 6 additional archived public paths already verified; full inventory has 220 paths including overlap"
+}
