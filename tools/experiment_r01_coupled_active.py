@@ -72,5 +72,4 @@ def science():
             rows.append(row)
     return dict(scope='NATIVE_SUPPORT_DIAGNOSTIC_AND_MANUFACTURED_ACTIVE_CAP',manufactured=controls,manufactured_rejects=1,cases=rows,physical_steps=steps,exact_global_checks=checks,formal='NOT_RUN',r02='NOT_ACTIVATED')
 
-
 if __name__=='__main__':print(json.dumps(science(),sort_keys=True))
