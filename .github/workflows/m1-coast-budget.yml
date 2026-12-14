@@ -1,0 +1,42 @@
+name: M1 bounded donor experiment
+on:
+  push:
+    branches: [dev/m1-coast-rebuild-sync]
+    paths:
+      - '.github/workflows/m1-coast-budget.yml'
+      - 'tools/m1_coast_budget.py'
+      - 'tools/experiment_m1_coast_budget.py'
+permissions:
+  contents: read
+jobs:
+  budget:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PYTHONPATH: .:tools:tests
+      PYTHONHASHSEED: '0'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify controls and published evidence
+        run: |
+          python3 -V
+          node -v
+          python3 -m unittest -v test_m1_coast_budget
+          python3 -c 'import experiment_m1_coast_budget as x; x.prior()'
+      - name: Rebuild and physically replay committed fine-grid commands
+        shell: bash
+        run: |
+          set -euo pipefail
+          db="$RUNNER_TEMP/projection"
+          python3 tools/experiment_m1_coast_budget.py produce "$db" &
+          producer=$!
+          python3 tools/experiment_m1_coast_budget.py replay "$db" &
+          reader=$!
+          fail=0
+          wait "$producer" || fail=1
+          wait "$reader" || fail=1
+          test "$fail" = 0
+          python3 tools/experiment_m1_coast_budget.py report "$db"
