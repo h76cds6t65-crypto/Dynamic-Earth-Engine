@@ -1,0 +1,177 @@
+{
+  "diagonal": {
+    "cache_trace_exact": true,
+    "direction_ng": {
+      "B": [
+        476902372,
+        369549808
+      ],
+      "T": [
+        22623851802,
+        14517059937
+      ]
+    },
+    "dt_ns": 2500000,
+    "gross_ng": {
+      "B": 846452180,
+      "D": 9282945584,
+      "E": 2650935409603,
+      "T": 37140911739
+    },
+    "max_bed_change_m": 0.00048789421479966677,
+    "max_momentum_residual": 1.0547118733938987e-15,
+    "max_projection_ng": 2.0,
+    "property_calls": [
+      6080,
+      16
+    ],
+    "solid_rows": 8960,
+    "state_hash": "8b35bdac962f1cb4e0782a099e837566ab19f27c8d02bceec63e3a408d7450d1",
+    "steps": 16,
+    "trace": [
+      {
+        "receipt_hash": "e8720d9cf87d9903d94437c769f07d6e2f58a6a2dbf7440dfffffb7294e1c35f",
+        "state_hash": "4ed6cff9cc19540f0578f1595b069ba89513a9dd34b02f85badddae7a537f338",
+        "step": 1
+      },
+      {
+        "receipt_hash": "ab5a646b55c7383f0567fd94d152dcb5f823f4aa3969898cbbfd372daba0ccfb",
+        "state_hash": "b68415839c05db4e415377a12e9f1fbca67e864bf09284a1defff875152b6f84",
+        "step": 2
+      },
+      {
+        "receipt_hash": "c20c5bfc0c8e558a438681b84b9e86799f78a380f32b353bb0489a5fb0a63921",
+        "state_hash": "ed556350c3e0879fbe694ba2ba4e0894dcbc2c2b07972b563d55f72c3d5ce9ac",
+        "step": 3
+      },
+      {
+        "receipt_hash": "ec79c10d081af4dd3713234b4dae3b94f04ce36229415affff4fdd5cbb1bd213",
+        "state_hash": "bd06dcabe19d3e0f785f21752cbd13ac30f5ceb29b17f026d4af146dc51b53bb",
+        "step": 4
+      },
+      {
+        "receipt_hash": "9595c079160245d307461c3d93bb42accb0044463f0aba0fcf857c756cec80c4",
+        "state_hash": "a7154dd5aee6cc8a931144b14ecc25a7c25a8de953f247d7d6d774ab05d574d3",
+        "step": 5
+      },
+      {
+        "receipt_hash": "0d58bb8a47429980d12271a078fce44fe7d7d6d3ad714cc0a14c7403cb54ae7a",
+        "state_hash": "3d5ce7496bb2b58a7f7aa7560ad0992b10e0e99dc8fb69884b8061bcc1a7768b",
+        "step": 6
+      },
+      {
+        "receipt_hash": "46bd19f84c9be5f44a956d4dc7d58b5678fc2d32a95656dcd860e803978b20c7",
+        "state_hash": "2c9d6b5b03f5f2c755a90817b4838bf8dca3dfd60c44926fc29eb290ebc8713d",
+        "step": 7
+      },
+      {
+        "receipt_hash": "6c4b1c0f1346b9093a0172383876c818b1a67757eb177ccb995840bd9cf4378f",
+        "state_hash": "b1ec8ec79adf66803b115240d9be2b16295c48f2754491d7485f3dd5838e2597",
+        "step": 8
+      },
+      {
+        "receipt_hash": "f96abec7303b6135f7b75a32f84ee234b6446fccdbc21652f2debd02949183eb",
+        "state_hash": "d1e9c3f6aee122981f33eee5118fe2c7ffbd01a37637c20605b7047660fa6910",
+        "step": 9
+      },
+      {
+        "receipt_hash": "d921e02f1f9d073ffc21c74108fa7632d95611afbb8103b1f5da0bece9690c87",
+        "state_hash": "1e65eabbb80f40c95afc40e53c613f8e52986d1abf182ab79be65319ca3fa477",
+        "step": 10
+      },
+      {
+        "receipt_hash": "4e24bd7f5170425be99c14760246041dbe6d6b5e9b077ee1b92277b91a80cdc3",
+        "state_hash": "3c9e818d145f340007fa5f84c69b1aae90a3de83705a0786533483839f4a32c7",
+        "step": 11
+      },
+      {
+        "receipt_hash": "6f3d00c45893ece6a26fec2d8c70223995cce2d32f96309a4b2a1a980e14b582",
+        "state_hash": "a099b39025f2e45617d14d032af566ececf2616db9eb6ddf8d2118463b0ac723",
+        "step": 12
+      },
+      {
+        "receipt_hash": "8f3d553105867c3ecdbdaef3771b551e894b05dd5e837a1be8d0cdba376a0b2a",
+        "state_hash": "8cd576751042fa810a84361cd40eec7307a2b7e4f08e7e607cfe1c3e31ea998a",
+        "step": 13
+      },
+      {
+        "receipt_hash": "cda7178f1a2cfcd62c613a6d212c699e05288b2bf48f05e1f219b7c0797d144d",
+        "state_hash": "611dc08074eab0801b5b6f1edd435a13c054db4a8e5d8b1b3fd9964f2db7be3a",
+        "step": 14
+      },
+      {
+        "receipt_hash": "ff5026f032ee242ffec0adcb86d2526a2a00b0946ae4cf04d494f74a8549f2f9",
+        "state_hash": "b21f8d06b66ac0db8e68d95bf825156b6a6e2f65aa9c1a8c24454a5ee7a9c7a4",
+        "step": 15
+      },
+      {
+        "receipt_hash": "4b5aeada3b478622415882eb18b6569dbe31833117e7bd475ba839fb8ddbc1fe",
+        "state_hash": "8b35bdac962f1cb4e0782a099e837566ab19f27c8d02bceec63e3a408d7450d1",
+        "step": 16
+      }
+    ],
+    "water_faces": 3520
+  },
+  "final_totals_ng": [
+    78452830188679200,
+    20000000000000000
+  ],
+  "formal_changes": 0,
+  "initial_totals_ng": [
+    78452830188679200,
+    20000000000000000
+  ],
+  "legacy": {
+    "actual_schema19_exact": true,
+    "commands": 4,
+    "state_hashes": [
+      "2169f400dd9e315ccf9cdf7bbad52f36cd96e38f3a42a33b643704e51b532b6b",
+      "4fc9c1b10c10139e6417eec96a83f25d8ab13f342e35611aa763685cc9450df9",
+      "6f2d62eaad364552e1601214e919ee55a180cb141ae9c181d9d47020cdd5cc22",
+      "08b4ba84a05edef47b34511066be9196e9520b4bca39725650795e34ee401f70"
+    ]
+  },
+  "persistent": {
+    "checkpoint": "99ff2e1cf3f62e860935d13c2a1991da7fe7f0b2199bcb6efdc75aee7a5b67e8",
+    "commits": 16,
+    "exact_pure_step": true,
+    "receipt_hashes": [
+      "9a0cd03983433d6c4e989d7a9021952a73fc7ee5fbdac94ead9d1c1c49970bae",
+      "d8cd10b77c63394b094a9a55b52b94aefc4a18822ad1740c4398c152dd44dceb",
+      "e61e16e6a795d1c990ff799bd6930ae815b62c4443d31dabe23ccce6cf67fb9d",
+      "d81ca57a46d4d244a37953d826ac672e8507eddcdc277c4b6064f784fccd0cde",
+      "d3e069a225bc2ab22f27fe85dabe30d325a6914ec19065c863236e076c229ee1",
+      "351a9b0a80d1cd53c463eb5668b09098fb64041ce1d55b93c20c2d0d8d681ea7",
+      "ef862a21d3cc100b82b42c41ea6724c95825d49bb968a59ade45d3029e4b29bd",
+      "4ead10e1682864c023ceec3aff8491f67abaf935b4a7956f86c06caa38467ea5",
+      "e2ae1a84c5690b840586ab83ca62addf03a74deaeae69abc90f036cf9071c3e6",
+      "d4b455f8ce83a0ad8bee1384f477cc609188ca459016bc4f23300f34e74f4ee1",
+      "000d54c27517891330c55c843087a2d4ec4b2be647f24233be74f7e03b28c6d9",
+      "9c0fa9a9aad65cbf165ef5d552817b487d5045efbc890e7556a1d720a5e52694",
+      "2668a80145b55b442b75d7e0e4d92d937a0a0e06a5f20bcfc7ffdcc0974f88ee",
+      "621528105e84602541249ae170a330d48ed25080295c7098ad9ca9d74b4a9f07",
+      "63341c85092d8b85510f6a29c3fa2c000af4d3695be77f0d643f81182dc58e84",
+      "4f1ccd52371225b8c0e51fb1c8e8c4f4f8aca4b18f6c26b26122cd5571d39645"
+    ],
+    "reopen_exact": true,
+    "state_hash": "0db0a86f16e090da486222513ad933a946e4b8d675154bbcb73dbfa1d7efa57f"
+  },
+  "rest": {
+    "max_q": 4.4408920985006153e-16,
+    "receipt_hashes": [
+      "ddae8751cc8f061f0d9252d1ed7e212431fa4b337cb985943874187928ef7eec",
+      "7d06873726bcb88747d648a9921b5b4761e0f255a8c10989c82bc3611e53f6f0",
+      "8a5e3306b1ae365ff17ca57cda9876d4f79f868011e25ced056c383145110488",
+      "10ecdc78a160740147891f84b8b541025a5d67b7ac0f95036d019126f41bfb7b",
+      "91c8b1083535c56315629f3c49d3cfb4cf29bdc1021efccca1cc830747f0409c",
+      "13a5c090f81a226fab388ff9b5fc92797aec2c29254e5af3c8ed607ff097f340",
+      "c71cb2b255f9bcdbe03d21fe7a6fb8f24da9a8573024a6dade4e83d16b843638",
+      "cf39273c642897dd67637f53658425ca7bfbf38aadfb6e2f47475971638af540"
+    ],
+    "state_hash": "c119b91b5d1f2382c2c45c72c75a30f8409deb2f5a52ae58b9a6aaa620d9c0a5",
+    "steps": 8,
+    "stocks_exact": true
+  },
+  "scope": "closed fully wet diagnostic, factor2 historical geometry, one explicit quartz class; original coastal gate NOT_RUN",
+  "status": "LOCAL_AUTHORITY_BRIDGE_PASS_NOT_ACTIVATED"
+}
