@@ -1,6 +1,6 @@
 """Research-only sequential nonflat bed and finite pore feedback on fan8."""
 from fractions import Fraction as F
-from src.e018_subcycle import subcycle_bed
+from src.e018_subcycle import subcycle_bed, validate_boundary
 from src.r02_bed_exchange import source
 from src.r02_exner_volume import geometry
 from src.pore_water_candidate import local_capacity_exchange
@@ -34,21 +34,34 @@ def pore_transfer(v,p,c0,c1,*,wetdry=False):
     return y,pnew,(release,fill,*removed)
 
 
-def audit_sided(mesh,log):
+def audit_sided(mesh,log,*,boundary=None):
     """Independent cell reconstruction; sum wall and bed impulses separately."""
     wall=[F(0)]*2;bed=[F(0)]*2;checks=0
+    if boundary is not None:validate_boundary(mesh,boundary)
+    net=[F(0)]*4;gross=[F(0)]*4
     prior=log[0][0]
     for a,b,rs,_,cfl in log:
         if prior!=a or len(rs)!=len(mesh.faces) or not 0<=cfl<=.4:
             raise ValueError('history continuity')
         delta=[[F(0)]*4 for _ in a]
         outgoing=[F(0)]*len(a)
-        for (i,j,l,r),face in zip(rs,mesh.faces,strict=True):
+        for k,((i,j,l,r),face) in enumerate(zip(rs,mesh.faces,strict=True)):
             if (i,j)!=face[:2] or len(l)!=4 or len(r)!=4 or any(type(v) is not F for v in l+r) or l[0]!=r[0] or l[3]!=r[3]:
                 raise ValueError('sided receipt identity')
             if j is None:
-                if l[0] or l[3]:raise ValueError('wall flux')
-                for d in range(2):wall[d]-=l[d+1]
+                if boundary and k in boundary:
+                    if l!=r:raise ValueError('open sided flux')
+                    if l[0]<0 and l[3]!=l[0]*boundary[k][1]:raise ValueError('incoming tracer')
+                    if l[0]>0:
+                        outgoing[i]+=l[0]
+                        if not a[i][0] or l[3]*a[i][0]!=l[0]*a[i][3]:raise ValueError('outgoing tracer')
+                    if not l[0] and l[3]:raise ValueError('zero water tracer')
+                    for d in range(4):net[d]-=l[d]
+                    for d,value in enumerate((l[0],l[3])):
+                        gross[2*d]+=max(F(0),-value);gross[2*d+1]+=max(F(0),value)
+                else:
+                    if l[0] or l[3]:raise ValueError('wall flux')
+                    for d in range(2):wall[d]-=l[d+1]
             else:
                 if l[0]:
                     donor=i if l[0]>0 else j;outgoing[donor]+=abs(l[0])
@@ -63,7 +76,8 @@ def audit_sided(mesh,log):
             if tuple(y-x for x,y in zip(u,v))!=tuple(d):raise ValueError('local sided closure')
             checks+=4
         prior=b
-    return tuple(wall),tuple(bed),checks
+    result=tuple(wall),tuple(bed),checks
+    return result+(tuple(net),tuple(gross)) if boundary is not None else result
 
 
 def advance(mesh,x,bed,pore,datum,dt,*,material=Material(),cached=True):
