@@ -1,0 +1,11 @@
+{
+  "scope": "research supplement only; no root manifest replacement",
+  "commit": "5ebcf9422e3adf27d15ffbb78591567de1ab5bcd",
+  "files": {
+    "docs/m0r268_compartment_momentum_protocol.md": "d62da0ea1d84c141ab0b6d7043484ee23942bd04",
+    "tools/m0r268_compartment_momentum.py": "0812d58d5c8550b9a6c62fb4fbf3b91bec894fef",
+    "validation/m0r268_compartment_momentum_science.json": "ae4e96f3bf8f229ecaf90d180a77c4bca6b0f0a0",
+    "validation/m0r268_compartment_momentum_cost.json": "8099d8858622543aead587cc4ee7e18ed0389dcd",
+    "docs/m0r268_compartment_momentum_review.md": "313275060571b4dbf80fdf7f03784c6bec5e6815"
+  }
+}
