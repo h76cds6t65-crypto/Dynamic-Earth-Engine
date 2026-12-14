@@ -1,0 +1,12 @@
+{
+  "scope": "research supplement only; historical root and LATEST unchanged",
+  "commit": "0fd8e3efd093c169a10e28cf5b0164c1ecd24a2b",
+  "files": {
+    "docs/m0r268_time_window_protocol.md": "0d0b5001647d6839863dfd8967c843cd69649331",
+    "tools/m0r268_time_window.cjs": "3f7f869a021453c1c98ba699bebe6f139489dc28",
+    "docs/m0r268_time_window_review.md": "ec189455c12f7f63ae9afe55ef3f78775a5b4d84",
+    "validation/m0r268_time_window_science.json": "5f8c0da0e57b263cc7d90567ee8b2b076a1db5de",
+    "validation/m0r268_time_window_cost.json": "58313766ec175f5d8c077e5af85c249508fd02cd"
+  },
+  "science_sha256": "1e7e844cf4be5695269e78d158ff678afb9b32bb8c71bbdec9399adf2f2b69a4"
+}
