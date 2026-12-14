@@ -1,0 +1,16 @@
+# M268 time-window transport — 2026-12-14
+Research-only continuation 1772a7fa99086a977dfab04f91ede6eddf44d0d0. Protocol committed before science 83742527b4a24d6e46306c599c5c318c76bc5869. Source 9cfd684e19823ea7a7cafac0ee0736ef495c2031 blob 3f7f869a021453c1c98ba699bebe6f139489dc28. START_HERE, LATEST, WORK_IN_PROGRESS read. Native host Node v22.16.0 available but git ls-remote DNS failed. Full archive/public overlay/CLI recovery pending. Executed exact fetched modules in isolated V8. Coast blob a3e9b0ce1a2822faaf8d4cf518e12d722d7b8ae7 and previous JSON SHA256 3c9b38ce3917c7c31bb457ba1090f58212c15d318b807c66f35fbb745121698d verified (SHA256 abc self-test). Fine trajectory digest 6f2b778cb98ac86fc675404557314ec8ad146e2572a0b221aad1487d066a1375 and export 127.874548313755 kg exact. Group1 all 88 archived projected stocks and exports exact. Two complete science outputs identical. No native CLI run claim.
+## Results
+100 projected cells, 64 fine steps dt 15.625 ms, fixed post-retreat sea mask. Directed gross flux, rain credited before each grouped update, no clipping. Exact water/tracer ledgers, nonnegative, no dry/sea tracer, uniform C=1 preserved with matching inflow. 88 abstract 1 kg source pulses, no erosion/deposition; not physical concentrations.
+|group|steps|total L1 kg|worst source L1 kg|sum absolute outlet error kg|outlet kg|status|
+|---|---:|---:|---:|---:|---:|---|
+|1|64|0|0|0|6.021141977165|PASS_DIAGNOSTIC|
+|2|32|0.169114335734|0.030825380694|0.016535563158|6.020524786695|PASS_DIAGNOSTIC|
+|4|16|0.778456374886|0.374497104634|0.049810804638|6.019287419035|FAIL_DIAGNOSTIC|
+|8|8 planned|--|--|--|--|REJECTED_GROUP overdraw|
+|16|4 planned|--|--|--|--|REJECTED_GROUP overdraw|
+Pre-registered diagnostic thresholds: total L1 <=0.88 kg, worst source <=0.05 kg, summed absolute outlet error <=1% of baseline export. Group4 fails worst source despite aggregate and outlet passing. Group2 is not exact, local candidate only. Group8/16 gross donor overdraw; no clipping. 996800 cell-step checks per implementation across completed cases. Three negative controls reject missing face/mask change/overdraw; chronological counterexample passes (30 tracer units initially in A, A->B then B->C; sequential [15,10,5] vs grouped [15,15,0], both conserve).
+## Cost
+Group2 scan/index edge inspections 455413/50425 including index construction. Five V8 Date.now ms pairs [146,49],[126,50],[132,46],[127,45],[136,47]; median ratio .3484848484848485, 5/5 faster, exact equality each pair. Memory NOT_RUN. Diagnostic only. Halving steps is not measured speedup vs group1. Science JSON SHA256 1e7e844cf4be5695269e78d158ff678afb9b32bb8c71bbdec9399adf2f2b69a4 including newline. Reproduce node tools/m0r268_time_window.cjs and --cost (native timing differs).
+## Decision
+Retain exact chronological baseline; no production lumping. Group4/8/16 NOT_ADOPTED. Stop repeating fixed-mask grouping without new evidence. Next independent variable-depth and dynamic dry/wet/sea reservoir reset with explicit boundary ledger and independent reference, then independent water convergence and coupled erosion/deposition. Recover public overlay/native CLI when possible first. Original M1 coupled 15.7249046% FAIL >10%; M34 formal baseline, 44 open prerequisites, 331 E/13 PLAY NOT_RUN, LC07/E299/M265 prior TIMEOUT retained. No main/runtime/formal changes.
