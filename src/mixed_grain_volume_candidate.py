@@ -6,6 +6,13 @@ from src.grain_volume_candidate import labelled
 from src.weathering_candidate import ROLES, MATERIALS, GEOMETRY
 
 
+def bulk_pore(solid, porosity):
+    """Exact additive volume; inputs share a volume unit, porosity dimensionless."""
+    if type(solid) is not F or type(porosity) is not F or solid < 0 or not 0 <= porosity < 1:
+        raise ValueError("volume/porosity")
+    bulk = solid/(1-porosity)
+    return bulk, bulk-solid
+
 def mixed(*args, densities, indexed=False):
     need(type(densities) is tuple and len(densities) == 5 and
          all(type(d) is int and 0 < d <= 1000000 for d in densities), 'density registry')
@@ -28,8 +35,8 @@ def mixed(*args, densities, indexed=False):
             row = dict(dry_ng=sum(masses),solid_mm3=pair(v))
             if role in GEOMETRY:
                 area,_,ppm = args[1][role]
-                bulk = v*F(1000000,1000000-ppm)
-                row.update(bulk_mm3=pair(bulk),pore_mm3=pair(bulk-v),height_nm=pair(bulk*1000000/area))
+                bulk, pores = bulk_pore(F(v), F(ppm,1000000))
+                row.update(bulk_mm3=pair(bulk),pore_mm3=pair(pores),height_nm=pair(bulk*1000000/area))
             else:
                 row.update(bulk_mm3=None,pore_mm3=None,height_nm=None)
             result[role] = row
