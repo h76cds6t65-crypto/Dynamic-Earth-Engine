@@ -1,0 +1,11 @@
+{
+  "scope": "research supplement only",
+  "commit": "7ce53e16d80955b718cb85a3da15a4dae24ee59b",
+  "files": {
+    "docs/m0r268_joint_budget_protocol.md": "572e4003444b51b883d6e906ec20fb0799471a87",
+    "tools/m0r268_joint_budget.cjs": "1e233bafb2a697fd24ba0d7744a8cd76cce6c148",
+    "validation/m0r268_joint_budget_science.json": "aa8fe160c38c06e13aaee12220a6dd1b6a47ed90",
+    "validation/m0r268_joint_budget_cost.json": "c009e77485eee90219438a81baa306de6e203e46",
+    "docs/m0r268_joint_budget_review.md": "65cbb95ad4b94da29d05023bc8431f71942e1295"
+  }
+}
