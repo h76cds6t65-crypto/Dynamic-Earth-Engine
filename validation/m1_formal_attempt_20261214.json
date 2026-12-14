@@ -1,0 +1,496 @@
+{
+  "status": "BLOCKED",
+  "formalRelease": "NOT_ADMITTED",
+  "parent": "c4329c0244c16b00d102dd6d57f3ea5b50bf6d96",
+  "registers": {
+    "hashes": [
+      {
+        "path": "validation/v0.11/64_Unified_Validation_Register.csv",
+        "sha256": "41a29935948314365e7278c13ce7c5a9d9a788f6472fedac03acd5e01eee6a54",
+        "expected": "41a29935948314365e7278c13ce7c5a9d9a788f6472fedac03acd5e01eee6a54"
+      },
+      {
+        "path": "validation/v0.11/75_Draft_Validation_Trace.csv",
+        "sha256": "1958722da2b3012f890f19a3456e701b76e64de30049e72bc32172680c2c99ef",
+        "expected": "1958722da2b3012f890f19a3456e701b76e64de30049e72bc32172680c2c99ef"
+      },
+      {
+        "path": "validation/v0.11/76_v0.11_Validation_Families.csv",
+        "sha256": "e24a1f2191ff140f8e8a47924d1f8036ac0c34e6ebb91a121e3cad128d1d4ed5",
+        "expected": "e24a1f2191ff140f8e8a47924d1f8036ac0c34e6ebb91a121e3cad128d1d4ed5"
+      },
+      {
+        "path": "validation/v0.11/77_Independent_Playtest_Register.csv",
+        "sha256": "413291308b2d92adc3c0ba2978d6787153ab2e4d860be7bb6d925f39544f8cb0",
+        "expected": "413291308b2d92adc3c0ba2978d6787153ab2e4d860be7bb6d925f39544f8cb0"
+      }
+    ],
+    "engineeringNotRun": 331,
+    "playNotRun": 13,
+    "drafts": 88,
+    "openCounts": {
+      "M0": 15,
+      "M1": 11,
+      "M2": 17,
+      "M3c": 1
+    },
+    "open": [
+      "E009",
+      "E010",
+      "E041",
+      "E046",
+      "E047",
+      "E048",
+      "E049",
+      "E088",
+      "E281",
+      "E282",
+      "E283",
+      "E284",
+      "E290",
+      "E291",
+      "LC07",
+      "E002",
+      "E003",
+      "E004",
+      "E005",
+      "E006",
+      "E013",
+      "E014",
+      "E015",
+      "E016",
+      "E017",
+      "E018",
+      "E028",
+      "E029",
+      "E030",
+      "E031",
+      "E032",
+      "E033",
+      "E034",
+      "E035",
+      "E036",
+      "E037",
+      "E038",
+      "E039",
+      "E040",
+      "E119",
+      "E173",
+      "E174",
+      "E304",
+      "E299"
+    ],
+    "formalChanges": 0
+  },
+  "coast": {
+    "rows": [
+      {
+        "factor": 1,
+        "steps": 4,
+        "side_mm": 1000,
+        "dt_ns": 250000000,
+        "divisor": 4,
+        "state_hash": "26d4874518757d345da93e1e901e791349ad4ad13bd8901721ea541007324727",
+        "receipt_hash": "f60884ddd47c93cc00ea40bf43d31ce55247db674bb430afeb05c52235ebc8b4",
+        "trajectory_sha256": "d90a063e3e935e12868f13cffe22f1f2beee64054cd2f96ce5ee3b65f4fcb9ad",
+        "export_ng": "65736230969114",
+        "gross_erosion_ng": "310406797544937",
+        "water_out_ng": "2812865940513608",
+        "water_residual_ng": "0",
+        "solid_residual_ng": "0"
+      },
+      {
+        "factor": 2,
+        "steps": 16,
+        "side_mm": 500,
+        "dt_ns": 62500000,
+        "divisor": 4,
+        "state_hash": "812d781f68d839ad1fd1cd8c2978d71f3efc1917924a4de1c71ee7fa49017316",
+        "receipt_hash": "cc881eb431f9f8a028b694b3c08af2f51a7c5f05bf200a150259c0d31c6a0850",
+        "trajectory_sha256": "2769edf5268668d50dfa6f0180b062eab62c567d1e0ff38b20bff31e3da4c5a1",
+        "export_ng": "107766397529105",
+        "gross_erosion_ng": "278910004237666",
+        "water_out_ng": "4096464146690463",
+        "water_residual_ng": "0",
+        "solid_residual_ng": "0"
+      },
+      {
+        "factor": 4,
+        "steps": 64,
+        "side_mm": 250,
+        "dt_ns": 15625000,
+        "divisor": 4,
+        "state_hash": "f02027f4efaa366f8b439360651401d773e900a5235e0e946d3c487a5f99002b",
+        "receipt_hash": "8c172c037943e2bafc6b4197e4584c8a1b5f6c993075dc1a9388ccdc4c57d083",
+        "trajectory_sha256": "6f2b778cb98ac86fc675404557314ec8ad146e2572a0b221aad1487d066a1375",
+        "export_ng": "127874548313755",
+        "gross_erosion_ng": "240081729997144",
+        "water_out_ng": "4762083473402394",
+        "water_residual_ng": "0",
+        "solid_residual_ng": "0"
+      }
+    ],
+    "gate": {
+      "relative": 0.15724904642722431,
+      "threshold": 0.1,
+      "strictShrink": true,
+      "pass": false,
+      "previousGap_ng": "42030166559991",
+      "gap_ng": "20108150784650"
+    },
+    "replayIdentical": true
+  },
+  "material": {
+    "status": "LOCAL_ENGINEERING_PASS_NOT_PHYSICAL_VALIDATION",
+    "archiveExact": true,
+    "legacy": [
+      {
+        "kind": "diag",
+        "steps": 16,
+        "receipts": 12480,
+        "faces": 1344,
+        "exact": true,
+        "max": [
+          6.661338147750939e-16,
+          2.8449465006019636e-16,
+          1.9905951886833861e-16,
+          8.326672684688674e-17,
+          5.551115123125783e-17,
+          1.1102230246251565e-16,
+          5.551115123125783e-17,
+          8.326672684688674e-17
+        ]
+      },
+      {
+        "kind": "rest",
+        "steps": 8,
+        "receipts": 5396,
+        "faces": 672,
+        "exact": true,
+        "max": [
+          0,
+          6.162975822039155e-33,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "name": "three",
+        "count": 3,
+        "steps": 16,
+        "max": [
+          4.440892098500626e-16,
+          2.671474153004283e-16,
+          1.8604909279851256e-16,
+          8.326672684688674e-17,
+          5.551115123125783e-17,
+          8.326672684688674e-17
+        ],
+        "receipts": 8256
+      },
+      {
+        "name": "seven",
+        "count": 7,
+        "steps": 16,
+        "max": [
+          2.220446049250313e-16,
+          2.498001805406602e-16,
+          1.2576745200831851e-16,
+          5.551115123125783e-17,
+          5.551115123125783e-17,
+          8.326672684688674e-17,
+          5.551115123125783e-17,
+          1.1102230246251565e-16,
+          8.326672684688674e-17,
+          8.326672684688674e-17
+        ],
+        "receipts": 19584
+      },
+      {
+        "name": "alternative",
+        "count": 7,
+        "steps": 16,
+        "max": [
+          6.661338147750939e-16,
+          3.608224830031759e-16,
+          1.8474805019152996e-16,
+          5.551115123125783e-17,
+          5.551115123125783e-17,
+          5.551115123125783e-17,
+          8.326672684688674e-17,
+          8.326672684688674e-17,
+          1.1102230246251565e-16,
+          1.1102230246251565e-16
+        ],
+        "receipts": 19584
+      }
+    ]
+  },
+  "nativeCamera": {
+    "scope": "READBACK_ONLY",
+    "commits": 44,
+    "segments": [
+      {
+        "mode": "none",
+        "exact": true
+      },
+      {
+        "mode": "fixed",
+        "exact": true
+      },
+      {
+        "mode": "moving",
+        "exact": true
+      },
+      {
+        "mode": "demand",
+        "exact": true
+      },
+      {
+        "mode": "negative",
+        "different": true
+      }
+    ],
+    "formal": "NOT_RUN"
+  },
+  "external": {
+    "scope": "READBACK_ONLY",
+    "status": "EXTERNAL_CONSTITUTIVE_SCREEN_FAIL",
+    "settlingMAPE": 0.2143451469714497,
+    "bedloadMAPE": 0.7264518185678104
+  },
+  "ritter": {
+    "scope": "READBACK_ONLY",
+    "keys": [
+      "controls",
+      "cases",
+      "screen",
+      "passed"
+    ]
+  },
+  "m1": [
+    {
+      "id": "E002",
+      "stage": "M1",
+      "criterion": "合成孤立盆地不被標為海，打開通道後可連通",
+      "local": "PARTIAL",
+      "formal": "NOT_RUN",
+      "open": true,
+      "owner": "PENDING_OWNER_ASSIGNMENT",
+      "tolerance": "PENDING_PRE_REGISTRATION",
+      "historical": "PARTIAL_LOCAL",
+      "references": [
+        "validation/m0r258_e002_e003_local_run.json"
+      ],
+      "gap": "合成盆地與固定海洋種子。",
+      "currentFormal": "NOT_RUN",
+      "newEvidence": "Prior limited fixture retained, not re-executed"
+    },
+    {
+      "id": "E003",
+      "stage": "M1",
+      "criterion": "固定地形及海洋種子下，海面升高時海域不縮小",
+      "local": "PARTIAL",
+      "formal": "NOT_RUN",
+      "open": true,
+      "owner": "PENDING_OWNER_ASSIGNMENT",
+      "tolerance": "PENDING_PRE_REGISTRATION",
+      "historical": "PARTIAL_LOCAL",
+      "references": [
+        "validation/m0r258_e002_e003_local_run.json"
+      ],
+      "gap": "固定地形與種子的有限升降歷程。",
+      "currentFormal": "NOT_RUN",
+      "newEvidence": "Prior limited fixture retained, not re-executed"
+    },
+    {
+      "id": "E004",
+      "stage": "M1",
+      "criterion": "使用真實格網面積，全球合計對照參考橢球",
+      "local": "PARTIAL",
+      "formal": "NOT_RUN",
+      "open": true,
+      "owner": "PENDING_OWNER_ASSIGNMENT",
+      "tolerance": "PENDING_PRE_REGISTRATION",
+      "historical": "MISSING",
+      "references": [
+        "validation/m0r259_e004_local_run.json"
+      ],
+      "gap": "名義橢球面積，未整合全球權威地形。",
+      "currentFormal": "NOT_RUN",
+      "newEvidence": "Prior limited fixture retained, not re-executed"
+    },
+    {
+      "id": "E005",
+      "stage": "M1",
+      "criterion": "封閉合成水域/泥沙測試殘差在預先登記容差內",
+      "local": "PARTIAL",
+      "formal": "NOT_RUN",
+      "open": true,
+      "owner": "PENDING_OWNER_ASSIGNMENT",
+      "tolerance": "PENDING_PRE_REGISTRATION",
+      "historical": "BLOCKED_LOCAL",
+      "references": [
+        "validation/m0r260_e005_e006_local_run.json",
+        "validation/m0r261_transport_local_run.json"
+      ],
+      "gap": "封閉坡面守恆通過，動態海岸出口收斂失敗。",
+      "currentFormal": "NOT_RUN",
+      "newEvidence": "Original coupled numerical gate re-executed FAIL; material registry local replay matched; external constitutive FAIL"
+    },
+    {
+      "id": "E006",
+      "stage": "M1",
+      "criterion": "合成坡面侵蝕及下游堆積方向正確",
+      "local": "PARTIAL",
+      "formal": "NOT_RUN",
+      "open": true,
+      "owner": "PENDING_OWNER_ASSIGNMENT",
+      "tolerance": "PENDING_PRE_REGISTRATION",
+      "historical": "BLOCKED_LOCAL",
+      "references": [
+        "validation/m0r260_e005_e006_local_run.json",
+        "validation/m0r261_transport_local_run.json"
+      ],
+      "gap": "坡面侵蝕及堆積方向通過，動態出口收斂失敗。",
+      "currentFormal": "NOT_RUN",
+      "newEvidence": "Original coupled numerical gate re-executed FAIL; material registry local replay matched; external constitutive FAIL"
+    },
+    {
+      "id": "E013",
+      "stage": "M1",
+      "criterion": "參考點往返、距離、方向及高緯/日期線案例符合預登記容差",
+      "local": "PARTIAL",
+      "formal": "NOT_RUN",
+      "open": true,
+      "owner": "PENDING_OWNER_ASSIGNMENT",
+      "tolerance": "PENDING_PRE_REGISTRATION",
+      "historical": "MISSING",
+      "references": [
+        "validation/m0r262_e013_local_run.json"
+      ],
+      "gap": "同機 PROJ 名義框架，測量地理精度待驗。",
+      "currentFormal": "NOT_RUN",
+      "newEvidence": "Prior limited fixture retained, not re-executed"
+    },
+    {
+      "id": "E014",
+      "stage": "M1",
+      "criterion": "六面接縫、角點鄰接、面積、向量變換無漏格或重覆計量",
+      "local": "PARTIAL",
+      "formal": "NOT_RUN",
+      "open": true,
+      "owner": "PENDING_OWNER_ASSIGNMENT",
+      "tolerance": "PENDING_PRE_REGISTRATION",
+      "historical": "MISSING",
+      "references": [
+        "validation/m0r263_e014_local_run.json"
+      ],
+      "gap": "固定接縫同點向量變換，跨點平行移動待驗。",
+      "currentFormal": "NOT_RUN",
+      "newEvidence": "Prior limited fixture retained, not re-executed"
+    },
+    {
+      "id": "E015",
+      "stage": "M1",
+      "criterion": "同一選取位置、物件 ID、版本與時間不變，重投影誤差受控",
+      "local": "PARTIAL",
+      "formal": "NOT_RUN",
+      "open": true,
+      "owner": "PENDING_OWNER_ASSIGNMENT",
+      "tolerance": "PENDING_PRE_REGISTRATION",
+      "historical": "MISSING",
+      "references": [
+        "validation/m0r264_e015_local_run.json"
+      ],
+      "gap": "固定合成發佈快照選取，完整即時視圖待驗。",
+      "currentFormal": "NOT_RUN",
+      "newEvidence": "Prior limited fixture retained, not re-executed"
+    },
+    {
+      "id": "E016",
+      "stage": "M1",
+      "criterion": "固定初值與事件序列，不同鏡頭路徑的權威結果一致或在預定容差內",
+      "local": "PARTIAL",
+      "formal": "NOT_RUN",
+      "open": true,
+      "owner": "PENDING_OWNER_ASSIGNMENT",
+      "tolerance": "PENDING_PRE_REGISTRATION",
+      "historical": "PARTIAL_LOCAL",
+      "references": [
+        "validation/m0r265_e016_local_run.json"
+      ],
+      "gap": "原生四路只有一次完整實跑，第二次逾時，全回歸未跑。",
+      "currentFormal": "NOT_RUN",
+      "newEvidence": "Historical segmented native rerun matched, not repeated this turn; formal unchanged"
+    },
+    {
+      "id": "E017",
+      "stage": "M1",
+      "criterion": "水/泥沙/碳等廣延量殘差符合容差，正值與約束維持",
+      "local": "PARTIAL",
+      "formal": "NOT_RUN",
+      "open": true,
+      "owner": "PENDING_OWNER_ASSIGNMENT",
+      "tolerance": "PENDING_PRE_REGISTRATION",
+      "historical": "PARTIAL_LOCAL",
+      "references": [
+        "validation/m0r266_e017_local_run.json"
+      ],
+      "gap": "單層水與泥沙，碳未跑，原生動態細化待驗。",
+      "currentFormal": "NOT_RUN",
+      "newEvidence": "Subgrid water/sediment ownership and material registry local; carbon and native AMR not run"
+    },
+    {
+      "id": "E018",
+      "stage": "M1",
+      "criterion": "通量對帳、時間子步同步，無雙重入帳；合成輸運對照參考解",
+      "local": "PARTIAL",
+      "formal": "NOT_RUN",
+      "open": true,
+      "owner": "PENDING_OWNER_ASSIGNMENT",
+      "tolerance": "PENDING_PRE_REGISTRATION",
+      "historical": "PARTIAL_LOCAL",
+      "references": [
+        "validation/m0r267_e018_local_run.json"
+      ],
+      "gap": "固定全濕混合網格、被動泥沙，動態 AMR 通量修正待驗。",
+      "currentFormal": "NOT_RUN",
+      "newEvidence": "Two-rate 1D and fixed mixed 2D research; integrated dynamic AMR multirate not run"
+    }
+  ],
+  "sourceBlobs": {
+    "src/admission_audit.py": "aad7284ac56b084d5b6a1b6a3601675720f7d98f",
+    "tools/m0r268_audit.cjs": "8c3dea7c23287121ff0a434e7435b984edb5affd",
+    "tools/m0r268_coast.cjs": "a3e9b0ce1a2822faaf8d4cf518e12d722d7b8ae7",
+    "tools/replay_m0r268.cjs": "73561799af0c327180224c50f904665ab47abf70",
+    "evidence/M1e-alpha5-experiment-run01.json": "625c2b34dc5766ba536a69c7f962e5ac7e9e6371",
+    "evidence/M0R261-transport-summary.json": "d7035e0953ff118d13be0ff48cdfad95ff17b4fd",
+    "validation/m0r268_science.json": "a1dd99c262c6a0d0a2aa046c956d68f488e53ad4",
+    "validation/m0r268_native_local_run.json": "dbe8da025a4104de09e21b9e84719021d16fb1d6",
+    "tools/m0r268_material_registry.js": "9f1e130a1613baaaee41b8a272f7f1740fc966f2",
+    "validation/m0r268_material_registry_v8.json": "fb4b3b845c54b9f43d2c17b1ca445f433f58700e",
+    "validation/m0r268_external_sediment_v8.json": "9c2e4460f188fb8b2540d6bf80d5a4510a5a8aae",
+    "validation/m0r268_ritter_science.json": "1f89cc783a90494c05f4dda0b820650552131023",
+    "validation/v0.11/64_Unified_Validation_Register.csv": "d90d83332441403a46bac8d77ae263e45a4bdb4c",
+    "validation/v0.11/75_Draft_Validation_Trace.csv": "720498ff2e965b2938f09b0c6c1c52773eebe83f",
+    "validation/v0.11/76_v0.11_Validation_Families.csv": "eda47247f17755faac395637e77cf0e4be4647f4",
+    "validation/v0.11/77_Independent_Playtest_Register.csv": "492a9ac2bf958d7a6058e605f85ccdce65a370ba"
+  },
+  "notRun": [
+    "full native Python/Node suite",
+    "independent clean host LC07",
+    "formal assigned execution owners and tolerance authorization",
+    "native integrated current authority",
+    "carbon E017",
+    "full current archive restoration",
+    "formal M1 eleven rows"
+  ],
+  "nativeGit": "DNS failure observed in container"
+}
