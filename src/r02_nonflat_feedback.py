@@ -1,0 +1,92 @@
+"""Research-only sequential nonflat bed and finite pore feedback on fan8."""
+from fractions import Fraction as F
+from src.e018_subcycle import subcycle_bed
+from src.r02_bed_exchange import source
+from src.r02_exner_volume import geometry
+from src.pore_water_candidate import local_capacity_exchange
+from src.mixed_shear_candidate import Material, stress
+
+
+def bed_geometry(mesh, bed, datum, *, cached=True):
+    if len(bed)!=len(mesh.keys) or len(datum)!=len(bed) or any(type(z) is not F for z in datum):
+        raise ValueError('bed geometry shape')
+    cache={};out=[]
+    for a,b,z in zip(mesh.areas,bed,datum,strict=True):
+        a=F(a)
+        if cached and a not in cache:cache[a]=geometry(F(1),a)
+        solid,pore,bulk,height=geometry(b,a,coeff=cache.get(a))
+        out.append((z+height,pore))
+    return tuple(out)
+
+
+def pore_transfer(v,p,c0,c1):
+    """All quantities exact; only opening surface water finances infiltration."""
+    if len(v)!=4 or any(type(q) is not F for q in (*v,p,c0,c1)) or v[0]<=0 or v[3]<0:
+        raise ValueError('pore stock domain')
+    release,fill,pnew=local_capacity_exchange(p,c0,c1,v[0])
+    water=v[0]+release-fill
+    if water<=0:raise ValueError('fully wet pore candidate')
+    removed=tuple(q*fill/v[0] for q in v[1:3])
+    y=(water,v[1]-removed[0],v[2]-removed[1],v[3])
+    if water+pnew!=v[0]+p or not 0<=pnew<=c1 or fill>v[0]:
+        raise ArithmeticError('local pore water closure')
+    return y,pnew,(release,fill,*removed)
+
+
+def audit_sided(mesh,log):
+    """Independent cell reconstruction; sum wall and bed impulses separately."""
+    wall=[F(0)]*2;bed=[F(0)]*2;checks=0
+    prior=log[0][0]
+    for a,b,rs,_,cfl in log:
+        if prior!=a or len(rs)!=len(mesh.faces) or not 0<=cfl<=.4:
+            raise ValueError('history continuity')
+        delta=[[F(0)]*4 for _ in a]
+        outgoing=[F(0)]*len(a)
+        for (i,j,l,r),face in zip(rs,mesh.faces,strict=True):
+            if (i,j)!=face[:2] or len(l)!=4 or len(r)!=4 or any(type(v) is not F for v in l+r) or l[0]!=r[0] or l[3]!=r[3]:
+                raise ValueError('sided receipt identity')
+            if j is None:
+                if l[0] or l[3]:raise ValueError('wall flux')
+                for d in range(2):wall[d]-=l[d+1]
+            else:
+                if l[0]:
+                    donor=i if l[0]>0 else j;outgoing[donor]+=abs(l[0])
+                    if l[3]*a[donor][0]!=l[0]*a[donor][3]:raise ValueError('donor tracer')
+                elif l[3]:raise ValueError('zero water tracer')
+                for d in range(2):bed[d]+=r[d+1]-l[d+1]
+            for d in range(4):
+                delta[i][d]-=l[d]
+                if j is not None:delta[j][d]+=r[d]
+        if any(v>a[i][0] for i,v in enumerate(outgoing)):raise ValueError('donor budget')
+        for u,v,d in zip(a,b,delta,strict=True):
+            if tuple(y-x for x,y in zip(u,v))!=tuple(d):raise ValueError('local sided closure')
+            checks+=4
+        prior=b
+    return tuple(wall),tuple(bed),checks
+
+
+def advance(mesh,x,bed,pore,datum,dt,*,material=Material(),cached=True):
+    g0=bed_geometry(mesh,bed,datum,cached=cached)
+    if len(pore)!=len(bed) or any(type(p) is not F or not 0<=p<=g[1] for p,g in zip(pore,g0)):
+        raise ValueError('initial pore stock')
+    z0=tuple(g[0] for g in g0)
+    moved,log=subcycle_bed(mesh,x,dt,2,z0,ratio=2)
+    wall,force,checks=audit_sided(mesh,log)
+    y,b,rec,_,_,_=source(mesh,moved,bed,2*dt,material=material,cached=cached)
+    g1=bed_geometry(mesh,b,datum,cached=cached)
+    out=[];ps=[];prs=[]
+    for i,(k,a,v,p,c0,c1) in enumerate(zip(mesh.keys,mesh.areas,y,pore,g0,g1,strict=True)):
+        r=rec[k]
+        if c1[0]-c0[0]!=r.height_after-r.height_before or c1[0]-c0[0]!=(r.deposited-r.eroded)/(1600*F(a)):
+            raise ArithmeticError('bed height closure')
+        q,pnew,pr=pore_transfer(v,p,c0[1],c1[1])
+        if stress(tuple(t/F(a) for t in q[:3]),material).status!='SUPPORTED':
+            raise ValueError('unsupported after pore exchange')
+        out.append(q);ps.append(pnew);prs.append(pr)
+    out,ps,prs=tuple(out),tuple(ps),tuple(prs)
+    if sum(v[0] for v in out)+sum(ps)!=sum(v[0] for v in x)+sum(pore):raise ArithmeticError('water closure')
+    if sum(v[3] for v in out)+sum(b)!=sum(v[3] for v in x)+sum(bed):raise ArithmeticError('solid closure')
+    for d in range(2):
+        if sum(v[d+1] for v in out)-sum(v[d+1] for v in x)!=wall[d]+force[d]-sum(p[d+2] for p in prs):
+            raise ArithmeticError('momentum ledger')
+    return out,b,ps,log,rec,prs,z0,tuple(g[0] for g in g1),wall,force,checks
