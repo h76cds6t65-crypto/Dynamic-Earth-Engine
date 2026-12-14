@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-14｜次網格第十八階段：雙時間率動床與有界保守重映射（局部通過）
+固定提交 [7e8a2cf58928](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/7e8a2cf58928a43a6bb503e68d78d423e09049c3)，分支 `dev/m0r-268-multirate-moving-bed`。V8前版JS延伸，粗水力面預測凍結、細格每微步更新；粗E/D與摩擦第二微步2dt，底載/分層/孔隙及影子幾何每微步仍更新，非完整獨立粗格排程。9組146微步17227泥沙請求（含零），兩次同隔離環境輸出一致，原始程式/JSON/報告回讀核對。共同初始庫存最大差6.66e-16；均質細分合併JSON完全還原，動態7→16格細分、非均質合併拒絕、靜水、單宏步解析、鏡像、晚到重複/過期/缺漏收據及CFL拒絕通過。最大水/動量/粒徑質量殘差8.88e-16/3.76e-16/1.67e-16。快取face128→88、全trace相同；粗E400→200是不同積分排程，未測耗時記憶體。不宣稱整體加速。共同支撐細格底載仍明顯不同，誤差僅敏感性；非均質子格保留/動態合併、真2D、獨立實驗、完整原生封存及分層長期增長待補。原生Node/Python及歷史測試未重跑、DNS未重測。下一步非均質子格重映射或真2D多方向整合，不重複均質測試；原M1 15.7249% FAIL、Ritter .180569m FAIL、M34/44前置、LATEST/根清單不變。見[研究報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/7e8a2cf58928a43a6bb503e68d78d423e09049c3/docs/m0r268_multirate_moving_review.md)。
+
 ## 2026-12-14｜次網格第十七階段：固定粗細混合網格動床共同收據（局部通過）
 固定提交 [e6703025e6cb](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/e6703025e6cbd7e8210dad10f17ff5513a86ead1)，分支 `dev/m0r-268-mixed-moving-bed`。V8移植原水力面與分層、孔隙公式，1/2/4寬度共同dt，6組97步13267泥沙請求（含零），兩次同隔離環境函數輸出一致，原始程式與JSON及報告回讀核對。非平床靜水、單步解析、反向鏡像、CFL/重複收據拒絕及原狀態保護通過；動態80跨粗細水面事件。最大水/動量/逐粒徑殘差8.88e-16/3.97e-16/1.67e-16。索引/掃描全trace一致，候選訪問17920→1792，未測時間/記憶體，不宣稱整體加速。固定封閉一維、粗格平床，粗細中心初始取樣非嚴格共同支撐，時間/空間比較僅敏感性；非原生Python或真多速/2D/AMR。DNS重測失敗，原生Node/歷史測試未重跑，完整封存待補。下一步共同初始庫存、真正粗細分時同步水沙/分層、動態重映射、2D方向與獨立驗證；保留長期分層封包增長。原M1 15.7249% FAIL、Ritter .180569m FAIL、M34/44前置、LATEST/根清單不變。見[研究報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/e6703025e6cbd7e8210dad10f17ff5513a86ead1/docs/m0r268_mixed_moving_review.md)。
 
