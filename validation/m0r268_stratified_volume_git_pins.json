@@ -1,0 +1,11 @@
+{
+  "scope": "research supplement only",
+  "commit": "342996a318d5d8bae97f6e7d00c12a031374be99",
+  "files": {
+    "docs/m0r268_stratified_volume_protocol.md": "761d15ef44b77fa7a50913052ccdf90fb1035c1b",
+    "tools/m0r268_stratified_volume.cjs": "a53aca8d9276ab842af1bad36f7a9dad08314235",
+    "validation/m0r268_stratified_volume_science.json": "f1a871a10e32300aceb5a91634618aa0136b7f5f",
+    "validation/m0r268_stratified_volume_cost.json": "75cc106ddc9f6ccbb65aa96ee11cad380bbce986",
+    "docs/m0r268_stratified_volume_review.md": "80cc162b4db6c82558d4e8d2faabbf3ad7eb04a2"
+  }
+}
