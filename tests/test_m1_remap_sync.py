@@ -5,7 +5,7 @@ from fractions import Fraction as F
 from src import m1_remap_columns as r
 from src import m1_tracer_sync as t
 from tools.m1_coast_rebuild import criterion
-from tools.experiment_m1_remap_sync import MASKS, basin, tiny
+from tools.experiment_m1_remap_sync import MASKS, basin, tiny, roundtrip
 
 
 class Criteria(unittest.TestCase):
@@ -24,6 +24,9 @@ class ColumnTests(unittest.TestCase):
         self.p = tiny()
         self.args = (1, 2, 500, self.p, {(0, 0), (0, 1)})
         self.cells, _ = r.refine(*self.args)
+
+    def test_owner_receipts(self):
+        self.assertEqual(roundtrip(*self.args)['splits'], 2)
 
     def test_carrier(self):
         with self.assertRaises(ValueError):

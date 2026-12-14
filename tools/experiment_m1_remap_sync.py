@@ -66,7 +66,7 @@ def roundtrip(rows, cols, side, parents, mask):
     assert (children, rec) == r.refine(rows, cols, side, reversed(parents), mask)
     recovered, inverse = r.restore(rows, cols, side, parents, mask, reversed(children))
     assert recovered == parents and len(rec) == len(inverse) == len(mask)
-    assert all(x['kinetic_delta_J'] == x['potential_delta_J'] == 0 for x in rec+inverse)
+    assert all(x['kinetic_delta_J'] == x['potential_delta_J'] == 0 for _, x in rec+inverse)
     assert totals(parents) == totals(children)
     groups = {}
     for c in children:
