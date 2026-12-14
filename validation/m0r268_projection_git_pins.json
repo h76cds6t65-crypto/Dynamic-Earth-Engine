@@ -1,0 +1,13 @@
+{
+  "scope": "supplemental Git blob pins only, not full archive or replacement root SHA256SUMS.txt",
+  "commit": "bb27f14136523e3049f5fc518f77eae77eac36b1",
+  "files": {
+    "docs/m0r268_projection_review.md": "77272e329c6ca530f69ab1897386088829f06c3d",
+    "validation/m0r268_projection_science.json": "978b7bcba45449e454709e42390b07f751316d3f",
+    "validation/m0r268_projection_cost.json": "74861401f3dc3e751452013039abc77ff2b0e6aa",
+    "tools/m0r268_projection.cjs": "c71baee3eebb4a95574c5c7192baa909de7be564",
+    "docs/m0r268_projection_protocol.md": "b45602b9eb692a73bc6466061b5af8ef0e861f9f",
+    "docs/m0r268_projection_amendment.md": "2bf1821993c5464953161789bc5871a3aaebba40"
+  },
+  "science_sha256": "3c9b38ce3917c7c31bb457ba1090f58212c15d318b807c66f35fbb745121698d"
+}
