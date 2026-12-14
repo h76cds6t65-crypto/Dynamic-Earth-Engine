@@ -1,0 +1,11 @@
+{
+  "scope": "research supplement only",
+  "commit": "e89b950d9c182f1408dfd7befcd7ab4d9e49cb10",
+  "files": {
+    "docs/m0r268_exner_pore_protocol.md": "f6a03c4336a1a877563416736423d14d2379f379",
+    "tools/m0r268_exner_pore.py": "dba9e0cb872849a96a3820eabeedeeeca90bc61c",
+    "validation/m0r268_exner_pore_science.json": "a5f50d37b58f9b14074b268e06cd434f01723b32",
+    "validation/m0r268_exner_pore_cost.json": "18b0ccd22b0f6592d53ccf7c8bedb94d913a8d87",
+    "docs/m0r268_exner_pore_review.md": "c19b0c95740e5441ed740de0071d047a6be770ac"
+  }
+}
