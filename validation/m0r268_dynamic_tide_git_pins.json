@@ -1,0 +1,15 @@
+{
+  "scope": "research supplement only; no full archive or root manifest replacement",
+  "commit": "1d2494c8f94b7c96fc3c485640f6e33d3427ecbd",
+  "files": {
+    "docs/m0r268_dynamic_tide_protocol.md": "50562a86f4f1beb2d0b188831c6fab64c3bb70b0",
+    "tools/m0r268_dynamic_tide.py": "95eaea594bac6ff627bc5d1834af1d388dc9e4f0",
+    "validation/m0r268_dynamic_tide_science.json": "80a821b2a5bf276cf9ad2fbf8e254ad0a4c19bd8",
+    "validation/m0r268_dynamic_tide_cost.json": "66ecdfb9e414a3fada279e1aa6924d3a7bac606b",
+    "docs/m0r268_dynamic_tide_review.md": "2ca85cbf93a4c5f373921f4cc2ad985141639787"
+  },
+  "sha256": {
+    "science": "37e5f8ea4175a33846be9945e2041ff0d64aa1c8d5c2053527951d396c4964f8",
+    "cost": "e6121ebb8702016847c70c7a424c67639c589fd1b628d38ce3321c9c28939147"
+  }
+}
