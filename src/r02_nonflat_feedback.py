@@ -5,6 +5,7 @@ from src.r02_bed_exchange import source
 from src.r02_exner_volume import geometry
 from src.pore_water_candidate import local_capacity_exchange
 from src.mixed_shear_candidate import Material, stress
+from src.mixed_bed_candidate import Column, exchange
 
 
 def bed_geometry(mesh, bed, datum, *, cached=True):
@@ -19,14 +20,14 @@ def bed_geometry(mesh, bed, datum, *, cached=True):
     return tuple(out)
 
 
-def pore_transfer(v,p,c0,c1):
+def pore_transfer(v,p,c0,c1,*,wetdry=False):
     """All quantities exact; only opening surface water finances infiltration."""
-    if len(v)!=4 or any(type(q) is not F for q in (*v,p,c0,c1)) or v[0]<=0 or v[3]<0:
+    if len(v)!=4 or any(type(q) is not F for q in (*v,p,c0,c1)) or v[0]<0 or (not wetdry and not v[0]) or (not v[0] and any(v[1:])) or v[3]<0:
         raise ValueError('pore stock domain')
     release,fill,pnew=local_capacity_exchange(p,c0,c1,v[0])
     water=v[0]+release-fill
-    if water<=0:raise ValueError('fully wet pore candidate')
-    removed=tuple(q*fill/v[0] for q in v[1:3])
+    if water<0 or (not wetdry and not water):raise ValueError('fully wet pore candidate')
+    removed=tuple(q*fill/v[0] if v[0] else F(0) for q in v[1:3])
     y=(water,v[1]-removed[0],v[2]-removed[1],v[3])
     if water+pnew!=v[0]+p or not 0<=pnew<=c1 or fill>v[0]:
         raise ArithmeticError('local pore water closure')
@@ -66,27 +67,51 @@ def audit_sided(mesh,log):
 
 
 def advance(mesh,x,bed,pore,datum,dt,*,material=Material(),cached=True):
+    return _advance(mesh,x,bed,pore,datum,dt,material,cached,False,False)
+
+
+def advance_wetdry(mesh,x,bed,pore,datum,dt,*,material=Material(),cached=True,reuse_geometry=False):
+    """Synchronous front candidate, not multirate wet/dry admission."""
+    return _advance(mesh,x,bed,pore,datum,dt,material,cached,True,reuse_geometry)
+
+
+def _advance(mesh,x,bed,pore,datum,dt,material,cached,wetdry,reuse_geometry):
     g0=bed_geometry(mesh,bed,datum,cached=cached)
     if len(pore)!=len(bed) or any(type(p) is not F or not 0<=p<=g[1] for p,g in zip(pore,g0)):
         raise ValueError('initial pore stock')
     z0=tuple(g[0] for g in g0)
-    moved,log=subcycle_bed(mesh,x,dt,2,z0,ratio=2)
+    moved,log=subcycle_bed(mesh,x,dt,2,z0,ratio=1 if wetdry else 2)
     wall,force,checks=audit_sided(mesh,log)
-    y,b,rec,_,_,_=source(mesh,moved,bed,2*dt,material=material,cached=cached)
+    y,b,rec,decisions,_,_=source(mesh,moved,bed,2*dt,material=material,cached=cached,wetdry=wetdry)
     g1=bed_geometry(mesh,b,datum,cached=cached)
-    out=[];ps=[];prs=[]
+    out=[];ps=[];prs=[];dry_deposits=[];b=list(b)
     for i,(k,a,v,p,c0,c1) in enumerate(zip(mesh.keys,mesh.areas,y,pore,g0,g1,strict=True)):
         r=rec[k]
         if c1[0]-c0[0]!=r.height_after-r.height_before or c1[0]-c0[0]!=(r.deposited-r.eroded)/(1600*F(a)):
             raise ArithmeticError('bed height closure')
-        q,pnew,pr=pore_transfer(v,p,c0[1],c1[1])
-        if stress(tuple(t/F(a) for t in q[:3]),material).status!='SUPPORTED':
+        q,pnew,pr=pore_transfer(v,p,c0[1],c1[1],wetdry=wetdry)
+        dry=F(0)
+        if wetdry and not q[0] and q[3]:
+            # Reuse T06 dry settling rule; no second pore uptake or erosion.
+            dry=exchange({k:Column(F(a),0,b[i],q[3],datum[i],1600,0)},2*dt)[0][k].deposited
+            b[i]+=dry;q=q[:3]+(q[3]-dry,)
+        if wetdry and not q[0] and any(q[1:]):raise ArithmeticError('dry residue')
+        h,qx,qy=(t/F(a) for t in q[:3]);status=stress((h,qx,qy),material).status
+        if status!='SUPPORTED' and not (wetdry and status in ('DRY','UNSUPPORTED_SHALLOW')):
             raise ValueError('unsupported after pore exchange')
+        if wetdry and h and qx*qx+qy*qy>(material.max_speed*h)**2:raise ValueError('UNSUPPORTED_SPEED')
+        dry_deposits.append(dry)
         out.append(q);ps.append(pnew);prs.append(pr)
-    out,ps,prs=tuple(out),tuple(ps),tuple(prs)
+    out,ps,prs,b=tuple(out),tuple(ps),tuple(prs),tuple(b)
+    if wetdry:
+        if not reuse_geometry or any(dry_deposits):
+            g1=bed_geometry(mesh,b,datum,cached=cached)
+        if any(not 0<=p<=g[1] for p,g in zip(ps,g1)):raise ArithmeticError('final pore capacity')
+        if any(z[0]-a[0]!=(r.deposited-r.eroded+d)/(1600*F(area)) for z,a,r,d,area in zip(g1,g0,(rec[k] for k in mesh.keys),dry_deposits,mesh.areas)):raise ArithmeticError('dry Exner closure')
     if sum(v[0] for v in out)+sum(ps)!=sum(v[0] for v in x)+sum(pore):raise ArithmeticError('water closure')
     if sum(v[3] for v in out)+sum(b)!=sum(v[3] for v in x)+sum(bed):raise ArithmeticError('solid closure')
     for d in range(2):
         if sum(v[d+1] for v in out)-sum(v[d+1] for v in x)!=wall[d]+force[d]-sum(p[d+2] for p in prs):
             raise ArithmeticError('momentum ledger')
-    return out,b,ps,log,rec,prs,z0,tuple(g[0] for g in g1),wall,force,checks
+    result=out,b,ps,log,rec,prs,z0,tuple(g[0] for g in g1),wall,force,checks
+    return result+(tuple(dry_deposits),tuple(decisions[k].status for k in mesh.keys)) if wetdry else result
