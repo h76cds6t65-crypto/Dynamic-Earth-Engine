@@ -1,0 +1,86 @@
+{
+  "archive_count": 44,
+  "authority_activation": "NOT_RUN",
+  "first_acquisition": {
+    "copied_bytes": 183558284,
+    "verified": 44
+  },
+  "formal_changes": 0,
+  "merged_manifest_sha256": "0af6677343f5c7169886f90ddf307a8c44c85ddaf18ea1fc737d84606c4fe0ee",
+  "native_admission": {
+    "E_NOT_RUN": 331,
+    "PLAY_NOT_RUN": 13,
+    "admission": "BLOCKED",
+    "exit_code": 2,
+    "open_prerequisites": 44
+  },
+  "native_baseline_replay_identical": true,
+  "native_original_baseline": {
+    "pass_gate": false,
+    "relative": 0.15724904642722426,
+    "rows": [
+      {
+        "archived_exact": true,
+        "divisor": 4,
+        "dt_ns": 250000000,
+        "factor": 1,
+        "gross_erosion_kg": 310.406797544937,
+        "receipt_hash": "f60884ddd47c93cc00ea40bf43d31ce55247db674bb430afeb05c52235ebc8b4",
+        "sediment_out_kg": 65.736230969114,
+        "side_mm": 1000,
+        "solid_residual_ng": 0,
+        "state_hash": "26d4874518757d345da93e1e901e791349ad4ad13bd8901721ea541007324727",
+        "steps": 4,
+        "water_out_kg": 2812.865940513608,
+        "water_residual_ng": 0
+      },
+      {
+        "archived_exact": true,
+        "divisor": 4,
+        "dt_ns": 62500000,
+        "factor": 2,
+        "gross_erosion_kg": 278.910004237666,
+        "receipt_hash": "cc881eb431f9f8a028b694b3c08af2f51a7c5f05bf200a150259c0d31c6a0850",
+        "sediment_out_kg": 107.766397529105,
+        "side_mm": 500,
+        "solid_residual_ng": 0,
+        "state_hash": "812d781f68d839ad1fd1cd8c2978d71f3efc1917924a4de1c71ee7fa49017316",
+        "steps": 16,
+        "water_out_kg": 4096.464146690463,
+        "water_residual_ng": 0
+      },
+      {
+        "archived_exact": true,
+        "divisor": 4,
+        "dt_ns": 15625000,
+        "factor": 4,
+        "gross_erosion_kg": 240.081729997144,
+        "receipt_hash": "8c172c037943e2bafc6b4197e4584c8a1b5f6c993075dc1a9388ccdc4c57d083",
+        "sediment_out_kg": 127.874548313755,
+        "side_mm": 250,
+        "solid_residual_ng": 0,
+        "state_hash": "f02027f4efaa366f8b439360651401d773e900a5235e0e946d3c487a5f99002b",
+        "steps": 64,
+        "water_out_kg": 4762.083473402394,
+        "water_residual_ng": 0
+      }
+    ],
+    "strict_shrink": true,
+    "threshold": 0.1
+  },
+  "offline_resume": {
+    "cache_hits": 44,
+    "copied_bytes": 0
+  },
+  "plan_git_blob": "3d93cc7809f7d9cc19f92581b63eef768ac78dbc",
+  "post_test_payload_changes": 0,
+  "public_overlay": "NOT_INCLUDED",
+  "restored_files": 4450,
+  "source_git_blob": "ba9ee4a81e502db55245e62fb0d53cb7dc48b905",
+  "supplement_checks": 3272,
+  "tests": {
+    "historical": 22,
+    "recovery": 9
+  },
+  "tests_git_blob": "b84a99e43eabe30599931238396bace155358af6"
+}
