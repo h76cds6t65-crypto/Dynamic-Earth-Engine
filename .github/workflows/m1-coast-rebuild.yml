@@ -1,0 +1,46 @@
+name: M1 original support reconstruction
+on:
+  push:
+    branches: [dev/m1-coast-rebuild-sync]
+    paths:
+      - '.github/workflows/m1-coast-rebuild.yml'
+      - 'tools/m1_coast_rebuild.py'
+permissions:
+  contents: read
+jobs:
+  reconstruct:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      PYTHONPATH: .:tools:tests
+      PYTHONHASHSEED: '0'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the prior transport amendment
+        run: |
+          python3 --version
+          node --version
+          python3 -c 'import sqlite3; print(sqlite3.sqlite_version); assert __debug__'
+          python3 tools/m1_coast_transport_test.py
+      - name: Rebuild from genesis and replay in fresh processes
+        shell: bash
+        run: |
+          set -euo pipefail
+          DB="$RUNNER_TEMP/rebuild"
+          mkdir "$DB"
+          pids=()
+          for f in 4 2 1; do
+            (python3 tools/m1_coast_rebuild.py run "$DB" "$f" && python3 tools/m1_coast_rebuild.py replay "$DB" "$f") &
+            pids+=("$!")
+          done
+          failed=0
+          for pid in "${pids[@]}"; do
+            wait "$pid" || failed=1
+          done
+          test "$failed" = 0
+          python3 tools/m1_coast_rebuild.py report "$DB"
