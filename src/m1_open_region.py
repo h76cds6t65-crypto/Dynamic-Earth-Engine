@@ -13,9 +13,17 @@ from src.r02_carbon_carriers import CarbonModel,advect,exchange,decode
 from src.r02_stitched_morph import audit_regions
 from src.r02_regional_workers import advance as regional_advance
 from src.r02_epoch_ledger import pin
+from src import m1_finite_ocean as finite
 
 
 def boundary(pair,m,config):
+    if type(config) is dict and 'pool' in config:
+        faces={};exterior={}
+        for cfg in finite.prescribed(config):
+            f,e=boundary(pair,m,cfg)
+            if set(faces)&set(f):raise ValueError('duplicate finite exterior face')
+            faces.update(f);exterior.update(e)
+        return faces,exterior
     if type(config) is not dict or set(config)!={'patch','stage','sediment','dissolved','solid_fraction'}:
         raise ValueError('regional open config')
     if config['patch'] not in {p.name for p in pair}:raise ValueError('coastal patch')
@@ -66,6 +74,10 @@ def advance(s,dt_ns,config,*,workers=None,opening=None,worker_pids=None):
     for k,(_,_,rs,_,_) in enumerate(r[3]):
         for i,e,u,v in ctx.seams:
             seams.append(wire((k,e,u,v,rs[i][2],rs[i][3],flows[k][i][2:])))
-    return dict(s,base=dict(base,physical=nxt),carbon=wire(out)),dict(base=receipt,
+    result=dict(base=receipt,
         carbon=dict(faces=wire(flows),local=wire(local)),open_net=wire((*r[-2],net)),
         open_faces=sorted(faces),seams=seams)
+    if 'pool' in config:
+        closing,ledger=finite.settle_window(config,r[-2],r[-1],flows)
+        result['finite_ocean']=ledger
+    return dict(s,base=dict(base,physical=nxt),carbon=wire(out)),result

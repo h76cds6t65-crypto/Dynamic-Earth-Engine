@@ -12,6 +12,8 @@ on:
       - 'src/m1_world_runtime.py'
       - 'src/m1_coast_carbon.py'
       - 'src/m1_open_region.py'
+      - 'src/m1_finite_ocean.py'
+      - 'tools/experiment_m1_finite_ocean.py'
       - 'tools/experiment_m1_open_region.py'
       - 'tools/experiment_m1_coast_carbon.py'
       - 'tools/experiment_m1_multirate.py'
@@ -30,7 +32,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [prior, worker, coarsen, amr, carbon, shared, joint, world, coastcarbon, multirate, openregion]
+        suite: [prior, worker, coarsen, amr, carbon, shared, joint, world, coastcarbon, multirate, openregion, finiteocean]
     env:
       PYTHONPATH: .
       PYTHONDONTWRITEBYTECODE: '1'
@@ -68,5 +70,6 @@ jobs:
             coastcarbon) timeout 240s python3 tools/experiment_m1_coast_carbon.py ;;
             multirate) timeout 240s python3 tools/experiment_m1_multirate.py ;;
             openregion) timeout 240s python3 tools/experiment_m1_open_region.py ;;
+            finiteocean) timeout 240s python3 tools/experiment_m1_finite_ocean.py ;;
             *) exit 2 ;;
           esac

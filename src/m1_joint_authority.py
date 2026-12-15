@@ -14,6 +14,7 @@ from src.m1_candidate_runtime import advance_worker
 from src import m1_coast_carbon as carbon
 from src import m1_open_region as opened
 from src.r02_epoch_physics import fraction
+from src import m1_finite_ocean as finite
 
 MODEL='m1-joint-authority-v1'
 BOUNDARY='disjoint-support-no-exchange'
@@ -34,6 +35,9 @@ def inventory(s):
     if 'coast_carbon' in s:
         tags,exported,total=carbon.validate(c,s['coast_carbon'])
         result.update(coast_carbon_ng=wire(sum(map(sum,tags))),coast_carbon_export_ng=wire(exported),coast_carbon_initial_ng=wire(total))
+    if 'regional_open' in s and 'pool' in s['regional_open']:
+        pool,c,d=finite.unpack(s['regional_open'])
+        result.update(ocean_water_m3=wire(pool.water),ocean_solid_kg=wire(pool.sediment),ocean_carbon_kg=wire(c+d),ocean_stage_m=wire(pool.datum+pool.water/pool.area))
     return result
 
 
@@ -102,12 +106,17 @@ class JointModel:
         carbon_receipt=None
         if 'coast_carbon' in s and kind=='advance':
             out['coast_carbon'],carbon_receipt=carbon.advance(s['coast']['coast'],c['coast'],cr,s['coast_carbon'])
+        if kind=='advance' and 'regional_open' in s and 'pool' in s['regional_open']:
+            out['regional_open']=rr['finite_ocean']['closing']
         before,after=inventory(s),inventory(out)
         regional_net=(F(0),)*5
         if 'regional_open' in s and kind=='advance':
             regional_net=tuple(map(fraction,rr['open_net']))
         for k,v in zip(('closed_water_m3','closed_solid_kg','closed_carbon_kg'),(regional_net[0],regional_net[3],regional_net[4])):
             if fraction(after[k])-fraction(before[k])!=v:raise ArithmeticError('joint regional balance')
+        if 'ocean_water_m3' in before:
+            for land,sea in (('closed_water_m3','ocean_water_m3'),('closed_solid_kg','ocean_solid_kg'),('closed_carbon_kg','ocean_carbon_kg')):
+                if fraction(before[land])+fraction(before[sea])!=fraction(after[land])+fraction(after[sea]):raise ArithmeticError('joint finite ocean balance')
         if after['coast_water_ng']-before['coast_water_ng']!=after['coast_rain_ng']-before['coast_rain_ng']+after['coast_in_ng']-before['coast_in_ng']-after['coast_out_ng']+before['coast_out_ng']:
             raise ArithmeticError('joint coastal water balance')
         if after['coast_solid_ng']+after['coast_solid_out_ng']!=before['coast_solid_ng']+before['coast_solid_out_ng']:
