@@ -11,11 +11,12 @@
       "supersedes_older": true
     },
     "latest_verified_candidate": {
-      "version": "M1-I12",
-      "commit": "fd9b1779a6c7e5909b71e224de06869293e1fd7b",
-      "tested_commit": "540c4938b05fadab63c876c00cbfb184f275f0d1",
-      "run": 49579419668,
-      "scope": "selected native multirate regional world; no formal admission"
+      "version": "M1-I13",
+      "commit": "e29d20da47ffd74d4da476794d080205e620d781",
+      "tested_commit": "e29d20da47ffd74d4da476794d080205e620d781",
+      "run": 49587224326,
+      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_WORLD_SCHEDULE_RECOVERY",
+      "world_job": 152694384289
     },
     "work_in_progress": {
       "version": "M1-I13",
@@ -23,11 +24,18 @@
       "commit": "e29d20da47ffd74d4da476794d080205e620d781",
       "rollback": "fd9b1779a6c7e5909b71e224de06869293e1fd7b",
       "run": 49587224326,
-      "status": "CI_QUEUED_AT_FIRST_CHECK",
+      "status": "CI_SUCCESS_SELECTED_NOT_FORMAL",
       "scope": "schedule validation during resume; no physics integration"
     },
     "formal_admission": "NOT_ADMITTED",
-    "note": "Do not replace latest_verified formal M34 or historical next. START_HERE top is current M1 continuation."
+    "note": "Do not replace latest_verified formal M34 or historical next. START_HERE top is current M1 continuation.",
+    "previous_verified_candidate": {
+      "version": "M1-I12",
+      "commit": "fd9b1779a6c7e5909b71e224de06869293e1fd7b",
+      "tested_commit": "540c4938b05fadab63c876c00cbfb184f275f0d1",
+      "run": 49579419668,
+      "scope": "selected native multirate regional world; no formal admission"
+    }
   },
   "schema": 1,
   "project": "Dynamic-Earth-Engine",
