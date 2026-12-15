@@ -16,6 +16,7 @@ from src import m1_open_region as opened
 from src.r02_epoch_physics import fraction
 from src import m1_finite_ocean as finite
 from src import m1_native_interface as interface
+from src import m1_native_fixed_exchange as fixed
 
 MODEL='m1-joint-authority-v1'
 BOUNDARY='disjoint-support-no-exchange'
@@ -23,6 +24,7 @@ BOUNDARY='disjoint-support-no-exchange'
 
 def inventory(s):
     """Separate native-unit balances, plus explicit exact SI mass views."""
+    if s['model']==fixed.MODEL:return fixed.inventory(s)
     c=s['coast']['coast'];p=physical(s['closed']['base'],s['closed']['mode'])
     _,_,x,b,w,_=unpack(p)
     cw,cs=coast.b.totals(c['cells'])
@@ -47,7 +49,7 @@ def context(c,s):
     return pin(dict(boundary=BOUNDARY,coast_config=c['config_hash'],closed_context=p['context']))
 
 
-def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None):
+def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None,fixed_native_exchange=False):
     if type(regional_ratio) is not int or regional_ratio not in (1,2):raise ValueError('regional ratio')
     coast.check_sources()
     c=coast.genesis(factor);setup=[]
@@ -68,6 +70,10 @@ def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,
     if native_interface is not None:
         result['native_interface']=native_interface
         interface.inspect(result,native_interface,regional_open=regional_open)
+    if type(fixed_native_exchange) is not bool:raise ValueError('fixed mode flag')
+    if fixed_native_exchange:
+        if native_interface is None or regional_open is not None or regional_ratio!=1 or closed['mode']!='amr':raise ValueError('fixed mode configuration')
+        return fixed.initial(result)
     return result
 
 
@@ -132,6 +138,7 @@ class JointModel:
         return out,receipt
 
     def __call__(self,s,kind,req):
+        if s['model']==fixed.MODEL:return fixed.advance(s,kind,req)[:2]
         c,closed,p=self.prepare(s,kind,req)
         if kind=='advance':
             c,cr=self.coastal_step(s,c,req['dt_ns'])
@@ -145,6 +152,10 @@ class JointModel:
 def propose(ledger,expected,dt_ns,workers):
     if type(ledger.model) is not JointModel:raise ValueError('joint model')
     old=ledger.verify(expected);s=old['state'];req=dict(opening=pin(s),dt_ns=dt_ns)
+    if s['model']==fixed.MODEL:
+        if workers is None or (s['epoch'],s['tick'])!=(old['epoch'],old['tick']):raise ValueError('fixed worker context')
+        state,receipt,pids=fixed.advance(s,'advance',req,workers=workers,opening=(s['context'],s['epoch'],old['seq'],old['tick'],expected[-1]))
+        return Proposal(expected,pin(s),s['context'],dt_ns,canonical(state),canonical(receipt)),pids
     c,closed,p=ledger.model.prepare(s,'advance',req)
     if (p['epoch'],p['tick'])!=(old['epoch'],old['tick']):raise ValueError('outer clock')
     if 'regional_open' in s:

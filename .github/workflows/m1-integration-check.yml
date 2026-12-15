@@ -14,6 +14,8 @@ on:
       - 'src/m1_open_region.py'
       - 'src/m1_finite_ocean.py'
       - 'src/m1_native_interface.py'
+      - 'src/m1_native_fixed_exchange.py'
+      - 'tools/experiment_m1_native_fixed_exchange.py'
       - 'tools/experiment_m1_native_interface.py'
       - 'tools/experiment_m1_finite_ocean.py'
       - 'tools/experiment_m1_open_region.py'
@@ -34,7 +36,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [prior, worker, coarsen, amr, carbon, shared, joint, world, coastcarbon, multirate, openregion, finiteocean, nativeinterface]
+        suite: [prior, worker, coarsen, amr, carbon, shared, joint, world, coastcarbon, multirate, openregion, finiteocean, nativeinterface, nativeexchange]
     env:
       PYTHONPATH: .
       PYTHONDONTWRITEBYTECODE: '1'
@@ -74,5 +76,6 @@ jobs:
             openregion) timeout 240s python3 tools/experiment_m1_open_region.py ;;
             finiteocean) timeout 240s python3 tools/experiment_m1_finite_ocean.py ;;
             nativeinterface) timeout 240s python3 tools/experiment_m1_native_interface.py ;;
+            nativeexchange) timeout 240s python3 tools/experiment_m1_native_fixed_exchange.py ;;
             *) exit 2 ;;
           esac

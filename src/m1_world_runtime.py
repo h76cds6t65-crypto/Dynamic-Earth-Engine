@@ -10,7 +10,7 @@ from src.m1_coast_durable import MAX_COMMAND
 import json
 
 
-def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None):
+def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None,fixed_native_exchange=False):
     if (type(factor) is not int or factor not in (1,2,4)
             or type(step_ns) is not int or not 0<step_ns<=MAX_COMMAND or step_ns%2
             or type(target_ns) is not int or not 0<target_ns<2**63 or target_ns%step_ns):
@@ -37,20 +37,24 @@ def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=
         pair,m,*_=unpack(closed['base']['physical']);g=geometry(factor,pair,native_interface)
         if regional_open is not None and set(g['regional_faces'])&set(boundary(pair,m,regional_open)[0]):raise ValueError('native seam also exterior boundary')
         result['native_interface']=native_interface
+    if type(fixed_native_exchange) is not bool:raise ValueError('fixed mode flag')
+    if fixed_native_exchange:
+        if native_interface is None or regional_open is not None or regional_ratio!=1 or step_ns>1000000:raise ValueError('fixed mode configuration')
+        result['fixed_native_exchange']=True;result['amr']='frozen-mask'
     return result
 
 
 def validate_manifest(plan):
-    if type(plan) is not dict or set(plan)-{'coast_ratios','regional_ratio','regional_open','native_interface'}!={'schema','factor','closed','step_ns','target_ns','amr'}:
+    if type(plan) is not dict or set(plan)-{'coast_ratios','regional_ratio','regional_open','native_interface','fixed_native_exchange'}!={'schema','factor','closed','step_ns','target_ns','amr'}:
         raise ValueError('manifest fields')
-    want=manifest(plan['factor'],plan['closed'],plan['step_ns'],plan['target_ns'],coast_ratios=plan.get('coast_ratios'),regional_ratio=plan.get('regional_ratio',1),regional_open=plan.get('regional_open'),native_interface=plan.get('native_interface'))
+    want=manifest(plan['factor'],plan['closed'],plan['step_ns'],plan['target_ns'],coast_ratios=plan.get('coast_ratios'),regional_ratio=plan.get('regional_ratio',1),regional_open=plan.get('regional_open'),native_interface=plan.get('native_interface'),fixed_native_exchange=plan.get('fixed_native_exchange',False))
     if canonical(want)!=canonical(plan):raise ValueError('manifest identity')
     return want
 
 
 def open_world(path,plan):
     plan=validate_manifest(plan)
-    return Ledger(path,initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open'),plan.get('native_interface')),JointModel())
+    return Ledger(path,initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open'),plan.get('native_interface'),plan.get('fixed_native_exchange',False)),JointModel())
 
 
 def cursor(plan,head):
@@ -62,7 +66,7 @@ def next_kind(plan,old):
     tick=old['tick']
     if tick>plan['target_ns'] or tick%plan['step_ns']:
         raise ValueError('world schedule clock')
-    if old['kind']=='advance' and choose(old['state']['closed']['base'])[0] is not None:
+    if not plan.get('fixed_native_exchange') and old['kind']=='advance' and choose(old['state']['closed']['base'])[0] is not None:
         return 'remap'
     return None if tick==plan['target_ns'] else 'advance'
 
@@ -112,7 +116,7 @@ def recover_head(ledger,plan,saved,*,recover=False):
 
 def run(ledger,plan,saved,workers,*,max_events=32,recover=False):
     validate_manifest(plan)
-    if type(ledger.model) is not JointModel or ledger.initial!=initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open'),plan.get('native_interface')):
+    if type(ledger.model) is not JointModel or ledger.initial!=initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open'),plan.get('native_interface'),plan.get('fixed_native_exchange',False)):
         raise ValueError('world identity')
     if type(max_events) is not int or not 1<=max_events<=1000:
         raise ValueError('event budget')
@@ -127,11 +131,11 @@ def run(ledger,plan,saved,workers,*,max_events=32,recover=False):
                         events=counts,inventory=inventory(s))
         if kind=='remap':
             head=remap(ledger,head)
-        elif 'regional_open' in s and workers is None:
+        elif ('regional_open' in s or plan.get('fixed_native_exchange')) and workers is None:
             head=ledger.commit(head,'advance',dict(opening=pin(s),dt_ns=plan['step_ns']))
         else:
             q,pids=propose(ledger,head,plan['step_ns'],workers)
-            if len(pids)!=2:raise ValueError('world worker coverage')
+            if len(pids)!=(3 if plan.get('fixed_native_exchange') else 2):raise ValueError('world worker coverage')
             head=commit_proposal(ledger,head,q)
         counts[kind]+=1
     raise AssertionError('unreachable world budget')

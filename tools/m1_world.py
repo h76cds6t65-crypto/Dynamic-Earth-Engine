@@ -27,7 +27,7 @@ def main():
         else:
             saved=json.loads(a.resume.read_text())['cursor']
             with ExitStack() as stack:
-                workers={name:stack.enter_context(ProcessPoolExecutor(1,mp_context=mp.get_context('spawn'))) for name in ('A','B')}
+                workers={name:stack.enter_context(ProcessPoolExecutor(1,mp_context=mp.get_context('spawn'))) for name in (('A','B','native') if plan.get('fixed_native_exchange') else ('A','B'))}
                 out=run(l,plan,saved,workers,max_events=a.max_events,recover=a.recover)
         print(json.dumps(out,sort_keys=True))
     finally:l.close()
