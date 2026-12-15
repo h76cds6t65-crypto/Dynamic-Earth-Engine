@@ -44,6 +44,35 @@ def cursor(plan,head):
     return dict(manifest_pin=pin(plan),head=list(head))
 
 
+def next_kind(plan,old):
+    """Single deterministic scheduler used for live execution and recovery."""
+    tick=old['tick']
+    if tick>plan['target_ns'] or tick%plan['step_ns']:
+        raise ValueError('world schedule clock')
+    if old['kind']=='advance' and choose(old['state']['closed']['base'])[0] is not None:
+        return 'remap'
+    return None if tick==plan['target_ns'] else 'advance'
+
+
+def verify_schedule(ledger,plan):
+    """Check the manifest schedule for the entire natively replayed history.
+
+    Call inside the same read transaction as native replay. No writes or new
+    physics steps. A valid prefix may stop before its pending AMR event.
+    """
+    old=None
+    for (raw,) in ledger.db.execute('SELECT body FROM epoch_events ORDER BY seq'):
+        body=json.loads(raw)
+        if old is not None:
+            if body['kind']!=next_kind(plan,old):
+                raise ValueError('resume event order mismatch')
+            if body['kind']=='advance' and body['request']['dt_ns']!=plan['step_ns']:
+                raise ValueError('resume step mismatch')
+            if body['tick']>plan['target_ns'] or body['tick']%plan['step_ns']:
+                raise ValueError('resume schedule mismatch')
+        old=body
+
+
 def recover_head(ledger,plan,saved,*,recover=False):
     if (type(saved) is not dict or set(saved)!={'manifest_pin','head'}
             or saved['manifest_pin']!=pin(plan) or type(saved['head']) is not list):
@@ -52,23 +81,18 @@ def recover_head(ledger,plan,saved,*,recover=False):
     if (len(expected)!=4 or any(type(v) is not int or v<0 for v in expected[:3])
             or type(expected[3]) is not str or type(recover) is not bool):
         raise ValueError('resume head')
-    if not recover:
-        return token(ledger.verify(expected))
-    # Explicitly adopt a committed suffix only after complete native replay
-    # and confirmation that the last acknowledged event is an exact prefix.
+    # Both normal resume and explicit recovery must obey the same schedule.
+    # Keep native replay and manifest checks in a single read transaction.
     ledger.db.execute('BEGIN')
     try:
         latest=ledger._replay()
-        row=ledger.db.execute('SELECT body FROM epoch_events WHERE seq=?',(expected[0],)).fetchone()
-        if row is None:raise ValueError('resume prefix missing')
-        ledger._check(expected,json.loads(row[0]))
-        # The plan is external; check the entire suffix used the same step grid.
-        for (raw,) in ledger.db.execute('SELECT body FROM epoch_events WHERE seq>? ORDER BY seq',(expected[0],)):
-            body=json.loads(raw)
-            if body['tick']>plan['target_ns'] or body['tick']%plan['step_ns']:
-                raise ValueError('resume schedule mismatch')
-            if body['kind']=='advance' and body['request']['dt_ns']!=plan['step_ns']:
-                raise ValueError('resume step mismatch')
+        if recover:
+            row=ledger.db.execute('SELECT body FROM epoch_events WHERE seq=?',(expected[0],)).fetchone()
+            if row is None:raise ValueError('resume prefix missing')
+            ledger._check(expected,json.loads(row[0]))
+        else:
+            ledger._check(expected,latest)
+        verify_schedule(ledger,plan)
         return token(latest)
     finally:ledger.db.rollback()
 
@@ -80,19 +104,10 @@ def run(ledger,plan,saved,workers,*,max_events=32,recover=False):
     if type(max_events) is not int or not 1<=max_events<=1000:
         raise ValueError('event budget')
     head=recover_head(ledger,plan,saved,recover=recover)
-    counts=dict(advance=0,remap=0);last=None
+    counts=dict(advance=0,remap=0)
     for _ in range(max_events+1):
         old=ledger.verify(head);s=old['state'];tick=old['tick']
-        if tick>plan['target_ns'] or tick%plan['step_ns']:
-            raise ValueError('world schedule clock')
-        # Deterministic ordering: an eligible remap is due after an advance,
-        # including the final time. A committed remap is never repeated.
-        selected=None
-        if old['kind']=='advance':
-            selected,_=choose(s['closed']['base'])
-        if selected is not None:kind='remap'
-        elif tick==plan['target_ns']:kind=None
-        else:kind='advance'
+        kind=next_kind(plan,old)
         if kind is None or sum(counts.values())==max_events:
             return dict(status='COMPLETE' if kind is None else 'EVENT_BUDGET',
                         cursor=cursor(plan,head),tick_ns=tick,epoch=old['epoch'],
