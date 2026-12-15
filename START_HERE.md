@@ -1,5 +1,9 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-15｜M1 集中整合 I01：原海岸候選恢復、補丁祖先稽核
+
+固定整合提交 [0d34a1e96633](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/0d34a1e9663393af6e15f5fef67f1555675c840c)，分支 dev/m1-integration，[報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/0d34a1e9663393af6e15f5fef67f1555675c840c/docs/m1_integration_i01_review.md)。VERIFIED_OFFLINE_PINNED_STRUCTURAL_RECOVERY_ONLY。以原海岸候選507eb74255e9為整合基底，保留回滾及R02-25研究來源。三封存外SHA吻合、v4內16檔、兩delta原工具復原27/32檔，三DB pin一致。新唯讀preflight兩次報告逐字同SHA256 54ceb79d90ccd727e9029bd3bcc8080e30cae20581d8f99f7f296a11c4fc2e25；完整SQLite integrity/外鍵、原1220步收據鏈/outbox/head/時鐘及251共同樣本核對，錯factor與改一byte副本拒絕；新程式遠端blob同本地。610/360/250ms不變，共同250ms出口51.817563258404/143.270208107209/295.969093621647kg、51.5928%、strict shrink false；完整1s及獨立全物理回放NOT_RUN。Git比較R02-25為原海岸基底後裔，221 ahead/0 behind，返回261路徑（255新增/6修改）；4核心海岸工具blob相同，避免盲目合併全歷史，六修改模組先審依賴/回歸。M226及public overlay外SHA核對、尚未重建全原生；git DNS失敗，物理worker源碼恢復待辦。本輪無新物理步、無新物理補丁合併、無加速聲稱。下一步恢復固定原生source及schema21依賴，從已核對R8三DB分段續跑原1s；必要時用固定來源公開傳輸，不重複失敗DNS或開無關研究。原10%/strict shrink與全部正式狀態、歷史FAIL不改，M1 15.7249046% FAIL，M34/LATEST/main/runtime/CSV不動。
+
 ## 2026-12-15 19:45 (Asia/Taipei)｜使用者核准：M1 集中整合與補丁合併工程（下一輪最高優先）
 
 **ACTIVE WORK DIRECTIVE / USER_APPROVED / IMPLEMENTATION_NOT_RUN.** 本節優先於下方研究紀錄、WORK_IN_PROGRESS 歷史 next 與 LATEST.json 舊排程文字；不改任何正式版本、驗收數值或既存證據。R02-25 固定提交 3b00ed011dbcbebf67c4d78b6b0630c7c70f4849 是隔離研究基準，不是可直接發布的完整原生版本；完整持久矩陣 TIMEOUT 保留。
