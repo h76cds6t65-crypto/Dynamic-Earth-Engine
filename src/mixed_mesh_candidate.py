@@ -26,6 +26,59 @@ def cells(rows, cols, side_mm, refined):
     return out
 
 
+def multistrip_cells(rows, cols, side_mm, refined, *, indexed=True):
+    """One-level eight-triangle fan; coarse sides split only at shared midpoints.
+
+    Reuse T01 parent geometry and exact twice-mm coordinates. No remap implied.
+    """
+    original = cells(rows, cols, side_mm, refined)
+    split = []
+    for key, (_, poly) in original.items():
+        if '/t' in key:
+            a, b, _ = poly
+            split.append(tuple(sorted((a, b))))
+    lookup = set(split) if indexed else tuple(split)
+    out = {}
+    for key, (owner, poly) in original.items():
+        if '/t' in key:
+            a, b, center = poly
+            mid = tuple((x+y)//2 for x,y in zip(a,b))
+            k = int(key.rsplit('/t',1)[1])*2
+            out[f'{owner}/t{k}'] = (owner,(a,mid,center))
+            out[f'{owner}/t{k+1}'] = (owner,(mid,b,center))
+        else:
+            vertices = []
+            for a,b in zip(poly,poly[1:]+poly[:1]):
+                vertices.append(a)
+                if tuple(sorted((a,b))) in lookup:
+                    vertices.append(tuple((x+y)//2 for x,y in zip(a,b)))
+            out[key] = (owner,tuple(vertices))
+    return out
+
+
+def coarse_fine_strips(polygons):
+    """Group actual shared edges by coarse owner and axis/line; coarse outward orientation."""
+    groups = defaultdict(list)
+    for endpoints, owners in edge_index(polygons).items():
+        if len(owners) != 2:
+            continue
+        a,b = owners
+        if ('/t' in a[0]) == ('/t' in b[0]):
+            continue
+        coarse,fine = (b,a) if '/t' in a[0] else (a,b)
+        if coarse[1:] != fine[1:][::-1]:
+            raise ValueError('interface orientation')
+        u,v = endpoints
+        if u[0] == v[0]:
+            axis,line = 0,u[0]
+        elif u[1] == v[1]:
+            axis,line = 1,u[1]
+        else:
+            raise ValueError('non-axis coarse interface')
+        groups[(coarse[0],axis,line)].append((endpoints,fine[0],coarse[1],coarse[2]))
+    return tuple((key,tuple(sorted(strips))) for key,strips in sorted(groups.items()))
+
+
 def directed_edges(polygons):
     for key,(_,poly) in polygons.items():
         for a,b in zip(poly,poly[1:]+poly[:1]):
