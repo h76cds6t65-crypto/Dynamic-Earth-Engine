@@ -1371,3 +1371,13 @@ Research 3d51abfe46cc071bd6be5a70de208ea65aec5cad, parent 437bb4c2efdadc2354350f
 
 下一輪優先E018真正空間支撐/守恆接口，重用既有開邊界及獨立支撐成果，禁止將海岸出口任意視為進入閉域或猜動量/孔水/床沙轉移；若不相容則直接接入候選開域中間微步狀態以解除碳限制，保留固定原solver，不重做閉域研究。並行原1s及獨立replay、正式E017/E018、完整回歸。維持40/30/15/10/5，三輪無突破轉向，原M1 15.7249046% FAIL、<=10%/strict shrink、M34/LATEST/main/runtime/CSV、331E/13PLAY NOT_RUN/E299 BLOCKED不動，M1未准入。
 
+
+
+## 2026-12-15｜M1-I12 主程式建設：E018兩頻率實際區域水沙接縫接入
+
+固定紀錄 [fd9b1779a6c7](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/fd9b1779a6c7e5909b71e224de06869293e1fd7b)，實測checkout 540c4938b05fadab63c876c00cbfb184f275f0d1，dev/m1-integration，[報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/fd9b1779a6c7e5909b71e224de06869293e1fd7b/docs/m1_integration_i12_review.md)。既有world manifest可選regional_ratio=2、genesis與head鎖定；真區域worker每微步細格更新primitive、粗格每兩步更新，所有格每步仍精確收付共用面，示蹤用當前extensive donor stock；沿E018原subcycle_bed ratio2獨立序列參考、CFL/供體/區域守恆、原動床孔水與碳，AMR於同步界。僅全濕混合支撐，乾態及窗內乾濕變化拒絕，不暗切模式。預設ratio1及原事件格式保留，非任意非同步或省略粗格每步收付。10路徑原子提交遠端tree核對。[run49579419668](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/actions/runs/49579419668) 十組CI SUCCESS，multirate job152666381796兩案含獨立不同side長度、4持久advance/8微步、4 AMR remap、34非零跨區水面34泥沙面（同一面族非68獨立接口）、12混合粗細非零水面、16粗格更新觀察、6序列對照（2直接log+4交易參考）、2乾輸入拒絕、2重開，ratio2與ratio1有差，真spawn，終1ms/epoch2；閉域碳與水沙孔水守恆但未獨立計數跨縫碳。VERIFIED_REMOTE_NATIVE_SELECTED_MULTIRATE_REGIONAL_WORLD。仍非schema21海岸至AMR實際交換、非開域多頻/乾濕多頻/正式E018或完整長期引擎；無新效能實測。原海岸source不改。
+
+原海岸沿I11 DB及固定I06 source/transport/v6，細370→380ms，粗690中450不變，1命令10新步/累積1520，8400水面20480固列、水固0ng/0 CFL重試，journal/outbox舊prefix精確、SQLite/外鍵/identity/chain/head核對。共同380ms出口216.751818860579/513.229174678165/809.715745479662kg，相對36.6161301%、strict shrink false，1s NOT_EVALUATED；獨立replay prefix330/150/170ms不變。私人檔案庫引擎/M1_I12_coast_continuation_DELTA.zip 806412bytes SHA256 1b5c6e2f0867e86d693066897198a7a417955927da130e8878e5b37d0635c719，I11/final固定base，0/0/1016變更blocks，首次restore呼叫30s超時，改新目錄成功重建10檔三DB且Library回讀逐字一致；tools/m1_coast_i12_delta.py blob 7a367cf6da038684b6748f3aa6ede560036e2f3e本地遠端一致，恢復指令/新pins見報告。無私人DB公開。12s工作預算實際11.070s含核對，非比較效能。
+
+下一輪優先原生海岸與AMR實際空間接口，精確鄰接支撐/共用物理面/載體單位與動量/床沙孔水，禁止任意出口注入或冒認閉域接縫即海岸耦合；不相容則沿既有開邊界混合支撐建造物理一致候選，保留原schema21 gate；並行原1s及獨立replay、E017/E018正式條件與完整回歸。使用者明確不深入碳化學，維持40/30/15/10/5及三輪轉向，原M1 15.7249046% FAIL、<=10%/strict shrink、M34/LATEST/main/runtime/CSV、331E/13PLAY NOT_RUN/E299 BLOCKED不動；M1未准入。
+
