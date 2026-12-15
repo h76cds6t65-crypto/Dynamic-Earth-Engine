@@ -12,11 +12,11 @@ def replay(journal,rows,expected):
     for row in rows:
         p,b=journal._read(row)
         want=journal.initial if prior is None else evolve(journal.c,prior,pin,b['dt_ns'],b['steps'])
-        if row[0]!=count or b!=want:raise ValueError('archive physical replay')
+        if row[0]!=count or canonical(want)!=row[2]:raise ValueError('archive physical replay')
         prior,pin=b,p;count+=1
     if prior is None:raise ValueError('empty archive')
     token=(journal.c.identity,journal.c.epoch,prior['seq'],prior['end'],pin)
-    if token!=expected:raise ValueError('archive expected head')
+    if canonical(token)!=canonical(expected):raise ValueError('archive expected head')
     return count,token,unstock(prior['state'])
 
 

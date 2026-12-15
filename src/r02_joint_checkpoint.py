@@ -142,7 +142,7 @@ class Journal:
             for row in self.db.execute('SELECT seq,pin,body FROM joint ORDER BY seq'):
                 p,b=self._read(row)
                 expected=self.initial if previous is None else evolve(self.c,previous,pin,b['dt_ns'],b['steps'])
-                if b!=expected:raise ValueError('journal replay mismatch')
+                if canonical(expected)!=row[2]:raise ValueError('journal replay mismatch')
                 previous,pin=b,p;count+=1
             if previous is None:raise ValueError('empty journal')
             return count,(self.c.identity,self.c.epoch,previous['seq'],previous['end'],pin),unstock(previous['state'])
