@@ -1,5 +1,9 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-15｜M1-I03 集中整合：動床、泥沙、孔隙水與乾濕回饋（局部通過）
+
+固定整合提交 [1fd821e8356a](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/1fd821e8356a3df1bc33676ddbe1b92cd716aeae)，dev/m1-integration，[報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/1fd821e8356a3df1bc33676ddbe1b92cd716aeae/docs/m1_integration_i03_review.md)。VERIFIED_OFFLINE_SELECTIVE_PHYSICAL_INTEGRATION。沿I02，選擇性移植R02-04 325345e0a87a：5既有模組補丁+3動床/孔水模組、兩原實驗與結果、新2回歸，原平床API保留。M34外SHA與269缺Python內SHA核對復原，六依賴原blob吻合；程式及結果遠端blob核對，首次branch回讀延遲後核對一致。非平床8案16窗32耦合+32凍床對照步、264源項、198升/填與66降/釋、2112局部/64全域分量閉合；乾濕6案12窗24步、1584局部/48全域閉合、35乾轉、4算術復濕（2極淺非岸線驗證）、33乾沉積，無案例錯誤。兩原science逐字相同；12選定+2新回歸PASS，廣T01–T06 60s TIMEOUT（65已記ok、停在shear，非全suite通過）。沿既有精確快取，乾濕快取/未快取相等，不重研究或宣稱新加速。仍限封閉固定拓撲fan8動床，I02跨拓撲與本輪動床尚非同一跨epoch物理狀態；未接權威持久化、真地下水、碳、開域與正式海岸驗收。下一步直接整合既有R02 stitched morph與epoch ledger/remap，再AMR及必要碳；不再重複局部動床研究。海岸原1s並行障礙610/360/250ms不變；原15.7249046% FAIL、10%/strict shrink、M34/LATEST/main/runtime/CSV、331E/13PLAY NOT_RUN/E299 BLOCKED不動。維持70/20/10與三輪轉向規則。
+
 ## 2026-12-15｜M1-I02 集中整合：E017/E018 實際物理補丁接通（局部通過）
 
 固定整合提交 [1dd6764342d6](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/1dd6764342d632b09ee23f5e643f7a42a1aece5a)，dev/m1-integration，[報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/1dd6764342d632b09ee23f5e643f7a42a1aece5a/docs/m1_integration_i02_review.md)。VERIFIED_OFFLINE_SELECTIVE_PHYSICAL_INTEGRATION。由R01 9b2547e7d1c1選擇性移植三物理/橋接模組及既有測試/證據，舊E018入口保留，精確庫存接E017重映射與跨epoch時鐘。四封存外SHA吻合，直接依賴及原E018 blob核對；5移植檔+新回歸測試遠端blob吻合。原生6案48續跑步、90混合窗口、6細化、24精確全域稽核、18過期拒絕、6分段一致，原R01結果重現；原E017/E018 3測試+新整合回歸1測試PASS。無新獨立研究，避免浮點回轉遺失，原audit index NOT_ADOPTED保留，不宣稱整體加速。仍限封閉全濕平床單次細化，無持久權威/碳/開域/粗化/正式E017/E018通過。海岸610/360/250ms不變，完整原生海岸依賴恢復及1s續跑待辦；不因單一障礙停止其他整合。下一步優先既有R02床沙/孔水/動床候選的必要依賴小批接入共同分支，再接帳本、AMR、必要碳；海岸正式gate並行恢復。不動M34/LATEST/main/runtime/CSV，原15.7249046% FAIL、10%及strict shrink不降，331E/13PLAY NOT_RUN/E299 BLOCKED保留。
