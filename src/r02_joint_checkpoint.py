@@ -70,6 +70,15 @@ def evolve(c,old,prior,dt_ns,steps):
     return dict(context=c.identity,epoch=c.epoch,seq=old['seq']+1,start=old['end'],end=old['end']+dt_ns*steps,prior=prior,state=wire(y),dt_ns=dt_ns,steps=steps,receipts=wire(log),seams=seam_rows)
 
 
+@dataclass(frozen=True)
+class Proposal:
+    expected: tuple
+    dt_ns: int
+    steps: int
+    state: str
+    receipts: str
+
+
 class Journal:
     def __init__(self,path,c,x):
         self.c=c;self.initial=genesis(c,x);self.db=connect(path)
@@ -96,12 +105,30 @@ class Journal:
         pin,b=self._read(self.db.execute('SELECT seq,pin,body FROM joint ORDER BY seq DESC LIMIT 1').fetchone())
         return (self.c.identity,self.c.epoch,b['seq'],b['end'],pin),unstock(b['state'])
 
-    def commit(self,expected,dt_ns,steps,*,crash=None):
-        if crash not in (None,'before','after'):raise ValueError('crash control')
+    def _checked_head(self,expected):
+        pin,old=self._read(self.db.execute('SELECT seq,pin,body FROM joint ORDER BY seq DESC LIMIT 1').fetchone())
+        if expected!=(self.c.identity,self.c.epoch,old['seq'],old['end'],pin):raise ValueError('stale topology/epoch/clock/head')
+        return pin,old
+
+    def _verified_body(self,expected,dt_ns,steps,proposal,pin,old):
+        if proposal is not None and (type(proposal) is not Proposal or proposal.expected!=expected or type(proposal.dt_ns) is not int or type(proposal.steps) is not int or (proposal.dt_ns,proposal.steps)!=(dt_ns,steps)):
+            raise ValueError('proposal identity')
+        body=evolve(self.c,old,pin,dt_ns,steps)
+        if proposal is not None and (proposal.state!=canonical(body['state']) or proposal.receipts!=canonical(body['receipts'])):
+            raise ValueError('proposal physics mismatch')
+        return body
+
+    def commit(self,expected,dt_ns,steps,*,crash=None,proposal=None,preverify=False):
+        if crash not in (None,'before','after') or type(preverify) is not bool:raise ValueError('commit control')
+        if preverify and proposal is None:raise ValueError('preverify requires proposal')
+        prepared=None
+        if preverify:
+            pin,old=self._checked_head(expected)
+            prepared=self._verified_body(expected,dt_ns,steps,proposal,pin,old)
         with tx(self.db):
-            pin,old=self._read(self.db.execute('SELECT seq,pin,body FROM joint ORDER BY seq DESC LIMIT 1').fetchone())
-            if expected!=(self.c.identity,self.c.epoch,old['seq'],old['end'],pin):raise ValueError('stale topology/epoch/clock/head')
-            body=evolve(self.c,old,pin,dt_ns,steps);newpin=digest(body)
+            pin,old=self._checked_head(expected)
+            body=prepared if preverify else self._verified_body(expected,dt_ns,steps,proposal,pin,old)
+            newpin=digest(body)
             self.db.execute('INSERT INTO joint VALUES(?,?,?)',(body['seq'],newpin,canonical(body)))
             if crash=='before':os._exit(81)
         if crash=='after':os._exit(82)
