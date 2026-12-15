@@ -14,7 +14,11 @@ permissions:
 jobs:
   integration:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [prior, worker, coarsen, amr, carbon]
     env:
       PYTHONPATH: .
       PYTHONDONTWRITEBYTECODE: '1'
@@ -22,15 +26,29 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Prior integration regression
-        run: timeout 45s python3 -m unittest discover -s tests -p 'test_m1_integration_r0*.py' -v
-      - name: Regional moving-bed coupled execution
+      - name: Test pinned integration suite
+        shell: bash
         run: |
-          timeout 75s python3 tools/experiment_r02_stitched_morph.py > /tmp/stitched.json
-          cmp /tmp/stitched.json validation/r02_stitched_morph.json
-          sha256sum /tmp/stitched.json
-      - name: Durable moving-bed epoch and refinement
-        run: |
-          timeout 150s python3 tools/experiment_r02_epoch_morph.py > /tmp/epoch.json
-          cmp /tmp/epoch.json validation/r02_epoch_morph.json
-          sha256sum /tmp/epoch.json
+          set -euo pipefail
+          check() {
+            local name="$1" ref="$2" limit="$3"
+            shift 3
+            timeout "$limit" python3 "tools/experiment_r02_${name}.py" "$@" > "/tmp/${name}.json"
+            cmp "/tmp/${name}.json" "validation/r02_${ref}.json"
+            sha256sum "/tmp/${name}.json"
+          }
+          case "${{ matrix.suite }}" in
+            prior)
+              timeout 45s python3 -m unittest discover -s tests -p 'test_m1_integration_r0*.py' -v
+              check stitched_morph stitched_morph 75s
+              check epoch_morph epoch_morph 150s
+              ;;
+            worker) check epoch_morph_workers epoch_morph_workers 200s ;;
+            coarsen) check coarsen_screen coarsen_screen 150s ;;
+            amr) check amr_policy amr_policy 150s ;;
+            carbon)
+              check carbon_carriers_windows carbon_carriers_windows 60s
+              check carbon_carriers carbon_carriers_bounded 180s 1
+              ;;
+            *) exit 2 ;;
+          esac
