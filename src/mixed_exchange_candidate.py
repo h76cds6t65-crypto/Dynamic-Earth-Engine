@@ -1,7 +1,7 @@
 """T03 offline first-order finite-volume mixed planar flat-bed exchange."""
 from dataclasses import dataclass
 from math import fsum, hypot, isfinite, sqrt
-from src.mixed_mesh_candidate import cells, edge_index, _area2
+from src.mixed_mesh_candidate import cells, multistrip_cells, edge_index, _area2
 from src.mixed_flux_candidate import Frame, rotated, _state
 
 @dataclass(frozen=True)
@@ -12,7 +12,15 @@ class Geometry:
 
 
 def geometry(rows, cols, side_mm, refined):
-    p=cells(rows,cols,side_mm,refined)
+    return geometry_from_cells(cells(rows,cols,side_mm,refined))
+
+
+def multistrip_geometry(rows,cols,side_mm,refined):
+    return geometry_from_cells(multistrip_cells(rows,cols,side_mm,refined))
+
+
+def geometry_from_cells(p):
+    """Shared T03 face construction for trusted T01 polygon builders."""
     keys=tuple(p); ix={k:i for i,k in enumerate(keys)}
     areas=tuple(_area2(p[k][1])/8_000_000 for k in keys)
     faces=[]
