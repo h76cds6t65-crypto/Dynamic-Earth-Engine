@@ -46,7 +46,8 @@ def commit_proposal(ledger,expected,proposal,*,early=True,crash=None):
     try:
         old=ledger._replay();ledger._check(expected,old);ledger._check(proposal.head,old)
         s=old['state']
-        if proposal.opening!=pin(s) or proposal.context!=s['context']:
+        context=s['context'] if s.get('model')!='r02-25-passive-carbon-v1' else (s['base']['physical'] if s['mode']=='amr' else s['base'])['context']
+        if proposal.opening!=pin(s) or proposal.context!=context:
             raise ValueError('proposal opening')
         nxt=ledger.next(old,'advance',dict(dt_ns=proposal.dt_ns,opening=proposal.opening))
         if (proposal.state,proposal.receipt)!=(canonical(nxt['state']),canonical(nxt['receipt'])):

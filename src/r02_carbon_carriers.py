@@ -119,12 +119,22 @@ class CarbonModel:
     def __init__(self,*,cached=False):
         self.cached=cached;self.models={'morph':MorphModel(),'amr':AMRModel()}
 
-    def __call__(self,s,kind,req):
+    def prepare(self,s,req):
         if set(s)!={'model','mode','base','carbon'} or s['model']!='r02-25-passive-carbon-v1' or s['mode'] not in self.models:raise ValueError('carbon model')
         if req.get('opening')!=pin(s):raise ValueError('stale carbon opening')
-        mode=s['mode'];base=s['base'];old=physical(base,mode);_,m,x,b,p,_=unpack(old);c=decode(s['carbon']);check(c,x,b,p)
+        mode=s['mode'];base=s['base'];old=physical(base,mode);pair,m,x,b,p,d=unpack(old);c=decode(s['carbon']);check(c,x,b,p)
         if canonical(wire(c))!=canonical(s['carbon']):raise ValueError('carbon wire')
-        new,r=self.models[mode](base,kind,dict(req,opening=pin(base)));n=physical(new,mode)
+        return mode,base,old,pair,m,x,b,p,d,c
+
+    def __call__(self,s,kind,req):
+        prepared=self.prepare(s,req)
+        mode,base=prepared[:2]
+        new,r=self.models[mode](base,kind,dict(req,opening=pin(base)))
+        return self.finish(s,kind,new,r,prepared)
+
+    def finish(self,s,kind,new,r,prepared):
+        mode,base,old,pair,m,x,b,p,d,c=prepared
+        n=physical(new,mode)
         if kind=='advance':
             a,faces=advect(c,r['physical'][3],b,p,cached=self.cached);out,local=exchange(a,m.keys,b,p,r['physical']);receipt=dict(faces=wire(faces),local=wire(local))
         else:

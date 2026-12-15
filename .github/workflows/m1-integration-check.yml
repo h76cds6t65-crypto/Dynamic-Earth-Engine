@@ -7,6 +7,8 @@ on:
       - 'src/e018_subcycle.py'
       - 'src/mixed_hydrostatic_candidate.py'
       - 'src/r02_*.py'
+      - 'src/m1_candidate_runtime.py'
+      - 'tools/experiment_m1_candidate_runtime.py'
       - 'tests/test_m1_integration_*.py'
       - 'tools/experiment_r02_*.py'
 permissions:
@@ -18,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [prior, worker, coarsen, amr, carbon]
+        suite: [prior, worker, coarsen, amr, carbon, shared]
     env:
       PYTHONPATH: .
       PYTHONDONTWRITEBYTECODE: '1'
@@ -50,5 +52,6 @@ jobs:
               check carbon_carriers_windows carbon_carriers_windows 60s
               check carbon_carriers carbon_carriers_bounded 180s 1
               ;;
+            shared) timeout 180s python3 tools/experiment_m1_candidate_runtime.py ;;
             *) exit 2 ;;
           esac
