@@ -23,7 +23,7 @@ def science():
     # outer side, not a guessed outlet from the native coastal reference.
     x=tuple(v[:3]+(v[0]*F(2),) for v in x)
     phys=state_for(pair,0,0,x,b,p,d)
-    closed=carbon_initial(amr_initial(phys,config(pair,m)),tags(x,b,p),mode='amr')
+    closed=carbon_initial(amr_initial(phys,config(pair,m,max_cells=len(m.keys)+7,low=F(0),high=F(1,100),protected=('A:r0c0','B:r0c0'))),tags(x,b,p),mode='amr')
     cfg=dict(patch='B',stage=wire(F(1,2)),sediment=wire(F(3)),dissolved=wire(F(1,20)),solid_fraction=wire(F(1,10)))
     counts['guards']+=reject(lambda:manifest(1,closed,DT,2*DT,regional_open=cfg,regional_ratio=2))
     counts['guards']+=reject(lambda:manifest(1,closed,DT,2*DT,regional_open=dict(cfg,patch='missing')))
@@ -54,8 +54,8 @@ def science():
         end=run(direct,plan,cursor(plan,token(direct.genesis())),None,max_events=8)
         assert end['cursor']==final['cursor'] and end['inventory']==final['inventory']
         direct.close()
-    assert counts['advances']==2 and counts['remaps']>0
-    assert all(counts[k]>0 for k in ('seam_water','seam_sediment','seam_carbon','exterior_water','exterior_sediment','exterior_carbon'))
+    assert counts['advances']==2 and counts['remaps']>0,counts
+    assert all(counts[k]>0 for k in ('seam_water','seam_sediment','seam_carbon','exterior_water','exterior_sediment','exterior_carbon')),counts
     return dict(counts=counts,head=final['cursor']['head'],scope='serial open adjacent mixed support; native coast remains disjoint')
 
 
