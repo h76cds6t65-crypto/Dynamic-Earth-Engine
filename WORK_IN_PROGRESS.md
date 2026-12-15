@@ -1339,3 +1339,13 @@ Research 3d51abfe46cc071bd6be5a70de208ea65aec5cad, parent 437bb4c2efdadc2354350f
 
 下一輪優先schema21海岸權威與共同候選接口實際接入，明確邊界、庫存、單位、時鐘映射和拒絕不相容狀態；不可冒認閉域與開域物理已統一，保留雙參考路徑。並行原1s gate與E017/E018正式條件、完整原生獨立回歸。原M1 15.7249046% FAIL、10%/strict shrink、M34/LATEST/main/runtime/CSV、331E/13PLAY NOT_RUN/E299 BLOCKED不動。M1尚未准入。
 
+
+
+## 2026-12-15｜M1-I09 正式核心實作：海岸與閉域共同時鐘／交易接通，海岸20步續跑
+
+固定紀錄 [c7257745c7fe](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/c7257745c7fedca3985a29de8743f0f942ccb0c6)，實測checkout 6ff5e185e610730c5410574d7e46d7a885abf877，dev/m1-integration，[報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/c7257745c7fedca3985a29de8743f0f942ccb0c6/docs/m1_integration_i09_review.md)。新增src/m1_joint_authority.py，重用schema21 coast.apply、真區域worker、CarbonModel/AMR、epoch Ledger及既有原子proposal驗證；單head/世界時鐘/交易，海岸ng質量與閉域m3水/ kg固碳各自核對，ng→kg精確視圖；海岸微步epoch與閉域拓撲epoch區別，閉域remap不推海岸時鐘。4檔原子提交遠端精確。原solver pins及門檻不動。[run49547377716](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/actions/runs/49547377716) 七組CI SUCCESS；新joint job152552110854真Node/真spawn，factor1/2兩案4共同advance、4 remap(2粗2細)、8獨立原schema21 World及CarbonModel Ledger對照一致、16偽造12過期拒絕DB不變、4時鐘邊界拒絕、1注入海岸失敗整筆回滾、2重開重播，終1ms/epoch2。VERIFIED_REMOTE_NATIVE_SELECTED_SYNCHRONIZED_DISJOINT_CANDIDATE。仍為分離支撐，不是同空間求解器：無區間水沙交換、海岸碳、跨區AMR、既存schema21 DB遷移、lease/idempotency遷移或正式runtime啟用；未測新效能。歷史完整持久碳/廣suite超時保留。
+
+原海岸沿I08 DB及I06固定source/transport/v6，細330→350ms，粗690中450不變，2命令20新步/累積1490，16800水面40960固列、水固0ng/0 CFL重試，舊journal/outbox逐字保留、SQLite/外鍵/identity/chain/head核對。共同350ms出口165.805905308274/407.559634001504/680.562875948615kg，相對40.1143306%、strict shrink false，1s NOT_EVALUATED，獨立物理replay prefix330/150/170ms不變。私人檔案庫引擎/M1_I09_coast_continuation_DELTA.zip 1360579bytes SHA256 dbeec8e2db27032afb5ded2fa262589968a9099f9c812f38fe3c2420e727431d，I08/final固定base，0/0/1874變更blocks，實際恢復10檔三DB及Library回讀逐字一致；tools/m1_coast_i09_delta.py blob eace87424e18eb7b79560d7e8a76a7d4e9c0ef65本地遠端一致，恢復指令/新pins見報告，無私人DB公開。streaming不支援改有界同步，無新物理調參。
+
+下一輪優先實際守恆空間接口（水沙跨區交換或從明確收據接入原生開域碳，以E017/E018正式障礙為準），不可再僅疊協調層或假定缺失孔水/床沙轉移；並行原1s gate及完整獨立回歸。維持50/30/15/5、三輪無突破轉向、不新增無關M0研究。原M1 15.7249046% FAIL、10%/strict shrink、M34/LATEST/main/runtime/CSV、331E/13PLAY NOT_RUN/E299 BLOCKED不動，M1未准入。
+
