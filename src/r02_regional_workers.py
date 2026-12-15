@@ -2,6 +2,8 @@
 from fractions import Fraction as F
 from math import fsum,isfinite
 import os
+from src.m0 import canonical,digest
+from src.r02_joint_checkpoint import wire,Proposal
 from src.e018_subcycle import exact_receipt,finish_exact,hydro
 from src.mixed_flux_candidate import _state
 from src.mixed_exchange_candidate import ghost
@@ -51,8 +53,9 @@ def accept(result,token,owner):
     return result[2]
 
 
-def advance(c,x,dt_ns,steps,*,start=0,workers=None):
+def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None):
     if type(start) is not int or start<0 or type(dt_ns) is not int or dt_ns<=0 or type(steps) is not int or steps<=0:raise ValueError('clock')
+    if opening is not None and (type(opening) is not tuple or len(opening)!=5 or opening[:2]!=(c.identity,c.epoch) or opening[3]!=start):raise ValueError('opening identity')
     m=c.mesh;groups=layout(c);dt=F(dt_ns,10**9);log=[];pids=set()
     if len(x)!=len(m.keys) or any(len(v)!=4 or any(type(q) is not F for q in v) or v[0]<0 or v[3]<0 or (not v[0] and any(v[1:])) for v in x):raise ValueError('stock')
     def tasks(fn,args):
@@ -60,7 +63,7 @@ def advance(c,x,dt_ns,steps,*,start=0,workers=None):
         fs=[workers[a[1]].submit(fn,*a) for a in args]
         return [f.result(timeout=15) for f in fs]
     for step in range(steps):
-        t=start+step*dt_ns;token=(c.identity,c.epoch,t,t+dt_ns);args=[]
+        t=start+step*dt_ns;token=(c.identity,c.epoch,t,t+dt_ns,opening,digest(wire(x)),'flux');args=[]
         for o,cells,ids,_ in groups:
             faces=tuple((k,m.faces[k]) for k in ids)
             needed=set(cells)|{j for _,(_,j,_,_) in faces if j is not None}
@@ -76,6 +79,7 @@ def advance(c,x,dt_ns,steps,*,start=0,workers=None):
         if any(r is None for r in receipts):raise ValueError('missing face')
         rate=max(fsum(s)/a for s,a in zip(speeds,m.areas));cfl=float(dt)*rate
         if not isfinite(cfl) or cfl>.4:raise ValueError('CFL')
+        token=token[:-1]+('apply',)
         receipts=tuple(receipts);args=[(token,o,tuple((i,x[i]) for i in cells),ids,route(receipts,ids)) for o,cells,_,ids in groups]
         new=[None]*len(x)
         for (o,cells,_,_),result in zip(groups,tasks(apply,args),strict=True):
@@ -85,3 +89,11 @@ def advance(c,x,dt_ns,steps,*,start=0,workers=None):
         new=tuple(new);log.append((x,new,receipts,hydro(m,new),cfl));x=new
     log=tuple(log);audit_partitions(m,log,c.plan)
     return (x,log),pids
+
+
+def propose(journal,expected,dt_ns,steps,*,workers):
+    token,x=journal.head()
+    if token!=expected:raise ValueError('stale proposal opening')
+    if type(dt_ns) is not int or type(steps) is not int or dt_ns<=0 or not 1<=steps<=128 or token[3]+dt_ns*steps>=2**63:raise ValueError('clock/window')
+    (y,log),pids=advance(journal.c,x,dt_ns,steps,start=token[3],workers=workers,opening=token)
+    return Proposal(token,dt_ns,steps,canonical(wire(y)),canonical(wire(log))),pids
