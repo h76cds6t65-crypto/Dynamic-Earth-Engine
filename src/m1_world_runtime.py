@@ -10,7 +10,7 @@ from src.m1_coast_durable import MAX_COMMAND
 import json
 
 
-def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=1,regional_open=None):
+def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None):
     if (type(factor) is not int or factor not in (1,2,4)
             or type(step_ns) is not int or not 0<step_ns<=MAX_COMMAND or step_ns%2
             or type(target_ns) is not int or not 0<target_ns<2**63 or target_ns%step_ns):
@@ -30,20 +30,27 @@ def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=
         from src.r02_epoch_morph import unpack
         pair,m,*_=unpack(closed['base']['physical']);boundary(pair,m,regional_open)
         result['regional_open']=regional_open
+    if native_interface is not None:
+        from src.m1_native_interface import geometry
+        from src.r02_epoch_morph import unpack
+        from src.m1_open_region import boundary
+        pair,m,*_=unpack(closed['base']['physical']);g=geometry(factor,pair,native_interface)
+        if regional_open is not None and set(g['regional_faces'])&set(boundary(pair,m,regional_open)[0]):raise ValueError('native seam also exterior boundary')
+        result['native_interface']=native_interface
     return result
 
 
 def validate_manifest(plan):
-    if type(plan) is not dict or set(plan)-{'coast_ratios','regional_ratio','regional_open'}!={'schema','factor','closed','step_ns','target_ns','amr'}:
+    if type(plan) is not dict or set(plan)-{'coast_ratios','regional_ratio','regional_open','native_interface'}!={'schema','factor','closed','step_ns','target_ns','amr'}:
         raise ValueError('manifest fields')
-    want=manifest(plan['factor'],plan['closed'],plan['step_ns'],plan['target_ns'],coast_ratios=plan.get('coast_ratios'),regional_ratio=plan.get('regional_ratio',1),regional_open=plan.get('regional_open'))
+    want=manifest(plan['factor'],plan['closed'],plan['step_ns'],plan['target_ns'],coast_ratios=plan.get('coast_ratios'),regional_ratio=plan.get('regional_ratio',1),regional_open=plan.get('regional_open'),native_interface=plan.get('native_interface'))
     if canonical(want)!=canonical(plan):raise ValueError('manifest identity')
     return want
 
 
 def open_world(path,plan):
     plan=validate_manifest(plan)
-    return Ledger(path,initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open')),JointModel())
+    return Ledger(path,initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open'),plan.get('native_interface')),JointModel())
 
 
 def cursor(plan,head):
@@ -105,7 +112,7 @@ def recover_head(ledger,plan,saved,*,recover=False):
 
 def run(ledger,plan,saved,workers,*,max_events=32,recover=False):
     validate_manifest(plan)
-    if type(ledger.model) is not JointModel or ledger.initial!=initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open')):
+    if type(ledger.model) is not JointModel or ledger.initial!=initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open'),plan.get('native_interface')):
         raise ValueError('world identity')
     if type(max_events) is not int or not 1<=max_events<=1000:
         raise ValueError('event budget')

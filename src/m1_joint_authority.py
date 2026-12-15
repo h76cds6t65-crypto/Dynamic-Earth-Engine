@@ -15,6 +15,7 @@ from src import m1_coast_carbon as carbon
 from src import m1_open_region as opened
 from src.r02_epoch_physics import fraction
 from src import m1_finite_ocean as finite
+from src import m1_native_interface as interface
 
 MODEL='m1-joint-authority-v1'
 BOUNDARY='disjoint-support-no-exchange'
@@ -46,7 +47,7 @@ def context(c,s):
     return pin(dict(boundary=BOUNDARY,coast_config=c['config_hash'],closed_context=p['context']))
 
 
-def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None):
+def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None):
     if type(regional_ratio) is not int or regional_ratio not in (1,2):raise ValueError('regional ratio')
     coast.check_sources()
     c=coast.genesis(factor);setup=[]
@@ -64,6 +65,9 @@ def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None)
         if regional_ratio!=1:raise ValueError('open region synchronous only')
         pair,m,*_=unpack(p);opened.boundary(pair,m,regional_open)
         result['regional_open']=regional_open
+    if native_interface is not None:
+        result['native_interface']=native_interface
+        interface.inspect(result,native_interface,regional_open=regional_open)
     return result
 
 
@@ -75,7 +79,7 @@ class JointModel:
         return self.multirate if s.get('regional_ratio',1)==2 else self.closed
 
     def prepare(self,s,kind,req):
-        if set(s)-{'coast_carbon','regional_ratio','regional_open'}!={'model','boundary','factor','coast','closed','setup','context'} or s['model']!=MODEL or s['boundary']!=BOUNDARY:
+        if set(s)-{'coast_carbon','regional_ratio','regional_open','native_interface'}!={'model','boundary','factor','coast','closed','setup','context'} or s['model']!=MODEL or s['boundary']!=BOUNDARY:
             raise ValueError('joint state identity')
         if 'regional_ratio' in s and (type(s['regional_ratio']) is not int or s['regional_ratio']!=2):raise ValueError('regional ratio')
         if 'regional_open' in s and s.get('regional_ratio',1)!=1:raise ValueError('open region synchronous only')
@@ -122,6 +126,8 @@ class JointModel:
         if after['coast_solid_ng']+after['coast_solid_out_ng']!=before['coast_solid_ng']+before['coast_solid_out_ng']:
             raise ArithmeticError('joint coastal solid balance')
         receipt=dict(coast=cr,closed=rr,opening=before,closing=after,boundary=BOUNDARY)
+        if 'native_interface' in s:
+            receipt['native_interface']=dict(opening=interface.inspect(s,s['native_interface'],regional_open=s.get('regional_open')),closing=interface.inspect(out,s['native_interface'],regional_open=out.get('regional_open')))
         if 'coast_carbon' in s:receipt['coast_carbon']=carbon_receipt
         return out,receipt
 
