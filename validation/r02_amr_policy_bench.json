@@ -1,0 +1,1 @@
+{"median_ratio": 0.7294925240510196, "pairs_ns": [[16425509, 12302365], [16970671, 11770103], [16038777, 12439421], [16345149, 11923664], [21164803, 11949973], [16516476, 12252770], [16748707, 11655810]], "scope": "six evolved meshes, ten score passes per side; excludes geometry construction, remap and persistence", "traced_peak_bytes": [26752, 23964], "wins": 7}
