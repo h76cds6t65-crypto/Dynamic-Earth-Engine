@@ -95,13 +95,18 @@ def advance_open(mesh,x,bed,pore,datum,dt,boundary,*,material=Material(),cached=
     return _advance(mesh,x,bed,pore,datum,dt,material,cached,True,False,boundary=dict(boundary),cached_boundary=cached_boundary)
 
 
-def _advance(mesh,x,bed,pore,datum,dt,material,cached,wetdry,reuse_geometry,*,boundary=None,cached_boundary=False):
+def _advance(mesh,x,bed,pore,datum,dt,material,cached,wetdry,reuse_geometry,*,boundary=None,cached_boundary=False,hydraulic=None):
+    if hydraulic is not None and (boundary is not None or not wetdry):
+        raise ValueError('custom hydraulic provider requires closed synchronous wetdry')
     g0=bed_geometry(mesh,bed,datum,cached=cached)
     if len(pore)!=len(bed) or any(type(p) is not F or not 0<=p<=g[1] for p,g in zip(pore,g0)):
         raise ValueError('initial pore stock')
     z0=tuple(g[0] for g in g0)
     if boundary is None:
-        moved,log=subcycle_bed(mesh,x,dt,2,z0,ratio=1 if wetdry else 2)
+        moved,log=(subcycle_bed(mesh,x,dt,2,z0,ratio=1 if wetdry else 2)
+                   if hydraulic is None else hydraulic(mesh,x,dt,z0))
+        if hydraulic is not None and (len(log)!=2 or log[0][0]!=tuple(tuple(row) for row in x) or log[-1][1]!=moved):
+            raise ValueError('hydraulic window identity')
         wall,force,checks=audit_sided(mesh,log)
         net=gross=(F(0),)*4
     else:
