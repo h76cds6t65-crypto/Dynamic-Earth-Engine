@@ -1,5 +1,13 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-15｜M1-I11 主程式建設：原生開放海岸被動碳輸運接通
+
+固定紀錄 [754fbff131eb](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/754fbff131eb3c4e393c7f0935496766170dfa12)，實測checkout c44dbc6db4aed95899d73b50babe1453f2a6a281，dev/m1-integration，[報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/754fbff131eb3c4e393c7f0935496766170dfa12/docs/m1_integration_i11_review.md)。新增src/m1_coast_carbon.py，既有world manifest可選coast_ratios四載體初始質量分率，原sea setup後初始化，重用native單微步water/E/D/T/B/dry/rain/coast收據及R02 take/decode；碳為既有載體成分而非新增質量，精確分數ng、逐載體收據閉合、庫存+累積出口=初始；與共同交易及重播接通，閉域remap不改海岸碳。明確模型限制：床沙均混碳、孔水淨轉移而非gross、入海水/雨無碳、無反應/分配化學，非校準；多微步/CFL細分收據拒絕不猜中間狀態。5檔原子提交回讀精確，原native solver及未啟用碳的事件格式不改。[run49577512463](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/actions/runs/49577512463) 九組CI SUCCESS，新coastcarbon job152659517959一有界factor1案2 advance/2 remap、18非零碳轉移列（含出口）、2正碳出口事件、2多步收據拒絕、1重開，終1ms/epoch2 head aeb368944e75b3464e79eed54a295e3db5b1a803e634bfbee2ba4e0651788565，原無碳兩側物理state完全一致、原head d7931a3731bbb3e47b1ebf17836ab1581516647ba8db59d6f607c13af844ae25 不變。VERIFIED_REMOTE_NATIVE_SELECTED_COASTAL_PASSIVE_CARBON_WORLD_LOOP。非完整E017/開域化學/多步/長期/異質AMR/跨域實際通量/正式runtime，無新效能實測，歷史超時保留。
+
+原海岸恢復完整v4/R7/R8/I06至I10鏈與固定I06原生來源，沿原v6續跑，細360→370ms，粗690中450不變，1命令10新步/累積1510，8400水面20480固列、水固0ng/0 CFL重試，舊journal/outbox逐字保留、SQLite/外鍵/identity/chain/head核對。共同370ms出口198.846161965621/476.884683451741/766.315877304498kg，相對37.7691762%、strict shrink false，1s NOT_EVALUATED，獨立replay prefix330/150/170ms不變。私人檔案庫引擎/M1_I11_coast_continuation_DELTA.zip 794113bytes SHA256 2bf65831434864c738481368a8cee8a84ad842e85419081bc618c8a9cbc90f15，I10/final固定base，0/0/1009變更block，實際恢復10檔三DB及Library回讀逐字一致；tools/m1_coast_i11_delta.py blob baab5136e40c76e388e10d64e8689ffcf77bca85本地遠端相同，恢復指令/新pins見報告。無私人DB公開。12s工作預算實際13.416s含核對，非硬限或速度比較。
+
+下一輪優先E018真正空間支撐/守恆接口，重用既有開邊界及獨立支撐成果，禁止將海岸出口任意視為進入閉域或猜動量/孔水/床沙轉移；若不相容則直接接入候選開域中間微步狀態以解除碳限制，保留固定原solver，不重做閉域研究。並行原1s及獨立replay、正式E017/E018、完整回歸。維持40/30/15/10/5，三輪無突破轉向，原M1 15.7249046% FAIL、<=10%/strict shrink、M34/LATEST/main/runtime/CSV、331E/13PLAY NOT_RUN/E299 BLOCKED不動，M1未准入。
+
 ## 2026-12-15｜M1-I10 主程式建設：可執行世界循環、自動AMR、存檔續跑
 
 **現行使用者核准方針（取代舊50/30/15/5及70/20/10）：** 40%非補丁主程式研究與實作、30%既有成果正式核心接入/依賴修復、15%原始M1驗收/物理修補、10%整體運行回歸/效能、5%直接解除障礙的必要獨立補丁。浮動排程權重，非實測工時。研究導向轉建造導向；先建造、整合、運行、修補、優化、驗收、推進，三輪無突破轉向，勿增加無關補丁或平行引擎，勿以同分支/共同時鐘冒認物質交換，達正式門檻才發布並進下一里程碑。舊方針為歷史紀錄。
