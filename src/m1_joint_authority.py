@@ -12,6 +12,8 @@ from src.r02_joint_checkpoint import wire
 from src.r02_epoch_morph_workers import Proposal, commit_proposal as commit_checked
 from src.m1_candidate_runtime import advance_worker
 from src import m1_coast_carbon as carbon
+from src import m1_open_region as opened
+from src.r02_epoch_physics import fraction
 
 MODEL='m1-joint-authority-v1'
 BOUNDARY='disjoint-support-no-exchange'
@@ -40,7 +42,7 @@ def context(c,s):
     return pin(dict(boundary=BOUNDARY,coast_config=c['config_hash'],closed_context=p['context']))
 
 
-def initial(factor,closed,coast_ratios=None,regional_ratio=1):
+def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None):
     if type(regional_ratio) is not int or regional_ratio not in (1,2):raise ValueError('regional ratio')
     coast.check_sources()
     c=coast.genesis(factor);setup=[]
@@ -54,6 +56,10 @@ def initial(factor,closed,coast_ratios=None,regional_ratio=1):
         setup=setup,context=context(c,closed))
     if coast_ratios is not None:result['coast_carbon']=carbon.initial(c['coast'],coast_ratios)
     if regional_ratio==2:result['regional_ratio']=2
+    if regional_open is not None:
+        if regional_ratio!=1:raise ValueError('open region synchronous only')
+        pair,m,*_=unpack(p);opened.boundary(pair,m,regional_open)
+        result['regional_open']=regional_open
     return result
 
 
@@ -65,9 +71,10 @@ class JointModel:
         return self.multirate if s.get('regional_ratio',1)==2 else self.closed
 
     def prepare(self,s,kind,req):
-        if set(s)-{'coast_carbon','regional_ratio'}!={'model','boundary','factor','coast','closed','setup','context'} or s['model']!=MODEL or s['boundary']!=BOUNDARY:
+        if set(s)-{'coast_carbon','regional_ratio','regional_open'}!={'model','boundary','factor','coast','closed','setup','context'} or s['model']!=MODEL or s['boundary']!=BOUNDARY:
             raise ValueError('joint state identity')
         if 'regional_ratio' in s and (type(s['regional_ratio']) is not int or s['regional_ratio']!=2):raise ValueError('regional ratio')
+        if 'regional_open' in s and s.get('regional_ratio',1)!=1:raise ValueError('open region synchronous only')
         if req.get('opening')!=pin(s):raise ValueError('stale joint opening')
         c,closed=s['coast'],s['closed'];coast.verify(c,s['factor'])
         if 'coast_carbon' in s:carbon.validate(c['coast'],s['coast_carbon'])
@@ -96,8 +103,11 @@ class JointModel:
         if 'coast_carbon' in s and kind=='advance':
             out['coast_carbon'],carbon_receipt=carbon.advance(s['coast']['coast'],c['coast'],cr,s['coast_carbon'])
         before,after=inventory(s),inventory(out)
-        for k in ('closed_water_m3','closed_solid_kg','closed_carbon_kg'):
-            if before[k]!=after[k]:raise ArithmeticError('joint closed balance')
+        regional_net=(F(0),)*5
+        if 'regional_open' in s and kind=='advance':
+            regional_net=tuple(map(fraction,rr['open_net']))
+        for k,v in zip(('closed_water_m3','closed_solid_kg','closed_carbon_kg'),(regional_net[0],regional_net[3],regional_net[4])):
+            if fraction(after[k])-fraction(before[k])!=v:raise ArithmeticError('joint regional balance')
         if after['coast_water_ng']-before['coast_water_ng']!=after['coast_rain_ng']-before['coast_rain_ng']+after['coast_in_ng']-before['coast_in_ng']-after['coast_out_ng']+before['coast_out_ng']:
             raise ArithmeticError('joint coastal water balance')
         if after['coast_solid_ng']+after['coast_solid_out_ng']!=before['coast_solid_ng']+before['coast_solid_out_ng']:
@@ -111,7 +121,9 @@ class JointModel:
         if kind=='advance':
             c,cr=self.coastal_step(s,c,req['dt_ns'])
         else:cr=None
-        closed,rr=self.regional(s)(closed,kind,dict(req,opening=pin(closed)))
+        if 'regional_open' in s and kind=='advance':
+            closed,rr=opened.advance(closed,req['dt_ns'],s['regional_open'])
+        else:closed,rr=self.regional(s)(closed,kind,dict(req,opening=pin(closed)))
         return self.finish(s,kind,c,closed,cr,rr)
 
 
@@ -120,6 +132,7 @@ def propose(ledger,expected,dt_ns,workers):
     old=ledger.verify(expected);s=old['state'];req=dict(opening=pin(s),dt_ns=dt_ns)
     c,closed,p=ledger.model.prepare(s,'advance',req)
     if (p['epoch'],p['tick'])!=(old['epoch'],old['tick']):raise ValueError('outer clock')
+    if 'regional_open' in s:raise ValueError('open region uses serial native commit')
     closed,rr,_,pids=advance_worker(ledger.model.regional(s),closed,old['seq'],old['epoch'],old['tick'],expected[-1],dt_ns,workers)
     c,cr=ledger.model.coastal_step(s,c,dt_ns)
     state,receipt=ledger.model.finish(s,'advance',c,closed,cr,rr)

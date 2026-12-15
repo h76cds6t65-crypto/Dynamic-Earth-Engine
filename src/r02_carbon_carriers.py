@@ -31,36 +31,41 @@ def take(c,stock,amount):
     return amount*c/stock if amount else F(0)
 
 
-def advect(c,log,b,p,*,cached=False):
+def advect(c,log,b,p,*,cached=False,exterior=None):
     """Simultaneous old-stock transport; signed face tags follow water and sediment."""
     history=[]
     for a,z,faces,_,_ in log:
         x,y=decode(a),decode(z);check(c,x,b,p)
         delta=[[F(0)]*2 for _ in c];used=[[F(0)]*2 for _ in c];flows=[];cache={}
-        for i,j,l,r in faces:
+        external=[F(0)]*2
+        for face_id,(i,j,l,r) in enumerate(faces):
             row=[]
             for k,d in enumerate((0,3)):
                 q=fraction(l[d])
                 if q!=fraction(r[d]):raise ValueError('sided carbon carrier')
                 if not q:t=F(0)
                 else:
-                    if j is None:raise ValueError('closed carbon boundary')
-                    donor=i if q>0 else j;stock=x[donor][d];amount=abs(q)
-                    if not 0<amount<=stock:raise ValueError('face donor budget')
-                    used[donor][k]+=amount
-                    if cached:
-                        key=(donor,k)
-                        if key not in cache:cache[key]=c[donor][k]/stock
-                        t=q*cache[key]
-                    else:t=take(c[donor][k],stock,amount)*(1 if q>0 else -1)
+                    if j is None and (exterior is None or face_id not in exterior):raise ValueError('closed carbon boundary')
+                    if j is None and q<0:
+                        t=q*exterior[face_id][k]
+                    else:
+                        donor=i if q>0 else j;stock=x[donor][d];amount=abs(q)
+                        if not 0<amount<=stock:raise ValueError('face donor budget')
+                        used[donor][k]+=amount
+                        if cached:
+                            key=(donor,k)
+                            if key not in cache:cache[key]=c[donor][k]/stock
+                            t=q*cache[key]
+                        else:t=take(c[donor][k],stock,amount)*(1 if q>0 else -1)
                 delta[i][k]-=t
                 if j is not None:delta[j][k]+=t
+                else:external[k]-=t
                 row.append(t)
             flows.append((i,j,*row))
         if any(v[d]>u[k] for v,u in zip(used,x) for d,k in enumerate((0,3))):raise ValueError('aggregate donor budget')
         n=tuple((r[0]+v[0],r[1]+v[1],r[2],r[3]) for r,v in zip(c,delta))
         check(n,y,b,p)
-        if tuple(map(sum,zip(*c)))!=tuple(map(sum,zip(*n))):raise ArithmeticError('transport carbon closure')
+        if tuple(v-u for u,v in zip(map(sum,zip(*c)),map(sum,zip(*n))))!=(*external,F(0),F(0)):raise ArithmeticError('transport carbon closure')
         history.append(tuple(flows));c=n
     return c,tuple(history)
 

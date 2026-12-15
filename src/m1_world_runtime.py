@@ -10,7 +10,7 @@ from src.m1_coast_durable import MAX_COMMAND
 import json
 
 
-def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=1):
+def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=1,regional_open=None):
     if (type(factor) is not int or factor not in (1,2,4)
             or type(step_ns) is not int or not 0<step_ns<=MAX_COMMAND or step_ns%2
             or type(target_ns) is not int or not 0<target_ns<2**63 or target_ns%step_ns):
@@ -24,20 +24,26 @@ def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=
         if step_ns>CAP:raise ValueError('coastal carbon microstep cap')
         result['coast_ratios']=coast_ratios
     if regional_ratio==2:result['regional_ratio']=2
+    if regional_open is not None:
+        if regional_ratio!=1:raise ValueError('open region synchronous only')
+        from src.m1_open_region import boundary
+        from src.r02_epoch_morph import unpack
+        pair,m,*_=unpack(closed['base']['physical']);boundary(pair,m,regional_open)
+        result['regional_open']=regional_open
     return result
 
 
 def validate_manifest(plan):
-    if type(plan) is not dict or set(plan)-{'coast_ratios','regional_ratio'}!={'schema','factor','closed','step_ns','target_ns','amr'}:
+    if type(plan) is not dict or set(plan)-{'coast_ratios','regional_ratio','regional_open'}!={'schema','factor','closed','step_ns','target_ns','amr'}:
         raise ValueError('manifest fields')
-    want=manifest(plan['factor'],plan['closed'],plan['step_ns'],plan['target_ns'],coast_ratios=plan.get('coast_ratios'),regional_ratio=plan.get('regional_ratio',1))
+    want=manifest(plan['factor'],plan['closed'],plan['step_ns'],plan['target_ns'],coast_ratios=plan.get('coast_ratios'),regional_ratio=plan.get('regional_ratio',1),regional_open=plan.get('regional_open'))
     if canonical(want)!=canonical(plan):raise ValueError('manifest identity')
     return want
 
 
 def open_world(path,plan):
     plan=validate_manifest(plan)
-    return Ledger(path,initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1)),JointModel())
+    return Ledger(path,initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open')),JointModel())
 
 
 def cursor(plan,head):
@@ -99,7 +105,7 @@ def recover_head(ledger,plan,saved,*,recover=False):
 
 def run(ledger,plan,saved,workers,*,max_events=32,recover=False):
     validate_manifest(plan)
-    if type(ledger.model) is not JointModel or ledger.initial!=initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1)):
+    if type(ledger.model) is not JointModel or ledger.initial!=initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open')):
         raise ValueError('world identity')
     if type(max_events) is not int or not 1<=max_events<=1000:
         raise ValueError('event budget')
@@ -114,6 +120,8 @@ def run(ledger,plan,saved,workers,*,max_events=32,recover=False):
                         events=counts,inventory=inventory(s))
         if kind=='remap':
             head=remap(ledger,head)
+        elif 'regional_open' in s:
+            head=ledger.commit(head,'advance',dict(opening=pin(s),dt_ns=plan['step_ns']))
         else:
             q,pids=propose(ledger,head,plan['step_ns'],workers)
             if len(pids)!=2:raise ValueError('world worker coverage')
