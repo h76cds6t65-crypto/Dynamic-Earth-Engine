@@ -8,6 +8,8 @@ on:
       - 'src/mixed_hydrostatic_candidate.py'
       - 'src/r02_*.py'
       - 'src/m1_candidate_runtime.py'
+      - 'src/m1_joint_authority.py'
+      - 'tools/experiment_m1_joint_authority.py'
       - 'tools/experiment_m1_candidate_runtime.py'
       - 'tests/test_m1_integration_*.py'
       - 'tools/experiment_r02_*.py'
@@ -20,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [prior, worker, coarsen, amr, carbon, shared]
+        suite: [prior, worker, coarsen, amr, carbon, shared, joint]
     env:
       PYTHONPATH: .
       PYTHONDONTWRITEBYTECODE: '1'
@@ -53,5 +55,6 @@ jobs:
               check carbon_carriers carbon_carriers_bounded 180s 1
               ;;
             shared) timeout 180s python3 tools/experiment_m1_candidate_runtime.py ;;
+            joint) timeout 240s python3 tools/experiment_m1_joint_authority.py ;;
             *) exit 2 ;;
           esac

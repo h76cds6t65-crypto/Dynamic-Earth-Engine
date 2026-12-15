@@ -1,0 +1,117 @@
+"""M1 synchronized two-domain authority candidate, not a spatial migration.
+
+Schema21 and closed AMR/carbon retain their own physical supports and stocks.
+No inter-domain flux, no coastal carbon, no production authority activation.
+"""
+from fractions import Fraction as F
+from src import m1_coast_durable as coast
+from src.r02_epoch_ledger import canonical, pin
+from src.r02_epoch_morph import unpack
+from src.r02_carbon_carriers import CarbonModel, physical, decode
+from src.r02_joint_checkpoint import wire
+from src.r02_epoch_morph_workers import Proposal, commit_proposal as commit_checked
+from src.m1_candidate_runtime import advance_worker
+
+MODEL='m1-joint-authority-v1'
+BOUNDARY='disjoint-support-no-exchange'
+
+
+def inventory(s):
+    """Separate native-unit balances, plus explicit exact SI mass views."""
+    c=s['coast']['coast'];p=physical(s['closed']['base'],s['closed']['mode'])
+    _,_,x,b,w,_=unpack(p)
+    cw,cs=coast.b.totals(c['cells'])
+    return dict(coast_water_ng=cw,coast_solid_ng=cs,
+        coast_rain_ng=c['rain'],coast_in_ng=c['sea_in'],
+        coast_out_ng=c['sea_out'],coast_solid_out_ng=c['solid_out'],
+        closed_water_m3=wire(sum(v[0] for v in x)+sum(w)),
+        closed_solid_kg=wire(sum(v[3] for v in x)+sum(b)),
+        closed_carbon_kg=wire(sum(map(sum,decode(s['closed']['carbon'])))),
+        coast_water_kg=wire(F(cw,coast.b.KG)),coast_solid_kg=wire(F(cs,coast.b.KG)))
+
+
+def context(c,s):
+    p=physical(s['base'],s['mode'])
+    return pin(dict(boundary=BOUNDARY,coast_config=c['config_hash'],closed_context=p['context']))
+
+
+def initial(factor,closed):
+    coast.check_sources()
+    c=coast.genesis(factor);setup=[]
+    for level in (5000,0):
+        cmd=coast.command(factor,'joint-setup-'+str(c['version']),c['version'],'sea_level',level_mm=level)
+        c,r=coast.apply('coordinator',cmd,c,factor);setup.append(r)
+    p=physical(closed['base'],closed['mode'])
+    if (p['epoch'],p['tick'])!=(0,0):raise ValueError('joint genesis clock')
+    CarbonModel().prepare(closed,dict(opening=pin(closed)))
+    return dict(model=MODEL,boundary=BOUNDARY,factor=factor,coast=c,closed=closed,
+        setup=setup,context=context(c,closed))
+
+
+class JointModel:
+    def __init__(self,*,cached=False):
+        coast.check_sources();self.closed=CarbonModel(cached=cached)
+
+    def prepare(self,s,kind,req):
+        if set(s)!={'model','boundary','factor','coast','closed','setup','context'} or s['model']!=MODEL or s['boundary']!=BOUNDARY:
+            raise ValueError('joint state identity')
+        if req.get('opening')!=pin(s):raise ValueError('stale joint opening')
+        c,closed=s['coast'],s['closed'];coast.verify(c,s['factor'])
+        p=physical(closed['base'],closed['mode'])
+        if p['tick']!=c['tick'] or s['context']!=context(c,closed):
+            raise ValueError('joint clock/context')
+        if kind=='advance':
+            dt=req.get('dt_ns')
+            if set(req)!={'opening','dt_ns'} or type(dt) is not int or not 0<dt<=coast.MAX_COMMAND or dt%2:
+                raise ValueError('joint window')
+        elif kind!='remap' or set(req)!={'opening'} or closed['mode']!='amr':
+            raise ValueError('joint remap request')
+        return c,closed,p
+
+    def coastal_step(self,s,c,dt):
+        cmd=coast.command(s['factor'],'joint-step-'+str(c['version']),c['version'],'step',to=c['tick']+dt)
+        return coast.apply('coordinator',cmd,c,s['factor'])
+
+    def finish(self,s,kind,c,closed,cr,rr):
+        out=dict(s,coast=c,closed=closed,context=context(c,closed))
+        p=physical(closed['base'],closed['mode'])
+        coast.verify(c,s['factor'])
+        if p['tick']!=c['tick']:raise ValueError('joint closing clock')
+        before,after=inventory(s),inventory(out)
+        for k in ('closed_water_m3','closed_solid_kg','closed_carbon_kg'):
+            if before[k]!=after[k]:raise ArithmeticError('joint closed balance')
+        if after['coast_water_ng']-before['coast_water_ng']!=after['coast_rain_ng']-before['coast_rain_ng']+after['coast_in_ng']-before['coast_in_ng']-after['coast_out_ng']+before['coast_out_ng']:
+            raise ArithmeticError('joint coastal water balance')
+        if after['coast_solid_ng']+after['coast_solid_out_ng']!=before['coast_solid_ng']+before['coast_solid_out_ng']:
+            raise ArithmeticError('joint coastal solid balance')
+        return out,dict(coast=cr,closed=rr,opening=before,closing=after,boundary=BOUNDARY)
+
+    def __call__(self,s,kind,req):
+        c,closed,p=self.prepare(s,kind,req)
+        if kind=='advance':
+            c,cr=self.coastal_step(s,c,req['dt_ns'])
+        else:cr=None
+        closed,rr=self.closed(closed,kind,dict(req,opening=pin(closed)))
+        return self.finish(s,kind,c,closed,cr,rr)
+
+
+def propose(ledger,expected,dt_ns,workers):
+    if type(ledger.model) is not JointModel:raise ValueError('joint model')
+    old=ledger.verify(expected);s=old['state'];req=dict(opening=pin(s),dt_ns=dt_ns)
+    c,closed,p=ledger.model.prepare(s,'advance',req)
+    if (p['epoch'],p['tick'])!=(old['epoch'],old['tick']):raise ValueError('outer clock')
+    closed,rr,_,pids=advance_worker(ledger.model.closed,closed,old['seq'],old['epoch'],old['tick'],expected[-1],dt_ns,workers)
+    c,cr=ledger.model.coastal_step(s,c,dt_ns)
+    state,receipt=ledger.model.finish(s,'advance',c,closed,cr,rr)
+    return Proposal(expected,pin(s),s['context'],dt_ns,canonical(state),canonical(receipt)),pids
+
+
+def commit_proposal(ledger,expected,proposal,*,crash=None):
+    if type(ledger.model) is not JointModel:raise ValueError('joint model')
+    return commit_checked(ledger,expected,proposal,crash=crash)
+
+
+def remap(ledger,expected):
+    if type(ledger.model) is not JointModel:raise ValueError('joint model')
+    old=ledger.verify(expected)
+    return ledger.commit(expected,'remap',dict(opening=pin(old['state'])))
