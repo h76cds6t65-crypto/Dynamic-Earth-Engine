@@ -1,0 +1,1 @@
+{"median_ratio": 0.9457325598834072, "pairs_ns": [[38756428, 39902157], [39924780, 37676469], [37026659, 35017317], [36674727, 36453825], [55952982, 38540743], [37893156, 35670473], [40285815, 53378107]], "scope": "two actual 3:2 closed hydraulic histories, two tag passes per side; no source, solver, remap or persistence", "traced_peak_bytes": [164672, 168864], "wins": 5}
