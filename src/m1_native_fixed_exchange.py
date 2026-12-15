@@ -58,8 +58,8 @@ def initial(joint):
         v=cell_view(cell,area);k='native:'+cell['id'];rows[k]=(fraction(v['water']),*map(fraction,v['momentum']),fraction(v['suspended']))
         static[k]=dict(height=v['height'],pore=v['pore'],bed=wire(sum(fraction(q) for _,q in v['active']+v['substrate'])),datum=v['datum'],active=v['active'],substrate=v['substrate'],target=v['target'],capacity=v['capacity'])
         tags[k]=tuple(q/F(10**12) for q in t)
-    for k,u,bed,pore,datum,t in zip(m.keys,x,b,p,d,decode(s['carbon']),strict=True):
-        rows[k]=u;static[k]=dict(height=wire(datum+bed/(1600*F(m.areas[m.keys.index(k)]))),pore=wire(pore),bed=wire(bed),datum=wire(datum));tags[k]=t
+    for k,a,u,bed,pore,datum,t in zip(m.keys,m.areas,x,b,p,d,decode(s['carbon']),strict=True):
+        rows[k]=u;static[k]=dict(height=wire(datum+bed/(1600*F(a))),pore=wire(pore),bed=wire(bed),datum=wire(datum));tags[k]=t
     if set(rows)!=set(mesh.keys):raise ValueError('migration coverage')
     out=dict(model=MODEL,factor=f,patches=[patch_wire(v) for v in pair],interface=cfg,support=g,
         static=[static[k] for k in mesh.keys],stocks=wire(tuple(rows[k] for k in mesh.keys)),carbon=wire(tuple(tags[k] for k in mesh.keys)),tick=0,epoch=0,
@@ -83,12 +83,15 @@ def prepared(s):
     ctx=Context(m,prepare(m,tuple(k.split(':')[0] for k in m.keys)),z,0,seams,s['context'])
     return ctx,x,b,p,c
 
-def inventory(s):
-    ctx,x,b,p,c=prepared(s)
+def inventory_rows(x,b,p,c):
     return dict(water_m3=wire(sum(v[0] for v in x)+sum(p)),solid_kg=wire(sum(v[3] for v in x)+sum(b)),carbon_kg=wire(sum(map(sum,c))),
         momentum_per_density=wire(tuple(sum(v[i] for v in x) for i in (1,2))))
 
-def advance(s,kind,req,*,workers=None,opening=None):
+def inventory(s):
+    _,x,b,p,c=prepared(s)
+    return inventory_rows(x,b,p,c)
+
+def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True):
     if kind!='advance' or set(req)!={'opening','dt_ns'} or req['opening']!=pin(s):raise ValueError('fixed advance only')
     dt=req['dt_ns']
     if type(dt) is not int or not 0<dt<=1000000 or dt%2:raise ValueError('fixed sync window')
@@ -101,7 +104,10 @@ def advance(s,kind,req,*,workers=None,opening=None):
     audit=audit_partitions(m,log,ctx.plan)
     tags,flows=advect(c,wire(log),b,p)
     out=dict(s,stocks=wire(y),carbon=wire(tags),tick=s['tick']+dt)
-    before,after=inventory(s),inventory(out)
+    if type(reuse_prepared) is not bool:raise ValueError('preparation flag')
+    # Both output arrays were already checked by the shared FV/advect stages;
+    # static bed and topology are unchanged. Keep a full re-preparation control.
+    before,after=(inventory_rows(x,b,p,c),inventory_rows(y,b,p,tags)) if reuse_prepared else (inventory(s),inventory(out))
     for k in ('water_m3','solid_kg','carbon_kg'):
         if before[k]!=after[k]:raise ArithmeticError('combined fixed inventory')
     rows=[]

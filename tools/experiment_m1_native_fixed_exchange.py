@@ -14,7 +14,10 @@ from src.r02_epoch_physics import fraction
 from src.r02_epoch_ledger import token
 from src.m1_world_runtime import manifest,open_world,cursor,run
 from src.m1_joint_authority import propose,commit_proposal
-from src.m1_native_fixed_exchange import prepared
+from src.m1_native_fixed_exchange import prepared,advance
+from src.r02_epoch_ledger import pin
+from statistics import median
+from time import perf_counter
 from tools.experiment_m1_native_interface import pair_for,CFG
 from tools.experiment_r02_amr_policy import config
 from tools.experiment_r02_carbon_carriers import tags
@@ -29,12 +32,20 @@ def fixture(stage):
 
 def science():
     counts=dict(cases=0,advances=0,native_to_amr=0,amr_to_native=0,sediment=0,carbon=0,forgeries=0,reopens=0,guards=0)
-    heads=[]
+    heads=[];measurements=[]
     with tempfile.TemporaryDirectory() as tmp:
         for i,stage in enumerate((F(9,2),F(6))):
             closed=fixture(stage);plan=manifest(1,closed,DT,2*DT,native_interface=CFG,fixed_native_exchange=True,coast_ratios=wire((F(1,100),)*4))
             serial=open_world(Path(tmp)/f's{i}.db',plan);start=cursor(plan,token(serial.genesis()));s0=serial.genesis()['state']
             assert 'coast' not in s0 and 'closed' not in s0
+            if i==0:
+                req=dict(opening=pin(s0),dt_ns=DT)
+                for k in range(5):
+                    elapsed={};results={}
+                    for flag in ((False,True) if k%2==0 else (True,False)):
+                        t0=perf_counter();results[flag]=advance(s0,'advance',req,reuse_prepared=flag);elapsed[flag]=perf_counter()-t0
+                    assert results[False]==results[True]
+                    measurements.append((elapsed[False],elapsed[True]))
             result=run(serial,plan,start,None,max_events=4);body=serial.verify(tuple(result['cursor']['head']))
             assert result['status']=='COMPLETE' and body['state']['static']==s0['static']
             for raw, in serial.db.execute('SELECT body FROM epoch_events WHERE seq>0 ORDER BY seq'):
@@ -59,5 +70,6 @@ def science():
         counts['guards']+=reject(lambda:manifest(1,closed,DT,DT,fixed_native_exchange=True))
         counts['guards']+=reject(lambda:manifest(1,closed,DT,DT,native_interface=CFG,fixed_native_exchange=True,regional_ratio=2))
     assert counts['advances']==4 and all(counts[k]>0 for k in ('native_to_amr','amr_to_native','sediment','carbon')),counts
+    print(json.dumps(dict(benchmark='same trusted fixed-window output, redundant geometry and inventory preparation only',pairs=len(measurements),baseline_median_s=median(a for a,b in measurements),reuse_median_s=median(b for a,b in measurements),faster_pairs=sum(b<a for a,b in measurements)),sort_keys=True))
     return dict(counts=counts,heads=heads,scope='fixed bed real shared native-grid AMR flux; three spawn owners and serial exact replay')
 if __name__=='__main__':print(json.dumps(science(),sort_keys=True))
