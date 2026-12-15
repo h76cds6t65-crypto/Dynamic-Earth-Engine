@@ -1,5 +1,11 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-15｜M1-I02 集中整合：E017/E018 實際物理補丁接通（局部通過）
+
+固定整合提交 [1dd6764342d6](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/1dd6764342d632b09ee23f5e643f7a42a1aece5a)，dev/m1-integration，[報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/1dd6764342d632b09ee23f5e643f7a42a1aece5a/docs/m1_integration_i02_review.md)。VERIFIED_OFFLINE_SELECTIVE_PHYSICAL_INTEGRATION。由R01 9b2547e7d1c1選擇性移植三物理/橋接模組及既有測試/證據，舊E018入口保留，精確庫存接E017重映射與跨epoch時鐘。四封存外SHA吻合，直接依賴及原E018 blob核對；5移植檔+新回歸測試遠端blob吻合。原生6案48續跑步、90混合窗口、6細化、24精確全域稽核、18過期拒絕、6分段一致，原R01結果重現；原E017/E018 3測試+新整合回歸1測試PASS。無新獨立研究，避免浮點回轉遺失，原audit index NOT_ADOPTED保留，不宣稱整體加速。仍限封閉全濕平床單次細化，無持久權威/碳/開域/粗化/正式E017/E018通過。海岸610/360/250ms不變，完整原生海岸依賴恢復及1s續跑待辦；不因單一障礙停止其他整合。下一步優先既有R02床沙/孔水/動床候選的必要依賴小批接入共同分支，再接帳本、AMR、必要碳；海岸正式gate並行恢復。不動M34/LATEST/main/runtime/CSV，原15.7249046% FAIL、10%及strict shrink不降，331E/13PLAY NOT_RUN/E299 BLOCKED保留。
+
+使用者核准持續整合原則：暫行70%整合/20%整體測試與優化/10%直接解障研究；三輪無實質突破即保留紀錄轉向，已驗且條件未變不反覆研究，不以單項完美或文件數量代替整體進展，先整合再修補優化，每輪遠端回讀並如實列出實際合併、接通及仍未通過的項目。此原則優先於歷史研究排程。
+
 ## 2026-12-15｜M1 集中整合 I01：原海岸候選恢復、補丁祖先稽核
 
 固定整合提交 [0d34a1e96633](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/0d34a1e9663393af6e15f5fef67f1555675c840c)，分支 dev/m1-integration，[報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/0d34a1e9663393af6e15f5fef67f1555675c840c/docs/m1_integration_i01_review.md)。VERIFIED_OFFLINE_PINNED_STRUCTURAL_RECOVERY_ONLY。以原海岸候選507eb74255e9為整合基底，保留回滾及R02-25研究來源。三封存外SHA吻合、v4內16檔、兩delta原工具復原27/32檔，三DB pin一致。新唯讀preflight兩次報告逐字同SHA256 54ceb79d90ccd727e9029bd3bcc8080e30cae20581d8f99f7f296a11c4fc2e25；完整SQLite integrity/外鍵、原1220步收據鏈/outbox/head/時鐘及251共同樣本核對，錯factor與改一byte副本拒絕；新程式遠端blob同本地。610/360/250ms不變，共同250ms出口51.817563258404/143.270208107209/295.969093621647kg、51.5928%、strict shrink false；完整1s及獨立全物理回放NOT_RUN。Git比較R02-25為原海岸基底後裔，221 ahead/0 behind，返回261路徑（255新增/6修改）；4核心海岸工具blob相同，避免盲目合併全歷史，六修改模組先審依賴/回歸。M226及public overlay外SHA核對、尚未重建全原生；git DNS失敗，物理worker源碼恢復待辦。本輪無新物理步、無新物理補丁合併、無加速聲稱。下一步恢復固定原生source及schema21依賴，從已核對R8三DB分段續跑原1s；必要時用固定來源公開傳輸，不重複失敗DNS或開無關研究。原10%/strict shrink與全部正式狀態、歷史FAIL不改，M1 15.7249046% FAIL，M34/LATEST/main/runtime/CSV不動。
