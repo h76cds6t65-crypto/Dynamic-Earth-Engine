@@ -68,9 +68,9 @@ def advance_partitioned(mesh,x,dt,steps,bed,plan,*,indexed=True):
     return _subcycle(mesh,x,dt,steps,1,tuple(map(float,bed)),bed_rate_fn=provider)
 
 
-def audit_partitions(mesh,log,plan):
+def audit_partitions(mesh,log,plan,*,boundary=None):
     validate(mesh,plan)
-    wall,bed,local=audit_sided(mesh,log)
+    wall,bed,local,*_=audit_sided(mesh,log,boundary=boundary)
     owners=plan.owners;keys=tuple(sorted(set(owners)));checks=seams=positive=negative=mixed=0
     for a,b,rs,_,_ in log:
         actual={k:[F(0)]*4 for k in keys};expected={k:[F(0)]*4 for k in keys}
@@ -88,6 +88,6 @@ def audit_partitions(mesh,log,plan):
                 for d in range(4):expected[k][d]-=l[d];expected[owners[j]][d]+=r[d]
         if actual!=expected:raise ArithmeticError('partition closure')
         for d in range(4):
-            if sum(v[d] for v in actual.values()) != (sum(r[d]-l[d] if j is not None else -l[d] for i,j,l,r in rs) if d in (1,2) else 0):raise ArithmeticError('global closure')
+            if sum(v[d] for v in actual.values()) != (sum(r[d]-l[d] if j is not None else -l[d] for i,j,l,r in rs) if d in (1,2) else sum(-l[d] for k,(i,j,l,r) in enumerate(rs) if j is None and boundary is not None and k in boundary)):raise ArithmeticError('global closure')
         checks+=4*len(keys)+4
     return dict(local=local,partition_global=checks,seams=seams,mixed=mixed,positive=positive,negative=negative)

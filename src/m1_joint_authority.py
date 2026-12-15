@@ -132,8 +132,12 @@ def propose(ledger,expected,dt_ns,workers):
     old=ledger.verify(expected);s=old['state'];req=dict(opening=pin(s),dt_ns=dt_ns)
     c,closed,p=ledger.model.prepare(s,'advance',req)
     if (p['epoch'],p['tick'])!=(old['epoch'],old['tick']):raise ValueError('outer clock')
-    if 'regional_open' in s:raise ValueError('open region uses serial native commit')
-    closed,rr,_,pids=advance_worker(ledger.model.regional(s),closed,old['seq'],old['epoch'],old['tick'],expected[-1],dt_ns,workers)
+    if 'regional_open' in s:
+        if workers is None:raise ValueError('open region worker coverage')
+        pids=set();opening=(p['context'],p['epoch'],old['seq'],old['tick'],expected[-1])
+        closed,rr=opened.advance(closed,dt_ns,s['regional_open'],workers=workers,opening=opening,worker_pids=pids)
+    else:
+        closed,rr,_,pids=advance_worker(ledger.model.regional(s),closed,old['seq'],old['epoch'],old['tick'],expected[-1],dt_ns,workers)
     c,cr=ledger.model.coastal_step(s,c,dt_ns)
     state,receipt=ledger.model.finish(s,'advance',c,closed,cr,rr)
     return Proposal(expected,pin(s),s['context'],dt_ns,canonical(state),canonical(receipt)),pids

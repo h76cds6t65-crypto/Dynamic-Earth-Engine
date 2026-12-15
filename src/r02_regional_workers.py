@@ -4,7 +4,7 @@ from math import fsum,isfinite
 import os
 from src.m0 import canonical,digest
 from src.r02_joint_checkpoint import wire,Proposal
-from src.e018_subcycle import exact_receipt,finish_exact,hydro
+from src.e018_subcycle import exact_receipt,finish_exact,hydro,validate_boundary,ghost_states
 from src.mixed_flux_candidate import _state
 from src.mixed_exchange_candidate import ghost
 from src.mixed_hydrostatic_candidate import face_flux
@@ -17,16 +17,18 @@ def layout(c):
                   tuple(k for k,(i,j,_,_) in enumerate(m.faces) if owners[i]==o or (j is not None and owners[j]==o))) for o,ids in c.plan.groups)
 
 
-def evaluate(token,owner,faces,stocks,areas,bed,dt,primitives=None):
+def evaluate(token,owner,faces,stocks,areas,bed,dt,primitives=None,exterior=None):
     p={i:tuple(_state(tuple(float(v/F(areas[i])) for v in x[:3]))) for i,x in stocks.items()}
     if primitives is not None:
         if set(primitives)!=set(stocks):raise ValueError('primitive coverage')
         p={i:tuple(_state(v)) for i,v in primitives.items()}
+    exterior={} if exterior is None else exterior
+    if set(exterior)-{k for k,(_,j,_,_) in faces if j is None}:raise ValueError('worker exterior coverage')
     out=[]
     for k,(i,j,L,f) in faces:
-        l=p[i];r=p[j] if j is not None else ghost(l,f)
+        l=p[i];r=p[j] if j is not None else (exterior[k][0] if k in exterior else ghost(l,f))
         left,right,s=face_flux(l,r,bed[i],bed[j] if j is not None else bed[i],f,9.81)
-        a,b,_=exact_receipt(stocks,i,j,L,left,right,dt)
+        a,b,_=exact_receipt(stocks,i,j,L,left,right,dt,exterior[k][1] if k in exterior else None)
         out.append((k,(i,j,a,b),L*s))
     return token,owner,tuple(out),os.getpid()
 
@@ -56,7 +58,7 @@ def accept(result,token,owner):
     return result[2]
 
 
-def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None,ratio=1):
+def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None,ratio=1,boundary=None):
     if type(start) is not int or start<0 or type(dt_ns) is not int or dt_ns<=0 or type(steps) is not int or steps<=0:raise ValueError('clock')
     if opening is not None and (type(opening) is not tuple or len(opening)!=5 or opening[:2]!=(c.identity,c.epoch) or opening[3]!=start):raise ValueError('opening identity')
     m=c.mesh;groups=layout(c);dt=F(dt_ns,10**9);log=[];pids=set()
@@ -64,6 +66,12 @@ def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None,ratio=1):
     if type(ratio) is not int or ratio not in (1,2) or steps%ratio:raise ValueError('regional ratio')
     fine=tuple('/t' in k for k in m.keys)
     if ratio==2 and (not any(fine) or all(fine) or any(not row[0] for row in x)):raise ValueError('multirate fully wet mixed support')
+    exterior={}
+    if boundary is not None:
+        if ratio!=1:raise ValueError('open regional ratio')
+        validate_boundary(m,boundary)
+        ghosts=ghost_states(m,c.bed,boundary)
+        exterior={k:(ghosts[k],v[1]) for k,v in boundary.items()}
     p=hydro(m,x) if ratio==2 else None
     def tasks(fn,args):
         if workers is None:return [fn(*a) for a in args]
@@ -71,10 +79,11 @@ def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None,ratio=1):
         return [f.result(timeout=15) for f in fs]
     for step in range(steps):
         t=start+step*dt_ns;token=(c.identity,c.epoch,t,t+dt_ns,opening,digest(wire(x)),'flux');args=[]
+        if boundary is not None:token=token[:-1]+(digest(wire(tuple(sorted(boundary.items())))),token[-1])
         for o,cells,ids,_ in groups:
             faces=tuple((k,m.faces[k]) for k in ids)
             needed=set(cells)|{j for _,(_,j,_,_) in faces if j is not None}
-            args.append((token,o,faces,{i:x[i] for i in needed},{i:m.areas[i] for i in needed},{i:float(c.bed[i]) for i in needed},dt)+(({i:p[i] for i in needed},) if ratio==2 else ()))
+            args.append((token,o,faces,{i:x[i] for i in needed},{i:m.areas[i] for i in needed},{i:float(c.bed[i]) for i in needed},dt)+(({i:p[i] for i in needed},) if ratio==2 else ((None,{k:exterior[k] for k in ids if k in exterior}) if boundary is not None else ())))
         receipts=[None]*len(m.faces);speeds=[[] for _ in x]
         for (o,_,ids,_),result in zip(groups,tasks(evaluate,args),strict=True):
             rows=accept(result,token,o);pids.add(result[3])
@@ -99,7 +108,7 @@ def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None,ratio=1):
             p=tuple(v if f or (step+1)%ratio==0 else old for f,v,old in zip(fine,q,p))
         else:p=q
         log.append((x,new,receipts,p,cfl));x=new
-    log=tuple(log);audit_partitions(m,log,c.plan)
+    log=tuple(log);audit_partitions(m,log,c.plan,boundary=boundary)
     return (x,log),pids
 
 

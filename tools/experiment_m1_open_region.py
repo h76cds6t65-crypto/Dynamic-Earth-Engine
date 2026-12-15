@@ -1,6 +1,7 @@
 """Actual open mixed-grid coastal candidate in the existing M1 world ledger."""
 from fractions import Fraction as F
-import tempfile,json
+import tempfile,json,os
+from dataclasses import replace
 from pathlib import Path
 from src.r02_epoch_morph import state_for,unpack
 from src.r02_amr_policy import initial as amr_initial
@@ -10,6 +11,9 @@ from src.r02_epoch_physics import fraction
 from src.r02_epoch_ledger import token
 from src.m1_world_runtime import manifest,open_world,cursor,run
 from src.m1_open_region import boundary
+from src.m1_joint_authority import propose,commit_proposal
+from tools.experiment_r02_epoch_workers import pools,FailOnce
+from concurrent.futures.process import BrokenProcessPool
 from tools.experiment_r02_coarsen_screen import compatible
 from tools.experiment_r02_amr_policy import config
 from tools.experiment_r02_carbon_carriers import tags
@@ -17,7 +21,7 @@ from tools.experiment_r02_epoch_morph import DT,reject
 
 
 def science():
-    counts=dict(advances=0,remaps=0,seam_water=0,seam_sediment=0,seam_carbon=0,exterior_water=0,exterior_sediment=0,exterior_carbon=0,reopens=0,guards=0)
+    counts=dict(advances=0,remaps=0,seam_water=0,seam_sediment=0,seam_carbon=0,exterior_water=0,exterior_sediment=0,exterior_carbon=0,reopens=0,guards=0,worker_proposals=0,worker_exits=0,forgeries=0)
     pair,m,x,b,p,d=next(iter(compatible()))
     # Give wet cells sediment and tag all four carriers. Exterior is B's
     # outer side, not a guessed outlet from the native coastal reference.
@@ -54,9 +58,35 @@ def science():
         end=run(direct,plan,cursor(plan,token(direct.genesis())),None,max_events=8)
         assert end['cursor']==final['cursor'] and end['inventory']==final['inventory']
         direct.close()
+        # Actual worker proposals must reproduce the entire prior serial history.
+        parallel=open_world(Path(tmp)/'parallel.db',plan)
+        genesis=token(parallel.genesis());before=Path(tmp,'parallel.db').read_bytes()
+        with pools() as workers:
+            q,pids=propose(parallel,genesis,DT,workers)
+            assert len(pids)==2 and os.getpid() not in pids
+            counts['worker_proposals']+=1
+            counts['forgeries']+=reject(lambda:commit_proposal(parallel,genesis,replace(q,receipt='{}')))
+            assert Path(tmp,'parallel.db').read_bytes()==before
+        with pools() as broken:
+            bad=dict(broken);bad['A']=FailOnce(broken['A'],'evaluate')
+            try:propose(parallel,genesis,DT,bad)
+            except BrokenProcessPool:counts['worker_exits']+=1
+            else:raise AssertionError('worker exit not detected')
+        assert Path(tmp,'parallel.db').read_bytes()==before
+        with pools() as workers:
+            again,newpids=propose(parallel,genesis,DT,workers)
+            assert q==again and len(newpids)==2 and not pids.intersection(newpids)
+            counts['worker_proposals']+=1
+            h=commit_proposal(parallel,genesis,again)
+            assert list(h)==first['cursor']['head']
+            result=run(parallel,plan,start,workers,recover=True,max_events=8)
+            assert result['cursor']==final['cursor'] and result['inventory']==final['inventory']
+            assert parallel.verify(tuple(result['cursor']['head']))==body
+        parallel.close()
+        assert result['cursor']['head'][-1]=='c87fb2f7bad544dc0d204ad13f4d2b30e2666776c0c4b0b14c6eb9f33e9f24f2'
     assert counts['advances']==2 and counts['remaps']>0,counts
     assert all(counts[k]>0 for k in ('seam_water','seam_sediment','seam_carbon','exterior_water','exterior_sediment','exterior_carbon')),counts
-    return dict(counts=counts,head=final['cursor']['head'],scope='serial open adjacent mixed support; native coast remains disjoint')
+    return dict(counts=counts,head=final['cursor']['head'],scope='serial and real spawn open adjacent mixed support; native coast remains disjoint')
 
 
 if __name__=='__main__':print(json.dumps(science(),sort_keys=True))

@@ -89,15 +89,15 @@ def advance_wetdry(mesh,x,bed,pore,datum,dt,*,material=Material(),cached=True,re
     return _advance(mesh,x,bed,pore,datum,dt,material,cached,True,reuse_geometry)
 
 
-def advance_open(mesh,x,bed,pore,datum,dt,boundary,*,material=Material(),cached=True,cached_boundary=False):
+def advance_open(mesh,x,bed,pore,datum,dt,boundary,*,material=Material(),cached=True,cached_boundary=False,hydraulic=None):
     """Prescribed exterior stage with sequential bed and pore feedback."""
     validate_boundary(mesh,boundary)
-    return _advance(mesh,x,bed,pore,datum,dt,material,cached,True,False,boundary=dict(boundary),cached_boundary=cached_boundary)
+    return _advance(mesh,x,bed,pore,datum,dt,material,cached,True,False,boundary=dict(boundary),cached_boundary=cached_boundary,hydraulic=hydraulic)
 
 
 def _advance(mesh,x,bed,pore,datum,dt,material,cached,wetdry,reuse_geometry,*,boundary=None,cached_boundary=False,hydraulic=None):
-    if hydraulic is not None and (boundary is not None or not wetdry):
-        raise ValueError('custom hydraulic provider requires closed synchronous wetdry')
+    if hydraulic is not None and not wetdry:
+        raise ValueError('custom hydraulic provider requires synchronous wetdry')
     g0=bed_geometry(mesh,bed,datum,cached=cached)
     if len(pore)!=len(bed) or any(type(p) is not F or not 0<=p<=g[1] for p,g in zip(pore,g0)):
         raise ValueError('initial pore stock')
@@ -110,7 +110,10 @@ def _advance(mesh,x,bed,pore,datum,dt,material,cached,wetdry,reuse_geometry,*,bo
         wall,force,checks=audit_sided(mesh,log)
         net=gross=(F(0),)*4
     else:
-        moved,log=subcycle_open(mesh,x,dt,2,z0,boundary,cached_boundary=cached_boundary)
+        moved,log=(subcycle_open(mesh,x,dt,2,z0,boundary,cached_boundary=cached_boundary)
+                   if hydraulic is None else hydraulic(mesh,x,dt,z0))
+        if hydraulic is not None and (len(log)!=2 or log[0][0]!=tuple(tuple(row) for row in x) or log[-1][1]!=moved):
+            raise ValueError('hydraulic window identity')
         wall,force,checks,net,gross=audit_sided(mesh,log,boundary=boundary)
         if gross[0]-gross[1]!=net[0] or gross[2]-gross[3]!=net[3]:raise ArithmeticError('open gross closure')
     y,b,rec,decisions,_,_=source(mesh,moved,bed,2*dt,material=material,cached=cached,wetdry=wetdry)

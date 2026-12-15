@@ -120,7 +120,7 @@ def run(ledger,plan,saved,workers,*,max_events=32,recover=False):
                         events=counts,inventory=inventory(s))
         if kind=='remap':
             head=remap(ledger,head)
-        elif 'regional_open' in s:
+        elif 'regional_open' in s and workers is None:
             head=ledger.commit(head,'advance',dict(opening=pin(s),dt_ns=plan['step_ns']))
         else:
             q,pids=propose(ledger,head,plan['step_ns'],workers)

@@ -11,6 +11,7 @@ from src.r02_nonflat_feedback import advance_open
 from src.r02_joint_checkpoint import wire,context
 from src.r02_carbon_carriers import CarbonModel,advect,exchange,decode
 from src.r02_stitched_morph import audit_regions
+from src.r02_regional_workers import advance as regional_advance
 from src.r02_epoch_ledger import pin
 
 
@@ -36,13 +37,22 @@ def boundary(pair,m,config):
     return faces,{i:(diss,solid) for i in faces}
 
 
-def advance(s,dt_ns,config):
+def advance(s,dt_ns,config,*,workers=None,opening=None,worker_pids=None):
     model=CarbonModel();prepared=model.prepare(s,dict(opening=pin(s)))
     mode,base,old,pair,m,x,b,p,d,c=prepared
     if mode!='amr' or type(dt_ns) is not int or dt_ns<=0 or dt_ns%2 or old['tick']+dt_ns>=2**63:
         raise ValueError('open AMR window')
     faces,exterior=boundary(pair,m,config)
-    r=advance_open(m,x,b,p,d,F(dt_ns,2*10**9),faces)
+    hydraulic=None
+    if workers is not None:
+        if opening is None or worker_pids is None:raise ValueError('open worker context')
+        def hydraulic(mesh,stocks,step,heights):
+            ctx=context(*pair,heights,old['epoch'])
+            if mesh!=ctx.mesh or step!=F(dt_ns,2*10**9) or set(workers)!=set(ctx.plan.owners):raise ValueError('open worker coverage')
+            result,ids=regional_advance(ctx,stocks,dt_ns//2,2,start=old['tick'],workers=workers,opening=opening,boundary=faces)
+            worker_pids.update(ids)
+            return result
+    r=advance_open(m,x,b,p,d,F(dt_ns,2*10**9),faces,hydraulic=hydraulic)
     raw=encode(r);ctx=context(*pair,r[6],old['epoch'])
     audit=audit_regions(ctx,(x,b,p),r[:13])
     a,flows=advect(c,raw[3],b,p,exterior=exterior)
