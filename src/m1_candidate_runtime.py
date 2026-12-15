@@ -31,7 +31,7 @@ def advance_worker(model,s,seq,epoch,tick,head,dt_ns,workers):
         raise ValueError('worker context')
     opening=(phys['context'],phys['epoch'],seq,tick,head)
     result,audit,pids=advance(pair,m,x,b,p,d,F(dt_ns,2*10**9),
-        tick=phys['tick'],workers=workers,epoch=phys['epoch'],opening=opening)
+        tick=phys['tick'],workers=workers,epoch=phys['epoch'],opening=opening,ratio=model.ratio)
     nxt=state_for(pair,phys['epoch'],phys['tick']+dt_ns,*result[:3],d)
     receipt=dict(physical=encode(result),audit=audit,start=phys['tick'],
         end=phys['tick']+dt_ns,epoch=phys['epoch'],context=phys['context'])

@@ -40,7 +40,8 @@ def context(c,s):
     return pin(dict(boundary=BOUNDARY,coast_config=c['config_hash'],closed_context=p['context']))
 
 
-def initial(factor,closed,coast_ratios=None):
+def initial(factor,closed,coast_ratios=None,regional_ratio=1):
+    if type(regional_ratio) is not int or regional_ratio not in (1,2):raise ValueError('regional ratio')
     coast.check_sources()
     c=coast.genesis(factor);setup=[]
     for level in (5000,0):
@@ -52,16 +53,21 @@ def initial(factor,closed,coast_ratios=None):
     result=dict(model=MODEL,boundary=BOUNDARY,factor=factor,coast=c,closed=closed,
         setup=setup,context=context(c,closed))
     if coast_ratios is not None:result['coast_carbon']=carbon.initial(c['coast'],coast_ratios)
+    if regional_ratio==2:result['regional_ratio']=2
     return result
 
 
 class JointModel:
     def __init__(self,*,cached=False):
-        coast.check_sources();self.closed=CarbonModel(cached=cached)
+        coast.check_sources();self.closed=CarbonModel(cached=cached);self.multirate=CarbonModel(cached=cached,ratio=2)
+
+    def regional(self,s):
+        return self.multirate if s.get('regional_ratio',1)==2 else self.closed
 
     def prepare(self,s,kind,req):
-        if set(s)-{'coast_carbon'}!={'model','boundary','factor','coast','closed','setup','context'} or s['model']!=MODEL or s['boundary']!=BOUNDARY:
+        if set(s)-{'coast_carbon','regional_ratio'}!={'model','boundary','factor','coast','closed','setup','context'} or s['model']!=MODEL or s['boundary']!=BOUNDARY:
             raise ValueError('joint state identity')
+        if 'regional_ratio' in s and (type(s['regional_ratio']) is not int or s['regional_ratio']!=2):raise ValueError('regional ratio')
         if req.get('opening')!=pin(s):raise ValueError('stale joint opening')
         c,closed=s['coast'],s['closed'];coast.verify(c,s['factor'])
         if 'coast_carbon' in s:carbon.validate(c['coast'],s['coast_carbon'])
@@ -105,7 +111,7 @@ class JointModel:
         if kind=='advance':
             c,cr=self.coastal_step(s,c,req['dt_ns'])
         else:cr=None
-        closed,rr=self.closed(closed,kind,dict(req,opening=pin(closed)))
+        closed,rr=self.regional(s)(closed,kind,dict(req,opening=pin(closed)))
         return self.finish(s,kind,c,closed,cr,rr)
 
 
@@ -114,7 +120,7 @@ def propose(ledger,expected,dt_ns,workers):
     old=ledger.verify(expected);s=old['state'];req=dict(opening=pin(s),dt_ns=dt_ns)
     c,closed,p=ledger.model.prepare(s,'advance',req)
     if (p['epoch'],p['tick'])!=(old['epoch'],old['tick']):raise ValueError('outer clock')
-    closed,rr,_,pids=advance_worker(ledger.model.closed,closed,old['seq'],old['epoch'],old['tick'],expected[-1],dt_ns,workers)
+    closed,rr,_,pids=advance_worker(ledger.model.regional(s),closed,old['seq'],old['epoch'],old['tick'],expected[-1],dt_ns,workers)
     c,cr=ledger.model.coastal_step(s,c,dt_ns)
     state,receipt=ledger.model.finish(s,'advance',c,closed,cr,rr)
     return Proposal(expected,pin(s),s['context'],dt_ns,canonical(state),canonical(receipt)),pids

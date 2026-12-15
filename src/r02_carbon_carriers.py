@@ -116,8 +116,9 @@ def initial(base,c,*,mode='morph'):
 
 
 class CarbonModel:
-    def __init__(self,*,cached=False):
-        self.cached=cached;self.models={'morph':MorphModel(),'amr':AMRModel()}
+    def __init__(self,*,cached=False,ratio=1):
+        if type(ratio) is not int or ratio not in (1,2):raise ValueError('regional ratio')
+        self.cached=cached;self.ratio=ratio;self.models={'morph':MorphModel(ratio=ratio),'amr':AMRModel(ratio=ratio)}
 
     def prepare(self,s,req):
         if set(s)!={'model','mode','base','carbon'} or s['model']!='r02-25-passive-carbon-v1' or s['mode'] not in self.models:raise ValueError('carbon model')

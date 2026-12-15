@@ -77,7 +77,7 @@ def choose(s, *, indexed=True):
 
 
 class AMRModel:
-    def __init__(self,*,indexed=True):self.indexed=indexed;self.physics=MorphModel()
+    def __init__(self,*,indexed=True,ratio=1):self.indexed=indexed;self.physics=MorphModel(ratio=ratio)
 
     def __call__(self,s,kind,req):
         if req.get('opening')!=pin(s):raise ValueError('stale policy opening')

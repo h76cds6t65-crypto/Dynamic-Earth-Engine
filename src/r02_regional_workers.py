@@ -17,8 +17,11 @@ def layout(c):
                   tuple(k for k,(i,j,_,_) in enumerate(m.faces) if owners[i]==o or (j is not None and owners[j]==o))) for o,ids in c.plan.groups)
 
 
-def evaluate(token,owner,faces,stocks,areas,bed,dt):
+def evaluate(token,owner,faces,stocks,areas,bed,dt,primitives=None):
     p={i:tuple(_state(tuple(float(v/F(areas[i])) for v in x[:3]))) for i,x in stocks.items()}
+    if primitives is not None:
+        if set(primitives)!=set(stocks):raise ValueError('primitive coverage')
+        p={i:tuple(_state(v)) for i,v in primitives.items()}
     out=[]
     for k,(i,j,L,f) in faces:
         l=p[i];r=p[j] if j is not None else ghost(l,f)
@@ -53,11 +56,15 @@ def accept(result,token,owner):
     return result[2]
 
 
-def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None):
+def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None,ratio=1):
     if type(start) is not int or start<0 or type(dt_ns) is not int or dt_ns<=0 or type(steps) is not int or steps<=0:raise ValueError('clock')
     if opening is not None and (type(opening) is not tuple or len(opening)!=5 or opening[:2]!=(c.identity,c.epoch) or opening[3]!=start):raise ValueError('opening identity')
     m=c.mesh;groups=layout(c);dt=F(dt_ns,10**9);log=[];pids=set()
     if len(x)!=len(m.keys) or any(len(v)!=4 or any(type(q) is not F for q in v) or v[0]<0 or v[3]<0 or (not v[0] and any(v[1:])) for v in x):raise ValueError('stock')
+    if type(ratio) is not int or ratio not in (1,2) or steps%ratio:raise ValueError('regional ratio')
+    fine=tuple('/t' in k for k in m.keys)
+    if ratio==2 and (not any(fine) or all(fine) or any(not row[0] for row in x)):raise ValueError('multirate fully wet mixed support')
+    p=hydro(m,x) if ratio==2 else None
     def tasks(fn,args):
         if workers is None:return [fn(*a) for a in args]
         fs=[workers[a[1]].submit(fn,*a) for a in args]
@@ -67,7 +74,7 @@ def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None):
         for o,cells,ids,_ in groups:
             faces=tuple((k,m.faces[k]) for k in ids)
             needed=set(cells)|{j for _,(_,j,_,_) in faces if j is not None}
-            args.append((token,o,faces,{i:x[i] for i in needed},{i:m.areas[i] for i in needed},{i:float(c.bed[i]) for i in needed},dt))
+            args.append((token,o,faces,{i:x[i] for i in needed},{i:m.areas[i] for i in needed},{i:float(c.bed[i]) for i in needed},dt)+(({i:p[i] for i in needed},) if ratio==2 else ()))
         receipts=[None]*len(m.faces);speeds=[[] for _ in x]
         for (o,_,ids,_),result in zip(groups,tasks(evaluate,args),strict=True):
             rows=accept(result,token,o);pids.add(result[3])
@@ -86,7 +93,12 @@ def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None):
             rows=accept(result,token,o);pids.add(result[3])
             if tuple(i for i,_ in rows)!=cells:raise ValueError('cell coverage')
             for i,v in rows:new[i]=v
-        new=tuple(new);log.append((x,new,receipts,hydro(m,new),cfl));x=new
+        new=tuple(new);q=hydro(m,new)
+        if ratio==2:
+            if any(not row[0] for row in new):raise ValueError('multirate fully wet transition')
+            p=tuple(v if f or (step+1)%ratio==0 else old for f,v,old in zip(fine,q,p))
+        else:p=q
+        log.append((x,new,receipts,p,cfl));x=new
     log=tuple(log);audit_partitions(m,log,c.plan)
     return (x,log),pids
 

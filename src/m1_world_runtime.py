@@ -10,11 +10,12 @@ from src.m1_coast_durable import MAX_COMMAND
 import json
 
 
-def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None):
+def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=1):
     if (type(factor) is not int or factor not in (1,2,4)
             or type(step_ns) is not int or not 0<step_ns<=MAX_COMMAND or step_ns%2
             or type(target_ns) is not int or not 0<target_ns<2**63 or target_ns%step_ns):
         raise ValueError('world schedule')
+    if type(regional_ratio) is not int or regional_ratio not in (1,2):raise ValueError('regional ratio')
     if closed.get('mode')!='amr':raise ValueError('world AMR mode')
     result=dict(schema='m1-world-loop-v1',factor=factor,closed=closed,
                 step_ns=step_ns,target_ns=target_ns,amr='after-each-advance')
@@ -22,20 +23,21 @@ def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None):
         from src.m1_coast_durable import CAP
         if step_ns>CAP:raise ValueError('coastal carbon microstep cap')
         result['coast_ratios']=coast_ratios
+    if regional_ratio==2:result['regional_ratio']=2
     return result
 
 
 def validate_manifest(plan):
-    if type(plan) is not dict or set(plan)-{'coast_ratios'}!={'schema','factor','closed','step_ns','target_ns','amr'}:
+    if type(plan) is not dict or set(plan)-{'coast_ratios','regional_ratio'}!={'schema','factor','closed','step_ns','target_ns','amr'}:
         raise ValueError('manifest fields')
-    want=manifest(plan['factor'],plan['closed'],plan['step_ns'],plan['target_ns'],coast_ratios=plan.get('coast_ratios'))
+    want=manifest(plan['factor'],plan['closed'],plan['step_ns'],plan['target_ns'],coast_ratios=plan.get('coast_ratios'),regional_ratio=plan.get('regional_ratio',1))
     if canonical(want)!=canonical(plan):raise ValueError('manifest identity')
     return want
 
 
 def open_world(path,plan):
     plan=validate_manifest(plan)
-    return Ledger(path,initial(plan['factor'],plan['closed'],plan.get('coast_ratios')),JointModel())
+    return Ledger(path,initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1)),JointModel())
 
 
 def cursor(plan,head):
@@ -73,7 +75,7 @@ def recover_head(ledger,plan,saved,*,recover=False):
 
 def run(ledger,plan,saved,workers,*,max_events=32,recover=False):
     validate_manifest(plan)
-    if type(ledger.model) is not JointModel or ledger.initial!=initial(plan['factor'],plan['closed'],plan.get('coast_ratios')):
+    if type(ledger.model) is not JointModel or ledger.initial!=initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1)):
         raise ValueError('world identity')
     if type(max_events) is not int or not 1<=max_events<=1000:
         raise ValueError('event budget')

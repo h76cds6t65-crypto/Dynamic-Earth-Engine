@@ -113,8 +113,8 @@ def unpack(s,*,reuse_support=False):
 
 
 class MorphModel:
-    def __init__(self,*,indexed=True,reuse_support=False):
-        self.indexed=indexed;self.reuse_support=reuse_support
+    def __init__(self,*,indexed=True,reuse_support=False,ratio=1):
+        self.indexed=indexed;self.reuse_support=reuse_support;self.ratio=ratio
 
     def __call__(self,s,kind,req):
         pair,m,x,b,p,d=unpack(s,reuse_support=self.reuse_support)
@@ -122,7 +122,7 @@ class MorphModel:
         if kind=='advance':
             dt=req.get('dt_ns')
             if set(req)!={'opening','dt_ns'} or type(dt) is not int or dt<=0 or dt%2 or s['tick']+dt>=2**63:raise ValueError('two-step window clock')
-            r,a,_=advance(pair,m,x,b,p,d,F(dt,2*10**9),tick=s['tick'])
+            r,a,_=advance(pair,m,x,b,p,d,F(dt,2*10**9),tick=s['tick'],ratio=self.ratio)
             return state_for(pair,s['epoch'],s['tick']+dt,*r[:3],d),dict(physical=encode(r),audit=a,start=s['tick'],end=s['tick']+dt,epoch=s['epoch'],context=s['context'])
         if kind!='remap' or set(req)!={'opening','patches','budget'}:raise ValueError('remap fields')
         dest=patches(req['patches']);_,y,bn,pn,dn,r=remap(pair,dest,x,b,p,d,fraction(req['budget']),indexed=self.indexed)
