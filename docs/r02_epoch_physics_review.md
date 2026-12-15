@@ -1,0 +1,28 @@
+# R02-18 — persisted multi-epoch fixed-bed physical callback
+2026-12-15. Parent 50a557ebfe3ff95fc653682393fae9b1d1e521fa. Status VERIFIED_OFFLINE_SELECTIVE_FIXED_BED_CANDIDATE. Additive only, no authority or formal admission.
+
+R02-17 recovery supplement: original two code blobs matched pinned remote, real spawn before/after commit both passed on two runs, synthetic output identical (SHA256 8a7836aeb9c7801180486b1b433017a084e185b90aaacc0279369a73164b0e42). Prior timeout retained. The new R02-18 adapter uses actual R02-16 remap and R02 fixed-bed partitioned physics inside the existing R02-17 single SQLite event ledger. Outer state contains explicit model label, mesh patches, context identity, epoch, integer world tick, exact bed and stocks. Request binds digest of opening physical state, outer ledger separately requires expected head. Advance uses world tick in actual oriented seam receipts; remap uses existing transition with ephemeral genesis at verified stocks (inner bridge local time zero, outer receipt includes actual world tick); it does not create separate persistent Journal authority. Declared model identifier is not an authenticated executable pin; caller-owned expected head is not an independent durable anchor service. Existing R02-17 sources untouched.
+
+Actual 12 cases (two axes, 1:1 / 2:1 / 3:2 cell-side ratios, wet and initially dry) each advance/remap/advance/remap/advance, three 250000ns steps, two mask changes, epoch 2 and world tick 750000ns. 36 physical steps, 24 remaps, 60 committed events; complete 36 water/bed solver histories equal same-support unpartitioned subcycle_bed, not independent continuum truth. Exact water/suspended solid closure through all states, remap all four extensive stocks exact incl both momenta; physics wall/bed momentum and local/partition audits reused. Same R02-16 energy budget F(100) permissive diagnostic, not calibrated. 60 stale opening requests rejected even with current ledger token, 2 fully rehashed receipt clock/type forgeries rejected. One actual spawn exits before remap commit and one after (same first case), rollback/reopen and committed recovery pass. All 12 reopen with opt-in cached model; two full science runs byte-identical SHA256 e22cc87d7e35c9a4d35f20a063d92f936eca3379eba98955f2ee9c3b89013a54. No worker-proposal generation or actual cross-epoch worker failure tested. Process exit is not power failure proof.
+
+Optimization: cache immutable context construction only, LRU maxsize 4; no physical results cached or audit skipped. Seven paired timings, one 3:2 wet case (5 events, 3 full replays each side), median cached/uncached 0.7791865619243749, 7/7 faster, tracemalloc peak 1097814 ->1159826 bytes; cache construction during timed replay, setup excluded. Keep opt-in, uncached default. Not whole-engine speed or bounded total RAM/history.
+
+Restoration: direct Git DNS failed. Four sealed archive outer hashes verified, selective src/tools/tests .py restore (269/579/3/4 inner hashes, includes overwrites). M34 e1cea81c6030f84b2dad68dcfdcea564abe6e303b5d3572ae4849598fccf9a20; M226 ea34340f7a7d4a14ee2977a4188574a55bfbad1f9ec1119305e78eb24e70d1d7; M266 345d650456c96dc9f4b9bcac2dd648ee09f541d926c9da00877df495807f9382; M267 eed508ed43b54ef9fae1be875ee09385647fc13c714585e80e3ec964489689c5. Restored pinned selective dependency graph, 14 actual src blob hashes equal parent:
+- m0 9d79507b2701b3bae6f4335071d98439c5fe105c
+- m0_v2 e572fedc7bf0bd13a0c9ef583217b5e20795a0c7
+- spacetime 4a9d1562e061d52b21b9eb484ed9d0b76a708d60
+- swe_2d_candidate 42b72d60debacbd584e441179dd17f076674dac6
+- mixed_flux_candidate 9bc11ee74fcbeae3c39884e849b76656ca39d999
+- mixed_mesh_candidate 714db4a8603e7fb0ce88a6aeae3cee86b3d58033
+- mixed_exchange_candidate 46614543c38e32f755d00c13d3443a0ce12465f9
+- mixed_hydrostatic_candidate fb355ea34a90e956307e4d43bd66df6089a5ac20
+- e018_subcycle 99770809517a0805c521532315c0210fcf936b51
+- r02_independent_support b755ea6d566a2be0c2c193270e84a16f9e1e6c10
+- r02_shared_face 00866d3ba761658a5c6f38915fba1f36d48f14e7
+- r02_joint_checkpoint 689f17b2f5e7a66144ec9dca2d3fd1294f7007d0
+- r02_epoch_remap 5a5b7168ef446baad089a5a4e2374d02f74e85cf
+- r02_epoch_ledger 707383b2c0a535679ec15f6f7e893884afc998a1
+
+Local r02_nonflat_feedback.py is original audit_sided excerpt + imports only, not full original; remote file unchanged. No full native restore or independent host. 23 selected historical tests PASS in 6.936s (test_m0r_t04_accuracy test_m0r_t05_remap test_m0r_t05_sync test_m0r266_e017 test_m0r267_e018); not original R02-15/16/whole-suite regressions. No permanent fixture DB published. Reproduce PYTHONPATH=. python -m tools.experiment_r02_epoch_physics twice, python -m tools.benchmark_r02_epoch_physics, python -m tools.experiment_r02_epoch_ledger twice; PYTHONPATH=.:tests python -m unittest -q [the five modules above]. Tested new code git blobs: 7deac27418eb24e316504671b0c24e6334e3d954 / 0a95198fa9bd79e8448c6f791d64f38e905108c0 / 865ef8f2f0b8331ebe2a11a620c67746f1d4368d.
+
+Next: bind actual R02-12 worker proposals to epoch/global head and opening context, validate stale process output after remap, actual worker exits; then extend physical epoch state with bed mass, pore water and carbon with exact remap and explicit energy/geometry limits. Full native restore, independent host, 1s original M1 convergence remain pending. No external anchor service or model-code authentication, no distributed consensus, no heterogeneous-bed remap, no cold-mirror integration for multi-epoch ledger, no long history scaling. Preserve all FAIL/BLOCKED/NOT_RUN, original M1 15.7249046% > 10%, formal LATEST, main/runtime/CSV/root/M34 unchanged.

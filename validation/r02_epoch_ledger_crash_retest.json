@@ -1,0 +1,1 @@
+{"counts": {"advances": 9, "crashes": 2, "events": 18, "forged": 2, "rejections": 16, "remaps": 9, "sql_rollbacks": 1}, "head": [18, 9, 2000001, "3a6e32bcb221dc875b8b8a01df5486e462a1ae5fe7ec442a202915ce27f99548"], "process_exit_test": true, "scope": "synthetic transaction model; real hydraulic integration NOT_RUN"}
