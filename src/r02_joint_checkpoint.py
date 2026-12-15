@@ -1,6 +1,7 @@
 """Trusted-local fixed-bed joint checkpoint; no distributed authority."""
 from dataclasses import dataclass
 from fractions import Fraction as F
+from hashlib import sha256
 import json
 import os
 from src.m0 import canonical, digest
@@ -57,11 +58,20 @@ def genesis(c,x):
     return dict(context=c.identity,epoch=c.epoch,seq=0,start=0,end=0,prior=None,state=s,dt_ns=0,steps=0,receipts=[],seams=[])
 
 
-def evolve(c,old,prior,dt_ns,steps):
+def _window(old,dt_ns,steps):
     if type(dt_ns) is not int or type(steps) is not int or dt_ns<=0 or not 1<=steps<=128 or old['end']+dt_ns*steps>=2**63:
         raise ValueError('clock/window')
-    x=unstock(old['state']);y,log=advance_partitioned(c.mesh,x,F(dt_ns,10**9),steps,c.bed,c.plan)
+
+def evolve(c,old,prior,dt_ns,steps):
+    _window(old,dt_ns,steps)
+    x=unstock(old['state'])
+    y,log=advance_partitioned(c.mesh,x,F(dt_ns,10**9),steps,c.bed,c.plan)
     audit_partitions(c.mesh,log,c.plan)
+    return _body(c,old,prior,dt_ns,steps,y,log)
+
+
+def _body(c,old,prior,dt_ns,steps,y,log):
+    """One wire format across the serial solver and the joint worker path."""
     seam_rows=[]
     for k,(_,_,rs,_,_) in enumerate(log):
         t=old['end']+k*dt_ns
@@ -87,36 +97,83 @@ class Journal:
 
     def close(self):self.db.close()
 
-    def _read(self,row):
-        seq,pin,raw=row;b=json.loads(raw)
-        if canonical(b)!=raw or digest(b)!=pin or b['seq']!=seq or b['context']!=self.c.identity or b['epoch']!=self.c.epoch:raise ValueError('checkpoint pin')
-        return pin,b
+    def _read(self, row):
+        if row is None:
+            raise ValueError('missing checkpoint')
+        seq, pin, raw = row
+        if type(raw) is not str or sha256(raw.encode()).hexdigest() != pin:
+            raise ValueError('checkpoint pin')
+        b = json.loads(raw)
+        if (type(b) is not dict or type(b.get('seq')) is not int or b['seq'] != seq
+                or b.get('context') != self.c.identity or type(b.get('epoch')) is not int
+                or b['epoch'] != self.c.epoch or type(b.get('end')) is not int):
+            raise ValueError('checkpoint identity')
+        return pin, b
+
+    def _opening(self):
+        row = self.db.execute('SELECT seq,pin,body FROM joint ORDER BY seq DESC LIMIT 1').fetchone()
+        pin, b = self._read(row)
+        if canonical(b) != row[2]:
+            raise ValueError('noncanonical checkpoint')
+        return (self.c.identity, self.c.epoch, b['seq'], b['end'], pin), b, row
 
     def head(self):
-        pin,b=self._read(self.db.execute('SELECT seq,pin,body FROM joint ORDER BY seq DESC LIMIT 1').fetchone())
-        return (self.c.identity,self.c.epoch,b['seq'],b['end'],pin),unstock(b['state'])
+        token, b, _ = self._opening()
+        return token, unstock(b['state'])
 
-    def commit(self,expected,dt_ns,steps,*,crash=None):
-        if crash not in (None,'before','after'):raise ValueError('crash control')
+    def commit(self, expected, dt_ns, steps, *, crash=None, workers=None):
+        """Compute on a snapshot. Publish only if the exact head is still current."""
+        if crash not in (None, 'before', 'after'):
+            raise ValueError('crash control')
+        token, old, opening = self._opening()
+        if (type(expected) is not tuple or token != expected or
+                any(type(a) is not type(b) for a, b in zip(token, expected, strict=True))):
+            raise ValueError('stale topology/epoch/clock/head')
+        if workers is None:
+            body = evolve(self.c, old, token[-1], dt_ns, steps)
+        else:
+            from src.r02_worker_session import RegionalSession
+            if type(workers) is not RegionalSession or workers.context != self.c:
+                raise ValueError('session context')
+            _window(old, dt_ns, steps)
+            y, log = workers.advance(token, unstock(old['state']), dt_ns, steps)
+            body = _body(self.c, old, token[-1], dt_ns, steps, y, log)
+            if crash is not None:
+                # Exit tests must not leave any child processes behind.
+                workers.close()
+        raw = canonical(body)
+        newpin = sha256(raw.encode()).hexdigest()
+        result = ((self.c.identity, self.c.epoch, body['seq'], body['end'], newpin),
+                  unstock(body['state']))
         with tx(self.db):
-            pin,old=self._read(self.db.execute('SELECT seq,pin,body FROM joint ORDER BY seq DESC LIMIT 1').fetchone())
-            if expected!=(self.c.identity,self.c.epoch,old['seq'],old['end'],pin):raise ValueError('stale topology/epoch/clock/head')
-            body=evolve(self.c,old,pin,dt_ns,steps);newpin=digest(body)
-            self.db.execute('INSERT INTO joint VALUES(?,?,?)',(body['seq'],newpin,canonical(body)))
-            if crash=='before':os._exit(81)
-        if crash=='after':os._exit(82)
-        return (self.c.identity,self.c.epoch,body['seq'],body['end'],newpin),unstock(body['state'])
+            current = self.db.execute(
+                'SELECT seq,pin,body FROM joint ORDER BY seq DESC LIMIT 1').fetchone()
+            if current != opening:
+                raise ValueError('stale topology/epoch/clock/head')
+            self.db.execute('INSERT INTO joint VALUES(?,?,?)', (body['seq'], newpin, raw))
+            if crash == 'before':
+                os._exit(81)
+        if crash == 'after':
+            os._exit(82)
+        return result
 
     def verify(self):
-        # Consistent read transaction; replay physics and all oriented receipts, not just hashes.
+        # Recompute from the trusted genesis, even for two-process commits.
         self.db.execute('BEGIN')
         try:
-            previous=None;pin=None;count=0
+            previous = pin = None
+            count = 0
             for row in self.db.execute('SELECT seq,pin,body FROM joint ORDER BY seq'):
-                p,b=self._read(row)
-                expected=self.initial if previous is None else evolve(self.c,previous,pin,b['dt_ns'],b['steps'])
-                if b!=expected:raise ValueError('journal replay mismatch')
-                previous,pin=b,p;count+=1
-            if previous is None:raise ValueError('empty journal')
-            return count,(self.c.identity,self.c.epoch,previous['seq'],previous['end'],pin),unstock(previous['state'])
-        finally:self.db.rollback()
+                p, b = self._read(row)
+                expected = (self.initial if previous is None else
+                            evolve(self.c, previous, pin, b['dt_ns'], b['steps']))
+                # Comparing native objects alone would accept True == 1, 0.0 == 0.
+                if canonical(expected) != row[2]:
+                    raise ValueError('journal replay mismatch')
+                previous, pin = b, p
+                count += 1
+            if previous is None:
+                raise ValueError('empty journal')
+            return count, (self.c.identity, self.c.epoch, previous['seq'], previous['end'], pin), unstock(previous['state'])
+        finally:
+            self.db.rollback()

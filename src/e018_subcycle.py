@@ -15,8 +15,13 @@ def extensive(mesh,u,stock):
     return x
 
 
+def hydro_cell(row,area):
+    a = F(area)
+    return tuple(_state(tuple(float(v/a) for v in row[:3])))
+
+
 def hydro(mesh,x):
-    return tuple(tuple(_state(tuple(float(v/F(a)) for v in row[:3]))) for row,a in zip(x,mesh.areas))
+    return tuple(hydro_cell(row,a) for row,a in zip(x,mesh.areas,strict=True))
 
 
 def subcycle(mesh,u,stock,dt,steps,*,ratio=2):
@@ -65,7 +70,11 @@ def subcycle_open(mesh,x,dt,steps,bed,boundary,*,cached_boundary=False):
 
 def exact_receipt(x,i,j,L,left,right,dt,incoming=None):
     """One canonical physical receipt, shared by global and regional updates."""
-    w=tuple(dt*F(L)*F(v) for v in left);s=F(0);donor=None
+    # Both sides use the same exact space-time scale. Reuse only equal
+    # components: hydrostatic bed forces can give *different* impulses.
+    scale = dt * F(L)
+    w = tuple(scale * F(v) for v in left)
+    s=F(0);donor=None
     if j is None:
         if incoming is not None:
             if w[0]<0:s=w[0]*incoming
@@ -77,7 +86,10 @@ def exact_receipt(x,i,j,L,left,right,dt,incoming=None):
         s=w[0]*x[donor][3]/x[donor][0]
     z=w+(s,)
     if right is None:return z,z,donor
-    r=tuple(dt*F(L)*F(v) for v in right)
+    if right == left:
+        return z,z,donor
+    r = tuple(q if u == v else scale*F(v)
+              for u,v,q in zip(left,right,w,strict=True))
     if r[0]!=w[0]:raise ArithmeticError('sided water mismatch')
     return z,r+(s,),donor
 

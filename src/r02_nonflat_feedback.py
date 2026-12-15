@@ -67,7 +67,8 @@ def audit_sided(mesh,log,*,boundary=None):
                     donor=i if l[0]>0 else j;outgoing[donor]+=abs(l[0])
                     if l[3]*a[donor][0]!=l[0]*a[donor][3]:raise ValueError('donor tracer')
                 elif l[3]:raise ValueError('zero water tracer')
-                for d in range(2):bed[d]+=r[d+1]-l[d+1]
+                if l is not r:
+                    for d in range(2):bed[d]+=r[d+1]-l[d+1]
             for d in range(4):
                 delta[i][d]-=l[d]
                 if j is not None:delta[j][d]+=r[d]

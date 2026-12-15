@@ -81,13 +81,15 @@ def audit_partitions(mesh,log,plan):
             if j is None:
                 for d in range(4):expected[k][d]-=l[d]
             elif owners[j]==k:
-                for d in (1,2):expected[k][d]+=r[d]-l[d]
+                if l is not r:
+                    for d in (1,2):expected[k][d]+=r[d]-l[d]
             else:
                 seams+=1;mixed+=('/t' in mesh.keys[i])!=('/t' in mesh.keys[j])
                 positive+=l[0]>0;negative+=l[0]<0
                 for d in range(4):expected[k][d]-=l[d];expected[owners[j]][d]+=r[d]
         if actual!=expected:raise ArithmeticError('partition closure')
         for d in range(4):
-            if sum(v[d] for v in actual.values()) != (sum(r[d]-l[d] if j is not None else -l[d] for i,j,l,r in rs) if d in (1,2) else 0):raise ArithmeticError('global closure')
+            if sum(v[d] for v in actual.values()) != (sum(r[d]-l[d] if j is not None else -l[d]
+                                                     for i,j,l,r in rs if j is None or l is not r) if d in (1,2) else 0):raise ArithmeticError('global closure')
         checks+=4*len(keys)+4
     return dict(local=local,partition_global=checks,seams=seams,mixed=mixed,positive=positive,negative=negative)
