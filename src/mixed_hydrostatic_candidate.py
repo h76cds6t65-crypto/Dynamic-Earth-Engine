@@ -4,20 +4,27 @@ from src.mixed_exchange_candidate import geometry,ghost,signal
 from src.mixed_flux_candidate import _state
 from src.swe_2d_candidate import normal_face
 
-def rates(mesh,u,z,g):
+def face_flux(l,r,zl,zr,f,g):
+    def local(v):
+        h,x,y=v;return h,f.nx*x+f.ny*y,-f.ny*x+f.nx*y
+    def world(v):
+        m,n,t=v;return m,f.nx*n-f.ny*t,f.ny*n+f.nx*t
+    a,b=normal_face(local(l),local(r),zl,zr,g);left,right=world(a),world(b)
+    if a[0]!=b[0] or a[2]!=b[2] or not all(isfinite(x) for x in left+right):raise ArithmeticError('inconsistent shared flux')
+    return left,right,max(signal(l,f,g),signal(r,f,g))
+
+def rates(mesh,u,z,g,*,ghosts=None):
+    ghosts={} if ghosts is None else ghosts
+    if any(type(k) is not int or not 0<=k<len(mesh.faces) or mesh.faces[k][1] is not None for k in ghosts):raise ValueError('boundary face')
+    ghosts={k:tuple(_state(v)) for k,v in ghosts.items()}
     if len(u)!=len(mesh.keys) or len(z)!=len(u) or not all(isfinite(v) for v in z) or not isfinite(g) or g<=0:raise ValueError('shape/bed/gravity')
     u=tuple(tuple(_state(v)) for v in u)
     speeds=[[] for _ in u]; faces=[]
-    for i,j,L,f in mesh.faces:
-        l=u[i];r=u[j] if j is not None else ghost(l,f);zl=z[i];zr=z[j] if j is not None else zl
-        def local(v):
-            h,x,y=v;return h,f.nx*x+f.ny*y,-f.ny*x+f.nx*y
-        def world(v):
-            m,n,t=v;return m,f.nx*n-f.ny*t,f.ny*n+f.nx*t
-        a,b=normal_face(local(l),local(r),zl,zr,g);left,right=world(a),world(b)
-        if a[0]!=b[0] or a[2]!=b[2] or not all(isfinite(x) for x in left+right):raise ArithmeticError('inconsistent shared flux')
-        if j is None and left[0]!=0:raise ArithmeticError('wall mass')
-        s=max(signal(l,f,g),signal(r,f,g));speeds[i].append(L*s)
+    for k,(i,j,L,f) in enumerate(mesh.faces):
+        l=u[i];r=u[j] if j is not None else (ghosts[k] if k in ghosts else ghost(l,f));zl=z[i];zr=z[j] if j is not None else zl
+        left,right,s=face_flux(l,r,zl,zr,f,g)
+        if j is None and k not in ghosts and left[0]!=0:raise ArithmeticError('wall mass')
+        speeds[i].append(L*s)
         if j is not None:speeds[j].append(L*s)
         faces.append((i,j,L,left,right))
     rate=max(fsum(s)/a for s,a in zip(speeds,mesh.areas))
