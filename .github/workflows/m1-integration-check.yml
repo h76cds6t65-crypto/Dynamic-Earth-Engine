@@ -1,0 +1,36 @@
+name: M1 integration bounded regression
+on:
+  push:
+    branches: [dev/m1-integration]
+    paths:
+      - '.github/workflows/m1-integration-check.yml'
+      - 'src/e018_subcycle.py'
+      - 'src/mixed_hydrostatic_candidate.py'
+      - 'src/r02_*.py'
+      - 'tests/test_m1_integration_*.py'
+      - 'tools/experiment_r02_*.py'
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONPATH: .
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prior integration regression
+        run: timeout 45s python3 -m unittest discover -s tests -p 'test_m1_integration_r0*.py' -v
+      - name: Regional moving-bed coupled execution
+        run: |
+          timeout 75s python3 tools/experiment_r02_stitched_morph.py > /tmp/stitched.json
+          cmp /tmp/stitched.json validation/r02_stitched_morph.json
+          sha256sum /tmp/stitched.json
+      - name: Durable moving-bed epoch and refinement
+        run: |
+          timeout 150s python3 tools/experiment_r02_epoch_morph.py > /tmp/epoch.json
+          cmp /tmp/epoch.json validation/r02_epoch_morph.json
+          sha256sum /tmp/epoch.json
