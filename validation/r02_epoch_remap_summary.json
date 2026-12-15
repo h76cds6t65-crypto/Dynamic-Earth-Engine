@@ -1,0 +1,28 @@
+{
+  "scope": "fixed flat bed; epoch-relative successor Journal; no durable cross-epoch chain",
+  "cases": 12,
+  "physical_steps": 24,
+  "rejections": 49,
+  "zero_loss_roundtrips": 12,
+  "science_sha256": "c56697352d5f57729da20a1068d5019c08288009c656946aa131651661367172",
+  "identical_runs": 2,
+  "prior_regression_sha256": "0ab0c3d38ba80e2dfbc7a86ac3c56fd302eaf3e76e45a64572b8ccb6611731e5",
+  "loss_range_per_density": [
+    2.2564638588503475e-39,
+    8.377818130155272e-8
+  ],
+  "bridge_pins": [
+    "1dc410795d2e4def1a32b86d0971f78c765b1aeb7e73f1d186ab5d633ee0ea0b",
+    "7ad4baa444bf2c206566f4eb4a5a432ab323de7355e3d7434476b165ce1c74d8",
+    "d803bc48a46917aa4181718c02750fd787c530835b0d371d39a33dc8b89f6ace",
+    "91fd59c70c5b0cacc5368a511bcdb37e6477b83faa6348dbfca9c5ad736251ab",
+    "8ad9747376614b15fa83ceb4322264ff19f4ec0247edd5976d5ff2611cbfbe87",
+    "b4fcaf432c106f5aa89fdabc4af71fed3f91e0dfa1d56cb912e22ebc330cb77d",
+    "a4d170adfd94b13bf0e17af53d8d7886afa75ca7ca1bf3f1488a04f8c4fe5e53",
+    "f6be2f48034338ca8803daf1ac48227995bececed7287caaaa07f0f84946c4f2",
+    "3b582bd15d4f6de2ad131dafbbcae10ea62431a275df8237e12481013bfdde85",
+    "a0a805144ba25eacd0ffb0116f56277f51fded05aff1e05b1ba130a57c751c0b",
+    "e663bf7f80f8b95805f8dd246d7cfa3655c3e53ce81131d666cf4e696b5e499c",
+    "baafb0f691d3bfd7d5dd3ca08a80e506744fccd12bf58f03059a6a534bd98b96"
+  ]
+}
