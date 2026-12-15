@@ -11,6 +11,7 @@ from src.r02_carbon_carriers import CarbonModel, physical, decode
 from src.r02_joint_checkpoint import wire
 from src.r02_epoch_morph_workers import Proposal, commit_proposal as commit_checked
 from src.m1_candidate_runtime import advance_worker
+from src import m1_coast_carbon as carbon
 
 MODEL='m1-joint-authority-v1'
 BOUNDARY='disjoint-support-no-exchange'
@@ -21,13 +22,17 @@ def inventory(s):
     c=s['coast']['coast'];p=physical(s['closed']['base'],s['closed']['mode'])
     _,_,x,b,w,_=unpack(p)
     cw,cs=coast.b.totals(c['cells'])
-    return dict(coast_water_ng=cw,coast_solid_ng=cs,
+    result=dict(coast_water_ng=cw,coast_solid_ng=cs,
         coast_rain_ng=c['rain'],coast_in_ng=c['sea_in'],
         coast_out_ng=c['sea_out'],coast_solid_out_ng=c['solid_out'],
         closed_water_m3=wire(sum(v[0] for v in x)+sum(w)),
         closed_solid_kg=wire(sum(v[3] for v in x)+sum(b)),
         closed_carbon_kg=wire(sum(map(sum,decode(s['closed']['carbon'])))),
         coast_water_kg=wire(F(cw,coast.b.KG)),coast_solid_kg=wire(F(cs,coast.b.KG)))
+    if 'coast_carbon' in s:
+        tags,exported,total=carbon.validate(c,s['coast_carbon'])
+        result.update(coast_carbon_ng=wire(sum(map(sum,tags))),coast_carbon_export_ng=wire(exported),coast_carbon_initial_ng=wire(total))
+    return result
 
 
 def context(c,s):
@@ -35,7 +40,7 @@ def context(c,s):
     return pin(dict(boundary=BOUNDARY,coast_config=c['config_hash'],closed_context=p['context']))
 
 
-def initial(factor,closed):
+def initial(factor,closed,coast_ratios=None):
     coast.check_sources()
     c=coast.genesis(factor);setup=[]
     for level in (5000,0):
@@ -44,8 +49,10 @@ def initial(factor,closed):
     p=physical(closed['base'],closed['mode'])
     if (p['epoch'],p['tick'])!=(0,0):raise ValueError('joint genesis clock')
     CarbonModel().prepare(closed,dict(opening=pin(closed)))
-    return dict(model=MODEL,boundary=BOUNDARY,factor=factor,coast=c,closed=closed,
+    result=dict(model=MODEL,boundary=BOUNDARY,factor=factor,coast=c,closed=closed,
         setup=setup,context=context(c,closed))
+    if coast_ratios is not None:result['coast_carbon']=carbon.initial(c['coast'],coast_ratios)
+    return result
 
 
 class JointModel:
@@ -53,10 +60,11 @@ class JointModel:
         coast.check_sources();self.closed=CarbonModel(cached=cached)
 
     def prepare(self,s,kind,req):
-        if set(s)!={'model','boundary','factor','coast','closed','setup','context'} or s['model']!=MODEL or s['boundary']!=BOUNDARY:
+        if set(s)-{'coast_carbon'}!={'model','boundary','factor','coast','closed','setup','context'} or s['model']!=MODEL or s['boundary']!=BOUNDARY:
             raise ValueError('joint state identity')
         if req.get('opening')!=pin(s):raise ValueError('stale joint opening')
         c,closed=s['coast'],s['closed'];coast.verify(c,s['factor'])
+        if 'coast_carbon' in s:carbon.validate(c['coast'],s['coast_carbon'])
         p=physical(closed['base'],closed['mode'])
         if p['tick']!=c['tick'] or s['context']!=context(c,closed):
             raise ValueError('joint clock/context')
@@ -64,6 +72,7 @@ class JointModel:
             dt=req.get('dt_ns')
             if set(req)!={'opening','dt_ns'} or type(dt) is not int or not 0<dt<=coast.MAX_COMMAND or dt%2:
                 raise ValueError('joint window')
+            if 'coast_carbon' in s and dt>coast.CAP:raise ValueError('coastal carbon microstep cap')
         elif kind!='remap' or set(req)!={'opening'} or closed['mode']!='amr':
             raise ValueError('joint remap request')
         return c,closed,p
@@ -77,6 +86,9 @@ class JointModel:
         p=physical(closed['base'],closed['mode'])
         coast.verify(c,s['factor'])
         if p['tick']!=c['tick']:raise ValueError('joint closing clock')
+        carbon_receipt=None
+        if 'coast_carbon' in s and kind=='advance':
+            out['coast_carbon'],carbon_receipt=carbon.advance(s['coast']['coast'],c['coast'],cr,s['coast_carbon'])
         before,after=inventory(s),inventory(out)
         for k in ('closed_water_m3','closed_solid_kg','closed_carbon_kg'):
             if before[k]!=after[k]:raise ArithmeticError('joint closed balance')
@@ -84,7 +96,9 @@ class JointModel:
             raise ArithmeticError('joint coastal water balance')
         if after['coast_solid_ng']+after['coast_solid_out_ng']!=before['coast_solid_ng']+before['coast_solid_out_ng']:
             raise ArithmeticError('joint coastal solid balance')
-        return out,dict(coast=cr,closed=rr,opening=before,closing=after,boundary=BOUNDARY)
+        receipt=dict(coast=cr,closed=rr,opening=before,closing=after,boundary=BOUNDARY)
+        if 'coast_carbon' in s:receipt['coast_carbon']=carbon_receipt
+        return out,receipt
 
     def __call__(self,s,kind,req):
         c,closed,p=self.prepare(s,kind,req)
