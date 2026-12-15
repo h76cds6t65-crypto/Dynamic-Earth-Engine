@@ -1,0 +1,43 @@
+name: M1 coastal native source recovery
+on:
+  push:
+    branches: [dev/m1-integration]
+    paths: ['.github/workflows/m1-coast-source-recovery.yml']
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cee9655b6c9f60771d675cf1afa0965819283f88
+          persist-credentials: false
+      - name: Export public pinned source only
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, subprocess, zipfile
+          paths=subprocess.check_output(['git','ls-files','-z','src','tools']).decode().split('\0')
+          manifest={}
+          with zipfile.ZipFile('m1-coast-source.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for name in sorted(paths):
+                  p=pathlib.Path(name)
+                  if not name or not (p.suffix in ('.py','.js','.cjs','.mjs') and (p.parts[0]=='src' or p.name.startswith(('m1_','m0r268_')))): continue
+                  assert p.is_file() and not p.is_symlink()
+                  raw=p.read_bytes()
+                  blob=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+                  assert blob==subprocess.check_output(['git','rev-parse','HEAD:'+name]).decode().strip()
+                  manifest[name]={'sha256':hashlib.sha256(raw).hexdigest(),'blob':blob}
+                  z.writestr(name,raw)
+              z.writestr('SOURCE_MANIFEST.json',json.dumps(manifest,sort_keys=True))
+          print(len(manifest),hashlib.sha256(pathlib.Path('m1-coast-source.zip').read_bytes()).hexdigest())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m1-coast-source-pinned
+          path: m1-coast-source.zip
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
