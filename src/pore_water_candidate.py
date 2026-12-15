@@ -10,6 +10,15 @@ def _quantity(n):
     return n
 
 
+def local_capacity_exchange(w, a, b, request):
+    """M216 local displacement/fill, with caller-validated finite request."""
+    if min(w,a,b,request)<0 or w>a:
+        raise ValueError("pore domain")
+    displaced = max(0,w-b)
+    remaining = w-displaced
+    fill = min(request,b-remaining)
+    return displaced,fill,remaining+fill
+
 def exchange_capacity(before, after, water, pool, requests):
     """All three maps use declared geometry roles; capacities in integer ng."""
     for row in (before, after, water, requests):
@@ -21,12 +30,10 @@ def exchange_capacity(before, after, water, pool, requests):
     for role in GEOMETRY:
         w, a, b = water[role], before[role], after[role]
         need(w <= a, 'initial pore overfill')
-        displaced = max(0, w-b)
-        remaining = w-displaced
-        fill = min(requests[role], b-remaining)
+        displaced,fill,new = local_capacity_exchange(w,a,b,requests[role])
         out[role] = dict(before_ng=w, capacity_before_ng=a, capacity_after_ng=b,
                          displaced_ng=displaced, requested_ng=requests[role],
-                         accepted_ng=fill, unmet_ng=requests[role]-fill, after_ng=remaining+fill)
+                         accepted_ng=fill, unmet_ng=requests[role]-fill, after_ng=new)
     newpool = pool+sum(r['displaced_ng']-r['accepted_ng'] for r in out.values())
     need(newpool >= 0 and sum(water.values())+pool == sum(r['after_ng'] for r in out.values())+newpool, 'water closure')
     return dict(roles=out,pool_before_ng=pool,pool_after_ng=newpool,water_residual_ng=0)
