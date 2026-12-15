@@ -11,30 +11,35 @@
       "supersedes_older": true
     },
     "latest_verified_candidate": {
-      "version": "M1-I14",
-      "commit": "676c5559b474fb1e284bb7dd6e5a7f5554f4cf1c",
-      "tested_commit": "de020e37246e2b3cc0190ae696968d84b48fa387",
-      "run": 49588764910,
-      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_OPEN_MIXED_WORLD",
-      "openregion_job": 152699934115
+      "version": "M1-I15",
+      "commit": "6825db53cdd045ab76a01ce80565069d8f790ba4",
+      "tested_commit": "edafcc8afede8107da3d28ff8513fed5384eae0d",
+      "run": 49590324224,
+      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_OPEN_REGIONAL_WORKERS",
+      "openregion_job": 152705602579
     },
     "work_in_progress": {
-      "version": "M1-I14",
+      "version": "M1-I15",
       "branch": "dev/m1-integration",
-      "commit": "676c5559b474fb1e284bb7dd6e5a7f5554f4cf1c",
-      "rollback": "e29d20da47ffd74d4da476794d080205e620d781",
-      "run": 49588764910,
+      "commit": "6825db53cdd045ab76a01ce80565069d8f790ba4",
+      "rollback": "676c5559b474fb1e284bb7dd6e5a7f5554f4cf1c",
+      "run": 49590324224,
       "status": "CI_SUCCESS_SELECTED_NOT_FORMAL",
-      "scope": "serial open adjacent mixed region; native coast remains disjoint",
+      "scope": "real open adjacent regional hydraulic workers; native coast remains disjoint",
       "coast_delta": {
-        "name": "M1_I14_coast_continuation_DELTA.zip",
-        "bytes": 817225,
-        "sha256": "aed8d0542831b3dc5e95100f8d087312d9ef09058a0ceeeb7a33e06cde84753f",
-        "base": "I12/final",
+        "name": "M1_I15_coast_continuation_DELTA.zip",
+        "bytes": 1503521,
+        "sha256": "091625027a8cd517d9efcaa40fcc5a59193cb9c493ad034915b928cec734e86a",
+        "base": "I14/final",
         "ticks_ns": [
           690000000,
           450000000,
-          390000000
+          410000000
+        ],
+        "verified_prefix_ns": [
+          350000000,
+          170000000,
+          170000000
         ],
         "gate": "NOT_EVALUATED"
       }
@@ -42,12 +47,12 @@
     "formal_admission": "NOT_ADMITTED",
     "note": "Do not replace latest_verified formal M34 or historical next. START_HERE top is current M1 continuation.",
     "previous_verified_candidate": {
-      "version": "M1-I13",
-      "commit": "e29d20da47ffd74d4da476794d080205e620d781",
-      "tested_commit": "e29d20da47ffd74d4da476794d080205e620d781",
-      "run": 49587224326,
-      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_WORLD_SCHEDULE_RECOVERY",
-      "world_job": 152694384289
+      "version": "M1-I14",
+      "commit": "676c5559b474fb1e284bb7dd6e5a7f5554f4cf1c",
+      "tested_commit": "de020e37246e2b3cc0190ae696968d84b48fa387",
+      "run": 49588764910,
+      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_OPEN_MIXED_WORLD",
+      "openregion_job": 152699934115
     }
   },
   "schema": 1,
