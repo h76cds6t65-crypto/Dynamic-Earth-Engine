@@ -1381,3 +1381,10 @@ Research 3d51abfe46cc071bd6be5a70de208ea65aec5cad, parent 437bb4c2efdadc2354350f
 
 下一輪優先原生海岸與AMR實際空間接口，精確鄰接支撐/共用物理面/載體單位與動量/床沙孔水，禁止任意出口注入或冒認閉域接縫即海岸耦合；不相容則沿既有開邊界混合支撐建造物理一致候選，保留原schema21 gate；並行原1s及獨立replay、E017/E018正式條件與完整回歸。使用者明確不深入碳化學，維持40/30/15/10/5及三輪轉向，原M1 15.7249046% FAIL、<=10%/strict shrink、M34/LATEST/main/runtime/CSV、331E/13PLAY NOT_RUN/E299 BLOCKED不動；M1未准入。
 
+
+
+## 2026-12-16｜M1-I13 主程式建設：統一執行與恢復調度驗證（待CI）
+使用者重新確認建造優先40/30/15/10/5浮動權重：40主程式、30正式整合/依賴、15原始M1/物理修補、10回歸/效能、5必要獨立補丁；非實測工時。三輪無實質突破轉向，並行主程式與驗收，禁止降低標準或以補丁數、共同時鐘冒認整合。達正式准入才發布推下一里程碑。
+候選提交 [e29d20da47ff](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/e29d20da47ffd74d4da476794d080205e620d781)，dev/m1-integration，父/回滾點 fd9b1779a6c7e5909b71e224de06869293e1fd7b。原子改src/m1_world_runtime.py與tools/experiment_m1_world_runtime.py兩檔，compare確認僅兩路徑，遠端head及blob回讀。原I12已明載恢復只驗步長、未驗完整調度。I13重用單一next_kind，正常及顯式恢復均於原生完整重播同一read transaction核對整段manifest事件順序（包括已ack前綴），拒絕跳過應執行AMR/錯步長/越終點，允許停在待AMR事件之前，不變更solver、schema、head格式或合法調度。新增真native ledger跳過AMR的3個拒絕案例及DB不變檢查，原合法CLI/恢復/固定head斷言保留。CI [49587224326](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/actions/runs/49587224326) 初查QUEUED，尚未驗證成功；候選NOT_RUN（新測試未確認結果），不是最新已核實版本。無新加速證據；每次resume增調度掃描，未宣稱加速。容器DNS無法直接git clone，本輪未恢復完整私有archive或原海岸DB，未續跑1s/獨立重播。
+最新已核實候選仍I12（十組選定CI，非完整驗收），原海岸粗690/中450/細380ms、共同380ms差36.6161301%/strict shrink false、1s NOT_EVALUATED，原M1 15.7249046% FAIL、<=10%/strict shrink、M34正式LATEST/main/runtime/CSV、331E/13PLAY NOT_RUN/E299 BLOCKED不動；E017/E018未准入。海岸至AMR仍無實際物質交換，I13未新增物理耦合或合併物理補丁。
+接續：先核對I13固定commit CI結果及必要修正，勿將候選升為verified直到有測試證據；優先沿I12原指引接通原生海岸與AMR實際共用物理面或既有開邊界混合支撐候選（需鄰接支撐/動量/水沙孔水/碳單位），同時恢復I12私有delta鏈及原固定1s/獨立replay；保留I12全部pin/失敗與回滾點。勿把調度修補稱為物理整合。

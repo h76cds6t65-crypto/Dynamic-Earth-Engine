@@ -1,4 +1,34 @@
 {
+  "m1_current_candidate": {
+    "updated": "2026-12-16",
+    "policy": {
+      "main_program": 40,
+      "formal_integration": 30,
+      "m1_admission": 15,
+      "regression_performance": 10,
+      "necessary_independent_patch": 5,
+      "kind": "adaptive scheduling weights, not measured effort",
+      "supersedes_older": true
+    },
+    "latest_verified_candidate": {
+      "version": "M1-I12",
+      "commit": "fd9b1779a6c7e5909b71e224de06869293e1fd7b",
+      "tested_commit": "540c4938b05fadab63c876c00cbfb184f275f0d1",
+      "run": 49579419668,
+      "scope": "selected native multirate regional world; no formal admission"
+    },
+    "work_in_progress": {
+      "version": "M1-I13",
+      "branch": "dev/m1-integration",
+      "commit": "e29d20da47ffd74d4da476794d080205e620d781",
+      "rollback": "fd9b1779a6c7e5909b71e224de06869293e1fd7b",
+      "run": 49587224326,
+      "status": "CI_QUEUED_AT_FIRST_CHECK",
+      "scope": "schedule validation during resume; no physics integration"
+    },
+    "formal_admission": "NOT_ADMITTED",
+    "note": "Do not replace latest_verified formal M34 or historical next. START_HERE top is current M1 continuation."
+  },
   "schema": 1,
   "project": "Dynamic-Earth-Engine",
   "date": "2026-12-14",

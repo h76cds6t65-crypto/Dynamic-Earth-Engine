@@ -1,5 +1,12 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-16｜M1-I13 主程式建設：統一執行與恢復調度驗證（待CI）
+使用者重新確認建造優先40/30/15/10/5浮動權重：40主程式、30正式整合/依賴、15原始M1/物理修補、10回歸/效能、5必要獨立補丁；非實測工時。三輪無實質突破轉向，並行主程式與驗收，禁止降低標準或以補丁數、共同時鐘冒認整合。達正式准入才發布推下一里程碑。
+候選提交 [e29d20da47ff](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/e29d20da47ffd74d4da476794d080205e620d781)，dev/m1-integration，父/回滾點 fd9b1779a6c7e5909b71e224de06869293e1fd7b。原子改src/m1_world_runtime.py與tools/experiment_m1_world_runtime.py兩檔，compare確認僅兩路徑，遠端head及blob回讀。原I12已明載恢復只驗步長、未驗完整調度。I13重用單一next_kind，正常及顯式恢復均於原生完整重播同一read transaction核對整段manifest事件順序（包括已ack前綴），拒絕跳過應執行AMR/錯步長/越終點，允許停在待AMR事件之前，不變更solver、schema、head格式或合法調度。新增真native ledger跳過AMR的3個拒絕案例及DB不變檢查，原合法CLI/恢復/固定head斷言保留。CI [49587224326](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/actions/runs/49587224326) 初查QUEUED，尚未驗證成功；候選NOT_RUN（新測試未確認結果），不是最新已核實版本。無新加速證據；每次resume增調度掃描，未宣稱加速。容器DNS無法直接git clone，本輪未恢復完整私有archive或原海岸DB，未續跑1s/獨立重播。
+最新已核實候選仍I12（十組選定CI，非完整驗收），原海岸粗690/中450/細380ms、共同380ms差36.6161301%/strict shrink false、1s NOT_EVALUATED，原M1 15.7249046% FAIL、<=10%/strict shrink、M34正式LATEST/main/runtime/CSV、331E/13PLAY NOT_RUN/E299 BLOCKED不動；E017/E018未准入。海岸至AMR仍無實際物質交換，I13未新增物理耦合或合併物理補丁。
+接續：先核對I13固定commit CI結果及必要修正，勿將候選升為verified直到有測試證據；優先沿I12原指引接通原生海岸與AMR實際共用物理面或既有開邊界混合支撐候選（需鄰接支撐/動量/水沙孔水/碳單位），同時恢復I12私有delta鏈及原固定1s/獨立replay；保留I12全部pin/失敗與回滾點。勿把調度修補稱為物理整合。
+
+
 ## 2026-12-15｜M1-I12 主程式建設：E018兩頻率實際區域水沙接縫接入
 
 固定紀錄 [fd9b1779a6c7](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/fd9b1779a6c7e5909b71e224de06869293e1fd7b)，實測checkout 540c4938b05fadab63c876c00cbfb184f275f0d1，dev/m1-integration，[報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/fd9b1779a6c7e5909b71e224de06869293e1fd7b/docs/m1_integration_i12_review.md)。既有world manifest可選regional_ratio=2、genesis與head鎖定；真區域worker每微步細格更新primitive、粗格每兩步更新，所有格每步仍精確收付共用面，示蹤用當前extensive donor stock；沿E018原subcycle_bed ratio2獨立序列參考、CFL/供體/區域守恆、原動床孔水與碳，AMR於同步界。僅全濕混合支撐，乾態及窗內乾濕變化拒絕，不暗切模式。預設ratio1及原事件格式保留，非任意非同步或省略粗格每步收付。10路徑原子提交遠端tree核對。[run49579419668](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/actions/runs/49579419668) 十組CI SUCCESS，multirate job152666381796兩案含獨立不同side長度、4持久advance/8微步、4 AMR remap、34非零跨區水面34泥沙面（同一面族非68獨立接口）、12混合粗細非零水面、16粗格更新觀察、6序列對照（2直接log+4交易參考）、2乾輸入拒絕、2重開，ratio2與ratio1有差，真spawn，終1ms/epoch2；閉域碳與水沙孔水守恆但未獨立計數跨縫碳。VERIFIED_REMOTE_NATIVE_SELECTED_MULTIRATE_REGIONAL_WORLD。仍非schema21海岸至AMR實際交換、非開域多頻/乾濕多頻/正式E018或完整長期引擎；無新效能實測。原海岸source不改。
