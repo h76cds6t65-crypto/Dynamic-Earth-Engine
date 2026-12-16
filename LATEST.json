@@ -6233,5 +6233,18 @@
       "prior_public_node_cli": "NOT_RUN",
       "publication": "6 new public files, all blob and SHA256 exact readback, manifest 2832+6 rows retained"
     }
+  },
+  "private_backup_migration": {
+    "date": "2026-12-16",
+    "policy": "public source/research/handoff; owner-designated private vault originals/DB/evidence; Library cache only after verified transfer and restore",
+    "vault_visibility": "VERIFIED_PRIVATE",
+    "vault_write": "VERIFIED",
+    "vault_index": "BACKUP_INDEX.json",
+    "inventory_count": 771,
+    "inventory_status": "METADATA_ONLY",
+    "i29_archive_status": "PENDING_TRANSFER",
+    "local_i29_sha256": "d3e30ff261077334c94d4b8d410fba73d9529a8d01a66317dcb43827960294fd",
+    "cleanup": "NOT_AUTHORIZED_UNTIL_REMOTE_BYTES_AND_RESTORE_VERIFIED",
+    "formal_admission_unchanged": true
   }
 }
