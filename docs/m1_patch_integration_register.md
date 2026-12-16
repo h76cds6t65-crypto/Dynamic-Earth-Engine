@@ -107,3 +107,12 @@ Next I28 prioritize actual reuse/integration of known subgrid components: audite
 
 ## Final CI readback
 Latest run 49730749835 (tested checkout 87cc1890be03c53bd06e0a7e2b471d21cf0410ce) completed SUCCESS, 29/29 selected jobs SUCCESS. Historic exact job153196028335 accepted third event in144.705241371s, full oracle57.423495467s, fresh reopen completed; exact same original head7cd55651789e17a2c5dcd069f02e6deae7b038721131789a9ac8a44bac9521e6. Two extended360s historical passes, no speed improvement claimed; preserve 240s failures and initial dependency failure. Scope VERIFIED_REMOTE_SELECTED_I27_PINNED_WET_D_DIRECT_AC1_EXTENDED_HISTORIC_AND_COAST_BOUNDED. New selected all-green rollback is this tested checkout, prior I23 all-green remains archived. This is selected candidate regression, not original one-second coast or formal M0/M1 admission.
+
+
+## I30 integration-first update (2026-12-16)
+Preserve historical register, mode-specific statuses. I30 review b17caaf97b1684175328249a0b17b4de65e82f53.
+- I28 grouped donor projection: reused within I29 and I30 native coast isolated candidate; integrated and locally verified, NOT activated in shared production runtime.
+- I29 strict cap: historical raw rejection564ms preserved; I30 exact proportional cap from opening integer inventory reuses I28 projection, fresh independent 1000/1000/620ms, 2620 microsteps, full coarse same-host reopen. New candidate NOT_ADMITTED. Water/carbon/shared-core migration pending.
+- I30 integer specialization: implemented and verified helper, NOT_ADOPTED; do not rerun identical benchmarks absent adoption question.
+- C0/C1 shared exact-reference comparison: verified bounded I27, not production activation. D pinned Clawpack fully wet1D independent reference verified, dry/2D/AMR unsupported in that adapter; B NOT_RUN. G1/M268 subgrid, heterogeneity, true reflux and full moving AMR closure remain compatibility/integration tasks, not completed. Preserve original source and original gate.
+- Priority: finish fine I30 same identity to1s, complete medium/fine independent replay, evaluate gate; if convergence fails prioritize actual initialized subgrid geometry and shared authoritative face/AMR. No inflated completion status; E017/E018 and M0/M1 NOT_ADMITTED. Long-term policy now integration-first30/subgrid25/gate20/efficiency15/private migration10.
