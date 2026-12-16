@@ -15,7 +15,7 @@
     },
     "latest_verified_candidate": {
       "version": "M1-I20",
-      "commit": "70f625aae63ca319428e49197bc6f3e45afa5a56",
+      "commit": "357c799a3f0be9514a64f8faf70a3cf79dfff683",
       "tested_commit": "a40993de0e2115819cadd0bd52a10e0dd6aaa38c",
       "run": 49708632353,
       "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_AMR",
@@ -24,7 +24,7 @@
     "work_in_progress": {
       "version": "M1-I20",
       "branch": "dev/m1-integration",
-      "commit": "70f625aae63ca319428e49197bc6f3e45afa5a56",
+      "commit": "357c799a3f0be9514a64f8faf70a3cf79dfff683",
       "rollback": "4598c33d09cccb73fadc54cffe01a402dfd5b60a",
       "run": 49708632353,
       "status": "CI_SUCCESS_SELECTED_NOT_FORMAL",
@@ -46,6 +46,12 @@
           200000000
         ],
         "gate": "NOT_EVALUATED"
+      },
+      "long_window_test": {
+        "run": 49708252324,
+        "job": 153122125772,
+        "status": "TIMEOUT_EXIT_124",
+        "scope": "three-window test; final state not verified"
       }
     },
     "formal_admission": "NOT_ADMITTED",

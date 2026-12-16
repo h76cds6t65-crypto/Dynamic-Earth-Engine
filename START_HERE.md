@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## I20 遠端最終補充｜2026-12-16
+首輪三窗口 CI 49708252324 job153122125772 最終 FAILURE exit124（240s逾時），已完成5組政策比較但無三窗口最終物理結果。不得冒認較長演化通過，亦未觀察守恆斷言失敗。兩窗口16/16核實範圍不變；後續優先profile精確分數成長及完整重播成本，不降低物理精度。最終報告提交 357c799a3f0be9514a64f8faf70a3cf79dfff683，原測試checkout a40993de0e2115819cadd0bd52a10e0dd6aaa38c 不變。
+
 ## 2026-12-16｜M1-I20 既有成果整合：共同動床網格實際動態AMR
 固定紀錄 [70f625aae63c](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/70f625aae63ca319428e49197bc6f3e45afa5a56)，實測checkout a40993de0e2115819cadd0bd52a10e0dd6aaa38c，[報告](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/70f625aae63ca319428e49197bc6f3e45afa5a56/docs/m1_integration_i20_review.md)，dev/m1-integration，回滾I19 4598c33d09cccb73fadc54cffe01a402dfd5b60a。[補丁整合清冊](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/70f625aae63ca319428e49197bc6f3e45afa5a56/docs/m1_patch_integration_register.md) 已更新。40/30/15/10/5浮動優先、重用先於研究、三輪轉向不變。
 既有manifest/JointModel/world/ledger新增可選packet_amr（需packet_morph及fixed_native_exchange）；抽取R02-24 rank供舊新共用，實際共網格depth jump含原生界面，區域cap/floor/冷卻/保護與能量預算不變。重用R02-17 groups/energy、I19封包幾何；R02-21單密度remap需相容adapter，單一區域fan8父格細化/相容合併、保留按面積正規化的活動/下方封包排序、datum/height/target密度、廣延水/q/泥沙/孔水/碳；僅相同profile可合併，拒異質，不均化地形。原生網格固定、未改庫存，remap同tick、epoch+1、實際重建界面與context供下一水力/動床運算。不增平行引擎/帳本；舊I18/I19及正式驗收基準保留。
