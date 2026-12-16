@@ -263,6 +263,40 @@
       "historic_long_job": 153190396532,
       "historic_status": "THIRD_ADVANCE_AND_FULL_ORACLE_PASS_FRESH_REOPEN_TIMEOUT",
       "last_all_green": "58713f6fb17aa0ebee3592fc429ae8dece60974d"
+    },
+    "i28_wip": {
+      "phase": "M1-I28",
+      "status": "VERIFIED_OFFLINE_BOUNDED_ORIGINAL_CONTINUATION_REJECTED_FINE_CANDIDATE_UNIT_PASS_NOT_ACTIVATED",
+      "commit": "f69aa36124b08e1b95b1a7bd4830955708cfcd1e",
+      "report": "docs/m1_integration_i28_review.md",
+      "base_i27": "bd32d36fa6e937ab723fc8333c08f3557910cc19",
+      "coast_ticks_ns": [
+        690000000,
+        560000000,
+        550000000
+      ],
+      "replay_prefix_ns": [
+        440000000,
+        240000000,
+        270000000
+      ],
+      "common_time_ns": 550000000,
+      "diagnostic_relative": 0.20931171177496016,
+      "gate": "NOT_EVALUATED",
+      "new_accepted_microsteps": 30,
+      "rejected_microstep_ns": 557000000,
+      "overdraw_ng": 1,
+      "projection_tests": 5,
+      "exhaustive_random_cases": 10000,
+      "private_delta": {
+        "name": "M1_I28_coast_continuation_DELTA.zip",
+        "sha256": "dd371a9ef7042329fe3f17d608b99203d922ae9ba28a698930e8b79384f9abb4",
+        "bytes": 1614368,
+        "base": "I27/final",
+        "library": "/引擎",
+        "fresh_restore": "3 DB byte-identical, Library readback exact"
+      },
+      "next": "Donor projection full receipt integration and same-genesis qualification; then actual subgrid/reflux. Preserve I27 remote verification and original failed trajectory."
     }
   },
   "schema": 1,
