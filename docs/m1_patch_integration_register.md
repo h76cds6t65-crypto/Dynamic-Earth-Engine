@@ -152,3 +152,7 @@ Frozen I36, same I37 runner; recovered8 earlier commands and new11 this turn, fi
 
 ## I40 — fine replay 600ms
 Same frozen I36 and I37 runner, ten new exact commands, fine62/102, total266/306; two timed out batches recovered at durable59/62, all 516 payloads and I39 prefixes exact, all 3 DB integrity/FK and fresh evidence validation PASS. Original forward gate inherited; full replay PARTIAL, CI/independent host NOT_RUN, E017/E018/M0/M1 NOT_ADMITTED. I39 and I40 evidence pending; no production adoption. See docs/m1_integration_i40_review.md. Prompt VALID.
+
+
+## I41 — fine replay 700ms, fresh world restoration
+Same frozen I36 and I37 runner; ten new exact commands, fine72/102, total276/306. Fresh I33–I36 restore469/491/516, exact 516 payloads, three DB SHA/integrity/FK, I40 prefixes and fresh evidence checks PASS. Nine successful physical batches, no physical timeout; no measured speedup or production adoption. I40 Dots VERIFIED_RESTORE, I41 evidence pending. Forward gate inherited PASS, full replay PARTIAL, CI/independent host NOT_RUN, E017/E018/M0/M1 NOT_ADMITTED. See docs/m1_integration_i41_review.md. Prompt VALID.
