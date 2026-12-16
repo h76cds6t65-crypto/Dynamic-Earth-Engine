@@ -107,7 +107,7 @@ jobs:
             c1workers) timeout 240s python3 -u tools/experiment_m1_i26_c1.py workers ;;
             c1exact) timeout 240s python3 -u tools/experiment_m1_i27_exact_compare.py ;;
             maturehydro)
-              python3 -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6
+              python3 -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5
               timeout 180s python3 -u tools/experiment_m1_i27_reference.py --download
               ;;
             *) exit 2 ;;
