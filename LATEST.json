@@ -487,6 +487,66 @@
         "status": "LOCAL_DOWNLOAD_ONLY_PENDING_TRANSFER"
       },
       "next": "Canonical zero-mass packet representation with pinned candidate and regression, same-genesis three-factor independent evolution, no history splice; verify original 1s gate; G1/M268 subgrid/reflux; concurrent private migration."
+    },
+    "i32_wip": {
+      "phase": "M1-I32",
+      "status": "VERIFIED_OFFLINE_BOUNDED_POSITIVE_PACKET_NEW_GENESIS_NOT_ADMITTED",
+      "commit": "e137e90a24412c0eeea92d92af6df81e999e8fc4",
+      "register_commit": "531493f366fb0694a88af14e66a18f0fcb720079",
+      "report": "docs/m1_integration_i32_review.md",
+      "source_pins": {
+        "coast": "1967400cc3177375a32c4e1d5b25ca55a2704c98",
+        "durable": "049bc4b53c9f5f72f9a1d943105e001ef76c109f",
+        "transport": "add29e6692614934d97bf14db60822f589c2b759"
+      },
+      "candidate_ticks_ns": [
+        600000000,
+        330000000,
+        140000000
+      ],
+      "accepted_microsteps": 1070,
+      "groups": 183040,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "cfl_retries": 0,
+      "common_time_ns": 140000000,
+      "diagnostic_relative": 0.6391286425247933,
+      "strict_shrink": false,
+      "matched_command_effects": [
+        62,
+        35,
+        16
+      ],
+      "local_tests": "4/4 PASS including 3000 randomized cases",
+      "detached": {
+        "start": 750000000,
+        "end": 760000000,
+        "steps": 10,
+        "scope": "read-only normalized copy, not continuation"
+      },
+      "gate": "NOT_EVALUATED",
+      "full_replay": "NOT_RUN",
+      "ci": "NOT_RUN",
+      "private_archive": {
+        "name": "M1_I32_positive_packet_candidate.zip",
+        "bytes": 13486904,
+        "sha256": "c179161c1635444429aa1b0eb546eb0c8ec316cfe47c4e8283679c94781df11a",
+        "payloads": 408,
+        "db_sha256": [
+          "c5a7e600a15a2088bcb170b14efd36143de64346c4604ed90c823e6275a0017e",
+          "8dbae3f38f30afb9a118f794538e62d060e15dabfba79deb816ba7da3721f6e4",
+          "c4475726449a236bcac0c9c8a261d0e7d8923290b8c44e0cc3a5f589771c7fce"
+        ],
+        "standalone": true,
+        "status": "PENDING_TRANSFER",
+        "dots_manifest": {
+          "name": "M1_I32_dots_manifest.json",
+          "bytes": 1329,
+          "sha256": "0564e029f2ef7848baf5044773fec8c957c6efdaa0d3aa99a37ff45e76d188e5",
+          "parts": 1
+        }
+      },
+      "next": "Continue same I32 identity to 1s; full reopen; original gate; actual subgrid/reflux if needed; no history splice."
     }
   },
   "schema": 1,
@@ -6373,18 +6433,32 @@
     "vault_index": "BACKUP_INDEX.json",
     "inventory_count": 771,
     "inventory_status": "METADATA_ONLY",
-    "i29_archive_status": "PENDING_TRANSFER",
+    "i29_archive_status": "VERIFIED_REMOTE_BYTES",
     "local_i29_sha256": "d3e30ff261077334c94d4b8d410fba73d9529a8d01a66317dcb43827960294fd",
     "cleanup": "NOT_AUTHORIZED_UNTIL_REMOTE_BYTES_AND_RESTORE_VERIFIED",
     "formal_admission_unchanged": true,
     "original_v011_members_verified_remote": 7,
-    "i30_archive_status": "PENDING_TRANSFER",
-    "i31_archive_status": "PENDING_TRANSFER",
+    "i30_archive_status": "VERIFIED_REMOTE_BYTES",
+    "i31_archive_status": "VERIFIED_RESTORE_REPORTED_BY_DOTS",
     "large_asset_policy": {
       "commit": "3c83a40134ae256acaca8cc02e2e9ca8f13baed1",
       "effective": "I29 onward",
       "status": "OWNER_CONFIRMED",
       "transport": "owner-run release tool saved, local verification only; remote binary transfer blocked"
+    },
+    "i29_i31_bundle": {
+      "status": "VERIFIED_RESTORE_REPORTED_BY_DOTS",
+      "gpt_check": "8 remote asset sizes and digests match",
+      "gpt_independent_download": "NOT_RUN",
+      "sha256": "9f0e8d9d10341612969148b8f1e71e583bd7247963894f7473235ea6dc988e44",
+      "no_repeat": true
+    },
+    "i32_archive_status": "PENDING_TRANSFER",
+    "collaboration": {
+      "policy_commit": "556e8ab72cea7459bc4e668a7912f658a5c4b453",
+      "handoff_policy": "docs/GPT_DOT_COLLABORATION_POLICY.md",
+      "status": "OWNER_CONFIRMED",
+      "transport": "owner-mediated Dots, no direct bridge, concrete archive/manifest/prompt per round"
     }
   }
 }
