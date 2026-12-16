@@ -1,5 +1,14 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-16｜M1-I29 原生海岸集中支付接入（獨立候選，原始驗收未通過）
+工程報告：https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/e7311b39eaf917cbf2667267ec27d065431dbf79/docs/m1_integration_i29_review.md
+開發分支 dev/m1-integration 提交 e7311b39eaf917cbf2667267ec27d065431dbf79；I27 29/29 仍是最新遠端核實候選。原 v0.11/I28 archive/3DB/377 coast source pins 核對。I29 distinct candidate (tools/i29/prepare.py, new identity) 直接重用原生水力、床層、孔隙、侵蝕/床載/懸浮、外部動量及耐久帳本，只集中 E/B 與 D/T 原始支付，嚴格精確 raw ng aggregate cap，原水量檢查保留，未啟用於原版本。Detached 原550→560ms 十微步全過，557/558ms 各修正1ng，原DB不變。
+從全新相同物理初始條件獨立運行，初次工具逾時後同 I29 新DB續跑：粗/中/細1000/610/560ms，2170接受微步、0水固殘差、0 CFL retry，原71/58/57事件物理收據一致（僅移除新增診斷欄），細格實際兩筆修正。共同560ms出口707.286539723712/1293.26950752469/1621.291219902235kg，20.232127846675503% strict shrink true；原始1s三因子NOT_EVALUATED。新細格560→570ms在564ms拒絕：r5c5活動庫9706252768ng，raw aggregate超59/33554432ng (~1.758337e-6ng)，rounded sum等庫存；精確需求比例cap參考與worker最大差1.4952264e-6ng。保留原始I28整數超支與I29 raw拒絕，原候選/DB不改，失敗窗口原子不變。新候選下輪應從原始相同genesis獨立採用精確有界需求分配，記錄worker差異與事前誤差預算，非放寬I29。完整物理fresh reopen及CI尚未執行。
+選用候選fast_donor.py common binary64 denominator整數特化，10005 cases/3346 rejects逐項一致，五配對5/5較快，median ratio .3437409843574858，只輔助函式、NOT_ADOPTED/非全引擎。B NOT_RUN、D保留I27。次網格/G1/M268、reflux及dry-capable D待續。
+重要恢復阻礙：完整私人 M1_I29_strict_donor_candidate.zip (52121867 bytes, SHA256 d3e30ff261077334c94d4b8d410fba73d9529a8d01a66317dcb43827960294fd, 427 payloads, 3DB fresh extraction byte-identical) 已生成但 Library 達儲存上限，拒絕上傳，LOCAL_DOWNLOAD_ONLY。使用者需保留本輪提供的ZIP或提供合法私人備份空間；本GitHub只保存程式、公開工程摘要，不包含DB。恢復命令與DB pins見I29報告。若ZIP不可取得，從原I28私有封存與I29程式重新運算，不宣稱I29完整DB已遠端保存。
+正式M34/latest_verified、原I28軌跡690/560/550及replay440/240/270、原始1s 15.7249046% FAIL、10%/strict shrink、E017/E018及M0/M1 NOT_ADMITTED不變。無main/force/paid compute，不刪舊資料。
+
+
 ## 2026-12-16｜M1-I28 原始海岸續跑、供體量化拒絕與候選修正（LOCAL BOUNDED）
 工程報告：https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/f69aa36124b08e1b95b1a7bd4830955708cfcd1e/docs/m1_integration_i28_review.md
 開發分支 dev/m1-integration 提交 f69aa36124b08e1b95b1a7bd4830955708cfcd1e，I27 遠端 29/29 仍為最新遠端驗證基準，不以 I28 取代。原始 v0.11 SHA256 核對；21 私有封存、337 payload、377 coast source pins 恢復。原 v6 粗/中/細 690/560/550ms；新增 30 接受微步，零水固殘差/零 CFL retry。細格 550→560ms 拒絕，557ms r5c5 活動層原庫 9663982542ng、獨立取整侵蝕/床載總 9663982543ng，超 1ng；原始 authority 不變，保留失敗。公共 550ms 551 samples，20.931171177496016% 差距、strict shrink true；不是正式 1s 收斂。細重播 250→270ms，前綴 440/240/270ms，同求解器。候選 tools/i28/m1_donor_projection_candidate.py，5 local tests PASS 含 10000 窮舉參考比較；未啟用、未經共同核心/CI/原始同初始驗收。無新效能宣稱。
