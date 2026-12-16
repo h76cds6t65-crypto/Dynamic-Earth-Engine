@@ -1,5 +1,11 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-17｜M1-I41 細網格物理重播700ms、重新恢復世界（非正式准入）
+報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/2fd4b5b3c6f512a41f500e89300ab5f6dac23ebf/docs/m1_integration_i41_review.md 。I40 Dots VERIFIED_RESTORE，兩遠端附件大小/SHA metadata exact；GPT遠端二進位下載NOT_RUN。GPT本地I33–I40八ZIP大小/SHA、I40 JSON/16 payload/CRC/coverage；fresh I33→I34→I35→I36恢復469/491/516，凍結I36全部516 payload及精確成員集合重核，三DB SHA/integrity/FK PASS。原v0.11完整ZIP未取得，參照保存05/78及原政策。
+同I32/I37 runner，粗/中102/102不重算，細62→72(600→700ms)，10筆新完整收據/chain/outbox/checkpoint吻合，合276/306，剩30筆。9個物理批次全部正常完成，合170.852616135秒，非walltime或加速比較；12/16秒預算保留原子命令餘裕。streaming呼叫不支援、一次工作目錄尚未建立而未執行物理，修復後正常。I40前綴102/102/62 exact，粗中證明不變。三證明budget0及fresh ZIP解出後再核PASS（零新物理命令）。無新物理核心/正式啟用/實測加速；I36原forward gate6.0447790169429215%/strict shrink true沿用，尚非全factor重播。CI/獨立主機NOT_RUN，E017/E018/M0/M1 NOT_ADMITTED，M34 formal/I27 selected29/29、歷史15.7249046% FAIL及E299 BLOCKED保留。
+I41 evidence-only ZIP 773474 bytes SHA37c20b93b6b62ba491c830876af8167578c22b716bf6933c5b5a7e94f0e287a1，17 payload CRC/SHA/coverage及fresh證明核對PASS，內清冊SHA28251ed7420e617a47850ea1b2c2981d40309fbdd327ad1438bfde68ef14c4f5；外清冊4112 bytes SHA0505d1e4543d6e8544fd7e0af7be23e6af3ec439ff32eddd1010d36b362670b9。I33–I36世界依賴、I37–I40歷史證據保留，無DB delta，PENDING_TRANSFER，無需分卷，不重傳已驗祖先。不刪資料/付費/改main。下一步只續細700→1000ms，30筆待算，再獨立host及原准入。提示詞VALID。
+
+
 ## 2026-12-16｜M1-I40 細網格物理重播600ms（非正式准入）
 報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/389ccf1236cf041970b56b6c52d11c8c01e551ff/docs/m1_integration_i40_review.md 。I39開工及收尾均PENDING_TRANSFER，未見Release；I33–I38 Dots VERIFIED_RESTORE保留。GPT本地I33–I39七ZIP大小/SHA、I39 JSON/18 payload/CRC/coverage/三證明pins及凍結I36全部516 payload核對；本輪重用已恢復I36，不冒稱fresh祖先恢復或遠端二進位下載。原v0.11完整ZIP未取得，參照保存05/78及政策。
 同I32/I37 runner，粗/中102/102不重算，細52→62(500→600ms)，10筆新完整收據/chain/outbox/checkpoint吻合，合266/306，剩40筆。7批中5批完整回報共120.896517601秒，不含2逾時批次（59/62筆已原子保存）；59筆budget0驗證後續跑，終點三證明budget0及fresh ZIP解出後再核PASS（零新物理命令）。streaming呼叫不支援未執行。I39前綴102/102/52、三DB SHA/integrity/FK及全部516 SHA unchanged。無新物理核心/正式啟用/實測加速，I36原forward gate6.0447790169429215%/strict shrink true沿用，尚非全factor重播。CI/獨立主機NOT_RUN，E017/E018/M0/M1 NOT_ADMITTED，M34 formal/I27 selected29/29、歷史15.7249046% FAIL及E299 BLOCKED保留。
