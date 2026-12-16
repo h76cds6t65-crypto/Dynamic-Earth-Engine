@@ -1,16 +1,5 @@
 {
   "m1_current_candidate": {
-    "pending_candidate": {
-      "version": "M1-I21",
-      "commit": "540837689c37ee43faf118a350b25de0fda269df",
-      "branch": "dev/m1-integration",
-      "rollback": "357c799a3f0be9514a64f8faf70a3cf79dfff683",
-      "run": 49710312412,
-      "status": "CI_QUEUED_AT_READBACK_NOT_VERIFIED",
-      "scope": "finite ocean on shared packet AMR candidate; no formal promotion",
-      "report": "docs/m1_integration_i21_candidate.md",
-      "next": "Read final CI, fix or verify before promotion; keep I20 verified and original coast pins unchanged."
-    },
     "updated": "2026-12-16",
     "policy": {
       "main_program": 40,
@@ -25,21 +14,21 @@
       "mode_specific_verification": true
     },
     "latest_verified_candidate": {
-      "version": "M1-I20",
-      "commit": "357c799a3f0be9514a64f8faf70a3cf79dfff683",
-      "tested_commit": "a40993de0e2115819cadd0bd52a10e0dd6aaa38c",
-      "run": 49708632353,
-      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_AMR",
-      "packetamr_job": 153123371269
+      "version": "M1-I21",
+      "commit": "05110fe48dbf71276241c0a763befb02e7e5f3a3",
+      "tested_commit": "540837689c37ee43faf118a350b25de0fda269df",
+      "run": 49710312412,
+      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_OCEAN",
+      "packetocean_job": 153129000839
     },
     "work_in_progress": {
-      "version": "M1-I20",
+      "version": "M1-I21",
       "branch": "dev/m1-integration",
-      "commit": "357c799a3f0be9514a64f8faf70a3cf79dfff683",
-      "rollback": "4598c33d09cccb73fadc54cffe01a402dfd5b60a",
-      "run": 49708632353,
+      "commit": "05110fe48dbf71276241c0a763befb02e7e5f3a3",
+      "rollback": "357c799a3f0be9514a64f8faf70a3cf79dfff683",
+      "run": 49710312412,
       "status": "CI_SUCCESS_SELECTED_NOT_FORMAL",
-      "scope": "shared packet morph dynamic regional fan8 refine, subsequent actual flux/source; homogeneous coarsen control only; native grid fixed, closed walls",
+      "scope": "two bounded shared packet-AMR finite ocean windows, actual refine and post-remap exchange; 1ms; not native ocean PDE or long window",
       "patch_register": "docs/m1_patch_integration_register.md",
       "coast_delta": {
         "name": "M1_I20_coast_continuation_DELTA.zip",
@@ -63,17 +52,19 @@
         "job": 153122125772,
         "status": "TIMEOUT_EXIT_124",
         "scope": "three-window test; final state not verified"
-      }
+      },
+      "private_i20_delta_recheck": "SHA256 and ZIP integrity PASS, full chain not reconstructed",
+      "next": "I22 common active donor budget native bedload/erosion; long-window profile; original 1s/replay and scale audit"
     },
     "formal_admission": "NOT_ADMITTED",
     "note": "Do not replace latest_verified formal M34 or historical next. START_HERE top is current M1 continuation.",
     "previous_verified_candidate": {
-      "version": "M1-I19",
-      "commit": "4598c33d09cccb73fadc54cffe01a402dfd5b60a",
-      "tested_commit": "4ef88d5dd67fa27a4dd74c96f94e201e13800bad",
-      "run": 49691204502,
-      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_MORPH",
-      "nativepacket_job": 153065086063
+      "version": "M1-I20",
+      "commit": "357c799a3f0be9514a64f8faf70a3cf79dfff683",
+      "tested_commit": "a40993de0e2115819cadd0bd52a10e0dd6aaa38c",
+      "run": 49708632353,
+      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_AMR",
+      "packetamr_job": 153123371269
     }
   },
   "schema": 1,
