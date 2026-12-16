@@ -1,5 +1,81 @@
 {
   "m1_current_candidate": {
+    "i38_wip": {
+      "phase": "M1-I38",
+      "status": "VERIFIED_OFFLINE_COARSE_MEDIUM_FULL_GENESIS_REPLAY_FINE_PARTIAL_NOT_ADMITTED",
+      "commit": "84703d1829e8af01bda47fbca94ebed0307f3d45",
+      "report": "docs/m1_integration_i38_review.md",
+      "physics_identity": "unchanged I32, frozen I36; same I37 runner",
+      "target_ticks_ns": [
+        1000000000,
+        1000000000,
+        1000000000
+      ],
+      "replay_ticks_ns": [
+        1000000000,
+        1000000000,
+        310000000
+      ],
+      "replay_commands": [
+        102,
+        102,
+        33
+      ],
+      "new_commands": 46,
+      "matched_commands": 237,
+      "total_commands": 306,
+      "remaining_commands": 69,
+      "original_prefix_match": [
+        102,
+        67,
+        22
+      ],
+      "frozen_payloads_verified": 516,
+      "batches": 17,
+      "raw_batch_seconds": 292.89365871399986,
+      "prior_negative_controls": "I37 5/5 PASS_REJECTED; not rerun",
+      "gate": "PASS_FORWARD_NUMERIC_ONLY",
+      "diagnostic_relative": 0.060447790169429215,
+      "strict_shrink": true,
+      "full_replay": "PARTIAL_COARSE_MEDIUM_COMPLETE",
+      "ci": "NOT_RUN",
+      "independent_host": "NOT_RUN",
+      "previous_backup": "I37 Dots VERIFIED_RESTORE during round; GPT metadata exact and local archives verified; GPT remote binary download NOT_RUN",
+      "private_archive": {
+        "name": "M1_I38_genesis_replay_EVIDENCE.zip",
+        "bytes": 469752,
+        "sha256": "c4259ee9b99df4ccc67089a3b874724c1917631efa76fe6e6a2c8244e958d4d8",
+        "payloads": 27,
+        "internal_manifest_sha256": "1ff1aa032b25cdfe1158a867bb1cd4d4ccd571a41156d0dc820aa9830ddb90b9",
+        "dependencies": [
+          "I33 standalone",
+          "I34 delta",
+          "I35 delta",
+          "I36 delta",
+          "I37 evidence provenance/prefix"
+        ],
+        "target_manifest_sha256": "a7578392cdc52f7c125b7df14726d72aff5d85e81691fe23b40031cbb7d4cfb2",
+        "db_sha256": [
+          "d6e7c9053a44ce81fe58ec923fd19a5f4d97f0cb5ca6e7ce722f1aea2a91f0ea",
+          "3933dd3dceab56fcf5b5946b02d1ea64d61b9055d59186198aa7506ade962fc5",
+          "a81627513e993b7d105461aa69a72770f44d48a048c80fa32ffe5bebdc792739"
+        ],
+        "certificate_sha256": [
+          "955a2e8ff85e58679e9f99a160eafb988e1939cb1625450133e1288fa8009a9d",
+          "a8039a2b6c6950b895405072589e3a123becfd741b45e7b46f35bf3ab48b442c",
+          "594f715df4528d3d9a1222cf9362de332268ac8639b1f52cedffd1d3a31355d4"
+        ],
+        "status": "PENDING_TRANSFER",
+        "dots_manifest": {
+          "name": "M1_I38_dots_manifest.json",
+          "bytes": 4343,
+          "sha256": "8bda35701d66af54a78a16ea9a77e9c2ec214ae8b5e9fa591514c26e29e9d4e4",
+          "parts": 0
+        }
+      },
+      "next": "Resume fine310→1000ms only, then independent host and all original formal prerequisites.",
+      "prompt_validity": "VALID"
+    },
     "i37_wip": {
       "phase": "M1-I37",
       "status": "VERIFIED_OFFLINE_COARSE_FULL_GENESIS_REPLAY_MEDIUM_FINE_PARTIAL_NOT_ADMITTED",
