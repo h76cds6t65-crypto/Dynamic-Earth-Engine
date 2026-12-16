@@ -14,21 +14,21 @@
       "mode_specific_verification": true
     },
     "latest_verified_candidate": {
-      "version": "M1-I21",
-      "commit": "05110fe48dbf71276241c0a763befb02e7e5f3a3",
-      "tested_commit": "540837689c37ee43faf118a350b25de0fda269df",
-      "run": 49710312412,
-      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_OCEAN",
-      "packetocean_job": 153129000839
+      "version": "M1-I22",
+      "commit": "5810de8d60645a06019e27f645dff7b8ae5d039e",
+      "tested_commit": "0977a49353d1873a8c28d29d8667781b442407e2",
+      "run": 49711702904,
+      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_BEDLOAD",
+      "packetbedload_job": 153133556427
     },
     "work_in_progress": {
-      "version": "M1-I21",
+      "version": "M1-I22",
       "branch": "dev/m1-integration",
-      "commit": "05110fe48dbf71276241c0a763befb02e7e5f3a3",
-      "rollback": "357c799a3f0be9514a64f8faf70a3cf79dfff683",
-      "run": 49710312412,
+      "commit": "5810de8d60645a06019e27f645dff7b8ae5d039e",
+      "rollback": "05110fe48dbf71276241c0a763befb02e7e5f3a3",
+      "run": 49711702904,
       "status": "CI_SUCCESS_SELECTED_NOT_FORMAL",
-      "scope": "two bounded shared packet-AMR finite ocean windows, actual refine and post-remap exchange; 1ms; not native ocean PDE or long window",
+      "scope": "two 1ms total shared FC/WP packet AMR ocean windows; native seam bedload; no native microstep equivalence",
       "patch_register": "docs/m1_patch_integration_register.md",
       "coast_delta": {
         "name": "M1_I20_coast_continuation_DELTA.zip",
@@ -53,18 +53,33 @@
         "status": "TIMEOUT_EXIT_124",
         "scope": "three-window test; final state not verified"
       },
-      "private_i20_delta_recheck": "SHA256 and ZIP integrity PASS, full chain not reconstructed",
-      "next": "I22 common active donor budget native bedload/erosion; long-window profile; original 1s/replay and scale audit"
+      "private_i20_delta_recheck": "mounted SHA256 and ZIP integrity PASS; full chain not rebuilt",
+      "next": "I23 native connected sea reset/rain compatibility; exact stage profile and trusted-prefix optimization; original 1s/replay and scale audit",
+      "i22_profile": {
+        "max_fraction_bits": [
+          665,
+          4212
+        ],
+        "ledger_verify_s": [
+          0.115333401,
+          0.488707887
+        ],
+        "scan_index_median_ms": [
+          1.124536,
+          1.076991
+        ],
+        "scope": "different replay lengths; matched small demand timing only; no long-window proof"
+      }
     },
     "formal_admission": "NOT_ADMITTED",
     "note": "Do not replace latest_verified formal M34 or historical next. START_HERE top is current M1 continuation.",
     "previous_verified_candidate": {
-      "version": "M1-I20",
-      "commit": "357c799a3f0be9514a64f8faf70a3cf79dfff683",
-      "tested_commit": "a40993de0e2115819cadd0bd52a10e0dd6aaa38c",
-      "run": 49708632353,
-      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_AMR",
-      "packetamr_job": 153123371269
+      "version": "M1-I21",
+      "commit": "05110fe48dbf71276241c0a763befb02e7e5f3a3",
+      "tested_commit": "540837689c37ee43faf118a350b25de0fda269df",
+      "run": 49710312412,
+      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_OCEAN",
+      "packetocean_job": 153129000839
     }
   },
   "schema": 1,
