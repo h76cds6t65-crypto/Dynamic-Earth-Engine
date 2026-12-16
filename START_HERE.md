@@ -1,5 +1,12 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-16｜M1-I28 原始海岸續跑、供體量化拒絕與候選修正（LOCAL BOUNDED）
+工程報告：https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/f69aa36124b08e1b95b1a7bd4830955708cfcd1e/docs/m1_integration_i28_review.md
+開發分支 dev/m1-integration 提交 f69aa36124b08e1b95b1a7bd4830955708cfcd1e，I27 遠端 29/29 仍為最新遠端驗證基準，不以 I28 取代。原始 v0.11 SHA256 核對；21 私有封存、337 payload、377 coast source pins 恢復。原 v6 粗/中/細 690/560/550ms；新增 30 接受微步，零水固殘差/零 CFL retry。細格 550→560ms 拒絕，557ms r5c5 活動層原庫 9663982542ng、獨立取整侵蝕/床載總 9663982543ng，超 1ng；原始 authority 不變，保留失敗。公共 550ms 551 samples，20.931171177496016% 差距、strict shrink true；不是正式 1s 收斂。細重播 250→270ms，前綴 440/240/270ms，同求解器。候選 tools/i28/m1_donor_projection_candidate.py，5 local tests PASS 含 10000 窮舉參考比較；未啟用、未經共同核心/CI/原始同初始驗收。無新效能宣稱。
+私人 Library /引擎/M1_I28_coast_continuation_DELTA.zip（1614368 bytes；SHA256 dd371a9ef7042329fe3f17d608b99203d922ae9ba28a698930e8b79384f9abb4；I27/final base），0/521/1119 changed blocks，28 restored payloads；三 DB fresh restore byte-identical、Library readback cmp。恢復命令見工程報告，私人資料不公開。
+下一步：優先供體集中量化與共同 receipt/packet/carrier/momentum/床層核對，保持原始失敗不可改寫；新求解器必須由相同 genesis 獨立演化，不拼接不同物理歷史。次網格 G1/M268、reflux、C1 時間面餘數、D dry-capable、B 精確後端待續；不降 10%/strict shrink，不捏造地形。原始歷史 15.7249046% FAIL、1s NOT_EVALUATED，E017/E018、M0/M1 NOT_ADMITTED，M34 formal latest_verified 不變。全共同核心本地未恢復，原始海岸來源及 DB 已恢復；不改 main/force/付費算力。
+
+
 ## I27 最終 CI 回讀（取代下方 IN_PROGRESS 狀態）
 最新工程報告 bd32d36fa6e937ab723fc8333c08f3557910cc19，實測 checkout 87cc1890be03c53bd06e0a7e2b471d21cf0410ce。[CI 49730749835](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/actions/runs/49730749835) 完成 SUCCESS，29/29 selected jobs SUCCESS。historic exact job153196028335 第三事件144.705241371s，full oracle57.423495467s，fresh reopen完成，head同7cd55651789e17a2c5dcd069f02e6deae7b038721131789a9ac8a44bac9521e6。兩次360s extended歷史驗證通過；不冒稱算術加速、不覆寫原240s逾時或首次NumPy dependency失敗。最新selected全綠回滾為87cc1890be03c53bd06e0a7e2b471d21cf0410ce，I23舊全綠保留。原始1s海岸NOT_EVALUATED、M0/M1 NOT_ADMITTED。I28維持次網格實際整合優先。
 
