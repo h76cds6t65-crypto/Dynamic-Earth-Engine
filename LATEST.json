@@ -2,66 +2,67 @@
   "m1_current_candidate": {
     "updated": "2026-12-16",
     "policy": {
-      "main_program": 40,
-      "formal_integration": 30,
-      "m1_admission": 15,
-      "regression_performance": 10,
-      "necessary_independent_patch": 5,
+      "mature_solver_subgrid_reuse": 30,
+      "efficient_conservative_compiled_core": 25,
+      "original_convergence_admission": 20,
+      "patch_amr_reflux_multirate": 15,
+      "spherical_map_m0_evidence": 10,
       "kind": "adaptive scheduling weights, not measured effort",
       "supersedes_older": true,
       "reuse_before_research": true,
-      "patch_register": "docs/m1_patch_integration_register.md",
-      "mode_specific_verification": true
+      "mode_specific_verification": true,
+      "document": "docs/MATURE_NUMERICAL_ARCHITECTURE_POLICY.md",
+      "patch_register": "docs/m1_patch_integration_register.md"
     },
     "latest_verified_candidate": {
-      "version": "M1-I24",
-      "commit": "5a3b49519134d739c82ddbf4b496f07bb3a39aca",
-      "tested_commit": "cfb4ea3ad54e8dc7ef820ca88a90f1247bf915de",
-      "run": 49714473079,
-      "scope": "VERIFIED_REMOTE_SELECTED_I24_FORCING_LONG_SCALE_AND_ORIGINAL_COAST_BOUNDED",
+      "version": "M1-I25",
+      "commit": "c4b578cdef9ca1655ea1ce38157612d662f3314e",
+      "tested_commit": "4d9ca5e2688babfc43f687eeadb4e4b35cfd6e7a",
+      "run": 49727618132,
+      "scope": "VERIFIED_REMOTE_SELECTED_I25_BOUNDED_SYNC_STOCK_AND_ORIGINAL_COAST_BOUNDED",
       "ci_conclusion": "failure",
-      "selected_pass": 22,
-      "selected_total": 23,
-      "forcing_long_job": 153142750543,
-      "scale_job": 153142751059,
-      "historic_long_job": 153142750617,
+      "selected_pass": 24,
+      "selected_total": 25,
+      "compare_job": 153185823525,
+      "long_job": 153185822987,
+      "historic_long_job": 153185822915,
       "historic_status": "THIRD_ADVANCE_AND_FULL_ORACLE_PASS_FRESH_REOPEN_TIMEOUT",
       "last_all_green": "58713f6fb17aa0ebee3592fc429ae8dece60974d"
     },
     "work_in_progress": {
-      "version": "M1-I24",
+      "version": "M1-I25",
       "branch": "dev/m1-integration",
-      "commit": "5a3b49519134d739c82ddbf4b496f07bb3a39aca",
-      "rollback": "58713f6fb17aa0ebee3592fc429ae8dece60974d",
-      "run": 49714473079,
-      "status": "CI_PARTIAL_SUCCESS_HISTORIC_TIMEOUT_NOT_FORMAL",
-      "scope": "forcing three windows 1.5ms and scale factor2 2 windows 1ms full oracle and reopen; historic third commit/oracle but reopen timeout",
+      "commit": "c4b578cdef9ca1655ea1ce38157612d662f3314e",
+      "rollback": "5a3b49519134d739c82ddbf4b496f07bb3a39aca",
+      "run": 49727618132,
+      "status": "CI_PARTIAL_SUCCESS_C0_PASS_HISTORIC_TIMEOUT_NOT_FORMAL",
+      "scope": "C0 opt-in bounded sync closing physical stocks with exact nonspendable reserve; 3 matched windows and 20 C0 windows with fresh full replay",
       "patch_register": "docs/m1_patch_integration_register.md",
       "coast_delta": {
-        "name": "M1_I24_coast_continuation_DELTA.zip",
-        "bytes": 1321507,
-        "sha256": "db021827880d4dfcdfa831b8322cc553015a32047fc5a1e016c6f7de4053fba3",
-        "base": "I20/final",
+        "name": "M1_I25_coast_continuation_DELTA.zip",
+        "bytes": 1344766,
+        "sha256": "253db8d240d03399affc1cdbd4431d97797b8f2faad191f77a2a65d90a353d3d",
+        "base": "I24/final",
         "ticks_ns": [
           690000000,
-          500000000,
-          500000000
+          510000000,
+          510000000
         ],
         "verified_prefix_ns": [
           440000000,
           240000000,
-          210000000
+          220000000
         ],
         "gate": "NOT_EVALUATED"
       },
       "long_window_test": {
-        "run": 49714473079,
-        "job": 153142750617,
+        "run": 49727618132,
+        "job": 153185822915,
         "status": "TIMEOUT_EXIT_124_AFTER_THIRD_ADVANCE_AND_FULL_ORACLE",
-        "scope": "fresh reopen full replay unfinished; historical 49708252324 timeout retained"
+        "scope": "historical exact fresh reopen unfinished; I20/I24 failures retained"
       },
       "private_i20_delta_recheck": "actual SHA256 and unzip -t PASS; full chain not rebuilt",
-      "next": "I25 exact arithmetic profile and optional exact backend with full receipt oracle; staged long validation/reopen without rewriting 240s failure; restore I24 and original 1s/replay",
+      "next": "I26 C1 quantized conservative face/source transfers and capacity-safe residual feedback; exact A and mature D/analytic hydro comparisons, C0 distinct scale/time/worker/guards, original coast 1s/replay continue; subgrid/reflux/global frames and M0 formal evidence",
       "i22_profile": {
         "max_fraction_bits": [
           665,
@@ -127,19 +128,64 @@
           96163
         ],
         "scope": "matched first-window only; full long runtime not matched"
+      },
+      "private_i25_delta_recheck": "17 historical data archives plus I24 and source restored; new delta fresh restore and Library byte-identical",
+      "i25_profile": {
+        "matched_3_window_wall_s": [
+          23.326300425,
+          1.746204321
+        ],
+        "speedup": 13.358288113524832,
+        "receipt_max_bytes": [
+          6732950,
+          798494
+        ],
+        "db_bytes": [
+          14798848,
+          1937408
+        ],
+        "carbon_bits_exact": [
+          610,
+          7455,
+          73800
+        ],
+        "carbon_bits_c0": [
+          46,
+          45,
+          46
+        ],
+        "c0_20_windows_wall_s": 15.874962301,
+        "c0_20_fresh_replay_s": 4.425548282,
+        "c0_20_reserve_si": [
+          1.30025e-9,
+          2.419e-9,
+          2.5875e-9
+        ],
+        "scope": "one matched 3-window pair; C0 20-window only; not general accuracy or speed"
+      },
+      "candidate_modes": {
+        "A": "unchanged Fraction reference",
+        "B": "NOT_RUN",
+        "C0": "bounded sync stock projection with nonspendable reserve, no feedback",
+        "D": "NOT_RUN"
       }
     },
     "formal_admission": "NOT_ADMITTED",
-    "note": "Do not replace latest_verified formal M34 or historical next. START_HERE top is current M1 continuation.",
+    "note": "Use original v0.11 and MATURE_NUMERICAL_ARCHITECTURE_POLICY. Do not replace latest_verified formal M34 or historical next. START_HERE top current I25.",
     "previous_verified_candidate": {
-      "version": "M1-I23",
-      "commit": "58713f6fb17aa0ebee3592fc429ae8dece60974d",
-      "tested_commit": "be27129fc1bb42265853f97bebf40478b9cb4241",
-      "run": 49713543496,
-      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_FORCING_PREFIX",
-      "packetforcing_run": 49713339764,
-      "packetforcing_job": 153138959271,
-      "packetprefix_job": 153139650329
+      "version": "M1-I24",
+      "commit": "5a3b49519134d739c82ddbf4b496f07bb3a39aca",
+      "tested_commit": "cfb4ea3ad54e8dc7ef820ca88a90f1247bf915de",
+      "run": 49714473079,
+      "scope": "VERIFIED_REMOTE_SELECTED_I24_FORCING_LONG_SCALE_AND_ORIGINAL_COAST_BOUNDED",
+      "ci_conclusion": "failure",
+      "selected_pass": 22,
+      "selected_total": 23,
+      "forcing_long_job": 153142750543,
+      "scale_job": 153142751059,
+      "historic_long_job": 153142750617,
+      "historic_status": "THIRD_ADVANCE_AND_FULL_ORACLE_PASS_FRESH_REOPEN_TIMEOUT",
+      "last_all_green": "58713f6fb17aa0ebee3592fc429ae8dece60974d"
     }
   },
   "schema": 1,
