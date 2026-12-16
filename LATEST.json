@@ -15,54 +15,58 @@
       "patch_register": "docs/m1_patch_integration_register.md"
     },
     "latest_verified_candidate": {
-      "version": "M1-I26",
-      "commit": "f8f24ac53e8d8b53e87eec28ec9044c42c69a1bc",
-      "tested_commit": "af218dbc2e91ca76a63feb6a83e1be2fc5a850b3",
-      "run": 49729019959,
-      "scope": "VERIFIED_REMOTE_SELECTED_I26_C1_PAYMENTS_LOCAL_FEEDBACK_WORKERS_AND_COAST_BOUNDED",
-      "ci_conclusion": "failure",
-      "selected_pass": 26,
-      "selected_total": 27,
-      "compare_job": 153190396502,
-      "worker_job": 153190396494,
-      "historic_long_job": 153190396532,
-      "historic_status": "THIRD_ADVANCE_AND_FULL_ORACLE_PASS_FRESH_REOPEN_TIMEOUT",
+      "version": "M1-I27",
+      "commit": "ecfce2bf7c6e498dc63d319abbfde170df62f979",
+      "tested_commit": "87cc1890be03c53bd06e0a7e2b471d21cf0410ce",
+      "run": 49730749835,
+      "scope": "VERIFIED_REMOTE_SELECTED_I27_PINNED_WET_D_DIRECT_AC1_EXTENDED_HISTORIC_AND_COAST_BOUNDED",
+      "ci_conclusion": null,
+      "ci_status": "in_progress_at_readback",
+      "selected_pass": 28,
+      "selected_total": 29,
+      "compare_job": 153196028109,
+      "mature_job": 153196028266,
+      "historic_long_job": 153196028335,
+      "historic_status": "EXTENDED_360S_FIRST_RUN_COMPLETE; LATEST_IN_PROGRESS",
+      "historic_pass_run": 49730545994,
+      "historic_pass_job": 153195360238,
+      "first_run_dependency_failure_job": 153195360480,
       "last_all_green": "58713f6fb17aa0ebee3592fc429ae8dece60974d"
     },
     "work_in_progress": {
-      "version": "M1-I26",
+      "version": "M1-I27",
       "branch": "dev/m1-integration",
-      "commit": "f8f24ac53e8d8b53e87eec28ec9044c42c69a1bc",
-      "rollback": "c4b578cdef9ca1655ea1ce38157612d662f3314e",
-      "run": 49729019959,
-      "status": "CI_PARTIAL_SUCCESS_C1_PASS_HISTORIC_TIMEOUT_NOT_FORMAL",
-      "scope": "C1 quantized shared water and opening-limited sediment payments; bounded same-cell credit return; factor1 20 windows C0/C1 and factor2 4 windows worker equivalence/full reopen",
+      "commit": "ecfce2bf7c6e498dc63d319abbfde170df62f979",
+      "rollback": "f8f24ac53e8d8b53e87eec28ec9044c42c69a1bc",
+      "run": 49730749835,
+      "status": "SELECTED_D_AC1_HISTORIC_FIRST_RUN_PASS_LATEST_FINAL_PENDING_NOT_FORMAL",
+      "scope": "actual Clawpack5.14.0 pinned fully wet 1D independent f-wave reference; direct A/C1 3 windows and fresh reopen both, original historical exact extended qualification pass first run; coast bounded continuation",
       "patch_register": "docs/m1_patch_integration_register.md",
       "coast_delta": {
-        "name": "M1_I26_coast_continuation_DELTA.zip",
-        "bytes": 1366855,
-        "sha256": "9fb6da2e9f3072386eb6ebc9734a859ab9ac8918561f4b06550975b613be8e4d",
-        "base": "I25/final",
+        "name": "M1_I27_coast_continuation_DELTA.zip",
+        "bytes": 2234946,
+        "sha256": "9669afd8a32dd45ced9759f4454a2adf492bbac18723c26a56a7a39b5c713a25",
+        "base": "I26/final",
         "ticks_ns": [
           690000000,
-          520000000,
-          520000000
+          540000000,
+          540000000
         ],
         "verified_prefix_ns": [
           440000000,
           240000000,
-          230000000
+          250000000
         ],
         "gate": "NOT_EVALUATED"
       },
       "long_window_test": {
-        "run": 49729019959,
-        "job": 153190396532,
-        "status": "TIMEOUT_EXIT_124_AFTER_THIRD_ADVANCE_AND_FULL_ORACLE",
-        "scope": "historical exact fresh reopen unfinished; earlier failures retained"
+        "run": 49730545994,
+        "job": 153195360238,
+        "status": "SUCCESS_FULL_REOPEN_EXTENDED_360S",
+        "scope": "historic original fixture 3 windows; prior 240s timeouts retained, no speedup claim; latest repeat still pending"
       },
       "private_i20_delta_recheck": "actual SHA256 and unzip -t PASS; full chain not rebuilt",
-      "next": "I27 prioritize pinned mature D reference and original one-second convergence; C1 direct A short comparison, time-integrated face residual and capacity safety, real subgrid/reflux; stage historical exact replay separately, no repeated 20-window research",
+      "next": "I28 actual initialized subgrid storage/aperture integration reusing G1/M268 geometry and pressure/connected compartment evidence; coarse/fine and shared face/AMR; pinned dry-capable D, C1 time face residual safety; original coast and replay; verify latest CI final status",
       "i22_profile": {
         "max_fraction_bits": [
           665,
@@ -167,7 +171,7 @@
         "A": "unchanged Fraction reference",
         "B": "NOT_RUN",
         "C0": "bounded sync stock projection with nonspendable reserve, no feedback",
-        "D": "NOT_RUN: external connector/DNS/source pin unavailable",
+        "D": "VERIFIED_REMOTE fully wet 1D Clawpack 5.14.0 f-wave independent reference; dry/2D/AMR/source and authority NOT_RUN",
         "C1": "shared water quantum and solid source payments plus local credit return; exact momentum/tracer/carbon and C0 projection remain"
       },
       "private_i26_delta_recheck": "I25 verified base reused and archive/3DB/source rechecked; new delta fresh restore and Library byte-identical",
@@ -202,22 +206,60 @@
           5.137569067
         ],
         "scope": "one matched pair C0/C1; C1 vs A, general long-term accuracy and full fixed-point NOT_RUN"
+      },
+      "private_i27_delta_recheck": "I26 verified base reused; archive/3DB/377 source checked, new delta fresh restore and Library byte-identical",
+      "i27_profile": {
+        "matched_A_C1_3_window_s": [
+          [
+            29.066828521,
+            2.085499952
+          ],
+          [
+            24.099211516,
+            1.746213815
+          ]
+        ],
+        "db_bytes": [
+          14798848,
+          1249280
+        ],
+        "wet_dam_h_l1_current": [
+          0.028691493299711664,
+          0.01993255622689734,
+          0.013642306263088235
+        ],
+        "wet_dam_h_l1_D": [
+          0.026490652941262703,
+          0.017554760649926122,
+          0.011892341582374502
+        ],
+        "wet_dam_q_l1_current": [
+          0.11130516056475895,
+          0.07453014720030934,
+          0.05144519993011676
+        ],
+        "wet_dam_q_l1_D": [
+          0.0984812482183665,
+          0.06436557160350856,
+          0.044574008055557585
+        ],
+        "scope": "two matched A/C1 pairs; D fully wet 1D analytic convergence only, not production or M1"
       }
     },
     "formal_admission": "NOT_ADMITTED",
-    "note": "Original v0.11 and MATURE_NUMERICAL_ARCHITECTURE_POLICY. Do not replace formal latest_verified M34 or historical next. START_HERE top current I26.",
+    "note": "Original v0.11 and MATURE_NUMERICAL_ARCHITECTURE_POLICY. Do not replace formal latest_verified M34 or historical next. START_HERE top current I27.",
     "previous_verified_candidate": {
-      "version": "M1-I25",
-      "commit": "c4b578cdef9ca1655ea1ce38157612d662f3314e",
-      "tested_commit": "4d9ca5e2688babfc43f687eeadb4e4b35cfd6e7a",
-      "run": 49727618132,
-      "scope": "VERIFIED_REMOTE_SELECTED_I25_BOUNDED_SYNC_STOCK_AND_ORIGINAL_COAST_BOUNDED",
+      "version": "M1-I26",
+      "commit": "f8f24ac53e8d8b53e87eec28ec9044c42c69a1bc",
+      "tested_commit": "af218dbc2e91ca76a63feb6a83e1be2fc5a850b3",
+      "run": 49729019959,
+      "scope": "VERIFIED_REMOTE_SELECTED_I26_C1_PAYMENTS_LOCAL_FEEDBACK_WORKERS_AND_COAST_BOUNDED",
       "ci_conclusion": "failure",
-      "selected_pass": 24,
-      "selected_total": 25,
-      "compare_job": 153185823525,
-      "long_job": 153185822987,
-      "historic_long_job": 153185822915,
+      "selected_pass": 26,
+      "selected_total": 27,
+      "compare_job": 153190396502,
+      "worker_job": 153190396494,
+      "historic_long_job": 153190396532,
       "historic_status": "THIRD_ADVANCE_AND_FULL_ORACLE_PASS_FRESH_REOPEN_TIMEOUT",
       "last_all_green": "58713f6fb17aa0ebee3592fc429ae8dece60974d"
     }
