@@ -1,5 +1,12 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-16｜M1-I32 正質量封包候選與 GPT × Dots 協同
+報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/e137e90a24412c0eeea92d92af6df81e999e8fc4/docs/m1_integration_i32_review.md；開發最新531493f366fb0694a88af14e66a18f0fcb720079。保留handoff新增的docs/GPT_DOT_COLLABORATION_POLICY.md及入口連結；開發政策附錄commit556e8ab72cea7459bc4e668a7912f658a5c4b453。GPT開發/封存/分卷/提示詞、使用者交付Dots、Dots私人Release傳輸及恢復，GPT核對；無直接代理橋接。I29–I31遠端8/8附件size/digest由GPT核對，Dots索引記錄遠端下載/合併/CRC/434 payload恢復/三DB/SQLite完整性與FK通過；GPT未獨立下載或物理重播，不重傳。原v0.11 SHA及I30 425 payload CRC/SHA、380 source pins核對。
+I32 distinct positive candidate tools/i32/prepare_i32.py，coast1967400cc3177375a32c4e1d5b25ca55a2704c98/durable049bc4b53c9f5f72f9a1d943105e001ef76c109f/transportadd29e6692614934d97bf14db60822f589c2b759。保留原64ng投影檢查、守恆/材料/正質量順序/幾何，僅分別省略active/substrate零整數封包，兩worker入口共用，durable拒絕零封包。4/4 tests incl3000隨機組；唯讀I31 detached750→760ms十步，opening28零、後續16零省略，0水固殘差，原DB不變，不拼接。新同genesis獨立600/330/140ms，1070微步、183040 donor groups、早期0 cap/changed/zero removed、0 CFL retry/水固殘差，time-budget stop無物理拒絕。113命令effects與I30/I31共通前綴一致（排除新計數欄），結構/chain/outbox/export核對，非full replay。common140ms relative63.91286425247933% strict shrink false，不與I31 750ms直接比較。原始1s NOT_EVALUATED。
+I32 standalone ZIP M1_I32_positive_packet_candidate.zip 13486904 bytes SHA256 c179161c1635444429aa1b0eb546eb0c8ec316cfe47c4e8283679c94781df11a；408 payload SHA/CRC及3 fresh extracted DB exact。f1 c5a7e600a15a2088bcb170b14efd36143de64346c4604ed90c823e6275a0017e，f2 8dbae3f38f30afb9a118f794538e62d060e15dabfba79deb816ba7da3721f6e4，f4 c4475726449a236bcac0c9c8a261d0e7d8923290b8c44e0cc3a5f589771c7fce。M1_I32_dots_manifest.json 1329 bytes SHA0564e029f2ef7848baf5044773fec8c957c6efdaa0d3aa99a37ff45e76d188e5，單檔<20MB，PENDING_TRANSFER；已登私有索引。通用tools/i32/make_dots_manifest.py 19MB上限，實際單檔及synthetic兩卷重組PASS。使用者交付ZIP/清冊/提示詞給Dots，恢復指令見報告。無增量祖先依賴，舊I30/I31歷史保留。
+下一步同I32 identity由各自終點續驗至1s，細140→758→1000，full reopen與原始10%/strict shrink；未通過則G1/M268實際初始地形次網格/共同face/reflux及補丁整合。I27最新remote selected29/29、M34 formal latest_verified不變、E017/E018/M0/M1 NOT_ADMITTED、331E/13PLAY NOT_RUN、E299 BLOCKED。獨立主機/CI/full I32 replay NOT_RUN。無物理效能宣稱、main/force/付費/刪除。
+
+
 ## 長期開發與備份分工（2026-12-16 起）
 每輪先依 [GPT × Dots 協同開發與備份指引](docs/GPT_DOT_COLLABORATION_POLICY.md) 核對工程與前輪備份，保留原始驗收和歷史證據。早期的待傳輸記錄描述當時狀態；最新私有備份狀態只查私人索引，不重複上傳。
 
