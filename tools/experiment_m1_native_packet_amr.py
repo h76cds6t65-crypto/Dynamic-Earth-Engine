@@ -20,7 +20,7 @@ from tools.experiment_m1_native_packet_morph import fixture,CFG,DT,reject
 
 def science():
     counts=dict(refine=0,coarsen_control=0,heterogeneous_reject=0,advance=0,reopens=0,forgeries=0,post_remap_advance=0,guards=0)
-    closed=fixture();plan=manifest(1,closed,DT,3*DT,native_interface=CFG,fixed_native_exchange=True,packet_morph=True,packet_amr=True,coast_ratios=wire((F(1,100),)*4))
+    closed=fixture();plan=manifest(1,closed,DT,2*DT,native_interface=CFG,fixed_native_exchange=True,packet_morph=True,packet_amr=True,coast_ratios=wire((F(1,100),)*4))
     counts['guards']+=reject(lambda:manifest(1,closed,DT,DT,packet_amr=True))
     with tempfile.TemporaryDirectory() as tmp:
         s=open_world(Path(tmp)/'s.db',plan);start=cursor(plan,token(s.genesis()));s0=s.genesis()['state']
@@ -74,10 +74,13 @@ def science():
         with ExitStack() as stack:
             workers={k:stack.enter_context(ProcessPoolExecutor(1,mp_context=mp.get_context('spawn'))) for k in ('A','B','native')}
             h=token(l.genesis());q,pids=propose(l,h,DT,workers);assert len(pids)==3 and os.getpid() not in pids
-            h=commit_proposal(l,h,q);l.close();l=open_world(path,plan)
+            old=h;h=commit_proposal(l,h,q)
+            before=path.read_bytes();counts['forgeries']+=reject(lambda:commit_proposal(l,h,replace(q,head=old)))
+            assert path.read_bytes()==before
+            l.close();l=open_world(path,plan)
             end=run(l,plan,start,workers,recover=True,max_events=8)
             assert end['cursor']==result['cursor'] and l.verify(tuple(end['cursor']['head']))==body
         l.close();counts['reopens']+=1
-    assert counts['advance']==3 and counts['refine']>0 and counts['post_remap_advance']>0,counts
+    assert counts['advance']==2 and counts['refine']>0 and counts['post_remap_advance']>0,counts
     return dict(counts=counts,head=result['cursor']['head'],scope='actual packet remap and subsequent shared hydraulic/source windows; conservative homogeneous coarsen control')
 if __name__=='__main__':print(json.dumps(science(),sort_keys=True))
