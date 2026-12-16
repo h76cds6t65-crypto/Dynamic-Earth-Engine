@@ -148,3 +148,7 @@ Frozen I36, same tested I37 runner, coarse102/102 unchanged, medium102/102 full 
 
 ## I39 — recovered interrupted replay and actual fine continuation
 Frozen I36, same I37 runner; recovered8 earlier commands and new11 this turn, fine52/102 at500ms, total256/306. All 516 payloads unchanged, exact I38 prefixes, all 3 DB integrity/FK, fresh evidence verification PASS. No new physics source or adoption. Forward numeric gate inherited PASS; full replay PARTIAL, CI/independent host NOT_RUN, E017/E018/M0/M1 NOT_ADMITTED. I38 Dots VERIFIED_RESTORE, I39 evidence pending. See docs/m1_integration_i39_review.md. Prompt VALID.
+
+
+## I40 — fine replay 600ms
+Same frozen I36 and I37 runner, ten new exact commands, fine62/102, total266/306; two timed out batches recovered at durable59/62, all 516 payloads and I39 prefixes exact, all 3 DB integrity/FK and fresh evidence validation PASS. Original forward gate inherited; full replay PARTIAL, CI/independent host NOT_RUN, E017/E018/M0/M1 NOT_ADMITTED. I39 and I40 evidence pending; no production adoption. See docs/m1_integration_i40_review.md. Prompt VALID.
