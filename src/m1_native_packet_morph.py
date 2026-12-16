@@ -89,7 +89,7 @@ def validate(rows,areas,*,opening=False):
         # to hide it. First physical source releases any excess to surface.
         if p>cap+(F(1,10**10) if opening else F(0)):raise ValueError('packet pore capacity')
 
-def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True):
+def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True,boundary=None):
     if type(reuse_geometry) is not bool:raise ValueError('geometry reuse flag')
     m=ctx.mesh;validate(static,m.areas,opening=True)
     b=tuple(fraction(r['bed']) for r in static);p=tuple(fraction(r['pore']) for r in static)
@@ -125,9 +125,10 @@ def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True):
     # Adapt actual source receipts to the existing R02-25 exchange contract.
     physical=[wire(out),wire(bn),wire(pn),wire(log),paid,wire(prs),None,None,None,None,None,wire(dry)]
     newtags,local=carbon_exchange(tags,m.keys,b,p,physical)
-    wall,force,_=audit_sided(m,log)
+    wall,force,_,*external=audit_sided(m,log,boundary=boundary)
+    net=external[0] if external else (F(0),)*4
     for d in (1,2):
-        if sum(v[d] for v in out)-sum(v[d] for v in log[0][0])!=wall[d-1]+force[d-1]-sum(r[d+1] for r in prs):
+        if sum(v[d] for v in out)-sum(v[d] for v in log[0][0])!=wall[d-1]+force[d-1]+net[d]-sum(r[d+1] for r in prs):
             raise ArithmeticError('packet source momentum')
     check(newtags,out,bn,pn)
     return out,columns,bn,pn,newtags,dict(packets=packet_receipts,pore=wire(prs),carbon=wire(local),decisions=[decisions[k].status for k in m.keys],source_counts=counts)

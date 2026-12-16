@@ -42,7 +42,7 @@ def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=
     if packet_morph:result['packet_morph']=True
     if type(fixed_native_exchange) is not bool:raise ValueError('fixed mode flag')
     if fixed_native_exchange:
-        if native_interface is None or regional_open is not None or regional_ratio!=1 or step_ns>1000000:raise ValueError('fixed mode configuration')
+        if native_interface is None or (regional_open is not None and (not packet_amr or 'pool' not in regional_open)) or regional_ratio!=1 or step_ns>1000000:raise ValueError('fixed mode configuration')
         result['fixed_native_exchange']=True;result['amr']='frozen-mask'
     if packet_amr:result.update(packet_amr=True,amr='after-each-advance')
     return result

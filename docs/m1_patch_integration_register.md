@@ -30,3 +30,7 @@ Historical commit text search for coast convergence, subgrid, R02-25, E017, E018
 
 ## Final first-run readback
 Run 49708252324 job 153122125772 concluded FAILURE, exit code 124 (240s timeout), after 5/5 identical policy comparison pairs; no final three-window state/result. This is a longer-run completion/performance blocker, not an observed conservation assertion failure. Two-window verified checkout and 16/16 result remain valid only in their stated scope. Prioritize profiling exact fraction growth and full replay cost; preserve accuracy, history and original formal gate.
+
+
+## I21 candidate — finite ocean in shared packet-AMR (NOT_RUN)
+Reuse I16 `m1_finite_ocean.unpack/prescribed/settle_window`, R02-07 `settle`, I14 `m1_open_region.boundary`, E018 `subcycle_open`, R02 regional worker boundary and R02-25 carbon advect. Exact regional edge keys mapped to actual combined external face IDs on every prepared topology; reject native seam and mismatched owner/geometry. Packet source momentum includes signed exterior impulse; finite pool included exactly once in combined water/solid/carbon inventory, land net independently checked. Remap preserves pool. Original closed modes and schema21 baseline untouched. Candidate test targets two actual windows with dynamic remap, serial/spawn/recovery, tiny-pool rejection. No local runtime available in this turn; not verified; original I20 remains latest verified. No claim of native ocean PDE, native FC/WP bedload, long window speed or formal gate.

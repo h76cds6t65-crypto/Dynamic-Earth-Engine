@@ -74,7 +74,7 @@ def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,
     if type(packet_morph) is not bool or (packet_morph and not fixed_native_exchange):raise ValueError('packet mode flag')
     if type(fixed_native_exchange) is not bool:raise ValueError('fixed mode flag')
     if fixed_native_exchange:
-        if native_interface is None or regional_open is not None or regional_ratio!=1 or closed['mode']!='amr':raise ValueError('fixed mode configuration')
+        if native_interface is None or (regional_open is not None and (not packet_amr or 'pool' not in regional_open)) or regional_ratio!=1 or closed['mode']!='amr':raise ValueError('fixed mode configuration')
         return fixed.initial(result,packet_morph=packet_morph,packet_amr=packet_amr)
     return result
 

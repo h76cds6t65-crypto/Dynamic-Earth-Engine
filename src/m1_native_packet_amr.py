@@ -72,7 +72,7 @@ def change(s,dest,budget,*,opening=None,indexed=True):
     nxt['context']=pin([s['factor'],nxt['patches'],s['interface'],g,nxt['static'],s['provenance']])
     a=s['packet_amr'];nxt['packet_amr']=dict(a,spent=wire(fraction(a['spent'])+loss),last=s['tick'])
     newctx,yn,bn,pn,cn=prepared(nxt)
-    if inventory_rows(x,b,p,c)!=inventory_rows(yn,bn,pn,cn):raise ArithmeticError('packet remap global stocks')
+    if inventory_rows(x,b,p,c,s.get('regional_open'))!=inventory_rows(yn,bn,pn,cn,nxt.get('regional_open')) or s.get('regional_open')!=nxt.get('regional_open'):raise ArithmeticError('packet remap global stocks')
     if s['tick']!=nxt['tick'] or len(rows)!=1:raise ArithmeticError('packet transition identity')
     return nxt,dict(loss=wire(loss),budget=wire(budget),parents=wire(rows),old_context=s['context'],new_context=nxt['context'],old_support=s['support'],new_support=g,old_cells=len(m.keys),new_cells=len(n.keys),world_tick=s['tick'])
 

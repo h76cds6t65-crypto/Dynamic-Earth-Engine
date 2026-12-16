@@ -83,4 +83,56 @@ def science():
         l.close();counts['reopens']+=1
     assert counts['advance']==2 and counts['refine']>0 and counts['post_remap_advance']>0,counts
     return dict(counts=counts,head=result['cursor']['head'],scope='actual packet remap and subsequent shared hydraulic/source windows; conservative homogeneous coarsen control')
-if __name__=='__main__':print(json.dumps(science(),sort_keys=True))
+
+def finite_ocean_science():
+    # Same moving packet fixture, but use the far B exterior (A is the native seam).
+    from tools.experiment_m1_finite_ocean import cfg
+    from src.m1_finite_ocean import unpack,settle_window
+    closed=fixture()
+    ocean=cfg(w=F(1),area=F(1,8),patches=['B'])
+    options=dict(native_interface=CFG,fixed_native_exchange=True,packet_morph=True,packet_amr=True,coast_ratios=wire((F(1,100),)*4))
+    plan=manifest(1,closed,DT,2*DT,regional_open=ocean,**options)
+    reject(lambda:manifest(1,closed,DT,DT,regional_open=cfg(patches=['A']),**options),'native seam also exterior')
+    with tempfile.TemporaryDirectory() as tmp:
+        l=open_world(Path(tmp)/'ocean.db',plan);h=token(l.genesis());start=cursor(plan,h)
+        res=run(l,plan,start,None,max_events=8)
+        assert res['status']=='COMPLETE'
+        prev=l.genesis()['state'];counts=dict(advance=0,remap=0,post_remap=0,water=0,carbon=0)
+        for raw, in l.db.execute('SELECT body FROM epoch_events WHERE seq>0 ORDER BY seq'):
+            e=json.loads(raw);s=e['state'];r=e['receipt']
+            if e['kind']=='remap':
+                counts['remap']+=1
+                assert inventory(prev)==inventory(s) and prev['regional_open']==s['regional_open']
+            else:
+                counts['advance']+=1;counts['post_remap']+=bool(prev['epoch'])
+                ctx,*_,faces,tags=prepared(prev,with_exterior=True)
+                assert set(r['open_faces'])==set(faces) and all(ctx.mesh.faces[i][1] is None for i in faces)
+                assert all(ctx.mesh.keys[ctx.mesh.faces[i][0]].startswith('B:') for i in faces)
+                assert r['finite_ocean']['opening']==prev['regional_open'] and r['finite_ocean']['closing']==s['regional_open']
+                assert r['packet_morph'] and r['seams']
+                counts['water']+=bool(fraction(r['open_net'][0]))
+                counts['carbon']+=bool(fraction(r['open_net'][4]))
+                for k in ('water_m3','solid_kg','carbon_kg'):assert r['opening'][k]==r['closing'][k]
+            prev=s
+        body=l.verify(tuple(res['cursor']['head']));l.close()
+        # Independent worker path from genesis, including recover across remap.
+        path=Path(tmp)/'worker-ocean.db';l=open_world(path,plan)
+        with ExitStack() as stack:
+            workers={k:stack.enter_context(ProcessPoolExecutor(1,mp_context=mp.get_context('spawn'))) for k in ('A','B','native')}
+            first=run(l,plan,start,workers,max_events=1)
+            l.close();l=open_world(path,plan)
+            final=run(l,plan,start,workers,recover=True,max_events=8)
+            assert final['cursor']==res['cursor'] and l.verify(tuple(final['cursor']['head']))==body
+        l.close()
+        # Genuine tiny same-stage pool cannot borrow same-window deposits.
+        tiny=cfg(w=F(1,10**12),area=F(1,8*10**12),patches=['B'])
+        tinyplan=manifest(1,closed,DT,DT,regional_open=tiny,**options)
+        path=Path(tmp)/'tiny-ocean.db';l=open_world(path,tinyplan);h=token(l.genesis());before=path.read_bytes()
+        reject(lambda:l.commit(h,'advance',dict(opening=pin(l.genesis()['state']),dt_ns=DT)),'shared reservoir opening donor budget')
+        assert path.read_bytes()==before;l.close()
+    assert counts['advance']==2 and all(counts[k]>0 for k in ('remap','post_remap','water','carbon')),counts
+    return dict(counts=counts,head=res['cursor']['head'],scope='I21 bounded finite ocean, packet morph and actual regional AMR')
+
+if __name__=='__main__':
+    import sys
+    print(json.dumps(finite_ocean_science() if '--finite-ocean' in sys.argv else science(),sort_keys=True))

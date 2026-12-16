@@ -13,7 +13,11 @@ from src.mixed_exchange_candidate import geometry_from_cells
 from src.r02_shared_face import prepare,audit_partitions
 from src.r02_joint_checkpoint import Context,wire,unstock
 from src.r02_epoch_ledger import pin
-from src.e018_subcycle import subcycle_bed
+from src.e018_subcycle import subcycle_bed,subcycle_open,validate_boundary
+from src.r02_nonflat_feedback import audit_sided
+from src import m1_finite_ocean as finite
+from src import m1_open_region as opened
+from src.r02_epoch_morph import support
 from src.r02_regional_workers import advance as worker_advance
 from src.r02_carbon_carriers import decode,check,advect
 from src.m1_coast_carbon import validate as validate_coast_carbon
@@ -21,7 +25,7 @@ from src import m1_native_packet_morph as morph
 
 MODEL='m1-native-fixed-exchange-v1'
 
-def mesh_for(factor,pair,cfg):
+def mesh_for(factor,pair,cfg,*,with_edges=False):
     g=geometry(factor,pair,cfg)
     N=Patch('native',5*factor,5*factor,1000//factor,(0,0),frozenset())
     A=next(p for p in pair if p.name==cfg['patch'])
@@ -48,7 +52,26 @@ def mesh_for(factor,pair,cfg):
             u,v=m.faces[i][:2]
             if v is None:raise ValueError('reflecting seam')
             seams.append((i,e,m.keys[u],m.keys[v]))
-    return m,tuple(seams),pin(g)
+    result=m,tuple(seams),pin(g)
+    return (*result,tuple(edges)) if with_edges else result
+
+
+def exterior_for(pair,m,edges,cfg):
+    # Reuse the regional exterior policy, then map exact physical edge keys
+    # into the combined topology. Never reuse stale integer face IDs.
+    finite.unpack(cfg)
+    polys,regional=support(pair);old_edges=tuple(edge_index(polys))
+    faces,tags=opened.boundary(pair,regional,cfg);index={e:i for i,e in enumerate(edges)}
+    out={};carbon={}
+    for i,v in faces.items():
+        j=index.get(old_edges[i])
+        if j is None or m.faces[j][1] is not None or regional.faces[i][1] is not None:
+            raise ValueError('native seam also exterior boundary')
+        if m.keys[m.faces[j][0]]!=regional.keys[regional.faces[i][0]] or m.faces[j][2:]!=regional.faces[i][2:] or j in out:
+            raise ValueError('combined exterior face identity')
+        out[j]=v;carbon[j]=tags[i]
+    validate_boundary(m,out)
+    return out,carbon
 
 def initial(joint,*,packet_morph=False,packet_amr=False):
     c=joint['coast']['coast'];s=joint['closed'];pair,m,x,b,p,d=unpack(s['base']['physical'])
@@ -73,15 +96,18 @@ def initial(joint,*,packet_morph=False,packet_amr=False):
         from src.r02_amr_policy import initial as amr_initial
         base=s['base'];amr_initial(base['physical'],base['policy'])
         out['packet_amr']=dict(policy=base['policy'],spent=wire(F(0)),last=None)
+    if 'regional_open' in joint:
+        if not packet_amr or not packet_morph:raise ValueError('combined finite ocean requires packet AMR')
+        finite.unpack(joint['regional_open']);out['regional_open']=joint['regional_open']
     prepared(out)
     # Explicit audit of the imported native and regional inventories.
     assert sum(v[0]+fraction(static[k]['pore']) for k,v in rows.items() if k.startswith('native:'))==F(sum(v['water_ng']+v['pore_ng'] for v in c['cells']),10**15)
     assert sum(v[3]+fraction(static[k]['bed']) for k,v in rows.items() if k.startswith('native:'))==F(sum(v['susp_ng']+sum(q for _,q in v['active']+v['substrate']) for v in c['cells']),10**12)
     return out
 
-def prepared(s):
+def prepared(s,*,with_exterior=False):
     if s['model']!=MODEL or type(s['epoch']) is not int or s['epoch']<0 or ('packet_amr' not in s and s['epoch']!=0) or type(s['tick']) is not int or s['tick']<0:raise ValueError('fixed state')
-    pair=patches(s['patches']);m,seams,g=mesh_for(s['factor'],pair,s['interface'])
+    pair=patches(s['patches']);m,seams,g,edges=mesh_for(s['factor'],pair,s['interface'],with_edges=True)
     if g!=s['support'] or s['context']!=pin([s['factor'],s['patches'],s['interface'],g,s['static'],s['provenance']]):raise ValueError('fixed context')
     if len(s['static'])!=len(m.keys):raise ValueError('fixed bed coverage')
     z,b,p=(tuple(fraction(v[k]) for v in s['static']) for k in ('height','bed','pore'))
@@ -95,38 +121,58 @@ def prepared(s):
         a=s['packet_amr'];cfg=a['policy'];spent=fraction(a['spent'])
         if s.get('packet_morph') is not True or set(a)!={'policy','spent','last'} or not 0<=spent<=fraction(cfg['budget']) or (s['epoch']==0)!=(a['last'] is None) or (a['last'] is not None and not 0<=a['last']<=s['tick']):raise ValueError('packet AMR state')
     ctx=Context(m,prepare(m,tuple(k.split(':')[0] for k in m.keys)),z,s['epoch'],seams,s['context'])
-    return ctx,x,b,p,c
+    faces=exterior=None
+    if 'regional_open' in s:
+        if 'packet_amr' not in s or s.get('packet_morph') is not True:raise ValueError('combined finite ocean mode')
+        faces,exterior=exterior_for(pair,m,edges,s['regional_open'])
+    return (ctx,x,b,p,c,faces,exterior) if with_exterior else (ctx,x,b,p,c)
 
-def inventory_rows(x,b,p,c):
-    return dict(water_m3=wire(sum(v[0] for v in x)+sum(p)),solid_kg=wire(sum(v[3] for v in x)+sum(b)),carbon_kg=wire(sum(map(sum,c))),
+def inventory_rows(x,b,p,c,ocean=None):
+    w=sum(v[0] for v in x)+sum(p);solid=sum(v[3] for v in x)+sum(b);carbon=sum(map(sum,c))
+    result=dict(water_m3=wire(w),solid_kg=wire(solid),carbon_kg=wire(carbon),
         momentum_per_density=wire(tuple(sum(v[i] for v in x) for i in (1,2))))
+    if ocean is not None:
+        pool,d,t=finite.unpack(ocean)
+        result.update(water_m3=wire(w+pool.water),solid_kg=wire(solid+pool.sediment),carbon_kg=wire(carbon+d+t),
+            land_water_m3=wire(w),land_solid_kg=wire(solid),land_carbon_kg=wire(carbon),
+            ocean_water_m3=wire(pool.water),ocean_solid_kg=wire(pool.sediment),ocean_carbon_kg=wire(d+t))
+    return result
 
 def inventory(s):
     _,x,b,p,c=prepared(s)
-    return inventory_rows(x,b,p,c)
+    return inventory_rows(x,b,p,c,s.get('regional_open'))
 
 def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geometry=True):
     if kind!='advance' or set(req)!={'opening','dt_ns'} or req['opening']!=pin(s):raise ValueError('fixed advance only')
     dt=req['dt_ns']
     if type(dt) is not int or not 0<dt<=1000000 or dt%2:raise ValueError('fixed sync window')
-    ctx,x,b,p,c=prepared(s);m=ctx.mesh
+    ctx,x,b,p,c,faces,exterior=prepared(s,with_exterior=True);m=ctx.mesh
     if workers is None:
-        y,log=subcycle_bed(m,x,F(dt,2*10**9),2,ctx.bed,ratio=1);pids=set()
+        y,log=(subcycle_bed(m,x,F(dt,2*10**9),2,ctx.bed,ratio=1) if faces is None else subcycle_open(m,x,F(dt,2*10**9),2,ctx.bed,faces));pids=set()
     else:
         if set(workers)!=set(ctx.plan.owners) or opening is None:raise ValueError('fixed worker coverage')
-        (y,log),pids=worker_advance(ctx,x,dt//2,2,start=s['tick'],workers=workers,opening=opening)
-    audit=audit_partitions(m,log,ctx.plan)
-    tags,flows=advect(c,wire(log),b,p)
+        (y,log),pids=worker_advance(ctx,x,dt//2,2,start=s['tick'],workers=workers,opening=opening,boundary=faces)
+    audit=audit_partitions(m,log,ctx.plan,boundary=faces)
+    tags,flows=advect(c,wire(log),b,p,exterior=exterior)
     out=dict(s,stocks=wire(y),carbon=wire(tags),tick=s['tick']+dt)
     bn,pn=b,p;local=None
     if s.get('packet_morph'):
-        y,columns,bn,pn,tags,local=morph.apply(ctx,s['static'],y,tags,log,F(dt,10**9),reuse_geometry=reuse_geometry)
+        y,columns,bn,pn,tags,local=morph.apply(ctx,s['static'],y,tags,log,F(dt,10**9),reuse_geometry=reuse_geometry,boundary=faces)
         out.update(static=columns,stocks=wire(y),carbon=wire(tags))
         out['context']=pin([out['factor'],out['patches'],out['interface'],out['support'],columns,out['provenance']])
     if type(reuse_prepared) is not bool:raise ValueError('preparation flag')
     # Both output arrays were already checked by the shared FV/advect stages;
     # static bed and topology are unchanged. Keep a full re-preparation control.
-    before,after=(inventory_rows(x,b,p,c),inventory_rows(y,bn,pn,tags)) if reuse_prepared else (inventory(s),inventory(out))
+    settlement=None
+    if faces is not None:
+        *_,net,gross=audit_sided(m,log,boundary=faces)
+        closing,settlement=finite.settle_window(s['regional_open'],net,gross,flows)
+        out['regional_open']=closing
+        carbon_net=-sum((sum(row[2:]) for step in flows for row in step if row[1] is None),F(0))
+        land0,land1=inventory_rows(x,b,p,c),inventory_rows(y,bn,pn,tags)
+        for k,v in zip(('water_m3','solid_kg','carbon_kg'),(net[0],net[3],carbon_net)):
+            if fraction(land1[k])-fraction(land0[k])!=v:raise ArithmeticError('combined open land closure')
+    before,after=(inventory_rows(x,b,p,c,s.get('regional_open')),inventory_rows(y,bn,pn,tags,out.get('regional_open'))) if reuse_prepared else (inventory(s),inventory(out))
     for k in ('water_m3','solid_kg','carbon_kg'):
         if before[k]!=after[k]:raise ArithmeticError('combined fixed inventory')
     rows=[]
@@ -136,4 +182,5 @@ def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geo
                 rows.append(wire((step,e,u,v,rs[i][2],rs[i][3],flows[step][i][2:])))
     receipt=dict(start=s['tick'],end=out['tick'],physical=wire(log),carbon=wire(flows),seams=rows,audit=audit,opening=before,closing=after,mode=MODEL)
     if local is not None:receipt['packet_morph']=local
+    if settlement is not None:receipt.update(finite_ocean=settlement,open_net=wire((*net,carbon_net)),open_faces=sorted(faces))
     return out,receipt,pids
