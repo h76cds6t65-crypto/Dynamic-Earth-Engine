@@ -14,36 +14,36 @@
       "mode_specific_verification": true
     },
     "latest_verified_candidate": {
-      "version": "M1-I19",
-      "commit": "4598c33d09cccb73fadc54cffe01a402dfd5b60a",
-      "tested_commit": "4ef88d5dd67fa27a4dd74c96f94e201e13800bad",
-      "run": 49691204502,
-      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_MORPH",
-      "nativepacket_job": 153065086063
+      "version": "M1-I20",
+      "commit": "70f625aae63ca319428e49197bc6f3e45afa5a56",
+      "tested_commit": "a40993de0e2115819cadd0bd52a10e0dd6aaa38c",
+      "run": 49708632353,
+      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_AMR",
+      "packetamr_job": 153123371269
     },
     "work_in_progress": {
-      "version": "M1-I19",
+      "version": "M1-I20",
       "branch": "dev/m1-integration",
-      "commit": "4598c33d09cccb73fadc54cffe01a402dfd5b60a",
-      "rollback": "94a27948c14c1d74a61e863e11f886e799f4f83c",
-      "run": 49691204502,
+      "commit": "70f625aae63ca319428e49197bc6f3e45afa5a56",
+      "rollback": "4598c33d09cccb73fadc54cffe01a402dfd5b60a",
+      "run": 49708632353,
       "status": "CI_SUCCESS_SELECTED_NOT_FORMAL",
-      "scope": "shared native-grid AMR actual packet local morph, pore and carbon feedback; fixed mask and closed wall; native FC/WP and lateral bedload not integrated",
+      "scope": "shared packet morph dynamic regional fan8 refine, subsequent actual flux/source; homogeneous coarsen control only; native grid fixed, closed walls",
       "patch_register": "docs/m1_patch_integration_register.md",
       "coast_delta": {
-        "name": "M1_I19_coast_continuation_DELTA.zip",
-        "bytes": 2174275,
-        "sha256": "7913cdc882886d9314823fd9181fa86752fcb82fbfc785800836023533ed6492",
-        "base": "I18/final",
+        "name": "M1_I20_coast_continuation_DELTA.zip",
+        "bytes": 1303155,
+        "sha256": "82f5295e47ba90d28266193502a24d1800996272a3fe0c31649def4eed91b369",
+        "base": "I19/final",
         "ticks_ns": [
           690000000,
-          480000000,
-          480000000
+          490000000,
+          490000000
         ],
         "verified_prefix_ns": [
           440000000,
           240000000,
-          190000000
+          200000000
         ],
         "gate": "NOT_EVALUATED"
       }
@@ -51,12 +51,12 @@
     "formal_admission": "NOT_ADMITTED",
     "note": "Do not replace latest_verified formal M34 or historical next. START_HERE top is current M1 continuation.",
     "previous_verified_candidate": {
-      "version": "M1-I18",
-      "commit": "94a27948c14c1d74a61e863e11f886e799f4f83c",
-      "tested_commit": "09f669b1f7f5e17fa79fdcb242e7426adbb4bb9a",
-      "run": 49596717498,
-      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_FIXED_EXCHANGE",
-      "nativeexchange_job": 152728617546
+      "version": "M1-I19",
+      "commit": "4598c33d09cccb73fadc54cffe01a402dfd5b60a",
+      "tested_commit": "4ef88d5dd67fa27a4dd74c96f94e201e13800bad",
+      "run": 49691204502,
+      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_MORPH",
+      "nativepacket_job": 153065086063
     }
   },
   "schema": 1,
