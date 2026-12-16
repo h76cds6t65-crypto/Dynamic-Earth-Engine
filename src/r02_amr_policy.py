@@ -42,13 +42,9 @@ def initial(s, config):
     return dict(physical=s,policy=want,spent=wire(F(0)),last=None)
 
 
-def choose(s, *, indexed=True):
-    phys=s['physical'];cfg=s['policy'];pair,m,x,b,p,d=unpack(phys)
-    remaining=fraction(cfg['budget'])-fraction(s['spent'])
-    if remaining<0:raise ValueError('policy overspend')
-    if s['last'] is not None and phys['tick']-s['last']<cfg['cooldown_ns']:return None,('cooldown',)
-    polys,_=support(pair);score=scores(m,polys,x,indexed=indexed)
-    fine=sum(len(v.mask) for v in pair);nc=len(m.keys);rows=[];blocked=[]
+def rank(pair,score,cfg,nc):
+    """Shared deterministic regional policy ordering and resolution constraints."""
+    fine=sum(len(v.mask) for v in pair);rows=[];blocked=[]
     low,high=fraction(cfg['low']),fraction(cfg['high'])
     for i,v in enumerate(pair):
         for r in range(v.rows):
@@ -62,6 +58,16 @@ def choose(s, *, indexed=True):
                     if nc+7>cfg['max_cells'] or fine+1==len(score):
                         blocked.append((o,'resolution cap'));continue
                     rows.append((1,-q,o,i,k))
+    return sorted(rows),blocked
+
+
+def choose(s, *, indexed=True):
+    phys=s['physical'];cfg=s['policy'];pair,m,x,b,p,d=unpack(phys)
+    remaining=fraction(cfg['budget'])-fraction(s['spent'])
+    if remaining<0:raise ValueError('policy overspend')
+    if s['last'] is not None and phys['tick']-s['last']<cfg['cooldown_ns']:return None,('cooldown',)
+    polys,_=support(pair);score=scores(m,polys,x,indexed=indexed)
+    rows,blocked=rank(pair,score,cfg,len(m.keys))
     # Coarsen first to free capacity, then largest depth jump; canonical ties.
     for mode,_,o,i,k in sorted(rows):
         dest=tuple(replace(v,mask=v.mask-{k} if mode==0 else v.mask|{k}) if j==i else v for j,v in enumerate(pair))

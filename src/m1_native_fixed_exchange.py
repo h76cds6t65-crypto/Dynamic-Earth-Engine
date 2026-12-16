@@ -50,7 +50,7 @@ def mesh_for(factor,pair,cfg):
             seams.append((i,e,m.keys[u],m.keys[v]))
     return m,tuple(seams),pin(g)
 
-def initial(joint,*,packet_morph=False):
+def initial(joint,*,packet_morph=False,packet_amr=False):
     c=joint['coast']['coast'];s=joint['closed'];pair,m,x,b,p,d=unpack(s['base']['physical'])
     cfg=joint['native_interface'];f=c['factor'];mesh,seams,g=mesh_for(f,pair,cfg)
     area=F(1,f*f);rows={};static={};tags={}
@@ -69,6 +69,10 @@ def initial(joint,*,packet_morph=False):
     if packet_morph:
         out['packet_morph']=True;out['static']=morph.enable(out['static'],mesh.areas)
         out['context']=pin([out['factor'],out['patches'],cfg,g,out['static'],out['provenance']])
+    if packet_amr:
+        from src.r02_amr_policy import initial as amr_initial
+        base=s['base'];amr_initial(base['physical'],base['policy'])
+        out['packet_amr']=dict(policy=base['policy'],spent=wire(F(0)),last=None)
     prepared(out)
     # Explicit audit of the imported native and regional inventories.
     assert sum(v[0]+fraction(static[k]['pore']) for k,v in rows.items() if k.startswith('native:'))==F(sum(v['water_ng']+v['pore_ng'] for v in c['cells']),10**15)
@@ -76,7 +80,7 @@ def initial(joint,*,packet_morph=False):
     return out
 
 def prepared(s):
-    if s['model']!=MODEL or s['epoch']!=0 or type(s['tick']) is not int or s['tick']<0:raise ValueError('fixed state')
+    if s['model']!=MODEL or type(s['epoch']) is not int or s['epoch']<0 or ('packet_amr' not in s and s['epoch']!=0) or type(s['tick']) is not int or s['tick']<0:raise ValueError('fixed state')
     pair=patches(s['patches']);m,seams,g=mesh_for(s['factor'],pair,s['interface'])
     if g!=s['support'] or s['context']!=pin([s['factor'],s['patches'],s['interface'],g,s['static'],s['provenance']]):raise ValueError('fixed context')
     if len(s['static'])!=len(m.keys):raise ValueError('fixed bed coverage')
@@ -87,7 +91,10 @@ def prepared(s):
     x=unstock(s['stocks']);c=decode(s['carbon'])
     if len(x)!=len(m.keys):raise ValueError('fixed stock coverage')
     check(c,x,b,p)
-    ctx=Context(m,prepare(m,tuple(k.split(':')[0] for k in m.keys)),z,0,seams,s['context'])
+    if 'packet_amr' in s:
+        a=s['packet_amr'];cfg=a['policy'];spent=fraction(a['spent'])
+        if s.get('packet_morph') is not True or set(a)!={'policy','spent','last'} or not 0<=spent<=fraction(cfg['budget']) or (s['epoch']==0)!=(a['last'] is None) or (a['last'] is not None and not 0<=a['last']<=s['tick']):raise ValueError('packet AMR state')
+    ctx=Context(m,prepare(m,tuple(k.split(':')[0] for k in m.keys)),z,s['epoch'],seams,s['context'])
     return ctx,x,b,p,c
 
 def inventory_rows(x,b,p,c):

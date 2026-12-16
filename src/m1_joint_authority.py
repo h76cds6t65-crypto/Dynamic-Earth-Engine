@@ -49,7 +49,7 @@ def context(c,s):
     return pin(dict(boundary=BOUNDARY,coast_config=c['config_hash'],closed_context=p['context']))
 
 
-def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None,fixed_native_exchange=False,packet_morph=False):
+def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None,fixed_native_exchange=False,packet_morph=False,packet_amr=False):
     if type(regional_ratio) is not int or regional_ratio not in (1,2):raise ValueError('regional ratio')
     coast.check_sources()
     c=coast.genesis(factor);setup=[]
@@ -70,11 +70,12 @@ def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,
     if native_interface is not None:
         result['native_interface']=native_interface
         interface.inspect(result,native_interface,regional_open=regional_open)
+    if type(packet_amr) is not bool or (packet_amr and not packet_morph):raise ValueError('packet AMR flag')
     if type(packet_morph) is not bool or (packet_morph and not fixed_native_exchange):raise ValueError('packet mode flag')
     if type(fixed_native_exchange) is not bool:raise ValueError('fixed mode flag')
     if fixed_native_exchange:
         if native_interface is None or regional_open is not None or regional_ratio!=1 or closed['mode']!='amr':raise ValueError('fixed mode configuration')
-        return fixed.initial(result,packet_morph=packet_morph)
+        return fixed.initial(result,packet_morph=packet_morph,packet_amr=packet_amr)
     return result
 
 
@@ -139,7 +140,11 @@ class JointModel:
         return out,receipt
 
     def __call__(self,s,kind,req):
-        if s['model']==fixed.MODEL:return fixed.advance(s,kind,req)[:2]
+        if s['model']==fixed.MODEL:
+            if kind=='remap':
+                from src.m1_native_packet_amr import remap
+                return remap(s,req)
+            return fixed.advance(s,kind,req)[:2]
         c,closed,p=self.prepare(s,kind,req)
         if kind=='advance':
             c,cr=self.coastal_step(s,c,req['dt_ns'])
