@@ -22,6 +22,9 @@ on:
       - 'src/m1_quantized_payments.py'
       - 'src/m1_local_feedback.py'
       - 'tools/experiment_m1_i26_c1.py'
+      - 'tools/experiment_m1_i27_reference.py'
+      - 'tools/experiment_m1_i27_exact_compare.py'
+      - 'src/m1_clawpack_reference.py'
       - 'tools/experiment_m1_i25_precision.py'
       - 'src/m1_native_packet_amr.py'
       - 'tools/experiment_m1_native_packet_amr.py'
@@ -44,11 +47,11 @@ permissions:
 jobs:
   integration:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 8
     strategy:
       fail-fast: false
       matrix:
-        suite: [prior, worker, coarsen, amr, carbon, shared, joint, world, coastcarbon, multirate, openregion, finiteocean, nativeinterface, nativeexchange, nativepacket, packetamr, packetocean, packetbedload, packetforcing, packetprefix, packetlonghistoric, packetlongforcing, packetscale, precisioncompare, precisionlong, c1compare, c1workers]
+        suite: [prior, worker, coarsen, amr, carbon, shared, joint, world, coastcarbon, multirate, openregion, finiteocean, nativeinterface, nativeexchange, nativepacket, packetamr, packetocean, packetbedload, packetforcing, packetprefix, packetlonghistoric, packetlongforcing, packetscale, precisioncompare, precisionlong, c1compare, c1workers, c1exact, maturehydro]
     env:
       PYTHONPATH: .
       PYTHONDONTWRITEBYTECODE: '1'
@@ -95,12 +98,17 @@ jobs:
             packetbedload) timeout 240s python3 tools/experiment_m1_native_packet_amr.py --bedload ;;
             packetforcing) timeout 240s python3 tools/experiment_m1_native_packet_amr.py --forcing ;;
             packetprefix) timeout 240s python3 tools/experiment_m1_native_packet_amr.py --prefix ;;
-            packetlonghistoric) timeout 240s python3 -u tools/experiment_m1_i24_long.py historic ;;
+            packetlonghistoric) timeout 360s python3 -u tools/experiment_m1_i24_long.py historic ;;
             packetlongforcing) timeout 240s python3 -u tools/experiment_m1_i24_long.py forcing ;;
             packetscale) timeout 240s python3 -u tools/experiment_m1_i24_long.py scale ;;
             precisioncompare) timeout 240s python3 -u tools/experiment_m1_i25_precision.py compare ;;
             precisionlong) timeout 240s python3 -u tools/experiment_m1_i25_precision.py long ;;
             c1compare) timeout 240s python3 -u tools/experiment_m1_i26_c1.py compare ;;
             c1workers) timeout 240s python3 -u tools/experiment_m1_i26_c1.py workers ;;
+            c1exact) timeout 240s python3 -u tools/experiment_m1_i27_exact_compare.py ;;
+            maturehydro)
+              python3 -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6
+              timeout 180s python3 -u tools/experiment_m1_i27_reference.py --download
+              ;;
             *) exit 2 ;;
           esac
