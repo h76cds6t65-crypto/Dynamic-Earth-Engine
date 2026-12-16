@@ -136,3 +136,7 @@ Review 751e0eaa2e6e3953f6ef78ee216a4b4d9e6740b7. Same I32 1000/1000/570ms, new51
 
 ## I36 — I32 original one-second forward convergence screen PASS
 Same I32, no physics source change; all 3 factors 1s, 3000 total microsteps, zero water/solid residual and CFL retry; 6.0447790169429215% and strict shrink PASS at actual 1s. Full physical replay/CI/independent host NOT_RUN; not adopted, not M1 admission. I35 prior prefixes exact; historical failures and M34 formal baseline remain. I36 delta 516 recovered payloads, prior I33/I34/I35 retained, I35 Dots VERIFIED_RESTORE during round. Next full independent-genesis replay, E017/E018/M0 and all original gates, not another coast solver candidate. See docs/m1_integration_i36_review.md. Prompt VALID.
+
+
+## I37 — actual same-I32 genesis replay
+I36 frozen; coarse 102/102 full local replay, medium 67/102 and fine 22/102 exact partial, 191/306 total; five certificate negative controls pass; original forward 6.0447790169429215% gate unchanged. No production adoption, all-factor full replay/independent host/CI incomplete or NOT_RUN, E017/E018/M0/M1 NOT_ADMITTED. See docs/m1_integration_i37_review.md; new resumable replay tools; evidence-only private archive pending transfer. Prompt VALID.
