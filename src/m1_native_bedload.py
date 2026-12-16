@@ -46,11 +46,13 @@ def pay(active,erosion,faces,*,indexed=True):
     if sum(out)!=sum(inc):raise ArithmeticError('bedload solid closure')
     return tuple(er),tuple(out),tuple(inc),tuple(sorted(paid)),limits
 
-def demands(mesh,x,active,dt,*,indexed=True):
+def demands(mesh,x,active,dt,*,indexed=True,sea=frozenset()):
     if len(x)!=len(active) or len(x)!=len(mesh.keys) or type(dt) is not F or dt<=0:raise ValueError('FC/WP shape')
     a=tuple(map(F,mesh.areas));tau=tuple(shear(v,s) for v,s in zip(x,a,strict=True))
     e=[];d=[];faces=[]
-    for v,s,t,b in zip(x,a,tau,active,strict=True):
+    for i,(v,s,t,b) in enumerate(zip(x,a,tau,active,strict=True)):
+        if i in sea:
+            e.append(F(0));d.append(F(0));continue
         h=float(v[0]/s)
         if h:
             e.append(b*F(-expm1(-.1*max(0.,hypot(*t)/TC-1)*float(dt))))
@@ -58,7 +60,7 @@ def demands(mesh,x,active,dt,*,indexed=True):
         else:
             e.append(F(0));d.append(v[3])
     for k,(i,j,L,frame) in enumerate(mesh.faces):
-        if j is None:continue
+        if j is None or i in sea or j in sea:continue
         tx=(tau[i][0]+tau[j][0])*.5;ty=(tau[i][1]+tau[j][1])*.5
         mag=hypot(tx,ty);normal=tx*frame.nx+ty*frame.ny
         if not mag or not normal:continue

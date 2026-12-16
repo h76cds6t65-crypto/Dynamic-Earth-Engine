@@ -220,6 +220,72 @@ def bedload_science():
     assert counts['advance']==2 and all(counts[k]>0 for k in ('remap','bed_faces','bed_carbon','erosion','post_remap')),counts
     return dict(counts=counts,head=result['cursor']['head'],scope='bounded scalar FC/WP joint active payment with packet AMR and finite ocean')
 
+
+def forcing_science():
+    from src.m1_native_forcing import mask,rain,reset
+    from src.m1_finite_ocean import unpack
+    from tools.experiment_m1_finite_ocean import cfg
+    from src.m1_native_fixed_exchange import advance
+    closed=fixture()
+    options=dict(native_interface=CFG,fixed_native_exchange=True,packet_morph=True,packet_amr=True,packet_bedload=True,native_forcing=True,coast_ratios=wire((F(1,100),)*4))
+    ocean=cfg(w=F(100),area=F(100),patches=['B'])
+    plan=manifest(1,closed,DT,2*DT,regional_open=ocean,**options)
+    reject(lambda:manifest(1,closed,DT,DT,native_forcing=True))
+    with tempfile.TemporaryDirectory() as tmp:
+        l=open_world(Path(tmp)/'forcing.db',plan);g=l.genesis();start=cursor(plan,token(g))
+        opening=g['state'];ctx,x,*_=prepared(opening)
+        sea=mask(ctx.mesh,opening['static'],1,F(1))
+        assert sea and all(ctx.mesh.keys[i].startswith('native:') for i in sea)
+        assert any(k.startswith('native:') and i not in sea for i,k in enumerate(ctx.mesh.keys))
+        # Stage timings are observational only and must not change receipts.
+        req=dict(opening=pin(opening),dt_ns=DT);prof={}
+        a=advance(opening,'advance',req,profile=prof)
+        assert a==advance(opening,'advance',req)
+        print(json.dumps(dict(profile=prof,scope='one actual forcing window, not benchmark'),sort_keys=True),flush=True)
+        res=run(l,plan,start,None,max_events=8);assert res['status']=='COMPLETE'
+        body=l.verify(tuple(res['cursor']['head']))
+        counts=dict(advance=0,remap=0,rain=0,reset=0,water_import=0,water_export=0,solid_export=0,post_remap=0)
+        prev=opening
+        for raw, in l.db.execute('SELECT body FROM epoch_events WHERE seq>0 ORDER BY seq'):
+            e=json.loads(raw);s=e['state'];r=e['receipt']
+            if e['kind']=='remap':
+                counts['remap']+=1;assert s['native_forcing']==prev['native_forcing'] and inventory(prev)==inventory(s)
+            else:
+                counts['advance']+=1;counts['post_remap']+=bool(prev['epoch'])
+                z=r['native_forcing'];q=fraction(z['rain']);rr=z['reset']
+                counts['rain']+=q>0;counts['reset']+=bool(rr['rows'])
+                for key in ('water_import','water_export','solid_export'):counts[key]+=fraction(rr[key])>0
+                assert q==sum(fraction(v) for _,v in z['rain_rows'])
+                assert fraction(s['native_forcing']['rain'])==fraction(prev['native_forcing']['rain'])+q
+                assert all(k not in z['opening_sea'] for k,_ in z['rain_rows'])
+                assert rr['closing']==s['regional_open']
+                assert fraction(r['closing']['water_m3'])-fraction(r['opening']['water_m3'])==q
+                for k in ('solid_kg','carbon_kg'):assert r['opening'][k]==r['closing'][k]
+                m=prepared(prev)[0].mesh
+                se=set(z['opening_sea'])
+                assert all(m.keys[i] not in se and m.keys[j] not in se for _,i,j,_ in r['packet_morph']['bedload']['faces'])
+                for k in rr['sea']:
+                    i=m.keys.index(k)
+                    assert s['stocks'][i][1:]==wire((F(0),)*3)
+                    assert s['static'][i]['pore']==s['static'][i]['capacity']
+            prev=s
+        l.close()
+        path=Path(tmp)/'worker.db';l=open_world(path,plan)
+        with ExitStack() as stack:
+            workers={k:stack.enter_context(ProcessPoolExecutor(1,mp_context=mp.get_context('spawn'))) for k in ('A','B','native')}
+            first=run(l,plan,start,workers,max_events=1);l.close();l=open_world(path,plan)
+            final=run(l,plan,start,workers,recover=True,max_events=8)
+            assert final['cursor']==res['cursor'] and l.verify(tuple(final['cursor']['head']))==body
+        l.close()
+        # Pool stage kept identical but reset demand alone exceeds opening stock.
+        tiny=cfg(w=F(1,100),area=F(1,100),patches=['B'])
+        tinyplan=manifest(1,closed,DT,DT,regional_open=tiny,**options)
+        path=Path(tmp)/'tiny.db';l=open_world(path,tinyplan);g=l.genesis();before=path.read_bytes()
+        reject(lambda:l.commit(token(g),'advance',dict(opening=pin(g['state']),dt_ns=DT)),'shared reservoir opening reset budget')
+        assert path.read_bytes()==before;l.close()
+    assert counts['advance']==2 and all(counts[k]>0 for k in ('rain','reset','water_import','remap','post_remap')),counts
+    return dict(counts=counts,head=res['cursor']['head'],scope='bounded native rain and connected finite-pool reset on packet AMR')
+
 if __name__=='__main__':
     import sys
-    print(json.dumps(bedload_science() if '--bedload' in sys.argv else finite_ocean_science() if '--finite-ocean' in sys.argv else science(),sort_keys=True))
+    print(json.dumps(forcing_science() if '--forcing' in sys.argv else bedload_science() if '--bedload' in sys.argv else finite_ocean_science() if '--finite-ocean' in sys.argv else science(),sort_keys=True))
