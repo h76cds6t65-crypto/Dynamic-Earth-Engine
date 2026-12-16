@@ -11,7 +11,7 @@ from src.r02_bed_exchange import source
 from src.r02_nonflat_feedback import pore_transfer,audit_sided
 from src.mixed_bed_candidate import Column,exchange as bed_exchange
 from src.mixed_shear_candidate import Material,stress
-from src.r02_carbon_carriers import exchange as carbon_exchange,check
+from src.r02_carbon_carriers import exchange as carbon_exchange,exchange_exact,check
 from src.r02_epoch_physics import fraction
 from src.r02_joint_checkpoint import wire
 from src import m1_native_bedload as lateral
@@ -90,7 +90,7 @@ def validate(rows,areas,*,opening=False):
         # to hide it. First physical source releases any excess to surface.
         if p>cap+(F(1,10**10) if opening else F(0)):raise ValueError('packet pore capacity')
 
-def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True,boundary=None,packet_bedload=False,sea=frozenset()):
+def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True,boundary=None,packet_bedload=False,sea=frozenset(),_checked_sided=None,reuse_typed=True):
     if type(reuse_geometry) is not bool:raise ValueError('geometry reuse flag')
     m=ctx.mesh;validate(static,m.areas,opening=True)
     b=tuple(fraction(r['bed']) for r in static);p=tuple(fraction(r['pore']) for r in static)
@@ -136,10 +136,13 @@ def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True,boundary=None,packe
     # Local source carbon ledger uses virtual bed excluding lateral movement.
     # Then pay lateral tags from the same opening bed concentration.
     local_bed=tuple(v+o-i for v,o,i in zip(bn,bo,bi,strict=True))
-    physical=[wire(out),wire(local_bed),wire(pn),wire(log),paid,wire(prs),None,None,None,None,None,wire(dry)]
-    newtags,local=carbon_exchange(tags,m.keys,b,p,physical)
+    if reuse_typed:
+        newtags,local=exchange_exact(tags,m.keys,b,p,out,local_bed,pn,moved,paid,prs,dry)
+    else:
+        physical=[wire(out),wire(local_bed),wire(pn),wire(log),paid,wire(prs),None,None,None,None,None,wire(dry)]
+        newtags,local=carbon_exchange(tags,m.keys,b,p,physical)
     if packet_bedload:newtags,bedcarbon=lateral.carbon_move(newtags,tags,b,bedfaces)
-    wall,force,_,*external=audit_sided(m,log,boundary=boundary)
+    wall,force,_,*external=(_checked_sided if _checked_sided is not None else audit_sided(m,log,boundary=boundary))
     net=external[0] if external else (F(0),)*4
     for d in (1,2):
         if sum(v[d] for v in out)-sum(v[d] for v in log[0][0])!=wall[d-1]+force[d-1]+net[d]-sum(r[d+1] for r in prs):

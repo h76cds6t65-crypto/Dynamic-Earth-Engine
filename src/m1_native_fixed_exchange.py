@@ -19,7 +19,7 @@ from src import m1_finite_ocean as finite
 from src import m1_open_region as opened
 from src.r02_epoch_morph import support
 from src.r02_regional_workers import advance as worker_advance
-from src.r02_carbon_carriers import decode,check,advect
+from src.r02_carbon_carriers import decode,check,advect,advect_exact
 from src.m1_coast_carbon import validate as validate_coast_carbon
 from src import m1_native_packet_morph as morph
 from src import m1_native_forcing as forcing
@@ -152,7 +152,8 @@ def inventory(s):
     _,x,b,p,c=prepared(s)
     return inventory_rows(x,b,p,c,s.get('regional_open'))
 
-def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geometry=True,profile=None):
+def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geometry=True,profile=None,reuse_typed=True):
+    if type(reuse_typed) is not bool:raise ValueError('typed reuse flag')
     if kind!='advance' or set(req)!={'opening','dt_ns'} or req['opening']!=pin(s):raise ValueError('fixed advance only')
     dt=req['dt_ns']
     if type(dt) is not int or not 0<dt<=1000000 or dt%2:raise ValueError('fixed sync window')
@@ -176,12 +177,13 @@ def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geo
         (y,log),pids=worker_advance(ctx,x,dt//2,2,start=s['tick'],workers=workers,opening=opening,boundary=faces)
     mark('hydraulic')
     audit=audit_partitions(m,log,ctx.plan,boundary=faces)
-    tags,flows=advect(c,wire(log),b,p,exterior=exterior)
+    sided=audit_sided(m,log,boundary=faces) if reuse_typed and (s.get('packet_morph') or faces is not None) else None
+    tags,flows=(advect_exact(c,log,b,p,exterior=exterior) if reuse_typed else advect(c,wire(log),b,p,exterior=exterior))
     mark('audit_and_carbon_advection')
     out=dict(s,stocks=wire(y),carbon=wire(tags),tick=s['tick']+dt)
     bn,pn=b,p;local=None
     if s.get('packet_morph'):
-        y,columns,bn,pn,tags,local=morph.apply(ctx,s['static'],y,tags,log,F(dt,10**9),reuse_geometry=reuse_geometry,boundary=faces,packet_bedload=s.get('packet_bedload',False),sea=sea)
+        y,columns,bn,pn,tags,local=morph.apply(ctx,s['static'],y,tags,log,F(dt,10**9),reuse_geometry=reuse_geometry,boundary=faces,packet_bedload=s.get('packet_bedload',False),sea=sea,_checked_sided=sided,reuse_typed=reuse_typed)
         out.update(static=columns,stocks=wire(y),carbon=wire(tags))
         out['context']=pin([out['factor'],out['patches'],out['interface'],out['support'],columns,out['provenance']])
     mark('packet_source')
@@ -190,7 +192,7 @@ def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geo
     # static bed and topology are unchanged. Keep a full re-preparation control.
     settlement=None
     if faces is not None:
-        *_,net,gross=audit_sided(m,log,boundary=faces)
+        *_,net,gross=sided if sided is not None else audit_sided(m,log,boundary=faces)
         closing,settlement=finite.settle_window(s['regional_open'],net,gross,flows)
         out['regional_open']=closing
         carbon_net=-sum((sum(row[2:]) for step in flows for row in step if row[1] is None),F(0))

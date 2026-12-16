@@ -32,17 +32,24 @@ def take(c,stock,amount):
 
 
 def advect(c,log,b,p,*,cached=False,exterior=None):
+    return _advect(c,log,b,p,cached=cached,exterior=exterior,typed=False)
+
+def advect_exact(c,log,b,p,*,cached=False,exterior=None):
+    return _advect(c,log,b,p,cached=cached,exterior=exterior,typed=True)
+
+def _advect(c,log,b,p,*,cached,exterior,typed):
     """Simultaneous old-stock transport; signed face tags follow water and sediment."""
     history=[]
     for a,z,faces,_,_ in log:
-        x,y=decode(a),decode(z);check(c,x,b,p)
+        x,y=(a,z) if typed else (decode(a),decode(z));check(c,x,b,p)
         delta=[[F(0)]*2 for _ in c];used=[[F(0)]*2 for _ in c];flows=[];cache={}
         external=[F(0)]*2
         for face_id,(i,j,l,r) in enumerate(faces):
             row=[]
             for k,d in enumerate((0,3)):
-                q=fraction(l[d])
-                if q!=fraction(r[d]):raise ValueError('sided carbon carrier')
+                q=l[d] if typed else fraction(l[d])
+                other=r[d] if typed else fraction(r[d])
+                if type(q) is not F or type(other) is not F or q!=other:raise ValueError('sided carbon carrier')
                 if not q:t=F(0)
                 else:
                     if j is None and (exterior is None or face_id not in exterior):raise ValueError('closed carbon boundary')
@@ -76,14 +83,17 @@ def exchange(c,keys,b,p,physical):
     """
     y,bn,pn=decode(physical[0]),tuple(map(fraction,physical[1])),tuple(map(fraction,physical[2]))
     moved=decode(physical[3][-1][1]);rec,prs,dry=physical[4],physical[5],physical[11]
+    return exchange_exact(c,keys,b,p,y,bn,pn,moved,rec,tuple(tuple(receipt_fraction(v) for v in row[:2]) for row in prs),tuple(map(fraction,dry)))
+
+def exchange_exact(c,keys,b,p,y,bn,pn,moved,rec,prs,dry):
     check(c,moved,b,p);out=[];rows=[]
     for i,k in enumerate(keys):
         a,s,t,w=c[i];v=moved[i];r=rec[k]
         e,d=fraction(r['eroded']),fraction(r['deposited'])
         ec,dc=take(t,b[i],e),take(s,v[3],d)
         s,t=s+ec-dc,t-ec+dc
-        release,fill=map(receipt_fraction,prs[i][:2]);rc,fc=take(w,p[i],release),take(a,v[0],fill)
-        drymass=fraction(dry[i]);sc=take(s,v[3]+e-d,drymass)
+        release,fill=prs[i][:2];rc,fc=take(w,p[i],release),take(a,v[0],fill)
+        drymass=dry[i];sc=take(s,v[3]+e-d,drymass)
         n=(a+rc-fc,s-sc,t+sc,w-rc+fc)
         if sum(n)!=sum(c[i]):raise ArithmeticError('source carbon closure')
         if (y[i][0],y[i][3],bn[i],pn[i])!=(v[0]+release-fill,v[3]+e-d-drymass,b[i]-e+d+drymass,p[i]-release+fill):raise ArithmeticError('carrier source closure')
