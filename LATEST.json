@@ -618,6 +618,66 @@
       ],
       "scope": "adaptive scheduling, not completion or time",
       "prompt_validity": "VALID"
+    },
+    "i34_wip": {
+      "phase": "M1-I34",
+      "status": "VERIFIED_OFFLINE_SAME_I32_CONTINUATION_NOT_ADMITTED",
+      "commit": "751e0eaa2e6e3953f6ef78ee216a4b4d9e6740b7",
+      "register_commit": "c6b28ba7a96ad00556b132c6d70a32cf5be625d3",
+      "report": "docs/m1_integration_i34_review.md",
+      "physics_identity": "unchanged I32",
+      "candidate_ticks_ns": [
+        1000000000,
+        1000000000,
+        570000000
+      ],
+      "new_microsteps": 510,
+      "accepted_microsteps": 2570,
+      "groups": 621280,
+      "caps": 18,
+      "changed_payments": 8,
+      "zero_packets_removed": [
+        0,
+        15,
+        10
+      ],
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "cfl_retries": 0,
+      "common_time_ns": 570000000,
+      "diagnostic_relative": 0.1955625030937415,
+      "strict_shrink": true,
+      "gate": "NOT_EVALUATED",
+      "full_replay": "NOT_RUN",
+      "ci": "NOT_RUN",
+      "original_prefix_match": [
+        102,
+        71,
+        39
+      ],
+      "private_archive": {
+        "name": "M1_I34_positive_continuation_DELTA.zip",
+        "bytes": 19163316,
+        "sha256": "ae1201ed502523033666007492a70f4d94e4857c06f04f936e06c7b95dbf1c0a",
+        "payloads": 35,
+        "restored_payloads": 469,
+        "base": "M1_I33_positive_continuation.zip",
+        "base_sha256": "73e518fe862a73d7e44e7ed87d5623c0b5889c52c2a0589246841cf0dc01cf98",
+        "db_sha256": [
+          "d6e7c9053a44ce81fe58ec923fd19a5f4d97f0cb5ca6e7ce722f1aea2a91f0ea",
+          "3933dd3dceab56fcf5b5946b02d1ea64d61b9055d59186198aa7506ade962fc5",
+          "9eba9382a7b2cad23d03d818a7a63c1f2bfbe5d746ac6939df69fe3a89aa2e88"
+        ],
+        "status": "PENDING_TRANSFER",
+        "dots_manifest": {
+          "name": "M1_I34_dots_manifest.json",
+          "bytes": 1950,
+          "sha256": "055596acc74bd064b011235e60ffb2cdba30f4c785dfe3f145c86eb7b7c0f003",
+          "parts": 2
+        }
+      },
+      "next": "Continue only fine same I32 identity to 1s; full replay; original gate; subgrid/reflux if needed.",
+      "prompt_validity": "VALID"
     }
   },
   "schema": 1,
@@ -6532,6 +6592,8 @@
       "transport": "owner-mediated Dots, no direct bridge, concrete archive/manifest/prompt per round"
     },
     "i32_gpt_check": "2 Release asset sizes/digests match; independent remote byte download NOT_RUN",
-    "i33_archive_status": "PENDING_TRANSFER"
+    "i33_archive_status": "VERIFIED_RESTORE_REPORTED_BY_DOTS",
+    "i33_gpt_check": "4 Release asset sizes/digests match; local original verified; independent remote binary download NOT_RUN",
+    "i34_archive_status": "PENDING_TRANSFER"
   }
 }
