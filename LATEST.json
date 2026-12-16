@@ -356,6 +356,74 @@
       "full_fresh_physics_replay": "NOT_RUN",
       "ci": "NOT_RUN",
       "next": "Exact proportional capped demand candidate with explicit arithmetic error checks and same-genesis qualification, preserve strict refusal; recover private ZIP; then true subgrid and reflux."
+    },
+    "integration_first_policy": {
+      "date": "2026-12-16",
+      "document": "docs/MATURE_NUMERICAL_ARCHITECTURE_POLICY.md",
+      "commit": "370eb584f292b984d3bb88805be08ea9d05e0372",
+      "supersedes_prior_weights": true,
+      "weights": {
+        "shared_core_patch_integration": 30,
+        "subgrid_mature_reuse": 25,
+        "original_admission": 20,
+        "conservation_efficiency": 15,
+        "private_migration_restore": 10
+      },
+      "kind": "adaptive scheduling weights, not measured effort"
+    },
+    "i30_wip": {
+      "phase": "M1-I30",
+      "status": "VERIFIED_OFFLINE_BOUNDED_NEW_GENESIS_EXACT_CAP_FINE620_COARSE_FULL_REOPEN_NOT_ADMITTED",
+      "commit": "b17caaf97b1684175328249a0b17b4de65e82f53",
+      "register_commit": "e3bf184b78839e49a4a885f7663b61c742379733",
+      "report": "docs/m1_integration_i30_review.md",
+      "base_i29": "e7311b39eaf917cbf2667267ec27d065431dbf79",
+      "candidate_ticks_ns": [
+        1000000000,
+        1000000000,
+        620000000
+      ],
+      "accepted_microsteps": 2620,
+      "groups": 656480,
+      "capped": 68,
+      "changed_payments": 15,
+      "max_worker_delta_ng": 0.000001641367428876311,
+      "compatibility_budget_ng": 0.25,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "cfl_retries": 0,
+      "common_time_ns": 620000000,
+      "diagnostic_relative": 0.1650296748325276,
+      "strict_shrink": true,
+      "gate": "NOT_EVALUATED",
+      "coarse_full_reopen": {
+        "status": "PASS_SAME_HOST",
+        "seconds": 63.060325256,
+        "chain": "5da249b344680f47751eb9eaeb5f297f46b3b40c9136ab27b8f1daf630716c06"
+      },
+      "medium_fine_full_replay": "NOT_RUN",
+      "ci": "NOT_RUN",
+      "fast_cap": {
+        "cases": 17040,
+        "actual_groups": 7040,
+        "paired_wins": 5,
+        "median_ratio": 0.2846266667448098,
+        "status": "NOT_ADOPTED"
+      },
+      "private_archive": {
+        "name": "M1_I30_exact_cap_candidate.zip",
+        "bytes": 56240149,
+        "sha256": "a53487dce02c4e3da541b75f9ef755ebb6bbb1f195a07621b517404f8e58792f",
+        "payloads": 425,
+        "db_sha256": [
+          "9aa636e2fa0f1df40448d652d68badc5bce1468b3781dae27be10a60a976f24d",
+          "b640e3bee5ee81e72401def313805ea3944f4218852b38794a07405f1af01d96",
+          "5ce09f6dc13604e069177d0f3aac82536ebc75ce0ae73acbc6686b83040e0daf"
+        ],
+        "status": "LOCAL_DOWNLOAD_ONLY_PENDING_TRANSFER",
+        "fresh_restore": "3 DB exact, all payload SHA/CRC"
+      },
+      "next": "Continue same I30 fine to 1s, medium/fine full replay; evaluate original gate; actual G1/M268 subgrid/reflux if needed; private binary migration concurrently."
     }
   },
   "schema": 1,
@@ -6245,6 +6313,8 @@
     "i29_archive_status": "PENDING_TRANSFER",
     "local_i29_sha256": "d3e30ff261077334c94d4b8d410fba73d9529a8d01a66317dcb43827960294fd",
     "cleanup": "NOT_AUTHORIZED_UNTIL_REMOTE_BYTES_AND_RESTORE_VERIFIED",
-    "formal_admission_unchanged": true
+    "formal_admission_unchanged": true,
+    "original_v011_members_verified_remote": 2,
+    "i30_archive_status": "PENDING_TRANSFER"
   }
 }
