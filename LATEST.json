@@ -15,54 +15,54 @@
       "patch_register": "docs/m1_patch_integration_register.md"
     },
     "latest_verified_candidate": {
-      "version": "M1-I25",
-      "commit": "c4b578cdef9ca1655ea1ce38157612d662f3314e",
-      "tested_commit": "4d9ca5e2688babfc43f687eeadb4e4b35cfd6e7a",
-      "run": 49727618132,
-      "scope": "VERIFIED_REMOTE_SELECTED_I25_BOUNDED_SYNC_STOCK_AND_ORIGINAL_COAST_BOUNDED",
+      "version": "M1-I26",
+      "commit": "f8f24ac53e8d8b53e87eec28ec9044c42c69a1bc",
+      "tested_commit": "af218dbc2e91ca76a63feb6a83e1be2fc5a850b3",
+      "run": 49729019959,
+      "scope": "VERIFIED_REMOTE_SELECTED_I26_C1_PAYMENTS_LOCAL_FEEDBACK_WORKERS_AND_COAST_BOUNDED",
       "ci_conclusion": "failure",
-      "selected_pass": 24,
-      "selected_total": 25,
-      "compare_job": 153185823525,
-      "long_job": 153185822987,
-      "historic_long_job": 153185822915,
+      "selected_pass": 26,
+      "selected_total": 27,
+      "compare_job": 153190396502,
+      "worker_job": 153190396494,
+      "historic_long_job": 153190396532,
       "historic_status": "THIRD_ADVANCE_AND_FULL_ORACLE_PASS_FRESH_REOPEN_TIMEOUT",
       "last_all_green": "58713f6fb17aa0ebee3592fc429ae8dece60974d"
     },
     "work_in_progress": {
-      "version": "M1-I25",
+      "version": "M1-I26",
       "branch": "dev/m1-integration",
-      "commit": "c4b578cdef9ca1655ea1ce38157612d662f3314e",
-      "rollback": "5a3b49519134d739c82ddbf4b496f07bb3a39aca",
-      "run": 49727618132,
-      "status": "CI_PARTIAL_SUCCESS_C0_PASS_HISTORIC_TIMEOUT_NOT_FORMAL",
-      "scope": "C0 opt-in bounded sync closing physical stocks with exact nonspendable reserve; 3 matched windows and 20 C0 windows with fresh full replay",
+      "commit": "f8f24ac53e8d8b53e87eec28ec9044c42c69a1bc",
+      "rollback": "c4b578cdef9ca1655ea1ce38157612d662f3314e",
+      "run": 49729019959,
+      "status": "CI_PARTIAL_SUCCESS_C1_PASS_HISTORIC_TIMEOUT_NOT_FORMAL",
+      "scope": "C1 quantized shared water and opening-limited sediment payments; bounded same-cell credit return; factor1 20 windows C0/C1 and factor2 4 windows worker equivalence/full reopen",
       "patch_register": "docs/m1_patch_integration_register.md",
       "coast_delta": {
-        "name": "M1_I25_coast_continuation_DELTA.zip",
-        "bytes": 1344766,
-        "sha256": "253db8d240d03399affc1cdbd4431d97797b8f2faad191f77a2a65d90a353d3d",
-        "base": "I24/final",
+        "name": "M1_I26_coast_continuation_DELTA.zip",
+        "bytes": 1366855,
+        "sha256": "9fb6da2e9f3072386eb6ebc9734a859ab9ac8918561f4b06550975b613be8e4d",
+        "base": "I25/final",
         "ticks_ns": [
           690000000,
-          510000000,
-          510000000
+          520000000,
+          520000000
         ],
         "verified_prefix_ns": [
           440000000,
           240000000,
-          220000000
+          230000000
         ],
         "gate": "NOT_EVALUATED"
       },
       "long_window_test": {
-        "run": 49727618132,
-        "job": 153185822915,
+        "run": 49729019959,
+        "job": 153190396532,
         "status": "TIMEOUT_EXIT_124_AFTER_THIRD_ADVANCE_AND_FULL_ORACLE",
-        "scope": "historical exact fresh reopen unfinished; I20/I24 failures retained"
+        "scope": "historical exact fresh reopen unfinished; earlier failures retained"
       },
       "private_i20_delta_recheck": "actual SHA256 and unzip -t PASS; full chain not rebuilt",
-      "next": "I26 C1 quantized conservative face/source transfers and capacity-safe residual feedback; exact A and mature D/analytic hydro comparisons, C0 distinct scale/time/worker/guards, original coast 1s/replay continue; subgrid/reflux/global frames and M0 formal evidence",
+      "next": "I27 prioritize pinned mature D reference and original one-second convergence; C1 direct A short comparison, time-integrated face residual and capacity safety, real subgrid/reflux; stage historical exact replay separately, no repeated 20-window research",
       "i22_profile": {
         "max_fraction_bits": [
           665,
@@ -167,23 +167,57 @@
         "A": "unchanged Fraction reference",
         "B": "NOT_RUN",
         "C0": "bounded sync stock projection with nonspendable reserve, no feedback",
-        "D": "NOT_RUN"
+        "D": "NOT_RUN: external connector/DNS/source pin unavailable",
+        "C1": "shared water quantum and solid source payments plus local credit return; exact momentum/tracer/carbon and C0 projection remain"
+      },
+      "private_i26_delta_recheck": "I25 verified base reused and archive/3DB/source rechecked; new delta fresh restore and Library byte-identical",
+      "i26_profile": {
+        "matched_20_window_wall_s": [
+          21.8627455,
+          17.998349838
+        ],
+        "db_bytes": [
+          16396288,
+          9822208
+        ],
+        "reserve_c0_si": [
+          1.30025e-9,
+          2.419e-9,
+          2.5875e-9
+        ],
+        "reserve_c1_si": [
+          6.4425e-10,
+          9.59e-10,
+          2.475e-10
+        ],
+        "returned_q": [
+          731,
+          535,
+          2343
+        ],
+        "face_cuts": 4937,
+        "source_cuts": 2056,
+        "worker_factor2_serial_worker_s": [
+          3.767760869,
+          5.137569067
+        ],
+        "scope": "one matched pair C0/C1; C1 vs A, general long-term accuracy and full fixed-point NOT_RUN"
       }
     },
     "formal_admission": "NOT_ADMITTED",
-    "note": "Use original v0.11 and MATURE_NUMERICAL_ARCHITECTURE_POLICY. Do not replace latest_verified formal M34 or historical next. START_HERE top current I25.",
+    "note": "Original v0.11 and MATURE_NUMERICAL_ARCHITECTURE_POLICY. Do not replace formal latest_verified M34 or historical next. START_HERE top current I26.",
     "previous_verified_candidate": {
-      "version": "M1-I24",
-      "commit": "5a3b49519134d739c82ddbf4b496f07bb3a39aca",
-      "tested_commit": "cfb4ea3ad54e8dc7ef820ca88a90f1247bf915de",
-      "run": 49714473079,
-      "scope": "VERIFIED_REMOTE_SELECTED_I24_FORCING_LONG_SCALE_AND_ORIGINAL_COAST_BOUNDED",
+      "version": "M1-I25",
+      "commit": "c4b578cdef9ca1655ea1ce38157612d662f3314e",
+      "tested_commit": "4d9ca5e2688babfc43f687eeadb4e4b35cfd6e7a",
+      "run": 49727618132,
+      "scope": "VERIFIED_REMOTE_SELECTED_I25_BOUNDED_SYNC_STOCK_AND_ORIGINAL_COAST_BOUNDED",
       "ci_conclusion": "failure",
-      "selected_pass": 22,
-      "selected_total": 23,
-      "forcing_long_job": 153142750543,
-      "scale_job": 153142751059,
-      "historic_long_job": 153142750617,
+      "selected_pass": 24,
+      "selected_total": 25,
+      "compare_job": 153185823525,
+      "long_job": 153185822987,
+      "historic_long_job": 153185822915,
       "historic_status": "THIRD_ADVANCE_AND_FULL_ORACLE_PASS_FRESH_REOPEN_TIMEOUT",
       "last_all_green": "58713f6fb17aa0ebee3592fc429ae8dece60974d"
     }
