@@ -1,5 +1,10 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-16｜私人備份遷移與保留政策（I29 後）
+使用者已指定獨立私人 GitHub 備份倉庫，已核實 private、pull/push 並完成 README、BACKUP_INDEX.json、Library metadata inventory 遠端回讀。私人位置由使用者保留，不在公開工程中刊載私人路徑或資料。公開倉庫繼續保存合法可公開程式、研究、交接；私人倉庫保存原封存、DB、證據及授權許可的私人資料；Library 只在完整遷移驗證後成為近期工作快取。
+I29 52121867 bytes ZIP SHA256 d3e30ff261077334c94d4b8d410fba73d9529a8d01a66317dcb43827960294fd 本輪再次實核及 ZIP CRC PASS。私人 vault index 已記錄，但二進位原檔仍 PENDING_TRANSFER：連線可寫文字/Git blob、無直接容器檔路徑傳輸，原生 GitHub DNS 失敗。建議以授權瀏覽器/CLI 私人 Release 附件上傳，先查私人可見性，核對遠端 SHA256、大小、下載及恢復後再更新狀態。已盤點 Library 771 份（metadata only；未表示全部原檔可用或已備份）。不刪任何 Library 資產，不清理原始 v0.11/M34、I28 增量祖先或 I29 唯一副本。保留各歷史及 M1 正式門檻；工程接續點仍 I29，未新增物理驗收。
+
+
 ## 2026-12-16｜M1-I29 原生海岸集中支付接入（獨立候選，原始驗收未通過）
 工程報告：https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/e7311b39eaf917cbf2667267ec27d065431dbf79/docs/m1_integration_i29_review.md
 開發分支 dev/m1-integration 提交 e7311b39eaf917cbf2667267ec27d065431dbf79；I27 29/29 仍是最新遠端核實候選。原 v0.11/I28 archive/3DB/377 coast source pins 核對。I29 distinct candidate (tools/i29/prepare.py, new identity) 直接重用原生水力、床層、孔隙、侵蝕/床載/懸浮、外部動量及耐久帳本，只集中 E/B 與 D/T 原始支付，嚴格精確 raw ng aggregate cap，原水量檢查保留，未啟用於原版本。Detached 原550→560ms 十微步全過，557/558ms 各修正1ng，原DB不變。
