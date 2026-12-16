@@ -424,6 +424,69 @@
         "fresh_restore": "3 DB exact, all payload SHA/CRC"
       },
       "next": "Continue same I30 fine to 1s, medium/fine full replay; evaluate original gate; actual G1/M268 subgrid/reflux if needed; private binary migration concurrently."
+    },
+    "i31_wip": {
+      "phase": "M1-I31",
+      "status": "VERIFIED_OFFLINE_SAME_I30_CONTINUATION_FINE750_SPLIT_REJECT_MEDIUM_FULL_REOPEN_NOT_ADMITTED",
+      "commit": "783db0acee2906b9bb51cdad33720c7ce8aad02f",
+      "register_commit": "ce10d804faac55cc357636e576674ad3746c1ee3",
+      "report": "docs/m1_integration_i31_review.md",
+      "base_i30": "b17caaf97b1684175328249a0b17b4de65e82f53",
+      "source_unchanged_files": 380,
+      "candidate_ticks_ns": [
+        1000000000,
+        1000000000,
+        750000000
+      ],
+      "new_microsteps": 130,
+      "accepted_microsteps": 2750,
+      "groups": 748000,
+      "capped": 362,
+      "changed_payments": 53,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "cfl_retries": 0,
+      "common_time_ns": 750000000,
+      "diagnostic_relative": 0.10976858977872184,
+      "strict_shrink": true,
+      "gate": "NOT_EVALUATED",
+      "medium_full_reopen": {
+        "status": "PASS_SAME_HOST",
+        "seconds": 213.3588522099999,
+        "chain": "3b0f4ebf084ca17e2a2095f1463784a416b6e65eec668220486b280302dc43ff"
+      },
+      "fine_full_replay": "NOT_RUN",
+      "ci": "NOT_RUN",
+      "split_rejection": {
+        "command": [
+          750000000,
+          760000000
+        ],
+        "microstep_ns": 758000000,
+        "cell": "r19c10",
+        "opening_zero_packets": 28,
+        "atomic_unchanged": true,
+        "detached_zero_view_steps": 2,
+        "detached_closing_ns": 760000000,
+        "status": "NOT_ACTIVATED"
+      },
+      "private_delta": {
+        "name": "M1_I31_coast_continuation_DELTA.zip",
+        "bytes": 9510897,
+        "sha256": "73bc8fa1039e9bcbd68ea8cb5d29488defb6475e31c59439c05e46c39b710f70",
+        "base": "M1_I30_exact_cap_candidate.zip",
+        "base_sha256": "a53487dce02c4e3da541b75f9ef755ebb6bbb1f195a07621b517404f8e58792f",
+        "payloads": 13,
+        "restored_payloads": 434,
+        "blocks": [
+          0,
+          0,
+          12150
+        ],
+        "fine_db_sha256": "fdc7c87b9e9c315e224c4b98378fb3a1d02b7d29a1f7fd18867353f4c2cc32f2",
+        "status": "LOCAL_DOWNLOAD_ONLY_PENDING_TRANSFER"
+      },
+      "next": "Canonical zero-mass packet representation with pinned candidate and regression, same-genesis three-factor independent evolution, no history splice; verify original 1s gate; G1/M268 subgrid/reflux; concurrent private migration."
     }
   },
   "schema": 1,
@@ -6314,7 +6377,14 @@
     "local_i29_sha256": "d3e30ff261077334c94d4b8d410fba73d9529a8d01a66317dcb43827960294fd",
     "cleanup": "NOT_AUTHORIZED_UNTIL_REMOTE_BYTES_AND_RESTORE_VERIFIED",
     "formal_admission_unchanged": true,
-    "original_v011_members_verified_remote": 2,
-    "i30_archive_status": "PENDING_TRANSFER"
+    "original_v011_members_verified_remote": 7,
+    "i30_archive_status": "PENDING_TRANSFER",
+    "i31_archive_status": "PENDING_TRANSFER",
+    "large_asset_policy": {
+      "commit": "3c83a40134ae256acaca8cc02e2e9ca8f13baed1",
+      "effective": "I29 onward",
+      "status": "OWNER_CONFIRMED",
+      "transport": "owner-run release tool saved, local verification only; remote binary transfer blocked"
+    }
   }
 }
