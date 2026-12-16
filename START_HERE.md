@@ -1,5 +1,9 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 長期開發與備份分工（2026-12-16 起）
+每輪先依 [GPT × Dots 協同開發與備份指引](docs/GPT_DOT_COLLABORATION_POLICY.md) 核對工程與前輪備份，保留原始驗收和歷史證據。早期的待傳輸記錄描述當時狀態；最新私有備份狀態只查私人索引，不重複上傳。
+
+
 ## 2026-12-16｜M1-I31 同I30續驗、零床層封包拒絕與私有增量備份
 報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/783db0acee2906b9bb51cdad33720c7ce8aad02f/docs/m1_integration_i31_review.md；開發最新 ce10d804faac55cc357636e576674ad3746c1ee3（patch register）。已讀三交接及私人README/index/inventory，核實private/push；原v0.11與I29/I30 ZIP SHA256、I30 425 payloads/3DB核對。使用者新政策I29起大型資產私庫強制備份已附於 docs/MATURE_NUMERICAL_ARCHITECTURE_POLICY.md commit 3c83a40134ae256acaca8cc02e2e9ca8f13baed1，保留原六方向、10%/strict shrink及30/25/20/15/10權重，開發備份並行。
 I30同identity、380 exactcap source逐字不變；fine620→750ms 130新接受微步，13命令，原journal/outbox前綴64/77一致，粗中102/102不變。原子750→760ms command拒絕split，原head不變。粗中細1000/1000/750ms，2750步/748000 donor groups/362 cap/53 changed payments、0水固殘差/0 CFL retry；共同750ms/751樣本出口1456.460624357035/2223.727354751436/2497.920573481788kg，relative10.976858977872184%、strict shrink true，1s gate NOT_EVALUATED。中格完整同主機物理fresh reopen PASS213.3588522099999s，state/chain一致；粗格I30 PASS保留。細格full replay、獨立主機/CI NOT_RUN。
