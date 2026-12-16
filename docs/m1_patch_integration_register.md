@@ -144,3 +144,7 @@ I36 frozen; coarse 102/102 full local replay, medium 67/102 and fine 22/102 exac
 
 ## I38 — same-I32 local genesis replay, medium complete
 Frozen I36, same tested I37 runner, coarse102/102 unchanged, medium102/102 full local replay, fine33/102 (310ms), 46 new and 237/306 total. Exact prior history prefixes and frozen 516 payload SHA, all 3 certificates revalidated from fresh evidence ZIP; no new physical code or production adoption. I36 forward numeric PASS 6.0447790169429215% retained. Full all-factor replay PARTIAL, CI/independent host NOT_RUN, E017/E018/M0/M1 NOT_ADMITTED. I37 Dots verified during round, I38 evidence-only backup pending. See docs/m1_integration_i38_review.md. Prompt VALID.
+
+
+## I39 — recovered interrupted replay and actual fine continuation
+Frozen I36, same I37 runner; recovered8 earlier commands and new11 this turn, fine52/102 at500ms, total256/306. All 516 payloads unchanged, exact I38 prefixes, all 3 DB integrity/FK, fresh evidence verification PASS. No new physics source or adoption. Forward numeric gate inherited PASS; full replay PARTIAL, CI/independent host NOT_RUN, E017/E018/M0/M1 NOT_ADMITTED. I38 Dots VERIFIED_RESTORE, I39 evidence pending. See docs/m1_integration_i39_review.md. Prompt VALID.
