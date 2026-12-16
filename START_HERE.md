@@ -1,5 +1,11 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-16｜M1-I40 細網格物理重播600ms（非正式准入）
+報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/389ccf1236cf041970b56b6c52d11c8c01e551ff/docs/m1_integration_i40_review.md 。I39開工及收尾均PENDING_TRANSFER，未見Release；I33–I38 Dots VERIFIED_RESTORE保留。GPT本地I33–I39七ZIP大小/SHA、I39 JSON/18 payload/CRC/coverage/三證明pins及凍結I36全部516 payload核對；本輪重用已恢復I36，不冒稱fresh祖先恢復或遠端二進位下載。原v0.11完整ZIP未取得，參照保存05/78及政策。
+同I32/I37 runner，粗/中102/102不重算，細52→62(500→600ms)，10筆新完整收據/chain/outbox/checkpoint吻合，合266/306，剩40筆。7批中5批完整回報共120.896517601秒，不含2逾時批次（59/62筆已原子保存）；59筆budget0驗證後續跑，終點三證明budget0及fresh ZIP解出後再核PASS（零新物理命令）。streaming呼叫不支援未執行。I39前綴102/102/52、三DB SHA/integrity/FK及全部516 SHA unchanged。無新物理核心/正式啟用/實測加速，I36原forward gate6.0447790169429215%/strict shrink true沿用，尚非全factor重播。CI/獨立主機NOT_RUN，E017/E018/M0/M1 NOT_ADMITTED，M34 formal/I27 selected29/29、歷史15.7249046% FAIL及E299 BLOCKED保留。
+I40 evidence-only ZIP 690227 bytes SHA14956681b4e325ec746db17939b3b900531fbee2bcc5fa6b3ed4182b78d9a38d，16 payload CRC/SHA/coverage及fresh證明驗證PASS，內清冊SHA b64458e6cb622b6d50b5aed11fcb96463eafc8b277a758e8a7a6878e6825d225；外清冊3910 bytes SHA8c9e216a5918c039093370e687136e4329fd4f71cbcad8628cb8a6d76cc51db4。I33–I36世界依賴、I37–I39歷史證據保留，I39另待備份，I40 PENDING_TRANSFER，不重封DB/分卷/刪資料/付費/改main。下一步只續細600→1000ms，40筆待算，保留單批原子命令時間餘裕，分析核對開銷而不弱化檢查；再處理獨立host及原准入。提示詞VALID。
+
+
 ## 2026-12-16｜M1-I39 細網格物理重播500ms，恢復中斷證據（非正式准入）
 報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/12c6a409bfa9818a916e46570b3d8d0d0c61423b/docs/m1_integration_i39_review.md 。I38 Dots VERIFIED_RESTORE，兩附件metadata exact，GPT遠端二進位下載NOT_RUN。GPT本地I33–I38六ZIP SHA及I38 JSON/27 payload/CRC、凍結I36全部516 payload及I38前綴核對。原v0.11完整ZIP未取得，參照保存05/78及原政策。
 找回先前中斷3批實際物理命令8筆（310→390ms），本輪7批新增11筆（390→500ms），同I32/I37 runner，粗/中102/102不重算，細52/102，合256/306，剩50筆。10批累計195.627137016秒，本輪138.703577388秒，非walltime/加速比較。三DB integrity/FK及全部516 SHA unchanged、I38前綴102/102/33 exact。新物理命令完整收據/chain/outbox/checkpoint吻合。三證明budget0及新ZIP解出後再核PASS（零新物理命令）。I36原1s gate6.0447790169429215%/strict shrink true沿用，尚非全factor重播；CI/獨立主機NOT_RUN，E017/E018/M0/M1 NOT_ADMITTED、M34 formal/I27 selected29/29、歷史15.7249046% FAIL及E299 BLOCKED保留。未改物理核心或啟用。
