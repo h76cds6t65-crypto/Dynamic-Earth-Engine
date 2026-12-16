@@ -5,6 +5,8 @@ from concurrent.futures import ProcessPoolExecutor
 from contextlib import ExitStack
 import multiprocessing as mp
 import tempfile,json,os
+from time import perf_counter
+from statistics import median
 from dataclasses import replace
 from src.r02_epoch_morph import support,state_for
 from src.r02_amr_policy import initial as amr_initial
@@ -38,8 +40,17 @@ def science():
     counts['guards']+=reject(lambda:manifest(1,closed,DT,DT,packet_morph=True))
     with tempfile.TemporaryDirectory() as tmp:
         serial=open_world(Path(tmp)/'s.db',plan);start=cursor(plan,token(serial.genesis()));s0=serial.genesis()['state']
-        r0=advance(s0,'advance',dict(opening=pin(s0),dt_ns=DT),reuse_prepared=False)
-        assert r0==advance(s0,'advance',dict(opening=pin(s0),dt_ns=DT))
+        req=dict(opening=pin(s0),dt_ns=DT)
+        r0=advance(s0,'advance',req,reuse_prepared=False,reuse_geometry=False)
+        assert r0==advance(s0,'advance',req)
+        pairs=[]
+        for k in range(7):
+            elapsed={};results={}
+            for flag in ((False,True) if k%2==0 else (True,False)):
+                t0=perf_counter();results[flag]=advance(s0,'advance',req,reuse_geometry=flag);elapsed[flag]=perf_counter()-t0
+            assert results[False]==results[True]
+            pairs.append((elapsed[False],elapsed[True]))
+        print(json.dumps(dict(benchmark='same packet window, reuse unchanged closing geometry after pore payment only',pairs=len(pairs),baseline_median_s=median(a for a,b in pairs),reuse_median_s=median(b for a,b in pairs),faster_pairs=sum(b<a for a,b in pairs)),sort_keys=True))
         result=run(serial,plan,start,None,max_events=4);body=serial.verify(tuple(result['cursor']['head']))
         assert result['status']=='COMPLETE' and body['state']['static']!=s0['static']
         prev=s0

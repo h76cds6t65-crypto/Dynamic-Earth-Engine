@@ -98,7 +98,7 @@ def inventory(s):
     _,x,b,p,c=prepared(s)
     return inventory_rows(x,b,p,c)
 
-def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True):
+def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geometry=True):
     if kind!='advance' or set(req)!={'opening','dt_ns'} or req['opening']!=pin(s):raise ValueError('fixed advance only')
     dt=req['dt_ns']
     if type(dt) is not int or not 0<dt<=1000000 or dt%2:raise ValueError('fixed sync window')
@@ -113,7 +113,7 @@ def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True):
     out=dict(s,stocks=wire(y),carbon=wire(tags),tick=s['tick']+dt)
     bn,pn=b,p;local=None
     if s.get('packet_morph'):
-        y,columns,bn,pn,tags,local=morph.apply(ctx,s['static'],y,tags,log,F(dt,10**9))
+        y,columns,bn,pn,tags,local=morph.apply(ctx,s['static'],y,tags,log,F(dt,10**9),reuse_geometry=reuse_geometry)
         out.update(static=columns,stocks=wire(y),carbon=wire(tags))
         out['context']=pin([out['factor'],out['patches'],out['interface'],out['support'],columns,out['provenance']])
     if type(reuse_prepared) is not bool:raise ValueError('preparation flag')

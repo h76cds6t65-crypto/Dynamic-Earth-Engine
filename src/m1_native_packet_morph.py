@@ -89,7 +89,8 @@ def validate(rows,areas,*,opening=False):
         # to hide it. First physical source releases any excess to surface.
         if p>cap+(F(1,10**10) if opening else F(0)):raise ValueError('packet pore capacity')
 
-def apply(ctx,static,moved,tags,log,dt):
+def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True):
+    if type(reuse_geometry) is not bool:raise ValueError('geometry reuse flag')
     m=ctx.mesh;validate(static,m.areas,opening=True)
     b=tuple(fraction(r['bed']) for r in static);p=tuple(fraction(r['pore']) for r in static)
     # Reuse R02 source/T06 rate law with the ACTIVE mass as the donor limit.
@@ -109,7 +110,9 @@ def apply(ctx,static,moved,tags,log,dt):
             # Existing T06 dry settling rule, no second pore fill.
             settled=bed_exchange({k:Column(area,0,mass(a1)+mass(b1),q[3],0,1600,0)},dt)[0][k].deposited
             a1,b1=layers(a1,b1,F(0),settled,fraction(r['target']));q=q[:3]+(q[3]-settled,)
-        n=row_for(r,a1,b1,p1,area)
+        # Pore-water payment alone changes no solid geometry. Rebuild only
+        # if a subsequent dry-settling payment changed the packets.
+        n=dict(n,pore=wire(p1)) if reuse_geometry and not settled else row_for(r,a1,b1,p1,area)
         if not q[0] and any(q[1:]):raise ArithmeticError('dry residue')
         h,px,py=(v/area for v in q[:3]);status=stress((h,px,py),Material()).status
         if status not in ('SUPPORTED','DRY','UNSUPPORTED_SHALLOW') or (h and px*px+py*py>(Material().max_speed*h)**2):raise ValueError('source speed')
