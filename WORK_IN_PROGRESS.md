@@ -1519,3 +1519,8 @@ I28優先實際次網格重用：已查shore_subgrid_candidate精確四三角sto
 選用候選fast_donor.py common binary64 denominator整數特化，10005 cases/3346 rejects逐項一致，五配對5/5較快，median ratio .3437409843574858，只輔助函式、NOT_ADOPTED/非全引擎。B NOT_RUN、D保留I27。次網格/G1/M268、reflux及dry-capable D待續。
 重要恢復阻礙：完整私人 M1_I29_strict_donor_candidate.zip (52121867 bytes, SHA256 d3e30ff261077334c94d4b8d410fba73d9529a8d01a66317dcb43827960294fd, 427 payloads, 3DB fresh extraction byte-identical) 已生成但 Library 達儲存上限，拒絕上傳，LOCAL_DOWNLOAD_ONLY。使用者需保留本輪提供的ZIP或提供合法私人備份空間；本GitHub只保存程式、公開工程摘要，不包含DB。恢復命令與DB pins見I29報告。若ZIP不可取得，從原I28私有封存與I29程式重新運算，不宣稱I29完整DB已遠端保存。
 正式M34/latest_verified、原I28軌跡690/560/550及replay440/240/270、原始1s 15.7249046% FAIL、10%/strict shrink、E017/E018及M0/M1 NOT_ADMITTED不變。無main/force/paid compute，不刪舊資料。
+
+
+## 2026-12-16｜私人備份遷移與保留政策（I29 後）
+使用者已指定獨立私人 GitHub 備份倉庫，已核實 private、pull/push 並完成 README、BACKUP_INDEX.json、Library metadata inventory 遠端回讀。私人位置由使用者保留，不在公開工程中刊載私人路徑或資料。公開倉庫繼續保存合法可公開程式、研究、交接；私人倉庫保存原封存、DB、證據及授權許可的私人資料；Library 只在完整遷移驗證後成為近期工作快取。
+I29 52121867 bytes ZIP SHA256 d3e30ff261077334c94d4b8d410fba73d9529a8d01a66317dcb43827960294fd 本輪再次實核及 ZIP CRC PASS。私人 vault index 已記錄，但二進位原檔仍 PENDING_TRANSFER：連線可寫文字/Git blob、無直接容器檔路徑傳輸，原生 GitHub DNS 失敗。建議以授權瀏覽器/CLI 私人 Release 附件上傳，先查私人可見性，核對遠端 SHA256、大小、下載及恢復後再更新狀態。已盤點 Library 771 份（metadata only；未表示全部原檔可用或已備份）。不刪任何 Library 資產，不清理原始 v0.11/M34、I28 增量祖先或 I29 唯一副本。保留各歷史及 M1 正式門檻；工程接續點仍 I29，未新增物理驗收。
