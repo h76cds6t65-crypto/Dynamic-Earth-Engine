@@ -547,6 +547,77 @@
         }
       },
       "next": "Continue same I32 identity to 1s; full reopen; original gate; actual subgrid/reflux if needed; no history splice."
+    },
+    "i33_wip": {
+      "phase": "M1-I33",
+      "status": "VERIFIED_OFFLINE_SAME_I32_CONTINUATION_NOT_ADMITTED",
+      "commit": "2c3d9fc50a36556b8af9c657249009ee4223ccb4",
+      "register_commit": "b14922b57fa869d28318d45da7b8b8c6e9e6f374",
+      "report": "docs/m1_integration_i33_review.md",
+      "physics_identity": "unchanged I32",
+      "candidate_ticks_ns": [
+        1000000000,
+        690000000,
+        370000000
+      ],
+      "new_microsteps": 990,
+      "accepted_microsteps": 2060,
+      "groups": 425920,
+      "zero_packets_removed": [
+        0,
+        9,
+        1
+      ],
+      "changed_payments": 2,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "cfl_retries": 0,
+      "common_time_ns": 370000000,
+      "diagnostic_relative": 0.3776917618760894,
+      "strict_shrink": false,
+      "gate": "NOT_EVALUATED",
+      "full_replay": "NOT_RUN",
+      "ci": "NOT_RUN",
+      "original_prefix_match": [
+        62,
+        35,
+        16
+      ],
+      "private_archive": {
+        "name": "M1_I33_positive_continuation.zip",
+        "bytes": 34157849,
+        "sha256": "73e518fe862a73d7e44e7ed87d5623c0b5889c52c2a0589246841cf0dc01cf98",
+        "payloads": 438,
+        "standalone": true,
+        "db_sha256": [
+          "d6e7c9053a44ce81fe58ec923fd19a5f4d97f0cb5ca6e7ce722f1aea2a91f0ea",
+          "fabcff9daffd39d767d057910c5548784464f87a4479c241d57f35ecd90f6384",
+          "777ef0da6b31ccbf5c01dae9854b719776eaa46efcf5db1f7a749ee445aa4431"
+        ],
+        "status": "PENDING_TRANSFER",
+        "dots_manifest": {
+          "name": "M1_I33_dots_manifest.json",
+          "bytes": 1971,
+          "sha256": "fe672987bd11c89cb5225ca068e347e4687119594c10ddec28680b6943d98e68",
+          "parts": 2
+        }
+      },
+      "next": "Continue same I32 middle and fine to 1s; full replay; original gate; subgrid/reflux if needed.",
+      "prompt_validity": "VALID"
+    },
+    "adaptive_continuation_policy": {
+      "commit": "3a19498f2ae64418f1feb7e492320cb0ec6258cd",
+      "handoff_commit": "15d97e308c7513fe9b061cc853dfc15c07bcf081",
+      "weights": [
+        30,
+        25,
+        20,
+        15,
+        5,
+        5
+      ],
+      "scope": "adaptive scheduling, not completion or time",
+      "prompt_validity": "VALID"
     }
   },
   "schema": 1,
@@ -6453,12 +6524,14 @@
       "sha256": "9f0e8d9d10341612969148b8f1e71e583bd7247963894f7473235ea6dc988e44",
       "no_repeat": true
     },
-    "i32_archive_status": "PENDING_TRANSFER",
+    "i32_archive_status": "VERIFIED_RESTORE_REPORTED_BY_DOTS",
     "collaboration": {
       "policy_commit": "556e8ab72cea7459bc4e668a7912f658a5c4b453",
       "handoff_policy": "docs/GPT_DOT_COLLABORATION_POLICY.md",
       "status": "OWNER_CONFIRMED",
       "transport": "owner-mediated Dots, no direct bridge, concrete archive/manifest/prompt per round"
-    }
+    },
+    "i32_gpt_check": "2 Release asset sizes/digests match; independent remote byte download NOT_RUN",
+    "i33_archive_status": "PENDING_TRANSFER"
   }
 }
