@@ -18,6 +18,8 @@ on:
       - 'src/m1_native_packet_morph.py'
       - 'src/m1_native_bedload.py'
       - 'src/m1_native_forcing.py'
+      - 'src/m1_bounded_precision.py'
+      - 'tools/experiment_m1_i25_precision.py'
       - 'src/m1_native_packet_amr.py'
       - 'tools/experiment_m1_native_packet_amr.py'
       - 'tools/experiment_m1_i24_long.py'
@@ -43,7 +45,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [prior, worker, coarsen, amr, carbon, shared, joint, world, coastcarbon, multirate, openregion, finiteocean, nativeinterface, nativeexchange, nativepacket, packetamr, packetocean, packetbedload, packetforcing, packetprefix, packetlonghistoric, packetlongforcing, packetscale]
+        suite: [prior, worker, coarsen, amr, carbon, shared, joint, world, coastcarbon, multirate, openregion, finiteocean, nativeinterface, nativeexchange, nativepacket, packetamr, packetocean, packetbedload, packetforcing, packetprefix, packetlonghistoric, packetlongforcing, packetscale, precisioncompare, precisionlong]
     env:
       PYTHONPATH: .
       PYTHONDONTWRITEBYTECODE: '1'
@@ -93,5 +95,7 @@ jobs:
             packetlonghistoric) timeout 240s python3 -u tools/experiment_m1_i24_long.py historic ;;
             packetlongforcing) timeout 240s python3 -u tools/experiment_m1_i24_long.py forcing ;;
             packetscale) timeout 240s python3 -u tools/experiment_m1_i24_long.py scale ;;
+            precisioncompare) timeout 240s python3 -u tools/experiment_m1_i25_precision.py compare ;;
+            precisionlong) timeout 240s python3 -u tools/experiment_m1_i25_precision.py long ;;
             *) exit 2 ;;
           esac

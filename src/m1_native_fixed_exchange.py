@@ -24,6 +24,7 @@ from src.m1_coast_carbon import validate as validate_coast_carbon
 from src import m1_native_packet_morph as morph
 from src import m1_native_forcing as forcing
 from time import perf_counter
+from src import m1_bounded_precision as precision
 
 MODEL='m1-native-fixed-exchange-v1'
 
@@ -75,7 +76,7 @@ def exterior_for(pair,m,edges,cfg):
     validate_boundary(m,out)
     return out,carbon
 
-def initial(joint,*,packet_morph=False,packet_amr=False,packet_bedload=False,native_forcing=False):
+def initial(joint,*,packet_morph=False,packet_amr=False,packet_bedload=False,native_forcing=False,bounded_precision=False):
     c=joint['coast']['coast'];s=joint['closed'];pair,m,x,b,p,d=unpack(s['base']['physical'])
     cfg=joint['native_interface'];f=c['factor'];mesh,seams,g=mesh_for(f,pair,cfg)
     area=F(1,f*f);rows={};static={};tags={}
@@ -107,6 +108,8 @@ def initial(joint,*,packet_morph=False,packet_amr=False,packet_bedload=False,nat
     if native_forcing:
         if not packet_bedload or 'regional_open' not in out:raise ValueError('native forcing requires packet bedload and finite ocean')
         out['native_forcing']=dict(rain=wire(F(0)))
+    if type(bounded_precision) is not bool or (bounded_precision and not packet_amr):raise ValueError('bounded precision flag')
+    if bounded_precision:out['bounded_precision']=precision.initial()
     prepared(out)
     # Explicit audit of the imported native and regional inventories.
     assert sum(v[0]+fraction(static[k]['pore']) for k,v in rows.items() if k.startswith('native:'))==F(sum(v['water_ng']+v['pore_ng'] for v in c['cells']),10**15)
@@ -124,6 +127,9 @@ def prepared(s,*,with_exterior=False):
     if 'packet_morph' in s:
         if s['packet_morph'] is not True:raise ValueError('packet mode')
         morph.validate(s['static'],m.areas,opening=s['tick']==0)
+    if 'bounded_precision' in s:
+        if 'packet_amr' not in s:raise ValueError('precision requires packet AMR')
+        precision.validate_state(s['bounded_precision'])
     x=unstock(s['stocks']);c=decode(s['carbon'])
     if len(x)!=len(m.keys):raise ValueError('fixed stock coverage')
     check(c,x,b,p)
@@ -150,7 +156,12 @@ def inventory_rows(x,b,p,c,ocean=None):
 
 def inventory(s):
     _,x,b,p,c=prepared(s)
-    return inventory_rows(x,b,p,c,s.get('regional_open'))
+    result=inventory_rows(x,b,p,c,s.get('regional_open'))
+    if 'bounded_precision' in s:
+        reserve=precision.validate_state(s['bounded_precision'])
+        result['numerical_reserve']=wire(reserve)
+        result['accounted']={k:wire(fraction(result[k])+v) for k,v in zip(precision.FIELDS,reserve)}
+    return result
 
 def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geometry=True,profile=None,reuse_typed=True):
     if type(reuse_typed) is not bool:raise ValueError('typed reuse flag')
@@ -218,4 +229,10 @@ def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geo
     if settlement is not None:receipt.update(finite_ocean=settlement,open_net=wire((*net,carbon_net)),open_faces=sorted(faces))
     if reset is not None:receipt['native_forcing']=dict(rain=wire(rain),rain_rows=rainrows,opening_sea=[m.keys[i] for i in sorted(sea)],reset=reset)
     mark('settlement_and_receipt')
+    if 'bounded_precision' in s:
+        out,closed,projection=precision.project(out,m,y,out['static'],tags,out.get('regional_open'),inventory_rows=inventory_rows)
+        receipt['closing']=closed;receipt['precision_projection']=projection
+        for k,u,v in zip(precision.FIELDS,projection['reserve_open'],projection['reserve_close']):
+            if fraction(closed[k])+fraction(v)-fraction(before[k])-fraction(u)!=(rain if k=='water_m3' else F(0)):raise ArithmeticError('precision accounted closure')
+        mark('precision_projection')
     return out,receipt,pids
