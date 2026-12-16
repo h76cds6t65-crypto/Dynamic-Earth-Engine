@@ -1,5 +1,72 @@
 {
   "m1_current_candidate": {
+    "i37_wip": {
+      "phase": "M1-I37",
+      "status": "VERIFIED_OFFLINE_COARSE_FULL_GENESIS_REPLAY_MEDIUM_FINE_PARTIAL_NOT_ADMITTED",
+      "commit": "0059f88b73130aa8429305899d1e3125135f59c0",
+      "report": "docs/m1_integration_i37_review.md",
+      "physics_identity": "unchanged I32, frozen I36",
+      "target_ticks_ns": [
+        1000000000,
+        1000000000,
+        1000000000
+      ],
+      "replay_ticks_ns": [
+        1000000000,
+        650000000,
+        200000000
+      ],
+      "replay_commands": [
+        102,
+        67,
+        22
+      ],
+      "matched_commands": 191,
+      "total_commands": 306,
+      "negative_controls_passed": 5,
+      "negative_controls_total": 5,
+      "gate": "PASS_FORWARD_NUMERIC_ONLY",
+      "diagnostic_relative": 0.060447790169429215,
+      "strict_shrink": true,
+      "full_replay": "PARTIAL_COARSE_COMPLETE",
+      "ci": "NOT_RUN",
+      "independent_host": "NOT_RUN",
+      "previous_backup": "I36 Dots VERIFIED_RESTORE; GPT metadata exact and prior local archive checks",
+      "private_archive": {
+        "name": "M1_I37_genesis_replay_EVIDENCE.zip",
+        "bytes": 330723,
+        "sha256": "5ba47eaf4bfda10729434d50c66edf79533c9087d1bde20cf285f6c525c137e5",
+        "payloads": 19,
+        "internal_manifest_sha256": "69a715d447fbe8a6c1b0b437fa4beb979337adca31898c2c9ae4f551961280e7",
+        "dependencies": [
+          "I33 standalone",
+          "I34 delta",
+          "I35 delta",
+          "I36 delta"
+        ],
+        "target_manifest_sha256": "a7578392cdc52f7c125b7df14726d72aff5d85e81691fe23b40031cbb7d4cfb2",
+        "db_sha256": [
+          "d6e7c9053a44ce81fe58ec923fd19a5f4d97f0cb5ca6e7ce722f1aea2a91f0ea",
+          "3933dd3dceab56fcf5b5946b02d1ea64d61b9055d59186198aa7506ade962fc5",
+          "a81627513e993b7d105461aa69a72770f44d48a048c80fa32ffe5bebdc792739"
+        ],
+        "certificate_sha256": [
+          "955a2e8ff85e58679e9f99a160eafb988e1939cb1625450133e1288fa8009a9d",
+          "f995ece380baa8323f4a9f5efd3f66be5b91ce6e51d555829ae17aec0c1c2627",
+          "e3881a0b5e65eb08e093dbd5f884ab238b65a592c0ffb702e5de2cf7e530ba7f"
+        ],
+        "status": "PENDING_TRANSFER",
+        "dots_manifest": {
+          "name": "M1_I37_dots_manifest.json",
+          "bytes": 3347,
+          "sha256": "104c6855270bf6ffe9f24c2e6b06fc31bfa08cc1bc3d6c23d2f9dbe3d0038424",
+          "parts": 0,
+          "revision": "interruption_recovery_reconstructed"
+        }
+      },
+      "next": "Resume medium/fine genesis replay to 1s, independent host and formal prerequisites.",
+      "prompt_validity": "VALID"
+    },
     "i36_wip": {
       "phase": "M1-I36",
       "status": "VERIFIED_OFFLINE_COMPLETE_ORIGINAL_FORWARD_NUMERIC_GATE_PASS_NOT_ADMITTED",
