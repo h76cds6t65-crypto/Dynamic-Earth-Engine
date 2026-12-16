@@ -14,21 +14,23 @@
       "mode_specific_verification": true
     },
     "latest_verified_candidate": {
-      "version": "M1-I22",
-      "commit": "5810de8d60645a06019e27f645dff7b8ae5d039e",
-      "tested_commit": "0977a49353d1873a8c28d29d8667781b442407e2",
-      "run": 49711702904,
-      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_BEDLOAD",
-      "packetbedload_job": 153133556427
+      "version": "M1-I23",
+      "commit": "58713f6fb17aa0ebee3592fc429ae8dece60974d",
+      "tested_commit": "be27129fc1bb42265853f97bebf40478b9cb4241",
+      "run": 49713543496,
+      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_FORCING_PREFIX",
+      "packetforcing_run": 49713339764,
+      "packetforcing_job": 153138959271,
+      "packetprefix_job": 153139650329
     },
     "work_in_progress": {
-      "version": "M1-I22",
+      "version": "M1-I23",
       "branch": "dev/m1-integration",
-      "commit": "5810de8d60645a06019e27f645dff7b8ae5d039e",
-      "rollback": "05110fe48dbf71276241c0a763befb02e7e5f3a3",
-      "run": 49711702904,
+      "commit": "58713f6fb17aa0ebee3592fc429ae8dece60974d",
+      "rollback": "5810de8d60645a06019e27f645dff7b8ae5d039e",
+      "run": 49713543496,
       "status": "CI_SUCCESS_SELECTED_NOT_FORMAL",
-      "scope": "two 1ms total shared FC/WP packet AMR ocean windows; native seam bedload; no native microstep equivalence",
+      "scope": "two total 1ms shared native forcing windows with finite ocean and AMR; optional verified prefix, full replay default",
       "patch_register": "docs/m1_patch_integration_register.md",
       "coast_delta": {
         "name": "M1_I20_coast_continuation_DELTA.zip",
@@ -53,8 +55,8 @@
         "status": "TIMEOUT_EXIT_124",
         "scope": "three-window test; final state not verified"
       },
-      "private_i20_delta_recheck": "mounted SHA256 and ZIP integrity PASS; full chain not rebuilt",
-      "next": "I23 native connected sea reset/rain compatibility; exact stage profile and trusted-prefix optimization; original 1s/replay and scale audit",
+      "private_i20_delta_recheck": "actual SHA256 and unzip -t PASS; full chain not rebuilt",
+      "next": "I24 actual three-window and larger bounded scale with opt-in prefix and full oracle; exact fraction stage profile; restore original coast chain and continue gate/same genesis scale audit",
       "i22_profile": {
         "max_fraction_bits": [
           665,
@@ -69,17 +71,40 @@
           1.076991
         ],
         "scope": "different replay lengths; matched small demand timing only; no long-window proof"
+      },
+      "i23_profile": {
+        "stages_ms": [
+          11.804226999998946,
+          12.429357000002028,
+          29.48227599999953,
+          43.48917200000102,
+          13.252621999999548
+        ],
+        "stage_order": [
+          "prepare_rain",
+          "hydraulic",
+          "audit_carbon",
+          "packet_source",
+          "settlement_receipt"
+        ],
+        "matched_repeat_verify_ms": [
+          671.5664269999984,
+          13.687758999999744
+        ],
+        "wins": 5,
+        "pairs": 5,
+        "scope": "single-window observational profile and same-history repeated verification only; no long-window proof"
       }
     },
     "formal_admission": "NOT_ADMITTED",
     "note": "Do not replace latest_verified formal M34 or historical next. START_HERE top is current M1 continuation.",
     "previous_verified_candidate": {
-      "version": "M1-I21",
-      "commit": "05110fe48dbf71276241c0a763befb02e7e5f3a3",
-      "tested_commit": "540837689c37ee43faf118a350b25de0fda269df",
-      "run": 49710312412,
-      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_OCEAN",
-      "packetocean_job": 153129000839
+      "version": "M1-I22",
+      "commit": "5810de8d60645a06019e27f645dff7b8ae5d039e",
+      "tested_commit": "0977a49353d1873a8c28d29d8667781b442407e2",
+      "run": 49711702904,
+      "scope": "VERIFIED_REMOTE_NATIVE_SELECTED_PACKET_BEDLOAD",
+      "packetbedload_job": 153133556427
     }
   },
   "schema": 1,
