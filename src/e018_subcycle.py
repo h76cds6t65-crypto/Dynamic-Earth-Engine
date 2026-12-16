@@ -5,6 +5,7 @@ from fractions import Fraction as F
 from src.mixed_exchange_candidate import rates
 from src.mixed_hydrostatic_candidate import rates as bed_rates
 from src.mixed_flux_candidate import _state
+from src.m1_quantized_payments import face as quantize_face
 
 
 def extensive(mesh,u,stock):
@@ -27,11 +28,11 @@ def subcycle_exact(mesh,x,dt,steps,*,ratio=2):
     return _subcycle(mesh,x,dt,steps,ratio,None)
 
 
-def subcycle_bed(mesh,x,dt,steps,bed,*,ratio=2):
+def subcycle_bed(mesh,x,dt,steps,bed,*,ratio=2,quantization=None):
     """Fixed nonflat bed during a sync window; sided momentum receipts."""
     if len(bed)!=len(mesh.keys) or any(type(v) is not F for v in bed):
         raise ValueError('bed shape/units')
-    return _subcycle(mesh,x,dt,steps,ratio,tuple(map(float,bed)))
+    return _subcycle(mesh,x,dt,steps,ratio,tuple(map(float,bed)),quantization=quantization)
 
 
 def uniform_bed_diagnostic(mesh,x,dt,steps,bed):
@@ -55,12 +56,12 @@ def ghost_states(mesh,bed,boundary):
     return {k:(float(max(F(0),stage-bed[mesh.faces[k][0]])),0.,0.) for k,(stage,_) in boundary.items()}
 
 
-def subcycle_open(mesh,x,dt,steps,bed,boundary,*,cached_boundary=False):
+def subcycle_open(mesh,x,dt,steps,bed,boundary,*,cached_boundary=False,quantization=None):
     """Prescribed stage, zero exterior velocity, synchronous mixed-grid diagnostic."""
     if len(bed)!=len(mesh.keys) or any(type(v) is not F for v in bed) or type(cached_boundary) is not bool:
         raise ValueError('bed shape/units')
     validate_boundary(mesh,boundary)
-    return _subcycle(mesh,x,dt,steps,1,tuple(map(float,bed)),boundary=dict(boundary),bed_exact=tuple(bed),cached_boundary=cached_boundary)
+    return _subcycle(mesh,x,dt,steps,1,tuple(map(float,bed)),boundary=dict(boundary),bed_exact=tuple(bed),cached_boundary=cached_boundary,quantization=quantization)
 
 
 def exact_receipt(x,i,j,L,left,right,dt,incoming=None):
@@ -89,7 +90,7 @@ def finish_exact(x,delta,outgoing):
     return new
 
 
-def _subcycle(mesh,x,dt,steps,ratio,bed,*,uniform=False,boundary=None,bed_exact=None,cached_boundary=True,bed_rate_fn=bed_rates):
+def _subcycle(mesh,x,dt,steps,ratio,bed,*,uniform=False,boundary=None,bed_exact=None,cached_boundary=True,bed_rate_fn=bed_rates,quantization=None):
     """Resume exact extensive state at a completed sync boundary."""
     x=tuple(tuple(row) for row in x)
     if len(x)!=len(mesh.keys) or any(len(a)!=4 or any(type(v) is not F for v in a) or a[0]<0 or a[3]<0 or (not a[0] and any(a[1:])) for a in x):
@@ -103,16 +104,19 @@ def _subcycle(mesh,x,dt,steps,ratio,bed,*,uniform=False,boundary=None,bed_exact=
         if boundary and not cached_boundary:ghosts=ghost_states(mesh,bed_exact,boundary)
         rate,flux=rates(mesh,p,9.81) if bed is None else bed_rate_fn(mesh,p,bed,9.81,ghosts=ghosts)
         if float(dt)*rate>.4:raise ValueError('CFL')
-        delta=[[F(0)]*4 for _ in x];outgoing=[F(0)]*len(x);receipts=[]
+        delta=[[F(0)]*4 for _ in x];outgoing=[F(0)]*len(x);receipts=[];corrections=[]
         for face_id,(row,face) in enumerate(zip(flux,mesh.faces,strict=True)):
             i,j,L,f,*right=row
             if (i,j)!=face[:2]:raise ArithmeticError('face identity')
             z,zr,donor=exact_receipt(x,i,j,L,f,right[0] if bed is not None else None,dt,boundary[face_id][1] if boundary and face_id in boundary else None)
+            if quantization is not None:
+                z,zr,correction=quantize_face(i,j,z,zr);corrections.append(correction)
             if donor is not None:outgoing[donor]+=abs(z[0])
             receipts.append((i,j,z) if bed is None else (i,j,z,zr))
             for d,v in enumerate(z):
                 delta[i][d]-=v
                 if j is not None:delta[j][d]+=zr[d]
+        if quantization is not None:quantization.append(tuple(corrections))
         new=finish_exact(x,delta,outgoing)
         q=hydro(mesh,new);p=tuple(v if f or (k+1)%ratio==0 else old for f,v,old in zip(fine,q,p))
         log.append((x,new,tuple(receipts),p,float(dt)*rate));x=new

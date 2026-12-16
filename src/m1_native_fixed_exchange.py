@@ -25,6 +25,7 @@ from src import m1_native_packet_morph as morph
 from src import m1_native_forcing as forcing
 from time import perf_counter
 from src import m1_bounded_precision as precision
+from src import m1_local_feedback as feedback
 
 MODEL='m1-native-fixed-exchange-v1'
 
@@ -76,7 +77,7 @@ def exterior_for(pair,m,edges,cfg):
     validate_boundary(m,out)
     return out,carbon
 
-def initial(joint,*,packet_morph=False,packet_amr=False,packet_bedload=False,native_forcing=False,bounded_precision=False):
+def initial(joint,*,packet_morph=False,packet_amr=False,packet_bedload=False,native_forcing=False,bounded_precision=False,precision_c1=False):
     c=joint['coast']['coast'];s=joint['closed'];pair,m,x,b,p,d=unpack(s['base']['physical'])
     cfg=joint['native_interface'];f=c['factor'];mesh,seams,g=mesh_for(f,pair,cfg)
     area=F(1,f*f);rows={};static={};tags={}
@@ -110,6 +111,8 @@ def initial(joint,*,packet_morph=False,packet_amr=False,packet_bedload=False,nat
         out['native_forcing']=dict(rain=wire(F(0)))
     if type(bounded_precision) is not bool or (bounded_precision and not packet_amr):raise ValueError('bounded precision flag')
     if bounded_precision:out['bounded_precision']=precision.initial()
+    if type(precision_c1) is not bool or (precision_c1 and not (bounded_precision and packet_bedload)):raise ValueError('C1 flag')
+    if precision_c1:out['precision_c1']=feedback.initial()
     prepared(out)
     # Explicit audit of the imported native and regional inventories.
     assert sum(v[0]+fraction(static[k]['pore']) for k,v in rows.items() if k.startswith('native:'))==F(sum(v['water_ng']+v['pore_ng'] for v in c['cells']),10**15)
@@ -129,7 +132,10 @@ def prepared(s,*,with_exterior=False):
         morph.validate(s['static'],m.areas,opening=s['tick']==0)
     if 'bounded_precision' in s:
         if 'packet_amr' not in s:raise ValueError('precision requires packet AMR')
-        precision.validate_state(s['bounded_precision'])
+        reserve=precision.validate_state(s['bounded_precision'])
+    if 'precision_c1' in s:
+        if 'bounded_precision' not in s or s.get('packet_bedload') is not True:raise ValueError('C1 state')
+        feedback.validate(s['precision_c1'],m.keys,reserve)
     x=unstock(s['stocks']);c=decode(s['carbon'])
     if len(x)!=len(m.keys):raise ValueError('fixed stock coverage')
     check(c,x,b,p)
@@ -181,11 +187,12 @@ def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geo
         sea=forcing.mask(m,s['static'],s['factor'],stage)
         x,rain,rainrows=forcing.rain(m,x,sea,dt)
     mark('prepare_and_rain')
+    quantization=[] if 'precision_c1' in s else None
     if workers is None:
-        y,log=(subcycle_bed(m,x,F(dt,2*10**9),2,ctx.bed,ratio=1) if faces is None else subcycle_open(m,x,F(dt,2*10**9),2,ctx.bed,faces));pids=set()
+        y,log=(subcycle_bed(m,x,F(dt,2*10**9),2,ctx.bed,ratio=1,quantization=quantization) if faces is None else subcycle_open(m,x,F(dt,2*10**9),2,ctx.bed,faces,quantization=quantization));pids=set()
     else:
         if set(workers)!=set(ctx.plan.owners) or opening is None:raise ValueError('fixed worker coverage')
-        (y,log),pids=worker_advance(ctx,x,dt//2,2,start=s['tick'],workers=workers,opening=opening,boundary=faces)
+        (y,log),pids=worker_advance(ctx,x,dt//2,2,start=s['tick'],workers=workers,opening=opening,boundary=faces,quantization=quantization)
     mark('hydraulic')
     audit=audit_partitions(m,log,ctx.plan,boundary=faces)
     sided=audit_sided(m,log,boundary=faces) if reuse_typed and (s.get('packet_morph') or faces is not None) else None
@@ -194,7 +201,7 @@ def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geo
     out=dict(s,stocks=wire(y),carbon=wire(tags),tick=s['tick']+dt)
     bn,pn=b,p;local=None
     if s.get('packet_morph'):
-        y,columns,bn,pn,tags,local=morph.apply(ctx,s['static'],y,tags,log,F(dt,10**9),reuse_geometry=reuse_geometry,boundary=faces,packet_bedload=s.get('packet_bedload',False),sea=sea,_checked_sided=sided,reuse_typed=reuse_typed)
+        y,columns,bn,pn,tags,local=morph.apply(ctx,s['static'],y,tags,log,F(dt,10**9),reuse_geometry=reuse_geometry,boundary=faces,packet_bedload=s.get('packet_bedload',False),sea=sea,_checked_sided=sided,reuse_typed=reuse_typed,quantized=quantization is not None)
         out.update(static=columns,stocks=wire(y),carbon=wire(tags))
         out['context']=pin([out['factor'],out['patches'],out['interface'],out['support'],columns,out['provenance']])
     mark('packet_source')
@@ -231,6 +238,11 @@ def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geo
     mark('settlement_and_receipt')
     if 'bounded_precision' in s:
         out,closed,projection=precision.project(out,m,y,out['static'],tags,out.get('regional_open'),inventory_rows=inventory_rows)
+        if quantization is not None:
+            out,closed,local_feedback=feedback.apply(out,m,projection,set(reset['sea']) if reset is not None else set(),inventory_rows=inventory_rows)
+            projection['reserve_before_feedback']=projection['reserve_close'];projection['reserve_close']=out['bounded_precision']['reserve']
+            receipt['quantized_water_faces']=wire(quantization);receipt['local_feedback']=local_feedback
+            prepared(out)
         receipt['closing']=closed;receipt['precision_projection']=projection
         for k,u,v in zip(precision.FIELDS,projection['reserve_open'],projection['reserve_close']):
             if fraction(closed[k])+fraction(v)-fraction(before[k])-fraction(u)!=(rain if k=='water_m3' else F(0)):raise ArithmeticError('precision accounted closure')

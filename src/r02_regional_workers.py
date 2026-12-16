@@ -9,6 +9,7 @@ from src.mixed_flux_candidate import _state
 from src.mixed_exchange_candidate import ghost
 from src.mixed_hydrostatic_candidate import face_flux
 from src.r02_shared_face import validate,audit_partitions
+from src.m1_quantized_payments import face as quantize_face
 
 
 def layout(c):
@@ -58,7 +59,7 @@ def accept(result,token,owner):
     return result[2]
 
 
-def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None,ratio=1,boundary=None):
+def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None,ratio=1,boundary=None,quantization=None):
     if type(start) is not int or start<0 or type(dt_ns) is not int or dt_ns<=0 or type(steps) is not int or steps<=0:raise ValueError('clock')
     if opening is not None and (type(opening) is not tuple or len(opening)!=5 or opening[:2]!=(c.identity,c.epoch) or opening[3]!=start):raise ValueError('opening identity')
     m=c.mesh;groups=layout(c);dt=F(dt_ns,10**9);log=[];pids=set()
@@ -95,6 +96,11 @@ def advance(c,x,dt_ns,steps,*,start=0,workers=None,opening=None,ratio=1,boundary
         if any(r is None for r in receipts):raise ValueError('missing face')
         rate=max(fsum(s)/a for s,a in zip(speeds,m.areas));cfl=float(dt)*rate
         if not isfinite(cfl) or cfl>.4:raise ValueError('CFL')
+        if quantization is not None:
+            corrected=[];corrections=[]
+            for i,j,l,r in receipts:
+                a,b,q=quantize_face(i,j,l,r);corrected.append((i,j,a,b));corrections.append(q)
+            receipts=corrected;quantization.append(tuple(corrections))
         token=token[:-1]+('apply',)
         receipts=tuple(receipts);args=[(token,o,tuple((i,x[i]) for i in cells),ids,route(receipts,ids)) for o,cells,_,ids in groups]
         new=[None]*len(x)

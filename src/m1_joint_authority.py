@@ -49,7 +49,7 @@ def context(c,s):
     return pin(dict(boundary=BOUNDARY,coast_config=c['config_hash'],closed_context=p['context']))
 
 
-def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None,fixed_native_exchange=False,packet_morph=False,packet_amr=False,packet_bedload=False,native_forcing=False,bounded_precision=False):
+def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None,fixed_native_exchange=False,packet_morph=False,packet_amr=False,packet_bedload=False,native_forcing=False,bounded_precision=False,precision_c1=False):
     if type(regional_ratio) is not int or regional_ratio not in (1,2):raise ValueError('regional ratio')
     coast.check_sources()
     c=coast.genesis(factor);setup=[]
@@ -70,6 +70,7 @@ def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,
     if native_interface is not None:
         result['native_interface']=native_interface
         interface.inspect(result,native_interface,regional_open=regional_open)
+    if type(precision_c1) is not bool or (precision_c1 and not (bounded_precision and packet_bedload)):raise ValueError('C1 flag')
     if type(bounded_precision) is not bool or (bounded_precision and not packet_amr):raise ValueError('bounded precision flag')
     if type(native_forcing) is not bool or (native_forcing and (not packet_bedload or not packet_amr or regional_open is None)):raise ValueError('native forcing flag')
     if type(packet_bedload) is not bool or (packet_bedload and not packet_morph):raise ValueError('packet bedload flag')
@@ -78,7 +79,7 @@ def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,
     if type(fixed_native_exchange) is not bool:raise ValueError('fixed mode flag')
     if fixed_native_exchange:
         if native_interface is None or (regional_open is not None and (not packet_amr or 'pool' not in regional_open)) or regional_ratio!=1 or closed['mode']!='amr':raise ValueError('fixed mode configuration')
-        return fixed.initial(result,packet_morph=packet_morph,packet_amr=packet_amr,packet_bedload=packet_bedload,native_forcing=native_forcing,bounded_precision=bounded_precision)
+        return fixed.initial(result,packet_morph=packet_morph,packet_amr=packet_amr,packet_bedload=packet_bedload,native_forcing=native_forcing,bounded_precision=bounded_precision,precision_c1=precision_c1)
     return result
 
 

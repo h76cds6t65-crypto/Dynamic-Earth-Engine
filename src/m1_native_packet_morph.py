@@ -90,7 +90,7 @@ def validate(rows,areas,*,opening=False):
         # to hide it. First physical source releases any excess to surface.
         if p>cap+(F(1,10**10) if opening else F(0)):raise ValueError('packet pore capacity')
 
-def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True,boundary=None,packet_bedload=False,sea=frozenset(),_checked_sided=None,reuse_typed=True):
+def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True,boundary=None,packet_bedload=False,sea=frozenset(),_checked_sided=None,reuse_typed=True,quantized=False):
     if type(reuse_geometry) is not bool:raise ValueError('geometry reuse flag')
     m=ctx.mesh;validate(static,m.areas,opening=True)
     b=tuple(fraction(r['bed']) for r in static);p=tuple(fraction(r['pore']) for r in static)
@@ -98,7 +98,7 @@ def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True,boundary=None,packe
     active=tuple(mass(packets(r['active'])) for r in static)
     if type(packet_bedload) is not bool:raise ValueError('packet bedload flag')
     if packet_bedload:
-        y,erosion,deposition,bo,bi,bedfaces,bedstats=lateral.demands(m,moved,active,dt,sea=sea)
+        y,erosion,deposition,bo,bi,bedfaces,bedstats=lateral.demands(m,moved,active,dt,sea=sea,quantized=quantized)
         decisions={k:stress(tuple(v[d]/F(a) for d in range(3))) for k,v,a in zip(m.keys,moved,m.areas,strict=True)}
         if any(v.status=='UNSUPPORTED_SPEED' for v in decisions.values()):raise ValueError('FC/WP source speed')
         counts=(len(decisions),)

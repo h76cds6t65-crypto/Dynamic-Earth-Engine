@@ -9,6 +9,7 @@ No external bedload, sea mask, or claim of native trace equivalence.
 from fractions import Fraction as F
 from math import hypot,sqrt,expm1,isfinite
 from src.r02_joint_checkpoint import wire
+from src.m1_quantized_payments import floor as quantize_mass,Q
 
 G=9.81
 D=.0008
@@ -46,7 +47,7 @@ def pay(active,erosion,faces,*,indexed=True):
     if sum(out)!=sum(inc):raise ArithmeticError('bedload solid closure')
     return tuple(er),tuple(out),tuple(inc),tuple(sorted(paid)),limits
 
-def demands(mesh,x,active,dt,*,indexed=True,sea=frozenset()):
+def demands(mesh,x,active,dt,*,indexed=True,sea=frozenset(),quantized=False):
     if len(x)!=len(active) or len(x)!=len(mesh.keys) or type(dt) is not F or dt<=0:raise ValueError('FC/WP shape')
     a=tuple(map(F,mesh.areas));tau=tuple(shear(v,s) for v,s in zip(x,a,strict=True))
     e=[];d=[];faces=[]
@@ -70,8 +71,21 @@ def demands(mesh,x,active,dt,*,indexed=True,sea=frozenset()):
         if not isfinite(q) or q<0:raise ValueError('WP rate')
         if q:faces.append((k,u,v,F(q)))
     er,out,inc,paid,limits=pay(active,tuple(e),faces,indexed=indexed)
+    stats=dict(limited=limits,face_demands=len(faces),shear_evals=len(tau))
+    if quantized:
+        raw_e,raw_d,raw_paid=er,tuple(d),paid
+        er=tuple(quantize_mass(q) for q in er)
+        # All dry suspension must settle; never leave dry carrier stock.
+        d=tuple(quantize_mass(q) if v[0] else q for q,v in zip(d,x,strict=True))
+        paid=tuple((k,i,j,quantize_mass(q)) for k,i,j,q in paid)
+        out=[F(0)]*len(x);inc=[F(0)]*len(x)
+        for k,i,j,q in paid:out[i]+=q;inc[j]+=q
+        out,inc=tuple(out),tuple(inc)
+        de=tuple(a-b for a,b in zip(raw_e,er,strict=True));dd=tuple(a-b for a,b in zip(raw_d,d,strict=True));df=tuple((k,i,j,v-q) for (k,i,j,v),(_,_,_,q) in zip(raw_paid,paid,strict=True))
+        if any(not 0<=q<Q for q in (*de,*dd,*(q for _,_,_,q in df))) or any(a+b>v for a,b,v in zip(er,out,active,strict=True)):raise ArithmeticError('quantized source budget')
+        stats['quantization']=dict(erosion=wire(de),deposition=wire(dd),faces=wire(df))
     y=tuple(v[:3]+(v[3]+ee-dd,) for v,ee,dd in zip(x,er,d,strict=True))
-    return y,er,tuple(d),out,inc,paid,dict(limited=limits,face_demands=len(faces),shear_evals=len(tau))
+    return y,er,tuple(d),out,inc,paid,stats
 
 def carbon_move(tags,opening,b,paid):
     # Opening uniform bulk-bed tag concentration; erosion and bedload spend

@@ -71,10 +71,16 @@ def change(s,dest,budget,*,opening=None,indexed=True):
     nxt=dict(s,patches=[patch_wire(v) for v in dest],support=g,static=list(columns),stocks=wire(y),carbon=wire(tags),epoch=s['epoch']+1)
     nxt['context']=pin([s['factor'],nxt['patches'],s['interface'],g,nxt['static'],s['provenance']])
     a=s['packet_amr'];nxt['packet_amr']=dict(a,spent=wire(fraction(a['spent'])+loss),last=s['tick'])
+    retired=None
+    if 'precision_c1' in s:
+        from src.m1_local_feedback import retire
+        nxt['precision_c1'],retired=retire(s['precision_c1'],n.keys)
     newctx,yn,bn,pn,cn=prepared(nxt)
     if inventory_rows(x,b,p,c,s.get('regional_open'))!=inventory_rows(yn,bn,pn,cn,nxt.get('regional_open')) or s.get('regional_open')!=nxt.get('regional_open'):raise ArithmeticError('packet remap global stocks')
     if s['tick']!=nxt['tick'] or len(rows)!=1:raise ArithmeticError('packet transition identity')
-    return nxt,dict(loss=wire(loss),budget=wire(budget),parents=wire(rows),old_context=s['context'],new_context=nxt['context'],old_support=s['support'],new_support=g,old_cells=len(m.keys),new_cells=len(n.keys),world_tick=s['tick'])
+    receipt=dict(loss=wire(loss),budget=wire(budget),parents=wire(rows),old_context=s['context'],new_context=nxt['context'],old_support=s['support'],new_support=g,old_cells=len(m.keys),new_cells=len(n.keys),world_tick=s['tick'])
+    if retired is not None:receipt['retired_local_credits']=retired
+    return nxt,receipt
 
 def choose(s,*,indexed=True,reuse_opening=True):
     if 'packet_amr' not in s:raise ValueError('packet AMR disabled')
