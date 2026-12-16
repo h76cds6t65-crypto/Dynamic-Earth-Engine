@@ -15,6 +15,8 @@ on:
       - 'src/m1_finite_ocean.py'
       - 'src/m1_native_interface.py'
       - 'src/m1_native_fixed_exchange.py'
+      - 'src/m1_native_packet_morph.py'
+      - 'tools/experiment_m1_native_packet_morph.py'
       - 'tools/experiment_m1_native_fixed_exchange.py'
       - 'tools/experiment_m1_native_interface.py'
       - 'tools/experiment_m1_finite_ocean.py'
@@ -36,7 +38,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [prior, worker, coarsen, amr, carbon, shared, joint, world, coastcarbon, multirate, openregion, finiteocean, nativeinterface, nativeexchange]
+        suite: [prior, worker, coarsen, amr, carbon, shared, joint, world, coastcarbon, multirate, openregion, finiteocean, nativeinterface, nativeexchange, nativepacket]
     env:
       PYTHONPATH: .
       PYTHONDONTWRITEBYTECODE: '1'
@@ -77,5 +79,6 @@ jobs:
             finiteocean) timeout 240s python3 tools/experiment_m1_finite_ocean.py ;;
             nativeinterface) timeout 240s python3 tools/experiment_m1_native_interface.py ;;
             nativeexchange) timeout 240s python3 tools/experiment_m1_native_fixed_exchange.py ;;
+            nativepacket) timeout 240s python3 tools/experiment_m1_native_packet_morph.py ;;
             *) exit 2 ;;
           esac

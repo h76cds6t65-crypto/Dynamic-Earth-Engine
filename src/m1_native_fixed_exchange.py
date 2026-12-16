@@ -17,6 +17,7 @@ from src.e018_subcycle import subcycle_bed
 from src.r02_regional_workers import advance as worker_advance
 from src.r02_carbon_carriers import decode,check,advect
 from src.m1_coast_carbon import validate as validate_coast_carbon
+from src import m1_native_packet_morph as morph
 
 MODEL='m1-native-fixed-exchange-v1'
 
@@ -49,7 +50,7 @@ def mesh_for(factor,pair,cfg):
             seams.append((i,e,m.keys[u],m.keys[v]))
     return m,tuple(seams),pin(g)
 
-def initial(joint):
+def initial(joint,*,packet_morph=False):
     c=joint['coast']['coast'];s=joint['closed'];pair,m,x,b,p,d=unpack(s['base']['physical'])
     cfg=joint['native_interface'];f=c['factor'];mesh,seams,g=mesh_for(f,pair,cfg)
     area=F(1,f*f);rows={};static={};tags={}
@@ -65,6 +66,9 @@ def initial(joint):
         static=[static[k] for k in mesh.keys],stocks=wire(tuple(rows[k] for k in mesh.keys)),carbon=wire(tuple(tags[k] for k in mesh.keys)),tick=0,epoch=0,
         provenance=pin(joint))
     out['context']=pin([out['factor'],out['patches'],cfg,g,out['static'],out['provenance']])
+    if packet_morph:
+        out['packet_morph']=True;out['static']=morph.enable(out['static'],mesh.areas)
+        out['context']=pin([out['factor'],out['patches'],cfg,g,out['static'],out['provenance']])
     prepared(out)
     # Explicit audit of the imported native and regional inventories.
     assert sum(v[0]+fraction(static[k]['pore']) for k,v in rows.items() if k.startswith('native:'))==F(sum(v['water_ng']+v['pore_ng'] for v in c['cells']),10**15)
@@ -77,6 +81,9 @@ def prepared(s):
     if g!=s['support'] or s['context']!=pin([s['factor'],s['patches'],s['interface'],g,s['static'],s['provenance']]):raise ValueError('fixed context')
     if len(s['static'])!=len(m.keys):raise ValueError('fixed bed coverage')
     z,b,p=(tuple(fraction(v[k]) for v in s['static']) for k in ('height','bed','pore'))
+    if 'packet_morph' in s:
+        if s['packet_morph'] is not True:raise ValueError('packet mode')
+        morph.validate(s['static'],m.areas,opening=s['tick']==0)
     x=unstock(s['stocks']);c=decode(s['carbon'])
     if len(x)!=len(m.keys):raise ValueError('fixed stock coverage')
     check(c,x,b,p)
@@ -104,10 +111,15 @@ def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True):
     audit=audit_partitions(m,log,ctx.plan)
     tags,flows=advect(c,wire(log),b,p)
     out=dict(s,stocks=wire(y),carbon=wire(tags),tick=s['tick']+dt)
+    bn,pn=b,p;local=None
+    if s.get('packet_morph'):
+        y,columns,bn,pn,tags,local=morph.apply(ctx,s['static'],y,tags,log,F(dt,10**9))
+        out.update(static=columns,stocks=wire(y),carbon=wire(tags))
+        out['context']=pin([out['factor'],out['patches'],out['interface'],out['support'],columns,out['provenance']])
     if type(reuse_prepared) is not bool:raise ValueError('preparation flag')
     # Both output arrays were already checked by the shared FV/advect stages;
     # static bed and topology are unchanged. Keep a full re-preparation control.
-    before,after=(inventory_rows(x,b,p,c),inventory_rows(y,b,p,tags)) if reuse_prepared else (inventory(s),inventory(out))
+    before,after=(inventory_rows(x,b,p,c),inventory_rows(y,bn,pn,tags)) if reuse_prepared else (inventory(s),inventory(out))
     for k in ('water_m3','solid_kg','carbon_kg'):
         if before[k]!=after[k]:raise ArithmeticError('combined fixed inventory')
     rows=[]
@@ -115,4 +127,6 @@ def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True):
         for i,e,u,v in ctx.seams:
             if u.startswith('native:') or v.startswith('native:'):
                 rows.append(wire((step,e,u,v,rs[i][2],rs[i][3],flows[step][i][2:])))
-    return out,dict(start=s['tick'],end=out['tick'],physical=wire(log),carbon=wire(flows),seams=rows,audit=audit,opening=before,closing=after,mode=MODEL),pids
+    receipt=dict(start=s['tick'],end=out['tick'],physical=wire(log),carbon=wire(flows),seams=rows,audit=audit,opening=before,closing=after,mode=MODEL)
+    if local is not None:receipt['packet_morph']=local
+    return out,receipt,pids
