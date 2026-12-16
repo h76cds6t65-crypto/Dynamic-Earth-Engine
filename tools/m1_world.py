@@ -15,12 +15,13 @@ def main():
     p.add_argument('--db',required=True,type=Path)
     p.add_argument('--resume',type=Path)
     p.add_argument('--recover',action='store_true')
+    p.add_argument('--reuse-verified-prefix',action='store_true',help='opt-in in-process rehash of previously physically replayed rows; fresh process starts full replay')
     p.add_argument('--max-events',type=int,default=32)
     a=p.parse_args();plan=validate_manifest(json.loads(a.manifest.read_text()))
     if a.action=='init':
         if a.db.exists() or a.resume or a.recover:p.error('init requires a new DB')
     elif not a.db.is_file() or a.resume is None:p.error('run requires an existing DB and acknowledged cursor')
-    l=open_world(a.db,plan)
+    l=open_world(a.db,plan,reuse_prefix=a.reuse_verified_prefix)
     try:
         if a.action=='init':
             out=dict(status='INITIALIZED',cursor=cursor(plan,token(l.genesis())))

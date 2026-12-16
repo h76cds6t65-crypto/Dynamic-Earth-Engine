@@ -60,9 +60,9 @@ def validate_manifest(plan):
     return want
 
 
-def open_world(path,plan):
+def open_world(path,plan,*,reuse_prefix=False):
     plan=validate_manifest(plan)
-    return Ledger(path,initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open'),plan.get('native_interface'),plan.get('fixed_native_exchange',False),plan.get('packet_morph',False),plan.get('packet_amr',False),plan.get('packet_bedload',False),plan.get('native_forcing',False)),JointModel())
+    return Ledger(path,initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open'),plan.get('native_interface'),plan.get('fixed_native_exchange',False),plan.get('packet_morph',False),plan.get('packet_amr',False),plan.get('packet_bedload',False),plan.get('native_forcing',False)),JointModel(),reuse_prefix=reuse_prefix)
 
 
 def cursor(plan,head):

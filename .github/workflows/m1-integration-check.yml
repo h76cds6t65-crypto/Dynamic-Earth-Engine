@@ -42,7 +42,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [prior, worker, coarsen, amr, carbon, shared, joint, world, coastcarbon, multirate, openregion, finiteocean, nativeinterface, nativeexchange, nativepacket, packetamr, packetocean, packetbedload, packetforcing]
+        suite: [prior, worker, coarsen, amr, carbon, shared, joint, world, coastcarbon, multirate, openregion, finiteocean, nativeinterface, nativeexchange, nativepacket, packetamr, packetocean, packetbedload, packetforcing, packetprefix]
     env:
       PYTHONPATH: .
       PYTHONDONTWRITEBYTECODE: '1'
@@ -88,5 +88,6 @@ jobs:
             packetocean) timeout 240s python3 tools/experiment_m1_native_packet_amr.py --finite-ocean ;;
             packetbedload) timeout 240s python3 tools/experiment_m1_native_packet_amr.py --bedload ;;
             packetforcing) timeout 240s python3 tools/experiment_m1_native_packet_amr.py --forcing ;;
+            packetprefix) timeout 240s python3 tools/experiment_m1_native_packet_amr.py --prefix ;;
             *) exit 2 ;;
           esac

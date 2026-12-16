@@ -18,7 +18,11 @@ def token(body):
 
 
 class Ledger:
-    def __init__(self, path, initial, model):
+    def __init__(self, path, initial, model, *, reuse_prefix=False):
+        if type(reuse_prefix) is not bool:raise ValueError('replay prefix flag')
+        self._reuse_prefix = reuse_prefix
+        self._prefix = ()
+        self._prefix_model = model
         self.initial = json.loads(canonical(initial))
         self.model = model
         self.db = sqlite3.connect(path, isolation_level=None, timeout=10)
@@ -70,7 +74,21 @@ class Ledger:
 
     def _replay(self, *, reuse_bytes=True):
         old = None
+        # Opt-in in-process reuse only. Every previously verified row is still
+        # read and rehashed inside the current transaction. No persisted trust,
+        # no cache across model/genesis changes, no skipping unverified suffix.
+        use = self._reuse_prefix and reuse_bytes and self.db.in_transaction
+        prefix = self._prefix if use else ()
+        if prefix and (self.model is not self._prefix_model or prefix[0] != pin(self.genesis())):
+            raise ValueError('trusted replay model/genesis changed')
+        hashes = []
         for seq, h, raw in self.db.execute('SELECT seq,hash,body FROM epoch_events ORDER BY seq'):
+            if len(hashes)<len(prefix):
+                if seq!=len(hashes) or h!=prefix[seq] or hashlib.sha256(raw.encode()).hexdigest()!=h:
+                    raise ValueError('trusted replay prefix changed')
+                hashes.append(h)
+                if len(hashes)==len(prefix):old=json.loads(raw)
+                continue
             b = json.loads(raw)
             want = self.genesis() if old is None else self.next(old,b['kind'],b['request'])
             encoded = canonical(want)
@@ -78,8 +96,11 @@ class Ledger:
             if seq != want['seq'] or raw != encoded or h != want_hash:
                 raise ValueError('event replay mismatch')
             old = want
+            hashes.append(want_hash)
+        if len(hashes)<len(prefix):raise ValueError('trusted replay prefix truncated')
         if old is None:
             raise ValueError('empty ledger')
+        if use:self._prefix=tuple(hashes)
         return old
 
     @staticmethod

@@ -286,6 +286,54 @@ def forcing_science():
     assert counts['advance']==2 and all(counts[k]>0 for k in ('rain','reset','water_import','remap','post_remap')),counts
     return dict(counts=counts,head=res['cursor']['head'],scope='bounded native rain and connected finite-pool reset on packet AMR')
 
+
+def prefix_science():
+    from tools.experiment_m1_finite_ocean import cfg
+    from src.r02_epoch_ledger import canonical
+    from hashlib import sha256
+    from time import perf_counter
+    closed=fixture()
+    options=dict(native_interface=CFG,fixed_native_exchange=True,packet_morph=True,packet_amr=True,packet_bedload=True,native_forcing=True,coast_ratios=wire((F(1,100),)*4))
+    plan=manifest(1,closed,DT,2*DT,regional_open=cfg(w=F(100),area=F(100),patches=['B']),**options)
+    with tempfile.TemporaryDirectory() as tmp:
+        full=open_world(Path(tmp)/'full.db',plan);g=full.genesis();start=cursor(plan,token(g))
+        result=run(full,plan,start,None,max_events=8);head=tuple(result['cursor']['head']);body=full.verify(head)
+        cached=open_world(Path(tmp)/'cached.db',plan,reuse_prefix=True)
+        # Real suffix commits and scheduler verification; no pre-seeded cache.
+        a=run(cached,plan,start,None,max_events=1)
+        b=run(cached,plan,a['cursor'],None,max_events=8)
+        assert b==dict(result,events=b['events']) and cached.verify(head)==body
+        assert list(full.db.execute('SELECT * FROM epoch_events ORDER BY seq'))==list(cached.db.execute('SELECT * FROM epoch_events ORDER BY seq'))
+        pairs=[]
+        for i in range(5):
+            elapsed={};values={}
+            for flag in ((False,True) if i%2==0 else (True,False)):
+                t=perf_counter();values[flag]=(cached if flag else full).verify(head);elapsed[flag]=perf_counter()-t
+            assert values[False]==values[True]==body;pairs.append((elapsed[False],elapsed[True]))
+        # Full physical oracle remains available even on opt-in ledger.
+        cached.db.execute('BEGIN')
+        try:assert cached._replay(reuse_bytes=False)==body
+        finally:cached.db.rollback()
+        # Change earlier body and recompute its row hash: prefix must reject.
+        seq,h,raw=cached.db.execute('SELECT * FROM epoch_events WHERE seq=1').fetchone()
+        forged=json.loads(raw);forged['receipt']['mode']='forged'
+        text=canonical(forged);hh=sha256(text.encode()).hexdigest()
+        cached.db.execute('BEGIN IMMEDIATE')
+        try:
+            cached.db.execute('UPDATE epoch_events SET hash=?,body=? WHERE seq=?',(hh,text,seq))
+            reject(lambda:cached._replay(),'trusted replay prefix changed')
+        finally:cached.db.rollback()
+        cached.db.execute('BEGIN IMMEDIATE')
+        try:
+            cached.db.execute('DELETE FROM epoch_events WHERE seq=?',(head[0],))
+            reject(lambda:cached._replay(),'trusted replay prefix truncated')
+        finally:cached.db.rollback()
+        assert cached.verify(head)==body
+        cached.close();cached=open_world(Path(tmp)/'cached.db',plan,reuse_prefix=True)
+        assert cached._prefix==() and cached.verify(head)==body
+        full.close();cached.close()
+    return dict(pairs=pairs,full_median_s=median(a for a,b in pairs),prefix_median_s=median(b for a,b in pairs),faster=sum(b<a for a,b in pairs),head=list(head),scope='same verified history repeated verify; in-process prefix rehash, full suffix and fresh reopen')
+
 if __name__=='__main__':
     import sys
-    print(json.dumps(forcing_science() if '--forcing' in sys.argv else bedload_science() if '--bedload' in sys.argv else finite_ocean_science() if '--finite-ocean' in sys.argv else science(),sort_keys=True))
+    print(json.dumps(prefix_science() if '--prefix' in sys.argv else forcing_science() if '--forcing' in sys.argv else bedload_science() if '--bedload' in sys.argv else finite_ocean_science() if '--finite-ocean' in sys.argv else science(),sort_keys=True))
