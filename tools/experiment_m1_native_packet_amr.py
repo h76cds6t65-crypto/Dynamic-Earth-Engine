@@ -133,6 +133,84 @@ def finite_ocean_science():
     assert counts['advance']==2 and all(counts[k]>0 for k in ('remap','post_remap','water','carbon')),counts
     return dict(counts=counts,head=res['cursor']['head'],scope='I21 bounded finite ocean, packet morph and actual regional AMR')
 
+
+def bedload_science():
+    from src.m1_native_bedload import pay,demands,capacity,W,TC
+    from tools.experiment_m1_finite_ocean import cfg
+    from time import perf_counter
+    # Two competing faces and erosion exhaust one opening donor. Incoming
+    # stock cannot pay another face during this same source window.
+    active=(F(1),F(0),F(0))
+    faces=((0,0,1,F(2)),(1,0,2,F(2)),(2,1,2,F(1)))
+    control=pay(active,(F(2),F(0),F(0)),faces)
+    assert control==pay(active,(F(2),F(0),F(0)),faces[::-1],indexed=False)
+    assert control[0][0]==F(1,3) and control[1]==(F(2,3),F(0),F(0))
+    assert control[3][-1][-1]==0 and control[-1]==2
+    assert capacity(0)==0 and W>0 and TC>0
+    reject(lambda:pay(active,(F(2),F(0),F(0)),faces+(faces[0],)))
+    closed=fixture()
+    # Increase the fixture velocity within existing physical bounds so WP
+    # exceeds its threshold; keep this separate from original M1 genesis.
+    from src.r02_epoch_morph import unpack,state_for
+    from src.r02_amr_policy import initial as ai
+    from src.r02_carbon_carriers import initial as ci,decode
+    from tools.experiment_r02_amr_policy import config
+    base=closed['base'];pair,m,x,b,p,d=unpack(base['physical'])
+    x=tuple((v[0],v[0]*F(3,2),v[2],v[3]) for v in x)
+    closed=ci(ai(state_for(pair,0,0,x,b,p,d),base['policy']),decode(closed['carbon']),mode='amr')
+    options=dict(native_interface=CFG,fixed_native_exchange=True,packet_morph=True,packet_amr=True,packet_bedload=True,coast_ratios=wire((F(1,100),)*4))
+    plan=manifest(1,closed,DT,2*DT,regional_open=cfg(w=F(1),area=F(1,8),patches=['B']),**options)
+    reject(lambda:manifest(1,closed,DT,DT,packet_bedload=True))
+    def bits(obj):
+        # Only measure actual fraction wire numerators/denominators, not
+        # serialized JSON length. Exact stored numbers remain unchanged.
+        if isinstance(obj,list):
+            if len(obj)==2 and all(type(z) is str and z.lstrip('-').isdigit() for z in obj):
+                return max(abs(int(z)).bit_length() for z in obj)
+            return max((bits(z) for z in obj),default=0)
+        if isinstance(obj,dict):return max((bits(z) for z in obj.values()),default=0)
+        return 0
+    with tempfile.TemporaryDirectory() as tmp:
+        l=open_world(Path(tmp)/'bed.db',plan);g=l.genesis();start=cursor(plan,token(g))
+        ctx,x,b,p,c=prepared(g['state']);active=tuple(sum(fraction(v) for _,v in z['active']) for z in g['state']['static'])
+        pairs=[]
+        for i in range(5):
+            elapsed={};values={}
+            for flag in ((False,True) if i%2==0 else (True,False)):
+                t=perf_counter();values[flag]=demands(ctx.mesh,x,active,F(DT,10**9),indexed=flag);elapsed[flag]=perf_counter()-t
+            assert values[False]==values[True];pairs.append((elapsed[False],elapsed[True]))
+        print(json.dumps(dict(benchmark='FC/WP demand scan versus indexed payment, identical',pairs=pairs,baseline_median_s=median(a for a,b in pairs),indexed_median_s=median(b for a,b in pairs)),sort_keys=True),flush=True)
+        first=run(l,plan,start,None,max_events=1);t=perf_counter();one=l.verify(tuple(first['cursor']['head']));replay1=perf_counter()-t
+        result=run(l,plan,first['cursor'],None,max_events=8);t=perf_counter();body=l.verify(tuple(result['cursor']['head']));replay2=perf_counter()-t
+        assert result['status']=='COMPLETE'
+        counts=dict(advance=0,remap=0,bed_faces=0,bed_carbon=0,erosion=0,post_remap=0)
+        prev=g['state']
+        for raw, in l.db.execute('SELECT body FROM epoch_events WHERE seq>0 ORDER BY seq'):
+            e=json.loads(raw);s=e['state'];r=e['receipt']
+            if e['kind']=='remap':
+                counts['remap']+=1;assert inventory(prev)==inventory(s)
+            else:
+                counts['advance']+=1;counts['post_remap']+=bool(prev['epoch'])
+                z=r['packet_morph']['bedload'];counts['bed_faces']+=sum(fraction(v)>0 for _,_,_,v in z['faces'])
+                counts['bed_carbon']+=sum(fraction(v)>0 for _,_,_,v in z['carbon'])
+                counts['erosion']+=sum(fraction(v)>0 for v in z['erosion'])
+                assert all(fraction(e)+fraction(o)<=fraction(a) for e,o,a in zip(z['erosion'],z['outgoing'],z['opening_active']))
+                assert sum(map(fraction,z['outgoing']))==sum(map(fraction,z['incoming']))
+                assert r['finite_ocean'] and r['seams']
+                for k in ('water_m3','solid_kg','carbon_kg'):assert r['opening'][k]==r['closing'][k]
+            prev=s
+        print(json.dumps(dict(profile='actual ledger full replay, not speed comparison',first_s=replay1,second_s=replay2,first_bits=bits(one['state']),second_bits=bits(body['state'])),sort_keys=True),flush=True)
+        l.close()
+        path=Path(tmp)/'worker.db';l=open_world(path,plan)
+        with ExitStack() as stack:
+            workers={k:stack.enter_context(ProcessPoolExecutor(1,mp_context=mp.get_context('spawn'))) for k in ('A','B','native')}
+            first=run(l,plan,start,workers,max_events=1);l.close();l=open_world(path,plan)
+            final=run(l,plan,start,workers,recover=True,max_events=8)
+            assert final['cursor']==result['cursor'] and l.verify(tuple(final['cursor']['head']))==body
+        l.close()
+    assert counts['advance']==2 and all(counts[k]>0 for k in ('remap','bed_faces','bed_carbon','erosion','post_remap')),counts
+    return dict(counts=counts,head=result['cursor']['head'],scope='bounded scalar FC/WP joint active payment with packet AMR and finite ocean')
+
 if __name__=='__main__':
     import sys
-    print(json.dumps(finite_ocean_science() if '--finite-ocean' in sys.argv else science(),sort_keys=True))
+    print(json.dumps(bedload_science() if '--bedload' in sys.argv else finite_ocean_science() if '--finite-ocean' in sys.argv else science(),sort_keys=True))

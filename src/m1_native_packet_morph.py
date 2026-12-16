@@ -14,6 +14,7 @@ from src.mixed_shear_candidate import Material,stress
 from src.r02_carbon_carriers import exchange as carbon_exchange,check
 from src.r02_epoch_physics import fraction
 from src.r02_joint_checkpoint import wire
+from src import m1_native_bedload as lateral
 
 def mass(rows):
     return sum((m for _,m in rows),F(0))
@@ -89,18 +90,27 @@ def validate(rows,areas,*,opening=False):
         # to hide it. First physical source releases any excess to surface.
         if p>cap+(F(1,10**10) if opening else F(0)):raise ValueError('packet pore capacity')
 
-def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True,boundary=None):
+def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True,boundary=None,packet_bedload=False):
     if type(reuse_geometry) is not bool:raise ValueError('geometry reuse flag')
     m=ctx.mesh;validate(static,m.areas,opening=True)
     b=tuple(fraction(r['bed']) for r in static);p=tuple(fraction(r['pore']) for r in static)
     # Reuse R02 source/T06 rate law with the ACTIVE mass as the donor limit.
     active=tuple(mass(packets(r['active'])) for r in static)
-    y,_,rec,decisions,counts,_=source(m,moved,active,dt,wetdry=True)
+    if type(packet_bedload) is not bool:raise ValueError('packet bedload flag')
+    if packet_bedload:
+        y,erosion,deposition,bo,bi,bedfaces,bedstats=lateral.demands(m,moved,active,dt)
+        decisions={k:stress(tuple(v[d]/F(a) for d in range(3))) for k,v,a in zip(m.keys,moved,m.areas,strict=True)}
+        if any(v.status=='UNSUPPORTED_SPEED' for v in decisions.values()):raise ValueError('FC/WP source speed')
+        counts=(len(decisions),)
+    else:
+        y,_,rec,decisions,counts,_=source(m,moved,active,dt,wetdry=True)
+        erosion=tuple(rec[k].eroded for k in m.keys);deposition=tuple(rec[k].deposited for k in m.keys)
+        bo=bi=(F(0),)*len(m.keys)
     out=[];columns=[];prs=[];dry=[];paid={};packet_receipts=[]
-    for k,area,r,u,p0 in zip(m.keys,m.areas,static,y,p,strict=True):
-        area=F(area);e,d=rec[k].eroded,rec[k].deposited
+    for i,(k,area,r,u,p0) in enumerate(zip(m.keys,m.areas,static,y,p,strict=True)):
+        area=F(area);e,d=erosion[i],deposition[i]
         a0,b0=packets(r['active']),packets(r['substrate'])
-        a1,b1=layers(a0,b0,e,d,fraction(r['target']))
+        a1,b1=layers(a0,b0,e+bo[i],d+bi[i],fraction(r['target']))
         n=row_for(r,a1,b1,p0,area);c0,c1=fraction(r['capacity']),fraction(n['capacity'])
         # Only the tiny original integer rounding allowance may affect opening
         # budget. Release/uptake uses actual closing capacity and opening surface.
@@ -116,19 +126,25 @@ def apply(ctx,static,moved,tags,log,dt,*,reuse_geometry=True,boundary=None):
         if not q[0] and any(q[1:]):raise ArithmeticError('dry residue')
         h,px,py=(v/area for v in q[:3]);status=stress((h,px,py),Material()).status
         if status not in ('SUPPORTED','DRY','UNSUPPORTED_SHALLOW') or (h and px*px+py*py>(Material().max_speed*h)**2):raise ValueError('source speed')
-        if fraction(n['bed'])!=fraction(r['bed'])-e+d+settled:raise ArithmeticError('packet bed closure')
+        if fraction(n['bed'])!=fraction(r['bed'])-e-bo[i]+d+bi[i]+settled:raise ArithmeticError('packet bed closure')
         paid[k]={'eroded':wire(e),'deposited':wire(d)}
         out.append(q);columns.append(n);prs.append(tuple(F(v) for v in pr));dry.append(settled)
         packet_receipts.append((k,wire(e),wire(d),wire(settled),r['height'],n['height'],r['capacity'],n['capacity']))
     out=tuple(out);bn=tuple(fraction(r['bed']) for r in columns);pn=tuple(fraction(r['pore']) for r in columns)
     validate(columns,m.areas)
     # Adapt actual source receipts to the existing R02-25 exchange contract.
-    physical=[wire(out),wire(bn),wire(pn),wire(log),paid,wire(prs),None,None,None,None,None,wire(dry)]
+    # Local source carbon ledger uses virtual bed excluding lateral movement.
+    # Then pay lateral tags from the same opening bed concentration.
+    local_bed=tuple(v+o-i for v,o,i in zip(bn,bo,bi,strict=True))
+    physical=[wire(out),wire(local_bed),wire(pn),wire(log),paid,wire(prs),None,None,None,None,None,wire(dry)]
     newtags,local=carbon_exchange(tags,m.keys,b,p,physical)
+    if packet_bedload:newtags,bedcarbon=lateral.carbon_move(newtags,tags,b,bedfaces)
     wall,force,_,*external=audit_sided(m,log,boundary=boundary)
     net=external[0] if external else (F(0),)*4
     for d in (1,2):
         if sum(v[d] for v in out)-sum(v[d] for v in log[0][0])!=wall[d-1]+force[d-1]+net[d]-sum(r[d+1] for r in prs):
             raise ArithmeticError('packet source momentum')
     check(newtags,out,bn,pn)
-    return out,columns,bn,pn,newtags,dict(packets=packet_receipts,pore=wire(prs),carbon=wire(local),decisions=[decisions[k].status for k in m.keys],source_counts=counts)
+    receipt=dict(packets=packet_receipts,pore=wire(prs),carbon=wire(local),decisions=[decisions[k].status for k in m.keys],source_counts=counts)
+    if packet_bedload:receipt['bedload']=dict(faces=wire(bedfaces),carbon=wire(bedcarbon),opening_active=wire(active),erosion=wire(erosion),outgoing=wire(bo),incoming=wire(bi),stats=bedstats)
+    return out,columns,bn,pn,newtags,receipt

@@ -10,7 +10,7 @@ from src.m1_coast_durable import MAX_COMMAND
 import json
 
 
-def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None,fixed_native_exchange=False,packet_morph=False,packet_amr=False):
+def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None,fixed_native_exchange=False,packet_morph=False,packet_amr=False,packet_bedload=False):
     if (type(factor) is not int or factor not in (1,2,4)
             or type(step_ns) is not int or not 0<step_ns<=MAX_COMMAND or step_ns%2
             or type(target_ns) is not int or not 0<target_ns<2**63 or target_ns%step_ns):
@@ -37,6 +37,8 @@ def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=
         pair,m,*_=unpack(closed['base']['physical']);g=geometry(factor,pair,native_interface)
         if regional_open is not None and set(g['regional_faces'])&set(boundary(pair,m,regional_open)[0]):raise ValueError('native seam also exterior boundary')
         result['native_interface']=native_interface
+    if type(packet_bedload) is not bool or (packet_bedload and not packet_morph):raise ValueError('packet bedload flag')
+    if packet_bedload:result['packet_bedload']=True
     if type(packet_amr) is not bool or (packet_amr and not packet_morph):raise ValueError('packet AMR flag')
     if type(packet_morph) is not bool or (packet_morph and not fixed_native_exchange):raise ValueError('packet mode flag')
     if packet_morph:result['packet_morph']=True
@@ -49,16 +51,16 @@ def manifest(factor,closed,step_ns,target_ns,*,coast_ratios=None,regional_ratio=
 
 
 def validate_manifest(plan):
-    if type(plan) is not dict or set(plan)-{'coast_ratios','regional_ratio','regional_open','native_interface','fixed_native_exchange','packet_morph','packet_amr'}!={'schema','factor','closed','step_ns','target_ns','amr'}:
+    if type(plan) is not dict or set(plan)-{'coast_ratios','regional_ratio','regional_open','native_interface','fixed_native_exchange','packet_morph','packet_amr','packet_bedload'}!={'schema','factor','closed','step_ns','target_ns','amr'}:
         raise ValueError('manifest fields')
-    want=manifest(plan['factor'],plan['closed'],plan['step_ns'],plan['target_ns'],coast_ratios=plan.get('coast_ratios'),regional_ratio=plan.get('regional_ratio',1),regional_open=plan.get('regional_open'),native_interface=plan.get('native_interface'),fixed_native_exchange=plan.get('fixed_native_exchange',False),packet_morph=plan.get('packet_morph',False),packet_amr=plan.get('packet_amr',False))
+    want=manifest(plan['factor'],plan['closed'],plan['step_ns'],plan['target_ns'],coast_ratios=plan.get('coast_ratios'),regional_ratio=plan.get('regional_ratio',1),regional_open=plan.get('regional_open'),native_interface=plan.get('native_interface'),fixed_native_exchange=plan.get('fixed_native_exchange',False),packet_morph=plan.get('packet_morph',False),packet_amr=plan.get('packet_amr',False),packet_bedload=plan.get('packet_bedload',False))
     if canonical(want)!=canonical(plan):raise ValueError('manifest identity')
     return want
 
 
 def open_world(path,plan):
     plan=validate_manifest(plan)
-    return Ledger(path,initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open'),plan.get('native_interface'),plan.get('fixed_native_exchange',False),plan.get('packet_morph',False),plan.get('packet_amr',False)),JointModel())
+    return Ledger(path,initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open'),plan.get('native_interface'),plan.get('fixed_native_exchange',False),plan.get('packet_morph',False),plan.get('packet_amr',False),plan.get('packet_bedload',False)),JointModel())
 
 
 def cursor(plan,head):
@@ -123,7 +125,7 @@ def recover_head(ledger,plan,saved,*,recover=False):
 
 def run(ledger,plan,saved,workers,*,max_events=32,recover=False):
     validate_manifest(plan)
-    if type(ledger.model) is not JointModel or ledger.initial!=initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open'),plan.get('native_interface'),plan.get('fixed_native_exchange',False),plan.get('packet_morph',False),plan.get('packet_amr',False)):
+    if type(ledger.model) is not JointModel or ledger.initial!=initial(plan['factor'],plan['closed'],plan.get('coast_ratios'),plan.get('regional_ratio',1),plan.get('regional_open'),plan.get('native_interface'),plan.get('fixed_native_exchange',False),plan.get('packet_morph',False),plan.get('packet_amr',False),plan.get('packet_bedload',False)):
         raise ValueError('world identity')
     if type(max_events) is not int or not 1<=max_events<=1000:
         raise ValueError('event budget')

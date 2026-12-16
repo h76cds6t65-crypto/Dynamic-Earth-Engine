@@ -49,7 +49,7 @@ def context(c,s):
     return pin(dict(boundary=BOUNDARY,coast_config=c['config_hash'],closed_context=p['context']))
 
 
-def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None,fixed_native_exchange=False,packet_morph=False,packet_amr=False):
+def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,native_interface=None,fixed_native_exchange=False,packet_morph=False,packet_amr=False,packet_bedload=False):
     if type(regional_ratio) is not int or regional_ratio not in (1,2):raise ValueError('regional ratio')
     coast.check_sources()
     c=coast.genesis(factor);setup=[]
@@ -70,12 +70,13 @@ def initial(factor,closed,coast_ratios=None,regional_ratio=1,regional_open=None,
     if native_interface is not None:
         result['native_interface']=native_interface
         interface.inspect(result,native_interface,regional_open=regional_open)
+    if type(packet_bedload) is not bool or (packet_bedload and not packet_morph):raise ValueError('packet bedload flag')
     if type(packet_amr) is not bool or (packet_amr and not packet_morph):raise ValueError('packet AMR flag')
     if type(packet_morph) is not bool or (packet_morph and not fixed_native_exchange):raise ValueError('packet mode flag')
     if type(fixed_native_exchange) is not bool:raise ValueError('fixed mode flag')
     if fixed_native_exchange:
         if native_interface is None or (regional_open is not None and (not packet_amr or 'pool' not in regional_open)) or regional_ratio!=1 or closed['mode']!='amr':raise ValueError('fixed mode configuration')
-        return fixed.initial(result,packet_morph=packet_morph,packet_amr=packet_amr)
+        return fixed.initial(result,packet_morph=packet_morph,packet_amr=packet_amr,packet_bedload=packet_bedload)
     return result
 
 

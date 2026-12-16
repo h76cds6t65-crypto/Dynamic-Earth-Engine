@@ -73,7 +73,7 @@ def exterior_for(pair,m,edges,cfg):
     validate_boundary(m,out)
     return out,carbon
 
-def initial(joint,*,packet_morph=False,packet_amr=False):
+def initial(joint,*,packet_morph=False,packet_amr=False,packet_bedload=False):
     c=joint['coast']['coast'];s=joint['closed'];pair,m,x,b,p,d=unpack(s['base']['physical'])
     cfg=joint['native_interface'];f=c['factor'];mesh,seams,g=mesh_for(f,pair,cfg)
     area=F(1,f*f);rows={};static={};tags={}
@@ -99,6 +99,9 @@ def initial(joint,*,packet_morph=False,packet_amr=False):
     if 'regional_open' in joint:
         if not packet_amr or not packet_morph:raise ValueError('combined finite ocean requires packet AMR')
         finite.unpack(joint['regional_open']);out['regional_open']=joint['regional_open']
+    if packet_bedload:
+        if not packet_morph:raise ValueError('packet bedload requires morph')
+        out['packet_bedload']=True
     prepared(out)
     # Explicit audit of the imported native and regional inventories.
     assert sum(v[0]+fraction(static[k]['pore']) for k,v in rows.items() if k.startswith('native:'))==F(sum(v['water_ng']+v['pore_ng'] for v in c['cells']),10**15)
@@ -111,6 +114,7 @@ def prepared(s,*,with_exterior=False):
     if g!=s['support'] or s['context']!=pin([s['factor'],s['patches'],s['interface'],g,s['static'],s['provenance']]):raise ValueError('fixed context')
     if len(s['static'])!=len(m.keys):raise ValueError('fixed bed coverage')
     z,b,p=(tuple(fraction(v[k]) for v in s['static']) for k in ('height','bed','pore'))
+    if 'packet_bedload' in s and (s['packet_bedload'] is not True or s.get('packet_morph') is not True):raise ValueError('packet bedload state')
     if 'packet_morph' in s:
         if s['packet_morph'] is not True:raise ValueError('packet mode')
         morph.validate(s['static'],m.areas,opening=s['tick']==0)
@@ -157,7 +161,7 @@ def advance(s,kind,req,*,workers=None,opening=None,reuse_prepared=True,reuse_geo
     out=dict(s,stocks=wire(y),carbon=wire(tags),tick=s['tick']+dt)
     bn,pn=b,p;local=None
     if s.get('packet_morph'):
-        y,columns,bn,pn,tags,local=morph.apply(ctx,s['static'],y,tags,log,F(dt,10**9),reuse_geometry=reuse_geometry,boundary=faces)
+        y,columns,bn,pn,tags,local=morph.apply(ctx,s['static'],y,tags,log,F(dt,10**9),reuse_geometry=reuse_geometry,boundary=faces,packet_bedload=s.get('packet_bedload',False))
         out.update(static=columns,stocks=wire(y),carbon=wire(tags))
         out['context']=pin([out['factor'],out['patches'],out['interface'],out['support'],columns,out['provenance']])
     if type(reuse_prepared) is not bool:raise ValueError('preparation flag')
