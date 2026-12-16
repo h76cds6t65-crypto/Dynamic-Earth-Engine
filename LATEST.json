@@ -16,30 +16,31 @@
     },
     "latest_verified_candidate": {
       "version": "M1-I27",
-      "commit": "ecfce2bf7c6e498dc63d319abbfde170df62f979",
+      "commit": "bd32d36fa6e937ab723fc8333c08f3557910cc19",
       "tested_commit": "87cc1890be03c53bd06e0a7e2b471d21cf0410ce",
       "run": 49730749835,
       "scope": "VERIFIED_REMOTE_SELECTED_I27_PINNED_WET_D_DIRECT_AC1_EXTENDED_HISTORIC_AND_COAST_BOUNDED",
-      "ci_conclusion": null,
-      "ci_status": "in_progress_at_readback",
-      "selected_pass": 28,
+      "ci_conclusion": "success",
+      "ci_status": "completed",
+      "selected_pass": 29,
       "selected_total": 29,
       "compare_job": 153196028109,
       "mature_job": 153196028266,
       "historic_long_job": 153196028335,
-      "historic_status": "EXTENDED_360S_FIRST_RUN_COMPLETE; LATEST_IN_PROGRESS",
+      "historic_status": "EXTENDED_360S_BOTH_RUNS_FULL_REOPEN_PASS",
       "historic_pass_run": 49730545994,
       "historic_pass_job": 153195360238,
       "first_run_dependency_failure_job": 153195360480,
-      "last_all_green": "58713f6fb17aa0ebee3592fc429ae8dece60974d"
+      "last_all_green": "87cc1890be03c53bd06e0a7e2b471d21cf0410ce",
+      "prior_all_green": "58713f6fb17aa0ebee3592fc429ae8dece60974d"
     },
     "work_in_progress": {
       "version": "M1-I27",
       "branch": "dev/m1-integration",
-      "commit": "ecfce2bf7c6e498dc63d319abbfde170df62f979",
+      "commit": "bd32d36fa6e937ab723fc8333c08f3557910cc19",
       "rollback": "f8f24ac53e8d8b53e87eec28ec9044c42c69a1bc",
       "run": 49730749835,
-      "status": "SELECTED_D_AC1_HISTORIC_FIRST_RUN_PASS_LATEST_FINAL_PENDING_NOT_FORMAL",
+      "status": "SELECTED_29_OF_29_PASS_NOT_FORMAL",
       "scope": "actual Clawpack5.14.0 pinned fully wet 1D independent f-wave reference; direct A/C1 3 windows and fresh reopen both, original historical exact extended qualification pass first run; coast bounded continuation",
       "patch_register": "docs/m1_patch_integration_register.md",
       "coast_delta": {
@@ -60,13 +61,13 @@
         "gate": "NOT_EVALUATED"
       },
       "long_window_test": {
-        "run": 49730545994,
-        "job": 153195360238,
+        "run": 49730749835,
+        "job": 153196028335,
         "status": "SUCCESS_FULL_REOPEN_EXTENDED_360S",
-        "scope": "historic original fixture 3 windows; prior 240s timeouts retained, no speedup claim; latest repeat still pending"
+        "scope": "historical original fixture 3 windows; both extended runs pass; earlier 240s failures retained; no speedup claim"
       },
       "private_i20_delta_recheck": "actual SHA256 and unzip -t PASS; full chain not rebuilt",
-      "next": "I28 actual initialized subgrid storage/aperture integration reusing G1/M268 geometry and pressure/connected compartment evidence; coarse/fine and shared face/AMR; pinned dry-capable D, C1 time face residual safety; original coast and replay; verify latest CI final status",
+      "next": "I28 actual initialized subgrid storage/aperture integration reusing G1/M268 geometry and pressure/connected compartment evidence; coarse/fine and shared face/AMR; pinned dry-capable D, C1 time face residual safety; original coast and replay",
       "i22_profile": {
         "max_fraction_bits": [
           665,
