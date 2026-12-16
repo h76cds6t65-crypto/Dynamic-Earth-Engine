@@ -140,3 +140,7 @@ Same I32, no physics source change; all 3 factors 1s, 3000 total microsteps, zer
 
 ## I37 — actual same-I32 genesis replay
 I36 frozen; coarse 102/102 full local replay, medium 67/102 and fine 22/102 exact partial, 191/306 total; five certificate negative controls pass; original forward 6.0447790169429215% gate unchanged. No production adoption, all-factor full replay/independent host/CI incomplete or NOT_RUN, E017/E018/M0/M1 NOT_ADMITTED. See docs/m1_integration_i37_review.md; new resumable replay tools; evidence-only private archive pending transfer. Prompt VALID.
+
+
+## I38 — same-I32 local genesis replay, medium complete
+Frozen I36, same tested I37 runner, coarse102/102 unchanged, medium102/102 full local replay, fine33/102 (310ms), 46 new and 237/306 total. Exact prior history prefixes and frozen 516 payload SHA, all 3 certificates revalidated from fresh evidence ZIP; no new physical code or production adoption. I36 forward numeric PASS 6.0447790169429215% retained. Full all-factor replay PARTIAL, CI/independent host NOT_RUN, E017/E018/M0/M1 NOT_ADMITTED. I37 Dots verified during round, I38 evidence-only backup pending. See docs/m1_integration_i38_review.md. Prompt VALID.
