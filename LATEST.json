@@ -297,6 +297,65 @@
         "fresh_restore": "3 DB byte-identical, Library readback exact"
       },
       "next": "Donor projection full receipt integration and same-genesis qualification; then actual subgrid/reflux. Preserve I27 remote verification and original failed trajectory."
+    },
+    "i29_wip": {
+      "phase": "M1-I29",
+      "status": "VERIFIED_OFFLINE_BOUNDED_NEW_GENESIS_STRICT_DONOR_CANDIDATE_FINE_RAW_REJECTION_NOT_ADMITTED",
+      "commit": "e7311b39eaf917cbf2667267ec27d065431dbf79",
+      "report": "docs/m1_integration_i29_review.md",
+      "base_i28": "f69aa36124b08e1b95b1a7bd4830955708cfcd1e",
+      "generated_coast_blob": "ee6a0a3c5f79ba17bd7f81f1bcab36bb31618681",
+      "generated_durable_blob": "0752c138952af701effdbe640af23c6d90c83edc",
+      "candidate_ticks_ns": [
+        1000000000,
+        610000000,
+        560000000
+      ],
+      "accepted_microsteps": 2170,
+      "water_residual_ng": 0,
+      "solid_residual_ng": 0,
+      "cfl_retries": 0,
+      "original_matched_events": [
+        71,
+        58,
+        57
+      ],
+      "fine_actual_corrected_payments": 2,
+      "common_time_ns": 560000000,
+      "diagnostic_relative": 0.20232127846675502,
+      "strict_shrink": true,
+      "gate": "NOT_EVALUATED",
+      "fine_raw_rejection": {
+        "tick_ns": 564000000,
+        "requested_end_ns": 570000000,
+        "opening_active_ng": 9706252768,
+        "raw_overdraw_ng": "59/33554432",
+        "rounded_overdraw_ng": 0,
+        "atomic_unchanged": true
+      },
+      "fast_helper": {
+        "cases": 10005,
+        "rejections": 3346,
+        "paired_wins": 5,
+        "median_time_ratio": 0.3437409843574858,
+        "status": "NOT_ADOPTED"
+      },
+      "private_archive": {
+        "name": "M1_I29_strict_donor_candidate.zip",
+        "bytes": 52121867,
+        "sha256": "d3e30ff261077334c94d4b8d410fba73d9529a8d01a66317dcb43827960294fd",
+        "payloads": 427,
+        "fresh_restore": "3 DB byte-identical",
+        "status": "LOCAL_DOWNLOAD_ONLY_LIBRARY_STORAGE_LIMIT_EXCEEDED",
+        "db_sha256": [
+          "ed4777abcb196515af650d5c7202afa31f88419100058a258bb7641625c807cc",
+          "a063be950adff65afdb2d91f9f65d0dd4e21059dfc5d00a91cadee708fb3201e",
+          "9780bcf8e1532a0edd94550aaef95fbf29ebb407a39737e92202bb4b2b2875d9"
+        ]
+      },
+      "full_fresh_physics_replay": "NOT_RUN",
+      "ci": "NOT_RUN",
+      "next": "Exact proportional capped demand candidate with explicit arithmetic error checks and same-genesis qualification, preserve strict refusal; recover private ZIP; then true subgrid and reflux."
     }
   },
   "schema": 1,
