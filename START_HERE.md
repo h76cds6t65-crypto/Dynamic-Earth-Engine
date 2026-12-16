@@ -1,5 +1,11 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-16｜M1-I39 細網格物理重播500ms，恢復中斷證據（非正式准入）
+報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/12c6a409bfa9818a916e46570b3d8d0d0c61423b/docs/m1_integration_i39_review.md 。I38 Dots VERIFIED_RESTORE，兩附件metadata exact，GPT遠端二進位下載NOT_RUN。GPT本地I33–I38六ZIP SHA及I38 JSON/27 payload/CRC、凍結I36全部516 payload及I38前綴核對。原v0.11完整ZIP未取得，參照保存05/78及原政策。
+找回先前中斷3批實際物理命令8筆（310→390ms），本輪7批新增11筆（390→500ms），同I32/I37 runner，粗/中102/102不重算，細52/102，合256/306，剩50筆。10批累計195.627137016秒，本輪138.703577388秒，非walltime/加速比較。三DB integrity/FK及全部516 SHA unchanged、I38前綴102/102/33 exact。新物理命令完整收據/chain/outbox/checkpoint吻合。三證明budget0及新ZIP解出後再核PASS（零新物理命令）。I36原1s gate6.0447790169429215%/strict shrink true沿用，尚非全factor重播；CI/獨立主機NOT_RUN，E017/E018/M0/M1 NOT_ADMITTED、M34 formal/I27 selected29/29、歷史15.7249046% FAIL及E299 BLOCKED保留。未改物理核心或啟用。
+I39 evidence-only ZIP 606630 bytes SHA a0960186574df1ebcc59b42555fc02d57b87cf71e87756e276880c75a994d697，18 payload CRC/SHA/coverage PASS，內清冊SHA839cb624fde3340e81ac71274ec0c60b69d388d3967b1e494ba960d4c4dfe520；外清冊3740 bytes SHA bc7e4cf28a73ea1da3c6b031e2be42df860f85ee1e422b7ae27f6f396446e2de。I33–I36世界依賴、I37/I38歷史證據保留，無DB delta，PENDING_TRANSFER，無需分卷。不刪資料/付費/改main。下一步只續細500→1000ms，50筆待算，再處理獨立host與其他原准入。提示詞VALID。
+
+
 ## 2026-12-16｜M1-I38 中網格完整物理重播通過，細格310ms（非正式准入）
 報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/84703d1829e8af01bda47fbca94ebed0307f3d45/docs/m1_integration_i38_review.md 。本輪核對I33–I36原ZIP及I37 ZIP/修復清冊SHA，fresh restore I34 469/I35 491/I36 516 payload，I37 19 payload exact。開工I37 PENDING_TRANSFER，期間Dots完成VERIFIED_RESTORE；GPT兩附件metadata exact，Dots遠端下載及恢復紀錄已讀，GPT遠端二進位下載NOT_RUN，不重傳I29–I37。原v0.11完整ZIP未取得，參照保存05/78，政策不變。
 凍結I36、沿用同I32及I37重播工具，粗102/102不重算，中67→102(650→1000ms) FULL_GENESIS_REPLAY_PASS_LOCAL，細22→33(200→310ms) PARTIAL，共新增46、累計237/306筆完整收據/chain/outbox/checkpoint吻合。I37前綴102/67/22 exact，I36全部516 payload SHA unchanged。17批累計批次292.893658714秒，初並行後因資源競爭改單程序有界續接，非walltime或加速比較；無新物理程式、無新正式啟用。前輪5/5負控制保留，本輪未重跑；三證明budget0及新ZIP解出後再核PASS（無新物理命令）。I36原forward gate6.0447790169429215%/strict shrink true保留，非全factor重播完成。CI/獨立主機NOT_RUN，E017/E018/M0/M1 NOT_ADMITTED、M34 formal/I27 selected29/29、歷史15.7249046% FAIL、E299 BLOCKED保留。
