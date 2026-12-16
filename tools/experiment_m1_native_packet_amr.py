@@ -147,6 +147,12 @@ def bedload_science():
     assert control[0][0]==F(1,3) and control[1]==(F(2,3),F(0),F(0))
     assert control[3][-1][-1]==0 and control[-1]==2
     assert capacity(0)==0 and W>0 and TC>0
+    # Compare directly to the pinned JS material implementation, not a
+    # second Python transcription. Native kernel timing remains distinct.
+    import subprocess,math
+    js="""const {configurableFactory}=require('./tools/m0r268_material_registry.js');const c={schema:1,mode:'physical',fluid:{density:1000,nu:1e-6},settling:'FC-v1',bedload:'WP-v1',materials:[{id:'quartz-0p8mm',diameter:.0008,density:2650,c1:18,c2:1,erosionShields:.045,bedload:true}]};const x=configurableFactory(c).ctx;console.log(JSON.stringify([x.get(0).w,x.get(0).tc,...[0,.5,1,2,10].map(t=>x.capacity(0,t))]));"""
+    ref=json.loads(subprocess.check_output(['node','-e',js],text=True))
+    assert all(math.isclose(a,b,rel_tol=1e-14,abs_tol=1e-15) for a,b in zip(ref,[W,TC,*map(capacity,(0,.5,1,2,10))],strict=True))
     reject(lambda:pay(active,(F(2),F(0),F(0)),faces+(faces[0],)))
     closed=fixture()
     # Increase the fixture velocity within existing physical bounds so WP
@@ -165,8 +171,8 @@ def bedload_science():
         # Only measure actual fraction wire numerators/denominators, not
         # serialized JSON length. Exact stored numbers remain unchanged.
         if isinstance(obj,list):
-            if len(obj)==2 and all(type(z) is str and z.lstrip('-').isdigit() for z in obj):
-                return max(abs(int(z)).bit_length() for z in obj)
+            if len(obj)==2 and all(type(z) is str and z.lstrip('-').startswith('0x') for z in obj):
+                return max(abs(int(z,16)).bit_length() for z in obj)
             return max((bits(z) for z in obj),default=0)
         if isinstance(obj,dict):return max((bits(z) for z in obj.values()),default=0)
         return 0
@@ -183,7 +189,7 @@ def bedload_science():
         first=run(l,plan,start,None,max_events=1);t=perf_counter();one=l.verify(tuple(first['cursor']['head']));replay1=perf_counter()-t
         result=run(l,plan,first['cursor'],None,max_events=8);t=perf_counter();body=l.verify(tuple(result['cursor']['head']));replay2=perf_counter()-t
         assert result['status']=='COMPLETE'
-        counts=dict(advance=0,remap=0,bed_faces=0,bed_carbon=0,erosion=0,post_remap=0)
+        counts=dict(advance=0,remap=0,bed_faces=0,bed_carbon=0,erosion=0,post_remap=0,native_seam_bed_faces=0)
         prev=g['state']
         for raw, in l.db.execute('SELECT body FROM epoch_events WHERE seq>0 ORDER BY seq'):
             e=json.loads(raw);s=e['state'];r=e['receipt']
@@ -193,12 +199,15 @@ def bedload_science():
                 counts['advance']+=1;counts['post_remap']+=bool(prev['epoch'])
                 z=r['packet_morph']['bedload'];counts['bed_faces']+=sum(fraction(v)>0 for _,_,_,v in z['faces'])
                 counts['bed_carbon']+=sum(fraction(v)>0 for _,_,_,v in z['carbon'])
+                mesh=prepared(prev)[0].mesh
+                counts['native_seam_bed_faces']+=sum(fraction(v)>0 and mesh.keys[i].startswith('native:')!=mesh.keys[j].startswith('native:') for _,i,j,v in z['faces'])
                 counts['erosion']+=sum(fraction(v)>0 for v in z['erosion'])
                 assert all(fraction(e)+fraction(o)<=fraction(a) for e,o,a in zip(z['erosion'],z['outgoing'],z['opening_active']))
                 assert sum(map(fraction,z['outgoing']))==sum(map(fraction,z['incoming']))
                 assert r['finite_ocean'] and r['seams']
                 for k in ('water_m3','solid_kg','carbon_kg'):assert r['opening'][k]==r['closing'][k]
             prev=s
+        assert bits(one['state'])>0 and bits(body['state'])>0
         print(json.dumps(dict(profile='actual ledger full replay, not speed comparison',first_s=replay1,second_s=replay2,first_bits=bits(one['state']),second_bits=bits(body['state'])),sort_keys=True),flush=True)
         l.close()
         path=Path(tmp)/'worker.db';l=open_world(path,plan)
