@@ -1,5 +1,16 @@
 {
   "m1_current_candidate": {
+    "pending_candidate": {
+      "version": "M1-I21",
+      "commit": "540837689c37ee43faf118a350b25de0fda269df",
+      "branch": "dev/m1-integration",
+      "rollback": "357c799a3f0be9514a64f8faf70a3cf79dfff683",
+      "run": 49710312412,
+      "status": "CI_QUEUED_AT_READBACK_NOT_VERIFIED",
+      "scope": "finite ocean on shared packet AMR candidate; no formal promotion",
+      "report": "docs/m1_integration_i21_candidate.md",
+      "next": "Read final CI, fix or verify before promotion; keep I20 verified and original coast pins unchanged."
+    },
     "updated": "2026-12-16",
     "policy": {
       "main_program": 40,

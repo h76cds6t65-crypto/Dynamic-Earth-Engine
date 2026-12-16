@@ -1446,3 +1446,8 @@ Research 3d51abfe46cc071bd6be5a70de208ea65aec5cad, parent 437bb4c2efdadc2354350f
 
 ## I20 遠端最終補充｜2026-12-16
 首輪三窗口 CI 49708252324 job153122125772 最終 FAILURE exit124（240s逾時），已完成5組政策比較但無三窗口最終物理結果。不得冒認較長演化通過，亦未觀察守恆斷言失敗。兩窗口16/16核實範圍不變；後續優先profile精確分數成長及完整重播成本，不降低物理精度。最終報告提交 357c799a3f0be9514a64f8faf70a3cf79dfff683，原測試checkout a40993de0e2115819cadd0bd52a10e0dd6aaa38c 不變。
+
+
+## 2026-12-16｜M1-I21 候選接續（尚未核實）
+候選提交 [540837689c37](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/540837689c37ee43faf118a350b25de0fda269df)，dev/m1-integration，回滾且最新已核實 I20 357c799a3f0be9514a64f8faf70a3cf79dfff683 不變。CI [49710312412](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/actions/runs/49710312412) 初次回讀 QUEUED，非PASS；先核對最終 packetocean 與全部舊矩陣結果及實際checkout，再修正或更新核實指標，不得直接晉級。I21重用I16有限庫settlement、I14實體外面政策、E018 open及R02 worker/碳傳輸；按精確edge重新映射共同網格外面，拒內部native seam；packet source動量增加外部net；海陸單庫總水固碳及陸地net檢查，AMR保持海庫。新增有界兩窗口serial/worker/recovery/真remap/超支拒絕測試，尚未執行核實。候選報告 docs/m1_integration_i21_candidate.md，補丁清冊 docs/m1_patch_integration_register.md 已記錄NOT_RUN。此輪本地Git DNS失敗，未進行原始海岸續跑、profile或新增私人DB；原I20私人恢復pin及原始1s、歷史失敗、10%/strict shrink與正式M34/E017/E018狀態不變。接續優先讀取CI實際結果，修正候選後再做床載共用活動層供體與原始gate、長窗profile。M1 NOT_ADMITTED。
+
