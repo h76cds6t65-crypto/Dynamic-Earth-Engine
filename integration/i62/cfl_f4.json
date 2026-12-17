@@ -1,0 +1,37 @@
+{
+  "committed_head": 96000000,
+  "db_sha256": "7e1de3da2f277c035dbecaa80a4a0346d5b39068a2fe316f53cccd5ce4818426",
+  "ephemeral_success": [
+    {
+      "cfl": 0.3994748050813775,
+      "state_pin": "9db308cd00799de8e868e2b4c753888000d6b0b4969b8793c2f214898be6d7b3",
+      "tick_ns": 97000000
+    },
+    {
+      "cfl": 0.3997339652581196,
+      "state_pin": "27acb913670486e72b781b799b497072480da43803bfa274c570664d74b138de",
+      "tick_ns": 98000000
+    },
+    {
+      "cfl": 0.3999883827191198,
+      "state_pin": "d7a405f32ea9d50ebf23f6c227f5bfe1779f0701bbc0c6a94d2125be080442c5",
+      "tick_ns": 99000000
+    }
+  ],
+  "factor": 4,
+  "half_step": {
+    "cfl": 0.20011904347828932,
+    "state_pin": "dd6fe2018fd93bfd901452a267ef0d97969d99d22a95b57eefbb8b6225e49e85",
+    "status": "PASS",
+    "tick_ns": 99500000
+  },
+  "rejected": {
+    "cfl": 0.4002380868945816,
+    "error": "CFL",
+    "opening_pin": "d7a405f32ea9d50ebf23f6c227f5bfe1779f0701bbc0c6a94d2125be080442c5",
+    "opening_tick_ns": 99000000,
+    "rate_per_s": 400.2380868945816,
+    "target_tick_ns": 100000000
+  },
+  "scope": "read-only diagnostic; no committed events, no long-time or formal gate claim"
+}

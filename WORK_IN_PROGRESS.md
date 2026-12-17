@@ -1732,3 +1732,12 @@ I59 handoff a993e81d03344836b08d25aa2325142a2f16e9f7。報告 docs/m1_integratio
 
 ## 2026-12-17｜M1-I61 程序內已驗證前綴與效能政策（非正式准入）
 父I60 9807a92a9754bb1e40b0d99b954aa01dbc76d071。使用者確認高效能共同核心補充指引 docs/HIGH_PERFORMANCE_CORE_POLICY.md，浮動25/20/20/15/15/5，正式門檻不變。實際重核保留Library來源v0.11外SHA/CRC、I33/I46/I59外SHA/CRC/438+15+9內部hash及380凍結來源、I59 batch程式；非fresh I36全世界恢復、GPT遠端binary下載NOT_RUN；私人索引I59 Dots VERIFIED_RESTORE、I60無新唯一資產及Release metadata一致。新增SessionLedger繼承I59 BatchLedger，首次完整物理重播，後續BEGIN IMMEDIATE內逐行原始body SHA256與程序內已驗證pin序列核對；提交後才保存新pin及head、拒絕回滾並失效；未建立跨程序可信checkpoint。可信確定性模型及程序記憶體、正常SQLite schema、SHA256抗碰撞假設；不聲稱抵抗任意schema/程序篡改。保留原Ledger完整重播、原canonical事件及收據。4 tests PASS 1.995s；合成四批5步50→20模型呼叫，重開完整21次；7拒絕情形含外部body/hash/刪/加/一致重算篡改、stale、中途故障；真實exit81/82恢復2/5事件。實際凍結R02固定床混合15格6ms水/固體exact且非靜止，原Ledger重新開啟無geometry cache完整重播，所有事件exact。五組同機交替、15格20×1ms、4批5步，包含批次提交不含結束後完整重播，候選/原版耗時比中位.5690895359266268、5/5較快，DB均3780608B、20事件+genesis逐列相同，結束每次完整重播PASS；不是I58海岸或全球加速，仍O(歷史bytes)掃描、無持久快取、無記憶體/長時擴展證明。E017/E018/M0/M1 NOT_ADMITTED，未執行I58三解析度新共同演化或一秒，I45/I59/I60保留；下一步將補丁作opt-in接I58真實共同起點，在相同支撐上驗證完整一秒、逐步收據、原始門檻及實測效能，並動態海岸、AMR、M0/LC07。無新唯一大型資產，提示詞VALID，不改main、不刪、不付費。
+
+
+## 2026-12-17｜M1-I62（共同海岸實際整合；未正式准入）
+- I60 三個原生零時刻來源 + 未改 I58 物理 + I61 session ledger；同一 1m² 實體區域細化，32/128/512 格；均勻 mask 遭既有 mixed solver 拒絕，保留此障礙，不把混合診斷當原始均勻驗收。
+- 原始 1ms 固定步長，16步原子批次。粗/中主動在安全批次邊界停於 544/320ms；細於 96ms 後批次拒絕回滾。三庫原 Ledger 完整重播與逐步稽核 960/960，庫存守恆精確零，資料庫 SHA 不變。
+- 細網格唯讀定位 99→100ms CFL 0.400238087 > 0.4；0.5ms 試步 CFL 0.2001190435 且原收據稽核通過，未提交。下輪重用既有自適應 CFL 與精確 ns 帳本、獨立重播及時間誤差驗證；不拼接不同求解器歷史。
+- 三時窗不相同，未做正式 10% 或嚴格差距縮小驗收；E017/E018/M0/M1 NOT_ADMITTED。固定海岸與靜態混合支撐仍不是動態有限海域或真 AMR/Refluxing。
+- 86,444,509 bytes 候選封存，5 分卷，CRC、30 payload SHA、重組及恢復副本 DB 結構/雜湊/末頭通過；完整物理重播在原庫上做，恢復副本尚待 Dots 獨立重播。私人轉移 PENDING_TRANSFER，依賴已保存 I33。詳見 docs/m1_integration_i62_review.md 與 integration/i62/result.json。
+- 新版補充政策仍有效；不改正式門檻、既有世界或 main，不付費、不刪資料。

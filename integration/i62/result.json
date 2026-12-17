@@ -1,0 +1,87 @@
+{
+  "phase": "M1-I62",
+  "status": "INCOMPLETE_NOT_ADMITTED",
+  "runs": [
+    {
+      "factor": 1,
+      "cells": 32,
+      "tick_ns": 544000000,
+      "receipt_audits": 544,
+      "commit_seconds": 191.94414107900138,
+      "replay_seconds": 196.0926492650001,
+      "db_bytes": 97517568,
+      "db_sha256": "187b821560a13943da32b703456219936c0573fe1fffa82bd754649e68b885ab",
+      "head": [
+        544,
+        0,
+        544000000,
+        "a8f588785bf1fd375331b525690631e917141d6c4ee0ff24db8cc080b6b28d7d"
+      ],
+      "export_ng": "819378844093237",
+      "carbon_export_ng": 49297389669145,
+      "cancelled_subunits": 0,
+      "stop": "operator boundary stop"
+    },
+    {
+      "factor": 2,
+      "cells": 128,
+      "tick_ns": 320000000,
+      "receipt_audits": 320,
+      "commit_seconds": 198.94122198600007,
+      "replay_seconds": 206.81368727599965,
+      "db_bytes": 147943424,
+      "db_sha256": "ca638c901e04ce7f0bb31fd2a0538fd02e821fe0548c2519b48177c58618b5d9",
+      "head": [
+        320,
+        0,
+        320000000,
+        "a8560b0e61b440588ad2d2d1a72eecfe551d1b6d6b611906e2e2869465bbf0eb"
+      ],
+      "export_ng": "460457979531298",
+      "carbon_export_ng": 15278034240425,
+      "cancelled_subunits": 4186178451,
+      "stop": "operator boundary stop"
+    },
+    {
+      "factor": 4,
+      "cells": 512,
+      "tick_ns": 96000000,
+      "receipt_audits": 96,
+      "commit_seconds": 82.71892597800024,
+      "replay_seconds": 86.3796672010003,
+      "db_bytes": 103636992,
+      "db_sha256": "7e1de3da2f277c035dbecaa80a4a0346d5b39068a2fe316f53cccd5ce4818426",
+      "head": [
+        96,
+        0,
+        96000000,
+        "a22886d068cacc42d84d34106f8f8d18cf5ba03146496cc1ed5cdc82da7fe696"
+      ],
+      "export_ng": "39302860158967",
+      "carbon_export_ng": 1429313183607,
+      "cancelled_subunits": 828,
+      "stop": "CFL"
+    }
+  ],
+  "source": "I60 exact zero-time databases; unchanged I58 bounded coast; I61 session ledger",
+  "support": "aligned 1m2 static mixed refinement region; uniform mask rejected by existing mixed solver; not native uniform formal gate",
+  "cfl": {
+    "committed_ns": 96000000,
+    "first_rejected_opening_ns": 99000000,
+    "rejected_target_ns": 100000000,
+    "rejected_cfl": 0.400238087,
+    "limit": 0.4,
+    "half_step_cfl": 0.2001190435,
+    "half_step_receipt_audit": "PASS_EPHEMERAL_NOT_COMMITTED"
+  },
+  "verification": {
+    "full_replay_originals": 960,
+    "receipt_inventory_residual_exact": 0,
+    "restored_DB_SHA_structure_heads": "PASS",
+    "archive_CRC_payloads_reassembly": "PASS",
+    "restored_copy_full_replay": "NOT_RUN",
+    "remote_transfer": "NOT_RUN"
+  },
+  "formal_gate": "NOT_RUN_UNEQUAL_TIMES",
+  "timing": "parallel local runs; commit timings exclude rejected batch, no matched baseline or global speed claim"
+}
