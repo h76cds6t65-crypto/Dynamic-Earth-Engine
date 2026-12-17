@@ -1,0 +1,45 @@
+{
+  "phase": "M1-I66",
+  "status": "HISTORICAL_AUDIT_PASS_CONTINUATION_IN_PROGRESS",
+  "parent_commit": "3724a3ea6513b1fdaea7a6d5ddec508caf920a6b",
+  "policy": "docs/UNIFIED_ENGINE_POLICY.md",
+  "root_blocker": "M1 original 1s cross-resolution sediment convergence",
+  "stagnation": {
+    "observed_rounds": [
+      "I63",
+      "I64",
+      "I65"
+    ],
+    "formal_metric_improvement": false,
+    "method": "short-window diagnosis and solver/mesh changes",
+    "decision": "STOP_SAME_METHOD; restore historical reference and continue existing uniform candidate to original target",
+    "root_blocker_closed": false
+  },
+  "i36_manifest": "a7578392cdc52f7c125b7df14726d72aff5d85e81691fe23b40031cbb7d4cfb2",
+  "i36_payloads": 516,
+  "i45_commands": 306,
+  "i45_microsteps": 3000,
+  "i45_112ms_export_ng": [
+    "1984865096468",
+    "7505153480535",
+    "23562030292234"
+  ],
+  "i65_112ms_export_ng": [
+    "1984865096464",
+    "7505153480539",
+    "23562030292220"
+  ],
+  "absolute_diff_ng": [
+    4,
+    4,
+    14
+  ],
+  "historical_1s_gate": {
+    "relative": 0.060447790169429215,
+    "strict_shrink": true
+  },
+  "i65_formal_gate": "NOT_RUN",
+  "audit_scope": "restored exact I36 historical certificate/journal read-only audit, six zero-time commands replayed, no new historical physical microsteps; I65 stored result/structural comparison",
+  "formal": "NOT_ADMITTED",
+  "next": "Resume exact I65 candidate to 1s; preserve existing starts and physics, verify new full history, no short-window tuning."
+}
