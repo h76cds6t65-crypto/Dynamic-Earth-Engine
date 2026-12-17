@@ -1,0 +1,103 @@
+{
+  "carbon_export_ng": 31743293022994,
+  "db_bytes": 185921536,
+  "db_sha256": "d1c35a7575e29fb710059326fba07e329a1259fbf4dffd86265270ea1395b46d",
+  "dt_counts": {
+    "1000000": 464
+  },
+  "export_ng": "853325927047455",
+  "head": [
+    464,
+    0,
+    464000000,
+    "5af37110199f858ead6bc8ce28488f2179fbf5dcb94ce49663289562238b6cee"
+  ],
+  "max_cfl": 0.06479088237795673,
+  "ranges": [
+    {
+      "audits": 116,
+      "closing": "1825bd6dd8ba862a3daa2f96b02441b483b83bb02a1ccee67d6424395ae02aaa",
+      "hi": 116,
+      "lo": 1,
+      "opening": "80d1cf915cd5df1cd0b22185d8a4c6dc3b090ccf26a43010d6d49cbc38edafd4",
+      "seconds": 42.58083718300031
+    },
+    {
+      "audits": 116,
+      "closing": "4e449d5e411e89be22b70887ee828569b9bb8e794be1efbeb78cfe9db80bdb9d",
+      "hi": 232,
+      "lo": 117,
+      "opening": "1825bd6dd8ba862a3daa2f96b02441b483b83bb02a1ccee67d6424395ae02aaa",
+      "seconds": 89.66801732300019
+    },
+    {
+      "audits": 116,
+      "closing": "42a4c4717bd88cd78f796e15bbdf5720a3c9e0902552b6350d97ea9737cb1992",
+      "hi": 348,
+      "lo": 233,
+      "opening": "4e449d5e411e89be22b70887ee828569b9bb8e794be1efbeb78cfe9db80bdb9d",
+      "seconds": 161.51468328400006
+    },
+    {
+      "audits": 116,
+      "closing": "5af37110199f858ead6bc8ce28488f2179fbf5dcb94ce49663289562238b6cee",
+      "hi": 464,
+      "lo": 349,
+      "opening": "42a4c4717bd88cd78f796e15bbdf5720a3c9e0902552b6350d97ea9737cb1992",
+      "seconds": 238.4083388820004
+    }
+  ],
+  "receipt_audits": 464,
+  "receipt_inventory_residual_exact": 0,
+  "scope": "original Ledger.next + schedule and audit, every event, read-only parallel; not original serial verifier or independent solver",
+  "tick_ns": 464000000,
+  "wall_seconds": 239.1111364190001,
+  "windows": {
+    "112000000": {
+      "export_ng": "7505153480539",
+      "gross_kg": {
+        "B": 0.072929075543,
+        "D": 0.042699378951,
+        "E": 39.696935913744,
+        "T": 8.84804431981
+      }
+    },
+    "16000000": {
+      "export_ng": "0",
+      "gross_kg": {
+        "B": 0.0,
+        "D": 0.0,
+        "E": 0.000966158794,
+        "T": 0.0
+      }
+    },
+    "32000000": {
+      "export_ng": "14608338385",
+      "gross_kg": {
+        "B": 0.000107318989,
+        "D": 4.6814881e-05,
+        "E": 0.331651476691,
+        "T": 0.015120793744
+      }
+    },
+    "64000000": {
+      "export_ng": "653604470217",
+      "gross_kg": {
+        "B": 0.005761248536,
+        "D": 0.002945210586,
+        "E": 6.036958804119,
+        "T": 0.716717129336
+      }
+    },
+    "96000000": {
+      "export_ng": "3966627822068",
+      "gross_kg": {
+        "B": 0.037705108943,
+        "D": 0.021189514957,
+        "E": 24.16282214144,
+        "T": 4.564070051705
+      }
+    }
+  },
+  "workers": 4
+}
