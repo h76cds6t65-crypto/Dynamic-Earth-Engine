@@ -1,5 +1,12 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-17｜M1-I56 床載與共同開口供體比例支付（非正式准入）
+報告 docs/m1_integration_i56_review.md。I55 handoff 582dd8634c0defb74d4e3ea3eca8090368727fd8。重新核對 v0.11 170 SHA/CRC、I33 438 payload SHA/CRC、380凍結positive來源、I46 15 payload SHA/CRC及兩來源DB SHA/integrity/FK，I55三程式git blob exact。重用I54 stage51，非fresh I36全DB恢復；Dots I46 VERIFIED_RESTORE、I45獨立證據與原v0.11遠端metadata一致，GPT遠端binary下載NOT_RUN。
+新增 coupled.py/native_b.cjs：直接重用釘選M268 registry WP capacity及原生shear、I55 E/D、分層及孔隙水、I51共同FV、I48 integer carbon stage及Ledger。以實際polygon face長度及法向投影計算B，排除牆與海域端；E/B對同開口活動層、D/T對同開口懸沙做精確Fraction比例支付，不借用同微步入流，將FV預計T收據換為唯一實際支付T，不改水/動量面收據。單一材料、總床碳混合tag，非原生整數水泥沙權威或逐packet碳。
+兩I46 snapshot獨立genesis，各2×1ms，39/114格，非零粗細面水32/16及床載8/8，E .12345394986067829/.09640272792438266kg，D 4.1051524341203666e-5/1.7730899817685838e-5kg，B .0001819675870861939/.00020319061179531353kg，T .00979830397056714/.006817478500245672kg；逐格水/孔隙/床/懸沙/碳收據重建exact，全局庫存與動量帳本exact，8 stale/超長拒絕DB bytes不變，重開重播exact，兩來源DB未變。未細化原生非零B demand 2/7筆數值exact（共享原生材料公式，非獨立完整解）；3000 seed56合成開口供體測試，逆序支付exact、超額比例截限及禁止入流再支付、重複ID拒絕，非實際全海岸強制cap測試。
+3 tests兩次PASS 7.757/9.107s，物理輸出含head逐字一致；I55原版4 PASS 7.974s及歷史head exact。未聲稱受控效能提升；本輪採原生材料快取及每face一份支付，尚有E/D和B兩次Node程序開銷。無摩擦、動態海域重連、有限海域、真AMR/remap/subcycle/reflux、f4、新一秒或獨立環境驗收；E017/E018/M0/M1 NOT_ADMITTED，I45 6.044779%/306重播、歷史FAIL及原門檻保留。無新唯一DB/私人封存。下一步原生摩擦及動量/耗散對帳、動態海域重連與有限庫存，濕異質remap/子循環，再原始准入及M0/LC07；不重複已驗證短窗。提示詞VALID，不改main、不刪、不付費。
+
+
 ## 2026-12-17｜M1-I55 原生E/D與混合海岸分層動床/孔隙水候選（非正式准入）
 報告 docs/m1_integration_i55_review.md。I54 handoff 55e491f0ed8b1e2073153b6f660327abfa5d5f02。GPT實際使用保留I54 stage51，核對I33 438 payload CRC/SHA、380凍結positive bytes、I46 15 payload CRC/SHA與兩DB原SHA/integrity/FK、v0.11 170 SHA/CRC及原E017/E018規格。非fresh I36全DB恢復；私人遠端binary下載NOT_RUN。Dots I46 VERIFIED_RESTORE、I45獨立證據/原v0.11遠端metadata一致。I53–54歷史證據保留。
 新增integration/i55/layered.py及native_local.cjs：釘選M268 registry SHA並直接抽取原生E/D公式，重用I51幾何、R02共同FV及I48 opening donor integer carbon stage、Ledger。精確Fraction水/固體/分層幾何、整數碳；原生top-first活動層支付、phi=.4新沉積、target補充/重分類、孔隙釋放及有限地表充填、動床回饋下一微步、雨及固定stage海域reset。固定海域連通性在實際mesh重新檢查，不相容拒絕。T先占開口懸沙，D僅用剩餘，不得花費同微步入流/侵蝕；E受開口活動層限制。不同於原生E/B及D/T同步比例支付，尚無B、摩擦，非原生整數水泥沙權威；碳是總床混合tag非逐packet。初始孔隙整數轉換僅允許1ng誤差，演化後精確cap。無動態海域重連/有限海域、AMR/remap/subcycle。

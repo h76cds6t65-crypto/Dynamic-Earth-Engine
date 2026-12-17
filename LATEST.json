@@ -1,5 +1,92 @@
 {
   "m1_current_candidate": {
+    "i56_wip": {
+      "phase": "M1-I56",
+      "parent_phase": "M1-I55",
+      "parent_commit": "582dd8634c0defb74d4e3ea3eca8090368727fd8",
+      "status": "LOCAL_BEDLOAD_AND_PROPORTIONAL_OPENING_DONOR_COUPLING_PASS_NOT_ADMITTED",
+      "report": "docs/m1_integration_i56_review.md",
+      "source": "I55 layered and pore model + pinned M268 WP bedload capacity projected onto actual polygon faces + exact rational proportional E/B and D/T cap + I48 integer carbon stage",
+      "original_v011_members": 170,
+      "i33_archive_members": 438,
+      "frozen_source_members": 380,
+      "i46_archive_members": 15,
+      "runtime": {
+        "python": "3.13.5",
+        "node": "22.16.0"
+      },
+      "tests_passed_per_run": 3,
+      "test_seconds": [
+        7.757,
+        9.107
+      ],
+      "repeat_physics_lines_exact": true,
+      "i55_regression_passed": 4,
+      "i55_regression_seconds": 7.974,
+      "random_cap_cases": 3000,
+      "native_b_nonzero_comparison": {
+        "rows": [
+          2,
+          7
+        ],
+        "max_abs_kg": [
+          0,
+          0
+        ]
+      },
+      "actual": {
+        "cells": [
+          39,
+          114
+        ],
+        "events_per_resolution": 2,
+        "relative_tick_ns": 2000000,
+        "mixed_water": [
+          32,
+          16
+        ],
+        "mixed_bedload": [
+          8,
+          8
+        ],
+        "eroded_kg": [
+          0.12345394986067829,
+          0.09640272792438266
+        ],
+        "deposited_kg": [
+          0.000041051524341203666,
+          0.000017730899817685838
+        ],
+        "bedload_kg": [
+          0.0001819675870861939,
+          0.00020319061179531353
+        ],
+        "suspension_transport_kg": [
+          0.00979830397056714,
+          0.006817478500245672
+        ],
+        "heads": [
+          "b16e0716952a736d4639c6c0610d219f24b4617f578e7219f5e9140d5a5bea2e",
+          "7211a432ad6694391b3dfa86d74df4cb20ed17d12d7678a0a19783b8fc007d14"
+        ],
+        "inventory_residual_exact": 0,
+        "momentum_ledger_exact": true,
+        "stale_and_overlong_rejections": 8
+      },
+      "scope_limit": "One synchronous mixed support, single material, rational extensive water/solid, binary64 native demands, aggregate bed carbon, fixed sea mask and unlimited reset. No friction, dynamic coastline, finite ocean, true remap/subcycle/reflux, f4, independent physical reference, new one-second, M0/LC07 or controlled speedup. Donor stress tests are synthetic helper checks, not full forced-cap coast cases.",
+      "evidence_blobs": {
+        "coupled.py": "ea383815af9153ebb448930afcc63aba184488f7",
+        "native_b.cjs": "f75075b1a1c222d9612d10305e04185d1cfacd69",
+        "test_coupled.py": "fc096fc1d62e3984e90b5db8b079595f703a52ea",
+        "test.log": "c54758a6e960175712fd272dddd4f515efde2060",
+        "repeat.log": "5df12cf9df7f5e91ec347f564e3bae988bb4254a",
+        "i55_regression.log": "3fb891b422ef0ec5b4ba1d781db98d3b7b2dd1a3"
+      },
+      "formal": "NOT_ADMITTED",
+      "private_archive": "NONE_NEW_REPRODUCIBLE_TEST",
+      "next": "Add native friction with momentum/energy dissipation audit, dynamic connectivity and finite sea. Then wet heterogeneous conservative remap and actual subcycling, independent convergence and M0/LC07. Avoid repeating I56 absent changes.",
+      "prompt_validity": "VALID"
+    },
     "i55_wip": {
       "phase": "M1-I55",
       "parent_phase": "M1-I54",
