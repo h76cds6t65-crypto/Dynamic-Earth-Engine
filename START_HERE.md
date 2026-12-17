@@ -1,3 +1,6 @@
+## 2026-12-17｜I68 恢復指標（handoff ref 更新被拒，完整開發分支已保存）
+本輪最新實際工程為 dev/m1-i68 commit c1500914a4141240494823397bfc9a117f0b54da。請先讀該分支 START_HERE.md、LATEST.json、WORK_IN_PROGRESS.md；原 handoff 其餘歷史內容保留。粗1000ms、中464ms、細272ms，新936事件，原模型首末六筆抽驗PASS、三庫結構與增量恢復精確；完整原版重播尚未完成，M1 NOT_ADMITTED。私人 I68 封存 PENDING_TRANSFER，請先核對 BBBB BACKUP_INDEX.json 與 Dots 結果，勿回退重做 I67。完整報告： https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/dev/m1-i68/docs/m1_integration_i68_review.md 。不 force push 或覆蓋歷史。
+
 ## 2026-12-17｜M1-I67 精確床層聚合補丁（非正式准入）
 I66 私人索引與指定 Release 兩附件 metadata 一致，Dots 已 VERIFIED_RESTORE、576/576 原模型重播；GPT 重新取得 Library I33/I62/I65/I66，501 payload SHA/CRC/精確成員及原 v0.11 170 SHA/CRC 通過，恢復粗576ms DB byte/結構精確。非 GPT 遠端 binary 或新完整 I66 物理重播。剖析第576步，262 geometry calls 累計0.990s，三次validate累計1.129s（重疊不相加）。重用原Fraction及 I65/I63/I58/I61；新增依孔隙率、分母整數分類聚合 opt-in，無物理/帳本格式變更；1000合成精確測試、三回退/復原控制及五歷史事件三解析度 state/receipt byte一致，兩次5組同一576步耗時中位比0.476768/0.467692、5/5較快，各含CFL+model不含DB/全重播。新resume_opt.py 單程序批次接入，112→128ms已知I65歷史16事件提交成功，129列及DB SHA完全一致，integrity/FK PASS；原驗證程序逾時未寫結果JSON，故新完整物理重播 NOT_RUN/不算通過，非新唯一歷史或新正式窗口。原一秒仍 NOT_RUN，安全點粗576/中112/細112；I63–65原根本障礙不重置，I67為實測效能障礙局部補丁，非泥沙正式指標改善。優先原一秒接續及原版重播，必要較長運算環境；動態海岸有限海域、真AMR、E/M0/LC07仍待。無新唯一大資產，不重傳。保留政策、30/25/20/10/10/5，不改main、不刪、不付費。提示詞VALID。詳見 docs/m1_integration_i67_review.md。
 
