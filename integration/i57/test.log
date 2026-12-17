@@ -1,0 +1,10 @@
+test_actual (__main__.Tests.test_actual) ... ok
+test_factor (__main__.Tests.test_factor) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 10.774s
+
+OK
+ACTUAL 1 39 32 8 76 0.003373675383522015 (2, 0, 2000000, '22bc2c8251e171cef8ce681e7148b71540cf94a2ff17e824545c580279a3f340')
+ACTUAL 2 114 16 8 191 0.0026197994803047017 (2, 0, 2000000, 'fb65b093d250c9b324ad0bf4f955cc40fd60e9de179193cceb2c38cbe8e5a24e')
+FACTORS 1002 2.220446049250313e-16

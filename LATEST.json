@@ -1,5 +1,115 @@
 {
   "m1_current_candidate": {
+    "i57_wip": {
+      "phase": "M1-I57",
+      "parent_phase": "M1-I56",
+      "parent_commit": "86d5a37f6104d461afffad2b50254ae7718de75d",
+      "status": "NATIVE_FRICTION_COUPLED_COAST_LOCAL_PASS_10MS_DIRECT_DENOMINATOR_GROWTH_NOT_ADMITTED",
+      "report": "docs/m1_integration_i57_review.md",
+      "source": "Pinned native M268 Manning formula after FV before pore; rational damping and per-cell impulse/kinetic loss, I56 unchanged",
+      "original_v011_members": 170,
+      "i33_archive_members": 438,
+      "frozen_source_members": 380,
+      "i46_archive_members": 15,
+      "runtime": {
+        "python": "3.13.5",
+        "node": "22.16.0"
+      },
+      "tests_passed_per_run": 2,
+      "test_seconds": [
+        10.774,
+        10.468
+      ],
+      "repeat_physics_lines_exact": true,
+      "i56_regression_passed": 3,
+      "i56_regression_seconds": 10.587,
+      "friction_factor_cases": 1002,
+      "independent_formula_max_abs": 2.220446049250313e-16,
+      "actual": {
+        "cells": [
+          39,
+          114
+        ],
+        "events_per_resolution": 2,
+        "relative_tick_ns": 2000000,
+        "mixed_water": [
+          32,
+          16
+        ],
+        "mixed_bedload": [
+          8,
+          8
+        ],
+        "nonzero_friction_cell_steps": [
+          76,
+          191
+        ],
+        "kinetic_loss_j": [
+          0.003373675383522015,
+          0.0026197994803047017
+        ],
+        "heads": [
+          "22bc2c8251e171cef8ce681e7148b71540cf94a2ff17e824545c580279a3f340",
+          "fb65b093d250c9b324ad0bf4f955cc40fd60e9de179193cceb2c38cbe8e5a24e"
+        ],
+        "inventory_residual_exact": 0,
+        "momentum_ledger_exact": true,
+        "stale_and_overlong_rejections": 8
+      },
+      "direct_window": {
+        "steps": [
+          10,
+          10
+        ],
+        "tick_ns": 10000000,
+        "exit": 0,
+        "max_den_bits_first": [
+          181,
+          361
+        ],
+        "max_den_bits_last": [
+          9523,
+          11145
+        ],
+        "state_bytes_first": [
+          24565,
+          58713
+        ],
+        "state_bytes_last": [
+          69071,
+          142691
+        ],
+        "receipt_bytes_first": [
+          56401,
+          155561
+        ],
+        "receipt_bytes_last": [
+          188563,
+          410937
+        ],
+        "state_heads": [
+          "e71587878f7b1a68501ba76f06268690a0797cd915553fbbb4233a100363d4d8",
+          "184c3f3f0455fe6585a1d555f96ccc3fe22f3923388fcfcdef23d4854ede09b5"
+        ],
+        "durable_replay": "NOT_RUN_FOR_10MS"
+      },
+      "scope_limit": "Binary64 Manning factor, exact rational multiplication, rho=1000 kinetic only, not total energy. Single-material fixed sea mask, unlimited sea reset, no dynamic connectivity/finite sea, AMR/remap/subcycle/reflux, f4, new full one-second or independent environment qualification. Direct 10ms diagnostic not durable replay or convergence; no controlled speedup. Duplicated I56 step body in isolated candidate pending shared hook refactor.",
+      "evidence_blobs": {
+        "coast_friction.py": "ae2c1a2366722ddc48a434bdfd27854302677cf8",
+        "friction.py": "147f37566a6e0785a51d9652085a35c23ec65cb5",
+        "native_friction.cjs": "d844b06f2aad3c15faa7caf560a365887baf1d31",
+        "test_friction.py": "1f9a62534fa3fea4913999aa6fdc1118f07ce880",
+        "window_probe.py": "9eb0df9f79277f86c1076db7364a097fa9ad08aa",
+        "test.log": "aca5276c00b01cd5e5ea9b8d59b73ff99e342426",
+        "repeat.log": "e5e7b8fd883f501668ab96ff758fd4ce527b9372",
+        "i56_regression.log": "467dc7e21bd468fe1ffd0547dabea369401cf99f",
+        "window.log": "e9cbffd964f4d2905a3de4031073f490b71f659d"
+      },
+      "formal": "NOT_ADMITTED",
+      "private_archive": "NONE_NEW_REPRODUCIBLE_TEST",
+      "next": "Prioritize bounded precision/conservative residual feedback using existing research and independent I57 exact reference; profile receipt and replay growth. Dynamic coast/finite sea in parallel, then wet heterogeneous AMR and M0/LC07. No gate relaxation or history splice.",
+      "prompt_validity": "VALID"
+    },
     "i56_wip": {
       "phase": "M1-I56",
       "parent_phase": "M1-I55",

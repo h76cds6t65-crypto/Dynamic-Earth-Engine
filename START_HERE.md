@@ -1,5 +1,12 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-17｜M1-I57 原生底床摩擦與10ms連續演化瓶頸（非正式准入）
+報告 docs/m1_integration_i57_review.md。I56 handoff 86d5a37f6104d461afffad2b50254ae7718de75d。v0.11 170 SHA/CRC、I33 438 payload SHA/CRC、380凍結positive來源、I46 15 payload SHA/CRC及兩來源DB SHA/integrity/FK重新核對，I55/I56各三程式git blob exact；保留stage51，非fresh I36全DB恢復。參照原E017/E018及M0/LC07規格，Dots I46 VERIFIED_RESTORE、I45獨立證據與原v0.11遠端metadata一致，GPT遠端binary下載NOT_RUN。
+新增 friction.py/native_friction.cjs/coast_friction.py，釘選M268 registry SHA與原生兩處同一Manning公式，原生dt、G、n=.025，水力後孔隙前，binary64係數轉精確Fraction乘廣延動量；逐格摩擦impulse與rho=1000的動能減少非負，分開face/drag/pore/reset動量帳。重用I56支付、I55分層、I48碳帳本；隔離I57 step body從I56精確派生並保持原I56不變，後續宜共同hook減少重複程式。1002係數例(1000 seed57+乾/靜)，與Python同式獨立計算max abs 2.220446049250313e-16，非法乾動量及零dt拒絕；非獨立完整物理解。
+兩I46 snapshot獨立genesis，各2×1ms，39/114格，非零粗細面水32/16及床載8/8，非零耗散格步76/191，摩擦動能損失.003373675383522015/.0026197994803047017 J。逐格水/床/懸沙/孔隙/碳及動量重建exact，全局守恆，8 stale/超長拒絕DB bytes不變，重開重播exact。2 tests兩次PASS 10.774/10.468s，物理行含head一致；I56原版3 PASS 10.587s歷史head exact。不是總能量守恆或受控加速。
+另window_probe.py兩解析度各連續10×1ms direct演化PASS(exit0)，不是持久重播。最大分母bits 181→9523/361→11145；canonical state bytes 24565→69071/58713→142691；單步receipt bytes 56401→188563/155561→410937。實測數值/存檔膨脹為長時間障礙，未推算一秒結果。下一步提高固定精度+守恆餘數回饋、誤差預算及receipt/replay成本優先度，保留I57 exact獨立對照，平行動態海域/有限庫存，後續濕異質remap/subcycle與M0/LC07；不重複短窗或降低原門檻。無動態連通、有限海域、真AMR/reflux、f4、新一秒、獨立環境或完整能量驗收；E017/E018/M0/M1 NOT_ADMITTED，I45及歷史FAIL保留。無新唯一DB/私人封存。提示詞VALID，不改main、不刪、不付費。
+
+
 ## 2026-12-17｜M1-I56 床載與共同開口供體比例支付（非正式准入）
 報告 docs/m1_integration_i56_review.md。I55 handoff 582dd8634c0defb74d4e3ea3eca8090368727fd8。重新核對 v0.11 170 SHA/CRC、I33 438 payload SHA/CRC、380凍結positive來源、I46 15 payload SHA/CRC及兩來源DB SHA/integrity/FK，I55三程式git blob exact。重用I54 stage51，非fresh I36全DB恢復；Dots I46 VERIFIED_RESTORE、I45獨立證據與原v0.11遠端metadata一致，GPT遠端binary下載NOT_RUN。
 新增 coupled.py/native_b.cjs：直接重用釘選M268 registry WP capacity及原生shear、I55 E/D、分層及孔隙水、I51共同FV、I48 integer carbon stage及Ledger。以實際polygon face長度及法向投影計算B，排除牆與海域端；E/B對同開口活動層、D/T對同開口懸沙做精確Fraction比例支付，不借用同微步入流，將FV預計T收據換為唯一實際支付T，不改水/動量面收據。單一材料、總床碳混合tag，非原生整數水泥沙權威或逐packet碳。
