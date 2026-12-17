@@ -2,7 +2,7 @@
   "m1_current_candidate": {
     "i66_wip": {
       "phase": "M1-I66",
-      "status": "HISTORICAL_AUDIT_PASS_CONTINUATION_IN_PROGRESS",
+      "status": "HISTORICAL_AUDIT_AND_COARSE_CONTINUATION_PASS_NOT_ADMITTED",
       "parent_commit": "3724a3ea6513b1fdaea7a6d5ddec508caf920a6b",
       "policy": "docs/UNIFIED_ENGINE_POLICY.md",
       "root_blocker": "M1 original 1s cross-resolution sediment convergence",
@@ -43,7 +43,76 @@
       "i65_formal_gate": "NOT_RUN",
       "audit_scope": "restored exact I36 historical certificate/journal read-only audit, six zero-time commands replayed, no new historical physical microsteps; I65 stored result/structural comparison",
       "formal": "NOT_ADMITTED",
-      "next": "Resume exact I65 candidate to 1s; preserve existing starts and physics, verify new full history, no short-window tuning."
+      "next": "Keep I65 uniform physics unchanged; complete original 1s on all resolutions, starting coarse576ms/mid112ms/fine112ms. Do not tune on short windows. Measure actual late time arithmetic/ledger bottleneck and reuse mature technology as necessary, not reset root blocker. Dynamic coast finite inventory, true AMR and E/M0/LC07 remain open.",
+      "candidate": {
+        "factor": 1,
+        "cells": 25,
+        "head": [
+          576,
+          0,
+          576000000,
+          "81641f77bdc26c70ea02df94f2c050a961aeddff1e7d41fe5008006a365c157d"
+        ],
+        "target_ns": 1000000000,
+        "db_bytes": 85745664,
+        "db_sha256": "33be7a90991e23acfd733c12da60508c39269610335c503cb858378606295271",
+        "parent_sha256": "eb6df41d9f5da52a09ff4b50125f74c383527d98305d037075b51841d3a3ee90",
+        "parent_head": [
+          128,
+          0,
+          128000000,
+          "fc7d224ad415c35c96567738c3a8a33f4d4632b73c64f2ae7adfa9bc5aa52c20"
+        ],
+        "prefix_rows_exact": 129,
+        "new_events": 448,
+        "receipt_audits": 576,
+        "receipt_inventory_residual_exact": 0,
+        "dt_counts": {
+          "1000000": 576
+        },
+        "max_cfl": 0.03201874672916135,
+        "export_ng": "764499988686235",
+        "carbon_export_ng": 41717677705756,
+        "commit_seconds": 235.26025167999978,
+        "replay_seconds": 190.06078601100035,
+        "verify_seconds": 318.4679184679999,
+        "failure": "operator boundary stop",
+        "historical_same_tick_export_ng": "764499988686331",
+        "absolute_difference_ng": 96
+      },
+      "archive": {
+        "name": "M1_I66_coarse_576ms_DELTA.zip",
+        "bytes": 17835199,
+        "sha256": "d885d2f55c63caa22bb35572fc697db9f00f5323013e961be6a6d50f75222d20",
+        "parts": [],
+        "payload_count": 10,
+        "inner_manifest_sha256": "88932087f7cfcdace3fd5804b3573a8bdd77b37f38875da534fca7431d3851fe",
+        "manifest": {
+          "name": "M1_I66_dots_manifest.json",
+          "bytes": 3263,
+          "sha256": "70a3fcf40e794cef016a807526509c3948904b038fdeaa289906863eee715dee"
+        },
+        "dependencies": {
+          "I65": "d3aebfb957baa1866cfe1cdc998091cd94de542743a2b421857bd81acd3c714c",
+          "I62": "866b5a06e4335a6269cab7ff784256bdb8ad762d5b96dacf1d011f5b4fcb3216",
+          "I33": "73e518fe862a73d7e44e7ed87d5623c0b5889c52c2a0589246841cf0dc01cf98"
+        },
+        "status": "PENDING_TRANSFER"
+      },
+      "verification": {
+        "fresh_I36_restore_members": 516,
+        "I45_certificate_journal_commands": 306,
+        "historical_microsteps_read_only": 3000,
+        "zero_time_command_reexecution": 6,
+        "local_new_candidate_full_replay": 576,
+        "receipt_inventory_residual_exact": 0,
+        "original_prefix_rows_exact": 129,
+        "archive_payload_sha_crc": 10,
+        "restored_DB_exact_bytes_and_structure": "PASS",
+        "restored_copy_full_physics": "NOT_RUN",
+        "direct_private_remote_binary": "NOT_RUN"
+      },
+      "prompt_validity": "VALID"
     },
     "i65_wip": {
       "phase": "M1-I65",
