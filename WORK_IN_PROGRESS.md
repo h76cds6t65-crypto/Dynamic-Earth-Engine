@@ -1707,3 +1707,12 @@ Python3.13.5/Node22.16.0/SQLite3.46.1，I48/I49/I50/I51原版12/12 tests PASS (3
 兩I46 snapshot獨立genesis，各2×1ms，39/114格，非零粗細面水32/16及床載8/8，非零耗散格步76/191，摩擦動能損失.003373675383522015/.0026197994803047017 J。逐格水/床/懸沙/孔隙/碳及動量重建exact，全局守恆，8 stale/超長拒絕DB bytes不變，重開重播exact。2 tests兩次PASS 10.774/10.468s，物理行含head一致；I56原版3 PASS 10.587s歷史head exact。不是總能量守恆或受控加速。
 另window_probe.py兩解析度各連續10×1ms direct演化PASS(exit0)，不是持久重播。最大分母bits 181→9523/361→11145；canonical state bytes 24565→69071/58713→142691；單步receipt bytes 56401→188563/155561→410937。實測數值/存檔膨脹為長時間障礙，未推算一秒結果。下一步提高固定精度+守恆餘數回饋、誤差預算及receipt/replay成本優先度，保留I57 exact獨立對照，平行動態海域/有限庫存，後續濕異質remap/subcycle與M0/LC07；不重複短窗或降低原門檻。無動態連通、有限海域、真AMR/reflux、f4、新一秒、獨立環境或完整能量驗收；E017/E018/M0/M1 NOT_ADMITTED，I45及歷史FAIL保留。無新唯一DB/私人封存。提示詞VALID，不改main、不刪、不付費。
 
+
+
+## 2026-12-17｜M1-I58 有限精度泥沙支付與餘數回饋、30ms實際連續演化（非正式准入）
+報告 docs/m1_integration_i58_review.md。I57 handoff adc69255865a190fff22c1ae9b64ad5a89d8107e。本輪核對原v0.11 170 SHA/CRC、I33 438 payload SHA/CRC與380 positive來源、I46 15 payload SHA/CRC及兩來源DB原SHA/integrity/FK；I57五程式git blob exact。保留stage51，非fresh I36完整DB恢復；Dots I46 VERIFIED_RESTORE、I45獨立證據及原v0.11遠端metadata一致，GPT遠端binary下載NOT_RUN。
+重用凍結mixed_quantum_feedback_candidate.integer_proposals、I56比例開口供體及I57共同海岸物理、I48碳帳。新增bounded.py：E/B/D/T實際支付整數ng，固定2^32 subunits/ng的方向/供體綁定餘數，需求次單位向下量化，原開口庫存不截斷；受限供體fallback floor_cap並明記取消餘數、停用方向取消；無同微步入流信用。每筆支付對原比例需求誤差<1ng、需求次單位誤差<1/(10^12*2^32)kg。乾床沉積仍可能為原精確off-lattice庫存。廣延動量向零截至1e-15 m4/s，逐格數值impulse與摩擦/孔隙/海域分帳，非動量餘數回饋；仍有精確Fraction水/幾何及一階需求。無全固定精度或任意長時分母上界證明。
+3000 seed58合成次ng供體E/B壓力例，9000收據mode 6764 feedback/2236 floor_cap，逆序一致、禁止入流信用及餘數等式；實際D/T亦逐步獨立重建。兩I46 snapshot獨立genesis，3×1ms持久化測試，逐格水/床/懸沙/孔隙/碳/動量/餘數帳exact，2 stale拒絕DB bytes不變，重開完整重播PASS。2 tests 15.621s；I57原版2 tests PASS 11.914s歷史head exact。
+相同初始stock、獨立I57/I58兩歷史各10ms，39/114格；I57兩head與歷史exact。10ms最大分母bits 9523→158/11145→197；state bytes 69071→24005/142691→45134，receipt 188563→70056/410937→180142。十步最大單格abs懸沙差2.01645/2.60546ng、總床2.08004/1.89711ng、水5.35678e-16/4.99151e-16m3、床高1.04301e-14/3.53142e-14m；每步四類gross總量最大abs差7.59126/9.37612ng。單次計時I58 2.22593/2.97798s、I57 2.51536/3.10700s（僅step含pin，不含audit；非受控全引擎測速）。
+同一I58歷史各延至30×1ms direct PASS，60逐步獨立收據核對exact，最大分母160/197bits，state max32078/59026 bytes、receipt max70959/206422 bytes，step累計7.00148/10.64981s，實際取消subunits=0；僅合成案例強制cap。30ms非持久重播或I57對照（對照10ms）；未測碳tag跨候選誤差、長期誤差預算、動態海岸/有限海域、真AMR/remap/subcycle、f4、新一秒或獨立環境。E017/E018/M0/M1 NOT_ADMITTED；I45原6.044779%/306證據與歷史FAIL保留，無拼接，未改門檻。下一步優先延長bounded候選並評估完整原始一秒、動量餘數與碳對照誤差、帳本重播成本，平行動態海域/有限庫存與濕異質AMR及M0/LC07；不重複已驗證短窗。無新唯一DB/私人封存。提示詞VALID，不改main、不刪、不付費。
+

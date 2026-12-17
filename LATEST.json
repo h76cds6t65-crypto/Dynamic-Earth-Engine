@@ -1,5 +1,164 @@
 {
   "m1_current_candidate": {
+    "i58_wip": {
+      "phase": "M1-I58",
+      "parent_phase": "M1-I57",
+      "parent_commit": "adc69255865a190fff22c1ae9b64ad5a89d8107e",
+      "status": "BOUNDED_SOLID_FEEDBACK_MOMENTUM_LATTICE_30MS_DIRECT_PASS_NOT_ADMITTED",
+      "report": "docs/m1_integration_i58_review.md",
+      "source": "I57 native coupled friction derivative, I56 proportional cap, frozen mixed_quantum_feedback_candidate.integer_proposals, I48 integer carbon; actual integer-ng solid transfers with bounded directed debt, signed extensive momentum truncation",
+      "original_v011_members": 170,
+      "i33_archive_members": 438,
+      "frozen_source_members": 380,
+      "i46_archive_members": 15,
+      "runtime": {
+        "python": "3.13.5",
+        "node": "22.16.0"
+      },
+      "precision": {
+        "solid_quantum_kg": 1e-12,
+        "subunits_per_ng": 4294967296,
+        "momentum_quantum_m4_per_s": 1e-15
+      },
+      "tests_passed": 2,
+      "test_seconds": 15.621,
+      "i57_regression_passed": 2,
+      "i57_regression_seconds": 11.914,
+      "random_cap_cases": 3000,
+      "random_receipt_modes": {
+        "feedback": 6764,
+        "floor_cap": 2236
+      },
+      "durable": {
+        "events_per_resolution": 3,
+        "tick_ns": 3000000,
+        "heads": [
+          "671dea7eb4994e3e3a3ea48ab69b12aa92bef85f5ee4908436a7ae9d4e7d5c20",
+          "c7d48fb36371f09f016c068fd6945677c2d67ed255414333fd79645e6f02115c"
+        ],
+        "inventory_residual_exact": 0,
+        "stale_rejections": 2,
+        "reopen_replay": "PASS"
+      },
+      "paired_10ms": {
+        "cells": [
+          39,
+          114
+        ],
+        "exact_bits": [
+          9523,
+          11145
+        ],
+        "bounded_bits": [
+          158,
+          197
+        ],
+        "exact_state_bytes": [
+          69071,
+          142691
+        ],
+        "bounded_state_bytes": [
+          24005,
+          45134
+        ],
+        "exact_receipt_bytes": [
+          188563,
+          410937
+        ],
+        "bounded_receipt_bytes": [
+          70056,
+          180142
+        ],
+        "exact_step_seconds": [
+          2.5153571479986567,
+          3.106999486998575
+        ],
+        "bounded_step_seconds": [
+          2.225930266001342,
+          2.97798057899945
+        ],
+        "max_abs_cell_units": [
+          "m3",
+          "m4/s",
+          "m4/s",
+          "kg",
+          "kg",
+          "m3",
+          "m"
+        ],
+        "max_abs_cell": [
+          [
+            5.356780699144384e-16,
+            7.80684188920106e-15,
+            7.672192274467364e-15,
+            2.0164514929670305e-12,
+            2.080043145594398e-12,
+            5.18846739244037e-16,
+            1.0430149447822177e-14
+          ],
+          [
+            4.991511939180122e-16,
+            6.753855899692222e-15,
+            6.587535241964044e-15,
+            2.6054592653174774e-12,
+            1.897109777541719e-12,
+            4.669782222702495e-16,
+            3.5314159716222175e-14
+          ]
+        ],
+        "max_abs_gross_step_kg": [
+          7.591261080517804e-12,
+          9.37611943958419e-12
+        ],
+        "exact_heads_match_I57": true
+      },
+      "direct_30ms": {
+        "steps": [
+          30,
+          30
+        ],
+        "max_bits": [
+          160,
+          197
+        ],
+        "max_state_bytes": [
+          32078,
+          59026
+        ],
+        "max_receipt_bytes": [
+          70959,
+          206422
+        ],
+        "step_seconds": [
+          7.001481365001382,
+          10.649806791001538
+        ],
+        "heads": [
+          "bb38da382b1581bf05aed0866a6c04dc977bf19f154bdcb9538949c089501a3d",
+          "f7d079f517346f9da64e4852edf1c642c540735090f831d2f5d862b760c8528a"
+        ],
+        "inventory_residual_exact": 0,
+        "receipt_audits": 60,
+        "cancelled_subunits": [
+          0,
+          0
+        ],
+        "durable_replay": "NOT_RUN_FOR_30MS"
+      },
+      "scope_limit": "Mixed rational water/geometry and integer-ng paid solid, not fully fixed precision or proof of denominator bound for arbitrary long evolution. Dry deposition may retain exact off-lattice stock. Numerical momentum truncation dissipative, explicitly audited, no feedback. Subunit quantization error per proposal <1/(NG*SUB) kg, carry cancellations recorded, long-run error budget unqualified. Paired same support 10ms diagnostic not independent continuum or formal resolution convergence. No full one-second, f4, dynamic sea, finite ocean, AMR/remap/subcycle, M0/LC07, independent hardware or controlled speedup. 30ms direct, 3ms durable. One stress test group only E/B; actual D/T audit.",
+      "evidence_blobs": {
+        "bounded.py": "840c6bf2b35b0374dd6df17d9c57a740c61896d0",
+        "test_bounded.py": "dc0d1b56a6a259708aa83fc0a679d8963d174299",
+        "compare.py": "14ceb0afdfb2707f27e47d50a77dfc43a6eeba15",
+        "test.log": "3ca553832bdff570397935cb3a0e4ef9c05be68b",
+        "compare.log": "36ff5538484960ffc0fc3d54df655ab7ee28744b",
+        "i57_regression.log": "3743122557cd0a2e07af165aaefbec2c223604fa"
+      },
+      "formal": "NOT_ADMITTED",
+      "private_archive": "NONE_NEW_REPRODUCIBLE_TEST",
+      "next": "Extend bounded candidate toward original one-second and controlled error budget (including momentum feedback and carbon comparisons), profile ledger replay and receipt cost; integrate dynamic ocean connectivity/finite stock and wet heterogeneous AMR without history splice. Keep I57 exact reference and existing I45 evidence. M0/LC07 remains.",
+      "prompt_validity": "VALID"
+    },
     "i57_wip": {
       "phase": "M1-I57",
       "parent_phase": "M1-I56",

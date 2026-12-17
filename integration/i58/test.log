@@ -1,0 +1,10 @@
+test_durable (__main__.Tests.test_durable) ... ok
+test_feedback (__main__.Tests.test_feedback) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 15.621s
+
+OK
+DURABLE 1 (3, 0, 3000000, '671dea7eb4994e3e3a3ea48ab69b12aa92bef85f5ee4908436a7ae9d4e7d5c20')
+DURABLE 2 (3, 0, 3000000, 'c7d48fb36371f09f016c068fd6945677c2d67ed255414333fd79645e6f02115c')
+CAPS {'feedback': 6764, 'floor_cap': 2236}
