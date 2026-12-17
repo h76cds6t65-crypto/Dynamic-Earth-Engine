@@ -1,5 +1,142 @@
 {
   "m1_current_candidate": {
+    "i59_wip": {
+      "phase": "M1-I59",
+      "parent_phase": "M1-I58",
+      "parent_commit": "cf26428d083989e5eccf989b9c3d746e8fe50fe9",
+      "status": "UNMODIFIED_I58_ATOMIC_BATCH_100MS_DURABLE_BOTH_REPLAY_PASS_NOT_ADMITTED",
+      "report": "docs/m1_integration_i59_review.md",
+      "source": "Unmodified I58 physical model; original r02_epoch_ledger.Ledger subclass atomic advance batches with original events and full opening replay",
+      "runtime": {
+        "python": "3.13.5",
+        "node": "22.16.0"
+      },
+      "original_v011_members": 170,
+      "i33_archive_members": 438,
+      "frozen_source_members": 380,
+      "i46_archive_members": 15,
+      "synthetic_tests": 3,
+      "test_seconds": 4.551,
+      "synthetic_model_calls": [
+        55,
+        10
+      ],
+      "negative_rejections": 8,
+      "crash_exit_codes": [
+        81,
+        82
+      ],
+      "actual": {
+        "cells": [
+          39,
+          114
+        ],
+        "events": [
+          100,
+          100
+        ],
+        "tick_ns": 100000000,
+        "batches": [
+          30,
+          70
+        ],
+        "receipt_audits": 200,
+        "inventory_residual_exact": 0,
+        "cancelled_subunits": [
+          0,
+          0
+        ],
+        "max_bits": [
+          160,
+          197
+        ],
+        "max_state_bytes": [
+          68563,
+          123840
+        ],
+        "max_receipt_bytes": [
+          74236,
+          206422
+        ],
+        "batch_seconds": [
+          [
+            11.202777636999599,
+            35.097968853000566
+          ],
+          [
+            14.047562342000674,
+            86.67080616699968
+          ]
+        ],
+        "original_replay_seconds": [
+          68.43928350199985,
+          70.01748615700035
+        ],
+        "db_bytes": [
+          11554816,
+          26419200
+        ],
+        "heads": [
+          "7ad738ed2594e5c2bd545954905e2d35832b9f500fdd87fc56f5b338b84cdc5b",
+          "a894cceb8600d664c4d062a7c96aab57417fe52f7238755d59b558256350737b"
+        ],
+        "state_pins": [
+          "c9a28101260ec73c3d7ac921a9967aa17560791f57a0cab45505e0ec310e3004",
+          "f9dd0cf60268fbb020ad157ee85cdcff299df7f1b3a3eb8265812ac83fb7432b"
+        ],
+        "i58_3ms_event_head_exact": true,
+        "i58_30ms_state_pin_exact": true
+      },
+      "carbon_10ms": {
+        "max_per_cell_bed_suspension_export_ng": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            3,
+            1,
+            1
+          ]
+        ],
+        "max_l1_bed_suspension_ng": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "reference_i57_historical_heads_exact": true
+      },
+      "private_archive": {
+        "name": "M1_I59_100ms_CANDIDATE.zip",
+        "bytes": 8318938,
+        "sha256": "b82c8d152b95aaf64ef54aae715399a1ea1dda482e223455464bfbb491b3093b",
+        "payload_count": 9,
+        "internal_manifest_sha256": "cca6a08e0c394773736c5b684730698962677aa0b6888818c3ae39a022ab3e07",
+        "tag": "engine-m1-i59-backup",
+        "status": "PENDING_TRANSFER",
+        "local_restore": "SHA CRC exact member set DB integrity FK final head PASS; full physics replay performed on original same-byte DB before archive, restored copy bytes/schema/head only"
+      },
+      "evidence_blobs": {
+        "batch_ledger.py": "03f194735b2ad1528e620b8069d10d53069cfeca",
+        "window.py": "a37e29246cca363890e5d3105447167cdc25825e",
+        "test_batch.py": "3b7e2adbcc2c77b9787d7a4c0fd6eada04cc65d2",
+        "test.log": "92a3a24b35a10c07f20ec1d57879d15a9af58743",
+        "verify_checkpoint.py": "8a5770b95c895ff371f8327496e7144331123691",
+        "restore.log": "0f7f3f667307989fcb412a9468810107523997cf",
+        "f1.log": "55904df1aa62e6fa99d58718f857e3fbc83810b7",
+        "f2.log": "ee530868c6aab40d546e2daf55c5609faba771d1"
+      },
+      "scope_limit": "No physics changes. Full history replay retained per batch, no cross-batch trusted caching. Synthetic crash test not physical-world power failure. Parallel run wall timings not controlled speed comparison. 100ms durable on f1/f2 only, exact reference comparison carbon 10ms only. No f4, one-second, dynamic sea, finite ocean, AMR/reflux, momentum carry, independent hardware, M0/LC07 or formal admission.",
+      "formal": "NOT_ADMITTED",
+      "next": "Use preserved I59 candidate and original I58 physics; prioritize f4 genesis and convergence definition, original one-second where feasible, bounded storage and replay costs; dynamic sea and finite stock, wet heterogeneous AMR, M0/LC07. No history splice. Dots archive transfer and independent replay.",
+      "prompt_validity": "VALID"
+    },
     "i58_wip": {
       "phase": "M1-I58",
       "parent_phase": "M1-I57",

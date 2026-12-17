@@ -1,0 +1,11 @@
+test_equivalence (__main__.Tests.test_equivalence) ... ok
+test_process_exit (__main__.Tests.test_process_exit) ... ok
+test_rollback (__main__.Tests.test_rollback) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.551s
+
+OK
+CALLS 55 10 HEAD (10, 0, 10000000, '8179364b4fc8ede0dd7ca0aa925f912716857ac65e8db9065c6e6176b40c3b55')
+CRASH 81 82 RECOVERED (3, 0, 3000000, '87064fe95866636e4e84b1f3c9c7868c36864703d0675643b5a0f2e89598a08c')
+REJECTIONS 8
