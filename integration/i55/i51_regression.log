@@ -1,0 +1,12 @@
+test_actual_surface (__main__.Tests.test_actual_surface) ... ok
+test_halfstep_screen (__main__.Tests.test_halfstep_screen) ... ok
+test_reject (__main__.Tests.test_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.396s
+
+OK
+ACTUAL 1 39 48 48 976793377 748208675 0.1048205117303079 (3, 0, 3000000, 'e0b768fe2a09ee75abfc38aa639098e8ddf955e55d6b4189a3d0d9a0f706e7a9')
+ACTUAL 2 114 24 24 226778466 174666058 0.16324366943240154 (3, 0, 3000000, '3904200c026e624eead3bd9b1da8a46ac28d25a45bbc77455deb38a36c1d22c6')
+HALFSTEP 1 [1.1580608125821399e-05, 0.00012666696217414117, 6.57737594432928e-09]
+HALFSTEP 2 [1.5829139011846132e-05, 0.00029444043761316476, 1.8346688563345705e-09]

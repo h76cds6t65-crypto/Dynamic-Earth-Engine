@@ -1,5 +1,98 @@
 {
   "m1_current_candidate": {
+    "i55_wip": {
+      "phase": "M1-I55",
+      "parent_phase": "M1-I54",
+      "parent_commit": "55e491f0ed8b1e2073153b6f660327abfa5d5f02",
+      "status": "LOCAL_LAYERED_EROSION_DEPOSITION_PORE_COMMON_COAST_CANDIDATE_PASS_NOT_ADMITTED",
+      "report": "docs/m1_integration_i55_review.md",
+      "source": "I51 support and hydraulic FV; pinned native M268 E/D law; I48 integer carbon stage; exact rational layer/pore update",
+      "original_v011_members": 170,
+      "frozen_source_members": 380,
+      "i33_archive_members": 438,
+      "i46_archive_members": 15,
+      "runtime": {
+        "python": "3.13.5",
+        "node": "22.16.0"
+      },
+      "tests_passed_per_run": 4,
+      "test_seconds": [
+        7.239,
+        5.91
+      ],
+      "repeat_physics_lines_exact": true,
+      "i51_regression_passed": 3,
+      "i51_regression_seconds": 2.396,
+      "actual": {
+        "cells": [
+          39,
+          114
+        ],
+        "events_per_resolution": 2,
+        "relative_tick_ns": 2000000,
+        "mixed_nonzero": [
+          32,
+          16
+        ],
+        "nonzero_bed_change_cell_steps": [
+          16,
+          24
+        ],
+        "eroded_kg": [
+          0.12345394968961218,
+          0.09640272754409183
+        ],
+        "deposited_kg": [
+          0.00004105152432713769,
+          0.00001773089978286116
+        ],
+        "pore_release_m3": [
+          0.000030562160161936403,
+          0.000023868972267250633
+        ],
+        "pore_fill_m3": [
+          1.5566037735849056e-16,
+          4.2466981132075474e-14
+        ],
+        "cfl": [
+          0.10481600680000573,
+          0.1630573899147504
+        ],
+        "heads": [
+          "67d63e073407d97fb1b14c32d82a3998c2c410853554547157007fe415f45490",
+          "db266cdbad7692cc67dac371fbfdb5aa5a08fd1d0eaf4dbd3fdcc8c6dd96804e"
+        ],
+        "inventory_residual_exact": 0,
+        "momentum_ledger_exact": true,
+        "stale_and_overlong_rejections": 8
+      },
+      "synthetic_finite_fill_m3": 0.000998160417073729,
+      "native_ed_comparison": {
+        "rows": [
+          44,
+          176
+        ],
+        "max_absolute_kg": [
+          2.0816681711721685e-17,
+          1.734723475976807e-18
+        ],
+        "relative_tolerance": 1e-12,
+        "absolute_tolerance_kg": 1e-18
+      },
+      "scope_limit": "Transport-first donor split instead of native simultaneous proportional D/T/B/E. No B, friction, dynamic sea topology (reject on change), finite ocean, packet-specific carbon, AMR/remap/subcycle, f4, independent physical reference, new one-second or M0/LC07 run. Not native integer water/solid authority.",
+      "evidence_blobs": {
+        "layered.py": "55fba85e69bd6d87d9c382e4da1e0f686eca447f",
+        "native_local.cjs": "a97078acd4f605197ed894d3ae7e07c229a10466",
+        "test_layered.py": "112b40d28db268a06ff8d49fbd9252cb1d153753",
+        "test2.log": "08ec5ffbc6bfa41fd17d80f9eba7563d745d2abb",
+        "repeat.log": "bae73b2d2e4acb435a173ba36485066c819219e9",
+        "i51_regression.log": "936405247ca03075b610324c98d05bf121e4897d"
+      },
+      "formal": "NOT_ADMITTED",
+      "private_archive": "NONE_NEW_REPRODUCIBLE_TEST",
+      "next": "Add native B demand on real shared polygon faces with E/B same active opening donor and D/T same suspension opening donor; preserve layer/pore receipts and physical reference. Then friction, dynamic coast/finite sea, wet heterogeneous conservative remap/time subcycle and M0 gates. Do not repeat I55 short runs absent changes.",
+      "prompt_validity": "VALID"
+    },
     "i54_wip": {
       "phase": "M1-I54",
       "parent_phase": "M1-I53",

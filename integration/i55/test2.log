@@ -1,0 +1,14 @@
+test_actual (__main__.Tests.test_actual) ... ok
+test_finite_pore_fill (__main__.Tests.test_finite_pore_fill) ... ok
+test_layer_budget (__main__.Tests.test_layer_budget) ... ok
+test_native_demands (__main__.Tests.test_native_demands) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 7.239s
+
+OK
+ACTUAL 1 39 32 16 [0.12345394968961218, 4.105152432713769e-05, 3.0562160161936403e-05, 1.5566037735849056e-16] 0.10481600680000573 (2, 0, 2000000, '67d63e073407d97fb1b14c32d82a3998c2c410853554547157007fe415f45490')
+ACTUAL 2 114 16 24 [0.09640272754409183, 1.773089978286116e-05, 2.3868972267250633e-05, 4.2466981132075474e-14] 0.1630573899147504 (2, 0, 2000000, 'db266cdbad7692cc67dac371fbfdb5aa5a08fd1d0eaf4dbd3fdcc8c6dd96804e')
+FINITE_FILL 0.000998160417073729
+NATIVE_DEMAND 1 44 2.0816681711721685e-17
+NATIVE_DEMAND 2 176 1.734723475976807e-18
