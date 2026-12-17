@@ -1,5 +1,40 @@
 {
   "m1_current_candidate": {
+    "i47_wip": {
+      "phase": "M1-I47",
+      "status": "LOCAL_INTEGER_SOLID_REMAP_INTERFACE_PASS_NOT_ADMITTED",
+      "commit": "1c57536af9e801a37ca0103b544d38d0d9e51a4f",
+      "report": "docs/m1_integration_i47_review.md",
+      "parent_phase": "M1-I46",
+      "scope": "R02 actual no-edit physical remap, integer solid carbon only; not native I32 AMR or evolved remap",
+      "cells": [
+        15,
+        22,
+        15
+      ],
+      "epochs": [
+        0,
+        1,
+        2
+      ],
+      "tick_ns": 0,
+      "carbon_ng": 2357142857130,
+      "residual_ng": 0,
+      "tests_passed": 3,
+      "repeat_runs": 2,
+      "random_cases": 3000,
+      "seed": 47,
+      "capacity_rejection": "PASS",
+      "source_blob": "a3f49397d74a0ba8658dbeab6689689cf1c9c995",
+      "test_blob": "e3c125df26a7f2961ebedc5b6f8b4bc7c3f462c6",
+      "frozen_payloads_verified": 516,
+      "original_v011": "CRC/170 SHA PASS",
+      "previous_backup": "I46 PENDING_TRANSFER; local archive exact",
+      "private_archive": "NONE_NEW_PUBLIC_CODE_ONLY",
+      "formal": "NOT_ADMITTED",
+      "next": "One R02 advance/remap persisted event ledger; coastal support/units mapping, E018 synchronization and M0/LC07.",
+      "prompt_validity": "VALID"
+    },
     "i46_wip": {
       "phase": "M1-I46",
       "status": "LOCAL_SOLID_CARBON_RECEIPT_INTEGRATION_PASS_NOT_ADMITTED",

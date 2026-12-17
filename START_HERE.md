@@ -1,5 +1,10 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-17｜M1-I47 R02實際remap整數固態碳接口（非正式准入）
+報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/1c57536af9e801a37ca0103b544d38d0d9e51a4f/docs/m1_integration_i47_review.md 。中斷恢復：I46程式/報告/三交接及私人索引已保存；I46 ZIP/外清冊本地SHA、15 payload/CRC/exact coverage PASS，私人PENDING_TRANSFER（Release未見）；I36 516成員及3 DB SHA/integrity/FK PASS，原v0.11 CRC/170 SHA PASS，重用恢復點。I45 Dots匹配運行環境306/306 PASS沿用，Node24失敗保留；非獨立求解器/硬體證明，Dot獨立證據bundle遠端未見。
+I47實際重用R02 MorphModel remap/groups/take，kg精確分數→ng，固態碳整數分配，每父網格/每池守恆、穩定餘數、子格容量約束、失敗不改原輸入。15→22→15格實際細化粗化、物理收據與原模型一致、時間0不變/epoch0→1→2、無演化roundtrip物理及碳完全恢復，碳2357142857130ng、殘差0。3 tests兩次PASS（0.825/0.762s，3000 random seed47）；拒絕stale/負碳/實際1ng分至8個不足1ng容量子格，未降低門檻。公開source/test blob與本地一致。不是I32原生AMR，不含細化後演化、持久remap事件、整數碳動態輸運、溶解/孔隙碳、E018或正式驗收；無新DB/私人封存；I46尚須Dots傳輸。E017/E018/M0/M1 NOT_ADMITTED，歷史FAIL/NOT_RUN、M34/I27不變。下一步接入同一R02演化及remap持久帳本，明確海岸support/units轉換，再E018與M0/LC07。不改main、不刪、不付費。提示詞VALID。
+
+
 ## 2026-12-17｜M1-I46 固態碳收據集中整合（非正式准入）
 報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/652b0fdc4687ad8d03e4e232a87e7aed9bb826ec/docs/m1_integration_i46_review.md 。程式/測試/環境診斷提交553cb356d6b966fc547855333aaaf8f79a97a816，三blob與本地實測一致。I45 Dots VERIFIED_RESTORE，原v0.11 VERIFIED_REMOTE_BYTES；GPT本地13 ZIP及I45外清冊size/SHA/CRC/exact coverage/all member SHA PASS，重用I36非fresh delta重建，516成員及三DB SHA/integrity/FK前後一致；原v0.11 CRC/170 SHA PASS，直接私人Release下載NOT_RUN。
 Dots獨立工作區不同Node24.24.0/Python3.12.16初始收據FAIL，首不一致6/4/4，持久5/3/3；空目錄匹配Node22.16.0/Python3.13.5/SQLite3.46.1重新實跑102/102/102（共306筆、1s各），三最終證明/state/chain與I45 pins一致、水固體殘差0ng、6.0447790169429215% strict shrink PASS。交叉版本首失敗控制：Node22+Python3.12 3/3 exact；Node24+Python3.13 3/3 mismatch，差異隨Node版本於此控制成立，非普遍可攜性。PASS_SEPARATE_EXECUTION_ENVIRONMENT（Dots索引證據，GPT未下載新原始證明/日誌、未核實底層硬體；非獨立求解器）。新Dot證據bundle 1006044 bytes SHA42860818db43790430aaf1f7e196a05ab421d862a502f68d3e079a62ad7c5ebc，21 payload，遠端Release保存待核。
