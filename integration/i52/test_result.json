@@ -1,0 +1,87 @@
+{
+  "fresh_processes": 2,
+  "negative": [
+    {
+      "reason": "MISSING_PINNED_SOURCE:positive/src/m0_v19.py",
+      "repair": "restore exact pinned source from preserved archive",
+      "status": "BLOCKED"
+    },
+    {
+      "reason": "MISMATCH_PINNED_SOURCE:positive/src/m0_v19.py",
+      "repair": "restore exact pinned source from preserved archive",
+      "status": "BLOCKED"
+    },
+    {
+      "reason": "UNEXPECTED_SOURCE_INVENTORY",
+      "repair": "restore exact pinned source from preserved archive",
+      "status": "BLOCKED"
+    }
+  ],
+  "positive": [
+    {
+      "crash_codes": [
+        81,
+        82,
+        83
+      ],
+      "db_bytes": 217088,
+      "fingerprints": {
+        "checkpoints": "ec5b16de19c2e77221e20d433dc2b7b9d94c58a49839f34502f4cb8ad6eac072",
+        "journal": "520e0b6751e6655b10d34a906c286c2ed7ef166c87c7c7c72b4c79b13e392751",
+        "outbox": "7b228a7ff23a2ea0371ba0780721ad97cd2dbbd9563ec0717f7d6af81dcb8be1",
+        "state": "2bfb16072dd98d10c43815d913856574bf42242cb5825a5f5fe04e8fafa5dfce"
+      },
+      "formal": "NOT_ADMITTED",
+      "limits": {
+        "address_space_bytes": 268435456,
+        "cpu_seconds_per_process": 15
+      },
+      "model": "schema19-natural-lc07",
+      "network": "PYTHON_SOCKET_AUDIT_GUARD_NOT_OS_SANDBOX",
+      "python": "3.13.5",
+      "receiver_events": 2,
+      "recovery": "EXACT_LOGICAL",
+      "rss_kib": 21928,
+      "solid_residual_ng": 0,
+      "sqlite": "3.46.1",
+      "status": "PASS_BOUNDED_LOCAL",
+      "tick_ns": 1000000,
+      "version": 2,
+      "wall_seconds": 0.7113655219999373,
+      "water_residual_ng": 0
+    },
+    {
+      "crash_codes": [
+        81,
+        82,
+        83
+      ],
+      "db_bytes": 217088,
+      "fingerprints": {
+        "checkpoints": "ec5b16de19c2e77221e20d433dc2b7b9d94c58a49839f34502f4cb8ad6eac072",
+        "journal": "520e0b6751e6655b10d34a906c286c2ed7ef166c87c7c7c72b4c79b13e392751",
+        "outbox": "7b228a7ff23a2ea0371ba0780721ad97cd2dbbd9563ec0717f7d6af81dcb8be1",
+        "state": "2bfb16072dd98d10c43815d913856574bf42242cb5825a5f5fe04e8fafa5dfce"
+      },
+      "formal": "NOT_ADMITTED",
+      "limits": {
+        "address_space_bytes": 268435456,
+        "cpu_seconds_per_process": 15
+      },
+      "model": "schema19-natural-lc07",
+      "network": "PYTHON_SOCKET_AUDIT_GUARD_NOT_OS_SANDBOX",
+      "python": "3.13.5",
+      "receiver_events": 2,
+      "recovery": "EXACT_LOGICAL",
+      "rss_kib": 21932,
+      "solid_residual_ng": 0,
+      "sqlite": "3.46.1",
+      "status": "PASS_BOUNDED_LOCAL",
+      "tick_ns": 1000000,
+      "version": 2,
+      "wall_seconds": 0.6678947809999727,
+      "water_residual_ng": 0
+    }
+  ],
+  "secret_canary": "PASS"
+}

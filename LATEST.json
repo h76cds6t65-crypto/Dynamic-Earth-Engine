@@ -1,5 +1,46 @@
 {
   "m1_current_candidate": {
+    "i52_wip": {
+      "phase": "M1-I52",
+      "parent_phase": "M1-I51",
+      "status": "LOCAL_LC07_BOUNDED_CLEAN_RECOVERY_PASS_NOT_ADMITTED",
+      "parent_commit": "a8e727430d5b0e9a76ea0381fcc460c5136c1e56",
+      "report": "docs/m1_integration_i52_review.md",
+      "source_blob": "6b417c2b28657b1981c786a1674eb792d7fd44cd",
+      "test_blob": "9cb582cc19c2a71fdb988f7526ae945de3376fff",
+      "result_blob": "c34311b7b66f62d407cab46f046b1e9347af2336",
+      "fresh_i36_recovery_members": [
+        469,
+        491,
+        516
+      ],
+      "i46_local_replay_commands": [
+        7,
+        5
+      ],
+      "lc07_positive_fresh_processes": 2,
+      "lc07_negative_controls": 3,
+      "crash_codes": [
+        81,
+        82,
+        83
+      ],
+      "tick_ns": 1000000,
+      "water_solid_residual_ng": 0,
+      "wall_seconds": [
+        0.7113655219999373,
+        0.6678947809999727
+      ],
+      "parent_rss_kib": [
+        21928,
+        21932
+      ],
+      "formal": "NOT_ADMITTED",
+      "scope": "Schema19 natural candidate; no I51 physics changes or OS network isolation, no new cross-resolution claim",
+      "private_archive": "NONE_NEW_REPRODUCIBLE_PUBLIC_TEST",
+      "next": "Resolve I51 source lineage via pinned commit/blobs; native layered local sources and donor receipts, dynamic bed, remap/subcycle; LC07 real offline hardware/independent execution and M0 remaining gates.",
+      "prompt_validity": "VALID"
+    },
     "i51_wip": {
       "phase": "M1-I51",
       "status": "LOCAL_ACTUAL_MIXED_COAST_SURFACE_PASS_FULL_ACTIVATION_BLOCKED",
