@@ -1,5 +1,67 @@
 {
   "m1_current_candidate": {
+    "i51_wip": {
+      "phase": "M1-I51",
+      "status": "LOCAL_ACTUAL_MIXED_COAST_SURFACE_PASS_FULL_ACTIVATION_BLOCKED",
+      "commit": "b904f4a9e690d2d30f2274fbc75969baf9c42f88",
+      "report": "docs/m1_integration_i51_review.md",
+      "parent_phase": "M1-I50",
+      "cells": [
+        39,
+        114
+      ],
+      "relative_tick_ns": 3000000,
+      "events_per_resolution": 3,
+      "mixed_nonzero_water_faces": [
+        48,
+        24
+      ],
+      "internal_child_nonzero_water_faces": [
+        48,
+        24
+      ],
+      "gross_carbon_ng": [
+        976793377,
+        226778466
+      ],
+      "carbon_export_ng": [
+        748208675,
+        174666058
+      ],
+      "max_cfl": [
+        0.1048205117303079,
+        0.16324366943240154
+      ],
+      "heads": [
+        "e0b768fe2a09ee75abfc38aa639098e8ddf955e55d6b4189a3d0d9a0f706e7a9",
+        "3904200c026e624eead3bd9b1da8a46ac28d25a45bbc77455deb38a36c1d22c6"
+      ],
+      "balance_residuals": 0,
+      "local_reference_normalized_l1": [
+        [
+          0.000011580608125821399,
+          0.00012666696217414117,
+          6.57737594432928e-9
+        ],
+        [
+          0.000015829139011846132,
+          0.00029444043761316476,
+          1.8346688563345705e-9
+        ]
+      ],
+      "local_screen": 0.01,
+      "tests_passed": 3,
+      "i50_regression": 3,
+      "source_blob": "bb681a27e5c3a01384b56f1c133fd979dee7edc9",
+      "test_blob": "16dd1bc5afd1767eec37530159f0b5e52ba7c947",
+      "scope": "Actual mixed surface transport from independent I46 snapshot genesis; fixed bed/pore/sea; not dynamic layered native AMR",
+      "activation": "BLOCKED_NATIVE_OPEN_LAYERED_FULL_PHYSICS",
+      "private_archive": "NONE_NEW_REPRODUCIBLE_TEST_DB_FROM_PRESERVED_I46",
+      "previous_backup": "I46 VERIFIED_RESTORE; I45 independent evidence remote metadata exact",
+      "formal": "NOT_ADMITTED",
+      "next": "Native layered local source and donor receipts, dynamic bed, remap/subcycle and M0/LC07; no repeated fixed-bed micro-windows.",
+      "prompt_validity": "VALID"
+    },
     "i50_wip": {
       "phase": "M1-I50",
       "status": "LOCAL_COAST_R02_SUPPORT_RECEIPT_ADAPTER_PASS_ACTIVATION_BLOCKED",
