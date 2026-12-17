@@ -1,5 +1,40 @@
 {
   "m1_current_candidate": {
+    "i53_wip": {
+      "phase": "M1-I53",
+      "parent_phase": "M1-I52",
+      "parent_commit": "65ec84a6db27aa570520d22878d28682f718a156",
+      "status": "SOURCE_LINEAGE_RECONNECTED_I47_STAGED_REGRESSION_PASS_I51_EXECUTION_PENDING",
+      "historical_code_commit": "b904f4a9e690d2d30f2274fbc75969baf9c42f88",
+      "historical_tree": "9f1d4e6944ff9037bc7eade519e6d4c1d8a6779f",
+      "restored_program_test_evidence_paths": 17,
+      "restored_review_paths": 6,
+      "base_source_members": 380,
+      "local_stage_through": 47,
+      "local_staged_public_blobs": 5,
+      "local_i46_selected_members": 5,
+      "local_regression_tests": 3,
+      "local_random_cases": 3000,
+      "negative_controls": 3,
+      "remap_cells": [
+        15,
+        22,
+        15
+      ],
+      "carbon_ng": 2357142857130,
+      "carbon_residual_ng": 0,
+      "local_regression_seconds": 0.755,
+      "local_stage_and_tests_seconds": 3.396077588999958,
+      "source_blob": "40281cac5ba660bf86da33a308275063887bf40f",
+      "test_blob": "c1cd3906d908d37d4c4ed111c84600480fe2f47e",
+      "result_blob": "871813f5ef15adb7988269b3ffd36d769a896479",
+      "report": "docs/m1_integration_i53_review.md",
+      "full_i51_stage_and_physics": "NOT_RUN",
+      "formal": "NOT_ADMITTED",
+      "private_archive": "NONE_NEW_REPRODUCIBLE_SOURCE_STAGE",
+      "next": "Run all restored I48-I51 candidates using pinned staging and matching runtimes; then native layered local source/donor receipts and dynamic bed, M0/LC07 remaining gates. No repeated fixed-bed short-window research.",
+      "prompt_validity": "VALID"
+    },
     "i52_wip": {
       "phase": "M1-I52",
       "parent_phase": "M1-I51",

@@ -1670,3 +1670,10 @@ f1 39格、f2 114格，各3筆×1ms實際物理；非零混合面水48/24、同�
 LC07 實際重用 schema19 World/Inbox/recover_copy/core_recovery_audit 及 road_natural；初始舊 SOURCE_MANIFEST 核對拒絕（3 檔與封存不同），改用獨立釘選 I36 最終清冊之完整 positive 380 成員，不改凍結來源。兩份乾淨來源副本、隔離 Python -I -S -B、256MiB 位址空間/15s CPU 每程序、socket audit guard（非 OS 斷網），各執行海面命令與 1ms 演化。提交前/提交後/接收後未 ack 三次真實子程序退出81/82/83；rollback、重送、stale拒絕、checkpoint、outbox exactly-once 接收及邏輯恢復 exact；兩次四指紋相同，水/固體0ng，2接收事件。兩次 wall 0.7114/0.6679s，父程序 RSS 21928/21932 KiB，非全引擎測速。三負控制 missing/tampered/unexpected 均拒絕，合成 secret canary 未出現在輸出。source/test/result blob 與本地 git hash exact。
 I51 source/report branch path 404、handoff tree 未列 integration；可由已記錄 I51 commit/file blob 查到部分來源，須先核對完整依賴，未修改 I51 物理。LC07 真實斷網低配設備、獨立環境、正式安裝/全部 M0 條件 NOT_RUN；E017/E018/M0/M1 NOT_ADMITTED，M34/I27/歷史 FAIL 與原 10% 不變。無新唯一DB/私人封存。下一步核對 I51 完整來源鏈後接原生分層局部源項/供體收據、動床、remap/subcycle；並推進 M0/LC07 剩餘前置。提示詞 VALID，不改 main、不刪、不付費。
 
+
+
+## 2026-12-17｜M1-I53 歷史候選來源接回與可重現組裝（非正式准入）
+報告 docs/m1_integration_i53_review.md。I52 handoff 起點 65ec84a6db27aa570520d22878d28682f718a156；I51 歷史程式提交 b904f4a9e690d2d30f2274fbc75969baf9c42f88 的 tree 完整，與原 handoff 交接樹分離。原樣接回 I46–I51 17 程式/測試/結果及 6 報告，共23既有 blobs，不覆寫任何既有相異路徑，不改 main 或歷史 dev。I52 內容及既有政策保留。
+本輪實際核對 v0.11 170 SHA/CRC；I33 archive SHA/CRC/438 payload exact，I34–I36 archive CRC/35+24+27 payload exact且無 positive/ 修改，抽取380凍結來源；不是 fresh I36 DB 增量重建。I46 archive CRC/15 payload、兩 DB SHA/integrity/FK PASS，I46三公開程式blob與封存 exact，實際 check_sources PASS。遠端 I46 Dots VERIFIED_RESTORE、I45 獨立證據、原v0.11附件metadata exact，GPT私人遠端二進位回讀 NOT_RUN。公開 dev 與凍結 source 仍有不同 blobs，不替換核心。
+新 integration/i53/prepare.py 對 I46–I51 共17 public blobs釘選、驗證封存及選取成員、拒絕相異來源與既有目的目錄，將 base/positive、overlay、i46/candidate 分開 staged；須使用獨立無並行寫入的目的目錄。實際本地組裝 through47（5 public blobs、380來源、5 I46選取成員）PASS，原封存SHA不變。I47 原版程式及測試本地git blob exact，3/3回歸（3000 seed47）在 staged 環境實跑，15→22→15格，碳2357142857130ng、殘差0ng；負向缺件/篡改/已存在目的地均拒絕。正式 test_prepare.py raw 3.3961s，物理測試0.755s，非對照加速。I48–I51 完整本地組裝/演化、原生分層動床、新一秒/新LC07 NOT_RUN；本輪只解除來源交接阻礙，不改物理係數、正式准入或歷史FAIL，E017/E018/M0/M1 NOT_ADMITTED。無新唯一DB/私人封存。下一步用匹配環境完整組裝及回歸 I48–I51，再接原生分層源項/供體收據、動床與 M0/LC07。提示詞VALID，不刪、不付費。
+

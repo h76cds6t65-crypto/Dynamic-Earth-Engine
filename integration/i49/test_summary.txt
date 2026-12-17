@@ -1,0 +1,12 @@
+test_persistent_ratio2 (__main__.SubcycleTests.test_persistent_ratio2) ... ok
+test_ratio1_reference (__main__.SubcycleTests.test_ratio1_reference) ... ok
+test_reference_screen (__main__.SubcycleTests.test_reference_screen) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 26.860s
+
+OK
+RATIO2 15 14 12708470 0.005940476156951013 2357142857130 (2, 0, 1000000, '0a5d0be009d68e518b1e002a03f70b5b216e9cdefdc8421cdce41681b4c8068e')
+REFERENCE_SCREEN [[1.9628449556603523e-07, 1.0811363670434998e-07, 5.194615726269064e-10, 9.263545280505298e-13, 3.77660606062666e-09], [1.5605644791677048e-07, 8.603336534482204e-08, 5.194597491917741e-10, 9.26351276323202e-13, 3.1096969697139317e-09]]
+Separate mixed carbon actual 15 963458
+I48 regression 3 PASS 3.574s; CLOSED_LOOP [15, 22, 22, 15, 15] paid_ng [1071306, 0, 1072268, 0, 1071812] total_ng 2321428571422 head (5, 2, 1500000, '961561043f041ea406dc35a30e7a988dab4fddbad402e55c7a80908596c3346d')

@@ -1,0 +1,8 @@
+test_geometry ... ok
+test_no_silent_native_activation ... ok
+test_projection_and_actual_receipts ... ok
+Ran 3 tests in 0.337s
+OK
+NEW_ACTUAL 2000000 375 6
+ARCHIVED: factor1 7 events, 50 microsteps,39 projected cells,60 native faces,3000 water face receipts,388 nonzero split-face water,60 nonzero carbon face payments,875 scalar checks,carbon export1628329551ng,solid export23261850840ng.
+factor2 5 events,30 microsteps,114 projected cells,220 native faces,6600 water face receipts,118 nonzero split-face water,103 nonzero carbon face payments,2500 scalar checks,carbon export216117644ng,solid export9414386284ng.
