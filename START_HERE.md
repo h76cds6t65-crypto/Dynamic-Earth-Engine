@@ -1,5 +1,12 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-17｜M1-I45 三解析度完整本地物理重播306/306（非正式准入）
+報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/1983ccaa65af5471f3adbf12fc45bb07ef089bd5/docs/m1_integration_i45_review.md 。I44 Dots VERIFIED_RESTORE，兩遠端附件size/digest exact；原v0.11完整ZIP Dots priority VERIFIED_REMOTE_BYTES（遠端回讀/171 entries/170 SHA PASS），GPT metadata exact、本地CRC/170 SHA PASS、直接遠端二進位下載NOT_RUN。十二ZIP I33–I44及I44外清冊size/SHA/CRC/精確成員集合/全部payload SHA PASS；重用前輪I36（非fresh delta重建），516 payload前後一致、三DB SHA/integrity/FK PASS。首次相對路徑查找I43失敗，修正後通過。
+同I32/I37 runner，粗中102/102不重算，細90→102（880→1000ms），新增12筆實際完整收據/chain/outbox/checkpoint/final state吻合，合306/306、剩0。單一300s預算批次286.684278103s正常exit0，初始工具wrapper逾時但唯一worker持續完成；無可比測速。I37–I44歷史前綴exact，粗中證明byte不變，三factor budget0 PASS（零新物理），4項positive packet回歸（含3000 random）PASS。
+本地完整重播PASS；三factor final state/chain exact，水/固體殘差均0ng；重播最終exports ng 2638658845511770/3409793306406027/3629168523823614，gap 771134460894257→219375217417587，relative6.0447790169429215%，strict shrink及10% PASS。CI/full suite/獨立host NOT_RUN，E017/E018/M0/M1 NOT_ADMITTED，歷史15.7249046% FAIL、M34 formal/I27 selected29/29及E299 BLOCKED保留。無新核心或正式啟用。
+I45 evidence ZIP 1006711 bytes SHA aedfd2d40bbb53cddc9588415887162eff87f1bf3b082b835f759dfc41ff0578，13 payload CRC/SHA/coverage PASS，內清冊SHA 5ea12e88b42e11d71380101e3acc4b9d72298b2f93e2bd17fe8d89ab2cd56706；外清冊6395 bytes SHA 5088a32d692919d5887597344b6abee5e073b0f47d60ee2b3ba2a38e98cdec12。新ZIP解壓read-only final audit byte exact。I33–I36世界/I37–I44歷史依賴，無DB delta/分卷，PENDING_TRANSFER。下一步停止本地續算，獨立host空證明目錄從genesis實跑並行M0/LC07及E017/E018既有候選集中整合。不刪資料/付費/改main。提示詞VALID。
+
+
 ## 2026-12-17｜M1-I44 細網格物理重播880ms（非正式准入）
 報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/585869db1ebe755448ad5f5fbd335524fc67140e/docs/m1_integration_i44_review.md 。I43 Dots VERIFIED_RESTORE，兩遠端附件size/digest exact；原v0.11完整ZIP遠端Release metadata exact，原始索引仍待回讀確認；GPT直接遠端二進位下載NOT_RUN。GPT本地十一ZIP及I43外清冊size/SHA/CRC/精確成員集合/全部payload SHA通過；重用前輪恢復的I36（非本輪fresh delta重建），516 payload前後完全一致、三DB SHA/integrity/FK PASS；原始v0.11 CRC/170 SHA PASS。
 同I32/I37 runner，粗中102/102不重算，細86→90（840→880ms），新增4筆實際完整收據/chain/outbox/checkpoint吻合，合294/306，剩12筆。首次12s預算僅前置（14.174841171s），55s預算工具逾時持久87、budget0驗證後兩批18s預算正常完成88/89（30.732621346及29.952223121s），下一批逾時持久90；兩正常正向批共60.684844467s，不含逾時與零命令批次，非測速。I37–I43前綴exact，粗中證明byte不變；三factor budget0及新ZIP解出後重核PASS，零新物理。無新核心/啟用/實測加速，原I36 forward gate6.0447790169429215%及strict shrink true沿用；CI/獨立host/full suite NOT_RUN，E017/E018/M0/M1 NOT_ADMITTED，M34 formal/I27 selected29/29、歷史15.7249046% FAIL及E299 BLOCKED保留。

@@ -1,5 +1,119 @@
 {
   "m1_current_candidate": {
+    "i45_wip": {
+      "phase": "M1-I45",
+      "status": "FULL_LOCAL_GENESIS_REPLAY_PASS_NOT_ADMITTED",
+      "commit": "1983ccaa65af5471f3adbf12fc45bb07ef089bd5",
+      "report": "docs/m1_integration_i45_review.md",
+      "physics_identity": "unchanged I32, frozen I36, same I37 runner",
+      "target_ticks_ns": [
+        1000000000,
+        1000000000,
+        1000000000
+      ],
+      "replay_ticks_ns": [
+        1000000000,
+        1000000000,
+        1000000000
+      ],
+      "replay_commands": [
+        102,
+        102,
+        102
+      ],
+      "new_commands": 12,
+      "matched_commands": 306,
+      "total_commands": 306,
+      "remaining_commands": 0,
+      "original_prefix_match": [
+        102,
+        102,
+        90
+      ],
+      "frozen_payloads_verified": 516,
+      "batches": 1,
+      "completed_batches": 1,
+      "completed_batch_seconds": 286.684278103,
+      "timeout_batches": 0,
+      "gate": "PASS_REPLAYED_FINAL_NUMERIC",
+      "diagnostic_relative": 0.060447790169429215,
+      "strict_shrink": true,
+      "full_replay": "FULL_GENESIS_REPLAY_PASS_LOCAL",
+      "ci": "NOT_RUN",
+      "independent_host": "NOT_RUN",
+      "previous_backup": "I44 Dots VERIFIED_RESTORE, GPT local 12 archives and metadata exact; direct remote binary download NOT_RUN",
+      "private_archive": {
+        "name": "M1_I45_genesis_replay_EVIDENCE.zip",
+        "bytes": 1006711,
+        "sha256": "aedfd2d40bbb53cddc9588415887162eff87f1bf3b082b835f759dfc41ff0578",
+        "payloads": 13,
+        "internal_manifest_sha256": "5ea12e88b42e11d71380101e3acc4b9d72298b2f93e2bd17fe8d89ab2cd56706",
+        "dependencies": [
+          "I33 standalone",
+          "I34 delta",
+          "I35 delta",
+          "I36 delta",
+          "I37 evidence",
+          "I38 evidence",
+          "I39 evidence",
+          "I40 evidence",
+          "I41 evidence",
+          "I42 evidence",
+          "I43 evidence",
+          "I44 evidence"
+        ],
+        "target_manifest_sha256": "a7578392cdc52f7c125b7df14726d72aff5d85e81691fe23b40031cbb7d4cfb2",
+        "db_sha256": [
+          "d6e7c9053a44ce81fe58ec923fd19a5f4d97f0cb5ca6e7ce722f1aea2a91f0ea",
+          "3933dd3dceab56fcf5b5946b02d1ea64d61b9055d59186198aa7506ade962fc5",
+          "a81627513e993b7d105461aa69a72770f44d48a048c80fa32ffe5bebdc792739"
+        ],
+        "certificate_sha256": [
+          "955a2e8ff85e58679e9f99a160eafb988e1939cb1625450133e1288fa8009a9d",
+          "a8039a2b6c6950b895405072589e3a123becfd741b45e7b46f35bf3ab48b442c",
+          "449f3279a3b87a0e8071dce6e5a9ea9c3b25e0f89e9225c95a8d382898417fb3"
+        ],
+        "status": "PENDING_TRANSFER",
+        "dots_manifest": {
+          "name": "M1_I45_dots_manifest.json",
+          "bytes": 6395,
+          "sha256": "5088a32d692919d5887597344b6abee5e073b0f47d60ee2b3ba2a38e98cdec12",
+          "parts": 0
+        }
+      },
+      "next": "Local replay complete. Independent host replay from empty certificates; M0/LC07 and E017/E018 candidate integration; retain all original prerequisites.",
+      "prompt_validity": "VALID",
+      "original_v011": {
+        "bytes": 5281189,
+        "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+        "listed_hashes": 170,
+        "crc": "PASS",
+        "listed_sha": "PASS",
+        "remote_full_archive": "DOTS_VERIFIED_REMOTE_BYTES_GPT_METADATA_EXACT"
+      },
+      "local_restore": "Reused previously restored I36; all 516 member hashes and exact coverage verified before/after, no fresh delta reconstruction",
+      "completed_positive_batches": 1,
+      "zero_command_batches": 0,
+      "tool_wrapper_timeout": 1,
+      "replay_exports_ng": [
+        2638658845511770,
+        3409793306406027,
+        3629168523823614
+      ],
+      "coarse_medium_gap_ng": 771134460894257,
+      "medium_fine_gap_ng": 219375217417587,
+      "water_residual_ng": [
+        0,
+        0,
+        0
+      ],
+      "solid_residual_ng": [
+        0,
+        0,
+        0
+      ],
+      "positive_packet_regression": "4 PASS including 3000 random"
+    },
     "i44_wip": {
       "phase": "M1-I44",
       "status": "VERIFIED_OFFLINE_FINE_REPLAY_880MS_NOT_ADMITTED",
