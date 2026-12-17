@@ -1,5 +1,155 @@
 {
   "m1_current_candidate": {
+    "i46_wip": {
+      "phase": "M1-I46",
+      "status": "LOCAL_SOLID_CARBON_RECEIPT_INTEGRATION_PASS_NOT_ADMITTED",
+      "commit": "652b0fdc4687ad8d03e4e232a87e7aed9bb826ec",
+      "report": "docs/m1_integration_i46_review.md",
+      "code_commit": "553cb356d6b966fc547855333aaaf8f79a97a816",
+      "code_path": "integration/i46",
+      "physics_identity": "Frozen I36/I32 positive core, I46 opt-in carbon ledger, no I36 delta or activation",
+      "base_i45": {
+        "local_replay_commands": [
+          102,
+          102,
+          102
+        ],
+        "local_matched_commands": 306,
+        "local_replay_ticks_ns": [
+          1000000000,
+          1000000000,
+          1000000000
+        ],
+        "gate": "PASS_REPLAYED_FINAL_NUMERIC",
+        "diagnostic_relative": 0.060447790169429215,
+        "strict_shrink": true,
+        "water_solid_residual_ng": 0,
+        "independent_host": "DOTS_PASS_SEPARATE_EXECUTION_ENVIRONMENT_MATCHED_RUNTIME",
+        "independent_commands": [
+          102,
+          102,
+          102
+        ],
+        "independent_raw_readback_by_gpt": "NOT_RUN",
+        "independent_hardware_identity": "NOT_ATTESTED",
+        "initial_cross_runtime_failure_versions": [
+          6,
+          4,
+          4
+        ],
+        "initial_exact_prefix": [
+          5,
+          3,
+          3
+        ],
+        "node_control": "Node22.16.0 exact 3/3 with Python3.12.16; Node24.24.0 mismatch 3/3 with Python3.13.5",
+        "independent_evidence_bundle": {
+          "name": "M1_I45_Dot_Independent_Replay_Evidence.zip",
+          "bytes": 1006044,
+          "sha256": "42860818db43790430aaf1f7e196a05ab421d862a502f68d3e079a62ad7c5ebc",
+          "payloads": 21,
+          "remote_release_status": "NOT_CONFIRMED"
+        }
+      },
+      "candidate_commands": [
+        7,
+        5
+      ],
+      "candidate_ticks_ns": [
+        50000000,
+        30000000
+      ],
+      "candidate_factors": [
+        1,
+        2
+      ],
+      "candidate_carbon_residual_ng": [
+        0,
+        0
+      ],
+      "candidate_nonzero_carbon_payments": {
+        "erosion": 65,
+        "deposition": 59,
+        "bedload": 49,
+        "suspended_transport": 114,
+        "ocean_export": 92,
+        "dry": 0
+      },
+      "synthetic_dry_settlement": "PASS",
+      "tests": {
+        "passed": 3,
+        "random_cases": 3000,
+        "seed": 46,
+        "seconds": 18.945,
+        "first_fixture": "FAIL_ZERO_NONZERO_FLOW_11MS",
+        "fresh_extract_replay": "PASS_12_COMMANDS_DB_AND_ALL_MEMBERS_UNCHANGED",
+        "same_physical_receipts_and_state": "PASS_DIRECT_APPLY"
+      },
+      "public_dependency_mismatch": "FIVE_BLOBS_DIFFER_FROM_FROZEN_I36_FAIL_CLOSED",
+      "frozen_payloads_verified": 516,
+      "original_v011": {
+        "bytes": 5281189,
+        "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+        "listed_hashes": 170,
+        "crc": "PASS",
+        "listed_sha": "PASS",
+        "remote_full_archive": "DOTS_VERIFIED_REMOTE_BYTES_GPT_METADATA_EXACT"
+      },
+      "previous_backup": "I45 Dots VERIFIED_RESTORE; GPT 13 local archives and metadata exact; direct remote binary download NOT_RUN",
+      "formal": {
+        "E017": "PARTIAL_SOLID_CARBON_INTERFACE_NOT_ADMITTED",
+        "E018": "NOT_RUN_NEW_CANDIDATE",
+        "M0": "NOT_ADMITTED",
+        "M1": "NOT_ADMITTED",
+        "CI": "NOT_RUN",
+        "full_suite": "NOT_RUN"
+      },
+      "private_archive": {
+        "name": "M1_I46_solid_carbon_CANDIDATE.zip",
+        "bytes": 270613,
+        "sha256": "8f1da2c023dbfcab4cd3a0ab1490d60f386386c06db716836ecdba66668d5eda",
+        "payloads": 15,
+        "internal_manifest_sha256": "3b496ac84b42779b9cad61569b132a0173779a564f7b3f269f5b8699d408e4e3",
+        "dependencies": [
+          "I33 standalone",
+          "I34 delta",
+          "I35 delta",
+          "I36 delta",
+          "I37 evidence",
+          "I38 evidence",
+          "I39 evidence",
+          "I40 evidence",
+          "I41 evidence",
+          "I42 evidence",
+          "I43 evidence",
+          "I44 evidence",
+          "I45 evidence"
+        ],
+        "target_manifest_sha256": "a7578392cdc52f7c125b7df14726d72aff5d85e81691fe23b40031cbb7d4cfb2",
+        "db_sha256": [
+          "d6e7c9053a44ce81fe58ec923fd19a5f4d97f0cb5ca6e7ce722f1aea2a91f0ea",
+          "3933dd3dceab56fcf5b5946b02d1ea64d61b9055d59186198aa7506ade962fc5",
+          "a81627513e993b7d105461aa69a72770f44d48a048c80fa32ffe5bebdc792739"
+        ],
+        "candidate_db_sha256": [
+          "8c8454a8d5c35bb25cb7d99ec09e2f3af885408256ef5f8848abc8a12d775002",
+          "ae86e3f6060ed8e2a28a6a742f031ecec0fcbd13734af2d2c4db0f7e8d39de8a"
+        ],
+        "candidate_db_bytes": [
+          729088,
+          1658880
+        ],
+        "status": "PENDING_TRANSFER",
+        "dots_manifest": {
+          "name": "M1_I46_dots_manifest.json",
+          "bytes": 7770,
+          "sha256": "a30e08b676eea9812cbff1144e7022feeb4588fab636f9fc600dce8cb9d1c691",
+          "parts": 0
+        }
+      },
+      "next": "Consolidate exact frozen I32/I36 source lineage without overwriting historical core; integrate existing E017 conservative remap/E018 shared face time subcycle and M0/LC07, expand carrier coverage only with auditable receipts; verify Dot independent evidence bundle remote; investigate runtime determinism without repeated matched-runtime full replay.",
+      "prompt_validity": "VALID"
+    },
     "i45_wip": {
       "phase": "M1-I45",
       "status": "FULL_LOCAL_GENESIS_REPLAY_PASS_NOT_ADMITTED",
