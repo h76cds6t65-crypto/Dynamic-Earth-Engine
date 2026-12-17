@@ -1,5 +1,44 @@
 {
   "m1_current_candidate": {
+    "i48_wip": {
+      "phase": "M1-I48",
+      "status": "LOCAL_PERSISTED_R02_INTEGER_SOLID_EPOCH_LOOP_PASS_NOT_ADMITTED",
+      "commit": "06a3ff1a15347b94b4fc6abd6ce68156bbc53959",
+      "report": "docs/m1_integration_i48_review.md",
+      "parent_phase": "M1-I47",
+      "cells": [
+        15,
+        22,
+        22,
+        15,
+        15
+      ],
+      "tick_ns": 1500000,
+      "events": 5,
+      "epoch": 2,
+      "carbon_ng": 2321428571422,
+      "residual_ng": 0,
+      "internal_carbon_payments_ng": [
+        1071306,
+        1072268,
+        1071812
+      ],
+      "head": "961561043f041ea406dc35a30e7a988dab4fddbad402e55c7a80908596c3346d",
+      "tests_passed": 3,
+      "repeat_runs": 2,
+      "i47_regression": 3,
+      "random_cases": 3000,
+      "source_blob": "5a17d1c8311f2599cd2eb478659af29a1a6ba327",
+      "test_blob": "4d7d0c81b9c525c1917613d0aeb44475ff38a57a",
+      "heterogeneous_coarsening": "REJECTED_UNCHANGED_DB",
+      "scope": "compatible dry high-bed remap, adjacent wet dynamics; not native coast or E018 subcycle",
+      "frozen_payloads_verified": 516,
+      "private_archive": "NONE_NEW_REPRODUCIBLE_PUBLIC_TEST",
+      "previous_backup": "I46 PENDING_TRANSFER at check; I45 VERIFIED_RESTORE separate execution PASS",
+      "formal": "NOT_ADMITTED",
+      "next": "Reuse E018 subcycle with moving bed/integer carbon receipts, coastal support mapping, M0/LC07",
+      "prompt_validity": "VALID"
+    },
     "i47_wip": {
       "phase": "M1-I47",
       "status": "LOCAL_INTEGER_SOLID_REMAP_INTERFACE_PASS_NOT_ADMITTED",

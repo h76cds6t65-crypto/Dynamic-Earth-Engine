@@ -1,5 +1,10 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-17｜M1-I48 R02整數固態碳持久演化/細化/粗化閉環（非正式准入）
+報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/06a3ff1a15347b94b4fc6abd6ce68156bbc53959/docs/m1_integration_i48_review.md 。I47為起點，I46私人PENDING_TRANSFER（最新Release未見），I45 Dots匹配環境306/306獨立執行保留，Node24失敗不刪。I46本地ZIP SHA/CRC/15 payload exact PASS；重用I36，516成員及3 DB SHA/integrity/FK PASS；v0.11 CRC/170 SHA PASS。
+實際重用R02 MorphModel/Ledger、I47 remap/partition、原advect/exchange carrier audit；精確kg→ng，整數碳開口供體群以移動/留存一同分配，禁止借入當期credit，容量不足拒絕。與I46 floor outgoing規則不同，尚無捨入誤差預算或跨核心等價證明。五筆持久事件advance/refine/advance/coarsen/advance，15→22→22→15→15格，epoch0→1→2，1.5ms，碳2321428571422ng、殘差0，三次非零內部碳支付1071306/1072268/1071812ng；直接物理模型state/receipt逐筆一致。乾燥高床patch細化粗化，相鄰濕patch演化；實際濕潤異質床粗化拒絕、原DB byte不變。五stale、重開重播、重新hash偽造、飽和容量/超支/新credit拒絕通過。I48 3 tests兩次PASS 3.671/3.512s，I47 3 tests PASS 0.872s含3000 random。source/test blob本地遠端一致。無對照加速，暫存DB可重建，無新私人封存；I46與Dot獨立證據仍須確認保存。不含原生I32 AMR、濕床演化後安全粗化、溶解/孔隙碳、碳反饋、不等時間子循環或完整碳1s收斂。E017/E018/M0/M1 NOT_ADMITTED，M34/I27與歷史FAIL/NOT_RUN不變。下一步重用E018子循環並接入動床/整數碳收據，保留原海岸support轉換和M0/LC07缺口。提示詞VALID。
+
+
 ## 2026-12-17｜M1-I47 R02實際remap整數固態碳接口（非正式准入）
 報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/1c57536af9e801a37ca0103b544d38d0d9e51a4f/docs/m1_integration_i47_review.md 。中斷恢復：I46程式/報告/三交接及私人索引已保存；I46 ZIP/外清冊本地SHA、15 payload/CRC/exact coverage PASS，私人PENDING_TRANSFER（Release未見）；I36 516成員及3 DB SHA/integrity/FK PASS，原v0.11 CRC/170 SHA PASS，重用恢復點。I45 Dots匹配運行環境306/306 PASS沿用，Node24失敗保留；非獨立求解器/硬體證明，Dot獨立證據bundle遠端未見。
 I47實際重用R02 MorphModel remap/groups/take，kg精確分數→ng，固態碳整數分配，每父網格/每池守恆、穩定餘數、子格容量約束、失敗不改原輸入。15→22→15格實際細化粗化、物理收據與原模型一致、時間0不變/epoch0→1→2、無演化roundtrip物理及碳完全恢復，碳2357142857130ng、殘差0。3 tests兩次PASS（0.825/0.762s，3000 random seed47）；拒絕stale/負碳/實際1ng分至8個不足1ng容量子格，未降低門檻。公開source/test blob與本地一致。不是I32原生AMR，不含細化後演化、持久remap事件、整數碳動態輸運、溶解/孔隙碳、E018或正式驗收；無新DB/私人封存；I46尚須Dots傳輸。E017/E018/M0/M1 NOT_ADMITTED，歷史FAIL/NOT_RUN、M34/I27不變。下一步接入同一R02演化及remap持久帳本，明確海岸support/units轉換，再E018與M0/LC07。不改main、不刪、不付費。提示詞VALID。
