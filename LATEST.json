@@ -1,5 +1,48 @@
 {
   "m1_current_candidate": {
+    "i50_wip": {
+      "phase": "M1-I50",
+      "status": "LOCAL_COAST_R02_SUPPORT_RECEIPT_ADAPTER_PASS_ACTIVATION_BLOCKED",
+      "commit": "36a16fdd1ccd58226d21bf4a7ca3728286e9c616",
+      "report": "docs/m1_integration_i50_review.md",
+      "parent_phase": "M1-I49",
+      "geometry_cases": 9,
+      "native_cells": [
+        25,
+        100,
+        400
+      ],
+      "projected_cells": [
+        39,
+        114,
+        414
+      ],
+      "native_faces": [
+        60,
+        220,
+        840
+      ],
+      "archived_events": 12,
+      "archived_microsteps": 80,
+      "archived_water_face_receipts": 9600,
+      "archived_parent_scalar_checks": 3375,
+      "archived_nonzero_split_face_water": 506,
+      "archived_nonzero_carbon_face_payments": 163,
+      "new_physics_tick_ns": 2000000,
+      "new_parent_scalar_checks": 375,
+      "new_nonzero_split_face_water": 6,
+      "tests_passed": 3,
+      "source_blob": "c8b32bc5e32f70946efa61f615023e44be9498b4",
+      "test_blob": "f2f07198f8633f389de8b66e8ede8a2c2db031c2",
+      "frozen_payloads_verified": 516,
+      "scope": "Read-only geometric mapping and receipt accounting; no actual fine evolution, no native activation",
+      "activation": "BLOCKED_NATIVE_OPEN_LAYERED_PHYSICS",
+      "private_archive": "NONE_NEW_REPRODUCIBLE_PUBLIC_TEST",
+      "previous_backup": "I46 VERIFIED_RESTORE; I45 independent evidence metadata exact",
+      "formal": "NOT_ADMITTED",
+      "next": "Native common physical face provider preserving layers/open-boundary semantics; M0/LC07 formal prerequisites",
+      "prompt_validity": "VALID"
+    },
     "i49_wip": {
       "phase": "M1-I49",
       "status": "LOCAL_R02_E018_SHADOW_SUBCYCLE_CARBON_PASS_NOT_ADMITTED",
