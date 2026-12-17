@@ -1,0 +1,59 @@
+{
+  "derived_sha256": "5947fead200b121438d23db6c31b0f7c191b1f937573c7c45f5b8e494f1d9586",
+  "g1_flat_exact": true,
+  "invalid_histogram_or_other_mismatch_rejected": 9,
+  "runs": [
+    {
+      "cells": 25,
+      "commit_seconds": 0.4112138759996924,
+      "db_sha256": "b5eb82d1cabfd1bffc5539259683511894785b66a63ab6e671209aee8a401c9e",
+      "events": 3,
+      "export_ng": "0",
+      "factor": 1,
+      "head": [
+        3,
+        0,
+        3000000,
+        "60f3e5874999da32d2bf9b5a4e5e841bd53279ac7b4fc6128cf54a3992b5e209"
+      ],
+      "max_cfl": 0.030688108522826885,
+      "mixed_receipts_exact": true,
+      "old_uniform_rejected": true
+    },
+    {
+      "cells": 100,
+      "commit_seconds": 0.5196266140001171,
+      "db_sha256": "af088c628dbf48bf3893f91ad6700bc12423154d09779d4afface04f5fd564dd",
+      "events": 3,
+      "export_ng": "0",
+      "factor": 2,
+      "head": [
+        3,
+        0,
+        3000000,
+        "4fa260b61e9a4d197c6272ac99bc536cf286d621a8dcf8abc205eac53eab1c56"
+      ],
+      "max_cfl": 0.06137621704565376,
+      "mixed_receipts_exact": true,
+      "old_uniform_rejected": true
+    },
+    {
+      "cells": 400,
+      "commit_seconds": 1.3490323920000264,
+      "db_sha256": "0f1c37b5dbe6cae39781b9db8fff283a26dd92c39c92be1ec7a61f83cee2acf2",
+      "events": 3,
+      "export_ng": "0",
+      "factor": 4,
+      "head": [
+        3,
+        0,
+        3000000,
+        "06a34c376986706bddf667e2a66e8dff53b08df77e9ccd72a60b69b98ef6c1c0"
+      ],
+      "max_cfl": 0.12275243409130752,
+      "mixed_receipts_exact": true,
+      "old_uniform_rejected": true
+    }
+  ],
+  "scope": "fresh 3ms uniform interface candidate; original I58 histories untouched; no original one-second gate or performance comparison"
+}

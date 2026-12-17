@@ -1,5 +1,52 @@
 {
   "m1_current_candidate": {
+    "i64_wip": {
+      "phase": "M1-I64",
+      "parent_commit": "444f3a19a3e199478892e8e136e96138577b4f8c",
+      "status": "UNIFORM_INTERFACE_PASS_SPATIAL_DIAGNOSIS_NOT_ADMITTED",
+      "source_blobs": {
+        "diagnose.py": "f4398322489fa74523e6ed0f952ab2a01adb99a6",
+        "prepare_uniform.py": "7e84a5ed301fca915ba9d10837fbd39a7463f114",
+        "verify_fields.py": "94d5de8c0417606ae434c03e60fd8dbef51f06a9",
+        "verify_restored_v2.py": "ccbd88f66a5bb730275d8f2e8cef724023bd1389",
+        "test_integration.py": "71d13ec9d088bb4102c7e5aa6af5aa78b438b34f"
+      },
+      "diagnostic": "integration/i64/diagnostic_summary.json",
+      "test_result": "integration/i64/test_result.json",
+      "report": "docs/m1_integration_i64_review.md",
+      "verified_remote_i62_i63": "VERIFIED_RESTORE",
+      "dots_i63_wrapper_issue": "Histogram key order; audit-only normalization completed remote replay",
+      "local_archives_payloads": 481,
+      "read_only_chain_rows": 992,
+      "common_windows_ms": [
+        1,
+        16,
+        32,
+        64,
+        96,
+        112
+      ],
+      "export_ng": [
+        "13350140401239",
+        "32714488558104",
+        "58749687930166"
+      ],
+      "relative_mid_fine": 0.4431546836982226,
+      "strict_shrink": false,
+      "uniform_test_cells": [
+        25,
+        100,
+        400
+      ],
+      "uniform_test_ms": 3,
+      "uniform_receipts": 9,
+      "mixed_single_step_exact": 3,
+      "negative_histogram_controls": 9,
+      "formal": "NOT_ADMITTED",
+      "private_archive": "NONE_NEW_REPRODUCIBLE_TEST",
+      "prompt_validity": "VALID",
+      "next": "Run original native uniform support long window with existing adaptive scheduler, keep mixed control, integrate only evidence-based spatial erosion/transport and G1/M268 pressure support, full original one-second and independent replay."
+    },
     "i63_wip": {
       "phase": "M1-I63",
       "status": "CFL_BARRIER_PASSED_LOCAL_DIAGNOSTIC_NOT_ADMITTED",
