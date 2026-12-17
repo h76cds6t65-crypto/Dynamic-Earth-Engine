@@ -1,5 +1,51 @@
 {
   "m1_current_candidate": {
+    "i61_wip": {
+      "phase": "M1-I61",
+      "parent_phase": "M1-I60",
+      "parent_commit": "9807a92a9754bb1e40b0d99b954aa01dbc76d071",
+      "status": "OPT_IN_SESSION_PREFIX_FIXED_BED_PAIRED_BENCHMARK_PASS_NOT_ADMITTED",
+      "report": "docs/m1_integration_i61_review.md",
+      "policy": "docs/HIGH_PERFORMANCE_CORE_POLICY.md",
+      "weights": [
+        25,
+        20,
+        20,
+        15,
+        15,
+        5
+      ],
+      "tests": 4,
+      "test_seconds": 1.995,
+      "counter_model_calls": [
+        50,
+        20
+      ],
+      "negative_controls": 7,
+      "crash_codes": [
+        81,
+        82
+      ],
+      "physical_cells": 15,
+      "benchmark_steps": 20,
+      "benchmark_pairs": 5,
+      "median_candidate_baseline_ratio": 0.5690895359266268,
+      "wins": 5,
+      "db_bytes": 3780608,
+      "event_head": "ddd3b5938f6db9b43c4412d97cea9fdc8d5f7017c28f9b3edec274cf67f83088",
+      "formal": "NOT_ADMITTED",
+      "scope_limit": "Trusted deterministic model/process, normal schema; full existing row bytes scanned per batch; fresh session and independent verify full replay. No I58, f4, new one-second, full world, controlled global speed, persistent checkpoint, formal admission or malicious schema qualification.",
+      "private_archive": "NONE_NEW_REPRODUCIBLE_TEST",
+      "evidence_blobs": {
+        "session_ledger.py": "7cc63ce5de29d61f3cf175612fe746552604fe54",
+        "test_session.py": "5c481d7a212b8d919212bc422312d96b93e4cbaf",
+        "benchmark.py": "a8c22737bb2e41bfb418f3e11d03945f7fbbc7fd",
+        "test.log": "36343a7728ffc1e5554ca54cceb30f6f4f654755",
+        "benchmark.json": "699e0500c31762990847d172c24b3ad800fd3eb4"
+      },
+      "next": "Use I60 native-zero sources and pinned I58 on consistent support; opt-in I61 after physical equivalence and independent replay; original one second and strict convergence, dynamic coast/AMR/M0/LC07. No history splice.",
+      "prompt_validity": "VALID"
+    },
     "i60_wip": {
       "phase": "M1-I60",
       "parent_phase": "M1-I59",

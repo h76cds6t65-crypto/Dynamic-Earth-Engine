@@ -1,0 +1,10 @@
+test_counter (__main__.Tests.test_counter) ... ok
+test_crash (__main__.Tests.test_crash) ... ok
+test_physical (__main__.Tests.test_physical) ... PHYSICAL 15 (6, 0, 6000000, 'e77204c33e2fead30282470c7fdf57b1f02d23b4d716fd81ac74d576489671a3')
+ok
+test_reject (__main__.Tests.test_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.995s
+
+OK

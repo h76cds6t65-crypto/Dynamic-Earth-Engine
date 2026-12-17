@@ -1,0 +1,132 @@
+{
+  "cells": 15,
+  "machine": "x86_64",
+  "median_ratio": 0.5690895359266268,
+  "pairs": [
+    {
+      "baseline": {
+        "db_bytes": 3780608,
+        "head": [
+          20,
+          0,
+          20000000,
+          "ddd3b5938f6db9b43c4412d97cea9fdc8d5f7017c28f9b3edec274cf67f83088"
+        ],
+        "seconds": 0.9659233600000334,
+        "updates_per_second": 310.58364713323596
+      },
+      "session": {
+        "db_bytes": 3780608,
+        "head": [
+          20,
+          0,
+          20000000,
+          "ddd3b5938f6db9b43c4412d97cea9fdc8d5f7017c28f9b3edec274cf67f83088"
+        ],
+        "seconds": 0.4915047089998552,
+        "updates_per_second": 610.3705508955528
+      }
+    },
+    {
+      "baseline": {
+        "db_bytes": 3780608,
+        "head": [
+          20,
+          0,
+          20000000,
+          "ddd3b5938f6db9b43c4412d97cea9fdc8d5f7017c28f9b3edec274cf67f83088"
+        ],
+        "seconds": 0.7639046839999537,
+        "updates_per_second": 392.7191523805582
+      },
+      "session": {
+        "db_bytes": 3780608,
+        "head": [
+          20,
+          0,
+          20000000,
+          "ddd3b5938f6db9b43c4412d97cea9fdc8d5f7017c28f9b3edec274cf67f83088"
+        ],
+        "seconds": 0.4712784280000051,
+        "updates_per_second": 636.566373880361
+      }
+    },
+    {
+      "baseline": {
+        "db_bytes": 3780608,
+        "head": [
+          20,
+          0,
+          20000000,
+          "ddd3b5938f6db9b43c4412d97cea9fdc8d5f7017c28f9b3edec274cf67f83088"
+        ],
+        "seconds": 0.7546803550001187,
+        "updates_per_second": 397.51929146208244
+      },
+      "session": {
+        "db_bytes": 3780608,
+        "head": [
+          20,
+          0,
+          20000000,
+          "ddd3b5938f6db9b43c4412d97cea9fdc8d5f7017c28f9b3edec274cf67f83088"
+        ],
+        "seconds": 0.4294806929999595,
+        "updates_per_second": 698.5180123103422
+      }
+    },
+    {
+      "baseline": {
+        "db_bytes": 3780608,
+        "head": [
+          20,
+          0,
+          20000000,
+          "ddd3b5938f6db9b43c4412d97cea9fdc8d5f7017c28f9b3edec274cf67f83088"
+        ],
+        "seconds": 0.8294527840000683,
+        "updates_per_second": 361.68424024480134
+      },
+      "session": {
+        "db_bytes": 3780608,
+        "head": [
+          20,
+          0,
+          20000000,
+          "ddd3b5938f6db9b43c4412d97cea9fdc8d5f7017c28f9b3edec274cf67f83088"
+        ],
+        "seconds": 0.46164725000016915,
+        "updates_per_second": 649.846825687557
+      }
+    },
+    {
+      "baseline": {
+        "db_bytes": 3780608,
+        "head": [
+          20,
+          0,
+          20000000,
+          "ddd3b5938f6db9b43c4412d97cea9fdc8d5f7017c28f9b3edec274cf67f83088"
+        ],
+        "seconds": 0.7716048729998874,
+        "updates_per_second": 388.8000328894291
+      },
+      "session": {
+        "db_bytes": 3780608,
+        "head": [
+          20,
+          0,
+          20000000,
+          "ddd3b5938f6db9b43c4412d97cea9fdc8d5f7017c28f9b3edec274cf67f83088"
+        ],
+        "seconds": 0.4410973330000161,
+        "updates_per_second": 680.121999286695
+      }
+    }
+  ],
+  "python": "3.13.5",
+  "scope": "R02 fixed-bed mixed support; fresh DB; 4x5 steps; replay excluded from timed window; same hardware, receipts and outputs",
+  "sqlite": "3.46.1",
+  "steps": 20,
+  "wins": 5
+}
