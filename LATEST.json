@@ -1,5 +1,79 @@
 {
   "m1_current_candidate": {
+    "i60_wip": {
+      "phase": "M1-I60",
+      "parent_phase": "M1-I59",
+      "parent_commit": "a993e81d03344836b08d25aa2325142a2f16e9f7",
+      "status": "THREE_NATIVE_ZERO_INPUTS_REPLAY_PASS_EXPORT_SCREEN_SYNTHETIC_ONLY_NOT_ADMITTED",
+      "report": "docs/m1_integration_i60_review.md",
+      "runtime": {
+        "python": "3.13.5",
+        "node": "22.16.0",
+        "sqlite": "3.46.1"
+      },
+      "local_archive_hashes_crc_payloads": {
+        "v011": 170,
+        "i33": 438,
+        "i46": 15,
+        "i59": 9
+      },
+      "i59_local_structural_rows": [
+        101,
+        101
+      ],
+      "i59_dots": "VERIFIED_RESTORE_REPORTED_IN_PRIVATE_INDEX_AND_RELEASE_METADATA; 200/200 receipt audits; 68.964s; GPT remote binary download and new physical replay NOT_RUN",
+      "native_inputs": [
+        {
+          "carbon_ng": 752000000000000,
+          "cells": 25,
+          "factor": 1,
+          "head": "a9f4d1df60221f025eb6c64745cdda06ba9ec050208bb772db8dd5b9780971dc",
+          "historical_prefix_exact": true,
+          "initial_solid_ng": 20000000000000000,
+          "old_snapshot_tick_ns": 50000000,
+          "sea_cells": 3,
+          "sha256": "597ab5fbb5fc4fa36f1c9c82138f182be5031d96e4d3333b9a24c76777f6f6fa",
+          "state_pin": "f47a3f08e9cb2e90cb5a21ae40593315a908bb9938a9894a92b3b370d9a87a60",
+          "tick_ns": 0
+        },
+        {
+          "carbon_ng": 790000000000000,
+          "cells": 100,
+          "factor": 2,
+          "head": "b391958aa1d9bbd370755ccf1a114658189b638689818f914f27094b39d488ce",
+          "historical_prefix_exact": true,
+          "initial_solid_ng": 20000000000000000,
+          "old_snapshot_tick_ns": 30000000,
+          "sea_cells": 12,
+          "sha256": "0a4b24688e180976f7718e3d2f789d9edf77cda3f3b1b16d047890001bd79cf8",
+          "state_pin": "d470b9099fa769d1534c55308df4b7e022035c0445e86a6a398774d87f184de9",
+          "tick_ns": 0
+        },
+        {
+          "carbon_ng": 798500000000000,
+          "cells": 400,
+          "factor": 4,
+          "head": "55bd58259cf74c058d6cb10a8250931cddd402fff52669caf12da0fc4ca9b894",
+          "initial_solid_ng": 20000000000000000,
+          "sea_cells": 48,
+          "sha256": "8dafd7c0db7a1edca526438cc70eaa9e376b6aeff700170083e4e7b5fca09b2e",
+          "state_pin": "1dcd4cc6356af3522ba7693514bc368ddf03974cf354014dccf67c41b9f6a250",
+          "tick_ns": 0
+        }
+      ],
+      "native_reproduction": "two runs exact JSON and DB SHA256; existing destination rejected; read-only replay of all 3 genesis+2 events",
+      "export_screen_synthetic_cases": 7,
+      "scope_limit": "No mixed I58 f4 or one-second advance. Index-dependent carbon tags not common spatial field. No physical convergence evaluation or measured speedup. No new dynamic ocean, AMR, M0/LC07, formal qualification. Old I59 inputs have unequal native pre-evolution clocks, not a matched initial-condition comparison.",
+      "formal": "NOT_ADMITTED",
+      "private_archive": "NONE_NEW_REPRODUCIBLE_TEST",
+      "next": "Prepare all pinned I58 dependencies; initialize all three from native-zero with common physical support, advance the same model for original one second; independently reconstruct export receipts and replay, evaluate original strict shrink and 10% gate. Preserve I59 and I45 separately; no history splice. Dynamic ocean, AMR, M0/LC07 remain.",
+      "prompt_validity": "VALID",
+      "evidence_blobs": {
+        "common_start.py": "5d55601914b69f0fd9cc2b885c7753a231b9fdc1",
+        "result.json": "f0606bda2bf3fdcf4f6c3815ec880d037ad55a57",
+        "export_screen.py": "c6fe559486f5a16cab57a99493571907292367be"
+      }
+    },
     "i59_wip": {
       "phase": "M1-I59",
       "parent_phase": "M1-I58",

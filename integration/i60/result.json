@@ -1,0 +1,39 @@
+[
+  {
+    "carbon_ng": 752000000000000,
+    "cells": 25,
+    "factor": 1,
+    "head": "a9f4d1df60221f025eb6c64745cdda06ba9ec050208bb772db8dd5b9780971dc",
+    "historical_prefix_exact": true,
+    "initial_solid_ng": 20000000000000000,
+    "old_snapshot_tick_ns": 50000000,
+    "sea_cells": 3,
+    "sha256": "597ab5fbb5fc4fa36f1c9c82138f182be5031d96e4d3333b9a24c76777f6f6fa",
+    "state_pin": "f47a3f08e9cb2e90cb5a21ae40593315a908bb9938a9894a92b3b370d9a87a60",
+    "tick_ns": 0
+  },
+  {
+    "carbon_ng": 790000000000000,
+    "cells": 100,
+    "factor": 2,
+    "head": "b391958aa1d9bbd370755ccf1a114658189b638689818f914f27094b39d488ce",
+    "historical_prefix_exact": true,
+    "initial_solid_ng": 20000000000000000,
+    "old_snapshot_tick_ns": 30000000,
+    "sea_cells": 12,
+    "sha256": "0a4b24688e180976f7718e3d2f789d9edf77cda3f3b1b16d047890001bd79cf8",
+    "state_pin": "d470b9099fa769d1534c55308df4b7e022035c0445e86a6a398774d87f184de9",
+    "tick_ns": 0
+  },
+  {
+    "carbon_ng": 798500000000000,
+    "cells": 400,
+    "factor": 4,
+    "head": "55bd58259cf74c058d6cb10a8250931cddd402fff52669caf12da0fc4ca9b894",
+    "initial_solid_ng": 20000000000000000,
+    "sea_cells": 48,
+    "sha256": "8dafd7c0db7a1edca526438cc70eaa9e376b6aeff700170083e4e7b5fca09b2e",
+    "state_pin": "1dcd4cc6356af3522ba7693514bc368ddf03974cf354014dccf67c41b9f6a250",
+    "tick_ns": 0
+  }
+]

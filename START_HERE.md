@@ -1,5 +1,8 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-17｜M1-I60 三解析度共同原生零時刻與精確出口驗收接口（非正式准入）
+I59 handoff a993e81d03344836b08d25aa2325142a2f16e9f7。報告 docs/m1_integration_i60_review.md。實際從 Library 恢復原v0.11、I33兩卷、I46、I59，外SHA/CRC及170/438/15/9內部payload SHA通過；I59兩DB唯讀結構鏈各101筆、SHA/integrity/FK不變，GPT本輪未做I59完整物理重播或私人遠端二進位下載。Dots已記錄I59 VERIFIED_RESTORE，遠端附件metadata一致，獨立完整重播200/200收據、68.964s，非獨立物理解；不重傳。I46來源f1/f2最後原生時間50/30ms，因此I59相對100ms歷史不能直接當正式跨解析度比較。新增integration/i60/common_start.py重用凍結I33原生genesis及I46原始碳帳模型，三解析度從0獨立執行5000→0mm海平面命令，25/100/400原生格、3/12/48海格、各20000kg固體，初始出口與雨餘數0。兩次三DB完整零時刻事件重播與結果逐字一致，f1/f2事件2與原I46歷史prefix/head/state exact；f4不借用細格演化資料。既有目的地拒絕。舊I46依格序的碳tag在不同解析度不具有共同空間分布，非跨解析度碳驗收。新增export_screen.py復用原solid_out_ng的精確式：fine>0、|fine-mid|<|mid-coarse|、10|fine-mid|<=fine，必須三者共同一秒，7合成正負控制PASS；呼叫者仍須獨立核對來源與物理重播，非正式放行。未整合I58混合支撐或運行新一秒，無新效能測速；I59保存歷史，不拼接。下一步釘選I58完整依賴、以三共同零時刻初始化同物理，先確定相同物理空間mask或原始均勻支撐，連續一秒、獨立收據重播及原始出口門檻；動態海岸/有限海域、濕異質AMR、M0/LC07仍待。E017/E018/M0/M1 NOT_ADMITTED，I45及歷史FAIL保留。新DB可由已保存來源完全重建，無新唯一大型資產，不交Dots重複備份。提示詞VALID，不改main、不刪、不付費。
+
 ## 2026-12-17｜M1-I59 原子批次帳本與兩解析度100ms持久演化（非正式准入）
 報告 docs/m1_integration_i59_review.md。I58 handoff cf26428d083989e5eccf989b9c3d746e8fe50fe9。核對原v0.11 170 SHA/CRC、I33 438 payload及380 positive來源、I46 15 payload、兩來源DB SHA/integrity/FK、I55–I58 Python程式雜湊；重用stage51，非fresh I36全世界恢復。Dots I46 VERIFIED_RESTORE、I45既有獨立證據及原v0.11遠端metadata核對；GPT遠端binary下載NOT_RUN。
 不改I58物理，新增BatchLedger繼承原Ledger，BEGIN IMMEDIATE內完整opening replay一次，再執行1–128個原格式advance事件，逐步opening hash、每筆原canonical hash及收據保存，任一步拒絕則整批rollback；未啟用可信checkpoint跳過歷史。3個合成測試PASS 4.551s，10步原逐筆55次model calls對批次10次，逐筆內容與hash完全相同，8個拒絕含中途故障、過期、篡改、非法參數；子程序實際exit81/82提交前後恢復0/3事件。初次fork測試也PASS但有DeprecationWarning，改用subprocess重測。非物理海岸斷電驗收，非全引擎加速比例。
