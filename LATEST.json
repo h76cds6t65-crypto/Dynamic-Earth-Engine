@@ -1,5 +1,398 @@
 {
   "m1_current_candidate": {
+    "i69_wip": {
+      "phase": "M1-I69",
+      "status": "FULL_F2_PARALLEL_ORIGINAL_MODEL_REPLAY_PASS_NOT_ADMITTED",
+      "parent_checkpoint": "c1500914a4141240494823397bfc9a117f0b54da",
+      "code_commit": "cd096d673a0312df9364efd68ff26403b2486468",
+      "policy": "docs/UNIFIED_ENGINE_POLICY.md",
+      "root_blocker": "M1 original 1s cross-resolution sediment convergence and qualification",
+      "checkpoint_ms": [
+        1000,
+        464,
+        272
+      ],
+      "formal": "NOT_ADMITTED",
+      "formal_metric_improvement": false,
+      "physics_history_new": false,
+      "prior_stagnation": "I63–65 retained; I66 stopped short-window physics redesign; I68 extended real histories; I69 improves qualification without new evolution, no reset",
+      "local_recovery": {
+        "I33": 438,
+        "I62": 30,
+        "I65": 23,
+        "I66": 10,
+        "I68": 25,
+        "original_v011": 170,
+        "I68_parts": 7,
+        "archive_bytes": 126255081,
+        "archive_sha256": "b1f0f2cf76f0538ca0d8eeede8af4956ae867f2d8558112335dc7585644d28d9",
+        "dbs_unchanged": true,
+        "scope": "local ZIP SHA/CRC/internal SHA and reassembled parts; verified pinned existing local databases; no GPT fresh remote binary download"
+      },
+      "dots": {
+        "i68": "VERIFIED_REMOTE_BYTES",
+        "restore": "PASS all three in Dots index",
+        "original_full_replay": "IN_PROGRESS",
+        "verified_at_utc": "2026-12-17T16:21:25.728Z",
+        "scope": "remote metadata checked by GPT; Dots separate remote-byte and restore record, original full replay not completed in index"
+      },
+      "tests": {
+        "negative": 10,
+        "f1_historical": {
+          "audits": 112,
+          "seconds": 6.5920469239999875,
+          "all_expected_science_fields_exact": true,
+          "prior_serial_seconds": 19.74613646600028,
+          "controlled_speedup": false
+        },
+        "f2_i68": {
+          "carbon_export_ng": 31743293022994,
+          "db_bytes": 185921536,
+          "db_sha256": "d1c35a7575e29fb710059326fba07e329a1259fbf4dffd86265270ea1395b46d",
+          "dt_counts": {
+            "1000000": 464
+          },
+          "export_ng": "853325927047455",
+          "head": [
+            464,
+            0,
+            464000000,
+            "5af37110199f858ead6bc8ce28488f2179fbf5dcb94ce49663289562238b6cee"
+          ],
+          "max_cfl": 0.06479088237795673,
+          "ranges": [
+            {
+              "audits": 116,
+              "closing": "1825bd6dd8ba862a3daa2f96b02441b483b83bb02a1ccee67d6424395ae02aaa",
+              "hi": 116,
+              "lo": 1,
+              "opening": "80d1cf915cd5df1cd0b22185d8a4c6dc3b090ccf26a43010d6d49cbc38edafd4",
+              "seconds": 42.58083718300031
+            },
+            {
+              "audits": 116,
+              "closing": "4e449d5e411e89be22b70887ee828569b9bb8e794be1efbeb78cfe9db80bdb9d",
+              "hi": 232,
+              "lo": 117,
+              "opening": "1825bd6dd8ba862a3daa2f96b02441b483b83bb02a1ccee67d6424395ae02aaa",
+              "seconds": 89.66801732300019
+            },
+            {
+              "audits": 116,
+              "closing": "42a4c4717bd88cd78f796e15bbdf5720a3c9e0902552b6350d97ea9737cb1992",
+              "hi": 348,
+              "lo": 233,
+              "opening": "4e449d5e411e89be22b70887ee828569b9bb8e794be1efbeb78cfe9db80bdb9d",
+              "seconds": 161.51468328400006
+            },
+            {
+              "audits": 116,
+              "closing": "5af37110199f858ead6bc8ce28488f2179fbf5dcb94ce49663289562238b6cee",
+              "hi": 464,
+              "lo": 349,
+              "opening": "42a4c4717bd88cd78f796e15bbdf5720a3c9e0902552b6350d97ea9737cb1992",
+              "seconds": 238.4083388820004
+            }
+          ],
+          "receipt_audits": 464,
+          "receipt_inventory_residual_exact": 0,
+          "scope": "original Ledger.next + schedule and audit, every event, read-only parallel; not original serial verifier or independent solver",
+          "tick_ns": 464000000,
+          "wall_seconds": 239.1111364190001,
+          "windows": {
+            "16000000": {
+              "export_ng": "0",
+              "gross_kg": {
+                "B": 0,
+                "D": 0,
+                "E": 0.000966158794,
+                "T": 0
+              }
+            },
+            "32000000": {
+              "export_ng": "14608338385",
+              "gross_kg": {
+                "B": 0.000107318989,
+                "D": 0.000046814881,
+                "E": 0.331651476691,
+                "T": 0.015120793744
+              }
+            },
+            "64000000": {
+              "export_ng": "653604470217",
+              "gross_kg": {
+                "B": 0.005761248536,
+                "D": 0.002945210586,
+                "E": 6.036958804119,
+                "T": 0.716717129336
+              }
+            },
+            "96000000": {
+              "export_ng": "3966627822068",
+              "gross_kg": {
+                "B": 0.037705108943,
+                "D": 0.021189514957,
+                "E": 24.16282214144,
+                "T": 4.564070051705
+              }
+            },
+            "112000000": {
+              "export_ng": "7505153480539",
+              "gross_kg": {
+                "B": 0.072929075543,
+                "D": 0.042699378951,
+                "E": 39.696935913744,
+                "T": 8.84804431981
+              }
+            }
+          },
+          "workers": 4,
+          "status": "PASS",
+          "full_parallel": true,
+          "original_serial": "NOT_RUN_BY_GPT",
+          "worker_exit": 0
+        }
+      },
+      "load_balance": {
+        "segment_body_bytes": [
+          23234248,
+          35750110,
+          53010405,
+          73371060
+        ],
+        "proposed_byte_balanced_cuts": [
+          197,
+          311,
+          395
+        ],
+        "status": "UNTESTED_NOT_ADOPTED"
+      },
+      "source_sha256": {
+        "parallel_replay": "46c65b84c4c2161c1cf6fa5c598278a09589eb1865b71f7bc04f82730e1d1e84",
+        "test": "37b3362b2341db4e8f211eae9db0a8afa631ae15825138070a671163a354318b"
+      },
+      "evidence_sha256": {
+        "f1_reference": "1a2447884c71707454d10bad34f482cadb4a3e980dd5af11d120f366fef55c7e",
+        "f2_replay": "85e021c690eaca873451ec956d8cb43013728c37c93b3e5a2eeb1583500a7317",
+        "negative": "812319aa691c956ef734ff67015ea8bffd5b008a398c7c60b51d7db4527978b7"
+      },
+      "new_private_archive": "NONE_NO_NEW_WORLD_HISTORY_OR_LARGE_ASSETS",
+      "next": "Obtain original serial Dots full replay on I68. Preserve GPT exhaustive parallel f2 evidence as distinct. After qualification resume f2/f4 only to original 1s using pinned I67/I65; no f1 additional evolution. Original gates unchanged, E/M0/LC07/dynamic coast/finite sea/AMR remain. Do not repeat short studies or claim speedup. Use suitable longer-lived environment if needed.",
+      "prompt_validity": "VALID"
+    },
+    "i68_wip": {
+      "phase": "M1-I68",
+      "parent_commit": "aa18ba7947071f6bd9bce3ac575b222dc623e24d",
+      "status": "NEW_HISTORY_PARTIAL_QUALIFICATION_NOT_ADMITTED",
+      "policy": "docs/UNIFIED_ENGINE_POLICY.md",
+      "root_blocker": "M1 original 1s cross-resolution sediment convergence",
+      "stagnation": {
+        "prior_rounds": [
+          "I63",
+          "I64",
+          "I65"
+        ],
+        "same_method_stopped": "I66",
+        "i67": "measured local exact arithmetic patch; no formal metric",
+        "i68": "936 new committed events; f1 original 1s reached; f2/f4 partial; formal metric still NOT_RUN; do not reset prior stagnation"
+      },
+      "target_ns": 1000000000,
+      "new_events_total": 936,
+      "candidates": [
+        {
+          "factor": 1,
+          "cells": 25,
+          "head": [
+            1000,
+            0,
+            1000000000,
+            "f3fc64d18d615ce19b96d9e0454fb76db57c43854f1f971aa63a06c5514443fb"
+          ],
+          "db_bytes": 246611968,
+          "db_sha256": "fe648ac7cbc6803806873e26fb2447002c50d19bda3860e4261aaf70a905e62e",
+          "parent_sha256": "33be7a90991e23acfd733c12da60508c39269610335c503cb858378606295271",
+          "prefix_rows_exact": 577,
+          "new_events": 424,
+          "max_cfl": 0.03253431392046785,
+          "export_ng": "2638658845511373",
+          "carbon_export_ng": 113670446383855,
+          "commit_seconds": 349.4768931259996,
+          "batches": 14,
+          "stop": "target reached",
+          "dt_counts": {
+            "1000000": 1000
+          },
+          "sqlite_integrity": "ok",
+          "foreign_key_violations": 0,
+          "local_restore": "EXACT_BYTES_AND_STRUCTURE",
+          "full_reference_replay": "OPERATOR_TERMINATED_AFTER_COMMIT_NO_RESULT",
+          "worker_exit": 143
+        },
+        {
+          "factor": 2,
+          "cells": 100,
+          "head": [
+            464,
+            0,
+            464000000,
+            "5af37110199f858ead6bc8ce28488f2179fbf5dcb94ce49663289562238b6cee"
+          ],
+          "db_bytes": 185921536,
+          "db_sha256": "d1c35a7575e29fb710059326fba07e329a1259fbf4dffd86265270ea1395b46d",
+          "parent_sha256": "5d2577bac31ae01ca8f46c24a4e613a0a984ccd051fd2ad394b7ef813ded3c09",
+          "prefix_rows_exact": 113,
+          "new_events": 352,
+          "max_cfl": 0.06479088237795673,
+          "export_ng": "853325927047455",
+          "carbon_export_ng": 31743293022994,
+          "commit_seconds": 224.36000386599972,
+          "batches": 11,
+          "stop": "operator boundary stop",
+          "dt_counts": {
+            "1000000": 464
+          },
+          "sqlite_integrity": "ok",
+          "foreign_key_violations": 0,
+          "local_restore": "EXACT_BYTES_AND_STRUCTURE",
+          "full_reference_replay": "OPERATOR_TERMINATED_AFTER_COMMIT_NO_RESULT",
+          "worker_exit": 143
+        },
+        {
+          "factor": 4,
+          "cells": 400,
+          "head": [
+            272,
+            0,
+            272000000,
+            "76b3bbc58a45134176a160423e9da204c1770f0ea0c0a99f8bab04bd6bb77e33"
+          ],
+          "db_bytes": 271892480,
+          "db_sha256": "3d8958b5d8acf8f69fcfa7a16b8e705ddc26f50cc8b659bd4c65f5fe93412265",
+          "parent_sha256": "2a48d40a99810c8623b23354b64989d07fe6eb1037ac40e750f4100cc0f4325f",
+          "prefix_rows_exact": 113,
+          "new_events": 160,
+          "max_cfl": 0.12903576138768116,
+          "export_ng": "371467767758350",
+          "carbon_export_ng": 13501399051501,
+          "commit_seconds": 252.73434834400018,
+          "batches": 5,
+          "stop": "operator boundary stop",
+          "dt_counts": {
+            "1000000": 272
+          },
+          "sqlite_integrity": "ok",
+          "foreign_key_violations": 0,
+          "local_restore": "EXACT_BYTES_AND_STRUCTURE",
+          "full_reference_replay": "OPERATOR_TERMINATED_AFTER_COMMIT_NO_RESULT",
+          "worker_exit": 143
+        }
+      ],
+      "formal": "NOT_ADMITTED",
+      "formal_gate": "NOT_RUN_THREE_RESOLUTIONS_DIFFERENT_TIMES",
+      "historical_coarse_1s_export_ng": "2638658845511770",
+      "coarse_difference_ng": 397,
+      "original_sample_audits": {
+        "f1": [
+          577,
+          1000
+        ],
+        "f2": [
+          113,
+          464
+        ],
+        "f4": [
+          113,
+          272
+        ],
+        "state_receipt_exact": true,
+        "original_receipt_audit": "PASS",
+        "scope": "six samples; not full replay"
+      },
+      "recovery": {
+        "I33": 438,
+        "I62": 30,
+        "I65": 23,
+        "I66": 10,
+        "original_v011": 170,
+        "local_archive_restore": "all three byte/structure exact from extracted final ZIP",
+        "dots_i66": "VERIFIED_RESTORE; 576 receipts independent environment",
+        "dots_i68": "PENDING_TRANSFER"
+      },
+      "runtime": {
+        "python": "3.13.5",
+        "node": "22.16.0",
+        "sqlite": "3.46.1"
+      },
+      "raw_result_sha256": "72a21ba2798428439136a39e3ea1c8d2d452155672f35017836922af34299951",
+      "sample_evidence_sha256": "7531f65f6b4258453b8e259adb9cea5c525739baee1251a090f1bbb5d779db0c",
+      "archive": {
+        "name": "M1_I68_three_resolution_DELTA.zip",
+        "bytes": 126255081,
+        "sha256": "b1f0f2cf76f0538ca0d8eeede8af4956ae867f2d8558112335dc7585644d28d9",
+        "payloads": 25,
+        "zip_members": 26,
+        "internal_manifest_sha256": "2f24f43e81d60f13fe4ee4eef77324bc6932177cbb7c63a0ce6aa4a25566335e",
+        "parts": [
+          {
+            "name": "M1_I68_three_resolution_DELTA.zip.part001",
+            "bytes": 19000000,
+            "sha256": "a79becfbbbed0d8e2e0d78c4dc708f76363744000a8db9086549927028eb4dc5"
+          },
+          {
+            "name": "M1_I68_three_resolution_DELTA.zip.part002",
+            "bytes": 19000000,
+            "sha256": "6e1442e42e69ced3075a96dc0d09601c3796695165044a93f4f1cdc46000fd86"
+          },
+          {
+            "name": "M1_I68_three_resolution_DELTA.zip.part003",
+            "bytes": 19000000,
+            "sha256": "9f7f39508599590600fe73495935bfe6e083194677db6e2169fa1cf09432a9d2"
+          },
+          {
+            "name": "M1_I68_three_resolution_DELTA.zip.part004",
+            "bytes": 19000000,
+            "sha256": "a2c520095e50a601c87dab239b435c6bc3479a447f38af37b77f1c531673a23b"
+          },
+          {
+            "name": "M1_I68_three_resolution_DELTA.zip.part005",
+            "bytes": 19000000,
+            "sha256": "f60ad0c32762f8140688c99a8ef31b105222e9ccd62eb0a96feb325dd089fc49"
+          },
+          {
+            "name": "M1_I68_three_resolution_DELTA.zip.part006",
+            "bytes": 19000000,
+            "sha256": "d0ed60865f07a537e75e11136d9a0859a2f5e612161f76d9520260ac10119bbf"
+          },
+          {
+            "name": "M1_I68_three_resolution_DELTA.zip.part007",
+            "bytes": 12255081,
+            "sha256": "b84e08f8731f4f14d8741bed99975f31c7db091ae14251e6444bf6c25344f564"
+          }
+        ],
+        "manifest": {
+          "name": "M1_I68_dots_manifest.json",
+          "bytes": 5830,
+          "sha256": "3a187087bce51ddbe334291b854a24dd4d2f1345e9d9763c2963e15590d6d83e"
+        },
+        "dependencies": {
+          "I33": "73e518fe862a73d7e44e7ed87d5623c0b5889c52c2a0589246841cf0dc01cf98",
+          "I62": "866b5a06e4335a6269cab7ff784256bdb8ad762d5b96dacf1d011f5b4fcb3216",
+          "I65": "d3aebfb957baa1866cfe1cdc998091cd94de542743a2b421857bd81acd3c714c",
+          "I66": "d885d2f55c63caa22bb35572fc697db9f00f5323013e961be6a6d50f75222d20"
+        },
+        "status": "PENDING_TRANSFER",
+        "release_tag": "engine-m1-i68-backup"
+      },
+      "formal_metric_improvement": false,
+      "physics_history_new": true,
+      "checkpoint_ms": [
+        1000,
+        464,
+        272
+      ],
+      "next": "First Dots remote readback/exact restore/full unmodified verification (1000/464/272 audits). Once qualified resume f2/f4 from exact saved parents to original 1s; do not rerun or advance f1 past target. If long-run environment insufficient, move same solver to suitable long-lived execution; no repeat short physics study. E/M0/LC07 and dynamic coastline/finite sea/AMR still open. No controlled engine speedup claim.",
+      "prompt_validity": "VALID"
+    },
     "i67_wip": {
       "phase": "M1-I67",
       "status": "OPT_IN_AGGREGATE_REGRESSION_PARTIAL_NOT_ADMITTED",
