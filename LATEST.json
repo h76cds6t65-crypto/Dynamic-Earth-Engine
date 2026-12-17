@@ -1,5 +1,100 @@
 {
   "m1_current_candidate": {
+    "i43_wip": {
+      "phase": "M1-I43",
+      "status": "VERIFIED_OFFLINE_FINE_REPLAY_840MS_NOT_ADMITTED",
+      "commit": "8844266fa7c981d6fda95a49d64c7912405445eb",
+      "report": "docs/m1_integration_i43_review.md",
+      "physics_identity": "unchanged I32, frozen I36, same I37 runner",
+      "target_ticks_ns": [
+        1000000000,
+        1000000000,
+        1000000000
+      ],
+      "replay_ticks_ns": [
+        1000000000,
+        1000000000,
+        840000000
+      ],
+      "replay_commands": [
+        102,
+        102,
+        86
+      ],
+      "new_commands": 4,
+      "matched_commands": 290,
+      "total_commands": 306,
+      "remaining_commands": 16,
+      "original_prefix_match": [
+        102,
+        102,
+        82
+      ],
+      "fresh_restore_counts": [
+        469,
+        491,
+        516
+      ],
+      "frozen_payloads_verified": 516,
+      "batches": 1,
+      "completed_batches": 1,
+      "completed_batch_seconds": 107.725969417,
+      "timeout_batches": 1,
+      "gate": "PASS_FORWARD_NUMERIC_ONLY",
+      "diagnostic_relative": 0.060447790169429215,
+      "strict_shrink": true,
+      "full_replay": "PARTIAL_COARSE_MEDIUM_COMPLETE",
+      "ci": "NOT_RUN",
+      "independent_host": "NOT_RUN",
+      "previous_backup": "I42 Dots VERIFIED_RESTORE; GPT metadata exact, local ten archives/fresh restore verified; direct remote binary download NOT_RUN",
+      "private_archive": {
+        "name": "M1_I43_genesis_replay_EVIDENCE.zip",
+        "bytes": 902718,
+        "sha256": "abdf34c39c181f770d55e7b54ee5b5955e46f7a07b1f53d937791a54a6e5cdf6",
+        "payloads": 13,
+        "internal_manifest_sha256": "e0d4ca0f7bf8bdc39ea0686a2c8d9504e65d7a44cbeb2ddac841bd724b4daf14",
+        "dependencies": [
+          "I33 standalone",
+          "I34 delta",
+          "I35 delta",
+          "I36 delta",
+          "I37 evidence",
+          "I38 evidence",
+          "I39 evidence",
+          "I40 evidence",
+          "I41 evidence",
+          "I42 evidence"
+        ],
+        "target_manifest_sha256": "a7578392cdc52f7c125b7df14726d72aff5d85e81691fe23b40031cbb7d4cfb2",
+        "db_sha256": [
+          "d6e7c9053a44ce81fe58ec923fd19a5f4d97f0cb5ca6e7ce722f1aea2a91f0ea",
+          "3933dd3dceab56fcf5b5946b02d1ea64d61b9055d59186198aa7506ade962fc5",
+          "a81627513e993b7d105461aa69a72770f44d48a048c80fa32ffe5bebdc792739"
+        ],
+        "certificate_sha256": [
+          "955a2e8ff85e58679e9f99a160eafb988e1939cb1625450133e1288fa8009a9d",
+          "a8039a2b6c6950b895405072589e3a123becfd741b45e7b46f35bf3ab48b442c",
+          "fed80b2e73b1aa7c678a11916584463850a93a2047234bb8cf9b85e8b9247c90"
+        ],
+        "status": "PENDING_TRANSFER",
+        "dots_manifest": {
+          "name": "M1_I43_dots_manifest.json",
+          "bytes": 4705,
+          "sha256": "46d38e9d84ee8f0055d12fdf37657cee8d2696ef8025386d99d0577c8d03fb2e",
+          "parts": 0
+        }
+      },
+      "next": "Resume fine840→1000ms only, 16 commands; independent host and original formal prerequisites.",
+      "prompt_validity": "VALID",
+      "original_v011": {
+        "bytes": 5281189,
+        "sha256": "2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99",
+        "listed_hashes": 170,
+        "crc": "PASS",
+        "listed_sha": "PASS",
+        "remote_full_archive": "NOT_CONFIRMED"
+      }
+    },
     "i42_wip": {
       "phase": "M1-I42",
       "status": "VERIFIED_OFFLINE_FINE_REPLAY_800MS_NOT_ADMITTED",

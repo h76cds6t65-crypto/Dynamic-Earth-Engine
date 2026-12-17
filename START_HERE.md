@@ -1,5 +1,11 @@
 # Dynamic Earth Engine — 開發接續入口
 
+## 2026-12-17｜M1-I43 細網格物理重播840ms、找回原始v0.11（非正式准入）
+報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/8844266fa7c981d6fda95a49d64c7912405445eb/docs/m1_integration_i43_review.md 。I42 Dots VERIFIED_RESTORE，兩遠端附件size/digest exact，GPT直接遠端下載NOT_RUN。GPT本地I33–I42十ZIP及I42 JSON大小/SHA、CRC/精確成員集合/全部payload SHA與歷史重播前綴通過；fresh I34/I35/I36恢復469/491/516，全部516 payload前後不變，三DB SHA/integrity/FK PASS。找回原始v0.11完整ZIP 5281189 bytes SHA2eedcb7ca4e48de954fa592df266d73ccd0ec7c59ae139e58d973345d44bef99，CRC及170列明SHA PASS，重讀05/78。
+同I32/I37 runner，粗中102/102不重算，細82→86（800→840ms），新增4筆完整物理收據/chain/outbox/checkpoint吻合，合290/306，剩16筆；單一90s預算批次完成107.725969417s，非控制測速。streaming前置不支援、合併恢復逾時後續I36成功、首次重播工具逾時無新持久命令，budget0核對82後續跑成功。三證明budget0及fresh ZIP解出後重核PASS（無新物理命令）；I42前綴102/102/82 exact、粗中證明byte不變。無新核心/正式啟用/實測加速，I36原forward gate6.0447790169429215%/strict shrink true沿用；CI/獨立主機NOT_RUN，E017/E018/M0/M1 NOT_ADMITTED、M34 formal/I27 selected29/29、歷史15.7249046% FAIL及E299 BLOCKED保留。
+I43 evidence ZIP 902718 bytes SHAabdf34c39c181f770d55e7b54ee5b5955e46f7a07b1f53d937791a54a6e5cdf6，13 payload CRC/SHA/coverage PASS，內清冊SHAe0d4ca0f7bf8bdc39ea0686a2c8d9504e65d7a44cbeb2ddac841bd724b4daf14；外清冊4705 bytes SHA46d38e9d84ee8f0055d12fdf37657cee8d2696ef8025386d99d0577c8d03fb2e。I33–I36世界及I37–I42歷史依賴保留，無DB delta、不分卷，PENDING_TRANSFER；原始完整ZIP遠端保存尚未確認，另行核對備份。不重傳已驗祖先、不刪資料/付費/改main。下一步只續細840→1000ms，16筆待算，再獨立host及原准入。提示詞VALID。
+
+
 ## 2026-12-17｜M1-I42 細網格物理重播800ms（非正式准入）
 報告 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/66fb15f235f729d3461e403c74a3eeb5123ef895/docs/m1_integration_i42_review.md 。I41 Dots VERIFIED_RESTORE，兩遠端附件大小/SHA metadata exact；GPT遠端二進位下載NOT_RUN。GPT本地I33–I41九ZIP大小/SHA、I41 JSON及I37–I41 evidence CRC/SHA/exact coverage；fresh I33→I34→I35→I36恢復469/491/516，凍結I36全部516 payload及精確成員集合重核，三DB SHA/integrity/FK PASS。原v0.11完整ZIP未取得，參照保存05/78及原政策。
 同I32/I37 runner，粗/中102/102不重算，細72→82(700→800ms)，10筆新完整收據/chain/outbox/checkpoint吻合，合286/306，剩20筆。6個物理批次全部正常完成，合130.202890591秒，非walltime或加速比較；12/16秒預算保留原子命令餘裕。一次streaming前置呼叫不支援，未執行物理。I41前綴102/102/72 exact，粗中證明byte不變。三證明budget0及fresh ZIP解出後再核PASS（零新物理命令）。無新物理核心/正式啟用/實測加速；I36原forward gate6.0447790169429215%/strict shrink true沿用，尚非全factor重播。CI/獨立主機NOT_RUN，E017/E018/M0/M1 NOT_ADMITTED，M34 formal/I27 selected29/29、歷史15.7249046% FAIL及E299 BLOCKED保留。
