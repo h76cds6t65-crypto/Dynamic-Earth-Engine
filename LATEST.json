@@ -1,5 +1,131 @@
 {
   "m1_current_candidate": {
+    "i67_wip": {
+      "phase": "M1-I67",
+      "status": "OPT_IN_AGGREGATE_REGRESSION_PARTIAL_NOT_ADMITTED",
+      "parent_commit": "3bf27b664e11cf6f2814337cefb6017a11b66963",
+      "policy": "docs/UNIFIED_ENGINE_POLICY.md",
+      "root_blocker": "M1 original 1s cross-resolution sediment convergence",
+      "formal": "NOT_ADMITTED",
+      "formal_metric_improvement": false,
+      "physics_history_new": false,
+      "checkpoint_ms": [
+        576,
+        112,
+        112
+      ],
+      "stagnation": {
+        "prior_rounds": [
+          "I63",
+          "I64",
+          "I65"
+        ],
+        "same_method_stopped": "I66",
+        "i67": "new measured exact arithmetic bottleneck addressed; no reset and original gate still NOT_RUN"
+      },
+      "recovery": {
+        "I33": 438,
+        "I62": 30,
+        "I65": 23,
+        "I66": 10,
+        "original_v011": 170,
+        "coarse_sha256": "33be7a90991e23acfd733c12da60508c39269610335c503cb858378606295271",
+        "coarse_bytes": 85745664,
+        "scope": "local Library CRC/SHA/restore; GPT fresh full I66 physics replay NOT_RUN"
+      },
+      "dots": {
+        "i66": "VERIFIED_RESTORE",
+        "release_metadata": "2 attachments size/digest exact",
+        "independent_replay": "576 receipts PASS_FULL_REPLAY_FROM_REMOTE_DELTA",
+        "verified_at_utc": "2026-12-17T14:34:28.832Z",
+        "scope": "same solver separate environment; not independent physical solver"
+      },
+      "profile": {
+        "step": 576,
+        "profile_seconds": 2.009,
+        "geometry_calls": 262,
+        "geometry_cumulative_seconds": 0.99,
+        "validate_cumulative_seconds": 1.129,
+        "scope": "overlapping cProfile cumulative times; not additive"
+      },
+      "source_sha256": {
+        "exact_aggregate.py": "d867549e24a2adc3fbdea4eec1b889b437c78e9bdd7a34cae6f13c7d2b55d32b",
+        "test_exact_aggregate.py": "e1cd1ee81097096cb31f167cea32cc64dc4c51592356035753e76ff205623414",
+        "resume_opt.py": "2af5aa048cbecc8fb6aabf1f9045406806b8fdf1a57631a595e3712f63a17500"
+      },
+      "tests": {
+        "synthetic_cases": 1000,
+        "controls": [
+          "iterator fallback",
+          "mixed numeric fallback",
+          "exception alias restoration"
+        ],
+        "historical_steps": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            112
+          ],
+          [
+            1,
+            576
+          ],
+          [
+            2,
+            112
+          ],
+          [
+            4,
+            112
+          ]
+        ],
+        "all_exact_state_receipt": true,
+        "median_ratio_first": 0.47676784716488646,
+        "median_ratio_final": 0.4676915749827501,
+        "final_paired_seconds": [
+          [
+            0.6696067949999929,
+            0.31751785599999494
+          ],
+          [
+            0.7149679799999831,
+            0.3214458470000068
+          ],
+          [
+            0.6414991569999984,
+            0.3006025779999959
+          ],
+          [
+            0.7077770760000135,
+            0.30053390199998375
+          ],
+          [
+            0.6576726810000082,
+            0.30758797200002164
+          ]
+        ],
+        "wins": 5,
+        "scope": "choose+model single historical event; not full engine"
+      },
+      "batch_regression": {
+        "from_ms": 112,
+        "to_ms": 128,
+        "new_events": 16,
+        "commit_seconds": 15.647861138999929,
+        "head": "fc7d224ad415c35c96567738c3a8a33f4d4632b73c64f2ae7adfa9bc5aa52c20",
+        "db_sha256": "eb6df41d9f5da52a09ff4b50125f74c383527d98305d037075b51841d3a3ee90",
+        "rows_exact": 129,
+        "sqlite_integrity": "ok",
+        "foreign_key_violations": 0,
+        "original_verifier": "TIMEOUT after batch commit; no result JSON; byte-identical existing I65 artifact only, no new full replay"
+      },
+      "next": "Run original 1s continuation of same I65 physics, coarse576/mid112/fine112, use opt-in runner only in isolated process, complete original independent replay and measure actual commit/replay; do not promote on partial batch. Dynamic coastline, finite inventory, AMR/reflux, E/M0/LC07 open. If runtime still inadequate, stop repeated short checks and use suitable longer execution environment or mature exact kernel.",
+      "new_private_archive": "NONE_REPRODUCIBLE_PUBLIC_PATCH_AND_DUPLICATE_DB",
+      "prompt_validity": "VALID"
+    },
     "i66_wip": {
       "phase": "M1-I66",
       "status": "HISTORICAL_AUDIT_AND_COARSE_CONTINUATION_PASS_NOT_ADMITTED",
