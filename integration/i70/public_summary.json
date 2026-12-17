@@ -1,0 +1,170 @@
+{
+  "phase": "M1-I70",
+  "parent_commit": "46295feaad5957de28a3c9be6eb2653ccc7ed7e0",
+  "policy": "docs/UNIFIED_ENGINE_POLICY.md",
+  "status": "I68_DOTS_QUALIFIED_24_NEW_EVENTS_FULL_SUFFIX_AUDIT_NOT_ADMITTED",
+  "formal": "NOT_ADMITTED",
+  "formal_gate": "NOT_RUN_DIFFERENT_TIMES",
+  "formal_metric_improvement": false,
+  "physics_history_new": true,
+  "checkpoint_ms": [
+    1000,
+    480,
+    280
+  ],
+  "root_blocker": "M1 original 1s cross-resolution sediment convergence; sustained execution cost",
+  "stagnation": "I63–65 retained; I66 stopped repeating short-window physics changes; I68 new history, I69 qualification, I70 24 new events under constrained tool runtime, formal sediment metric not measured; do not reset",
+  "dots_i68": {
+    "status": "VERIFIED_RESTORE",
+    "index_blob": "64aee9c9685ce99d0f241f2b393b52689996c387",
+    "verified_at": "2026-12-17T16:39:15.489Z",
+    "original_I65_unmodified": true,
+    "original_receipts": 1736,
+    "exact_residual": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "wall_seconds": 1082.076772996,
+    "scope": "same solver independent environment; GPT checked index and eight release attachment metadata; no fresh private binary download"
+  },
+  "local_recovery": {
+    "I33": 438,
+    "I62": 30,
+    "I65": 23,
+    "I66": 10,
+    "I68": 25,
+    "original_v011": 170,
+    "all_archive_crc_sha": "PASS",
+    "I68_db_sha": "PASS"
+  },
+  "coarse_unchanged": {
+    "tick_ns": 1000000000,
+    "db_sha256": "fe648ac7cbc6803806873e26fb2447002c50d19bda3860e4261aaf70a905e62e"
+  },
+  "candidates": [
+    {
+      "factor": 2,
+      "head": [
+        480,
+        0,
+        480000000,
+        "a687580c3184b371a72f5c2698970196497a042eaf840769da413f50abf381d7"
+      ],
+      "db_sha256": "f924a785b0d36fcb11275d44049b87926fbd12d9a5177a4fb709c3c7566aeb11",
+      "db_bytes": 197750784,
+      "parent_sha256": "d1c35a7575e29fb710059326fba07e329a1259fbf4dffd86265270ea1395b46d",
+      "prefix_rows_exact": 465,
+      "new_events": 16,
+      "suffix_receipt_audits": 16,
+      "max_cfl": 0.06488722696206492,
+      "export_ng": "923605894112399",
+      "carbon_export_ng": 34618854618364,
+      "opening_seconds": 7.040170917000069,
+      "batch_seconds": [
+        6.197051271000419,
+        6.625363613000445
+      ],
+      "audit_worker_seconds": [
+        10.271165497000766,
+        10.358509915000468,
+        10.407431566999549,
+        10.235381837000205
+      ],
+      "verify_sha256": "0dd8348c25596e1f8557007ad6576a601b82dcef617fd290d5e7b9dc74efe547",
+      "dt_counts": {
+        "1000000": 480
+      },
+      "suffix_inventory_residual_exact": 0,
+      "full_new_db_replay": "NOT_RUN",
+      "sqlite_integrity": "ok",
+      "foreign_key_violations": 0,
+      "archive_restore": "PASS_EXACT"
+    },
+    {
+      "factor": 4,
+      "head": [
+        280,
+        0,
+        280000000,
+        "90c122003cc1dce8bbf0526828020b8955be406056e5f71704db37ef47a3c7b7"
+      ],
+      "db_sha256": "460332873851487d4e3bdf3dd0289bd20f49464ebfa2bcf234444c5973f59e88",
+      "db_bytes": 283787264,
+      "parent_sha256": "3d8958b5d8acf8f69fcfa7a16b8e705ddc26f50cc8b659bd4c65f5fe93412265",
+      "prefix_rows_exact": 273,
+      "new_events": 8,
+      "suffix_receipt_audits": 8,
+      "max_cfl": 0.12930590777143716,
+      "export_ng": "400500598151351",
+      "carbon_export_ng": 14592323682573,
+      "opening_seconds": 9.225433335999696,
+      "batch_seconds": [
+        5.2373268230003305,
+        5.554285280999466
+      ],
+      "audit_worker_seconds": [
+        7.264985214000262,
+        7.10378689800018,
+        7.498645405999923,
+        7.195689342000151
+      ],
+      "verify_sha256": "af23f255a9dea0d1c6a71ea7fe2618cb97576fdf8d32e68b57f4f48fad783e18",
+      "dt_counts": {
+        "1000000": 280
+      },
+      "suffix_inventory_residual_exact": 0,
+      "full_new_db_replay": "NOT_RUN",
+      "sqlite_integrity": "ok",
+      "foreign_key_violations": 0,
+      "archive_restore": "PASS_EXACT"
+    }
+  ],
+  "source_sha256": {
+    "resume_qualified": "e4d1c2e2219f3dfb7bd26593250445c3a4b0c85166eaa63576424da395730d97",
+    "checkpoint": "2fb4e13f2032e868548332ed8943a0b28c4c379e838f8594a722fb6b41d21e1a",
+    "verify_suffix": "fdf4617eb597eac5bf87a721d18f61a63e8af2c5535d7fccc7ebb65ca46299b2",
+    "make_delta": "654914f5e23d3e5d2e8a282c99e293948a744c3d8a6e2004bc57fafe6c4c8402"
+  },
+  "tests": {
+    "negative": [
+      "wrong factor",
+      "wrong length",
+      "same-size wrong digest",
+      "unsettled journal"
+    ],
+    "passed": 4,
+    "raw_negative_sha256": "f40a181819c8ee9fa92928c38eb5e7e57689a654b1ac1eb458a0cea1874760d9",
+    "commit_logs_sha256": [
+      "e48bc2c6a9bd1422ba85299b034201878523b5ae796c5ee2ad5dbc42dd233249",
+      "8f7e2e12ed632f95e204ca5c9d4e4f2dfd57698cc84c081bb6e0f9608570d219"
+    ],
+    "runner": "tool timeout after committed batches, no original runner final JSON; all 24 suffix audited separately by original I69 workers; exact prefix and range boundary checks; first suffix aggregator typo corrected before final PASS"
+  },
+  "archive": {
+    "name": "M1_I70_qualified_continuation_DELTA.zip",
+    "bytes": 5267713,
+    "sha256": "97ed9b2282346f1d863d9f3e42b6d78a82bf726ccd71d7e6e1961db3502a6db8",
+    "parts": [],
+    "payloads": 26,
+    "zip_members": 27,
+    "internal_manifest_sha256": "47bf718998e047d7225f023e5ec17e72be68bd44ee1f9289bec671434db4c389",
+    "manifest": {
+      "name": "M1_I70_dots_manifest.json",
+      "bytes": 4673,
+      "sha256": "6b1a4cf0bb9c6c6b143c2aa74436e579943359a93df543092c6bb7254b1af310"
+    },
+    "release_tag": "engine-m1-i70-backup",
+    "dependencies": {
+      "I33": "73e518fe862a73d7e44e7ed87d5623c0b5889c52c2a0589246841cf0dc01cf98",
+      "I62": "866b5a06e4335a6269cab7ff784256bdb8ad762d5b96dacf1d011f5b4fcb3216",
+      "I65": "d3aebfb957baa1866cfe1cdc998091cd94de542743a2b421857bd81acd3c714c",
+      "I66": "d885d2f55c63caa22bb35572fc697db9f00f5323013e961be6a6d50f75222d20",
+      "I68": "b1f0f2cf76f0538ca0d8eeede8af4956ae867f2d8558112335dc7585644d28d9"
+    },
+    "status": "PENDING_TRANSFER"
+  },
+  "next": "Dots backup/remote recovery and original full serial 480+280 replays; after qualification continue same solver with longer-lived execution, f2 520ms remaining, f4 720ms remaining, no coarse repeat. I70 opt-in only exact I68 parent, do not generalize trust without qualification. E/M0/LC07/dynamic coast/finite inventory/AMR still open; no speedup claim or gate changes.",
+  "prompt_validity": "VALID"
+}
