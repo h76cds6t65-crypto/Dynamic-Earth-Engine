@@ -1,0 +1,9 @@
+test_geometry (__main__.SupportTests.test_geometry) ... ok
+test_no_silent_native_activation (__main__.SupportTests.test_no_silent_native_activation) ... ok
+test_projection_and_actual_receipts (__main__.SupportTests.test_projection_and_actual_receipts) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.465s
+
+OK
+NEW_ACTUAL 2000000 375 6

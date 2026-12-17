@@ -1,5 +1,70 @@
 {
   "m1_current_candidate": {
+    "i54_wip": {
+      "phase": "M1-I54",
+      "parent_phase": "M1-I53",
+      "parent_commit": "1b5d434dfb6f4ccc83be54730d5d00b209f8c355",
+      "status": "FULL_STAGED_I48_I51_REGRESSION_AND_RATIO2_REMAP_LOOP_PASS_NOT_ADMITTED",
+      "report": "docs/m1_integration_i54_review.md",
+      "staged_public_blobs": 17,
+      "frozen_source_members": 380,
+      "original_v011_members": 170,
+      "i48_i51_tests_passed": 12,
+      "i48_i51_test_seconds": [
+        3.484,
+        20.734,
+        0.465,
+        3.231
+      ],
+      "i50_archive_events": 12,
+      "i50_archive_microsteps": 80,
+      "i50_archive_water_face_receipts": 9600,
+      "i50_archive_parent_scalar_checks": 3375,
+      "i51_final_heads": [
+        "e0b768fe2a09ee75abfc38aa639098e8ddf955e55d6b4189a3d0d9a0f706e7a9",
+        "3904200c026e624eead3bd9b1da8a46ac28d25a45bbc77455deb38a36c1d22c6"
+      ],
+      "ratio2_joint_loop": {
+        "cells": [
+          15,
+          22,
+          22,
+          15,
+          15
+        ],
+        "events": 5,
+        "epoch": 2,
+        "tick_ns": 1500000,
+        "carbon_total_ng": 2321428571422,
+        "carbon_payments_ng": [
+          1071416,
+          1072376,
+          1071920
+        ],
+        "water_solid_carbon_residual": 0,
+        "mixed_nonzero": 0,
+        "head": "262db02848ad830a928f4107331bd27d0fb673253ad1e8324eb1de4eb8d0c7b2",
+        "heterogeneous_rejected": true,
+        "heterogeneous_nonzero_mixed_steps": 10,
+        "heterogeneous_head": "da2c857239b6d041360d8802e50a7e4cded535f7794accd797ab85c9b93a5659",
+        "rejections": 8,
+        "repeat_stdout_exact": true,
+        "first_wall_seconds": 5.042
+      },
+      "evidence_blobs": {
+        "test_joint_loop.py": "a4efbcd99efa94c1bab55479731249be50176eb6",
+        "joint.json": "1945a1bfe1aff8a80bf89226bf3679c96a95c556",
+        "i48.log": "b3aca33cfb8d3bb290f034afa2d3b4edc5b9cedf",
+        "i49.log": "df0c44166b1bb17fc4c7eab1f63e960bb2dae467",
+        "i50.log": "a17449a239d2fc9556d0593e3f976f6e107ff08e",
+        "i50_archive.json": "64d88fa118bcdc0f57fb29921c3cf10735bb6e59",
+        "i51.log": "c0306c727ece7100c733d74e51ca1377c09a5b21"
+      },
+      "formal": "NOT_ADMITTED",
+      "private_archive": "NONE_NEW_REPRODUCIBLE_TEST",
+      "next": "Integrate native layered local erosion/deposition/finite opening donor receipts and pore geometry on common coast support, then conservative wet heterogeneous remap and actual coarse-fine flux loop. Continue M0/LC07 gates; no further duplicate fixed-bed regression unless dependencies change.",
+      "prompt_validity": "VALID"
+    },
     "i53_wip": {
       "phase": "M1-I53",
       "parent_phase": "M1-I52",

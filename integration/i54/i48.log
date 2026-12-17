@@ -1,0 +1,9 @@
+test_closed_loop (__main__.IntegerEpochTest.test_closed_loop) ... ok
+test_donor_and_capacity (__main__.IntegerEpochTest.test_donor_and_capacity) ... ok
+test_evolved_heterogeneity_reject (__main__.IntegerEpochTest.test_evolved_heterogeneity_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 3.484s
+
+OK
+CLOSED_LOOP [15, 22, 22, 15, 15] paid_ng [1071306, 0, 1072268, 0, 1071812] total_ng 2321428571422 head (5, 2, 1500000, '961561043f041ea406dc35a30e7a988dab4fddbad402e55c7a80908596c3346d')
