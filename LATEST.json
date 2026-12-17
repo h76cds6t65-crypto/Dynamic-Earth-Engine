@@ -1,5 +1,188 @@
 {
   "m1_current_candidate": {
+    "i65_wip": {
+      "phase": "M1-I65",
+      "parent_commit": "ea2d1b7788ddc4130b79893d5e7fb44e992970c2",
+      "status": "DIAGNOSTIC_NOT_ADMITTED",
+      "scope": "I64 generated uniform route, I63 CFL scheduler, I58 unchanged material equations, I61 ledger; fresh uniform histories from I60 native zero-time source. Interrupted turn completed all four runs with exit 0; current turn verified saved logs, exact database bytes and structure, no fresh physics replay.",
+      "runs": [
+        {
+          "name": "f1",
+          "factor": 1,
+          "cells": 25,
+          "head": [
+            112,
+            0,
+            112000000,
+            "82adc64104e952a7af5c7b850c5ae44ee403ce16d2892f5a97acdfcfc99eee0a"
+          ],
+          "db_bytes": 5849088,
+          "db_sha256": "993b16aeeb9891c10324ce86d8b64a960eec8065522c26f7c8a0304377cd2f3a",
+          "receipt_audits": 112,
+          "export_ng": "1984865096464",
+          "carbon_export_ng": 133623945098,
+          "max_cfl": 0.03073449184342793,
+          "commit_seconds": 16.881916674999957,
+          "replay_seconds": 16.72953262200008,
+          "verify_seconds": 19.74613646600028,
+          "gross_kg": {
+            "E": 15.804320502954,
+            "D": 0.013575199858,
+            "B": 0.005992044789,
+            "T": 1.988364304525
+          }
+        },
+        {
+          "name": "f2",
+          "factor": 2,
+          "cells": 100,
+          "head": [
+            112,
+            0,
+            112000000,
+            "4e1cb2e87f1f7c3a4a611cc08b0e9aa8b383b6353a7da772c49595d91082715d"
+          ],
+          "db_bytes": 22384640,
+          "db_sha256": "5d2577bac31ae01ca8f46c24a4e613a0a984ccd051fd2ad394b7ef813ded3c09",
+          "receipt_audits": 112,
+          "export_ng": "7505153480539",
+          "carbon_export_ng": 228965257855,
+          "max_cfl": 0.0615841565310491,
+          "commit_seconds": 30.6963072249996,
+          "replay_seconds": 26.587956845999997,
+          "verify_seconds": 39.253417163999984,
+          "gross_kg": {
+            "E": 39.696935913744,
+            "D": 0.042699378951,
+            "B": 0.072929075543,
+            "T": 8.84804431981
+          }
+        },
+        {
+          "name": "f4",
+          "factor": 4,
+          "cells": 400,
+          "head": [
+            112,
+            0,
+            112000000,
+            "feacd5f4683ad7a171172322babd4a45e2c33a3e32a9e79e9a543b1f4bb20029"
+          ],
+          "db_bytes": 82489344,
+          "db_sha256": "2a48d40a99810c8623b23354b64989d07fe6eb1037ac40e750f4100cc0f4325f",
+          "receipt_audits": 112,
+          "export_ng": "23562030292220",
+          "carbon_export_ng": 834180518160,
+          "max_cfl": 0.12331198074540287,
+          "commit_seconds": 78.70651664300021,
+          "replay_seconds": 70.70780822799998,
+          "verify_seconds": 123.12996323400012,
+          "gross_kg": {
+            "E": 77.634676590998,
+            "D": 0.097435768358,
+            "B": 0.470088501308,
+            "T": 32.455726519897
+          }
+        },
+        {
+          "name": "f1_resume",
+          "factor": 1,
+          "cells": 25,
+          "head": [
+            128,
+            0,
+            128000000,
+            "fc7d224ad415c35c96567738c3a8a33f4d4632b73c64f2ae7adfa9bc5aa52c20"
+          ],
+          "db_bytes": 6930432,
+          "db_sha256": "eb6df41d9f5da52a09ff4b50125f74c383527d98305d037075b51841d3a3ee90",
+          "receipt_audits": 128,
+          "export_ng": "3600527911363",
+          "carbon_export_ng": 239991962977,
+          "max_cfl": 0.030753220798646768,
+          "commit_seconds": 18.17114344399988,
+          "replay_seconds": 18.10297940700002,
+          "verify_seconds": 22.448719120000078,
+          "prefix_rows_exact": 113,
+          "new_events": 16,
+          "gross_kg": {
+            "E": 25.376216614131,
+            "D": 0.026324327971,
+            "B": 0.011240336573,
+            "T": 3.625746931375
+          }
+        }
+      ],
+      "compare112": {
+        "uniform_export_ng": [
+          "1984865096464",
+          "7505153480539",
+          "23562030292220"
+        ],
+        "mixed_export_ng": [
+          "13350140401239",
+          "32714488558104",
+          "58749687930166"
+        ],
+        "uniform_previous_gap_ng": "5520288384075",
+        "uniform_current_gap_ng": "16056876811681",
+        "uniform_mid_fine_relative": 0.6814725476769655,
+        "mixed_mid_fine_relative": 0.4431546836982226,
+        "strict_shrink": false,
+        "formal_gate": "NOT_RUN_112MS"
+      },
+      "verification": {
+        "original_execution_exit_codes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "unique_new_evolution_events": 352,
+        "receipt_audit_executions": 464,
+        "structural_rows_including_genesis": 468,
+        "receipt_inventory_residual_exact": 0,
+        "prefix_rows_exact": 113,
+        "archive_crc_payloads": 23,
+        "reassembly": "PASS",
+        "restore_structural": "PASS",
+        "restored_copy_physical_replay": "NOT_RUN",
+        "remote_binary_download": "NOT_RUN"
+      },
+      "archive": {
+        "name": "M1_I65_uniform_112ms_CANDIDATE.zip",
+        "bytes": 21772347,
+        "sha256": "d3aebfb957baa1866cfe1cdc998091cd94de542743a2b421857bd81acd3c714c",
+        "parts": [
+          {
+            "name": "M1_I65_uniform_112ms_CANDIDATE.zip.part001",
+            "bytes": 19000000,
+            "sha256": "2d4f35fd52987f6c236e77d8b8d4bd68846dd53fe9738ff6d21ba4e8abe53cd7"
+          },
+          {
+            "name": "M1_I65_uniform_112ms_CANDIDATE.zip.part002",
+            "bytes": 2772347,
+            "sha256": "b3088abf8fc4be03cf205fd7eeb5725aa49480b02f88d5e383164658e1f88101"
+          }
+        ],
+        "payload_count": 23,
+        "inner_manifest_sha256": "19f4fbd8e6be9660fed38b8fef90327e4edd8378dc17503314d27f536e7b865e",
+        "manifest": {
+          "name": "M1_I65_dots_manifest.json",
+          "bytes": 9815,
+          "sha256": "eec975ad83199888ba3522823d24a02e692e268c8fbe4af7161a93d820309a98"
+        },
+        "dependencies": {
+          "I62": "866b5a06e4335a6269cab7ff784256bdb8ad762d5b96dacf1d011f5b4fcb3216",
+          "I33": "73e518fe862a73d7e44e7ed87d5623c0b5889c52c2a0589246841cf0dc01cf98"
+        },
+        "status": "PENDING_TRANSFER"
+      },
+      "timing": "Local parallel initial runs and separate continuation; no controlled performance comparison.",
+      "formal": "NOT_ADMITTED",
+      "prompt_validity": "VALID",
+      "next": "Do not tune coefficients to match mixed or fine results. Preserve both supports; examine resolution-sensitive shear/erosion and face transport; integrate existing G1/M268 only with real support. Resume unchanged uniform candidates to original one second when justified; dynamic coastal topology/finite reservoir, true AMR/reflux and E/M0/LC07 remain open."
+    },
     "i64_wip": {
       "phase": "M1-I64",
       "parent_commit": "444f3a19a3e199478892e8e136e96138577b4f8c",
