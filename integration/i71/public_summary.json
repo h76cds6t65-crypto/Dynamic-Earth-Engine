@@ -1,0 +1,145 @@
+{
+  "phase": "M1-I71",
+  "parent_commit": "6eae9500bb1097e9d4c7487b0bedb77e16589ba3",
+  "status": "FINITE_PRESCRIBED_HEAD_RESERVOIR_CORE_ADAPTER_REGRESSION_PASS_NOT_ADMITTED",
+  "policy": "docs/UNIFIED_ENGINE_POLICY.md",
+  "formal": "NOT_ADMITTED",
+  "formal_gate": "NOT_RUN_DIFFERENT_TIMES",
+  "formal_metric_improvement": false,
+  "physics_history_new": false,
+  "checkpoint_ms": [
+    1000,
+    480,
+    280
+  ],
+  "root_blocker": "original 1s convergence plus sustained compute; additional finite-ocean inventory gate",
+  "stagnation": "I63–65 record retained; I68 and I70 advanced actual history, I69 replay, I71 addresses distinct required finite inventory interface while I70 Dots full replay is pending; no reset or promotion",
+  "dots_i70": {
+    "status": "VERIFIED_REMOTE_BYTES",
+    "index_blob": "7e279aa20942a4eb998e393175c6b0b35bb0465b",
+    "verified_at": "2026-12-17T17:19:45.731Z",
+    "original_full_serial_replay": "IN_PROGRESS",
+    "restore": "PASS both",
+    "release_metadata": "2 attachment sizes/digests exact",
+    "scope": "GPT read index and metadata; no new private binary download"
+  },
+  "local_recovery": {
+    "archive_sha_crc": "PASS 7 archives including v0.11",
+    "payload_member_sha": "552/552 I33/I62/I65/I66/I68/I70",
+    "current_db_sha": "PASS coarse I68 and I70 f2/f4",
+    "scope": "existing local archives/databases, no fresh new I70 full replay"
+  },
+  "candidate": {
+    "model": "i71-finite-prescribed-head-reservoir-v1",
+    "fresh_genesis_only": true,
+    "scope": "adapter around original I65 common core; finite clean water budget, stored solid/carbon sink, static prescribed head and fixed sea mask, explicit failure if gross opening payment insufficient, no same-step return credit, no dynamic connectivity, mixing, resuspension or ocean dynamics",
+    "formal_integration": false,
+    "regression": {
+      "controls": [
+        "opening stock overdraw despite net return",
+        "exact capacity commit/reopen/replay",
+        "forged water stock",
+        "forged solid stock",
+        "carbon carrier overdraw",
+        "missing reset",
+        "duplicate reset",
+        "forged reset amount",
+        "stale opening"
+      ],
+      "opening_test": {
+        "exact_opening_accepted": true,
+        "required_m3": [
+          "0x9",
+          "0xbc4b381d18800"
+        ],
+        "returned_m3": [
+          "0x1c565057a7c2b8e18089427",
+          "0x2f12ce074620000000000000"
+        ],
+        "zero_opening_rejected": true
+      },
+      "runs": [
+        {
+          "carbon_export_ng": 230069219,
+          "events": 40,
+          "export_ng": "3286703148",
+          "factor": 1,
+          "ocean": {
+            "carbon_ng": 230069219,
+            "solid_kg": [
+              "0x30f9c70b",
+              "0x3a35294400"
+            ],
+            "water_m3": [
+              "0x16893f7cee5abe8ebef65edf",
+              "0x96a2934a7a0000000000000"
+            ]
+          },
+          "original_audits": 40,
+          "original_state_receipt_exact": 40,
+          "seconds": 5.6849175070001365,
+          "source_unchanged": true,
+          "whole_world_water_solid_carbon_exact": 40
+        },
+        {
+          "carbon_export_ng": 0,
+          "events": 1,
+          "export_ng": "0",
+          "factor": 2,
+          "ocean": {
+            "carbon_ng": 0,
+            "solid_kg": [
+              "0x0",
+              "0x1"
+            ],
+            "water_m3": [
+              "0x30d8330cc09c078e18089427",
+              "0x2f12ce074620000000000000"
+            ]
+          },
+          "original_audits": 1,
+          "original_state_receipt_exact": 1,
+          "seconds": 0.3507596740000736,
+          "source_unchanged": true,
+          "whole_world_water_solid_carbon_exact": 1
+        },
+        {
+          "carbon_export_ng": 0,
+          "events": 1,
+          "export_ng": "0",
+          "factor": 4,
+          "ocean": {
+            "carbon_ng": 0,
+            "solid_kg": [
+              "0x0",
+              "0x1"
+            ],
+            "water_m3": [
+              "0x30d8330cc09c078e18089427",
+              "0x2f12ce074620000000000000"
+            ]
+          },
+          "original_audits": 1,
+          "original_state_receipt_exact": 1,
+          "seconds": 0.9182426309998846,
+          "source_unchanged": true,
+          "whole_world_water_solid_carbon_exact": 1
+        }
+      ],
+      "scope": "fresh genesis fixed prescribed head finite clean water supply; sediment/carbon retained in external bookkeeping stock; no ocean mixing, dynamic topology or M1 admission",
+      "seconds": 9.628995695999947
+    },
+    "negative_controls": 8,
+    "positive_durable_control": 1,
+    "reference_state_receipt_matches": 42,
+    "global_water_solid_carbon_exact_checks": 42,
+    "source_sha256": {
+      "finite_reservoir": "5a30e7aa0a64c134f260e337f35251e86a1c46e69a70f6f4c0bf6662e4d725cb",
+      "test": "6f62fff6d496504baee2f0fcd03fd51a220eac012c1ed765a302a9f2190cd7dc",
+      "result": "fbe6c61e22a073e4009609bc9dde2afac51f0bc80ca96b987ce514d8ec96e9f3"
+    }
+  },
+  "new_private_archive": "NONE_REPRODUCIBLE_SMALL_CODE_AND_TESTS",
+  "next": "After I70 Dots original full 760 replay PASS, use unchanged I67 resume_opt.py + I65 resume_uniform.py with I70 structural.json parents in a suitable long-lived environment; original 1e9 ns target and original full replay, no small-batch churn. Continue f2/f4, not f1. Finite inventory adapter is separate fresh-genesis candidate; next actual coastal connectivity/head exhaustion policy and dynamic sea tests required before integration; E/M0/LC07/AMR still open.",
+  "prompt_validity": "VALID"
+}

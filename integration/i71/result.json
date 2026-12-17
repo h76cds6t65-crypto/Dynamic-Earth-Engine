@@ -1,0 +1,95 @@
+{
+  "controls": [
+    "opening stock overdraw despite net return",
+    "exact capacity commit/reopen/replay",
+    "forged water stock",
+    "forged solid stock",
+    "carbon carrier overdraw",
+    "missing reset",
+    "duplicate reset",
+    "forged reset amount",
+    "stale opening"
+  ],
+  "opening_test": {
+    "exact_opening_accepted": true,
+    "required_m3": [
+      "0x9",
+      "0xbc4b381d18800"
+    ],
+    "returned_m3": [
+      "0x1c565057a7c2b8e18089427",
+      "0x2f12ce074620000000000000"
+    ],
+    "zero_opening_rejected": true
+  },
+  "runs": [
+    {
+      "carbon_export_ng": 230069219,
+      "events": 40,
+      "export_ng": "3286703148",
+      "factor": 1,
+      "ocean": {
+        "carbon_ng": 230069219,
+        "solid_kg": [
+          "0x30f9c70b",
+          "0x3a35294400"
+        ],
+        "water_m3": [
+          "0x16893f7cee5abe8ebef65edf",
+          "0x96a2934a7a0000000000000"
+        ]
+      },
+      "original_audits": 40,
+      "original_state_receipt_exact": 40,
+      "seconds": 5.6849175070001365,
+      "source_unchanged": true,
+      "whole_world_water_solid_carbon_exact": 40
+    },
+    {
+      "carbon_export_ng": 0,
+      "events": 1,
+      "export_ng": "0",
+      "factor": 2,
+      "ocean": {
+        "carbon_ng": 0,
+        "solid_kg": [
+          "0x0",
+          "0x1"
+        ],
+        "water_m3": [
+          "0x30d8330cc09c078e18089427",
+          "0x2f12ce074620000000000000"
+        ]
+      },
+      "original_audits": 1,
+      "original_state_receipt_exact": 1,
+      "seconds": 0.3507596740000736,
+      "source_unchanged": true,
+      "whole_world_water_solid_carbon_exact": 1
+    },
+    {
+      "carbon_export_ng": 0,
+      "events": 1,
+      "export_ng": "0",
+      "factor": 4,
+      "ocean": {
+        "carbon_ng": 0,
+        "solid_kg": [
+          "0x0",
+          "0x1"
+        ],
+        "water_m3": [
+          "0x30d8330cc09c078e18089427",
+          "0x2f12ce074620000000000000"
+        ]
+      },
+      "original_audits": 1,
+      "original_state_receipt_exact": 1,
+      "seconds": 0.9182426309998846,
+      "source_unchanged": true,
+      "whole_world_water_solid_carbon_exact": 1
+    }
+  ],
+  "scope": "fresh genesis fixed prescribed head finite clean water supply; sediment/carbon retained in external bookkeeping stock; no ocean mixing, dynamic topology or M1 admission",
+  "seconds": 9.628995695999947
+}
