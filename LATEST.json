@@ -1,5 +1,118 @@
 {
   "m1_current_candidate": {
+    "i63_wip": {
+      "phase": "M1-I63",
+      "status": "CFL_BARRIER_PASSED_LOCAL_DIAGNOSTIC_NOT_ADMITTED",
+      "candidate": {
+        "factor": 4,
+        "cells": 512,
+        "parent_head": [
+          96,
+          0,
+          96000000,
+          "a22886d068cacc42d84d34106f8f8d18cf5ba03146496cc1ed5cdc82da7fe696"
+        ],
+        "parent_sha256": "7e1de3da2f277c035dbecaa80a4a0346d5b39068a2fe316f53cccd5ce4818426",
+        "head": [
+          125,
+          0,
+          112000000,
+          "00f0739859196bc379852439f1d450c482d1cc807937ea3a0fa4f3b68c819004"
+        ],
+        "state_pin": "75ee8a41b164dae5156f325b533dd9e05f2b943613f8b70c31a4d5228c35ee17",
+        "db_bytes": 147288064,
+        "db_sha256": "24a8981c50c5f8965248773396af752ea58072a1d8c91deb1efd856b1c7894c4",
+        "receipt_audits": 125,
+        "new_receipt_audits": 29,
+        "new_dt_counts": {
+          "500000": 26,
+          "1000000": 3
+        },
+        "new_max_cfl": 0.3999883827191198,
+        "schedule_trials": 42,
+        "export_ng": "58749687930166",
+        "carbon_export_ng": 2140885018801,
+        "batch_seconds": [
+          120.26249356400001,
+          30.561624071000097
+        ],
+        "commit_seconds": 150.8241176350001,
+        "replay_seconds": 150.266860844,
+        "verify_seconds": 250.455538166,
+        "failure": null,
+        "original_full_result_sha256": "aca30d62e6382dcf62e4fcd825615ae38046fbc653fab3b6b127b1c361364885",
+        "delta_jsonl_sha256": "e2265f99626e281c40f4d3d8b92b60aa40b96b6366006ec32ba1ba8e13fd10c7"
+      },
+      "coarse_mid_unchanged_I62_ms": [
+        544,
+        320
+      ],
+      "common112": {
+        "export_ng": {
+          "1": "13350140401239",
+          "2": "32714488558104",
+          "4": "58749687930166"
+        },
+        "relative_mid_fine": 0.4431546836982226,
+        "strict_shrink": false,
+        "previous_gap_ng": "19364348156865",
+        "current_gap_ng": "26035199372062",
+        "formal_gate": "NOT_RUN_112MS_MIXED_SUPPORT"
+      },
+      "temporal_probe": {
+        "start_ns": 99000000,
+        "end_ns": 100000000,
+        "half_step_export_kg": 1.140318578939,
+        "quarter_step_export_kg": 1.142443701056,
+        "relative_difference": 0.0018601547849015898,
+        "scope": "same-model local temporal difference; no formal error budget"
+      },
+      "verification": {
+        "I62_I33_payloads_hash_crc": 468,
+        "original_v011_I46_I59_outer_sha_crc": "PASS",
+        "prefix_rows_including_genesis_exact": 97,
+        "unit_test_groups": 3,
+        "full_original_ledger_replay": 125,
+        "receipt_inventory_residual_exact": 0,
+        "adaptive_schedule_recheck": "PASS",
+        "delta_restore_exact_bytes": "PASS",
+        "truncated_delta_rejected_no_output": "PASS",
+        "archive_crc_payload_and_restore": "PASS",
+        "restored_copy_full_physics": "NOT_RUN",
+        "direct_private_remote_binary_download": "NOT_RUN",
+        "dots_I62_at_start": "PENDING_TRANSFER",
+        "dots_I63": "PENDING_TRANSFER"
+      },
+      "timing_scope": "opening replay included in first batch; local runs with concurrent short probe, not matched acceleration; no global extrapolation",
+      "formal": "E017/E018/M0/M1 NOT_ADMITTED",
+      "archive": {
+        "name": "M1_I63_fine_adaptive_DELTA.zip",
+        "bytes": 9646658,
+        "sha256": "0d41742cc206097323880f5dd7b54ac63c95da20e9f4a8cde2f9a0f287f74c98",
+        "payload_count": 13,
+        "inner_manifest_sha256": "d55b4981662cad8b9367a0908933648bf1492e26dabe3bf873d580805596cd5e",
+        "manifest": {
+          "name": "M1_I63_dots_manifest.json",
+          "bytes": 3302,
+          "sha256": "3fa7a60abba501bcf04365e885598f3f68fd12a5f3935921365d5414fafce0ca"
+        },
+        "dependencies": {
+          "I62": {
+            "name": "M1_I62_common_coast_CANDIDATE.zip",
+            "bytes": 86444509,
+            "sha256": "866b5a06e4335a6269cab7ff784256bdb8ad762d5b96dacf1d011f5b4fcb3216",
+            "remote_status_at_start": "PENDING_TRANSFER"
+          },
+          "I33": {
+            "bytes": 34157849,
+            "sha256": "73e518fe862a73d7e44e7ed87d5623c0b5889c52c2a0589246841cf0dc01cf98"
+          }
+        },
+        "status": "PENDING_TRANSFER"
+      },
+      "next": "Prioritize identifying physical source of 112ms export gap using existing subgrid, native support and shared flux methods; preserve unchanged I58 adaptive candidate, continue full original one-second tests when appropriate, separate temporal/spatial errors; dynamic sea finite reservoir and real AMR, M0 LC07 open. Controller verify currently pins fixed 96ms prefix and one target; general segmented adaptive history verification needed before extending.",
+      "prompt_validity": "VALID; approved supplement 25/20/20/15/15/5"
+    },
     "i62_wip": {
       "phase": "M1-I62",
       "status": "INCOMPLETE_NOT_ADMITTED",

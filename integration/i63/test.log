@@ -1,0 +1,8 @@
+test_replay_and_rollback (__main__.Tests.test_replay_and_rollback) ... ok
+test_schedule_and_invalid (__main__.Tests.test_schedule_and_invalid) ... ok
+test_stale_and_tamper (__main__.Tests.test_stale_and_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.025s
+
+OK

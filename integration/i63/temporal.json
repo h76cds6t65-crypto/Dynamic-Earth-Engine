@@ -1,0 +1,54 @@
+{
+  "diff": {
+    "bed_kg": {
+      "l1": 0.005964394196,
+      "relative_l1": 2.995763430623115e-07
+    },
+    "pore_m3": {
+      "l1": 1.5590839266902516e-06,
+      "relative_l1": 3.1621846091984653e-07
+    },
+    "qx": {
+      "l1": 0.000108158806097,
+      "relative_l1": 1.6509748940502586e-05
+    },
+    "qy": {
+      "l1": 9.7449503382e-05,
+      "relative_l1": 1.7293497536485822e-05
+    },
+    "surface_m3": {
+      "l1": 3.684020783629177e-05,
+      "relative_l1": 8.537245570078172e-07
+    },
+    "suspended_kg": {
+      "l1": 0.003839272079,
+      "relative_l1": 8.201029945299728e-05
+    },
+    "window_export_kg": {
+      "absolute_difference": 0.002125122117,
+      "half": 1.140318578939,
+      "quarter": 1.142443701056,
+      "relative_difference": 0.0018601547849015898
+    }
+  },
+  "end_ns": 100000000,
+  "opening_pin": "d7a405f32ea9d50ebf23f6c227f5bfe1779f0701bbc0c6a94d2125be080442c5",
+  "runs": {
+    "250000": {
+      "export_ng": "43755608525663",
+      "max_cfl": 0.10010511855079032,
+      "seconds": 9.785171321999997,
+      "state_pin": "7ff40ef1a4a508c8f875d6133bda19cf8db83375a7dd73c640e2a20a3240ca5f",
+      "steps": 4
+    },
+    "500000": {
+      "export_ng": "43753483403546",
+      "max_cfl": 0.2001801831310484,
+      "seconds": 4.72096068399992,
+      "state_pin": "d2d30403b8d8cb7ae2ad09a5e750ca1032df81d7b93d3a0c64ee4f9d08ec0962",
+      "steps": 2
+    }
+  },
+  "scope": "short same-model temporal diagnostic, no error budget acceptance, no new commits",
+  "start_ns": 99000000
+}

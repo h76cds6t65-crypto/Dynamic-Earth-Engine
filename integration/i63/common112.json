@@ -1,0 +1,13 @@
+{
+  "current_gap_ng": "26035199372062",
+  "export_ng": {
+    "1": "13350140401239",
+    "2": "32714488558104",
+    "4": "58749687930166"
+  },
+  "formal_gate": "NOT_RUN_112MS_MIXED_SUPPORT",
+  "previous_gap_ng": "19364348156865",
+  "relative_mid_fine": 0.4431546836982226,
+  "strict_shrink": false,
+  "tick_ns": 112000000
+}
