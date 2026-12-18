@@ -4241,6 +4241,20 @@
       },
       "next": "Continue only fine same I32 identity to 1s; full replay; original gate; subgrid/reflux if needed.",
       "prompt_validity": "VALID"
+    },
+    "i70_qualification_readback": {
+      "status": "VERIFIED_RESTORE",
+      "index_blob": "e9899a887cc99719802c763143321b7378644773",
+      "original_full_serial_replay": "PASS",
+      "receipts": 760,
+      "inventory_residual": 0,
+      "checkpoint_ms": [
+        1000,
+        480,
+        280
+      ],
+      "scope": "Dots evidence readback only; supersedes historical I71 pending status; no new physics",
+      "formal": "NOT_ADMITTED"
     }
   },
   "schema": 1,
