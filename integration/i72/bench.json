@@ -1,0 +1,82 @@
+{
+  "baseline": "I67 exact_aggregate",
+  "scope": "I70 stored events. No change to canonical state or receipt. Concurrent workloads, no end-to-end speed inference.",
+  "cases": [
+    {
+      "factor": 4,
+      "event": 280,
+      "pairs": [
+        {
+          "exact_aggregate": 1.1959856729999956,
+          "accelerated": 0.8388407679999546
+        },
+        {
+          "accelerated": 0.9103175379999584,
+          "exact_aggregate": 1.1106088689999751
+        },
+        {
+          "exact_aggregate": 1.279473734000021,
+          "accelerated": 0.9530454009999971
+        },
+        {
+          "accelerated": 0.9953807379999944,
+          "exact_aggregate": 1.1790370349999648
+        },
+        {
+          "exact_aggregate": 1.2171753559999843,
+          "accelerated": 0.9358703999999989
+        },
+        {
+          "accelerated": 1.642744265000033,
+          "exact_aggregate": 2.369566288000044
+        },
+        {
+          "exact_aggregate": 1.254964130000019,
+          "accelerated": 1.0259346749999736
+        }
+      ],
+      "paired_median_ratio": 0.7688870756269329,
+      "wins": 7,
+      "event_hash": "90c122003cc1dce8bbf0526828020b8955be406056e5f71704db37ef47a3c7b7",
+      "scope": "choose and model only"
+    },
+    {
+      "factor": 2,
+      "event": 480,
+      "pairs": [
+        {
+          "exact_aggregate": 0.8076282730000344,
+          "accelerated": 0.5870151569999962
+        },
+        {
+          "accelerated": 0.7189397669999948,
+          "exact_aggregate": 1.4172136700000237
+        },
+        {
+          "exact_aggregate": 0.8299259429999779,
+          "accelerated": 0.5981759260000103
+        },
+        {
+          "accelerated": 0.7804902070000139,
+          "exact_aggregate": 1.5526697509999963
+        },
+        {
+          "exact_aggregate": 0.7823306750000256,
+          "accelerated": 0.8772708129999955
+        },
+        {
+          "accelerated": 0.8694731920000436,
+          "exact_aggregate": 1.329992682000011
+        },
+        {
+          "exact_aggregate": 0.7812797779999983,
+          "accelerated": 0.5328902770000354
+        }
+      ],
+      "paired_median_ratio": 0.6820735567534895,
+      "wins": 6,
+      "event_hash": "a687580c3184b371a72f5c2698970196497a042eaf840769da413f50abf381d7",
+      "scope": "choose and model only"
+    }
+  ]
+}

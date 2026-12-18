@@ -19,7 +19,7 @@ QUERY = 'SELECT seq,hash,body FROM epoch_events WHERE seq BETWEEN ? AND ? ORDER 
 
 def copy_rows(source, dst, lo, hi):
     """Include the preceding row, in one SQLite read snapshot. Never use immutable on a writer."""
-    with closing(sqlite3.connect(source.resolve().as_uri()+'?mode=ro', uri=True, timeout=300)) as db:
+    with closing(sqlite3.connect(source.resolve().as_uri()+'?mode=ro', uri=True, timeout=900)) as db:
         rows = db.execute(QUERY, (lo-1, hi)).fetchall()
     need(len(rows) == hi-lo+2 and rows[0][0] == lo-1 and rows[-1][0] == hi, 'uncommitted range')
     with closing(sqlite3.connect(dst)) as db:
@@ -30,7 +30,7 @@ def copy_rows(source, dst, lo, hi):
 
 
 def check_range(root, f, source, lo, hi, out):
-    with tempfile.TemporaryDirectory(dir=out) as tmp:
+    with tempfile.TemporaryDirectory() as tmp:
         path = Path(tmp)/'slice.sqlite'
         hashes = copy_rows(source, path, lo, hi)
         # Unchanged worker checks every raw canonical byte, command, state, clock and receipt.
@@ -46,6 +46,7 @@ def check_range(root, f, source, lo, hi, out):
 
 def check_bindings(parts, rows, f, head):
     """Compare the replayed events directly against the settled history including both endpoints."""
+    need(parts and head[0] > 0 and head[1] == 0, 'empty/foreign history')
     previous = None
     n = 0
     for part in parts:
@@ -103,7 +104,8 @@ def watch(root, world, logs, out, workers):
             for f in (4, 2):
                 p = world/f'f{f}.sqlite'
                 count = PINS[f][2]
-                if p.with_suffix('.json').exists():
+                if (logs/f'write{f}.exit').exists() and p.with_suffix('.json').exists():
+                    need((logs/f'write{f}.exit').read_text().strip() == '0','writer failure')
                     written[f] = json.loads(p.with_suffix('.json').read_text())['head'][0]
                     count = written[f]
                 elif (logs/f'write{f}.exit').exists():
@@ -116,7 +118,8 @@ def watch(root, world, logs, out, workers):
                 if frontier[f] < count and len(pending) < 2*workers:
                     lo = frontier[f]+1
                     prefix = PINS[f][2]
-                    hi = min(count, lo+15, prefix if lo <= prefix else count)
+                    size = 8 if f==4 and lo>prefix else 16
+                    hi = min(count, lo+size-1, prefix if lo <= prefix else count)
                     src = root/'I70'/p.name if hi <= prefix else p
                     pending.add(pool.submit(check_range, root, f, src, lo, hi, out))
                     frontier[f] = hi

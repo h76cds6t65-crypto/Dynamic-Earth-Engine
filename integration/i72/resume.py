@@ -58,7 +58,9 @@ def seed(ledger, prefix, dest, digest):
         raise
     ledger._prefix = (tuple(pins), old)
 
-def run(root, f, dest, batch=32):
+def run(root, f, dest, batch=32, *, optimized=False):
+    from exact_writer import accelerated
+    strategy = accelerated if optimized else exact_aggregate
     environment()
     need(f in PINS and 1 <= batch <= 128, 'factor/batch')
     p = root/'I70'/f'f{f}.sqlite'
@@ -82,7 +84,7 @@ def run(root, f, dest, batch=32):
         print(json.dumps(dict(qualified_prefix=prefix, seconds=opening)), flush=True)
         while head[2] < a.target:
             t = perf_counter()
-            with exact_aggregate(m):
+            with strategy(m):
                 head, steps = ledger.advance_to(head, a.target, batch, a.max_dt)
             times.append(perf_counter() - t)
             print(json.dumps(dict(head=head, steps=len(steps), seconds=times[-1])), flush=True)
@@ -93,7 +95,7 @@ def run(root, f, dest, batch=32):
     result = dict(factor=f, head=head, parent_head=prefix, parent_sha256=digest, db_sha256=sha(dest),
                   db_bytes=dest.stat().st_size, new_events=head[0]-prefix[0], opening_seconds=opening,
                   batch_seconds=times, target_ns=a.target, qualification=QUALIFICATION,
-                  status='WRITER_ONLY_REPLAY_REQUIRED_NOT_ADMITTED')
+                  optimized=optimized, status='WRITER_ONLY_REPLAY_REQUIRED_NOT_ADMITTED')
     with dest.with_suffix('.json').open('x') as w:
         json.dump(result, w, sort_keys=True, indent=2)
         w.write('\n')
@@ -104,5 +106,6 @@ if __name__ == '__main__':
     parser.add_argument('root', type=Path)
     parser.add_argument('factor', type=int, choices=(2,4))
     parser.add_argument('out', type=Path)
+    parser.add_argument('--optimized', action='store_true')
     args = parser.parse_args()
-    run(args.root.resolve(), args.factor, args.out.absolute())
+    run(args.root.resolve(), args.factor, args.out.absolute(), optimized=args.optimized)
