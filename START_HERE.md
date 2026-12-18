@@ -1,3 +1,6 @@
+## 2026-12-18｜I71 接續資格核對（非新物理版本）
+BBBB BACKUP_INDEX.json blob e9899a887cc99719802c763143321b7378644773 已記錄 I70 VERIFIED_RESTORE，2026-12-17T17:51:05.987Z，原 I65 串行中480/細280共760收據通過、庫存殘差0、DB SHA不變。此為讀回 Dots 證據，非 GPT 新重播。取代下方歷史 IN_PROGRESS 狀態；粗1000/中480/細280ms不變。下一步使用合適長運算環境重用 I65/I67 接續中520/細720ms至原1s；不得拼接 I71 新genesis。原一秒收斂 NOT_RUN、M1 NOT_ADMITTED，I63–65停滯紀錄保留。此次僅交接核對，不計實質工程輪、不新增大型資產、不重傳、不改main。統一政策仍有效。
+
 ## 2026-12-18｜I71 最新恢復指標
 最新實際工程 dev/m1-i71 commit a44dda04f5898121a8091960c66c60ebf43339ed，請讀其 START_HERE.md、LATEST.json、WORK_IN_PROGRESS.md。I70兩DB私人精確恢復PASS，原760筆串行完整重播在最新索引仍IN_PROGRESS；主候選粗1000/中480/細280ms不變。I71另行新genesis有限指定海平面庫存接口，42步原核心收據一致、精確全域水泥沙碳守恆及8拒絕+1正控制通過；未解決動態連通與耗盡水位，不接到I70歷史，不正式准入。無新大型資產。詳見 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/dev/m1-i71/docs/m1_integration_i71_review.md 。先核對Dots資格再用既有長運行入口接續中細原1s，不強推不回退。
 
