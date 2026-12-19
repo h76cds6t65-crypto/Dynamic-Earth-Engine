@@ -1,7 +1,7 @@
 # Dynamic-Earth-Engine
 
-讀取 [當前摘要](CURRENT.md)、[LATEST.json](LATEST.json) 及 [WORK_IN_PROGRESS.md](WORK_IN_PROGRESS.md)。
+2026-12-19。[dev/m1-i73](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/66c43d02dd1acdeaf2e42115c35dd3b6fb885487)，已核對程式 `66c43d02dd1acdeaf2e42115c35dd3b6fb885487`。
 
-更新於 2026-12-19。分支 [dev/m1-i73](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/145854eecae8451521ca94f13aaad0c5eda39099)，程式 `145854eecae8451521ca94f13aaad0c5eda39099`。生產起點為 `d5020425084c96ce781e0c2480dbc6213c96308a`。
+先讀 [目前進度](CURRENT.md)、[機器可讀狀態](LATEST.json)、[進行中](WORK_IN_PROGRESS.md) 與 [統一政策](docs/UNIFIED_ENGINE_POLICY.md)。核對遠端及工作區後再接續。
 
-[此前完整入口](docs/history/pre-I73/START_HERE.md) 保留全部原指引與證據。原始規格及批准制度有效。
+[I73 完整審查](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/66c43d02dd1acdeaf2e42115c35dd3b6fb885487/docs/m1_integration_i73_review.md)。保留 [舊入口](docs/history/pre-I73/START_HERE.md) 與 [原歷史](docs/history/pre-I73/)。正式准入須按原規格及批准制度辦理。

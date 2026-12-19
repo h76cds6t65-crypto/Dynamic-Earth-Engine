@@ -1,9 +1,9 @@
 {
   "phase": "M1-I73",
   "engineering": "dev/m1-i73",
-  "code": "145854eecae8451521ca94f13aaad0c5eda39099",
+  "code": "66c43d02dd1acdeaf2e42115c35dd3b6fb885487",
   "producer": "d5020425084c96ce781e0c2480dbc6213c96308a",
-  "status": "COMPLETE_SCREEN_ONLY",
+  "status": "LOCAL_REPLAY_VERIFIED",
   "formal": "NOT_ADMITTED",
   "tick_ms": [
     1000,
@@ -31,12 +31,27 @@
     "tick_ns": 1000000000
   },
   "parallel_replay_receipts": 3000,
-  "serial": "IN_PROGRESS",
-  "recovery": "I73 local archive restored. I33/I62/I65 inputs required. Independent replay pending.",
-  "dots": "I72 f2 VERIFIED_RESTORE",
-  "next": "Finish serial verification, review finite ocean and moving level tests. Full AMR remains open.",
-  "stagnation": "I63–65 three unsuccessful attempts retained. Clock blocker removed.",
+  "serial": "PASS",
+  "recovery": "15 parts verified locally, full 3 DB restore PASS. I33/I62/I65 inputs for execution.",
+  "dots": "I72 f2 VERIFIED_RESTORE. I73 prepared for transfer, external replay PENDING",
+  "next": "Use exact physical support and layered conservative transfer for Fan8. Reject lossy coarsening.",
+  "stagnation": "Previous I63–65 failures = 3. Stop old route. No new consecutive stalls.",
   "policy": "docs/UNIFIED_ENGINE_POLICY.md",
   "prompt": "VALID",
-  "archive": "docs/history/pre-I73/"
+  "archive": "docs/history/pre-I73/",
+  "archive_tools": "145854eecae8451521ca94f13aaad0c5eda39099",
+  "parallel": "PASS",
+  "ranges": 189,
+  "serial_replay_receipts": 3000,
+  "wrong_pin_rejected": true,
+  "verification": "same environment, same model, two full paths plus evidence recheck",
+  "supply": "200 m3 per test + zero-supply rejection, prescribed head",
+  "independent_physics": "NOT_RUN",
+  "remaining": [
+    "E017/E018 dynamic remapping, reflux and subcycling",
+    "free ocean head, mixing, autonomous connectivity",
+    "50 ng initial water difference",
+    "E002–006, E013–018, M0, LC07, global geometry, original gates, independent replay and approvals"
+  ],
+  "history": "docs/history/I73.md"
 }
