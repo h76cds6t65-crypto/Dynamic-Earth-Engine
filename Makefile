@@ -1,5 +1,5 @@
 PYTHON ?= python3
-WORKERS ?= 4
+WORKERS ?= 2
 I73 := $(CURDIR)/integration/i73
 I72 := $(CURDIR)/integration/i72
 export PYTHONDONTWRITEBYTECODE := 1
@@ -16,6 +16,10 @@ status:
 	@head -n 30 CURRENT.md
 verify-fast:
 	@$(PYTHON) $(I73)/test_cost.py
+	@$(PYTHON) $(I73)/test_legacy_pages.py
+ifneq ($(strip $(M1_ROOT)),)
+	@$(PYTHON) $(I73)/test_recheck.py
+endif
 inputs:
 	@test -n "$(M1_ROOT)" && test -f "$(M1_ROOT)/../files/I33.zip" || (echo "Set M1_ROOT to verified inputs" >&2; exit 1)
 verify-full: inputs
@@ -33,3 +37,27 @@ bench-compact: inputs
 run: inputs
 	@test -n "$(OUT)" && mkdir "$(OUT)"
 	@set -e; for f in 1 2 4; do $(PYTHON) $(I73)/produce.py $$f "$(OUT)"; done
+
+.PHONY: bench-pages probe-change verify-levels verify-restart seal-full recheck
+bench-pages: inputs
+	@$(PYTHON) $(I73)/bench_pages.py
+probe-change: inputs
+	@$(PYTHON) $(I73)/reuse_probe.py "$(WORLD)"
+verify-levels: inputs
+	@$(PYTHON) $(I73)/test_levels.py
+verify-restart: inputs
+	@$(PYTHON) $(I73)/test_restart_window.py
+# First complete both verification paths. Retain the resulting index digest
+# externally only after reviewing the complete evidence.
+seal-full: inputs
+	@test -n "$(OUT)" && mkdir "$(OUT)"
+	@$(MAKE) --no-print-directory verify-full WORLD="$(WORLD)" OUT="$(OUT)/ranges" WORKERS="$(WORKERS)"
+	@set -eC; cp "$(OUT)/ranges/gate.json" "$(OUT)/gate.json"; for f in 1 2 4; do \
+	  cp "$(OUT)/ranges/budget$$f.json" "$(OUT)/budget$$f.json"; \
+	  $(PYTHON) $(I73)/serial.py "$(WORLD)" $$f >"$(OUT)/serial$$f.json"; \
+	  $(PYTHON) $(I73)/seal.py "$(WORLD)" "$(OUT)/ranges" "$(OUT)" $$f >"$(OUT)/seal$$f.json"; \
+	done
+	@$(PYTHON) $(I73)/recheck.py "$(OUT)" --record
+recheck: inputs
+	@test -n "$(OUT)" && test -n "$(TRUSTED)" || (echo "Supply evidence OUT and externally retained TRUSTED digest" >&2; exit 1)
+	@$(PYTHON) $(I73)/recheck.py "$(OUT)" --world "$(WORLD)" --trusted "$(TRUSTED)"

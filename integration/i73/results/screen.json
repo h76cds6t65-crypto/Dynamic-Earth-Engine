@@ -1,0 +1,507 @@
+{
+  "factors": {
+    "1": {
+      "balance": {
+        "carbon_export_ng": 113670446383855,
+        "carbon_residual_ng": 0,
+        "export_ng": "2638658845511373",
+        "rain_m3": "11/50000",
+        "reset_audits": 1000,
+        "solid_residual_kg": 0,
+        "water_residual_m3": 0
+      },
+      "finite": {
+        "all_core_events_exact": true,
+        "elapsed_s": 28.63642698900003,
+        "min_after_withdrawal_m3": "200",
+        "peak_withdrawal_m3": "0",
+        "residuals": {
+          "carbon_ng": 0,
+          "solid_kg": 0,
+          "water_m3": 0
+        },
+        "scope": "live finite ocean inventory, prescribed level, separate test, no free head or mixing",
+        "start_water_m3": "200",
+        "steps": 1000,
+        "zero_supply_control": "NOT_APPLICABLE"
+      },
+      "fraction_comparison": [
+        {
+          "events": 128,
+          "factor": 1,
+          "max_absolute_error": 0,
+          "max_relative_error": 0,
+          "projected_physics_exact": true,
+          "receipt_exact": true,
+          "scope": "independent_unmerged_from_genesis"
+        },
+        {
+          "events": 3,
+          "factor": 1,
+          "max_absolute_error": 0,
+          "max_relative_error": 0,
+          "projected_physics_exact": true,
+          "receipt_exact": true,
+          "scope": "local"
+        }
+      ],
+      "growth": {
+        "every": 8,
+        "first": {
+          "body_bytes": 5559,
+          "cells": 25,
+          "layer_bytes": 2951,
+          "max_bits": 48,
+          "max_den_bits": 47,
+          "max_strata": 2,
+          "mean_bits": 20.497206703910614,
+          "receipt_bytes": 4,
+          "runs": 50,
+          "seq": 0,
+          "state_bytes": 5462,
+          "strata": 50,
+          "tick_ns": 0
+        },
+        "last": {
+          "body_bytes": 69842,
+          "cells": 25,
+          "layer_bytes": 3460,
+          "max_bits": 182,
+          "max_den_bits": 182,
+          "max_strata": 3,
+          "mean_bits": 54.2319587628866,
+          "receipt_bytes": 57329,
+          "runs": 65,
+          "seq": 1000,
+          "state_bytes": 12256,
+          "strata": 65,
+          "tick_ns": 1000000000
+        },
+        "physical_replay": false,
+        "samples": 126,
+        "slope_per_event": {
+          "body_bytes": 26.69471091113611,
+          "cells": 0.0,
+          "layer_bytes": 0.9866561679790026,
+          "max_bits": 0.006211848518935133,
+          "max_den_bits": 0.0062587176602924635,
+          "max_strata": 0.0001829771278590176,
+          "mean_bits": 0.010409338087658194,
+          "receipt_bytes": 21.593447694038247,
+          "runs": 0.016293588301462318,
+          "state_bytes": 5.092476565429322,
+          "strata": 0.016293588301462318,
+          "tick_ns": 1000000.0
+        },
+        "unchanged": true
+      },
+      "historical_overlap": {
+        "events": 1000,
+        "factor": 1,
+        "noncarbon_receipts_exact": true,
+        "old_export_ng": 113670446383855,
+        "ordered_beds_exact": true,
+        "other_physical_state_exact": true,
+        "passive_tracer_stocks_and_export_exact": true,
+        "scope": "post-run historical overlap only",
+        "seconds": 79.86090392000006,
+        "spatial_export_ng": 113670446383855,
+        "tick_ns": 1000000000
+      },
+      "parallel": {
+        "ranges": 63,
+        "receipt_audits": 1000,
+        "worker_seconds": 205.38295040199898
+      },
+      "serial": {
+        "dt_counts": {
+          "1000000": 1000
+        },
+        "max_cfl": 0.03253431392046785,
+        "receipt_audits": 1000,
+        "receipt_inventory_residual_exact": 0,
+        "replay_seconds": 210.99136981300012,
+        "verify_seconds": 235.72303915499992
+      },
+      "writer": {
+        "cells": 25,
+        "db_bytes": 63168512,
+        "elapsed_s": 23.085328970999967,
+        "initial_carbon_ng": 752000000000000,
+        "initial_solid_kg": "20000",
+        "initial_water_m3": "203811320754717/4000000000000",
+        "node_calls": 3000
+      }
+    },
+    "2": {
+      "balance": {
+        "carbon_export_ng": 139743078442113,
+        "carbon_residual_ng": 0,
+        "export_ng": "3409793306405063",
+        "rain_m3": "11/50000",
+        "reset_audits": 1000,
+        "solid_residual_kg": 0,
+        "water_residual_m3": 0
+      },
+      "finite": {
+        "all_core_events_exact": true,
+        "elapsed_s": 141.427664263,
+        "min_after_withdrawal_m3": "662499999999999991/3312500000000000",
+        "peak_withdrawal_m3": "9/3312500000000000",
+        "residuals": {
+          "carbon_ng": 0,
+          "solid_kg": 0,
+          "water_m3": 0
+        },
+        "scope": "live finite ocean inventory, prescribed level, separate test, no free head or mixing",
+        "start_water_m3": "200",
+        "steps": 1000,
+        "zero_supply_control": "PASS"
+      },
+      "fraction_comparison": [
+        {
+          "events": 128,
+          "factor": 2,
+          "max_absolute_error": 0,
+          "max_relative_error": 0,
+          "projected_physics_exact": true,
+          "receipt_exact": true,
+          "scope": "independent_unmerged_from_genesis"
+        },
+        {
+          "events": 3,
+          "factor": 2,
+          "max_absolute_error": 0,
+          "max_relative_error": 0,
+          "projected_physics_exact": true,
+          "receipt_exact": true,
+          "scope": "local"
+        }
+      ],
+      "growth": {
+        "every": 8,
+        "first": {
+          "body_bytes": 20924,
+          "cells": 100,
+          "layer_bytes": 11701,
+          "max_bits": 47,
+          "max_den_bits": 47,
+          "max_strata": 2,
+          "mean_bits": 20.375,
+          "receipt_bytes": 4,
+          "runs": 200,
+          "seq": 0,
+          "state_bytes": 20827,
+          "strata": 200,
+          "tick_ns": 0
+        },
+        "last": {
+          "body_bytes": 277411,
+          "cells": 100,
+          "layer_bytes": 13428,
+          "max_bits": 186,
+          "max_den_bits": 186,
+          "max_strata": 3,
+          "mean_bits": 53.46763540290621,
+          "receipt_bytes": 229004,
+          "runs": 253,
+          "seq": 1000,
+          "state_bytes": 48150,
+          "strata": 253,
+          "tick_ns": 1000000000
+        },
+        "physical_replay": false,
+        "samples": 126,
+        "slope_per_event": {
+          "body_bytes": 112.81764379452568,
+          "cells": 0.0,
+          "layer_bytes": 3.3606085489313835,
+          "max_bits": 0.0065148106486689165,
+          "max_den_bits": 0.0065148106486689165,
+          "max_strata": 0.00013835770528683913,
+          "mean_bits": 0.01105909970458305,
+          "receipt_bytes": 92.01908548931384,
+          "runs": 0.05336182977127859,
+          "state_bytes": 20.78977165354331,
+          "strata": 0.05336182977127859,
+          "tick_ns": 1000000.0
+        },
+        "unchanged": true
+      },
+      "historical_overlap": {
+        "events": 1000,
+        "factor": 2,
+        "noncarbon_receipts_exact": true,
+        "old_export_ng": 137765392246743,
+        "ordered_beds_exact": true,
+        "other_physical_state_exact": true,
+        "passive_tracer_stocks_and_export_exact": true,
+        "scope": "post-run historical overlap only",
+        "seconds": 199.2986334300001,
+        "spatial_export_ng": 139743078442113,
+        "tick_ns": 1000000000
+      },
+      "parallel": {
+        "ranges": 63,
+        "receipt_audits": 1000,
+        "worker_seconds": 432.9472011939994
+      },
+      "serial": {
+        "dt_counts": {
+          "1000000": 1000
+        },
+        "max_cfl": 0.06562171890101406,
+        "receipt_audits": 1000,
+        "receipt_inventory_residual_exact": 0,
+        "replay_seconds": 441.523346477,
+        "verify_seconds": 572.953420232
+      },
+      "writer": {
+        "cells": 100,
+        "db_bytes": 245362688,
+        "elapsed_s": 90.19193919500003,
+        "initial_carbon_ng": 752000000000000,
+        "initial_solid_kg": "20000",
+        "initial_water_m3": "63691037735849/1250000000000",
+        "node_calls": 3000
+      }
+    },
+    "4": {
+      "balance": {
+        "carbon_export_ng": 146658078060226,
+        "carbon_residual_ng": 0,
+        "export_ng": "3629168523820291",
+        "rain_m3": "11/50000",
+        "reset_audits": 1000,
+        "solid_residual_kg": 0,
+        "water_residual_m3": 0
+      },
+      "finite": {
+        "all_core_events_exact": true,
+        "elapsed_s": 666.948842078,
+        "min_after_withdrawal_m3": "2649999999999999949/13250000000000000",
+        "peak_withdrawal_m3": "51/13250000000000000",
+        "residuals": {
+          "carbon_ng": 0,
+          "solid_kg": 0,
+          "water_m3": 0
+        },
+        "scope": "live finite ocean inventory, prescribed level, separate test, no free head or mixing",
+        "start_water_m3": "200",
+        "steps": 1000,
+        "zero_supply_control": "NOT_APPLICABLE"
+      },
+      "fraction_comparison": [
+        {
+          "events": 128,
+          "factor": 4,
+          "max_absolute_error": 0,
+          "max_relative_error": 0,
+          "projected_physics_exact": true,
+          "receipt_exact": true,
+          "scope": "independent_unmerged_from_genesis"
+        },
+        {
+          "events": 3,
+          "factor": 4,
+          "max_absolute_error": 0,
+          "max_relative_error": 0,
+          "projected_physics_exact": true,
+          "receipt_exact": true,
+          "scope": "local"
+        }
+      ],
+      "growth": {
+        "every": 8,
+        "first": {
+          "body_bytes": 82348,
+          "cells": 400,
+          "layer_bytes": 46401,
+          "max_bits": 49,
+          "max_den_bits": 49,
+          "max_strata": 2,
+          "mean_bits": 20.42368045649073,
+          "receipt_bytes": 4,
+          "runs": 800,
+          "seq": 0,
+          "state_bytes": 82251,
+          "strata": 800,
+          "tick_ns": 0
+        },
+        "last": {
+          "body_bytes": 1106896,
+          "cells": 400,
+          "layer_bytes": 51528,
+          "max_bits": 185,
+          "max_den_bits": 185,
+          "max_strata": 3,
+          "mean_bits": 52.38903743315508,
+          "receipt_bytes": 914563,
+          "runs": 988,
+          "seq": 1000,
+          "state_bytes": 192076,
+          "strata": 988,
+          "tick_ns": 1000000000
+        },
+        "physical_replay": false,
+        "samples": 126,
+        "slope_per_event": {
+          "body_bytes": 492.65291938507687,
+          "cells": 0.0,
+          "layer_bytes": 12.930301087364079,
+          "max_bits": 0.007264716910386201,
+          "max_den_bits": 0.007264716910386201,
+          "max_strata": 9.298837645294339e-05,
+          "mean_bits": 0.012114423211934816,
+          "receipt_bytes": 402.92072478440195,
+          "runs": 0.19319010123734534,
+          "state_bytes": 89.72340794900637,
+          "strata": 0.19319010123734534,
+          "tick_ns": 1000000.0
+        },
+        "unchanged": true
+      },
+      "historical_overlap": {
+        "events": 280,
+        "factor": 4,
+        "noncarbon_receipts_exact": true,
+        "old_export_ng": 14592323682573,
+        "ordered_beds_exact": true,
+        "other_physical_state_exact": true,
+        "passive_tracer_stocks_and_export_exact": true,
+        "scope": "post-run historical overlap only",
+        "seconds": 45.92625414999998,
+        "spatial_export_ng": 22533902790738,
+        "tick_ns": 280000000
+      },
+      "parallel": {
+        "ranges": 63,
+        "receipt_audits": 1000,
+        "worker_seconds": 1602.300231967
+      },
+      "serial": {
+        "dt_counts": {
+          "1000000": 1000
+        },
+        "max_cfl": 0.134959613238435,
+        "receipt_audits": 1000,
+        "receipt_inventory_residual_exact": 0,
+        "replay_seconds": 989.729030856,
+        "verify_seconds": 1329.7542909000001
+      },
+      "writer": {
+        "cells": 400,
+        "db_bytes": 960843776,
+        "elapsed_s": 421.966727171,
+        "initial_carbon_ng": 752000000000000,
+        "initial_solid_kg": "20000",
+        "initial_water_m3": "63691037735849/1250000000000",
+        "node_calls": 3000
+      }
+    }
+  },
+  "failures": [
+    "Interrupted environment: unfinished evidence was not credited. Recovered authenticated world archive.",
+    "Overlapping serial, range and timing runs hit 15 s Node limits. Fresh lower-concurrency runs retained original timeouts.",
+    "A floating point slope test expected literal equality. Corrected statistical assertion only, unchanged physical checks."
+  ],
+  "formal": "NOT_ADMITTED",
+  "gate": {
+    "admission": "NOT_ADMITTED",
+    "coarse_middle_ng": "771134460893690",
+    "exports_ng": [
+      "2638658845511373",
+      "3409793306405063",
+      "3629168523820291"
+    ],
+    "gate_pass": true,
+    "m1_admitted": false,
+    "middle_fine_ng": "219375217415228",
+    "model": "i73-uniform-spatial-carbon-layer-runs-v1",
+    "percent": 6.044779016883456,
+    "relative": "219375217415228/3629168523820291",
+    "scope": "I73 spatial-carbon uniform candidate, exact I60 one-second screen only",
+    "status": "COMPLETE_SCREEN_ONLY",
+    "strict_shrink": true,
+    "tick_ns": 1000000000
+  },
+  "independent_physics": "NOT_RUN",
+  "independent_replay": "PENDING",
+  "levels": [
+    {
+      "events": 5,
+      "factor": 1,
+      "full_replay": true,
+      "level_mm": 5000,
+      "sea_cells": [
+        3,
+        25,
+        3
+      ],
+      "unmerged_exact": true
+    },
+    {
+      "events": 5,
+      "factor": 2,
+      "full_replay": true,
+      "level_mm": 5000,
+      "sea_cells": [
+        12,
+        100,
+        12
+      ],
+      "unmerged_exact": true
+    },
+    {
+      "events": 5,
+      "factor": 4,
+      "full_replay": true,
+      "level_mm": 5000,
+      "sea_cells": [
+        48,
+        400,
+        48
+      ],
+      "unmerged_exact": true
+    },
+    {
+      "events": 5,
+      "factor": 1,
+      "full_replay": true,
+      "level_mm": 2500,
+      "sea_cells": [
+        3,
+        10,
+        3
+      ],
+      "unmerged_exact": true
+    }
+  ],
+  "recheck": {
+    "elapsed_s": 54.56295777199989,
+    "new_physics_replay": false,
+    "receipts_bound": {
+      "1": 1000,
+      "2": 1000,
+      "4": 1000
+    },
+    "status": "RECHECKED"
+  },
+  "restart": {
+    "checkpoints": [
+      {
+        "rebound": 0,
+        "replayed": 32,
+        "seq": 32
+      },
+      {
+        "rebound": 32,
+        "replayed": 32,
+        "seq": 64
+      }
+    ],
+    "db_bytes_equal": true,
+    "rows_exact": 1001,
+    "scope": "coarse original writer vs verified two-stage restart"
+  }
+}
