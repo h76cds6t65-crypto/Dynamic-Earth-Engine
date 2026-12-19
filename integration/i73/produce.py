@@ -77,16 +77,26 @@ def run(root,f,folder):
     with db.open('xb'):
         pass
     l = ledger_class()(db,m.initial,m)
+    evolve(root,f,folder,l,token(l.genesis()))
+
+
+def evolve(root,f,folder,l,h,checkpoint=None,*,max_batches=None):
+    """Same transaction path for a fresh genesis or an authenticated closed prefix."""
+    db = folder/f'f{f}.sqlite'
+    log = folder/f'writer{f}.json'
+    m = l.model
     start = monotonic()
     steps = []
-    h = token(l.genesis())
     record = dict(model=MODEL, origin=m.origin, context=m.context, factor=f, cells=len(m.keys),
                   initial_water_m3=str(m.water0), initial_solid_kg=str(m.solid0),
                   initial_carbon_ng=m.carbon0, batches=steps, target_ns=TARGET)
+    if checkpoint is not None:
+        record.update(verified_prefix=list(h),checkpoint_sha256=checkpoint)
     try:
         with Bridge(root).installed() as node, accelerated(m.core):
             while h[2]<TARGET:
-                if ((folder/'STOP').exists() or monotonic()-start>2100
+                if ((max_batches is not None and len(steps)>=max_batches)
+                        or (folder/'STOP').exists() or monotonic()-start>2100
                         or shutil.disk_usage(folder).free < 512*1024**2
                         or sum(p.stat().st_size for p in folder.glob('f*.sqlite'))>3.5*1024**3):
                     break
