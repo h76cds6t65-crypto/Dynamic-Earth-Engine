@@ -228,7 +228,7 @@ def remap(old,new,state):
     feedback,moves = debts(old,new,state['debts'])
     need(set(out)==set(b.keys),'incomplete transfer')
     stocks,layers,tags = zip(*(out[k] for k in b.keys),strict=True)
-    close = dict(state,context=b.context,stocks=wire(stocks),layers=wire(layers),
+    close = dict(state,model=b.initial['model'],context=b.context,stocks=wire(stocks),layers=wire(layers),
                  carbon={k:t[:] for k,t in zip(b.keys,tags,strict=True)},debts=feedback)
     b.validate(close)
     need(history==pin(state),'opening mutated')
