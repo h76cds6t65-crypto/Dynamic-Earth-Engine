@@ -1,0 +1,688 @@
+{
+  "scope": "I73 Front, prescribed head and static sea flags. Each world starts at native time zero. Only f4 uses the dyadic controller. Not one convergence experiment.",
+  "producer_f1_f2": "f0bf7b2c7dff36f2ca7db16bc5df1d4f6eaa1083",
+  "producer_f4": "6afe824d1ad631dd64c01ecc7c747693f1199407",
+  "verification_tools": "4a73f414bfe2afcb626ca1986d40b9eae68f06ef",
+  "formal": "NOT_ADMITTED",
+  "independent_solver": "NOT_RUN",
+  "external_replay": "PENDING",
+  "three_resolution_screen": "NOT_RUN",
+  "earlier_fixed_step_f4": {
+    "result": "FAIL",
+    "at_ns": 119500000,
+    "micro_cfl": 0.20001794706195797,
+    "rollback_ms": 96,
+    "source": "Earlier failure observation before environment interruption. No chain continuation."
+  },
+  "worlds": {
+    "f1": {
+      "controller": "i73-coast-front-v1",
+      "through_ms": 1000,
+      "rows": 1004,
+      "cells": [
+        25,
+        60,
+        46,
+        60
+      ],
+      "remap_ms": [
+        0,
+        1,
+        11
+      ],
+      "counts": {
+        "corrections": 16040,
+        "face_times": 32080,
+        "microsteps": 2000,
+        "patch_boundary_times": 4040
+      },
+      "nonzero": {
+        "bed": 21797,
+        "bed_carbon": 21794,
+        "patch_water": 4040,
+        "suspended": 20154,
+        "suspended_carbon": 20154,
+        "water": 24152,
+        "water_corrections": 10999
+      },
+      "seam_faces": {
+        "coarse_slots": 6000,
+        "coarse_water_nonzero": 5990,
+        "fine_slots": 3960,
+        "fine_water_nonzero": 3960,
+        "mixed_slots": 4040,
+        "mixed_water_nonzero": 4040
+      },
+      "selection": {
+        "deferred_parent_windows": 0,
+        "reentries": 2,
+        "refinements": 7,
+        "releases": 2,
+        "retained_parent_windows": 41,
+        "windows": 1000
+      },
+      "coverage": "PASS",
+      "coverage_checks": {
+        "all_carriers": true,
+        "corrections": true,
+        "interpatch_water": true
+      },
+      "peak_micro_cfl": 0.050504378412438086,
+      "rejected_ms": [],
+      "residuals": {
+        "carbon_ng": 0,
+        "solid_kg": 0,
+        "water_m3": 0
+      },
+      "replay": "PASS",
+      "replay_path": "R02 full before interruption, restored DB hash and head identical, inventory checked again",
+      "writer_s": 195.0718522100001,
+      "db_bytes": 269692928,
+      "archive_bytes": 62096673,
+      "parts": 4
+    },
+    "f2": {
+      "controller": "i73-coast-front-v1",
+      "through_ms": 1000,
+      "rows": 1006,
+      "cells": [
+        100,
+        191,
+        149,
+        177,
+        184,
+        191
+      ],
+      "remap_ms": [
+        0,
+        1,
+        6,
+        7,
+        10
+      ],
+      "counts": {
+        "corrections": 32030,
+        "face_times": 64060,
+        "microsteps": 2000,
+        "patch_boundary_times": 8000
+      },
+      "nonzero": {
+        "bed": 37882,
+        "bed_carbon": 37882,
+        "patch_water": 7996,
+        "suspended": 36402,
+        "suspended_carbon": 36402,
+        "water": 40164,
+        "water_corrections": 20090
+      },
+      "seam_faces": {
+        "coarse_slots": 16000,
+        "coarse_water_nonzero": 15910,
+        "mixed_slots": 8000,
+        "mixed_water_nonzero": 7996
+      },
+      "selection": {
+        "deferred_parent_windows": 0,
+        "reentries": 6,
+        "refinements": 19,
+        "releases": 6,
+        "retained_parent_windows": 45,
+        "windows": 1000
+      },
+      "coverage": "PASS",
+      "coverage_checks": {
+        "all_carriers": true,
+        "corrections": true,
+        "interpatch_water": true
+      },
+      "peak_micro_cfl": 0.1068092446445938,
+      "rejected_ms": [],
+      "residuals": {
+        "carbon_ng": 0,
+        "solid_kg": 0,
+        "water_m3": 0
+      },
+      "replay": "PASS",
+      "replay_path": "sequential unaccelerated follower, exact transitions from genesis, final DB and seal checks",
+      "writer_s": 603.6592977490001,
+      "db_bytes": 826613760,
+      "archive_bytes": 183582789,
+      "parts": 10
+    },
+    "f4": {
+      "controller": "i73-coast-front-dyadic-v1",
+      "through_ms": 128,
+      "rows": 134,
+      "cells": [
+        400,
+        603,
+        505,
+        561,
+        582,
+        603
+      ],
+      "remap_ms": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "counts": {
+        "corrections": 8782,
+        "face_times": 17564,
+        "microsteps": 274
+      },
+      "nonzero": {
+        "bed": 7847,
+        "bed_carbon": 7847,
+        "suspended": 6348,
+        "suspended_carbon": 6348,
+        "water": 9996,
+        "water_corrections": 5014
+      },
+      "seam_faces": {
+        "coarse_slots": 5480,
+        "coarse_water_nonzero": 4886
+      },
+      "selection": {
+        "deferred_parent_windows": 0,
+        "reentries": 14,
+        "refinements": 43,
+        "releases": 14,
+        "retained_parent_windows": 42,
+        "windows": 128
+      },
+      "coverage": "FAIL",
+      "coverage_checks": {
+        "all_carriers": true,
+        "corrections": true,
+        "interpatch_water": false
+      },
+      "peak_micro_cfl": 0.1999438763394215,
+      "rejected_ms": [
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "residuals": {
+        "carbon_ng": 0,
+        "solid_kg": 0,
+        "water_m3": 0
+      },
+      "replay": "PASS",
+      "replay_path": "sequential unaccelerated follower, exact transitions from genesis, final DB and seal checks",
+      "writer_s": 239.45864409500007,
+      "db_bytes": 277946368,
+      "archive_bytes": 43652352,
+      "parts": 3
+    }
+  },
+  "static_support": [
+    {
+      "factor": 1,
+      "mixed_seam_possible": "UNRESOLVED",
+      "potential_contacts": 2,
+      "seam_columns": [
+        1,
+        2
+      ],
+      "seam_faces": 5,
+      "shore_columns": [
+        0,
+        1,
+        2
+      ],
+      "shore_parents": 5
+    },
+    {
+      "factor": 2,
+      "mixed_seam_possible": "UNRESOLVED",
+      "potential_contacts": 2,
+      "seam_columns": [
+        4,
+        5
+      ],
+      "seam_faces": 10,
+      "shore_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "shore_parents": 13
+    },
+    {
+      "factor": 4,
+      "mixed_seam_possible": "IMPOSSIBLE_ON_FIXED_SUPPORT",
+      "potential_contacts": 0,
+      "seam_columns": [
+        9,
+        10
+      ],
+      "seam_faces": 20,
+      "separate_control": {
+        "end_ns": 1000000,
+        "mixed_slots": 160,
+        "nonzero": 120,
+        "peak_micro_cfl": 0.10477575614764784,
+        "rejected": [
+          [
+            0,
+            1000000,
+            "macro CFL"
+          ]
+        ],
+        "scope": "separate prescribed west stripe, one physical window only"
+      },
+      "shore_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "shore_parents": 29
+    }
+  ],
+  "tests": {
+    "pass": 31,
+    "skip": 1,
+    "skipped": "test_original_rows needs historical benchmark databases",
+    "failed": 0,
+    "failed_then_fixed": "Compare JSON list and internal head token in the same representation",
+    "coverage_separate": "Field-driven f4 exchange coverage FAIL. West stripe diagnostic does not amend this."
+  },
+  "benchmark": {
+    "raw": [
+      {
+        "body_bytes": 291031,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "plain",
+        "replicate": 1,
+        "samples": [
+          {
+            "io": {
+              "rchar": 101616,
+              "read_bytes": 0,
+              "wchar": 352481,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 33352,
+            "run": "cold",
+            "s": 0.2493154269999991
+          },
+          {
+            "io": {
+              "rchar": 11660,
+              "read_bytes": 0,
+              "wchar": 352484,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 35232,
+            "run": "warm",
+            "s": 0.15752617900000132
+          }
+        ],
+        "seq": 1003,
+        "through": 1003
+      },
+      {
+        "body_bytes": 291031,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "cached",
+        "replicate": 1,
+        "samples": [
+          {
+            "io": {
+              "rchar": 101616,
+              "read_bytes": 0,
+              "wchar": 352481,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 33284,
+            "run": "cold",
+            "s": 0.18234060200001068
+          },
+          {
+            "io": {
+              "rchar": 11660,
+              "read_bytes": 0,
+              "wchar": 352484,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 35092,
+            "run": "warm",
+            "s": 0.1270238040000038
+          }
+        ],
+        "seq": 1003,
+        "through": 1003
+      },
+      {
+        "body_bytes": 291031,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "cached",
+        "replicate": 2,
+        "samples": [
+          {
+            "io": {
+              "rchar": 101616,
+              "read_bytes": 0,
+              "wchar": 352481,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 33524,
+            "run": "cold",
+            "s": 0.2053689610000049
+          },
+          {
+            "io": {
+              "rchar": 11660,
+              "read_bytes": 0,
+              "wchar": 352484,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 35332,
+            "run": "warm",
+            "s": 0.13714508199998932
+          }
+        ],
+        "seq": 1003,
+        "through": 1003
+      },
+      {
+        "body_bytes": 291031,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "plain",
+        "replicate": 2,
+        "samples": [
+          {
+            "io": {
+              "rchar": 101616,
+              "read_bytes": 0,
+              "wchar": 352481,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 33352,
+            "run": "cold",
+            "s": 0.23217616599998792
+          },
+          {
+            "io": {
+              "rchar": 11660,
+              "read_bytes": 0,
+              "wchar": 352484,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 35168,
+            "run": "warm",
+            "s": 0.1666792590000057
+          }
+        ],
+        "seq": 1003,
+        "through": 1003
+      },
+      {
+        "body_bytes": 291031,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "plain",
+        "replicate": 3,
+        "samples": [
+          {
+            "io": {
+              "rchar": 101616,
+              "read_bytes": 0,
+              "wchar": 352481,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 33352,
+            "run": "cold",
+            "s": 0.22875721200000498
+          },
+          {
+            "io": {
+              "rchar": 11660,
+              "read_bytes": 0,
+              "wchar": 352484,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 35200,
+            "run": "warm",
+            "s": 0.36426068800000166
+          }
+        ],
+        "seq": 1003,
+        "through": 1003
+      },
+      {
+        "body_bytes": 291031,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "cached",
+        "replicate": 3,
+        "samples": [
+          {
+            "io": {
+              "rchar": 101616,
+              "read_bytes": 0,
+              "wchar": 352481,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 33524,
+            "run": "cold",
+            "s": 0.33433107999999834
+          },
+          {
+            "io": {
+              "rchar": 11660,
+              "read_bytes": 0,
+              "wchar": 352484,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 35332,
+            "run": "warm",
+            "s": 0.21445923599998196
+          }
+        ],
+        "seq": 1003,
+        "through": 1003
+      },
+      {
+        "body_bytes": 291031,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "cached",
+        "replicate": 4,
+        "samples": [
+          {
+            "io": {
+              "rchar": 101616,
+              "read_bytes": 0,
+              "wchar": 352481,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 33836,
+            "run": "cold",
+            "s": 0.27514860499999827
+          },
+          {
+            "io": {
+              "rchar": 11660,
+              "read_bytes": 0,
+              "wchar": 352484,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 35636,
+            "run": "warm",
+            "s": 0.24241460400000392
+          }
+        ],
+        "seq": 1003,
+        "through": 1003
+      },
+      {
+        "body_bytes": 291031,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "plain",
+        "replicate": 4,
+        "samples": [
+          {
+            "io": {
+              "rchar": 101616,
+              "read_bytes": 0,
+              "wchar": 352481,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 33356,
+            "run": "cold",
+            "s": 0.26642181400001164
+          },
+          {
+            "io": {
+              "rchar": 11660,
+              "read_bytes": 0,
+              "wchar": 352484,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 35244,
+            "run": "warm",
+            "s": 0.19956390300001203
+          }
+        ],
+        "seq": 1003,
+        "through": 1003
+      },
+      {
+        "body_bytes": 291031,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "plain",
+        "replicate": 5,
+        "samples": [
+          {
+            "io": {
+              "rchar": 101616,
+              "read_bytes": 0,
+              "wchar": 352481,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 33344,
+            "run": "cold",
+            "s": 0.2771643799999879
+          },
+          {
+            "io": {
+              "rchar": 11660,
+              "read_bytes": 0,
+              "wchar": 352484,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 35208,
+            "run": "warm",
+            "s": 0.2684055860000001
+          }
+        ],
+        "seq": 1003,
+        "through": 1003
+      },
+      {
+        "body_bytes": 291031,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "cached",
+        "replicate": 5,
+        "samples": [
+          {
+            "io": {
+              "rchar": 101616,
+              "read_bytes": 0,
+              "wchar": 352481,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 33512,
+            "run": "cold",
+            "s": 0.2840110500000037
+          },
+          {
+            "io": {
+              "rchar": 11660,
+              "read_bytes": 0,
+              "wchar": 352484,
+              "write_bytes": 315392
+            },
+            "rss_KiB": 35324,
+            "run": "warm",
+            "s": 0.16224679999999125
+          }
+        ],
+        "seq": 1003,
+        "through": 1003
+      }
+    ],
+    "scope": "f1 last R02 advance with serialization, hash and FULL SQLite insert, cold and warm after model setup, Python RSS and IO",
+    "summary": [
+      {
+        "body_bytes": 291031,
+        "factor": 1,
+        "max_rss_KiB": 33836,
+        "mode": "cached",
+        "n": 5,
+        "p50_s": 0.27514860499999827,
+        "p95_s": 0.33433107999999834,
+        "run": "cold",
+        "seq": 1003
+      },
+      {
+        "body_bytes": 291031,
+        "factor": 1,
+        "max_rss_KiB": 35636,
+        "mode": "cached",
+        "n": 5,
+        "p50_s": 0.16224679999999125,
+        "p95_s": 0.24241460400000392,
+        "run": "warm",
+        "seq": 1003
+      },
+      {
+        "body_bytes": 291031,
+        "factor": 1,
+        "max_rss_KiB": 33356,
+        "mode": "plain",
+        "n": 5,
+        "p50_s": 0.2493154269999991,
+        "p95_s": 0.2771643799999879,
+        "run": "cold",
+        "seq": 1003
+      },
+      {
+        "body_bytes": 291031,
+        "factor": 1,
+        "max_rss_KiB": 35244,
+        "mode": "plain",
+        "n": 5,
+        "p50_s": 0.19956390300001203,
+        "p95_s": 0.36426068800000166,
+        "run": "warm",
+        "seq": 1003
+      }
+    ]
+  }
+}

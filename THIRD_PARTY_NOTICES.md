@@ -20,7 +20,7 @@
 - 歷史地圖試驗涉及 Basemap-data 2.0.0 的 GSHHG 衍生遮罩、pyogrio 0.12.1 所附 Natural Earth 對照。原始版本與再散布範圍仍需逐項核對。地圖、DEM、邊界、衛星觀測、模型權重及外部媒體不因轉檔、合成或放入封存就轉授權。未核實來源、版本、垂直基準、署名與衍生資料權利前，保留來源指引及允許的摘要。
 - GeoClaw、Basilisk、TELEMAC、Delft3D、AMReX、GMP、ANUGA、HEC-RAS 等作為方法或候選的紀錄不代表已取得個別元件的散布許可。論文、引用、圖表、第三方求解器、外部建議與他人提供的地圖或模型保留各自權利。Claude 或 Opus 協助過的內容應依來源、實際條款及權利範圍逐件判定。
 - [MITNC 範本](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE) 來源為 The Shop。本專案依[官方用法](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/README.md)填入著作權行。範本來源與本專案原創內容分別記錄。
-- [Robotic](https://github.com/LEXUGE/robotic/tree/de5a80dbbee068fcfc524dd39e0ab44c615cfe44) 僅作自架服務的選配研究。此快照未見明示授權，程式、資料與匯出規則均未納入。外部來源條款另核。Humanoit 未引入，人體與地面環境的交換尚在[接口規劃](docs/DEPLOYMENT_AND_TERRAIN.md)階段。
+- [Robotic](https://github.com/LEXUGE/robotic/tree/de5a80dbbee068fcfc524dd39e0ab44c615cfe44) 僅作自架服務的歷史研究。[2026-12-21 回讀的主分支](https://github.com/LEXUGE/robotic/tree/38dbc3c85c2ce903b9b7e3d9694f84fb81101104) 僅剩 Removed 說明，暫停採用。原快照未見明示授權，程式、資料與匯出規則均未納入。外部來源條款另核。Humanoit 未引入，人體與地面環境的交換尚在[接口規劃](docs/DEPLOYMENT_AND_TERRAIN.md)階段。
 
 ## 接入與散布決策
 
