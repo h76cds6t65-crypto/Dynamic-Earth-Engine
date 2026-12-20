@@ -1,11 +1,11 @@
-# I73 後續工作｜M1 NOT_ADMITTED
+# I73 後續工作｜有限海域與動態海岸
 
-2026-12-20。[開發與實測](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/78c77fc9bdfc931de477c9f15f5981b65017585c)，已核對 `78c77fc9bdfc931de477c9f15f5981b65017585c`。
+2026-12-21。M1 **NOT_ADMITTED**。已回讀 [dev/m1-i73 實作與實測](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/329e2c72fb25c4172e1464d053f8e9e81e3d62ad)，提交 `329e2c72fb25c4172e1464d053f8e9e81e3d62ad`。
 
-1. 先核對私人索引、逐版 Release 及 Dots 真實回報。I73 三庫與 Fan8 單庫各有清冊，讀回一致的附件不再上傳。不可將各自的起點、觸發時程、證據或歷史混合。均勻格串行與分段全驗已完成，Fan8 粗格一秒已重播。日常恢復沿用外部可信摘要及完整性核對。
-2. E017/E018 已在獨立候選共同運行。下一項先把物理條件的選區、限制性粗化與實際調度接合。每次驗證一個母格可逆、跨面餘數與區域共同提交。若格點動量、標籤、層序或有向餘數無法忠實表達，保留原網格。不要靠強制合併取得格數下降。
-3. f2、f4 在共同地理範圍的 33 ms 接口檢查已成功。f4 最高微步 CFL 0.18635，距 0.2 上限較近。以原時鐘、同步區間、非負支付和資料庫成本為準，保留失敗，必要時細分時間並獨立識別。禁止以粗格結果代替另兩格的一秒。
-4. 接入有限庫存下的自由水位、雙向回流、海域混合與動態斷連。先前 200 m³ 庫存、指定水位升降及 AMR 屬不同驗證。對實際待准入配置全量核對共同起點、三解析度一秒、10% 與嚴格縮差、守恆、動量能量、恢復及前置。50 ng 已定位，禁止調整庫存或放寬門檻。正式准入仍依批准制度。
-5. 授權遷移已完成檔案層讀回。發布前執行 `make verify-license` 及人工逐件權利審查。恢復舊版時保留證據原件，發布副本核對 [MITNC 生效紀錄](docs/LICENSE_MIGRATION.md)。保留 30/25/20/10/10/5 與三輪防停滯。
+1. 接續前核實私人索引、實際版本 Release 和 Dots 報告。先前均勻與預排世界已驗證，不重傳。新 Front 清冊依賴 I33、I62、I65，工具提交 `4a73f414bfe2afcb626ca1986d40b9eae68f06ef`。分庫驗封存、對帳和原點全量重播。以可信清冊和該庫的 writer 摘要為準，不授權未封存前綴。恢復時將原件留在私人處，公開發布另按現行授權與政策核對。
+2. 下一輪先重用 I71 的有限海域支付及既有指定水位升降試驗，核對各格物理支撐與流入、流出和邊界物質帳。以實際有限水量與海盆容量推算水位，驗證回流及混合、連通與斷開、地表與孔隙水、泥沙與碳雙向守恆。指定水位、200 m³ 庫存與自由海面三項分開報告。改變模型須遵照起點及批准制度。
+3. 現場選區依固定海陸面觸發，延長 f4 演化時間無法讓現有選區與接縫相交。先用 `make front-support` 判斷原設定，對新動態海岸按其實際時變支撐重新驗證。不要為湊覆蓋搬動接縫或強制粗化。任何限額、同步、CFL、守恆或重播失敗須拒絕整批並保留故障。要延伸同模型資料時以 `make front-extend` 在全新副本接續，不能拼接另一種控制器。當前 f4 不是整秒結果。
+4. 在實際待准入配置完成三解析度共同起點與原始完整一秒，重新驗 10%、嚴格縮差、守恆、非負、有限支付、動量與能量。原始 50 ng 問題未解決。另逐項核對 E002–006、E013–018、M0、LC07、面積、球面拓撲、座標、視角與鏡頭獨立、恢復、外部重播和必要的獨立物理驗證。全數通過後始依批准制度提請放行。
+5. 保留 30/25/20/10/10/5 與三輪防停滯。發行前 `make verify-license` 並逐件核實外部權利與 [MITNC 生效紀錄](docs/LICENSE_MIGRATION.md)。離線、選配服務與地形交換已列規劃。Robotic 主分支只剩移除說明，不加入依賴，不改防火牆。人體求解仍屬《自成之境》。
 
-[海岸試驗與成本](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/78c77fc9bdfc931de477c9f15f5981b65017585c/docs/m1_i73_amr.md) · [本輪紀錄](docs/history/I73-AMR.md) · [上次進行中](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/c1fa601ebe8ccde5b4e7584a7de9c1fef4c86257/WORK_IN_PROGRESS.md)。
+[選區與時間細分報告](docs/history/I73-FRONT.md) · [逐項數據](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/329e2c72fb25c4172e1464d053f8e9e81e3d62ad/integration/i73/amr/front_results.json) · [離線操作](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/329e2c72fb25c4172e1464d053f8e9e81e3d62ad/integration/i73/amr/FRONT.md) · [部署、網路與地形接口](docs/DEPLOYMENT_AND_TERRAIN.md) · [統一政策](docs/UNIFIED_ENGINE_POLICY.md) · [上次交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/cdc4f3f3787cff464492068dc81985369001b28e)。

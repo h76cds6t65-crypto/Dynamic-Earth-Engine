@@ -1,9 +1,9 @@
 {
   "phase": "M1-I73",
   "engineering": "dev/m1-i73",
-  "code": "78c77fc9bdfc931de477c9f15f5981b65017585c",
+  "code": "329e2c72fb25c4172e1464d053f8e9e81e3d62ad",
   "producer": "d5020425084c96ce781e0c2480dbc6213c96308a",
-  "status": "LOCAL_REPLAY_VERIFIED",
+  "status": "FRONT_F1_F2_1S_REPLAY_PASS_F4_128MS_REPLAY_PASS_COVERAGE_FAIL",
   "formal": "NOT_ADMITTED",
   "tick_ms": [
     1000,
@@ -32,10 +32,10 @@
   },
   "parallel_replay_receipts": 3000,
   "serial": "PASS",
-  "recovery": "I73 uniform 15 parts + evidence, separate f1 AMR 3 parts. Local reassembly, CRC, hashes, restored DBs and inventory PASS. Verified original I33/I62/I65 inputs required. Never concatenate event histories.",
-  "dots": "Index I72 f2 VERIFIED_RESTORE only for I72. Both I73 deliveries prepared. Dots remote restore and full replay PENDING.",
-  "next": "Decide refinement from physical conditions and carry selective coarsening into actual operation. Check CFL with shared time boundaries before full-resolution runs. Couple finite head and return mixing, then test the actual target configuration.",
-  "stagnation": "I63–65 prior method stopped after three failures. Actual E017/E018 remapping, exchange and replay achieved. No consecutive stalls on current integration.",
+  "recovery": "Original I33/I62/I65 inputs required. Uniform 15 parts + evidence and scheduled Fan8 f1 3 parts independent. New Front 4+10+3 parts plus runtime and manifest, full snapshots, no incremental parent. Local fresh restore with matching inventory outputs including f4 coverage failure.",
+  "dots": "Uniform and scheduled I73 VERIFIED_RESTORE, remote readback and independent environment replay PASS (same physics). New Front private backup and replay PENDING.",
+  "next": "Reuse I71 and prescribed-head connectivity tests for finite free head, return flow, mixing and changing support. Do not run fixed-mask f4 longer to seek impossible mixed seam coverage.",
+  "stagnation": "Old short-window method stopped after three failures. 0 consecutive stalls in integration. Fixed-support f4 seam strategy stopped on structural evidence in first field-driven round.",
   "policy": "docs/UNIFIED_ENGINE_POLICY.md",
   "prompt": "VALID",
   "archive": "docs/history/pre-I73/",
@@ -48,14 +48,14 @@
   "supply": "200 m3 per test + zero-supply rejection, prescribed head",
   "independent_physics": "NOT_RUN",
   "remaining": [
-    "Adaptive triggers and re-entry, AMR f2/f4 full horizon and real-configuration convergence",
-    "Free finite ocean head, mixing, dynamic connectivity",
+    "Actual configuration, consistent origins, full adaptive three-resolution 1 s, strict shrink and <=10%, mixed interpatch water coverage including f4",
+    "Finite free head, return mixing, dynamic connectivity and physical selection on evolving support",
     "50 ng initial water discrepancy attributed but unresolved",
-    "Applicable momentum and energy, E002–006, E013–018, M0, LC07, global geometry, original gates, external replay, independent validation and approval"
+    "Applicable momentum and energy, E002–006, E013–018, M0, LC07, global geometry, original gates, external replay of new configuration, independent validation and approval"
   ],
-  "history": "docs/history/I73-AMR.md",
+  "history": "docs/history/I73-FRONT.md",
   "uniform_code": "66c43d02dd1acdeaf2e42115c35dd3b6fb885487",
-  "scope": "Top-level producer, model, ticks and gate are I73 uniform only. See amr for the separate integration exercise.",
+  "scope": "Top-level producer, model, ticks and convergence gate refer only to the I73 uniform world. amr is scheduled, front is a distinct physical selection exercise. Never combine histories.",
   "amr": {
     "driver": "i73-e017-e018-fan8-window-v1",
     "producer": "e3cbcf8f77c4cbc91d40eef59b000aa71177600a",
@@ -146,7 +146,7 @@
     },
     "gates": {
       "amr_three_resolution_convergence": "NOT_RUN",
-      "independent_replay": "PENDING",
+      "independent_replay": "PASS_SAME_MODEL",
       "free_ocean": "NOT_RUN",
       "autonomous_refinement": "NOT_RUN",
       "formal": "NOT_ADMITTED"
@@ -202,5 +202,254 @@
     "migration": "docs/LICENSE_MIGRATION.md",
     "notices": "THIRD_PARTY_NOTICES.md"
   },
-  "uniform_history": "docs/history/I73.md"
+  "uniform_history": "docs/history/I73.md",
+  "prior_handoff": "cdc4f3f3787cff464492068dc81985369001b28e",
+  "prior_amr_history": "docs/history/I73-AMR.md",
+  "front": {
+    "f1": {
+      "controller": "i73-coast-front-v1",
+      "through_ms": 1000,
+      "rows": 1004,
+      "cells": [
+        25,
+        60,
+        46,
+        60
+      ],
+      "remap_ms": [
+        0,
+        1,
+        11
+      ],
+      "counts": {
+        "corrections": 16040,
+        "face_times": 32080,
+        "microsteps": 2000,
+        "patch_boundary_times": 4040
+      },
+      "nonzero": {
+        "bed": 21797,
+        "bed_carbon": 21794,
+        "patch_water": 4040,
+        "suspended": 20154,
+        "suspended_carbon": 20154,
+        "water": 24152,
+        "water_corrections": 10999
+      },
+      "seam_faces": {
+        "coarse_slots": 6000,
+        "coarse_water_nonzero": 5990,
+        "fine_slots": 3960,
+        "fine_water_nonzero": 3960,
+        "mixed_slots": 4040,
+        "mixed_water_nonzero": 4040
+      },
+      "selection": {
+        "deferred_parent_windows": 0,
+        "reentries": 2,
+        "refinements": 7,
+        "releases": 2,
+        "retained_parent_windows": 41,
+        "windows": 1000
+      },
+      "coverage": "PASS",
+      "coverage_checks": {
+        "all_carriers": true,
+        "corrections": true,
+        "interpatch_water": true
+      },
+      "peak_micro_cfl": 0.050504378412438086,
+      "rejected_ms": [],
+      "residuals": {
+        "carbon_ng": 0,
+        "solid_kg": 0,
+        "water_m3": 0
+      },
+      "replay": "PASS",
+      "replay_path": "R02 full before interruption, restored DB hash and head identical, inventory checked again",
+      "writer_s": 195.0718522100001,
+      "db_bytes": 269692928,
+      "archive_bytes": 62096673,
+      "parts": 4
+    },
+    "f2": {
+      "controller": "i73-coast-front-v1",
+      "through_ms": 1000,
+      "rows": 1006,
+      "cells": [
+        100,
+        191,
+        149,
+        177,
+        184,
+        191
+      ],
+      "remap_ms": [
+        0,
+        1,
+        6,
+        7,
+        10
+      ],
+      "counts": {
+        "corrections": 32030,
+        "face_times": 64060,
+        "microsteps": 2000,
+        "patch_boundary_times": 8000
+      },
+      "nonzero": {
+        "bed": 37882,
+        "bed_carbon": 37882,
+        "patch_water": 7996,
+        "suspended": 36402,
+        "suspended_carbon": 36402,
+        "water": 40164,
+        "water_corrections": 20090
+      },
+      "seam_faces": {
+        "coarse_slots": 16000,
+        "coarse_water_nonzero": 15910,
+        "mixed_slots": 8000,
+        "mixed_water_nonzero": 7996
+      },
+      "selection": {
+        "deferred_parent_windows": 0,
+        "reentries": 6,
+        "refinements": 19,
+        "releases": 6,
+        "retained_parent_windows": 45,
+        "windows": 1000
+      },
+      "coverage": "PASS",
+      "coverage_checks": {
+        "all_carriers": true,
+        "corrections": true,
+        "interpatch_water": true
+      },
+      "peak_micro_cfl": 0.1068092446445938,
+      "rejected_ms": [],
+      "residuals": {
+        "carbon_ng": 0,
+        "solid_kg": 0,
+        "water_m3": 0
+      },
+      "replay": "PASS",
+      "replay_path": "sequential unaccelerated follower, exact transitions from genesis, final DB and seal checks",
+      "writer_s": 603.6592977490001,
+      "db_bytes": 826613760,
+      "archive_bytes": 183582789,
+      "parts": 10
+    },
+    "f4": {
+      "controller": "i73-coast-front-dyadic-v1",
+      "through_ms": 128,
+      "rows": 134,
+      "cells": [
+        400,
+        603,
+        505,
+        561,
+        582,
+        603
+      ],
+      "remap_ms": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "counts": {
+        "corrections": 8782,
+        "face_times": 17564,
+        "microsteps": 274
+      },
+      "nonzero": {
+        "bed": 7847,
+        "bed_carbon": 7847,
+        "suspended": 6348,
+        "suspended_carbon": 6348,
+        "water": 9996,
+        "water_corrections": 5014
+      },
+      "seam_faces": {
+        "coarse_slots": 5480,
+        "coarse_water_nonzero": 4886
+      },
+      "selection": {
+        "deferred_parent_windows": 0,
+        "reentries": 14,
+        "refinements": 43,
+        "releases": 14,
+        "retained_parent_windows": 42,
+        "windows": 128
+      },
+      "coverage": "FAIL",
+      "coverage_checks": {
+        "all_carriers": true,
+        "corrections": true,
+        "interpatch_water": false
+      },
+      "peak_micro_cfl": 0.1999438763394215,
+      "rejected_ms": [
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "residuals": {
+        "carbon_ng": 0,
+        "solid_kg": 0,
+        "water_m3": 0
+      },
+      "replay": "PASS",
+      "replay_path": "sequential unaccelerated follower, exact transitions from genesis, final DB and seal checks",
+      "writer_s": 239.45864409500007,
+      "db_bytes": 277946368,
+      "archive_bytes": 43652352,
+      "parts": 3
+    },
+    "results": "integration/i73/amr/front_results.json",
+    "scope": "Prescribed head, native origins, f4 distinct time controller. No convergence inference.",
+    "producer_f1_f2": "f0bf7b2c7dff36f2ca7db16bc5df1d4f6eaa1083",
+    "producer_f4": "6afe824d1ad631dd64c01ecc7c747693f1199407",
+    "tools": "4a73f414bfe2afcb626ca1986d40b9eae68f06ef",
+    "initial_f4_failure": {
+      "micro_cfl": 0.20001794706195797,
+      "at_ms": 119.5,
+      "rollback_to_ms": 96
+    },
+    "coverage_f4": "FAIL, fixed coast never touches seam. Separate dyadic stripe control 120/160 nonzero does not count.",
+    "three_resolution_convergence": "NOT_RUN",
+    "formal": "NOT_ADMITTED",
+    "external_replay": "PENDING",
+    "regression": {
+      "pass": 31,
+      "skip": 1,
+      "fail": 0,
+      "skip_reason": "historical benchmark DBs unavailable"
+    },
+    "local_restore": "PASS, identical inventory outputs"
+  },
+  "policy_extension": {
+    "file": "docs/DEPLOYMENT_AND_TERRAIN.md",
+    "network": "optional, disabled",
+    "robotic": "HOLD, upstream main 38dbc3c85c2ce903b9b7e3d9694f84fb81101104 README only",
+    "firewall": "NOT_RUN",
+    "terrain": "PLANNING_ONLY",
+    "one_click_installer": "NOT_RUN",
+    "weights": [
+      30,
+      25,
+      20,
+      10,
+      10,
+      5
+    ]
+  }
 }
