@@ -1,0 +1,381 @@
+{
+  "raw": [
+    {
+      "body_bytes": 138808,
+      "canonical_rows_exact": true,
+      "factor": 1,
+      "mode": "rebuild",
+      "replicate": 1,
+      "samples": [
+        {
+          "io": {
+            "rchar": 239802,
+            "read_bytes": 0,
+            "wchar": 194149,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 28708,
+          "run": "cold",
+          "s": 0.2043919069999447
+        },
+        {
+          "io": {
+            "rchar": 222455,
+            "read_bytes": 0,
+            "wchar": 194152,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 28836,
+          "run": "warm",
+          "s": 0.11544574399999874
+        }
+      ],
+      "seq": 35,
+      "through": 36
+    },
+    {
+      "body_bytes": 138808,
+      "canonical_rows_exact": true,
+      "factor": 1,
+      "mode": "cached",
+      "replicate": 1,
+      "samples": [
+        {
+          "io": {
+            "rchar": 167190,
+            "read_bytes": 0,
+            "wchar": 194149,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 29232,
+          "run": "cold",
+          "s": 0.15386538799998561
+        },
+        {
+          "io": {
+            "rchar": 4625,
+            "read_bytes": 0,
+            "wchar": 194152,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 29360,
+          "run": "warm",
+          "s": 0.07192915299992819
+        }
+      ],
+      "seq": 35,
+      "through": 36
+    },
+    {
+      "body_bytes": 138808,
+      "canonical_rows_exact": true,
+      "factor": 1,
+      "mode": "cached",
+      "replicate": 2,
+      "samples": [
+        {
+          "io": {
+            "rchar": 167190,
+            "read_bytes": 0,
+            "wchar": 194149,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 29232,
+          "run": "cold",
+          "s": 0.16091741700006423
+        },
+        {
+          "io": {
+            "rchar": 4625,
+            "read_bytes": 0,
+            "wchar": 194152,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 29360,
+          "run": "warm",
+          "s": 0.0727205530001811
+        }
+      ],
+      "seq": 35,
+      "through": 36
+    },
+    {
+      "body_bytes": 138808,
+      "canonical_rows_exact": true,
+      "factor": 1,
+      "mode": "rebuild",
+      "replicate": 2,
+      "samples": [
+        {
+          "io": {
+            "rchar": 239799,
+            "read_bytes": 0,
+            "wchar": 194149,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 28848,
+          "run": "cold",
+          "s": 0.1551597000000129
+        },
+        {
+          "io": {
+            "rchar": 222452,
+            "read_bytes": 0,
+            "wchar": 194152,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 28976,
+          "run": "warm",
+          "s": 0.10985065699992447
+        }
+      ],
+      "seq": 35,
+      "through": 36
+    },
+    {
+      "body_bytes": 138808,
+      "canonical_rows_exact": true,
+      "factor": 1,
+      "mode": "rebuild",
+      "replicate": 3,
+      "samples": [
+        {
+          "io": {
+            "rchar": 239799,
+            "read_bytes": 0,
+            "wchar": 194149,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 28844,
+          "run": "cold",
+          "s": 0.1595385149998947
+        },
+        {
+          "io": {
+            "rchar": 222452,
+            "read_bytes": 0,
+            "wchar": 194152,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 28844,
+          "run": "warm",
+          "s": 0.11993689699988863
+        }
+      ],
+      "seq": 35,
+      "through": 36
+    },
+    {
+      "body_bytes": 138808,
+      "canonical_rows_exact": true,
+      "factor": 1,
+      "mode": "cached",
+      "replicate": 3,
+      "samples": [
+        {
+          "io": {
+            "rchar": 167190,
+            "read_bytes": 0,
+            "wchar": 194149,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 29228,
+          "run": "cold",
+          "s": 0.1484957929999382
+        },
+        {
+          "io": {
+            "rchar": 4625,
+            "read_bytes": 0,
+            "wchar": 194152,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 29356,
+          "run": "warm",
+          "s": 0.07252283299999362
+        }
+      ],
+      "seq": 35,
+      "through": 36
+    },
+    {
+      "body_bytes": 138808,
+      "canonical_rows_exact": true,
+      "factor": 1,
+      "mode": "cached",
+      "replicate": 4,
+      "samples": [
+        {
+          "io": {
+            "rchar": 167190,
+            "read_bytes": 0,
+            "wchar": 194149,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 29228,
+          "run": "cold",
+          "s": 0.13710337799989247
+        },
+        {
+          "io": {
+            "rchar": 4625,
+            "read_bytes": 0,
+            "wchar": 194152,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 29356,
+          "run": "warm",
+          "s": 0.07200980799984791
+        }
+      ],
+      "seq": 35,
+      "through": 36
+    },
+    {
+      "body_bytes": 138808,
+      "canonical_rows_exact": true,
+      "factor": 1,
+      "mode": "rebuild",
+      "replicate": 4,
+      "samples": [
+        {
+          "io": {
+            "rchar": 239799,
+            "read_bytes": 0,
+            "wchar": 194149,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 28848,
+          "run": "cold",
+          "s": 0.17606373900002836
+        },
+        {
+          "io": {
+            "rchar": 222452,
+            "read_bytes": 0,
+            "wchar": 194152,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 28976,
+          "run": "warm",
+          "s": 0.11482568699989315
+        }
+      ],
+      "seq": 35,
+      "through": 36
+    },
+    {
+      "body_bytes": 138808,
+      "canonical_rows_exact": true,
+      "factor": 1,
+      "mode": "rebuild",
+      "replicate": 5,
+      "samples": [
+        {
+          "io": {
+            "rchar": 239799,
+            "read_bytes": 0,
+            "wchar": 194149,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 28720,
+          "run": "cold",
+          "s": 0.16738456799998858
+        },
+        {
+          "io": {
+            "rchar": 222452,
+            "read_bytes": 0,
+            "wchar": 194152,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 28848,
+          "run": "warm",
+          "s": 0.1210310629999185
+        }
+      ],
+      "seq": 35,
+      "through": 36
+    },
+    {
+      "body_bytes": 138808,
+      "canonical_rows_exact": true,
+      "factor": 1,
+      "mode": "cached",
+      "replicate": 5,
+      "samples": [
+        {
+          "io": {
+            "rchar": 167190,
+            "read_bytes": 0,
+            "wchar": 194149,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 29232,
+          "run": "cold",
+          "s": 0.12974225699986164
+        },
+        {
+          "io": {
+            "rchar": 4625,
+            "read_bytes": 0,
+            "wchar": 194152,
+            "write_bytes": 184320
+          },
+          "rss_KiB": 29360,
+          "run": "warm",
+          "s": 0.07358105200000864
+        }
+      ],
+      "seq": 35,
+      "through": 36
+    }
+  ],
+  "scope": "f1 R02 events 35-36 incl. two FULL SQLite inserts, process cold then warm, Python RSS and IO",
+  "summary": [
+    {
+      "body_bytes": 138808,
+      "factor": 1,
+      "max_rss_KiB": 29232,
+      "mode": "cached",
+      "n": 5,
+      "p50_s": 0.1484957929999382,
+      "p95_s": 0.16091741700006423,
+      "run": "cold",
+      "seq": 35
+    },
+    {
+      "body_bytes": 138808,
+      "factor": 1,
+      "max_rss_KiB": 29360,
+      "mode": "cached",
+      "n": 5,
+      "p50_s": 0.07252283299999362,
+      "p95_s": 0.07358105200000864,
+      "run": "warm",
+      "seq": 35
+    },
+    {
+      "body_bytes": 138808,
+      "factor": 1,
+      "max_rss_KiB": 28848,
+      "mode": "rebuild",
+      "n": 5,
+      "p50_s": 0.16738456799998858,
+      "p95_s": 0.2043919069999447,
+      "run": "cold",
+      "seq": 35
+    },
+    {
+      "body_bytes": 138808,
+      "factor": 1,
+      "max_rss_KiB": 28976,
+      "mode": "rebuild",
+      "n": 5,
+      "p50_s": 0.11544574399999874,
+      "p95_s": 0.1210310629999185,
+      "run": "warm",
+      "seq": 35
+    }
+  ]
+}

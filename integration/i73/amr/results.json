@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-20",
+  "driver": "i73-e017-e018-fan8-window-v1",
+  "producer": "e3cbcf8f77c4cbc91d40eef59b000aa71177600a",
+  "full": {
+    "factor": 1,
+    "plan_ms": [
+      [
+        0,
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      [
+        2,
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      [
+        32,
+        [
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    ],
+    "rows": 1004,
+    "elapsed_s": 131.60733682500006,
+    "replay_wall_s": 114.18759195399991,
+    "full_replay": "PASS",
+    "scope": "single run, same model and host, full original R02 replay from genesis",
+    "db_bytes": 160624640,
+    "inventory": {
+      "counts": {
+        "corrections": 8124,
+        "face_times": 16248,
+        "microsteps": 2000,
+        "patch_boundary_times": 4008
+      },
+      "end_ns": 1000000000,
+      "export_carbon_ng": 108450415351341,
+      "export_ng": "2470705050743646",
+      "formal": "NOT_ADMITTED",
+      "interface_gross": {
+        "bed_carbon_ng": 172843480167,
+        "bed_kg": 5.739199292069,
+        "suspended_carbon_ng": 92804269586771,
+        "suspended_kg": 2044.332167956975,
+        "water_m3": 22.91160363245117
+      },
+      "max_micro_cfl": 0.05054713086502078,
+      "nonzero": {
+        "bed": 7579,
+        "bed_carbon": 7579,
+        "patch_water": 4008,
+        "suspended": 14988,
+        "suspended_carbon": 14988,
+        "water": 16000,
+        "water_corrections": 7996
+      },
+      "remaps": [
+        {
+          "cells": [
+            25,
+            46
+          ],
+          "ms": 0,
+          "old_debts": 0,
+          "quadrants": 12,
+          "redirected": 0
+        },
+        {
+          "cells": [
+            46,
+            39
+          ],
+          "ms": 2,
+          "old_debts": 0,
+          "quadrants": 4,
+          "redirected": 0
+        },
+        {
+          "cells": [
+            39,
+            32
+          ],
+          "ms": 32,
+          "old_debts": 26,
+          "quadrants": 4,
+          "redirected": 14
+        }
+      ],
+      "residuals": {
+        "carbon_ng": 0,
+        "solid_kg": 0,
+        "water_m3": 0
+      },
+      "scope": "f1 prescribed head, scheduled topology, not a cross-resolution result"
+    }
+  },
+  "scale": [
+    {
+      "cells": [
+        100,
+        184,
+        156,
+        128
+      ],
+      "end_ns": 33000000,
+      "face_times": 1552,
+      "factor": 2,
+      "max_micro_cfl": 0.0900858580736312,
+      "redirected": [
+        0,
+        0,
+        60
+      ],
+      "scope": "interface only"
+    },
+    {
+      "cells": [
+        400,
+        736,
+        624,
+        512
+      ],
+      "end_ns": 33000000,
+      "face_times": 3104,
+      "factor": 4,
+      "max_micro_cfl": 0.18634747953594183,
+      "redirected": [
+        0,
+        0,
+        230
+      ],
+      "scope": "interface only"
+    }
+  ],
+  "origin": {
+    "inputs": [
+      {
+        "factor": 1,
+        "cells": 25,
+        "surface_m3": 46,
+        "pore_ng": 4952830188679250,
+        "geometric_capacity_m3": "525/106",
+        "error_per_cell_ng": "10/53",
+        "error_ng": "250/53"
+      },
+      {
+        "factor": 2,
+        "cells": 100,
+        "surface_m3": 46,
+        "pore_ng": 4952830188679200,
+        "geometric_capacity_m3": "525/106",
+        "error_per_cell_ng": "-24/53",
+        "error_ng": "-2400/53"
+      },
+      {
+        "factor": 4,
+        "cells": 400,
+        "surface_m3": 46,
+        "pore_ng": 4952830188679200,
+        "geometric_capacity_m3": "525/106",
+        "error_per_cell_ng": "-6/53",
+        "error_ng": "-2400/53"
+      }
+    ],
+    "coarse_minus_middle_ng": 50,
+    "exact_initial_equality": false,
+    "status": "ATTRIBUTED",
+    "tolerance_approval": "PENDING",
+    "changed_history": false
+  },
+  "tests": {
+    "amr_pass": 8,
+    "fast_pass": 15,
+    "fast_skipped": [
+      "historical benchmark DBs unavailable"
+    ],
+    "bad_writer_rejected": true,
+    "selective": {
+      "scope": "separate f1 control only, no modification to 1s world",
+      "timeline_ms": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected": 3,
+      "accepted": 2,
+      "retained": 1,
+      "cells": [
+        25,
+        46,
+        32,
+        46
+      ],
+      "final_seq": 6,
+      "final_epoch": 3,
+      "replay": "PASS"
+    }
+  },
+  "formal": "NOT_ADMITTED",
+  "external_replay": "PENDING",
+  "independent_solver": "NOT_RUN",
+  "adaptive_trigger": "NOT_RUN",
+  "amr_convergence": "NOT_RUN"
+}

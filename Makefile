@@ -61,3 +61,32 @@ seal-full: inputs
 recheck: inputs
 	@test -n "$(OUT)" && test -n "$(TRUSTED)" || (echo "Supply evidence OUT and externally retained TRUSTED digest" >&2; exit 1)
 	@$(PYTHON) $(I73)/recheck.py "$(OUT)" --world "$(WORLD)" --trusted "$(TRUSTED)"
+
+# Isolated E017/E018 integration. Does not write to WORLD.
+AMR := $(I73)/amr
+.PHONY: test-amr amr-run amr-replay amr-inventory amr-water
+test-amr: inputs
+	@$(PYTHON) $(AMR)/test_amr.py
+	@$(PYTHON) $(AMR)/test_coarsen.py
+amr-water: inputs
+	@$(PYTHON) $(AMR)/origin_water.py
+amr-run: inputs
+	@test -n "$(OUT)" || (echo "Specify new OUT directory" >&2; exit 1)
+	@$(PYTHON) $(AMR)/cycle.py "$(OUT)"
+amr-replay amr-inventory: inputs
+	@test -n "$(OUT)" && test -n "$(TRUSTED)" || (echo "Specify OUT and trusted writer SHA-256" >&2; exit 1)
+	@if test "$@" = amr-replay; then $(PYTHON) $(AMR)/cycle.py "$(OUT)" --verify "$(TRUSTED)"; else $(PYTHON) $(AMR)/inventory.py "$(OUT)" "$(TRUSTED)"; fi
+
+.PHONY: amr-scale
+amr-scale: inputs
+	@$(PYTHON) $(AMR)/check_scale.py
+
+.PHONY: bench-amr
+bench-amr: inputs
+	@test -n "$(OUT)" && test -n "$(TRUSTED)" || (echo "Specify OUT and trusted writer SHA-256" >&2; exit 1)
+	@$(PYTHON) $(AMR)/bench_support.py "$(OUT)" "$(TRUSTED)"
+
+.PHONY: verify-license
+verify-license:
+	@$(PYTHON) tools/check_license.py
+	@$(PYTHON) tools/test_license.py
