@@ -1,7 +1,7 @@
 {
   "phase": "M1-I73",
   "engineering": "dev/m1-i73",
-  "code": "66c43d02dd1acdeaf2e42115c35dd3b6fb885487",
+  "code": "78c77fc9bdfc931de477c9f15f5981b65017585c",
   "producer": "d5020425084c96ce781e0c2480dbc6213c96308a",
   "status": "LOCAL_REPLAY_VERIFIED",
   "formal": "NOT_ADMITTED",
@@ -32,10 +32,10 @@
   },
   "parallel_replay_receipts": 3000,
   "serial": "PASS",
-  "recovery": "15 parts verified locally, full 3 DB restore PASS. I33/I62/I65 inputs for execution.",
-  "dots": "I72 f2 VERIFIED_RESTORE. I73 prepared for transfer, external replay PENDING",
-  "next": "Use exact physical support and layered conservative transfer for Fan8. Reject lossy coarsening.",
-  "stagnation": "Previous I63–65 failures = 3. Stop old route. No new consecutive stalls.",
+  "recovery": "I73 uniform 15 parts + evidence, separate f1 AMR 3 parts. Local reassembly, CRC, hashes, restored DBs and inventory PASS. Verified original I33/I62/I65 inputs required. Never concatenate event histories.",
+  "dots": "Index I72 f2 VERIFIED_RESTORE only for I72. Both I73 deliveries prepared. Dots remote restore and full replay PENDING.",
+  "next": "Decide refinement from physical conditions and carry selective coarsening into actual operation. Check CFL with shared time boundaries before full-resolution runs. Couple finite head and return mixing, then test the actual target configuration.",
+  "stagnation": "I63–65 prior method stopped after three failures. Actual E017/E018 remapping, exchange and replay achieved. No consecutive stalls on current integration.",
   "policy": "docs/UNIFIED_ENGINE_POLICY.md",
   "prompt": "VALID",
   "archive": "docs/history/pre-I73/",
@@ -48,10 +48,159 @@
   "supply": "200 m3 per test + zero-supply rejection, prescribed head",
   "independent_physics": "NOT_RUN",
   "remaining": [
-    "E017/E018 dynamic remapping, reflux and subcycling",
-    "free ocean head, mixing, autonomous connectivity",
-    "50 ng initial water difference",
-    "E002–006, E013–018, M0, LC07, global geometry, original gates, independent replay and approvals"
+    "Adaptive triggers and re-entry, AMR f2/f4 full horizon and real-configuration convergence",
+    "Free finite ocean head, mixing, dynamic connectivity",
+    "50 ng initial water discrepancy attributed but unresolved",
+    "Applicable momentum and energy, E002–006, E013–018, M0, LC07, global geometry, original gates, external replay, independent validation and approval"
   ],
-  "history": "docs/history/I73.md"
+  "history": "docs/history/I73-AMR.md",
+  "uniform_code": "66c43d02dd1acdeaf2e42115c35dd3b6fb885487",
+  "scope": "Top-level producer, model, ticks and gate are I73 uniform only. See amr for the separate integration exercise.",
+  "amr": {
+    "driver": "i73-e017-e018-fan8-window-v1",
+    "producer": "e3cbcf8f77c4cbc91d40eef59b000aa71177600a",
+    "review": "78c77fc9bdfc931de477c9f15f5981b65017585c",
+    "scope": "Scheduled f1 on prescribed ocean head. New selective coarsening tested separately.",
+    "f1": {
+      "end_ms": 1000,
+      "cells": [
+        25,
+        46,
+        39,
+        32
+      ],
+      "rows": 1004,
+      "replay": "PASS",
+      "end_residuals": {
+        "carbon_ng": 0,
+        "solid_kg": 0,
+        "water_m3": 0
+      },
+      "counts": {
+        "corrections": 8124,
+        "face_times": 16248,
+        "microsteps": 2000,
+        "patch_boundary_times": 4008
+      },
+      "export_ng": "2470705050743646",
+      "max_micro_cfl": 0.05054713086502078
+    },
+    "scale_checks": [
+      {
+        "cells": [
+          100,
+          184,
+          156,
+          128
+        ],
+        "end_ns": 33000000,
+        "face_times": 1552,
+        "factor": 2,
+        "max_micro_cfl": 0.0900858580736312,
+        "redirected": [
+          0,
+          0,
+          60
+        ],
+        "scope": "interface only"
+      },
+      {
+        "cells": [
+          400,
+          736,
+          624,
+          512
+        ],
+        "end_ns": 33000000,
+        "face_times": 3104,
+        "factor": 4,
+        "max_micro_cfl": 0.18634747953594183,
+        "redirected": [
+          0,
+          0,
+          230
+        ],
+        "scope": "interface only"
+      }
+    ],
+    "selection": {
+      "scope": "separate f1 control only, no modification to 1s world",
+      "timeline_ms": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected": 3,
+      "accepted": 2,
+      "retained": 1,
+      "cells": [
+        25,
+        46,
+        32,
+        46
+      ],
+      "final_seq": 6,
+      "final_epoch": 3,
+      "replay": "PASS"
+    },
+    "gates": {
+      "amr_three_resolution_convergence": "NOT_RUN",
+      "independent_replay": "PENDING",
+      "free_ocean": "NOT_RUN",
+      "autonomous_refinement": "NOT_RUN",
+      "formal": "NOT_ADMITTED"
+    },
+    "tests": {
+      "amr_pass": 8,
+      "fast_pass": 15,
+      "fast_skipped": [
+        "historical benchmark DBs unavailable"
+      ],
+      "bad_writer_rejected": true,
+      "selective": {
+        "scope": "separate f1 control only, no modification to 1s world",
+        "timeline_ms": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "selected": 3,
+        "accepted": 2,
+        "retained": 1,
+        "cells": [
+          25,
+          46,
+          32,
+          46
+        ],
+        "final_seq": 6,
+        "final_epoch": 3,
+        "replay": "PASS"
+      }
+    },
+    "benchmark": "35-36 only, 5 pairs per mode. Warm p50 115.45 to 72.52 ms. Not a whole-engine measurement."
+  },
+  "initial_water": {
+    "coarse_minus_each_other_ng": 50,
+    "source": "per-cell pore capacity projection",
+    "approved_tolerance": "PENDING",
+    "exact_equality": false
+  },
+  "license": {
+    "id": "LicenseRef-MITNC-1.0",
+    "file": "LICENSE",
+    "sha256": "10b5cba066053746469394d0ccc3bf7497334dd1963dde1a70d914773062fb08",
+    "upstream": "c60939f0d38bcd3368c16680de33d2cf96adb87a",
+    "effective": {
+      "main": "f90de7759c89256e5b894879d56151f5a7bf962b",
+      "handoff": "28554adb8efe7a9dafdc5c6ee3d0a237ffcc4925",
+      "dev/m1-i73": "24ef9579126b90ef8684fd8a5964533b5591008e"
+    },
+    "scope": "eligible original work only",
+    "migration": "docs/LICENSE_MIGRATION.md",
+    "notices": "THIRD_PARTY_NOTICES.md"
+  },
+  "uniform_history": "docs/history/I73.md"
 }
