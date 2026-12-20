@@ -31,10 +31,14 @@ Existing lawful grants remain intact. Third-party materials and contributions la
 - 如新增 Python PEP 639 套件，使用 `LicenseRef-MITNC-1.0` 並納入 LICENSE。npm 使用 `SEE LICENSE IN LICENSE`，Cargo 使用 `license-file = "LICENSE"` 且避免重複宣告 license。混合授權交付物另作元件及成員審查。
 - 每次發布先核對來源、原始授權、署名、第三方相容性和散布方式，再做物理與恢復驗收。保留成熟技術重用及原訂 30/25/20/10/10/5 調度。任何新授權、權利爭議或相容性例外另行審核。此文件為工程紀錄，不保證特定司法管轄區的法律效果。
 
-## 生效點
+## 生效提交 · Effective commits
 
-各分支以本紀錄和根 LICENSE 首次共同加入的提交為準。遷移前的提交如下，後續讀回再登記生效 SHA。
+下表所列提交在各分支首次加入 LICENSE。後續登記及讀回提交不更改生效點。下游應核對實際取得的分支、提交及隨附檔案。
 
-- `main` 的先前提交為 [6c417cfa1434d75113e2ef7bfce7df3491c68b35](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/6c417cfa1434d75113e2ef7bfce7df3491c68b35)。
-- `handoff` 的先前提交為 [c1fa601ebe8ccde5b4e7584a7de9c1fef4c86257](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/c1fa601ebe8ccde5b4e7584a7de9c1fef4c86257)。
-- `dev/m1-i73` 的先前提交為 [e3cbcf8f77c4cbc91d40eef59b000aa71177600a](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/e3cbcf8f77c4cbc91d40eef59b000aa71177600a)。
+| 分支 | 遷移前提交 | 生效提交 |
+|---|---|---|
+| `main` | [6c417cfa1434d75113e2ef7bfce7df3491c68b35](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/6c417cfa1434d75113e2ef7bfce7df3491c68b35) | [f90de7759c89256e5b894879d56151f5a7bf962b](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/f90de7759c89256e5b894879d56151f5a7bf962b) |
+| `handoff` | [c1fa601ebe8ccde5b4e7584a7de9c1fef4c86257](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/c1fa601ebe8ccde5b4e7584a7de9c1fef4c86257) | [28554adb8efe7a9dafdc5c6ee3d0a237ffcc4925](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/28554adb8efe7a9dafdc5c6ee3d0a237ffcc4925) |
+| `dev/m1-i73` | [e3cbcf8f77c4cbc91d40eef59b000aa71177600a](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/e3cbcf8f77c4cbc91d40eef59b000aa71177600a) | [24ef9579126b90ef8684fd8a5964533b5591008e](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/24ef9579126b90ef8684fd8a5964533b5591008e) |
+
+三個分支的 LICENSE 內容完全一致，Git blob 為 `b65cd8725fd864a4b707d4a45eee749de4462b15`。已依原父提交檢查變更集合。未改寫任何歷史提交或正式基準。後續工具與整合進度見 [handoff](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/handoff)。
