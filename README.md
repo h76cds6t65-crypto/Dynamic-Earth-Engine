@@ -1,3 +1,17 @@
-# Dynamic Earth Engine — fixed recovery index
+# Dynamic Earth Engine — I73 development
 
-Start with [START_HERE.md](START_HERE.md), then [LATEST.json](LATEST.json) and [WORK_IN_PROGRESS.md](WORK_IN_PROGRESS.md). This branch is an index, not the runtime. Never infer progress by branch name or chat memory. The latest verified development commit is pinned in LATEST.json. Preserve previous pointer commits; update only after reading back and checking the new development commit and archive. Do not force-push or change main. If an interrupted work-in-progress is saved but not verified, keep its status separate from latest_verified.
+本分支保存海岸共同核心的整合程式與測試。先讀 [CURRENT.md](CURRENT.md) 和 [START_HERE.md](START_HERE.md)。正式狀態以 [LATEST.json](LATEST.json) 和驗收證據為準。
+
+The [runbook](integration/i73/RUNBOOK.md) describes the required verified inputs. This development branch does not ship private worlds. Check [work in progress](WORK_IN_PROGRESS.md) before resuming or replaying.
+
+## 授權 · License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+本專案有權授權的原創成果採用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。非排除對象遵守條款時，可研究、使用、修改、散布和商用。請保留所需聲明並向下游傳遞第 2 條。第 2 條界定 Anthropic 等排除對象、獨立使用者的工具選擇及保留權利。此為原始碼可取得的自訂授權，不屬於 OSI 開放原始碼授權。第三方內容及既有合法授權另行保留。
+
+Eligible original work is available under [MITNC-1.0](LICENSE), a custom source-available license. Subject to its terms, non-excluded users may research, use, modify, distribute and commercialize the work. Preserve the required notices and pass Section 2 downstream. See Section 2 for the exact Anthropic exclusions, reservations and independent tool-use provision. Third-party terms and prior lawful grants remain in place.
+
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+[第三方清冊 · Third-party notices](THIRD_PARTY_NOTICES.md) · [適用範圍及遷移 · Scope and migration](docs/LICENSE_MIGRATION.md) · [官方來源 · Upstream](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)
