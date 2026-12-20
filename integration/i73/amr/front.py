@@ -76,13 +76,16 @@ class Front:
     'pending' binds a remap to its following advance. The writer commits
     whole windows. A second remap at the same clock is never legal.
     """
+    controller = POLICY
+    coast_type = CoastalAMR
+
     def __init__(self,root,factor):
-        self.coast = CoastalAMR(root,factor)
-        self.initial = dict(self.coast.initial,controller=POLICY,pending=False)
+        self.coast = self.coast_type(root,factor)
+        self.initial = dict(self.coast.initial,controller=self.controller,pending=False)
 
     def plan(self,s):
         from src.r02_epoch_ledger import pin
-        need(set(s)==set(self.initial) and s['controller']==POLICY and
+        need(set(s)==set(self.initial) and s['controller']==self.controller and
              type(s['pending']) is bool and s['tick']<1000*NS,'controller or horizon')
         opening = pin(s)
         inner = {k:s[k] for k in self.coast.initial}
@@ -98,5 +101,5 @@ class Front:
         action,expected,inner,decision = self.plan(s)
         need(kind==action and canonical(q)==canonical(expected),'unexpected front action')
         new,r = self.coast(inner,kind,dict(q,opening=pin(inner)))
-        return (dict(new,controller=POLICY,pending=kind=='remap'),
+        return (dict(new,controller=self.controller,pending=kind=='remap'),
                 dict(r,selection=decision))

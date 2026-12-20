@@ -9,6 +9,7 @@ from pathlib import Path
 from time import monotonic
 
 from front import Front, NS, POLICY
+from clock_front import ClockFront, CLOCK
 from resume import sha, need
 from worker import Bridge
 
@@ -58,9 +59,13 @@ def batch(ledger, expected, windows, *, crash=None):
     return head
 
 
-def produce(root,directory,factor,stop=1000,resume=None):
+def produce(root,directory,factor,stop=1000,resume=None,*,cached=False,dyadic=False):
     start = monotonic()
-    m = Front(root,factor)
+    if cached:
+        from front_cache import CachedClockFront,CachedFront
+        m = (CachedClockFront if dyadic else CachedFront)(root,factor)
+    else:
+        m = (ClockFront if dyadic else Front)(root,factor)
     from src.r02_epoch_ledger import token
     from session_ledger import SessionLedger
     path = directory/DB
@@ -75,7 +80,7 @@ def produce(root,directory,factor,stop=1000,resume=None):
         while head[2]<stop*NS:
             head = batch(ledger,head,min(32,stop-head[2]//NS))
             print(json.dumps(dict(head=head,wall_s=monotonic()-start)),flush=True)
-    result = dict(controller=POLICY,factor=factor,windows=stop,head=head,
+    result = dict(controller=m.controller,factor=factor,windows=stop,head=head,
                   db_bytes=path.stat().st_size,db_sha256=sha(path),status='PENDING_REPLAY')
     with (directory/'writer.json').open('x') as dst:
         json.dump(result,dst,sort_keys=True,indent=2)
@@ -88,7 +93,7 @@ def bound(directory,trust):
     raw = meta.read_bytes()
     need(hashlib.sha256(raw).hexdigest()==trust,'writer digest')
     w = json.loads(raw)
-    need(w['controller']==POLICY and type(w['windows']) is int and 0<w['windows']<=1000
+    need(w['controller'] in (POLICY,CLOCK) and type(w['windows']) is int and 0<w['windows']<=1000
          and w['head'][2]==w['windows']*NS and w['head'][0]==w['head'][1]+w['windows']
          and path.is_file() and not path.is_symlink()
          and path.stat().st_size==w['db_bytes'] and sha(path)==w['db_sha256'],'wrong world')
@@ -97,7 +102,7 @@ def bound(directory,trust):
 
 def verify(root,directory,trust):
     path,w = bound(directory,trust)
-    m = Front(root,w['factor'])
+    m = (ClockFront if w['controller']==CLOCK else Front)(root,w['factor'])
     from src.r02_epoch_ledger import Ledger
     with Bridge(root).installed(), closing(Ledger(path,m.initial,m)) as ledger:
         b = ledger.verify(tuple(w['head']))
@@ -106,7 +111,7 @@ def verify(root,directory,trust):
              ledger.db.execute('pragma integrity_check').fetchall()==[('ok',)] and
              ledger.db.execute('pragma foreign_key_check').fetchall()==[],'incomplete world')
     need(bound(directory,trust)==(path,w),'verification mutation')
-    return dict(controller=POLICY,factor=w['factor'],windows=w['windows'],head=w['head'],
+    return dict(controller=m.controller,factor=w['factor'],windows=w['windows'],head=w['head'],
                 full_saved_chain='PASS',one_second=w['windows']==1000,formal='NOT_ADMITTED')
 
 
@@ -117,10 +122,14 @@ if __name__=='__main__':
     mode.add_argument('--produce',type=int,choices=(1,2,4))
     mode.add_argument('--verify',metavar='WRITER_SHA256')
     p.add_argument('--resume',type=json.loads,help='externally retained JSON head from this same run')
+    p.add_argument('--cached',action='store_true')
+    p.add_argument('--dyadic',action='store_true',help='distinct controller from native origin')
+    p.add_argument('--through-ms',type=int,default=1000)
     a = p.parse_args()
     root = Path(os.environ['M1_ROOT']).resolve()
     if a.verify is not None:
-        need(a.resume is None,'cannot resume while verifying')
+        need(a.resume is None and not a.cached and not a.dyadic and a.through_ms==1000,
+             'replay uses the sealed controller, without caches')
         print(json.dumps(verify(root,a.directory,a.verify),sort_keys=True))
     else:
-        produce(root,a.directory,a.produce,resume=a.resume)
+        produce(root,a.directory,a.produce,a.through_ms,resume=a.resume,cached=a.cached,dyadic=a.dyadic)
