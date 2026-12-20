@@ -90,3 +90,27 @@ bench-amr: inputs
 verify-license:
 	@$(PYTHON) tools/check_license.py
 	@$(PYTHON) tools/test_license.py
+
+# Field-driven Fan8 trial. Offline only. Never modify a sealed source.
+THROUGH_MS ?= 1000
+.PHONY: front-preflight test-front front-run front-replay front-inventory front-extend
+front-preflight: inputs
+	@$(PYTHON) -c "import os,pathlib,subprocess; from compact import Compact; from resume import environment,need; environment(); need('v1.5.7' in subprocess.check_output(['zstd','--version'],text=True),'zstd runtime'); Compact(pathlib.Path(os.environ['M1_ROOT']),1); print('PASS offline runtime and f1 input checks')"
+test-front: front-preflight
+	@$(PYTHON) $(AMR)/test_front.py
+front-run: front-preflight
+	@test -n "$(OUT)" && test -n "$(FACTOR)"
+	@$(PYTHON) $(AMR)/run_front.py "$(OUT)" --produce "$(FACTOR)" --through-ms "$(THROUGH_MS)" $(if $(filter 1,$(DYADIC)),--dyadic)
+front-extend: front-preflight
+	@test -n "$(OUT)" && test -n "$(SOURCE)" && test -n "$(TRUSTED)"
+	@$(PYTHON) $(AMR)/run_front.py "$(OUT)" --extend-from "$(SOURCE)" "$(TRUSTED)" --through-ms "$(THROUGH_MS)"
+front-replay front-inventory: inputs
+	@test -n "$(OUT)" && test -n "$(TRUSTED)"
+	@if test "$@" = front-replay; then $(PYTHON) $(AMR)/run_front.py "$(OUT)" --verify "$(TRUSTED)"; else $(PYTHON) $(AMR)/inventory.py "$(OUT)" "$(TRUSTED)" --front; fi
+
+.PHONY: front-support bench-front
+front-support: front-preflight
+	@$(PYTHON) $(AMR)/front_support.py
+bench-front: inputs
+	@test -n "$(OUT)" && test -n "$(TRUSTED)"
+	@$(PYTHON) $(AMR)/bench_front.py "$(OUT)" "$(TRUSTED)"

@@ -5,6 +5,7 @@ from contextlib import closing
 import hashlib
 import json
 import os
+import shutil
 from pathlib import Path
 from time import monotonic
 
@@ -87,9 +88,27 @@ def produce(root,directory,factor,stop=1000,resume=None,*,cached=False,dyadic=Fa
     return result
 
 
+def extend(root,base,trust,directory,stop,*,cached=False):
+    """Reopen a sealed world only in a fresh directory. Recompute the entire
+    saved prefix in the first batch before appending. No trust in cached rows.
+    """
+    path,w = bound(base,trust)
+    need(type(stop) is int and w['windows']<stop<=1000,'extension horizon')
+    directory.mkdir()
+    with path.open('rb') as src,(directory/DB).open('xb') as dst:
+        shutil.copyfileobj(src,dst,1024*1024)
+    need(sha(directory/DB)==w['db_sha256'] and bound(base,trust)==(path,w),
+         'snapshot changed')
+    return produce(root,directory,w['factor'],stop,tuple(w['head']),cached=cached,
+                   dyadic=w['controller']==CLOCK)
+
+
 def bound(directory,trust):
     meta = directory/'writer.json'
     path = directory/DB
+    need(meta.is_file() and not meta.is_symlink() and
+         not any(os.path.lexists(str(path)+s) for s in ('-wal','-shm','-journal')),
+         'unsealed sidecar or missing metadata')
     raw = meta.read_bytes()
     need(hashlib.sha256(raw).hexdigest()==trust,'writer digest')
     w = json.loads(raw)
@@ -120,6 +139,7 @@ if __name__=='__main__':
     p.add_argument('directory',type=Path)
     mode = p.add_mutually_exclusive_group(required=True)
     mode.add_argument('--produce',type=int,choices=(1,2,4))
+    mode.add_argument('--extend-from',nargs=2,metavar=('SOURCE','WRITER_SHA256'))
     mode.add_argument('--verify',metavar='WRITER_SHA256')
     p.add_argument('--resume',type=json.loads,help='externally retained JSON head from this same run')
     p.add_argument('--cached',action='store_true')
@@ -131,5 +151,9 @@ if __name__=='__main__':
         need(a.resume is None and not a.cached and not a.dyadic and a.through_ms==1000,
              'replay uses the sealed controller, without caches')
         print(json.dumps(verify(root,a.directory,a.verify),sort_keys=True))
+    elif a.extend_from:
+        need(a.resume is None and not a.dyadic,'extension inherits controller and head')
+        source,trust = a.extend_from
+        extend(root,Path(source),trust,a.directory,a.through_ms,cached=a.cached)
     else:
         produce(root,a.directory,a.produce,a.through_ms,resume=a.resume,cached=a.cached,dyadic=a.dyadic)

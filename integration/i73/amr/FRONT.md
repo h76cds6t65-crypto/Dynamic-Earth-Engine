@@ -15,3 +15,14 @@
 使用獨立時間調度識別 i73-coast-front-dyadic-v1，在相同 I73 原生起點全新建庫。選區仍每 1 ms 判斷。僅在原 CFL 拒絕後捨棄完整試算，從原狀態重新分成兩個等長窗口，每個仍執行原 E018 的 2:1 同步與通量替換。每次拒絕和所有實付分開記錄。不能再精確分成整數 ns 微步或其他錯誤一律終止。檢查時間樹、每窗起迄、微步 ≤ 0.2、宏步 ≤ 0.4、無重複支付、守恆與逐筆重播。先驗至 128 ms，涵蓋整個原失敗批次，評估長跑成本。不可據此宣告一秒三解析度收斂。
 
 可選快取只限一個 advance 內的相同正規輸入與不可變層序，裁決一律用無快取原程式逐筆重算。寫入和讀取可錯開或重疊，跟隨重播逐列從原點比對原始位元組，封存後重新核對整庫並綁定外部 writer 摘要，任何未封存前綴都不授予跨程序信任。
+
+## 離線使用與接續
+
+先核對版本及外部清冊，將 M1_ROOT 設為已驗證的 root 絕對路徑。使用 Linux x86_64、Python 3.13.5、SQLite 3.46.1、Node 22.16.0、zstd CLI 1.5.7。Makefile 設 PYTHONHASHSEED=0。工具不自動下載或連網。
+
+- `make front-preflight` 核對運行環境與 f1 起始輸入。`make test-front` 執行選區、重試、故障及恢復測試。
+- `make front-support` 核對三格的海岸與分區相交條件。沒有可能交集時，另以接縫西側一整欄做獨立一窗對照。這個對照只驗證通量路徑，不改變驗收結果。它不會讀取任何演化答案。
+- `make front-run FACTOR=1 OUT=/path/to/new` 產生全新候選。選項 DYADIC=1 只用於全新起點，THROUGH_MS 預設 1000。先檢查支撐，勿重跑已核實的舊世界。
+- 從已核實的外部來源取得 writer.json 的 SHA-256 並設 TRUSTED。依次執行 `make front-replay OUT="$world" TRUSTED="$digest"` 與 `make front-inventory OUT="$world" TRUSTED="$digest"`。前者用無快取求解器從起點完整重算。後者只核帳，缺少必要交換覆蓋時輸出 FAIL 並回傳非零碼。不得將本機自算摘要當作外部認證。
+- 確認需要延伸同一條鏈後，以 `make front-extend SOURCE="$world" TRUSTED="$digest" THROUGH_MS="$end" OUT="$fresh"` 接續。僅允許無旁檔的封存資料庫，複製後先核對摘要，第一批提交前在新目錄逐筆重算舊前綴。不可轉換調度識別或拼接原世界。任何新封存仍須重新完整重播與對帳。
+- `make bench-front OUT="$world" TRUSTED="$digest"` 僅適用於 f1 Front 整秒世界，依序量測各五組進程首次和暖機後的末筆事件，逐位核對所有輸出。
