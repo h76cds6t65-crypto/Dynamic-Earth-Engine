@@ -1,2 +1,19 @@
 # Dynamic-Earth-Engine
-Open-source dynamic planetary, civilization and universe simulation engine.
+
+A source-available dynamic planetary, civilization and universe simulation engine.
+
+動態行星、文明與宇宙模擬引擎。從[目前工程進度](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/handoff/CURRENT.md)查看驗證範圍與限制。
+
+Start with the [handoff index](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/handoff/START_HERE.md) for development and reproducibility. This branch does not contain the full runtime.
+
+## 授權 · License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+本專案有權授權的原創成果採用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。非排除對象遵守條款時，可研究、使用、修改、散布和商用。請保留所需聲明並向下游傳遞第 2 條。第 2 條界定 Anthropic 等排除對象、獨立使用者的工具選擇及保留權利。此為原始碼可取得的自訂授權，不屬於 OSI 開放原始碼授權。第三方內容及既有合法授權另行保留。
+
+Eligible original work is available under [MITNC-1.0](LICENSE), a custom source-available license. Subject to its terms, non-excluded users may research, use, modify, distribute and commercialize the work. Preserve the required notices and pass Section 2 downstream. See Section 2 for the exact Anthropic exclusions, reservations and independent tool-use provision. Third-party terms and prior lawful grants remain in place.
+
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+[第三方清冊 · Third-party notices](THIRD_PARTY_NOTICES.md) · [適用範圍及遷移 · Scope and migration](docs/LICENSE_MIGRATION.md) · [官方來源 · Upstream](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)
