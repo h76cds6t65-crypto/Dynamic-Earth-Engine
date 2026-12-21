@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Offline recovery. First authenticate this file and restore_amr.py externally."""
 import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -33,19 +34,20 @@ def restore_set(src,a,dest):
         unpack(target,a,dest)
 
 
-def recover_world(src,a,dest):
+def recover_world(src,a,dest,*,database='front.sqlite'):
+    require(database in ('front.sqlite','basin.sqlite'),'database kind')
     restore_set(src,a,dest)
     root = dest/'world'
     check(root/'writer.json',a['writer'])
     w = json.loads((root/'writer.json').read_bytes())
     require(w==a['world'] and w['db_bytes']==a['database']['size_bytes']
             and w['db_sha256']==a['database']['sha256'],'writer')
-    path = root/'front.sqlite'
+    path = root/database
     # Never overwrite an existing database or publish half-decoded files.
     with tempfile.TemporaryDirectory(dir=root) as tmp:
         p = Path(tmp)/path.name
         with p.open('xb') as dst, subprocess.Popen(
-                ['zstd','-q','-d','-c','--',str(root/'front.sqlite.zst')],
+                ['zstd','-q','-d','-c','--',str(root/(database+'.zst'))],
                 stdout=subprocess.PIPE) as proc:
             try:
                 left = w['db_bytes']
@@ -66,7 +68,12 @@ def recover_world(src,a,dest):
                     not db.execute('pragma foreign_key_check').fetchall(),'SQLite')
             seq,h,raw = db.execute('select seq,hash,body from epoch_events order by seq desc limit 1').fetchone()
             b = json.loads(raw)
-            require([seq,b['epoch'],b['tick'],h]==w['head'] and b['state']['pending'] is False and
+            ready = (b['state']['pending'] is False if database=='front.sqlite' else
+                     b['epoch']==0 and b['state']['model']==w['model'] and
+                     b['state']['context']==w['context'])
+            require(ready and [seq,b['epoch'],b['tick'],h]==w['head'] and
+                    b['seq']==seq and b['tick']==b['state']['tick'] and
+                    hashlib.sha256(raw.encode()).hexdigest()==h and
                     db.execute('select count(*),min(seq),max(seq) from epoch_events').fetchone()
                     ==(seq+1,0,seq),'terminal or coverage')
         os.link(p,path)

@@ -120,6 +120,7 @@ bench-front: inputs
 test-basin: front-preflight
 	@$(PYTHON) $(I73)/test_basin.py
 	@$(PYTHON) $(AMR)/test_sea_front.py
+	@$(PYTHON) $(AMR)/test_sea_delivery.py
 basin-run: front-preflight
 	@test -n "$(OUT)" && test -n "$(FACTOR)"
 	@$(PYTHON) $(I73)/run_basin.py "$(OUT)" --produce "$(FACTOR)" --through-ms "$(THROUGH_MS)" $(if $(filter 1,$(CONTROL)),,--local)
