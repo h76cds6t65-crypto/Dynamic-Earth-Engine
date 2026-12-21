@@ -136,3 +136,10 @@ basin-replay sea-front-replay basin-inventory sea-front-inventory bench-basin: i
 	  sea-front-inventory) $(PYTHON) $(AMR)/sea_accounts.py "$(OUT)" "$(TRUSTED)" ;; \
 	  bench-basin) $(PYTHON) $(I73)/bench_basin.py "$(OUT)" "$(TRUSTED)" ;; \
 	esac
+
+# Read-only consistency checks. Never rewrite an origin or open an event ledger for writing.
+.PHONY: origin-projection test-origin
+origin-projection: inputs
+	@$(PYTHON) $(AMR)/origin_projection.py
+test-origin: inputs
+	@$(PYTHON) $(AMR)/test_origin_projection.py
