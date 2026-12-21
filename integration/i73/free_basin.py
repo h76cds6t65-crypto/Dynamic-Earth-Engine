@@ -106,6 +106,8 @@ def mix(rows, tags, volumes):
 
 
 class FreeBasin:
+    model = MODEL
+
     def __init__(self,root,factor,*,cached=False):
         self.compact,_ = load(root,factor)
         from forced_level import graph_for
@@ -122,8 +124,8 @@ class FreeBasin:
         zero = FiniteReservoir(c,F(0))
         self.step = transport(root,c)
         self.audit,_ = load_audit(root/'I62/overlay/test_bounded.py')
-        self.context = pin([MODEL,self.compact.context,zero.context,sorted(self.graph[1])])
-        self.initial = dict(model=MODEL,context=self.context,tick=0,wet=sorted(wet),
+        self.context = pin([self.model,self.compact.context,zero.context,sorted(self.graph[1])])
+        self.initial = dict(model=self.model,context=self.context,tick=0,wet=sorted(wet),
                             head_m=wire(c.level),core=self.compact.initial)
         self.allowed = lru_cache(maxsize=8)(self._allowed)
         self.validate(self.initial)
@@ -169,7 +171,7 @@ class FreeBasin:
 
     def validate(self,s):
         from finite_reservoir import exact
-        need(type(s) is dict and set(s)==set(self.initial) and s['model']==MODEL and
+        need(type(s) is dict and set(s)==set(self.initial) and s['model']==self.model and
              s['context']==self.context and type(s['tick']) is int and
              s['tick']==s['core']['tick'],'free surface identity')
         wet = frozenset(s['wet'])
@@ -180,16 +182,19 @@ class FreeBasin:
         x,ls = m.validate(u)
         need(all(exact(u[k])==0 for k in ('sea_in','sea_out','solid_out')) and
              u['carbon_out']==0,'external transfer')
+        self.check_surface(head,wet,x,ls,s['tick'])
+        if not s['tick']:
+            need(s==self.initial,'origin')
+        return m,u,x,ls
+
+    def check_surface(self,head,wet,x,ls,tick):
         shape = self.shapes(ls)
         bed = {k:z for k,(z,_) in shape.items()}
         need(connected(self.graph,bed,head)==wet,'ocean reachability')
         for k,row,(_,_,p) in zip(self.keys,x,ls,strict=True):
             if k in wet:
                 need(row[0]==(head-bed[k])*self.area[k] and
-                     (not s['tick'] or p==shape[k][1]),'ocean storage')
-        if not s['tick']:
-            need(s==self.initial,'origin')
-        return m,u,x,ls
+                     (not tick or p==shape[k][1]),'ocean storage')
 
     def project(self,m,wet,u):
         from src.r02_joint_checkpoint import wire
@@ -217,7 +222,7 @@ class FreeBasin:
         debts = {k:v for k,v in u['debts'].items() if k in allowed}
         inactive = {k:v for k,v in u['debts'].items() if k not in allowed}
         final = dict(u,stocks=stocks,layers=layers,carbon=carbon,debts=debts)
-        state = dict(model=MODEL,context=self.context,tick=u['tick'],wet=sorted(volumes),
+        state = dict(model=self.model,context=self.context,tick=u['tick'],wet=sorted(volumes),
                      head_m=wire(head),core=self.compact.wrap(final))
         self.validate(state)
         return state,dict(shifts=shifts,kinetic_J=energy,trials=trials,retired=inactive)
@@ -233,3 +238,72 @@ class FreeBasin:
         self.audit(m,old,mid,r)
         state,mixing = self.project(m,frozenset(s['wet']),mid)
         return state,dict(transport=r,basin=mixing)
+
+
+LOCAL = 'i73-local-free-basin-v1'
+
+
+def reachable(graph,columns):
+    """Flood all non-dominated open intervals. Never join disjoint levels.
+
+    If path A's interval contains path B's at cell i, no continuation
+    through B can reach a cell that A cannot reach through i.
+    """
+    from collections import deque
+    keys,seeds,_,adjacent,_,_ = graph
+    need(columns.keys()==set(keys) and set(seeds)<=columns.keys(),'column support')
+    paths = {}
+    queue = deque()
+
+    def visit(k,lo,hi):
+        if hi<=lo:
+            return
+        old = paths.get(k,())
+        if any(a<=lo and b>=hi for a,b in old):
+            return
+        paths[k] = [(a,b) for a,b in old if not (lo<=a and hi>=b)]
+        paths[k].append((lo,hi))
+        queue.append((k,lo,hi))
+
+    for k in sorted(seeds):
+        visit(k,*columns[k])
+    while queue:
+        k,lo,hi = queue.popleft()
+        if (lo,hi) not in paths[k]:
+            continue
+        for j in adjacent[k]:
+            a,b = columns[j]
+            visit(j,max(a,lo),min(b,hi))
+    return frozenset(paths)
+
+
+class LocalBasin(FreeBasin):
+    """Resolve free surfaces and carrier return with existing sided face payments."""
+    model = LOCAL
+
+    def ocean(self,x,ls):
+        shape = self.shapes(ls)
+        columns = {k:(shape[k][0],shape[k][0]+row[0]/self.area[k])
+                   for k,row in zip(self.keys,x,strict=True)}
+        wet = reachable(self.graph,columns)
+        need(wet,'no wet ocean seed')
+        mean = sum(columns[k][1]*self.area[k] for k in wet)/sum(self.area[k] for k in wet)
+        return mean,wet,columns
+
+    def check_surface(self,head,wet,x,ls,tick):
+        mean,live,_ = self.ocean(x,ls)
+        need((head,wet)==(mean,live),'local ocean reachability or stage')
+
+    def project(self,m,wet,u):
+        from src.r02_joint_checkpoint import wire
+        x,ls = m.validate(u)
+        mean,live,columns = self.ocean(x,ls)
+        levels = [columns[k][1] for k in live]
+        allowed = self.allowed(tuple(k in live for k in self.keys))
+        debts = {k:v for k,v in u['debts'].items() if k in allowed}
+        retired = {k:v for k,v in u['debts'].items() if k not in allowed}
+        state = dict(model=self.model,context=self.context,tick=u['tick'],wet=sorted(live),
+                     head_m=wire(mean),core=self.compact.wrap(dict(u,debts=debts)))
+        self.validate(state)
+        return state,dict(joined=sorted(live-wet),detached=sorted(wet-live),
+                          range_m=wire([min(levels),max(levels)]),retired=retired)

@@ -9,10 +9,11 @@ from pathlib import Path
 import shutil
 from time import monotonic
 
-from free_basin import FreeBasin, MODEL
+from free_basin import FreeBasin, LocalBasin, MODEL, LOCAL
 from run_common import need, sha
 from worker import Bridge
 
+MODELS = {MODEL:FreeBasin, LOCAL:LocalBasin}
 MS = 10**6
 DB = 'basin.sqlite'
 
@@ -31,16 +32,16 @@ def bound(directory,trust):
     w = json.loads(raw)
     settled(path)
     n,f = w['steps'],w['factor']
-    need(w['model']==MODEL and type(n) is int and 0<n<=1000 and
+    need(w['model'] in MODELS and type(n) is int and 0<n<=1000 and
          type(f) is int and f in (1,2,4) and w['head'][:3]==[n,0,n*MS] and
          path.stat().st_size==w['db_bytes'] and sha(path)==w['db_sha256'],'sealed world')
     return path,w
 
 
-def produce(root,directory,factor,through=1000,*,resume=None,cached=True):
+def produce(root,directory,factor,through=1000,*,resume=None,cached=True,model=MODEL):
     start = monotonic()
     need(type(through) is int and 0<through<=1000,'requested duration')
-    m = FreeBasin(root,factor,cached=cached)
+    m = MODELS[model](root,factor,cached=cached)
     from src.r02_epoch_ledger import token
     from bounded import fraction
     from session_ledger import SessionLedger
@@ -61,7 +62,7 @@ def produce(root,directory,factor,through=1000,*,resume=None,cached=True):
             print(json.dumps(dict(head=head,seconds=monotonic()-start,
                                   cells=len(s['wet']),level_m=float(fraction(s['head_m'])))),flush=True)
     settled(path)
-    w = dict(model=MODEL,factor=factor,context=m.context,steps=through,head=head,
+    w = dict(model=m.model,factor=factor,context=m.context,steps=through,head=head,
              db_bytes=path.stat().st_size,db_sha256=sha(path),status='PENDING_REPLAY')
     with (directory/'writer.json').open('x') as dst:
         json.dump(w,dst,sort_keys=True,indent=2)
@@ -75,13 +76,13 @@ def extend(root,source,trust,directory,through):
     with path.open('rb') as f,(directory/DB).open('xb') as dst:
         shutil.copyfileobj(f,dst,1024*1024)
     need(sha(directory/DB)==w['db_sha256'] and bound(source,trust)==(path,w),'copy mismatch')
-    return produce(root,directory,w['factor'],through,resume=w['head'])
+    return produce(root,directory,w['factor'],through,resume=w['head'],model=w['model'])
 
 
 def replay(root,directory,trust):
     start = monotonic()
     path,w = bound(directory,trust)
-    m = FreeBasin(root,w['factor'],cached=False)
+    m = MODELS[w['model']](root,w['factor'],cached=False)
     from src.r02_epoch_ledger import Ledger,token
     need(w['context']==m.context,'physical origin')
     # Never let the ledger initialize a missing or empty sealed archive.
@@ -94,7 +95,7 @@ def replay(root,directory,trust):
         last = ledger.verify(tuple(w['head']))
         need(last['tick']==last['state']['tick']==w['steps']*MS,'clock')
     need(bound(directory,trust)==(path,w),'changed during replay')
-    return dict(model=MODEL,factor=w['factor'],head=token(last),steps=w['steps'],
+    return dict(model=m.model,factor=w['factor'],head=token(last),steps=w['steps'],
                 one_second=w['steps']==1000,full_chain='PASS',integrity='PASS',
                 same_model=True,independent_solver='NOT_RUN',formal='NOT_ADMITTED',
                 seconds=monotonic()-start)
@@ -107,14 +108,16 @@ if __name__=='__main__':
     op.add_argument('--produce',type=int,choices=(1,2,4))
     op.add_argument('--extend',nargs=2,metavar=('SOURCE','WRITER_SHA256'))
     op.add_argument('--replay')
+    p.add_argument('--local',action='store_true',help='use resolved columns for a new run')
     p.add_argument('--resume-head',type=json.loads)
     p.add_argument('--through-ms',type=int,default=1000)
     a = p.parse_args()
     root = Path(os.environ['M1_ROOT']).resolve()
-    need(a.produce or a.resume_head is None,'resume only a production')
+    need(a.produce or (a.resume_head is None and not a.local),'resume only a production')
     if a.replay:
         print(json.dumps(replay(root,a.directory,a.replay),sort_keys=True))
     elif a.extend:
         print(extend(root,Path(a.extend[0]),a.extend[1],a.directory,a.through_ms))
     else:
-        print(produce(root,a.directory,a.produce,a.through_ms,resume=a.resume_head))
+        print(produce(root,a.directory,a.produce,a.through_ms,resume=a.resume_head,
+                      model=LOCAL if a.local else MODEL))
