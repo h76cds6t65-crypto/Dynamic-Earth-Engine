@@ -1,0 +1,19 @@
+# I73 finite, freely moving surface experiment
+
+Registered 2026-12-21 before the first run. SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+## Question and stopping rules
+
+The previous prescribed head could exchange arbitrary water. Its fixed f4 shoreline cannot reach the partition. Test whether the original native marine cells can close a finite water, suspended sediment and solid carbon budget while driving a changing shoreline. The prior three integration stages produced a scheduled cycle, a field-driven cycle and a checked time subdivision. No consecutive integration stalls. Stop fixed-mask coverage retries. Keep the failed coverage case. Reuse the registered I73 time-zero input without changing any water, pore, layer or carbon. Keep the +50 ng coarse excess visible. Use a separate model and R02 event history, never append to an old world.
+
+## Model i73-native-free-basin-v1
+
+Use the I65 uniform finite-volume step, I73 compact strata, I72 connectivity and supported numerical debts. Preserve shared face settlement, old-stock limits, land-only rain, native land E/D and bedload exclusions on sea, layer and pore physics, Manning friction and roundoff accounting. Omit the prescribed reset. The finite inventory is the actual water on the mesh, with closed outer walls. No external hypsometry is known for I71's separate 200 m³ trial. No imposed head or off-grid storage. The initial marine boundary cells seed the ocean. Wet means strictly positive depth at the trial head. Resolve only one connected, vertically and horizontally well-mixed marine component. Assume fast hydrostatic adjustment within that component. This is a lumped coastal control, without resolved offshore waves, stratification, heat or salt.
+
+For a trial connected set S, solve sum(A_i (h-z_i) + cap_i) = sum(V_i + pore_i) over S after the face and local step. Recompute S by native face reachability at h until unchanged. Recompute from the untouched post-transport state on every trial. Detached cells keep their own post-transport stocks. Reject exhausted seeds, disconnected pools, repeated masks, unpayable pore filling or nonpositive retained depths. Do not mix across an unconnected barrier or create a hidden source. Retain an exact per-cell adjustment ledger, with no second booking of a face. Keep the final mask for next-step rain, E/D and debt support. Record deactivated numerical remainders explicitly.
+
+Retain exact rational m³, metres and kg, integer ng tag and settled suspension, signed extensive discharges in 10^-15 m⁴/s units, bounded I58 sub-ng feedback, unlimited Python integers and the original signed 63-bit clock bound. For positive surface water distribute suspension and each signed discharge by final volume using stable largest remainder. Distribute tags by the resulting carrier using R02. Require exact totals, capacity and less than one unit of partition error per stock. Account kinetic energy before and after mixing, with maximum rounding excess 500 sum(2 / (10^30 V_i)) J above common-velocity energy. Keep pore and gravitational terms distinct. Do not claim total energy closure.
+
+## Checks
+
+Run synthetic isolation, opening, retreat, monotonicity, transfer and failure controls. Target 1,000 steps of 1 ms each on native f1, then f2 and f4 when viable. Keep CFL ≤ 0.4 and all original donor checks. Require exact residual zero for total water including pores after rain, solids and carbon, and two momentum balances with impulse receipts. Require demonstrable movement of water and material both ways before claiming return flow. Compare the whole canonical chain against plain replay and a sealed external writer digest. Budget 2,400 s per run and 4 GiB per database. Failure stops the batch, retain evidence. For unresolved spill, use a future local finite-rate exchange instead of changing coefficients. Uniform free-basin results cannot qualify the AMR configuration or substitute for the original gates. M1 NOT_ADMITTED.
