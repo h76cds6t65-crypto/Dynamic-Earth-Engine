@@ -114,3 +114,24 @@ front-support: front-preflight
 bench-front: inputs
 	@test -n "$(OUT)" && test -n "$(TRUSTED)"
 	@$(PYTHON) $(AMR)/bench_front.py "$(OUT)" "$(TRUSTED)"
+
+# Free-surface trials have separate genesis events. Never resume a sealed world.
+.PHONY: test-basin basin-run basin-replay basin-inventory bench-basin sea-front-run sea-front-replay sea-front-inventory
+test-basin: front-preflight
+	@$(PYTHON) $(I73)/test_basin.py
+	@$(PYTHON) $(AMR)/test_sea_front.py
+basin-run: front-preflight
+	@test -n "$(OUT)" && test -n "$(FACTOR)"
+	@$(PYTHON) $(I73)/run_basin.py "$(OUT)" --produce "$(FACTOR)" --through-ms "$(THROUGH_MS)" $(if $(filter 1,$(CONTROL)),,--local)
+sea-front-run: front-preflight
+	@test -n "$(OUT)" && test -n "$(FACTOR)"
+	@$(PYTHON) $(AMR)/run_sea_front.py "$(OUT)" --produce "$(FACTOR)" --through-ms "$(THROUGH_MS)"
+basin-replay sea-front-replay basin-inventory sea-front-inventory bench-basin: inputs
+	@test -n "$(OUT)" && test -n "$(TRUSTED)"
+	@case "$@" in \
+	  basin-replay) $(PYTHON) $(I73)/run_basin.py "$(OUT)" --replay "$(TRUSTED)" ;; \
+	  sea-front-replay) $(PYTHON) $(AMR)/run_sea_front.py "$(OUT)" --replay "$(TRUSTED)" ;; \
+	  basin-inventory) $(PYTHON) $(I73)/basin_accounts.py "$(OUT)" "$(TRUSTED)" ;; \
+	  sea-front-inventory) $(PYTHON) $(AMR)/sea_accounts.py "$(OUT)" "$(TRUSTED)" ;; \
+	  bench-basin) $(PYTHON) $(I73)/bench_basin.py "$(OUT)" "$(TRUSTED)" ;; \
+	esac

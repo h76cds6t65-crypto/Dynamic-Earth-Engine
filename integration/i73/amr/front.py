@@ -12,19 +12,22 @@ def rows(pairs):
     return [list(pair) for pair in sorted(pairs)]
 
 
-def contacts(grid, x):
+def contacts(grid, x, *, oriented=None):
     """Count physical subfaces once. A marked subface protects both parents."""
     m = grid.model
     marked = set()
     signals = dict(still=0, inland=0, loaded=0, clear_out=0)
-    for i,j,_,f in grid.mesh.faces:
+    for fi,(i,j,_,f) in enumerate(grid.mesh.faces):
         if j is None or m.sea[i] == m.sea[j]:
             continue
-        # The sea flag belongs to the parent. Cross-parent faces in this
-        # planar fixture are axis-aligned, even at a hanging midpoint.
-        need((f.nx,f.ny) in ((0,1),(0,-1),(1,0),(-1,0)), 'shore normal')
+        if oriented is None:
+            # Historical masks classify every child of a parent alike.
+            need((f.nx,f.ny) in ((0,1),(0,-1),(1,0),(-1,0)), 'shore normal')
+            nx,ny = int(f.nx),int(f.ny)
+        else:
+            nx,ny = oriented(grid,fi)
         land,sign = (j,-1) if m.sea[i] else (i,1)
-        outward = sign*(x[land][1]*int(f.nx) + x[land][2]*int(f.ny))
+        outward = sign*(x[land][1]*nx + x[land][2]*ny)
         if x[i][3] or x[j][3]:
             signals['loaded'] += 1
         elif outward < 0:
@@ -38,7 +41,7 @@ def contacts(grid, x):
     return marked,signals
 
 
-def select(model, state):
+def select(model, state, *, oriented=None):
     """Advisory selection. Actual remap still checks every support and stock."""
     from transfer import MOM, NG, mass
     n = 5*model.factor
@@ -46,7 +49,7 @@ def select(model, state):
     g = model.grid(active)
     physical = state['physical']
     x,beds = g.model.validate(physical)
-    ids,signals = contacts(g,x)
+    ids,signals = contacts(g,x,oriented=oriented)
     marked = {divmod(p,n) for p in ids}
     report = dict(accepted=[], retained=[])
     if active-marked:

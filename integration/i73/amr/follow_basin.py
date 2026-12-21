@@ -14,11 +14,17 @@ from free_basin import LocalBasin
 from run_basin import DB,MS,bound,need,Bridge
 
 
-def follow(root,directory,factor,seal,*,idle=480):
+def follow(root,directory,factor,seal,*,idle=2400,front=False):
     start = monotonic()
-    m = LocalBasin(root,factor,cached=False)
+    if front:
+        from run_sea_front import SeaFront,POLICY,seal as bind,DB as name
+        m = SeaFront(root,factor,cached=False)
+        counter = 'windows'
+    else:
+        m = LocalBasin(root,factor,cached=False)
+        bind,name,counter = bound,DB,'steps'
     from src.r02_epoch_ledger import Ledger,canonical,token
-    uri = (directory/DB).resolve().as_uri()+'?mode=ro'
+    uri = (directory/name).resolve().as_uri()+'?mode=ro'
     rows = []
     last = monotonic()
     final = trusted = None
@@ -35,7 +41,7 @@ def follow(root,directory,factor,seal,*,idle=480):
                     else:
                         event = json.loads(raw)
                         final = ledger.next(final,event['kind'],event['request'])
-                    need(canonical(final)==raw and final['tick']==n*MS,'full event mismatch')
+                    need(canonical(final)==raw and final['tick']==(n-final['epoch'])*MS,'full event mismatch')
                     rows.append(h)
                 print('unsealed',len(rows)-1,file=sys.stderr,flush=True)
                 last = monotonic()
@@ -44,22 +50,30 @@ def follow(root,directory,factor,seal,*,idle=480):
             elif seal.is_file() and seal.stat().st_size:
                 trust = seal.read_text().strip()
                 need(len(trust)==64,'writer pin')
-                _,trusted = bound(directory,trust)
-                need(trusted['model']==m.model and trusted['context']==m.context
-                     and trusted['factor']==factor,'writer model')
+                _,trusted = bind(directory,trust)
+                need(trusted['factor']==factor,'resolution')
+                if front:
+                    need(trusted['controller']==POLICY,'controller')
+                else:
+                    need(trusted['model']==m.model and trusted['context']==m.context,'writer model')
             else:
                 sleep(.25)
+        if front:
+            need(final and not final['state']['pending'] and
+                 final['epoch']==final['state']['epoch'],'front synchronization')
         need(final and list(token(final))==trusted['head'] and
-             final['tick']==final['state']['tick']==trusted['steps']*MS,'closing event')
+             final['tick']==final['state']['tick']==trusted[counter]*MS,'closing event')
         finish(db,rows)
-    need(seal.read_text().strip()==trust and bound(directory,trust)==(directory/DB,trusted),
+    need(seal.read_text().strip()==trust and bind(directory,trust)==(directory/name,trusted),
          'sealed world changed')
-    return dict(model=m.model,factor=factor,head=token(final),steps=trusted['steps'],
-                one_second=trusted['steps']==1000,full_chain='PASS',integrity='PASS',
+    identity = dict(controller=POLICY) if front else dict(model=m.model)
+    return dict(identity,factor=factor,head=token(final),**{counter:trusted[counter]},
+                one_second=trusted[counter]==1000,full_chain='PASS',integrity='PASS',
                 same_model=True,independent_solver='NOT_RUN',formal='NOT_ADMITTED',
                 mode='follow',seconds_including_wait=monotonic()-start)
 
 
 if __name__=='__main__':
+    need(sys.argv[4:] in ([],['--front']),'unknown replay option')
     print(json.dumps(follow(Path(os.environ['M1_ROOT']).resolve(),Path(sys.argv[1]),
-                            int(sys.argv[2]),Path(sys.argv[3])),sort_keys=True))
+                            int(sys.argv[2]),Path(sys.argv[3]),front=len(sys.argv)==5),sort_keys=True))
