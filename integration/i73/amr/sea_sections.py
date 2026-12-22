@@ -146,20 +146,34 @@ def compare(runs):
                 independent_solver='NOT_RUN',formal='NOT_ADMITTED')
 
 
+def compare_pair(runs):
+    """Retain only the common one-second support. Never extrapolate missing endpoints."""
+    need(set(runs)=={'L1','L2'} and all(v[0]['factor']==int(k[1]) for k,v in runs.items()),
+         'pair only')
+    a,b = runs['L1'],runs['L2']
+    gap = abs(F(a[0]['initial_cut_net']['solid_ng'])-F(b[0]['initial_cut_net']['solid_ng']))
+    return dict(scope='Internal 3 m2 cut at one second on two uniform grids only.',
+                summaries={k:v[0] for k,v in runs.items()},
+                common_bins_L1=dict(initial=differences(a[1],b[1]),final=differences(a[2],b[2])),
+                absolute_net_difference_ng=str(gap),three_resolution='NOT_RUN',
+                original_gate='NOT_RUN',independent_solver='NOT_RUN',formal='NOT_ADMITTED')
+
+
 def check_set(base,manifest,trust):
     raw = manifest.read_bytes()
     need(sha256(raw).hexdigest()==trust,'manifest')
     data = json.loads(raw)
-    need(data['format']=='i73-sea-full-v1','format')
+    from restore_sea import coverage
+    partial = coverage(data)
     runs = {}
-    for k in ('L1','L2','L4','A1'):
+    for k in (('L1','L2') if partial else ('L1','L2','L4','A1')):
         entry = data['worlds'][k]
         d = base/k
         audit = (d/'proof/inventory.json').read_bytes()
         need(sha256(audit).hexdigest()==entry['inventory_sha256'],'inventory pin')
         runs[k] = inspect(base/'root',d/'world',entry['writer']['sha256'],json.loads(audit),
                           front=k=='A1')
-    return compare(runs)
+    return compare_pair(runs) if partial else compare(runs)
 
 
 if __name__=='__main__':

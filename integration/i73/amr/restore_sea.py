@@ -32,14 +32,42 @@ def unwrap(src,archive,out):
         check(out/key,part)
 
 
-def world(src,code,archive,dest):
+CODES = ('C1','C2','L1','L2','L4','A1')
+RESIDUALS = {'water_with_pores_m3','solid_kg','carbon_ng',
+             'momentum_x_with_impulses','momentum_y_with_impulses'}
+
+
+def coverage(doc):
+    """Accept only the two registered sets. No truncated run counts as a second."""
+    require(doc['format'] in ('i73-sea-full-v1','i73-sea-recovery-v1') and
+            set(doc['worlds'])==set(CODES),'transfer format or world set')
+    partial = ['A1','L4'] if doc['format']=='i73-sea-recovery-v1' else []
+    require(doc.get('incomplete',[])==partial,'incomplete set')
+    for code,a in doc['worlds'].items():
+        w,r = a['world'],a['proof']
+        count = w['windows' if code=='A1' else 'steps']
+        require(type(count) is int and w['head'][2]==count*10**6 and
+                r['head']==w['head'] and r['integrity']=='PASS','head or clock')
+        if code in partial:
+            require(0<count<1000 and w['status']=='RECOVERED_PENDING_FULL_REPLAY' and
+                    r['one_second'] is False and r['recovered_copy'] is True and
+                    r['clock_and_stored_chain']=='PASS' and r['rows']==w['head'][0]+1
+                    and r['physics_replay']=='PENDING' and 'full_chain' not in r and
+                    r['admission']=='NOT_ADMITTED','checkpoint proof')
+        else:
+            require(count==1000 and r['one_second'] is True and r['full_chain']=='PASS'
+                    and w.get('status')!='RECOVERED_PENDING_FULL_REPLAY','one second required')
+    return frozenset(partial)
+
+
+def world(src,code,archive,dest,*,checkpoint=False):
     w = archive['world']
     front = code.startswith('A')
     identity = {'A':'i73-local-free-front-v1','C':'i73-native-free-basin-v1',
                 'L':'i73-local-free-basin-v1'}
     key = 'controller' if front else 'model'
     count = w['windows' if front else 'steps']
-    require(code in ('C1','C2','L1','L2','L4','A1') and
+    require(code in CODES and
             archive['name']=='I73_Sea_'+code+'.zip' and w[key]==identity[code[0]] and
             w['factor']==int(code[1]) and w['head'][0]==count+w['head'][1] and
             w['head'][2]==count*10**6,'world identity or duration')
@@ -51,15 +79,25 @@ def world(src,code,archive,dest):
             require(not archive['envelopes'],'unexpected envelope')
         recover_world(src,archive,dest,database='front.sqlite' if front else 'basin.sqlite')
     require(sha(dest/'proof/inventory.json')==archive['inventory_sha256'],'inventory')
-    report = json.loads((dest/'proof/replay.json').read_bytes())
     audit = json.loads((dest/'proof/inventory.json').read_bytes())
-    require(report==archive['proof'] and report['head']==w['head'] and report[key]==w[key] and
-            report['factor']==w['factor']==audit['factor'] and audit[key]==w[key] and
-            report['full_chain']=='PASS' and report['integrity']=='PASS' and
-            audit.get('windows' if front else 'steps')==count and
-            audit['exact_residuals']==archive['residuals'] and
-            len(audit['exact_residuals'])==5 and not any(archive['residuals'].values()),
-            'stored evidence mismatch')
+    residuals = audit['exact_residuals']
+    require(audit['factor']==w['factor'] and audit[key]==w[key] and
+            audit['windows' if front else 'steps']==count and
+            residuals==archive['residuals'] and set(residuals)==RESIDUALS and
+            all(type(x) is int and x==0 for x in residuals.values()),'stored inventory mismatch')
+    if checkpoint:
+        report = json.loads((dest/'proof/recovery.json').read_bytes())
+        anchor = json.loads((dest/'proof'/f"anchor{w['factor']}.json").read_bytes())
+        require(code in ('A1','L4') and 0<count<1000 and report==archive['proof']
+                and anchor==report['head']==w['head'] and report['factor']==w['factor']
+                and report['physics_replay']=='PENDING' and report['one_second'] is False
+                and not (dest/'proof/replay.json').exists(),'checkpoint mismatch')
+        return
+    report = json.loads((dest/'proof/replay.json').read_bytes())
+    require(count==1000 and report['one_second'] is True and report==archive['proof']
+            and report['head']==w['head'] and report[key]==w[key] and
+            report['factor']==w['factor'] and report['full_chain']==report['integrity']=='PASS',
+            'stored replay mismatch')
 
 
 def check_parts(src,doc):
@@ -84,8 +122,7 @@ def run(src,trusted,dest=None,inputs=None):
     manifest = src/'I73_Sea_manifest.json'
     require(sha(manifest)==trusted,'external manifest pin')
     doc = json.loads(manifest.read_bytes())
-    require(doc['format']=='i73-sea-full-v1','transfer format')
-    require(set(doc['worlds'])=={'C1','C2','L1','L2','L4','A1'},'world set')
+    partial = coverage(doc)
     for name in ('restore_amr.py','restore_front.py','restore_sea.py'):
         check(Path(__file__).resolve().with_name(name),doc['tools'][name])
     bad = check_parts(src,doc)
@@ -109,8 +146,8 @@ def run(src,trusted,dest=None,inputs=None):
             shutil.copyfile(p,base/p.name)
             unpack(base/p.name,a,stage/'root'/n)
         for code,rec in sorted(doc['worlds'].items()):
-            world(src,code,rec,stage/code)
-            print('Recovered',code,flush=True)
+            world(src,code,rec,stage/code,checkpoint=code in partial)
+            print('Recovered',code,'checkpoint' if code in partial else '1 s',flush=True)
         require(not os.path.lexists(dest),'destination changed')
         os.rename(stage,dest)
     print('Verified bytes, stored evidence and SQLite metadata only. Replay each world separately.')

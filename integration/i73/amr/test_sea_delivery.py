@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 import unittest
 import zipfile
 
-from restore_sea import check_parts,unwrap
+from restore_sea import check_parts,unwrap,coverage,CODES
 from sea_sections import slices
 from range_sea import join
 
@@ -17,6 +17,52 @@ def pin(p):
 
 
 class TestSeaDelivery(unittest.TestCase):
+    def manifest(self):
+        worlds = {}
+        for code in CODES:
+            count = {'L4':672,'A1':816}.get(code,1000)
+            head = [count,0,count*10**6,'test']
+            w = {'windows' if code=='A1' else 'steps':count,'head':head}
+            proof = dict(head=head,integrity='PASS',one_second=count==1000)
+            if count<1000:
+                proof.update(clock_and_stored_chain='PASS',rows=count+1,recovered_copy=True,
+                             physics_replay='PENDING',admission='NOT_ADMITTED')
+                w['status'] = 'RECOVERED_PENDING_FULL_REPLAY'
+            else:
+                proof['full_chain'] = 'PASS'
+            worlds[code] = dict(world=w,proof=proof)
+        return dict(format='i73-sea-recovery-v1',worlds=worlds,incomplete=['A1','L4'])
+
+    def test_never_promote_checkpoint(self):
+        doc = self.manifest()
+        self.assertEqual(coverage(doc),{'A1','L4'})
+        del doc['incomplete']
+        with self.assertRaisesRegex(ValueError,'incomplete'):
+            coverage(doc)
+        doc['format'] = 'i73-sea-full-v1'
+        with self.assertRaisesRegex(ValueError,'one second'):
+            coverage(doc)
+
+    def test_checkpoint_false_proof(self):
+        for change in (dict(rows=2),dict(one_second=True),dict(physics_replay='PASS'),
+                       dict(full_chain='PASS'),dict(clock_and_stored_chain='FAIL')):
+            doc = self.manifest()
+            doc['worlds']['A1']['proof'].update(change)
+            with self.assertRaisesRegex(ValueError,'checkpoint proof'):
+                coverage(doc)
+
+    def test_full_set_and_bad_clock(self):
+        doc = self.manifest()
+        doc.update(format='i73-sea-full-v1',incomplete=[])
+        for k in ('A1','L4'):
+            h = [1000,0,10**9,'test']
+            doc['worlds'][k] = dict(world={'windows' if k=='A1' else 'steps':1000,'head':h},
+                                    proof=dict(one_second=True,full_chain='PASS',integrity='PASS',head=h))
+        self.assertEqual(coverage(doc),set())
+        doc['worlds']['C1']['world']['steps'] = 999
+        with self.assertRaisesRegex(ValueError,'head or clock'):
+            coverage(doc)
+
     def test_no_unverified_range_seams(self):
         pins = []
         join(pins,(0,2,None,['origin','first']))
