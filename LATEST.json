@@ -1,9 +1,9 @@
 {
   "phase": "M1-I73",
   "engineering": "dev/m1-i73",
-  "code": "329e2c72fb25c4172e1464d053f8e9e81e3d62ad",
+  "code": "af59fef5b2d06fa985461874d9db4f3f74fc5a37",
   "producer": "d5020425084c96ce781e0c2480dbc6213c96308a",
-  "status": "FRONT_F1_F2_1S_REPLAY_PASS_F4_128MS_REPLAY_PASS_COVERAGE_FAIL",
+  "status": "SEA_IN_PROGRESS_CHECK_EXISTING_SEALS_BEFORE_RESTART",
   "formal": "NOT_ADMITTED",
   "tick_ms": [
     1000,
@@ -32,9 +32,9 @@
   },
   "parallel_replay_receipts": 3000,
   "serial": "PASS",
-  "recovery": "Original I33/I62/I65 inputs required. Uniform 15 parts + evidence and scheduled Fan8 f1 3 parts independent. New Front 4+10+3 parts plus runtime and manifest, full snapshots, no incremental parent. Local fresh restore with matching inventory outputs including f4 coverage failure.",
-  "dots": "Uniform and scheduled I73 VERIFIED_RESTORE, remote readback and independent environment replay PASS (same physics). New Front private backup and replay PENDING.",
-  "next": "Reuse I71 and prescribed-head connectivity tests for finite free head, return flow, mixing and changing support. Do not run fixed-mask f4 longer to seek impossible mixed seam coverage.",
+  "recovery": "I33, I62, I65 and pinned overlays. Check sea_work, delivery, out and Library. Do not trust partial progress lines.",
+  "dots": "Previous uniform, scheduled and Front independent environment same-model replay PASS over stored scopes. Sea PENDING.",
+  "next": "Recover local Sea results first. Check all four sealed worlds and the fine uniform and coarse Fan8 sessions before any restart. Follow integration/i73/SEA.md.",
   "stagnation": "Old short-window method stopped after three failures. 0 consecutive stalls in integration. Fixed-support f4 seam strategy stopped on structural evidence in first field-driven round.",
   "policy": "docs/UNIFIED_ENGINE_POLICY.md",
   "prompt": "VALID",
@@ -203,7 +203,7 @@
     "notices": "THIRD_PARTY_NOTICES.md"
   },
   "uniform_history": "docs/history/I73.md",
-  "prior_handoff": "cdc4f3f3787cff464492068dc81985369001b28e",
+  "prior_handoff": "d853dd61fc518c29a22bbce3c41285abc19e00a7",
   "prior_amr_history": "docs/history/I73-AMR.md",
   "front": {
     "f1": {
@@ -427,7 +427,7 @@
     "coverage_f4": "FAIL, fixed coast never touches seam. Separate dyadic stripe control 120/160 nonzero does not count.",
     "three_resolution_convergence": "NOT_RUN",
     "formal": "NOT_ADMITTED",
-    "external_replay": "PENDING",
+    "external_replay": "PASS stored rows only, same model",
     "regression": {
       "pass": 31,
       "skip": 1,
@@ -451,5 +451,20 @@
       10,
       5
     ]
+  },
+  "sea_wip": {
+    "sealed": [
+      "C1",
+      "C2",
+      "L1",
+      "L2"
+    ],
+    "pending": [
+      "L4",
+      "A1"
+    ],
+    "prescribed_gate_transfer": false,
+    "native_active_coarse_minus_fine_ng": 250,
+    "formal": "NOT_ADMITTED"
   }
 }
