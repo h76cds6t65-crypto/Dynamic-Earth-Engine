@@ -1,11 +1,13 @@
-# I73 後續工作｜有限海域與動態海岸
+# I73 Sea｜分庫恢復，繼續自由海岸與共同核心
 
-2026-12-21。M1 **NOT_ADMITTED**。已回讀 [dev/m1-i73 實作與實測](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/329e2c72fb25c4172e1464d053f8e9e81e3d62ad)，提交 `329e2c72fb25c4172e1464d053f8e9e81e3d62ad`。
+2026-12-22，M1 NOT_ADMITTED。[海盆與收支報告](docs/history/I73-SEA.md) · [實測資料](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/1c1cd50ee3a2d843c0accfb6b50623691aadb3ca/integration/i73/sea_results.json) · [封存工具與操作](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md) · [上一份交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/2c0d34eea710023deb2602d1d0569c92be5aa572) · [Front 歷史](docs/history/I73-FRONT.md) · [統一政策](docs/UNIFIED_ENGINE_POLICY.md)
 
-1. 接續前核實私人索引、實際版本 Release 和 Dots 報告。先前均勻與預排世界已驗證，不重傳。新 Front 清冊依賴 I33、I62、I65，工具提交 `4a73f414bfe2afcb626ca1986d40b9eae68f06ef`。分庫驗封存、對帳和原點全量重播。以可信清冊和該庫的 writer 摘要為準，不授權未封存前綴。恢復時將原件留在私人處，公開發布另按現行授權與政策核對。
-2. 下一輪先重用 I71 的有限海域支付及既有指定水位升降試驗，核對各格物理支撐與流入、流出和邊界物質帳。以實際有限水量與海盆容量推算水位，驗證回流及混合、連通與斷開、地表與孔隙水、泥沙與碳雙向守恆。指定水位、200 m³ 庫存與自由海面三項分開報告。改變模型須遵照起點及批准制度。
-3. 現場選區依固定海陸面觸發，延長 f4 演化時間無法讓現有選區與接縫相交。先用 `make front-support` 判斷原設定，對新動態海岸按其實際時變支撐重新驗證。不要為湊覆蓋搬動接縫或強制粗化。任何限額、同步、CFL、守恆或重播失敗須拒絕整批並保留故障。要延伸同模型資料時以 `make front-extend` 在全新副本接續，不能拼接另一種控制器。當前 f4 不是整秒結果。
-4. 在實際待准入配置完成三解析度共同起點與原始完整一秒，重新驗 10%、嚴格縮差、守恆、非負、有限支付、動量與能量。原始 50 ng 問題未解決。另逐項核對 E002–006、E013–018、M0、LC07、面積、球面拓撲、座標、視角與鏡頭獨立、恢復、外部重播和必要的獨立物理驗證。全數通過後始依批准制度提請放行。
-5. 保留 30/25/20/10/10/5 與三輪防停滯。發行前 `make verify-license` 並逐件核實外部權利與 [MITNC 生效紀錄](docs/LICENSE_MIGRATION.md)。離線、選配服務與地形交換已列規劃。Robotic 主分支只剩移除說明，不加入依賴，不改防火牆。人體求解仍屬《自成之境》。
+先核對 BACKUP_INDEX、指定 Release、Dots 結果和工作區既有證據。整批包含 21 個 ZIP、JSON 清冊與 Dots.md，另有離線核對頁。核實 I33、I62、I65，其他覆蓋層隨 runtime。以外部可信清冊摘要及工具提交 `5d91c5e7d15caa66d915a619ae82fc1797a950cf` 還原。各世界自足，不依賴舊世界增量。缺件只補失敗項目，原有完整四庫不重跑。
 
-[選區與時間細分報告](docs/history/I73-FRONT.md) · [逐項數據](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/329e2c72fb25c4172e1464d053f8e9e81e3d62ad/integration/i73/amr/front_results.json) · [離線操作](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/329e2c72fb25c4172e1464d053f8e9e81e3d62ad/integration/i73/amr/FRONT.md) · [部署、網路與地形接口](docs/DEPLOYMENT_AND_TERRAIN.md) · [統一政策](docs/UNIFIED_ENGINE_POLICY.md) · [上次交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/cdc4f3f3787cff464492068dc81985369001b28e)。
+1. 以原封存工具在新目錄核實各世界。四個完整一秒世界保留本地全重播證據。新批獨立環境重播由 Dots 回報。中斷副本 L4 672 ms、A1 816 ms 已驗庫及存帳，writer 事後重建，物理重播 PENDING。以 check_sea_set.py 的 --only 選項逐庫重驗，任何單庫成功只記該庫。不得因重啟換掉可信頭。避免同時啟動兩個昂貴工作。
+2. 先查三格中缺少的 L4。按 SEA.md 用新副本和已保留末事件檢查，通過完整重推前綴才可接續，目標 1,000 ms，保留每批收據。每庫上限 4 GiB，生產與重播各 2,400 秒。若執行時間不足就先交付，保留錯誤紀錄，不做相同的雙庫並跑。補齊後按固定 3 m² 初始海域和 25 個共同支撐核對新結果。這條斷面與指定水位出口意義不同。
+3. 已有 L1、L2 全秒，逐格懸沙核對見新增 make sea-sources。區塊 10 的床層淨釋出差約 78.46 kg，最值得查開步水深、流量、剪應力與活動質量。保留付款前需求和實付兩組數。先重用已存資料，不任意調係數或移植演化答案。原始孔隙水 +50 ng 與活動層 +250 ng 仍須獨立處理，時間零試算不授權新起點。
+4. A1 完整重播與延伸後續驗真實細化、通量替換、同步、粗化、再演化及退潮斷開。A1 已存 18 次重映射、22 個原格細化、釋出 0。不可強制移動接縫或強迫粗化。保留 64 ms 斜向拒絕、均混回流 FAIL、舊 Front 固定細格接縫 FAIL 和早期短窗三輪停止紀錄。共同整合連續停滯 0 輪，備份與重試不累計。
+5. 依 v0.11 核對待准入配置起點、三解析度原一秒、泥沙不超 10% 與嚴格縮差、守恆、非負、供體、動量與能量、E002–006、E013–018、M0、LC07、全球面積與球面拓撲、座標、視角與鏡頭、恢復、獨立驗證及其他前置。全通過後才按制度提請放行。禁止更動 main、舊世界和批准邊界。
+
+MITNC 適格原創、第三方例外、網路防護選配與具身接口規劃不變。無全球速度估計。維持既定權重及提示詞。

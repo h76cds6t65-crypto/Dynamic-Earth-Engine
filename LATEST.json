@@ -1,9 +1,9 @@
 {
   "phase": "M1-I73",
   "engineering": "dev/m1-i73",
-  "code": "329e2c72fb25c4172e1464d053f8e9e81e3d62ad",
+  "code": "1c1cd50ee3a2d843c0accfb6b50623691aadb3ca",
   "producer": "d5020425084c96ce781e0c2480dbc6213c96308a",
-  "status": "FRONT_F1_F2_1S_REPLAY_PASS_F4_128MS_REPLAY_PASS_COVERAGE_FAIL",
+  "status": "SEA_RECOVERY_SET_READY_4_REPLAYS_2_CHECKPOINTS",
   "formal": "NOT_ADMITTED",
   "tick_ms": [
     1000,
@@ -32,10 +32,10 @@
   },
   "parallel_replay_receipts": 3000,
   "serial": "PASS",
-  "recovery": "Original I33/I62/I65 inputs required. Uniform 15 parts + evidence and scheduled Fan8 f1 3 parts independent. New Front 4+10+3 parts plus runtime and manifest, full snapshots, no incremental parent. Local fresh restore with matching inventory outputs including f4 coverage failure.",
-  "dots": "Uniform and scheduled I73 VERIFIED_RESTORE, remote readback and independent environment replay PASS (same physics). New Front private backup and replay PENDING.",
-  "next": "Reuse I71 and prescribed-head connectivity tests for finite free head, return flow, mixing and changing support. Do not run fixed-mask f4 longer to seek impossible mixed seam coverage.",
-  "stagnation": "Old short-window method stopped after three failures. 0 consecutive stalls in integration. Fixed-support f4 seam strategy stopped on structural evidence in first field-driven round.",
+  "recovery": "Full snapshots of each saved history, verified I33 + I62 + I65 and embedded overlays. Sea recovery v1. Authenticate all packets. No earlier world or delta needed. No appending to archives.",
+  "dots": "Uniform, scheduled and prior Front independent-environment same-model replay PASS within saved scope. New Sea PENDING. Recheck private index and tags first.",
+  "next": "Check for new Sea results. Authenticate and replay one interrupted history at a time, L4 then A1. Never credit incomplete progress. Extend only a fully rederived copy under SEA.md. Investigate initial shear and mobility in physical bin 10 on matching support, without coefficient changes.",
+  "stagnation": "Integration 0 consecutive stalls. Old 3-round short-window route, unreachable fixed f4 seam, and no-return equilibrium strategy stopped. Repeated multi-world recovery interrupted, use separate processes for different worlds. Storage retries do not reset or add physics rounds.",
   "policy": "docs/UNIFIED_ENGINE_POLICY.md",
   "prompt": "VALID",
   "archive": "docs/history/pre-I73/",
@@ -48,14 +48,14 @@
   "supply": "200 m3 per test + zero-supply rejection, prescribed head",
   "independent_physics": "NOT_RUN",
   "remaining": [
-    "Actual configuration, consistent origins, full adaptive three-resolution 1 s, strict shrink and <=10%, mixed interpatch water coverage including f4",
-    "Finite free head, return mixing, dynamic connectivity and physical selection on evolving support",
-    "50 ng initial water discrepancy attributed but unresolved",
-    "Applicable momentum and energy, E002–006, E013–018, M0, LC07, global geometry, original gates, external replay of new configuration, independent validation and approval"
+    "Replay L4 and A1 saved prefixes from genesis. Complete one-second endpoints on verified copies. No cross-time comparison.",
+    "Free-surface AMR coarsening and subsequent evolution, disconnection, full three-resolution experiment and mixed f4 coverage",
+    "Resolve native origin discrepancy under approval: water 50 ng, active 250 ng, opposite substrate difference",
+    "Original one-second sediment gate <=10% with strict shrink for actual configuration, impulse and energy, E002–006, E013–018, M0, LC07, global geometry and camera, independent validation and approval"
   ],
-  "history": "docs/history/I73-FRONT.md",
+  "history": "docs/history/I73-SEA.md",
   "uniform_code": "66c43d02dd1acdeaf2e42115c35dd3b6fb885487",
-  "scope": "Top-level producer, model, ticks and convergence gate refer only to the I73 uniform world. amr is scheduled, front is a distinct physical selection exercise. Never combine histories.",
+  "scope": "Top-level producer, model, ticks and convergence gate refer only to the I73 uniform world. amr is scheduled, front is a distinct physical selection exercise. Never combine histories. sea is a separate reflecting finite-basin experiment. Top-level serial, ranges and verification apply only to the original uniform model.",
   "amr": {
     "driver": "i73-e017-e018-fan8-window-v1",
     "producer": "e3cbcf8f77c4cbc91d40eef59b000aa71177600a",
@@ -203,7 +203,7 @@
     "notices": "THIRD_PARTY_NOTICES.md"
   },
   "uniform_history": "docs/history/I73.md",
-  "prior_handoff": "cdc4f3f3787cff464492068dc81985369001b28e",
+  "prior_handoff": "2c0d34eea710023deb2602d1d0569c92be5aa572",
   "prior_amr_history": "docs/history/I73-AMR.md",
   "front": {
     "f1": {
@@ -427,7 +427,7 @@
     "coverage_f4": "FAIL, fixed coast never touches seam. Separate dyadic stripe control 120/160 nonzero does not count.",
     "three_resolution_convergence": "NOT_RUN",
     "formal": "NOT_ADMITTED",
-    "external_replay": "PENDING",
+    "external_replay": "PASS stored rows only, same model",
     "regression": {
       "pass": 31,
       "skip": 1,
@@ -451,5 +451,76 @@
       10,
       5
     ]
+  },
+  "prior_front_history": "docs/history/I73-FRONT.md",
+  "prior_complete_front_handoff": "d853dd61fc518c29a22bbce3c41285abc19e00a7",
+  "sea": {
+    "tools": "5d91c5e7d15caa66d915a619ae82fc1797a950cf",
+    "results": "integration/i73/sea_results.json",
+    "format": "i73-sea-recovery-v1",
+    "local_restore": "PASS twice including saved file retrieval",
+    "handover": "21 standard ZIPs, manifest, Dots instructions, optional offline download checker. No raw .part required.",
+    "worlds": {
+      "C1": {
+        "ms": 1000,
+        "records": 1001,
+        "replay": "PASS",
+        "moving_both_directions": "FAIL",
+        "residuals": "5 zero through saved endpoint"
+      },
+      "C2": {
+        "ms": 1000,
+        "records": 1001,
+        "replay": "PASS",
+        "moving_both_directions": "FAIL",
+        "residuals": "5 zero through saved endpoint"
+      },
+      "L1": {
+        "ms": 1000,
+        "records": 1001,
+        "replay": "PASS",
+        "moving_both_directions": "PASS",
+        "residuals": "5 zero through saved endpoint"
+      },
+      "L2": {
+        "ms": 1000,
+        "records": 1001,
+        "replay": "PASS",
+        "moving_both_directions": "PASS",
+        "residuals": "5 zero through saved endpoint"
+      },
+      "A1": {
+        "ms": 816,
+        "records": 835,
+        "replay": "PENDING",
+        "moving_both_directions": "PASS",
+        "residuals": "5 zero through saved endpoint"
+      },
+      "L4": {
+        "ms": 672,
+        "records": 673,
+        "replay": "PENDING",
+        "moving_both_directions": "PASS",
+        "residuals": "5 zero through saved endpoint"
+      }
+    },
+    "native_active_coarse_minus_fine_ng": 250,
+    "shadow_only": true,
+    "source_cells_checked": 125000,
+    "net_L2_minus_L1_ng": {
+      "deposition": 1449125347182,
+      "dry_return": 0,
+      "erosion": 171303584930676,
+      "net_to_sea": 81461137752758,
+      "storage_change": 88393321830736
+    },
+    "largest_net_source_bin": 10,
+    "adaptive_release_count": 0,
+    "full_energy": "NOT_RUN",
+    "three_resolution": "NOT_RUN",
+    "prescribed_gate_transfer": false,
+    "formal": "NOT_ADMITTED",
+    "external_replay": "PENDING",
+    "independent_solver": "NOT_RUN"
   }
 }
