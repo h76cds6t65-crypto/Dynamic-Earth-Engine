@@ -143,3 +143,10 @@ origin-projection: inputs
 	@$(PYTHON) $(AMR)/origin_projection.py
 test-origin: inputs
 	@$(PYTHON) $(AMR)/test_origin_projection.py
+
+.PHONY: test-sea-sources sea-sources
+test-sea-sources: inputs
+	@$(PYTHON) $(AMR)/test_sea_sources.py
+sea-sources: inputs
+	@test -n "$(SEA_MANIFEST)" && test -n "$(TRUSTED)" && test -d "$(M1_ROOT)/../L1/world"
+	@$(PYTHON) $(AMR)/sea_sources.py "$(M1_ROOT)/.." "$(SEA_MANIFEST)" "$(TRUSTED)"

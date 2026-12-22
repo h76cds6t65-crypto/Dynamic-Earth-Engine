@@ -1,0 +1,1772 @@
+{
+  "date_Taipei": "2026-12-22",
+  "tools": "5d91c5e7d15caa66d915a619ae82fc1797a950cf",
+  "development": {
+    "control": "8ea77426b536a47e871861a4bc85285db7ac3193",
+    "fan8": "2ececa9562a3435a3774ef94e0665239fa570aaf",
+    "local": "acb05f5ac3a6878572b110f0892f2759b7ad4566",
+    "projection": "af59fef5b2d06fa985461874d9db4f3f74fc5a37",
+    "range_recovery": "f8c95e73109724f52a1dcd8147dfa866727f925c"
+  },
+  "scope": "Six independent 25 m2 I73 histories with land rain and reflecting walls. C1 and C2 are stopped controls. L4 and A1 cover committed prefixes only. No gate transferred.",
+  "runs": {
+    "C1": {
+      "area_m2": "25",
+      "cells": 25,
+      "coverage": "uniform grid only",
+      "cutoff": "opening masks, actual shared face payments, no membership or pool shifts",
+      "deposition_kg": "17570022589/1000000000000",
+      "erosion_kg": "3725427980127/200000000000",
+      "exact_residuals": {
+        "carbon_ng": 0,
+        "momentum_x_with_impulses": 0,
+        "momentum_y_with_impulses": 0,
+        "solid_kg": 0,
+        "water_with_pores_m3": 0
+      },
+      "factor": 1,
+      "formal": "NOT_ADMITTED",
+      "friction_loss_J": 2.8768780654161015,
+      "full_energy": "NOT_RUN",
+      "initial_cut": {
+        "both_directions": "FAIL",
+        "gross": {
+          "in_carbon_ng": "98707169465",
+          "in_suspended_ng": "1910602031075",
+          "in_water_m3": "341730584692439818749/72057594037927936000",
+          "out_carbon_ng": "0",
+          "out_suspended_ng": "0",
+          "out_water_m3": "0"
+        },
+        "nonzero": {
+          "in_carbon_ng": 3813,
+          "in_suspended_ng": 3813,
+          "in_water_m3": 4000,
+          "out_carbon_ng": 0,
+          "out_suspended_ng": 0,
+          "out_water_m3": 0
+        },
+        "reversing_faces": {
+          "carbon_ng": 0,
+          "suspended_ng": 0,
+          "water_m3": 0
+        },
+        "first_in_then_out_ns": {}
+      },
+      "initial_water_m3": "203811320754717/4000000000000",
+      "marine_cells": [
+        3,
+        22
+      ],
+      "max_cfl": 0.030770046665710624,
+      "max_trial_count": 4,
+      "mean_level_m": {
+        "decreases": 0,
+        "first": 0,
+        "last": 4.31786384771493,
+        "maximum": 4.31786384771493
+      },
+      "model": "i73-native-free-basin-v1",
+      "moving": {
+        "both_directions": "FAIL",
+        "gross": {
+          "in_carbon_ng": "79321293755",
+          "in_suspended_ng": "1573030854892",
+          "in_water_m3": "5333712591874882918732348139/1208925819614629174706176000",
+          "out_carbon_ng": "0",
+          "out_suspended_ng": "0",
+          "out_water_m3": "0"
+        },
+        "nonzero": {
+          "in_carbon_ng": 387,
+          "in_suspended_ng": 387,
+          "in_water_m3": 4855,
+          "out_carbon_ng": 0,
+          "out_suspended_ng": 0,
+          "out_water_m3": 0
+        },
+        "reversing_faces": {
+          "carbon_ng": 0,
+          "suspended_ng": 0,
+          "water_m3": 0
+        },
+        "first_in_then_out_ns": {}
+      },
+      "rain_m3": "5703/100000000",
+      "retired_debt_keys": 20,
+      "steps": 1000,
+      "wet_seam_face_steps": 197,
+      "changes": {
+        "events": 2,
+        "detached": 0,
+        "joined": 19,
+        "scope": "opening masks and native cells, not area"
+      },
+      "verification": {
+        "stored_ms": 1000,
+        "one_second": true,
+        "records_including_genesis": 1001,
+        "remaps": 0,
+        "sqlite": "PASS",
+        "physics_replay": "PASS",
+        "mode": "serial from origin",
+        "external_replay": "PENDING"
+      }
+    },
+    "C2": {
+      "area_m2": "25",
+      "cells": 100,
+      "coverage": "uniform grid only",
+      "cutoff": "opening masks, actual shared face payments, no membership or pool shifts",
+      "deposition_kg": "73624801993/1000000000000",
+      "erosion_kg": "54255342272581/1000000000000",
+      "exact_residuals": {
+        "carbon_ng": 0,
+        "momentum_x_with_impulses": 0,
+        "momentum_y_with_impulses": 0,
+        "solid_kg": 0,
+        "water_with_pores_m3": 0
+      },
+      "factor": 2,
+      "formal": "NOT_ADMITTED",
+      "friction_loss_J": 4.808295376640573,
+      "full_energy": "NOT_RUN",
+      "initial_cut": {
+        "both_directions": "FAIL",
+        "gross": {
+          "in_carbon_ng": "458677723068",
+          "in_suspended_ng": "9893810042986",
+          "in_water_m3": "174154931362214873267/36028797018963968000",
+          "out_carbon_ng": "0",
+          "out_suspended_ng": "0",
+          "out_water_m3": "0"
+        },
+        "nonzero": {
+          "in_carbon_ng": 7798,
+          "in_suspended_ng": 7798,
+          "in_water_m3": 8000,
+          "out_carbon_ng": 0,
+          "out_suspended_ng": 0,
+          "out_water_m3": 0
+        },
+        "reversing_faces": {
+          "carbon_ng": 0,
+          "suspended_ng": 0,
+          "water_m3": 0
+        },
+        "first_in_then_out_ns": {}
+      },
+      "initial_water_m3": "63691037735849/1250000000000",
+      "marine_cells": [
+        12,
+        88
+      ],
+      "max_cfl": 0.06189035567201085,
+      "max_trial_count": 5,
+      "mean_level_m": {
+        "decreases": 0,
+        "first": 0,
+        "last": 4.317253732616434,
+        "maximum": 4.317253732616434
+      },
+      "model": "i73-native-free-basin-v1",
+      "moving": {
+        "both_directions": "FAIL",
+        "gross": {
+          "in_carbon_ng": "419359508151",
+          "in_suspended_ng": "9500000191821",
+          "in_water_m3": "5341977699726133667483287859/1208925819614629174706176000",
+          "out_carbon_ng": "0",
+          "out_suspended_ng": "0",
+          "out_water_m3": "0"
+        },
+        "nonzero": {
+          "in_carbon_ng": 998,
+          "in_suspended_ng": 998,
+          "in_water_m3": 9700,
+          "out_carbon_ng": 0,
+          "out_suspended_ng": 0,
+          "out_water_m3": 0
+        },
+        "reversing_faces": {
+          "carbon_ng": 0,
+          "suspended_ng": 0,
+          "water_m3": 0
+        },
+        "first_in_then_out_ns": {}
+      },
+      "rain_m3": "1159/20000000",
+      "retired_debt_keys": 79,
+      "steps": 1000,
+      "wet_seam_face_steps": 0,
+      "changes": {
+        "events": 2,
+        "detached": 0,
+        "joined": 76,
+        "scope": "opening masks and native cells, not area"
+      },
+      "verification": {
+        "stored_ms": 1000,
+        "one_second": true,
+        "records_including_genesis": 1001,
+        "remaps": 0,
+        "sqlite": "PASS",
+        "physics_replay": "PASS",
+        "mode": "serial from origin",
+        "external_replay": "PENDING"
+      }
+    },
+    "L1": {
+      "area_m2": "25",
+      "cells": 25,
+      "coverage": "uniform grid only",
+      "cutoff": "opening masks, actual shared face payments, no membership or pool shifts",
+      "deposition_kg": "254249057969/100000000000",
+      "erosion_kg": "103995618129861/500000000000",
+      "exact_residuals": {
+        "carbon_ng": 0,
+        "momentum_x_with_impulses": 0,
+        "momentum_y_with_impulses": 0,
+        "solid_kg": 0,
+        "water_with_pores_m3": 0
+      },
+      "factor": 1,
+      "formal": "NOT_ADMITTED",
+      "friction_loss_J": 123.69014172883148,
+      "full_energy": "NOT_RUN",
+      "initial_cut": {
+        "both_directions": "FAIL",
+        "gross": {
+          "in_carbon_ng": "2359762728893",
+          "in_suspended_ng": "64363412010144",
+          "in_water_m3": "245140104081570574967/18014398509481984000",
+          "out_carbon_ng": "0",
+          "out_suspended_ng": "0",
+          "out_water_m3": "0"
+        },
+        "nonzero": {
+          "in_carbon_ng": 3813,
+          "in_suspended_ng": 3813,
+          "in_water_m3": 4000,
+          "out_carbon_ng": 0,
+          "out_suspended_ng": 0,
+          "out_water_m3": 0
+        },
+        "reversing_faces": {
+          "carbon_ng": 0,
+          "suspended_ng": 0,
+          "water_m3": 0
+        },
+        "first_in_then_out_ns": {}
+      },
+      "initial_water_m3": "203811320754717/4000000000000",
+      "marine_cells": [
+        3,
+        22
+      ],
+      "max_cfl": 0.032174683256026876,
+      "max_trial_count": 0,
+      "mean_level_m": {
+        "decreases": 0,
+        "first": 0,
+        "last": 4.3146615229775005,
+        "maximum": 4.3146615229775005
+      },
+      "model": "i73-local-free-basin-v1",
+      "moving": {
+        "both_directions": "PASS",
+        "gross": {
+          "in_carbon_ng": "1085459330181",
+          "in_suspended_ng": "35533416601329",
+          "in_water_m3": "4970342671933850154918083409/604462909807314587353088000",
+          "out_carbon_ng": "5918521331",
+          "out_suspended_ng": "147611926198",
+          "out_water_m3": "2676582816569132547/7205759403792793600"
+        },
+        "nonzero": {
+          "in_carbon_ng": 2392,
+          "in_suspended_ng": 2392,
+          "in_water_m3": 6395,
+          "out_carbon_ng": 541,
+          "out_suspended_ng": 543,
+          "out_water_m3": 1228
+        },
+        "reversing_faces": {
+          "carbon_ng": 0,
+          "suspended_ng": 0,
+          "water_m3": 0
+        },
+        "first_in_then_out_ns": {}
+      },
+      "rain_m3": "10403/100000000",
+      "retired_debt_keys": 46,
+      "steps": 1000,
+      "wet_seam_face_steps": 787,
+      "changes": {
+        "events": 12,
+        "detached": 0,
+        "joined": 19,
+        "scope": "opening masks and native cells, not area"
+      },
+      "verification": {
+        "stored_ms": 1000,
+        "one_second": true,
+        "records_including_genesis": 1001,
+        "remaps": 0,
+        "sqlite": "PASS",
+        "physics_replay": "PASS",
+        "mode": "serial from origin",
+        "external_replay": "PENDING"
+      }
+    },
+    "L2": {
+      "area_m2": "25",
+      "cells": 100,
+      "coverage": "uniform grid only",
+      "cutoff": "opening masks, actual shared face payments, no membership or pool shifts",
+      "deposition_kg": "498951990859/125000000000",
+      "erosion_kg": "189647410595199/500000000000",
+      "exact_residuals": {
+        "carbon_ng": 0,
+        "momentum_x_with_impulses": 0,
+        "momentum_y_with_impulses": 0,
+        "solid_kg": 0,
+        "water_with_pores_m3": 0
+      },
+      "factor": 2,
+      "formal": "NOT_ADMITTED",
+      "friction_loss_J": 255.42200133429907,
+      "full_energy": "NOT_RUN",
+      "initial_cut": {
+        "both_directions": "PASS",
+        "gross": {
+          "in_carbon_ng": "5657280444560",
+          "in_suspended_ng": "146625863462177",
+          "in_water_m3": "505091770188462316437/36028797018963968000",
+          "out_carbon_ng": "31521121408",
+          "out_suspended_ng": "801313699275",
+          "out_water_m3": "281849082561988889/14411518807585587200"
+        },
+        "nonzero": {
+          "in_carbon_ng": 7563,
+          "in_suspended_ng": 7563,
+          "in_water_m3": 7765,
+          "out_carbon_ng": 235,
+          "out_suspended_ng": 235,
+          "out_water_m3": 235
+        },
+        "reversing_faces": {
+          "carbon_ng": 2,
+          "suspended_ng": 2,
+          "water_m3": 2
+        },
+        "first_in_then_out_ns": {
+          "carbon_ng": [
+            37000000,
+            826000000
+          ],
+          "suspended_ng": [
+            37000000,
+            826000000
+          ],
+          "water_m3": [
+            1000000,
+            826000000
+          ]
+        }
+      },
+      "initial_water_m3": "63691037735849/1250000000000",
+      "marine_cells": [
+        12,
+        88
+      ],
+      "max_cfl": 0.06491615957514729,
+      "max_trial_count": 0,
+      "mean_level_m": {
+        "decreases": 0,
+        "first": 0,
+        "last": 4.3117479386135065,
+        "maximum": 4.3117479386135065
+      },
+      "model": "i73-local-free-basin-v1",
+      "moving": {
+        "both_directions": "PASS",
+        "gross": {
+          "in_carbon_ng": "3626846862919",
+          "in_suspended_ng": "109106613020334",
+          "in_water_m3": "4675607179689997301703018941/604462909807314587353088000",
+          "out_carbon_ng": "6641038516",
+          "out_suspended_ng": "152361468430",
+          "out_water_m3": "74651919975250590029/230584300921369395200"
+        },
+        "nonzero": {
+          "in_carbon_ng": 5844,
+          "in_suspended_ng": 5844,
+          "in_water_m3": 13310,
+          "out_carbon_ng": 1131,
+          "out_suspended_ng": 1147,
+          "out_water_m3": 2408
+        },
+        "reversing_faces": {
+          "carbon_ng": 1,
+          "suspended_ng": 1,
+          "water_m3": 2
+        },
+        "first_in_then_out_ns": {
+          "carbon_ng": [
+            397000000,
+            423000000
+          ],
+          "suspended_ng": [
+            397000000,
+            423000000
+          ],
+          "water_m3": [
+            397000000,
+            423000000
+          ]
+        }
+      },
+      "rain_m3": "20653/200000000",
+      "retired_debt_keys": 184,
+      "steps": 1000,
+      "wet_seam_face_steps": 5,
+      "changes": {
+        "events": 21,
+        "detached": 0,
+        "joined": 76,
+        "scope": "opening masks and native cells, not area"
+      },
+      "verification": {
+        "stored_ms": 1000,
+        "one_second": true,
+        "records_including_genesis": 1001,
+        "remaps": 0,
+        "sqlite": "PASS",
+        "physics_replay": "PASS",
+        "mode": "serial from origin",
+        "external_replay": "PENDING"
+      }
+    },
+    "A1": {
+      "controller": "i73-local-free-front-v1",
+      "counts": {
+        "corrections": 21242,
+        "face_times": 42484,
+        "microsteps": 1632,
+        "moving_shore_patch_payments": 3220,
+        "patch_boundary_times": 3176,
+        "retired_debt_keys": 307,
+        "splits": 0
+      },
+      "deposition_kg": "441588544533/100000000000",
+      "end_ns": 816000000,
+      "erosion_kg": "106969240227673/250000000000",
+      "exact_residuals": {
+        "carbon_ng": 0,
+        "momentum_x_with_impulses": 0,
+        "momentum_y_with_impulses": 0,
+        "solid_kg": 0,
+        "water_with_pores_m3": 0
+      },
+      "factor": 1,
+      "final_cells": 179,
+      "final_marine": 162,
+      "formal": "NOT_ADMITTED",
+      "friction_loss_J": 275.23848250550463,
+      "full_energy": "NOT_RUN",
+      "gross_interface": {
+        "bed_kg": "44848813237/1000000000000",
+        "bed_tag_ng": "1392455244",
+        "suspended_kg": "22530079086987/1000000000000",
+        "suspended_tag_ng": "1044988763939",
+        "water_m3": "29538909224542087098114346788373229/2028240960365167042394725128601600"
+      },
+      "independent_solver": "NOT_RUN",
+      "initial_cut": {
+        "both_directions": "PASS",
+        "gross": {
+          "in_carbon_ng": "8823224872635",
+          "in_suspended_ng": "217084260361224",
+          "in_water_m3": "489225453270446914257/36028797018963968000",
+          "out_carbon_ng": "463310412",
+          "out_suspended_ng": "11587397486",
+          "out_water_m3": "4195767845844601/36028797018963968000"
+        },
+        "nonzero": {
+          "in_carbon_ng": 12823,
+          "in_suspended_ng": 12823,
+          "in_water_m3": 13037,
+          "out_carbon_ng": 19,
+          "out_suspended_ng": 19,
+          "out_water_m3": 19
+        },
+        "reversing_faces": {
+          "carbon_ng": 1,
+          "suspended_ng": 1,
+          "water_m3": 1
+        },
+        "first_in_then_out_ns": {
+          "carbon_ng": [
+            19000000,
+            807000000
+          ],
+          "suspended_ng": [
+            19000000,
+            807000000
+          ],
+          "water_m3": [
+            500000,
+            807000000
+          ]
+        }
+      },
+      "initial_water_m3": "203811320754717/4000000000000",
+      "max_cfl": 0.0564737615449053,
+      "moving": {
+        "both_directions": "PASS",
+        "gross": {
+          "in_carbon_ng": "5572167736493",
+          "in_suspended_ng": "159061218165667",
+          "in_water_m3": "21565449789204366842179240279697161299/2596148429267413814265248164610048000",
+          "out_carbon_ng": "1118526566",
+          "out_suspended_ng": "30032759865",
+          "out_water_m3": "3641429489137078956979/9223372036854775808000"
+        },
+        "nonzero": {
+          "in_carbon_ng": 13466,
+          "in_suspended_ng": 13475,
+          "in_water_m3": 23165,
+          "out_carbon_ng": 1276,
+          "out_suspended_ng": 1370,
+          "out_water_m3": 3898
+        },
+        "reversing_faces": {
+          "carbon_ng": 2,
+          "suspended_ng": 3,
+          "water_m3": 4
+        },
+        "first_in_then_out_ns": {
+          "carbon_ng": [
+            411500000,
+            446500000
+          ],
+          "suspended_ng": [
+            411500000,
+            446500000
+          ],
+          "water_m3": [
+            411500000,
+            446500000
+          ]
+        }
+      },
+      "nonzero": {
+        "bed": 5092,
+        "bed_carbon": 5090,
+        "patch_water": 3176,
+        "suspended": 15689,
+        "suspended_carbon": 15143,
+        "water": 42470,
+        "water_corrections": 19307
+      },
+      "rain_m3": "167793/1600000000",
+      "remaps": [
+        {
+          "cells": [
+            25,
+            60
+          ],
+          "ms": 0,
+          "quadrants": 20
+        },
+        {
+          "cells": [
+            60,
+            67
+          ],
+          "ms": 175,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            67,
+            74
+          ],
+          "ms": 184,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            74,
+            81
+          ],
+          "ms": 203,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            81,
+            88
+          ],
+          "ms": 207,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            88,
+            95
+          ],
+          "ms": 231,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            95,
+            102
+          ],
+          "ms": 243,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            102,
+            109
+          ],
+          "ms": 298,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            109,
+            116
+          ],
+          "ms": 412,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            116,
+            123
+          ],
+          "ms": 450,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            123,
+            130
+          ],
+          "ms": 474,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            130,
+            137
+          ],
+          "ms": 555,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            137,
+            144
+          ],
+          "ms": 638,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            144,
+            151
+          ],
+          "ms": 700,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            151,
+            158
+          ],
+          "ms": 708,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            158,
+            165
+          ],
+          "ms": 748,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            165,
+            172
+          ],
+          "ms": 762,
+          "quadrants": 4
+        },
+        {
+          "cells": [
+            172,
+            179
+          ],
+          "ms": 811,
+          "quadrants": 4
+        }
+      ],
+      "seams": {
+        "coarse_slots": 1846,
+        "coarse_water_nonzero": 1836,
+        "fine_slots": 9452,
+        "fine_water_nonzero": 9452,
+        "mixed_slots": 3176,
+        "mixed_water_nonzero": 3176
+      },
+      "selection": {
+        "deferred_parent_windows": 1502,
+        "refined": 22,
+        "released": 0,
+        "retained_parent_windows": 4007,
+        "windows": 816
+      },
+      "windows": 816,
+      "changes": {
+        "events": 43,
+        "detached": 0,
+        "joined": 103,
+        "scope": "opening masks and native cells, not area"
+      },
+      "verification": {
+        "stored_ms": 816,
+        "one_second": false,
+        "records_including_genesis": 835,
+        "remaps": 18,
+        "sqlite": "PASS",
+        "physics_replay": "PENDING",
+        "mode": "stored rows and inventory only",
+        "external_replay": "PENDING"
+      }
+    },
+    "L4": {
+      "area_m2": "25",
+      "cells": 400,
+      "coverage": "uniform grid only",
+      "cutoff": "opening masks, actual shared face payments, no membership or pool shifts",
+      "deposition_kg": "959403840529/200000000000",
+      "erosion_kg": "113631258798367/200000000000",
+      "exact_residuals": {
+        "carbon_ng": 0,
+        "momentum_x_with_impulses": 0,
+        "momentum_y_with_impulses": 0,
+        "solid_kg": 0,
+        "water_with_pores_m3": 0
+      },
+      "factor": 4,
+      "formal": "NOT_ADMITTED",
+      "friction_loss_J": 336.4660356829655,
+      "full_energy": "NOT_RUN",
+      "initial_cut": {
+        "both_directions": "PASS",
+        "gross": {
+          "in_carbon_ng": "9612065946087",
+          "in_suspended_ng": "247644948532016",
+          "in_water_m3": "465486185474885454203/36028797018963968000",
+          "out_carbon_ng": "6589220771",
+          "out_suspended_ng": "165297801633",
+          "out_water_m3": "9610075958870107/7205759403792793600"
+        },
+        "nonzero": {
+          "in_carbon_ng": 10492,
+          "in_suspended_ng": 10492,
+          "in_water_m3": 10707,
+          "out_carbon_ng": 45,
+          "out_suspended_ng": 45,
+          "out_water_m3": 45
+        },
+        "reversing_faces": {
+          "carbon_ng": 2,
+          "suspended_ng": 2,
+          "water_m3": 2
+        },
+        "first_in_then_out_ns": {
+          "carbon_ng": [
+            20000000,
+            634000000
+          ],
+          "suspended_ng": [
+            20000000,
+            634000000
+          ],
+          "water_m3": [
+            1000000,
+            634000000
+          ]
+        }
+      },
+      "initial_water_m3": "63691037735849/1250000000000",
+      "marine_cells": [
+        48,
+        260
+      ],
+      "max_cfl": 0.132678600242232,
+      "max_trial_count": 0,
+      "mean_level_m": {
+        "decreases": 1,
+        "first": 0,
+        "last": 4.176913181655983,
+        "maximum": 4.176913181655983
+      },
+      "model": "i73-local-free-basin-v1",
+      "moving": {
+        "both_directions": "PASS",
+        "gross": {
+          "in_carbon_ng": "8149808284987",
+          "in_suspended_ng": "236173184680982",
+          "in_water_m3": "8896460119038911601123143961/1208925819614629174706176000",
+          "out_carbon_ng": "10847358578",
+          "out_suspended_ng": "234717683834",
+          "out_water_m3": "11195954986468945570699/36893488147419103232000"
+        },
+        "nonzero": {
+          "in_carbon_ng": 12711,
+          "in_suspended_ng": 12717,
+          "in_water_m3": 20821,
+          "out_carbon_ng": 1328,
+          "out_suspended_ng": 1424,
+          "out_water_m3": 3888
+        },
+        "reversing_faces": {
+          "carbon_ng": 1,
+          "suspended_ng": 1,
+          "water_m3": 1
+        },
+        "first_in_then_out_ns": {
+          "carbon_ng": [
+            439000000,
+            534000000
+          ],
+          "suspended_ng": [
+            439000000,
+            534000000
+          ],
+          "water_m3": [
+            439000000,
+            534000000
+          ]
+        }
+      },
+      "rain_m3": "38119/400000000",
+      "retired_debt_keys": 463,
+      "steps": 672,
+      "wet_seam_face_steps": 8,
+      "changes": {
+        "events": 33,
+        "detached": 0,
+        "joined": 212,
+        "scope": "opening masks and native cells, not area"
+      },
+      "verification": {
+        "stored_ms": 672,
+        "one_second": false,
+        "records_including_genesis": 673,
+        "remaps": 0,
+        "sqlite": "PASS",
+        "physics_replay": "PENDING",
+        "mode": "stored rows and inventory only",
+        "external_replay": "PENDING"
+      }
+    }
+  },
+  "common_sections": {
+    "absolute_net_difference_ng": "81461137752758",
+    "common_bins_L1": {
+      "final": {
+        "carbon_ng": "8620828071530",
+        "marine_m2": "0",
+        "solid_kg": "112229694522211/500000000000",
+        "surface_m3": "10105010618022732388452548371402002864174263753943/6879793337558646607802907636216627200000000000000",
+        "suspended_kg": "91331762911033/500000000000",
+        "water_m3": "249970520685111702994181598943034517002744612346308317/170141183460469231731687303715884105728000000000000000"
+      },
+      "initial": {
+        "carbon_ng": "0",
+        "marine_m2": "0",
+        "solid_kg": "0",
+        "surface_m3": "0",
+        "suspended_kg": "0",
+        "water_m3": "1/20000000000000"
+      }
+    },
+    "formal": "NOT_ADMITTED",
+    "independent_solver": "NOT_RUN",
+    "original_gate": "NOT_RUN",
+    "scope": "Internal 3 m2 cut at one second on two uniform grids only.",
+    "summaries": {
+      "L1": {
+        "cut_closure": "PASS",
+        "factor": 1,
+        "initial_cut_net": {
+          "carbon_ng": "2359762728893",
+          "solid_ng": "64363412010144",
+          "water_m3": "245140104081570574967/18014398509481984000"
+        },
+        "marine_m2": "22",
+        "storage_minus_net": {
+          "carbon_ng": "0",
+          "solid_ng": "0",
+          "water_m3": "0"
+        },
+        "wet_and_stage_at_both_endpoints": "PASS"
+      },
+      "L2": {
+        "cut_closure": "PASS",
+        "factor": 2,
+        "initial_cut_net": {
+          "carbon_ng": "5625759323152",
+          "solid_ng": "145824549762902",
+          "water_m3": "1008774294964114688429/72057594037927936000"
+        },
+        "marine_m2": "22",
+        "storage_minus_net": {
+          "carbon_ng": "0",
+          "solid_ng": "0",
+          "water_m3": "0"
+        },
+        "wet_and_stage_at_both_endpoints": "PASS"
+      }
+    },
+    "three_resolution": "NOT_RUN"
+  },
+  "origin_check": {
+    "alternate_origin": "NOT_RUN",
+    "capacity_m3": "525/106",
+    "carbon_totals_per_bin": "PASS",
+    "changed_world": false,
+    "checks": {
+      "f1_f2": {
+        "exact_active": {
+          "l1_ng": "0",
+          "mismatched_bins": 0,
+          "signed_ng": "0"
+        },
+        "exact_pore": {
+          "l1_ng": "0",
+          "mismatched_bins": 0,
+          "signed_ng": "0"
+        },
+        "native_active": {
+          "l1_ng": "50",
+          "mismatched_bins": 25,
+          "signed_ng": "50"
+        },
+        "native_pore": {
+          "l1_ng": "50",
+          "mismatched_bins": 25,
+          "signed_ng": "50"
+        },
+        "native_substrate": {
+          "l1_ng": "50",
+          "mismatched_bins": 25,
+          "signed_ng": "-50"
+        }
+      },
+      "f1_f4": {
+        "exact_active": {
+          "l1_ng": "0",
+          "mismatched_bins": 0,
+          "signed_ng": "0"
+        },
+        "exact_pore": {
+          "l1_ng": "0",
+          "mismatched_bins": 0,
+          "signed_ng": "0"
+        },
+        "native_active": {
+          "l1_ng": "250",
+          "mismatched_bins": 25,
+          "signed_ng": "250"
+        },
+        "native_pore": {
+          "l1_ng": "50",
+          "mismatched_bins": 25,
+          "signed_ng": "50"
+        },
+        "native_substrate": {
+          "l1_ng": "250",
+          "mismatched_bins": 25,
+          "signed_ng": "-250"
+        }
+      },
+      "f2_f4": {
+        "exact_active": {
+          "l1_ng": "0",
+          "mismatched_bins": 0,
+          "signed_ng": "0"
+        },
+        "exact_pore": {
+          "l1_ng": "0",
+          "mismatched_bins": 0,
+          "signed_ng": "0"
+        },
+        "native_active": {
+          "l1_ng": "200",
+          "mismatched_bins": 25,
+          "signed_ng": "200"
+        },
+        "native_pore": {
+          "l1_ng": "0",
+          "mismatched_bins": 0,
+          "signed_ng": "0"
+        },
+        "native_substrate": {
+          "l1_ng": "200",
+          "mismatched_bins": 25,
+          "signed_ng": "-200"
+        }
+      }
+    },
+    "common_bins": 25,
+    "fan8_inverse": "PASS",
+    "fan8_parent_packets": 525,
+    "formal": "NOT_ADMITTED",
+    "hypothesis": "Capacity and one third of actual bed mass before native rounding",
+    "initial_surface_m3": "46",
+    "native_equal": false,
+    "scope": "Time-zero saturated I73 fixture only, all volumes in m3, 10^15 ng/m3",
+    "shadow_equal": true,
+    "shadow_layers_and_surface": "PASS"
+  },
+  "benchmark": {
+    "raw": [
+      {
+        "body_bytes": 52578,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "plain",
+        "replicate": 1,
+        "samples": [
+          {
+            "io": {
+              "rchar": 721,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 25652,
+            "run": "cold",
+            "s": 0.3679317099999935
+          },
+          {
+            "io": {
+              "rchar": 724,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 26164,
+            "run": "warm",
+            "s": 0.08249805700000934
+          }
+        ],
+        "seq": 1000,
+        "through": 1000
+      },
+      {
+        "body_bytes": 52578,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "cached",
+        "replicate": 1,
+        "samples": [
+          {
+            "io": {
+              "rchar": 713,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 25840,
+            "run": "cold",
+            "s": 0.1665964649999978
+          },
+          {
+            "io": {
+              "rchar": 716,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 26224,
+            "run": "warm",
+            "s": 0.07477543099997774
+          }
+        ],
+        "seq": 1000,
+        "through": 1000
+      },
+      {
+        "body_bytes": 52578,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "cached",
+        "replicate": 2,
+        "samples": [
+          {
+            "io": {
+              "rchar": 713,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 25844,
+            "run": "cold",
+            "s": 0.12799349600004462
+          },
+          {
+            "io": {
+              "rchar": 716,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 26228,
+            "run": "warm",
+            "s": 0.06506956999999147
+          }
+        ],
+        "seq": 1000,
+        "through": 1000
+      },
+      {
+        "body_bytes": 52578,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "plain",
+        "replicate": 2,
+        "samples": [
+          {
+            "io": {
+              "rchar": 713,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 25844,
+            "run": "cold",
+            "s": 0.2945744680000075
+          },
+          {
+            "io": {
+              "rchar": 716,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 26228,
+            "run": "warm",
+            "s": 0.16910730099999682
+          }
+        ],
+        "seq": 1000,
+        "through": 1000
+      },
+      {
+        "body_bytes": 52578,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "plain",
+        "replicate": 3,
+        "samples": [
+          {
+            "io": {
+              "rchar": 713,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 25884,
+            "run": "cold",
+            "s": 0.22673503700002584
+          },
+          {
+            "io": {
+              "rchar": 716,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 26268,
+            "run": "warm",
+            "s": 0.1315231620000077
+          }
+        ],
+        "seq": 1000,
+        "through": 1000
+      },
+      {
+        "body_bytes": 52578,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "cached",
+        "replicate": 3,
+        "samples": [
+          {
+            "io": {
+              "rchar": 713,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 25580,
+            "run": "cold",
+            "s": 0.9243881069999134
+          },
+          {
+            "io": {
+              "rchar": 716,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 25964,
+            "run": "warm",
+            "s": 0.18914976400003525
+          }
+        ],
+        "seq": 1000,
+        "through": 1000
+      },
+      {
+        "body_bytes": 52578,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "cached",
+        "replicate": 4,
+        "samples": [
+          {
+            "io": {
+              "rchar": 713,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 25664,
+            "run": "cold",
+            "s": 0.4034780760000558
+          },
+          {
+            "io": {
+              "rchar": 716,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 26048,
+            "run": "warm",
+            "s": 0.08727712799998244
+          }
+        ],
+        "seq": 1000,
+        "through": 1000
+      },
+      {
+        "body_bytes": 52578,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "plain",
+        "replicate": 4,
+        "samples": [
+          {
+            "io": {
+              "rchar": 713,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 25864,
+            "run": "cold",
+            "s": 0.11339931500003786
+          },
+          {
+            "io": {
+              "rchar": 716,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 26248,
+            "run": "warm",
+            "s": 0.06168859300009899
+          }
+        ],
+        "seq": 1000,
+        "through": 1000
+      },
+      {
+        "body_bytes": 52578,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "plain",
+        "replicate": 5,
+        "samples": [
+          {
+            "io": {
+              "rchar": 713,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 25844,
+            "run": "cold",
+            "s": 0.14490093000006254
+          },
+          {
+            "io": {
+              "rchar": 716,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 26228,
+            "run": "warm",
+            "s": 0.06291309299990644
+          }
+        ],
+        "seq": 1000,
+        "through": 1000
+      },
+      {
+        "body_bytes": 52578,
+        "canonical_rows_exact": true,
+        "factor": 1,
+        "mode": "cached",
+        "replicate": 5,
+        "samples": [
+          {
+            "io": {
+              "rchar": 713,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 25584,
+            "run": "cold",
+            "s": 0.13454330400008985
+          },
+          {
+            "io": {
+              "rchar": 716,
+              "read_bytes": 0,
+              "wchar": 76429,
+              "write_bytes": 73728
+            },
+            "rss_KiB": 26096,
+            "run": "warm",
+            "s": 0.06747627599997941
+          }
+        ],
+        "seq": 1000,
+        "through": 1000
+      }
+    ],
+    "scope": "LocalBasin f1 last R02 advance with serialization, hash and FULL SQLite insert, cold and warm after model setup, Python RSS and IO, OS cache uncontrolled",
+    "summary": [
+      {
+        "body_bytes": 52578,
+        "factor": 1,
+        "max_rss_KiB": 25844,
+        "mode": "cached",
+        "n": 5,
+        "p50_s": 0.1665964649999978,
+        "p95_s": 0.9243881069999134,
+        "run": "cold",
+        "seq": 1000
+      },
+      {
+        "body_bytes": 52578,
+        "factor": 1,
+        "max_rss_KiB": 26228,
+        "mode": "cached",
+        "n": 5,
+        "p50_s": 0.07477543099997774,
+        "p95_s": 0.18914976400003525,
+        "run": "warm",
+        "seq": 1000
+      },
+      {
+        "body_bytes": 52578,
+        "factor": 1,
+        "max_rss_KiB": 25884,
+        "mode": "plain",
+        "n": 5,
+        "p50_s": 0.22673503700002584,
+        "p95_s": 0.3679317099999935,
+        "run": "cold",
+        "seq": 1000
+      },
+      {
+        "body_bytes": 52578,
+        "factor": 1,
+        "max_rss_KiB": 26268,
+        "mode": "plain",
+        "n": 5,
+        "p50_s": 0.08249805700000934,
+        "p95_s": 0.16910730099999682,
+        "run": "warm",
+        "seq": 1000
+      }
+    ]
+  },
+  "restoration": "All six snapshots from local envelopes and again after retrieval. All SQLite metadata and digests matched. Origin and L1/L2 endpoint checks and L1 inventory reproduced. No external replay claim.",
+  "external_environment": "PENDING",
+  "independent_physics": "NOT_RUN",
+  "full_energy": "NOT_RUN",
+  "three_resolution_adaptive_1s": "NOT_RUN",
+  "formal": "NOT_ADMITTED",
+  "suspension_sources": {
+    "changes": {
+      "L2_minus_L1": {
+        "net_source_difference_by_bin_ng": [
+          0,
+          0,
+          4272179742212,
+          8558103938314,
+          18711370721525,
+          0,
+          2305864460536,
+          -562568019257,
+          3275327236666,
+          12099638909848,
+          78462883086392,
+          -331443423303,
+          0,
+          0,
+          6609788580099,
+          24437877130122,
+          1726369386088,
+          0,
+          2432268578,
+          0,
+          0,
+          8270988590003,
+          0,
+          2015646975671,
+          0
+        ],
+        "paid_minus_requested_difference_ng": "-5023922279503456681/288230376151711744",
+        "requested_erosion_difference_kg": "202239576968030072667097/1180591620717411303424",
+        "signed_ng": {
+          "deposition": 1449125347182,
+          "dry_return": 0,
+          "erosion": 171303584930676,
+          "net_to_sea": 81461137752758,
+          "storage_change": 88393321830736
+        }
+      }
+    },
+    "formal": "NOT_ADMITTED",
+    "runs": {
+      "L1": {
+        "native_cell_steps": 25000,
+        "net_sources_by_bin_ng": [
+          0,
+          0,
+          9309300723716,
+          21710646632847,
+          7532101327717,
+          0,
+          1159639966878,
+          3159488362375,
+          10895125453958,
+          6292893801102,
+          63666439552711,
+          2046013610084,
+          0,
+          0,
+          2348810428283,
+          69093910374083,
+          5954432406076,
+          0,
+          0,
+          0,
+          0,
+          1997156698073,
+          0,
+          282786342129,
+          0
+        ],
+        "ng": {
+          "deposition": 2542490579690,
+          "dry_return": 0,
+          "erosion": 207991236259722,
+          "net_to_sea": 64363412010144,
+          "storage_change": 141085333669888
+        },
+        "nonmarine_area_time_m2_s": [
+          "0",
+          "0",
+          "163/1000",
+          "19/50",
+          "341/500",
+          "0",
+          "29/500",
+          "41/250",
+          "381/1000",
+          "341/500",
+          "373/1000",
+          "41/250",
+          "41/250",
+          "41/250",
+          "683/1000",
+          "333/500",
+          "191/500",
+          "41/250",
+          "383/1000",
+          "1",
+          "1",
+          "683/1000",
+          "383/1000",
+          "171/250",
+          "1"
+        ],
+        "paid_erosion_by_bin_ng": [
+          0,
+          0,
+          9322839267024,
+          21802697335807,
+          7643061792702,
+          0,
+          1159984705988,
+          3162318450518,
+          10930701675320,
+          6367481466060,
+          64091197060406,
+          2047644307948,
+          0,
+          0,
+          2365922919378,
+          70829580768415,
+          5971059229480,
+          0,
+          0,
+          0,
+          0,
+          2013284297474,
+          0,
+          283462983202,
+          0
+        ],
+        "positive_demand_m2_s": [
+          "0",
+          "0",
+          "11/100",
+          "111/500",
+          "143/500",
+          "0",
+          "3/100",
+          "73/1000",
+          "7/40",
+          "123/500",
+          "299/1000",
+          "13/200",
+          "0",
+          "0",
+          "153/1000",
+          "91/200",
+          "3/20",
+          "0",
+          "0",
+          "0",
+          "0",
+          "21/125",
+          "0",
+          "27/500",
+          "0"
+        ],
+        "requested_erosion_by_bin_kg": [
+          "0",
+          "0",
+          "85988014999569613763/9223372036854775808",
+          "201094388935098392805/9223372036854775808",
+          "70494802414769233419/9223372036854775808",
+          "0",
+          "668685656274827401/576460752303423488",
+          "29167239568142327011/9223372036854775808",
+          "201635856350710221005/18446744073709551616",
+          "234918601997012127569/36893488147419103232",
+          "1182273909551010991851/18446744073709551616",
+          "4721546312839928927/2305843009213693952",
+          "0",
+          "0",
+          "87287149183799210661/36893488147419103232",
+          "2613150298566218285359/36893488147419103232",
+          "440586405820760458287/73786976294838206464",
+          "0",
+          "0",
+          "0",
+          "0",
+          "74277080366269307279/36893488147419103232",
+          "0",
+          "41831752844058863151/147573952589676412928",
+          "0"
+        ],
+        "suspension_balance": "PASS"
+      },
+      "L2": {
+        "native_cell_steps": 100000,
+        "net_sources_by_bin_ng": [
+          0,
+          0,
+          13581480465928,
+          30268750571161,
+          26243472049242,
+          0,
+          3465504427414,
+          2596920343118,
+          14170452690624,
+          18392532710950,
+          142129322639103,
+          1714570186781,
+          0,
+          0,
+          8958599008382,
+          93531787504205,
+          7680801792164,
+          0,
+          2432268578,
+          0,
+          0,
+          10268145288076,
+          0,
+          2298433317800,
+          0
+        ],
+        "ng": {
+          "deposition": 3991615926872,
+          "dry_return": 0,
+          "erosion": 379294821190398,
+          "net_to_sea": 145824549762902,
+          "storage_change": 229478655500624
+        },
+        "nonmarine_area_time_m2_s": [
+          "0",
+          "0",
+          "27/200",
+          "1573/4000",
+          "547/800",
+          "0",
+          "59/1000",
+          "543/4000",
+          "79/200",
+          "1371/2000",
+          "61/160",
+          "17/125",
+          "17/125",
+          "17/125",
+          "2749/4000",
+          "2653/4000",
+          "791/2000",
+          "17/125",
+          "99/250",
+          "1",
+          "1",
+          "2749/4000",
+          "99/250",
+          "551/800",
+          "1"
+        ],
+        "paid_erosion_by_bin_ng": [
+          0,
+          0,
+          13600028142748,
+          30392799094565,
+          26619438110500,
+          0,
+          3466995878201,
+          2599131130340,
+          14217201653200,
+          18619446373940,
+          143100688782415,
+          1715917520014,
+          0,
+          0,
+          9047219499834,
+          95518879083379,
+          7703330977265,
+          0,
+          2432538757,
+          0,
+          0,
+          10379550896413,
+          0,
+          2311761508827,
+          0
+        ],
+        "positive_demand_m2_s": [
+          "0",
+          "0",
+          "67/800",
+          "813/4000",
+          "37/160",
+          "0",
+          "33/1000",
+          "3/80",
+          "309/2000",
+          "799/4000",
+          "1251/4000",
+          "121/4000",
+          "0",
+          "0",
+          "253/2000",
+          "1663/4000",
+          "501/4000",
+          "0",
+          "7/4000",
+          "0",
+          "0",
+          "547/4000",
+          "0",
+          "141/2000",
+          "0"
+        ],
+        "requested_erosion_by_bin_kg": [
+          "0",
+          "0",
+          "32112158533703117395195/2361183241434822606848",
+          "2242592746324655874279/73786976294838206464",
+          "7856671395366220520845/295147905179352825856",
+          "0",
+          "127909571339653359973/36893488147419103232",
+          "767128108406976684945/295147905179352825856",
+          "524522160681878407665/36893488147419103232",
+          "43963924742946304454739/2361183241434822606848",
+          "10558967130963226194441/73786976294838206464",
+          "63306182686639322955/36893488147419103232",
+          "0",
+          "0",
+          "5340535766148744880309/590295810358705651712",
+          "7048049266634932343611/73786976294838206464",
+          "1136811000421802743359/147573952589676412928",
+          "0",
+          "179489679671050939/73786976294838206464",
+          "0",
+          "0",
+          "191468918986179724695/18446744073709551616",
+          "0",
+          "10661118228200597155/4611686018427387904",
+          "0"
+        ],
+        "suspension_balance": "PASS"
+      }
+    },
+    "scope": "Fixed complement, 22 m2. Net source = paid erosion minus deposition and dry return. Positive transfer enters the original 3 m2. Bins are zero-based row-major. Nonmarine mask time is not wet time or shear. No new solver replay."
+  },
+  "verification_limits": {
+    "storage": "Six local database digests, terminal checks and all recovery dependencies validated twice. After workspace reset the second retrieval matched all 24 delivery files including the offline checker.",
+    "tests": "Node 24 refused at environment check. Local Node 22.16.0 restored. Repeated license, basin, fan, delivery, origin and suspension checks, 28 cases. Historical replay scope unchanged.",
+    "postprocessing": "The source audit is a separate read-only development tool. It is not required to restore an earlier archive. Neither stored transactions nor benchmark samples are regenerated."
+  }
+}
