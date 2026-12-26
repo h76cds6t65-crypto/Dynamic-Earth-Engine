@@ -1,6 +1,14 @@
 # I73 Sea｜分庫恢復，繼續自由海岸與共同核心
 
-2026-12-26 更新交接，2026-12-22 的物理結果不變。M1 NOT_ADMITTED。[海盆與收支報告](docs/history/I73-SEA.md) · [實測資料](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/1c1cd50ee3a2d843c0accfb6b50623691aadb3ca/integration/i73/sea_results.json) · [封存工具與操作](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md) · [上一份交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/89fae36dfd150f7bab76b4ee0cfa79ed474c7889) · [Front 歷史](docs/history/I73-FRONT.md) · [統一政策](docs/UNIFIED_ENGINE_POLICY.md)
+2026-12-26 更新交接，2026-12-22 的物理結果不變。M1 NOT_ADMITTED。[海盆與收支報告](docs/history/I73-SEA.md) · [實測資料](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/1c1cd50ee3a2d843c0accfb6b50623691aadb3ca/integration/i73/sea_results.json) · [封存工具與操作](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md) · [上一份交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/e499a805d1e55467e157523afe0fae24b2dbe373) · [Front 歷史](docs/history/I73-FRONT.md) · [統一政策](docs/UNIFIED_ENGINE_POLICY.md)
+
+## 下個實作輪
+
+依[統一工程指引第 16 節](docs/UNIFIED_ENGINE_POLICY.md#16-m1-研究與遊戲整合)先核對分支與保存點。若下列基線仍有效，按這個順序執行。
+
+1. **M1**　先用新副本驗證 L4 已存的 672 ms，核實全段重播後才補到 1,000 ms，A1 分開做。不能取得副本時，先用已核實的 L1、L2 證據查區塊 10 的差異，寫明資料限制。
+2. **遊戲**　在 `games/shanhe-v1` 執行 `node audit/probe_saves.mjs`。先修三種歷史共用存檔，再修第 241 筆後的去重。分別核對三種歷史的存檔鍵是否相異、是否會誤讀另外兩份紀錄、重送後有沒有再次入帳。若僅修好第一項，整組仍記 FAIL。兩項通過再驗角色資訊與唯讀水情。
+3. **交接**　列出各自的提交、已驗範圍、失敗或缺件、接續點與共同測例。兩邊若尚未使用同一份引擎資料，明記尚未接入。
 
 ## 《山河與人》v1 ｜ 獨立遊戲原型
 

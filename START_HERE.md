@@ -2,6 +2,12 @@
 
 2026-12-26 更新交接，2026-12-22 的物理結果不變。M1 **NOT_ADMITTED**。已讀回 [dev/m1-i73 實作與數據](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/1c1cd50ee3a2d843c0accfb6b50623691aadb3ca)，程式提交 `1c1cd50ee3a2d843c0accfb6b50623691aadb3ca`。舊指定水位均勻格的一秒泥沙 6.044779016883456% 與嚴格縮差僅適用原配置。
 
+## 開發接續提示詞
+
+> 大肥龍，繼續 Dynamic-Earth-Engine。請先讀 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/handoff 的 START_HERE.md、LATEST.json、WORK_IN_PROGRESS.md、CURRENT.md 和 docs/UNIFIED_ENGINE_POLICY.md，按最新核實進度和統一指引第 16 節，優先處理一項阻礙 M1 驗收的問題，同一輪也要修改並測試《山河與人》，讓遊戲逐步接上引擎。兩邊分開驗收，保留獨立版，完整地圖留在私人備份。完成後按原制度保存、上傳、讀回並更新交接，告訴我世界和遊戲各多了什麼能力、還卡在哪裡。
+
+[統一工程指引第 16 節](docs/UNIFIED_ENGINE_POLICY.md#16-m1-研究與遊戲整合)與總指引第二十一章同步。記錄兩邊各自的驗收結果，沿用原有資源比例與 M1 批准條件。以下為已讀回的基線，執行時先核對是否已有更新。
+
 ## 《山河與人》v1 ｜ 獨立遊戲原型
 
 [遊戲原始碼](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/6ce4816a99707d644c769f24f811b7bf55cdbc38/games/shanhe-v1) · [《河谷一年》單檔版](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6ce4816a99707d644c769f24f811b7bf55cdbc38/games/shanhe-v1/page/human.html) · [整合審查](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6ce4816a99707d644c769f24f811b7bf55cdbc38/games/shanhe-v1/REVIEW.md) · [重現數據](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6ce4816a99707d644c769f24f811b7bf55cdbc38/games/shanhe-v1/audit/results.json)
@@ -25,7 +31,7 @@
 
 以 CURRENT、LATEST 的 sea 欄及 WORK_IN_PROGRESS 為現行路線。凍結版本以實際提交和驗證證據為準。資料恢復後再看公開開發分支新增的唯讀逐格收支工具。新工具不修改舊封存。
 
-[海盆與收支報告](docs/history/I73-SEA.md) · [實測資料](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/1c1cd50ee3a2d843c0accfb6b50623691aadb3ca/integration/i73/sea_results.json) · [封存工具與操作](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md) · [上一份交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/89fae36dfd150f7bab76b4ee0cfa79ed474c7889) · [Front 歷史](docs/history/I73-FRONT.md) · [統一政策](docs/UNIFIED_ENGINE_POLICY.md)
+[海盆與收支報告](docs/history/I73-SEA.md) · [實測資料](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/1c1cd50ee3a2d843c0accfb6b50623691aadb3ca/integration/i73/sea_results.json) · [封存工具與操作](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md) · [上一份交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/e499a805d1e55467e157523afe0fae24b2dbe373) · [Front 歷史](docs/history/I73-FRONT.md) · [統一政策](docs/UNIFIED_ENGINE_POLICY.md)
 
 [上次完整 Front 交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/d853dd61fc518c29a22bbce3c41285abc19e00a7) · [預排 AMR](docs/history/I73-AMR.md) · [均勻格](docs/history/I73.md) · [歷史索引](docs/history/pre-I73/) · [部署和地形接口](docs/DEPLOYMENT_AND_TERRAIN.md)。
 

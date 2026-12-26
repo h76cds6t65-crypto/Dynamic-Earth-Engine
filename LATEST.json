@@ -203,7 +203,7 @@
     "notices": "THIRD_PARTY_NOTICES.md"
   },
   "uniform_history": "docs/history/I73.md",
-  "prior_handoff": "89fae36dfd150f7bab76b4ee0cfa79ed474c7889",
+  "prior_handoff": "e499a805d1e55467e157523afe0fae24b2dbe373",
   "prior_amr_history": "docs/history/I73-AMR.md",
   "front": {
     "f1": {
@@ -553,5 +553,20 @@
     "storage_probe": "FAIL_HISTORY_ID_AND_RECEIPT_RETENTION",
     "ui_3d": "NOT_RUN",
     "next": "Separate histories, persist idempotency and enforce visibility before read-only two-village water trial. No gameplay writeback."
+  },
+  "development_prompt": {
+    "date": "2026-12-26",
+    "policy_section": 16,
+    "full_prompt_chapter": 21,
+    "scope": "Each implementation round targets one M1 barrier plus one tested game change. Preserve existing weights, independent outcomes and original gates.",
+    "game_sequence": [
+      "save isolation, durable deduplication and authorised views",
+      "read-only verified L1 water snapshot",
+      "two villages on one river in isolation",
+      "isolated command settlement",
+      "changing mesh and civilisation integration"
+    ],
+    "public_game": "Permitted sources, tests, documentation, synthetic fixtures and standalone game only. Full map private.",
+    "formal_writeback_authorized": false
   }
 }
