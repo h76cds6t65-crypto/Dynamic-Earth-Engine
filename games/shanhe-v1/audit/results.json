@@ -1,0 +1,399 @@
+{
+  "date_taipei": "2026-12-26",
+  "public_baseline": "ae87b747f70784c3163d6d3c798a41d0ff1bc172",
+  "candidate_only": true,
+  "runtime": {
+    "python": "3.12.16",
+    "node": "24.24.0",
+    "platform": "Linux",
+    "UI_3D": "NOT_RUN"
+  },
+  "unit_public": {
+    "modules": 25,
+    "passed": 668,
+    "skipped": 1,
+    "by_module": {
+      "test_dials": {
+        "passed": 8,
+        "skipped": 0
+      },
+      "test_disaster_engine": {
+        "passed": 19,
+        "skipped": 0
+      },
+      "test_disaster_rules": {
+        "passed": 49,
+        "skipped": 0
+      },
+      "test_econ_rules": {
+        "passed": 34,
+        "skipped": 0
+      },
+      "test_grow": {
+        "passed": 21,
+        "skipped": 0
+      },
+      "test_hand": {
+        "passed": 16,
+        "skipped": 0
+      },
+      "test_image_rules": {
+        "passed": 21,
+        "skipped": 0
+      },
+      "test_ledger_rules": {
+        "passed": 26,
+        "skipped": 0
+      },
+      "test_life": {
+        "passed": 43,
+        "skipped": 0
+      },
+      "test_lore_rules": {
+        "passed": 46,
+        "skipped": 0
+      },
+      "test_mark_rules": {
+        "passed": 21,
+        "skipped": 0
+      },
+      "test_polity": {
+        "passed": 34,
+        "skipped": 0
+      },
+      "test_saga": {
+        "passed": 29,
+        "skipped": 0
+      },
+      "test_script_rules": {
+        "passed": 36,
+        "skipped": 1
+      },
+      "test_span": {
+        "passed": 27,
+        "skipped": 0
+      },
+      "test_tech_engine": {
+        "passed": 25,
+        "skipped": 0
+      },
+      "test_tech_rules": {
+        "passed": 27,
+        "skipped": 0
+      },
+      "test_tile": {
+        "passed": 26,
+        "skipped": 0
+      },
+      "test_tongue_rules": {
+        "passed": 22,
+        "skipped": 0
+      },
+      "test_turn_rules": {
+        "passed": 26,
+        "skipped": 0
+      },
+      "test_valley": {
+        "passed": 38,
+        "skipped": 0
+      },
+      "test_verse_rules": {
+        "passed": 19,
+        "skipped": 0
+      },
+      "test_view_names": {
+        "passed": 1,
+        "skipped": 0
+      },
+      "test_wed": {
+        "passed": 33,
+        "skipped": 0
+      },
+      "test_work": {
+        "passed": 21,
+        "skipped": 0
+      }
+    }
+  },
+  "unit_full_without_exporter": {
+    "modules": 33,
+    "passed": 768,
+    "skipped": 1,
+    "by_module": {
+      "test_burg": {
+        "passed": 14,
+        "skipped": 0
+      },
+      "test_climate": {
+        "passed": 12,
+        "skipped": 0
+      },
+      "test_dials": {
+        "passed": 8,
+        "skipped": 0
+      },
+      "test_disaster_engine": {
+        "passed": 19,
+        "skipped": 0
+      },
+      "test_disaster_rules": {
+        "passed": 49,
+        "skipped": 0
+      },
+      "test_econ_rules": {
+        "passed": 34,
+        "skipped": 0
+      },
+      "test_farewell": {
+        "passed": 10,
+        "skipped": 0
+      },
+      "test_grow": {
+        "passed": 21,
+        "skipped": 0
+      },
+      "test_hand": {
+        "passed": 16,
+        "skipped": 0
+      },
+      "test_heir": {
+        "passed": 10,
+        "skipped": 0
+      },
+      "test_image_rules": {
+        "passed": 21,
+        "skipped": 0
+      },
+      "test_ledger_rules": {
+        "passed": 26,
+        "skipped": 0
+      },
+      "test_life": {
+        "passed": 43,
+        "skipped": 0
+      },
+      "test_lore_rules": {
+        "passed": 46,
+        "skipped": 0
+      },
+      "test_march": {
+        "passed": 13,
+        "skipped": 0
+      },
+      "test_mark_rules": {
+        "passed": 21,
+        "skipped": 0
+      },
+      "test_polity": {
+        "passed": 34,
+        "skipped": 0
+      },
+      "test_road": {
+        "passed": 9,
+        "skipped": 0
+      },
+      "test_saga": {
+        "passed": 29,
+        "skipped": 0
+      },
+      "test_script_rules": {
+        "passed": 36,
+        "skipped": 1
+      },
+      "test_span": {
+        "passed": 27,
+        "skipped": 0
+      },
+      "test_tech_engine": {
+        "passed": 25,
+        "skipped": 0
+      },
+      "test_tech_rules": {
+        "passed": 27,
+        "skipped": 0
+      },
+      "test_tile": {
+        "passed": 26,
+        "skipped": 0
+      },
+      "test_tongue_rules": {
+        "passed": 22,
+        "skipped": 0
+      },
+      "test_turn_rules": {
+        "passed": 26,
+        "skipped": 0
+      },
+      "test_valley": {
+        "passed": 38,
+        "skipped": 0
+      },
+      "test_verse_rules": {
+        "passed": 19,
+        "skipped": 0
+      },
+      "test_view_names": {
+        "passed": 1,
+        "skipped": 0
+      },
+      "test_way": {
+        "passed": 10,
+        "skipped": 0
+      },
+      "test_wed": {
+        "passed": 33,
+        "skipped": 0
+      },
+      "test_work": {
+        "passed": 21,
+        "skipped": 0
+      },
+      "test_world": {
+        "passed": 22,
+        "skipped": 0
+      }
+    }
+  },
+  "exporter_without_engine": "IMPORT_ERROR_src.m0",
+  "exporter_with_M0R265": {
+    "passed": 6,
+    "skipped": 0
+  },
+  "standalone": {
+    "html_sha256": "6e110ada8a8b1cc9d708ea24384c27fc42c327d2fabe4082dbe3c34034a75365",
+    "inline_scripts_parsed": 32,
+    "roles": 3,
+    "turns_per_role": 36,
+    "reopen_at": 18,
+    "state_comparisons": 57,
+    "differences": 0,
+    "altered_saves_rejected": 3,
+    "render": "NOT_RUN"
+  },
+  "map_rebuild": {
+    "payload_hashes": 478,
+    "packs": 5,
+    "counties": 573,
+    "history_stops": 101,
+    "raw_writing_flags": 1,
+    "writing_never_reached": 1,
+    "writing_mismatches_with_sentinel": 0,
+    "regenerated_json_files": 14,
+    "parsed_differences": []
+  },
+  "cross_language": {
+    "saga": {
+      "seed": 20261226,
+      "runs": 12,
+      "steps_requested": 160,
+      "commands": 1761,
+      "accepted": 1625,
+      "differences": 0
+    },
+    "polity": {
+      "seed": 20261326,
+      "runs": 12,
+      "steps_requested": 60,
+      "commands": 720,
+      "accepted": 332,
+      "differences": 0
+    },
+    "tile": {
+      "seed": 20261426,
+      "runs": 8,
+      "steps_requested": 60,
+      "commands": 480,
+      "accepted": 400,
+      "differences": 0
+    },
+    "valley": {
+      "seed": 20261526,
+      "runs": 8,
+      "steps_requested": 100,
+      "commands": 800,
+      "accepted": 241,
+      "differences": 0
+    }
+  },
+  "storage_probe": {
+    "gate": "FAIL",
+    "scope": "map-linked prototype only, simulated storage",
+    "keys": [
+      "dee.live.v1.44136fa355b3",
+      "dee.live.v1.44136fa355b3",
+      "dee.live.v1.44136fa355b3"
+    ],
+    "unique": 1,
+    "cross_history_receipts": [
+      1,
+      1
+    ],
+    "in_memory": 241,
+    "after_reopen": 240,
+    "earliest_record_accepted_again": true
+  },
+  "integration_probe": {
+    "diagnostic": {
+      "reference": "6d31221bfcb2c6d7d4821d5522d15a5c3212c1c0",
+      "test_scope": "M0R30 / schema19, synthetic, no UI",
+      "frames": 15,
+      "frames_with_interval_flux": 12,
+      "cells_per_frame": 100,
+      "side_mm": 500,
+      "compact_bytes": 27307,
+      "compact_sha256": "323db9d62cb5bdb74a6205535dcb3eca97f78d14f4356bb9c9ff50c3c7855fb6",
+      "reloaded_state_and_view_hashes": "MATCH",
+      "time_queries": 1008,
+      "time_mismatches": 0,
+      "version_at_zero": 1,
+      "version_at_1s": 6,
+      "player_and_range_rejections": 4,
+      "admission": "NOT_ADMITTED"
+    },
+    "sea": {
+      "reference": "5dded5572f0ed036bef13e3819591454ab6727f2",
+      "input_sha256": "78ab023e42cfb5a0a83be6c4095164f061bf02d72a051e99dc72eae77f31fdef",
+      "summary_only": {
+        "C1": {
+          "cells": 25,
+          "ms": 1000,
+          "remaps": 0,
+          "records": 1001
+        },
+        "C2": {
+          "cells": 100,
+          "ms": 1000,
+          "remaps": 0,
+          "records": 1001
+        },
+        "L1": {
+          "cells": 25,
+          "ms": 1000,
+          "remaps": 0,
+          "records": 1001
+        },
+        "L2": {
+          "cells": 100,
+          "ms": 1000,
+          "remaps": 0,
+          "records": 1001
+        },
+        "A1": {
+          "cells": 179,
+          "ms": 816,
+          "remaps": 18,
+          "records": 835
+        },
+        "L4": {
+          "cells": 400,
+          "ms": 672,
+          "remaps": 0,
+          "records": 673
+        }
+      },
+      "usable_as_map_frames": false,
+      "database_replay": "NOT_RUN"
+    }
+  },
+  "admission": "NOT_ADMITTED"
+}

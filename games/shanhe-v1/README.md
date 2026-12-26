@@ -2,6 +2,8 @@
 
 這份原型把「在地圖上看千年興衰」與「在一個家裡過一生」連在一起。原作由 Claude 按專案擁有者的需求製作。2026-12-26 收錄為獨立開發候選，尚未接入 I73 世界主程式。引擎准入仍為 [M1 NOT_ADMITTED](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/handoff/CURRENT.md)。
 
+[**整合審查與已知問題**](REVIEW.md) · [重現方法](audit/README.md) · [測試數據](audit/results.json)
+
 ## 先玩《河谷一年》
 
 下載這個分支的 ZIP 並解壓，進入 `games/shanhe-v1/page`，在電腦瀏覽器直接開啟 [human.html](page/human.html)。可以過一生、走進一塊地、管理政體，或讓兩個村子共用一條河。存檔留在瀏覽器，請勿用正式世界存檔測試。
