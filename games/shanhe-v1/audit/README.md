@@ -15,9 +15,10 @@ while read -r test; do python3 -B -m unittest "$test" || exit 1; done < audit/pu
 
 ```sh
 node audit/probe_saves.mjs
+node --test audit/test_live_storage.mjs
 ```
 
-這是有意保留的失敗案例。v1 會退出並回傳 1。腳本載入原有的地圖存檔程式，替換渲染與儲存設備，使用記憶體中的假資料。未寫入真實玩家存檔。修復後應出現三個不同鍵，兩個其他世界讀到的收據均為 0，第 241 筆入帳後重開仍能拒絕第一筆的重複提交。若後續分拆「最近 240 筆」與完整收據索引，應改驗完整索引與重送結果。
+[原型審查提交](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/6ce4816a99707d644c769f24f811b7bf55cdbc38)中的第一個命令會回傳 1。修正後兩個命令均應成功。保留原檢查程式，另測資料版本、舊檔、存滿、重開、損壞與不同視窗先後寫入。見[存檔檢查](STORAGE.md)。初版的 results.json 保留當時的結果。
 
 ## 舊引擎與 I73
 

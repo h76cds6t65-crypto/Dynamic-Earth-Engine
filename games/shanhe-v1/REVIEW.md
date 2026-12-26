@@ -1,5 +1,7 @@
 # 《山河與人》v1 與世界引擎的整合審查
 
+> 後續更新已修復下列兩項地圖存檔問題，詳見[修正與回歸證據](audit/STORAGE.md)。本頁保留初版失敗紀錄。角色可讀資訊和 I73 接入仍待驗證。
+
 2026-12-26 ｜ [原型基線](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/ae87b747f70784c3163d6d3c798a41d0ff1bc172) · [測試結果](audit/results.json) · [重現方法](audit/README.md) · [工程進度](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/handoff/CURRENT.md)
 
 **建議保留四種玩法，先接唯讀環境資料。正式世界寫入暫緩。** 最適合第一個接入的是《河谷一年》裡共用一條河的兩個村子。讓玩家看見河水如何影響田地，先驗證「同一場淹水、同一塊田、同一筆損失」。這條路能同時檢查地理位置、時間、知情範圍與收支，又能保留原版作對照。

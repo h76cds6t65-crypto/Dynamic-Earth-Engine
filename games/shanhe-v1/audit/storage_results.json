@@ -1,0 +1,61 @@
+{
+  "date_taipei": "2026-12-26",
+  "baseline": "6ce4816a99707d644c769f24f811b7bf55cdbc38",
+  "scope": "Candidate map storage only. No gameplay rules changed. No engine writeback.",
+  "public_unit_regression": {
+    "modules": 25,
+    "passed": 668,
+    "skipped": 1,
+    "same_counts_by_module_as_baseline": true
+  },
+  "before": {
+    "unique": 1,
+    "cross_history_receipts": [
+      1,
+      1
+    ],
+    "in_memory": 241,
+    "after_reopen": 240,
+    "earliest_record_accepted_again": true
+  },
+  "after": {
+    "keys": [
+      "dee.live.v2.d235e097aedd902de86d861b889a2acc49e952ab673c4248f5f555a786446af3",
+      "dee.live.v2.212d3672dc089590822c5354b057d256995bd5093f2276df13bcebd5a8cf5752",
+      "dee.live.v2.ae16e0c4a88a5b85d5afc07c856fb5b19296fbda5726701d587f8dc0fc521c49"
+    ],
+    "unique": 3,
+    "cross_history_receipts": [
+      0,
+      0
+    ],
+    "in_memory": 241,
+    "after_reopen": 241,
+    "earliest_record_accepted_again": false
+  },
+  "storage_tests": {
+    "old_fail": 7,
+    "new_pass": 7
+  },
+  "single_file_unchanged": {
+    "html_sha256": "6e110ada8a8b1cc9d708ea24384c27fc42c327d2fabe4082dbe3c34034a75365",
+    "inline_scripts_parsed": 32,
+    "roles": 3,
+    "turns_per_role": 36,
+    "reopen_at": 18,
+    "state_comparisons": 57,
+    "differences": 0,
+    "altered_saves_rejected": 3,
+    "render": "NOT_RUN"
+  },
+  "chromium_smoke": {
+    "chromium": "131.0.6778.0",
+    "standalone_start": "PASS",
+    "map_reload": "PASS",
+    "webgl": "DISABLED",
+    "persisted_receipts": 1,
+    "resend": "duplicate"
+  },
+  "mobile": "NOT_RUN",
+  "production_world": "NOT_RUN"
+}

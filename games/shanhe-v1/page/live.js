@@ -8,7 +8,7 @@ window.Live = (() => {
     SO = { forage: '採集', tribe: '山裡的部落', farm: '種田', herd: '放牧', town: '城裡' },
     FORM = { band: '遊群', tribe: '部落', nomad: '游牧聯盟', city: '城邦', kingdom: '王國', dynasty: '王朝', nation: '工業國家' },
     MODE = { life: '一輩子', tile: '走進一塊地', polity: '誰說了算', valley: '河谷一年' },
-    KEY = () => 'dee.live.v1.' + sig, // 換過規則的歷史，活過的人分開記
+    KEY = () => 'dee.live.v2.' + historyId,
     yn = (y) => (y < 0 ? `前 ${-y} 年` : `${y} 年`),
     el = (t, c, x) => {
       const e = document.createElement(t);
@@ -26,14 +26,73 @@ window.Live = (() => {
     CLS = null,
     on = false,
     sig = 'base',
+    historyId = null,
+    previous = null,
+    readOnly = true,
     at = null; // 面板開在哪一縣哪一年
   const ta = () => (L && L.sx === 'f' ? '她' : '他');
-  const save = () => {
-      try {
-        localStorage.setItem(KEY(), JSON.stringify({ L, r: book.r.slice(-240) }));
-      } catch (e) {}
-    },
-    seats = new Map(),
+  // The standalone map has one baseline. An engine adapter supplies its own
+  // origin. Object key order is immaterial, but the order of edits is not.
+  function historyKey(config, origin) {
+    const rules = config ? { set: config.set ?? {}, clim: config.clim ?? [], war: config.war ?? [] } : null;
+    return Join.hex(Join.canon({
+      world: origin.world ?? 'shanhe-v1',
+      branch: origin.branch ?? 'local',
+      genesis: origin.genesis ?? 'ae87b747f70784c3163d6d3c798a41d0ff1bc172',
+      dataVersion: origin.dataVersion ?? window.RuleStore?.VER ?? 'v1',
+      ruleVersion: config?.v ?? null, rules
+    }));
+  }
+
+  function restore(config) {
+    book = new Join.Book();
+    L = null;
+    previous = null;
+    readOnly = true;
+    try {
+      // v1 did not identify the climate or war history. Leave those slots intact.
+      const old = config ? Join.hex(Join.canon(config.set || {})).slice(0, 12) : 'base';
+      const legacy = localStorage.getItem('dee.live.v1.' + old);
+      previous = localStorage.getItem(KEY());
+      if (previous !== null) {
+        const d = JSON.parse(previous);
+        if (d?.history !== historyId || d.format !== 2 || !Array.isArray(d.r) ||
+            (d.L !== null && d.L?.r !== sig) ||
+            d.checksum !== Join.hex(JSON.stringify([historyId, d.L, d.r]))) throw Error('snapshot');
+        const loaded = new Join.Book(d.r);
+        if (loaded.r.length !== d.r.length) throw Error('duplicate receipt');
+        book = loaded;
+        L = d.L;
+      } else if (legacy !== null) {
+        A.toast?.('舊版存檔缺少完整的歷史識別，已保留原檔。這次使用新的存檔。');
+      }
+      readOnly = false;
+    } catch {
+      A.toast?.('無法核對地圖存檔，已停止寫入。請保留原檔並重新開啟。');
+    }
+  }
+
+  function save() {
+    try {
+      if (readOnly || localStorage.getItem(KEY()) !== previous) {
+        readOnly = true;
+        A.toast?.('存檔已變更或無法讀取，這次未儲存。請重新開啟地圖。');
+        return false;
+      }
+      // Keep the latest revision of every receipt. Limit only the UI list.
+      const r = book.r;
+      const checksum = Join.hex(JSON.stringify([historyId, L, r]));
+      const next = JSON.stringify({ format: 2, history: historyId, L, r, checksum });
+      localStorage.setItem(KEY(), next);
+      previous = next;
+      return true;
+    } catch {
+      A.toast?.('地圖紀錄未儲存。請檢查瀏覽器的儲存空間與權限後重試。');
+      return false;
+    }
+  }
+
+  const seats = new Map(),
     seat = (c, y) => {
       const k = c + ',' + y;
       if (!seats.has(k)) seats.set(k, J.seat(c, y));
@@ -41,7 +100,7 @@ window.Live = (() => {
     };
 
   /* ---------- 接上資料 ---------- */
-  async function load(raw) {
+  async function load(raw, origin = {}) {
     A = window.__map;
     try {
       const r = await fetch('relief.json');
@@ -52,19 +111,13 @@ window.Live = (() => {
     const T = window.HazTech;
     J = new Join.World((f) => raw[f], T.KEYS, Object.fromEntries(T.KEYS.map((k) => [k, T.NODES[k].name])));
     window.Succ?.load().catch(() => {});
-    // 換過規則的歷史和原本的不能混用：把規則檔的雜湊帶著走
     const n = window.RuleStore?.now();
-    sig = n ? Join.hex(Join.canon(n.set || {})).slice(0, 12) : 'base';
-    let d = null;
-    try {
-      d = JSON.parse(localStorage.getItem(KEY()));
-    } catch (e) {}
-    book = new Join.Book();
-    for (const x of d?.r || [])
-      try {
-        book.add(x);
-      } catch (e) {}
-    L = d?.L || null;
+    historyId = historyKey(n, origin);
+    // The character protocol caps r at 40 characters. Storage uses all 64.
+    sig = 'v2-' + historyId.slice(0, 32);
+    seats.clear();
+    face = null;
+    restore(n);
     paintAll();
     Shell.ready();
     window.Roadway?.warm();
@@ -278,14 +331,19 @@ window.Live = (() => {
         save();
       }
     } else if (m.op === 'receipt') {
+      const before = book.r.slice();
       try {
-        if (book.add(m.x)) {
-          save();
-          paintAll();
-        }
+        if (!book.add(m.x)) return { status: 'duplicate', receipt: { ...m.x } };
       } catch (e) {
-        if (!e.code) throw e; // 重送、版本倒退、內容不同：不收，簿子不變
+        if (!(e instanceof Join.Conflict)) throw e;
+        return { status: e.code };
       }
+      if (!save()) {
+        book.r = before;
+        return { status: 'unsaved' };
+      }
+      paintAll();
+      return { status: 'saved', receipt: { ...m.x } };
     } else if (m.op === 'map') {
       post({ op: 'pause' });
       cover(false);
