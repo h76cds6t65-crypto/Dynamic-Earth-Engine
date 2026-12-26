@@ -3,7 +3,7 @@
   "engineering": "dev/m1-i73",
   "code": "1c1cd50ee3a2d843c0accfb6b50623691aadb3ca",
   "producer": "d5020425084c96ce781e0c2480dbc6213c96308a",
-  "status": "SEA_RECOVERY_SET_READY_4_REPLAYS_2_CHECKPOINTS",
+  "status": "SEA_SIX_SAVED_RANGES_REPLAYED_FOUR_ONE_SECOND",
   "formal": "NOT_ADMITTED",
   "tick_ms": [
     1000,
@@ -33,8 +33,8 @@
   "parallel_replay_receipts": 3000,
   "serial": "PASS",
   "recovery": "Full snapshots of each saved history, verified I33 + I62 + I65 and embedded overlays. Sea recovery v1. Authenticate all packets. No earlier world or delta needed. No appending to archives.",
-  "dots": "Uniform, scheduled and prior Front independent-environment same-model replay PASS within saved scope. New Sea PENDING. Recheck private index and tags first.",
-  "next": "Check for new Sea results. Authenticate and replay one interrupted history at a time, L4 then A1. Never credit incomplete progress. Extend only a fully rederived copy under SEA.md. Investigate initial shear and mobility in physical bin 10 on matching support, without coefficient changes.",
+  "dots": "Uniform, scheduled and Front same-model replay PASS for stored ranges. Sea 23/23 remote readback and six restores, six same-model replays through stored heads per Dots 2026-12-24. Index checked 2026-12-26. No independent solver.",
+  "next": "Authenticate a fresh L4 copy and verify the full stored prefix before extending to 1000 ms per SEA.md. Repeat separately for A1. Preserve sealed histories. Check initial shear and mobility in physical bin 10 on matching support without coefficient changes.",
   "stagnation": "Integration 0 consecutive stalls. Old 3-round short-window route, unreachable fixed f4 seam, and no-return equilibrium strategy stopped. Repeated multi-world recovery interrupted, use separate processes for different worlds. Storage retries do not reset or add physics rounds.",
   "policy": "docs/UNIFIED_ENGINE_POLICY.md",
   "prompt": "VALID",
@@ -48,7 +48,7 @@
   "supply": "200 m3 per test + zero-supply rejection, prescribed head",
   "independent_physics": "NOT_RUN",
   "remaining": [
-    "Replay L4 and A1 saved prefixes from genesis. Complete one-second endpoints on verified copies. No cross-time comparison.",
+    "Verify fresh copies before extending L4 by 328 ms and A1 by 184 ms separately. No cross-time comparison.",
     "Free-surface AMR coarsening and subsequent evolution, disconnection, full three-resolution experiment and mixed f4 coverage",
     "Resolve native origin discrepancy under approval: water 50 ng, active 250 ng, opposite substrate difference",
     "Original one-second sediment gate <=10% with strict shrink for actual configuration, impulse and energy, E002–006, E013–018, M0, LC07, global geometry and camera, independent validation and approval"
@@ -203,7 +203,7 @@
     "notices": "THIRD_PARTY_NOTICES.md"
   },
   "uniform_history": "docs/history/I73.md",
-  "prior_handoff": "2c0d34eea710023deb2602d1d0569c92be5aa572",
+  "prior_handoff": "89fae36dfd150f7bab76b4ee0cfa79ed474c7889",
   "prior_amr_history": "docs/history/I73-AMR.md",
   "front": {
     "f1": {
@@ -466,42 +466,54 @@
         "records": 1001,
         "replay": "PASS",
         "moving_both_directions": "FAIL",
-        "residuals": "5 zero through saved endpoint"
+        "residuals": "5 zero through saved endpoint",
+        "producer_replay_at_archive": "PASS",
+        "external_scope_ms": 1000
       },
       "C2": {
         "ms": 1000,
         "records": 1001,
         "replay": "PASS",
         "moving_both_directions": "FAIL",
-        "residuals": "5 zero through saved endpoint"
+        "residuals": "5 zero through saved endpoint",
+        "producer_replay_at_archive": "PASS",
+        "external_scope_ms": 1000
       },
       "L1": {
         "ms": 1000,
         "records": 1001,
         "replay": "PASS",
         "moving_both_directions": "PASS",
-        "residuals": "5 zero through saved endpoint"
+        "residuals": "5 zero through saved endpoint",
+        "producer_replay_at_archive": "PASS",
+        "external_scope_ms": 1000
       },
       "L2": {
         "ms": 1000,
         "records": 1001,
         "replay": "PASS",
         "moving_both_directions": "PASS",
-        "residuals": "5 zero through saved endpoint"
+        "residuals": "5 zero through saved endpoint",
+        "producer_replay_at_archive": "PASS",
+        "external_scope_ms": 1000
       },
       "A1": {
         "ms": 816,
         "records": 835,
-        "replay": "PENDING",
+        "replay": "PASS",
         "moving_both_directions": "PASS",
-        "residuals": "5 zero through saved endpoint"
+        "residuals": "5 zero through saved endpoint",
+        "producer_replay_at_archive": "PENDING",
+        "external_scope_ms": 816
       },
       "L4": {
         "ms": 672,
         "records": 673,
-        "replay": "PENDING",
+        "replay": "PASS",
         "moving_both_directions": "PASS",
-        "residuals": "5 zero through saved endpoint"
+        "residuals": "5 zero through saved endpoint",
+        "producer_replay_at_archive": "PENDING",
+        "external_scope_ms": 672
       }
     },
     "native_active_coarse_minus_fine_ng": 250,
@@ -520,7 +532,26 @@
     "three_resolution": "NOT_RUN",
     "prescribed_gate_transfer": false,
     "formal": "NOT_ADMITTED",
-    "external_replay": "PENDING",
-    "independent_solver": "NOT_RUN"
+    "external_replay": "PASS_SAVED_RANGES_SAME_MODEL",
+    "independent_solver": "NOT_RUN",
+    "evidence": "Dots report checked against the backup index and public endpoints. Not rerun locally in this review."
+  },
+  "game_prototype": {
+    "name": "山河與人 v1",
+    "branch": "dev/shanhe-v1",
+    "commit": "6ce4816a99707d644c769f24f811b7bf55cdbc38",
+    "directory": "games/shanhe-v1",
+    "game_tree": "459d6fb18aa2945790c7b9b4525f575684d561ae",
+    "review": "REVIEW.md",
+    "results": "audit/results.json",
+    "status": "PROPOSED",
+    "public_files": 406,
+    "public_scope": "Sources, tests, stand-alone human.html and synthetic legacy diagnostic example. Full map private.",
+    "full_archive_restore": "VERIFIED_RESTORE",
+    "integrated_with_i73": false,
+    "legacy_frames_byte_match": 15,
+    "storage_probe": "FAIL_HISTORY_ID_AND_RECEIPT_RETENTION",
+    "ui_3d": "NOT_RUN",
+    "next": "Separate histories, persist idempotency and enforce visibility before read-only two-village water trial. No gameplay writeback."
   }
 }

@@ -1,5 +1,9 @@
 # Dynamic Earth Engine — recovery index
 
+**《山河與人》v1**　[遊戲原始碼](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/6ce4816a99707d644c769f24f811b7bf55cdbc38/games/shanhe-v1) · [《河谷一年》單檔版](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6ce4816a99707d644c769f24f811b7bf55cdbc38/games/shanhe-v1/page/human.html) · [整合審查](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6ce4816a99707d644c769f24f811b7bf55cdbc38/games/shanhe-v1/REVIEW.md) · [重現數據](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6ce4816a99707d644c769f24f811b7bf55cdbc38/games/shanhe-v1/audit/results.json)
+
+[下載公開版 ZIP](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/archive/6ce4816a99707d644c769f24f811b7bf55cdbc38.zip)，解壓後用瀏覽器開啟 `games/shanhe-v1/page/human.html`。完整地圖未公開，正式世界進度見下方交接文件。
+
 Start with [START_HERE.md](START_HERE.md), then [LATEST.json](LATEST.json) and [WORK_IN_PROGRESS.md](WORK_IN_PROGRESS.md). This branch is an index, not the runtime. Never infer progress by branch name or chat memory. The latest verified development commit is pinned in LATEST.json. Preserve previous pointer commits; update only after reading back and checking the new development commit and archive. Do not force-push or change main. If an interrupted work-in-progress is saved but not verified, keep its status separate from latest_verified.
 
 本分支記錄可核實的進度。請同讀 [CURRENT.md](CURRENT.md) 和[統一工程政策](docs/UNIFIED_ENGINE_POLICY.md)。
