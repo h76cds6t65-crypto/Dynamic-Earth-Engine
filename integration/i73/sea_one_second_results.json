@@ -1,0 +1,116 @@
+{
+  "A1": {
+    "added_ms": 184,
+    "controller": "i73-local-free-front-v1",
+    "elapsed_s": 461.95656023200013,
+    "end_ms": 1000,
+    "exact_residuals": {
+      "carbon_ng": 0,
+      "momentum_x_with_impulses": 0,
+      "momentum_y_with_impulses": 0,
+      "solid_kg": 0,
+      "water_with_pores_m3": 0
+    },
+    "external_through_ms": 816,
+    "factor": 1,
+    "final_cells": 186,
+    "final_epoch": 19,
+    "final_marine": 142,
+    "formal": "NOT_ADMITTED",
+    "full_chain": "PASS",
+    "full_energy": "NOT_RUN",
+    "independent_solver": "NOT_RUN",
+    "integrity": "PASS",
+    "last_remap": {
+      "cells": [
+        179,
+        186
+      ],
+      "ms": 850,
+      "quadrants": 4
+    },
+    "max_cfl": 0.0564737615449053,
+    "mode": "all_ranges",
+    "moving_both_directions": "PASS",
+    "moving_reversing_faces": {
+      "carbon_ng": 2,
+      "suspended_ng": 3,
+      "water_m3": 4
+    },
+    "one_second": true,
+    "production_seconds": 203.4635464960004,
+    "ranges": 66,
+    "remaps": 19,
+    "restore": "PASS_BYTE_EXACT",
+    "rows": 1020,
+    "same_model": true,
+    "seams": {
+      "coarse_slots": 1846,
+      "coarse_water_nonzero": 1836,
+      "fine_slots": 12396,
+      "fine_water_nonzero": 12396,
+      "mixed_slots": 3912,
+      "mixed_water_nonzero": 3912
+    },
+    "selection": {
+      "deferred_parent_windows": 1536,
+      "refined": 23,
+      "released": 0,
+      "retained_parent_windows": 6736,
+      "windows": 1000
+    },
+    "starting_archive_ms": 816,
+    "windows": 1000,
+    "workers": 3
+  },
+  "L4": {
+    "added_ms": 328,
+    "elapsed_s": 743.6719346460001,
+    "end_ms": 1000,
+    "exact_residuals": {
+      "carbon_ng": 0,
+      "momentum_x_with_impulses": 0,
+      "momentum_y_with_impulses": 0,
+      "solid_kg": 0,
+      "water_with_pores_m3": 0
+    },
+    "external_through_ms": 672,
+    "factor": 4,
+    "final_epoch": 0,
+    "formal": "NOT_ADMITTED",
+    "full_chain": "PASS",
+    "full_energy": "NOT_RUN",
+    "independent_solver": "NOT_RUN",
+    "integrity": "PASS",
+    "marine_cells": [
+      48,
+      325
+    ],
+    "max_cfl": 0.132678600242232,
+    "mode": "all_ranges",
+    "model": "i73-local-free-basin-v1",
+    "moving_both_directions": "PASS",
+    "moving_reversing_faces": {
+      "carbon_ng": 1,
+      "suspended_ng": 1,
+      "water_m3": 1
+    },
+    "one_second": true,
+    "production_seconds": 425.8484569709999,
+    "ranges": 64,
+    "restore": "PASS_BYTE_EXACT",
+    "rows": 1001,
+    "same_model": true,
+    "starting_archive_ms": 672,
+    "steps": 1000,
+    "workers": 3
+  },
+  "date": "2026-12-26",
+  "environment": "Python 3.13.5 / SQLite 3.46.1 / Node 22.16.0 / zstd 1.5.7",
+  "formal": "NOT_ADMITTED",
+  "independent_solver": "NOT_RUN",
+  "new_external_replay": "PENDING",
+  "original_sediment_gate_here": "NOT_RUN",
+  "runtime_source": "5d91c5e7d15caa66d915a619ae82fc1797a950cf",
+  "timing": "observational single runs, no performance claim"
+}

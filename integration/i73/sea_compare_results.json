@@ -1,0 +1,134 @@
+{
+  "absolute_net_differences_ng": [
+    "81461137752758",
+    "104836631730673"
+  ],
+  "common_bins_L1": {
+    "L1_A1": {
+      "final": {
+        "carbon_ng": "14064495230850",
+        "marine_m2": "5/2",
+        "solid_kg": "44630680793259/125000000000",
+        "surface_m3": "8427208131039459543101678801571798016874447894933/5159845003168984955852180727162470400000000000000",
+        "suspended_kg": "117624155362861/500000000000",
+        "water_m3": "3336834163411131154938295954007350902169787/2076918743413931051412198531688038400000000"
+      },
+      "initial": {
+        "carbon_ng": "0",
+        "marine_m2": "0",
+        "solid_kg": "0",
+        "surface_m3": "0",
+        "suspended_kg": "0",
+        "water_m3": "0"
+      }
+    },
+    "L1_L2": {
+      "final": {
+        "carbon_ng": "8620828071530",
+        "marine_m2": "0",
+        "solid_kg": "112229694522211/500000000000",
+        "surface_m3": "10105010618022732388452548371402002864174263753943/6879793337558646607802907636216627200000000000000",
+        "suspended_kg": "91331762911033/500000000000",
+        "water_m3": "249970520685111702994181598943034517002744612346308317/170141183460469231731687303715884105728000000000000000"
+      },
+      "initial": {
+        "carbon_ng": "0",
+        "marine_m2": "0",
+        "solid_kg": "0",
+        "surface_m3": "0",
+        "suspended_kg": "0",
+        "water_m3": "1/20000000000000"
+      }
+    },
+    "L2_L4": {
+      "final": {
+        "carbon_ng": "10718519538794",
+        "marine_m2": "27/16",
+        "solid_kg": "147267692282471/500000000000",
+        "surface_m3": "10457844132178670215474999032783169544773753/15746597299710037096716860129280000000000000",
+        "suspended_kg": "275052487843783/1000000000000",
+        "water_m3": "353502819856079040257582785522715362635933811881/544451787073501541541399371890829138329600000000"
+      },
+      "initial": {
+        "carbon_ng": "0",
+        "marine_m2": "0",
+        "solid_kg": "0",
+        "surface_m3": "0",
+        "suspended_kg": "0",
+        "water_m3": "0"
+      }
+    }
+  },
+  "formal": "NOT_ADMITTED",
+  "gap_over_abs_fine_percent": 41.82403956847231,
+  "independent_solver": "NOT_RUN",
+  "original_gate": "NOT_RUN",
+  "scope": "One-second diagnostics at equal physical support. The fixed 3 m2 cut is internal. Closed exterior. Neither I60 reset export nor a new acceptance gate.",
+  "strictly_smaller_difference": false,
+  "summaries": {
+    "A1": {
+      "cut_closure": "PASS",
+      "factor": 1,
+      "initial_cut_net": {
+        "carbon_ng": "8726663288806",
+        "solid_ng": "214983949145372",
+        "water_m3": "2024444810196841709809/144115188075855872000"
+      },
+      "marine_m2": "39/2",
+      "storage_minus_net": {
+        "carbon_ng": "0",
+        "solid_ng": "0",
+        "water_m3": "0"
+      },
+      "wet_and_stage_at_both_endpoints": "PASS"
+    },
+    "L1": {
+      "cut_closure": "PASS",
+      "factor": 1,
+      "initial_cut_net": {
+        "carbon_ng": "2359762728893",
+        "solid_ng": "64363412010144",
+        "water_m3": "245140104081570574967/18014398509481984000"
+      },
+      "marine_m2": "22",
+      "storage_minus_net": {
+        "carbon_ng": "0",
+        "solid_ng": "0",
+        "water_m3": "0"
+      },
+      "wet_and_stage_at_both_endpoints": "PASS"
+    },
+    "L2": {
+      "cut_closure": "PASS",
+      "factor": 2,
+      "initial_cut_net": {
+        "carbon_ng": "5625759323152",
+        "solid_ng": "145824549762902",
+        "water_m3": "1008774294964114688429/72057594037927936000"
+      },
+      "marine_m2": "22",
+      "storage_minus_net": {
+        "carbon_ng": "0",
+        "solid_ng": "0",
+        "water_m3": "0"
+      },
+      "wet_and_stage_at_both_endpoints": "PASS"
+    },
+    "L4": {
+      "cut_closure": "PASS",
+      "factor": 4,
+      "initial_cut_net": {
+        "carbon_ng": "9670698228511",
+        "solid_ng": "250661181493575",
+        "water_m3": "203423612271704056251/14411518807585587200"
+      },
+      "marine_m2": "325/16",
+      "storage_minus_net": {
+        "carbon_ng": "0",
+        "solid_ng": "0",
+        "water_m3": "0"
+      },
+      "wet_and_stage_at_both_endpoints": "PASS"
+    }
+  }
+}
