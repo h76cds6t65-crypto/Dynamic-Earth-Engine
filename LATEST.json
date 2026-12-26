@@ -203,7 +203,7 @@
     "notices": "THIRD_PARTY_NOTICES.md"
   },
   "uniform_history": "docs/history/I73.md",
-  "prior_handoff": "5e0ddcd44a4eb886e5a730e9e950c15d73055b0d",
+  "prior_handoff": "f94447942b2cb89f25a3e3d6fc09667b8b435f7f",
   "prior_amr_history": "docs/history/I73-AMR.md",
   "front": {
     "f1": {
@@ -594,10 +594,10 @@
     ],
     "public_game": "Permitted sources, tests, documentation, synthetic fixtures and standalone game only. Full map private.",
     "formal_writeback_authorized": false,
-    "edition": 2,
+    "edition": 3,
     "full_chapter_count": 21,
     "read": "Read the full authorized guide at the same revision as its index, including every chapter and the final instruction. This public policy is a summary. Report missing material or mismatches. Refresh operational status from verified handoff and code.",
-    "full_guide_bytes": 31016,
-    "full_guide_sha256": "a4b7add8342fe33bf384481794e6a9656968aa0abcfa599f4e0f740fc4aa3664"
+    "full_guide_bytes": 34562,
+    "full_guide_sha256": "44e2ab6792ba2927907e54ecf4ac38f170f32d96044f6e25e782371625b75aa7"
   }
 }

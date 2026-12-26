@@ -4,7 +4,7 @@
 
 ## 開發接續提示詞
 
-**先讀完整總指引，再用交接定位進度。** 公開政策為摘要。依專案擁有者提供的私人索引，在同一提交讀取完整總指引，核對版本、摘要、章節順序及末行。現行版為 2026-12-26 第二版，第一至二十一章及最終執行指令均須讀取。若讀取不全，標記「全文未核實」並列出缺口，繼續能獨立核實的工作。保留原始物理、驗收、權限和歷史證據。
+**先讀完整總指引，再用交接定位進度。** 公開政策為摘要。依專案擁有者提供的私人索引，在同一提交讀取完整總指引，核對版本、摘要、章節順序及末行。現行版為 2026-12-26 第三版，第一至二十一章及最終執行指令均須讀取。若讀取不全，標記「全文未核實」並列出缺口，繼續能獨立核實的工作。保留原始物理、驗收、權限和歷史證據。
 
 > 大肥龍，繼續 Dynamic-Earth-Engine。先依私人索引讀完長期總指引全部章節與最終執行指令，核對版本並說明是否完整。再讀 https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/handoff 的 START_HERE.md、LATEST.json、WORK_IN_PROGRESS.md、CURRENT.md 和 docs/UNIFIED_ENGINE_POLICY.md。核對最新開發提交、私人備份和重播證據，按已驗證的進度接續。依完整總指引和公開政策第 16 節，以 M1 為主線，每個實作輪也修改並測試《山河與人》。分開驗收，保留可單獨玩的《河谷一年》，完整地圖只留在私人備份。按原制度保存、上傳、讀回、更新交接，回報兩邊的成果、阻礙和下一步。
 
@@ -37,7 +37,7 @@
 
 以 CURRENT、LATEST 的 sea 欄及 WORK_IN_PROGRESS 為現行路線。凍結版本以實際提交和驗證證據為準。資料恢復後再看公開開發分支新增的唯讀逐格收支工具。新工具不修改舊封存。
 
-[海盆與收支報告](docs/history/I73-SEA.md) · [實測資料](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/51a75c8bbf600fa6de01e0f66cd7cce5c849623a/integration/i73/sea_results.json) · [封存工具與操作](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md) · [上一份交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/5e0ddcd44a4eb886e5a730e9e950c15d73055b0d) · [Front 歷史](docs/history/I73-FRONT.md) · [統一政策](docs/UNIFIED_ENGINE_POLICY.md)
+[海盆與收支報告](docs/history/I73-SEA.md) · [實測資料](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/51a75c8bbf600fa6de01e0f66cd7cce5c849623a/integration/i73/sea_results.json) · [封存工具與操作](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md) · [上一份交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/f94447942b2cb89f25a3e3d6fc09667b8b435f7f) · [Front 歷史](docs/history/I73-FRONT.md) · [統一政策](docs/UNIFIED_ENGINE_POLICY.md)
 
 [上次完整 Front 交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/d853dd61fc518c29a22bbce3c41285abc19e00a7) · [預排 AMR](docs/history/I73-AMR.md) · [均勻格](docs/history/I73.md) · [歷史索引](docs/history/pre-I73/) · [部署和地形接口](docs/DEPLOYMENT_AND_TERRAIN.md)。
 

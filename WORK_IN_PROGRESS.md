@@ -1,6 +1,6 @@
 # I73 Sea｜分庫恢復，繼續自由海岸與共同核心
 
-2026-12-26 更新交接，2026-12-22 的物理結果不變。M1 NOT_ADMITTED。[海盆與收支報告](docs/history/I73-SEA.md) · [實測資料](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/51a75c8bbf600fa6de01e0f66cd7cce5c849623a/integration/i73/sea_results.json) · [封存工具與操作](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md) · [上一份交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/5e0ddcd44a4eb886e5a730e9e950c15d73055b0d) · [Front 歷史](docs/history/I73-FRONT.md) · [統一政策](docs/UNIFIED_ENGINE_POLICY.md)
+2026-12-26 更新交接，2026-12-22 的物理結果不變。M1 NOT_ADMITTED。[海盆與收支報告](docs/history/I73-SEA.md) · [實測資料](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/51a75c8bbf600fa6de01e0f66cd7cce5c849623a/integration/i73/sea_results.json) · [封存工具與操作](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md) · [上一份交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/f94447942b2cb89f25a3e3d6fc09667b8b435f7f) · [Front 歷史](docs/history/I73-FRONT.md) · [統一政策](docs/UNIFIED_ENGINE_POLICY.md)
 
 ## 下個實作輪
 
