@@ -36,7 +36,7 @@ def stencil(model, f):
     return cells,edges
 
 
-def settle(keys, cells, edges, old, new, r):
+def settle(keys, cells, edges, old, new, r, observe=None):
     """Outward water positive. Sum the two native sided impulses, never double charge."""
     sums = Counter()
     paid = {i: [q(v) for v in old['stocks'][i][:3]] for i in cells}
@@ -83,10 +83,13 @@ def settle(keys, cells, edges, old, new, r):
             sums['closing',k]+=after[k]
     for k in (1,2):
         need(sum(sums[t,k] for t in TERMS)==sums['change',k],'aggregate impulse')
+    if observe is not None:
+        # Immutable pre-drag stocks after rain and paid faces, before pore exchange.
+        observe(tuple((i,*paid[i],q(r['friction'][i][0])) for i in sorted(cells)))
     return sums
 
 
-def scan(base,directory,pin,f):
+def scan(base,directory,pin,f,observe=None):
     path,w = bound(directory,pin)
     model = LocalBasin(base/'root',f)
     need(w['steps']==1000 and w['model']==LOCAL and w['factor']==f
@@ -109,7 +112,7 @@ def scan(base,directory,pin,f):
                 tr=e['receipt']['transport']
                 need(e['kind']=='advance' and e['request']['dt_ns']==MS and
                      seq==len(rows)+1 and not tr['reset'],'contiguous paid history')
-                rows.append(settle(model.keys,cells,edges,old,s['core'],tr))
+                rows.append(settle(model.keys,cells,edges,old,s['core'],tr,observe))
             last,old=h,s['core']
     need(len(rows)==1000 and [1000,0,10**9,last]==w['head'] and
          bound(directory,pin)==(path,w),'history changed')
