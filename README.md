@@ -1,8 +1,12 @@
 # Dynamic Earth Engine — recovery index
 
-**《山河與人》v1**　[遊戲原始碼](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/6ce4816a99707d644c769f24f811b7bf55cdbc38/games/shanhe-v1) · [《河谷一年》單檔版](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6ce4816a99707d644c769f24f811b7bf55cdbc38/games/shanhe-v1/page/human.html) · [整合審查](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6ce4816a99707d644c769f24f811b7bf55cdbc38/games/shanhe-v1/REVIEW.md) · [重現數據](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6ce4816a99707d644c769f24f811b7bf55cdbc38/games/shanhe-v1/audit/results.json)
+[開發接續入口](START_HERE.md) · [統一指引摘要](docs/UNIFIED_ENGINE_POLICY.md) · [工作進度](WORK_IN_PROGRESS.md)
 
-[下載公開版 ZIP](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/archive/6ce4816a99707d644c769f24f811b7bf55cdbc38.zip)，解壓後用瀏覽器開啟 `games/shanhe-v1/page/human.html`。完整地圖未公開，正式世界進度見下方交接文件。
+接續時先核對擁有者提供的完整總指引，現行版共二十一章，含最終執行指令。一般進度以最新交接和可重現的結果為準。
+
+**《山河與人》v1**　[遊戲原始碼](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/c678409d44b07c012d534bd4debdb78ed7e469eb/games/shanhe-v1) · [《河谷一年》單檔版](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/c678409d44b07c012d534bd4debdb78ed7e469eb/games/shanhe-v1/page/human.html) · [整合審查](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/c678409d44b07c012d534bd4debdb78ed7e469eb/games/shanhe-v1/REVIEW.md) · [重現數據](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/c678409d44b07c012d534bd4debdb78ed7e469eb/games/shanhe-v1/audit/results.json)
+
+[下載公開版 ZIP](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/archive/c678409d44b07c012d534bd4debdb78ed7e469eb.zip)，解壓後用瀏覽器開啟 `games/shanhe-v1/page/human.html`。完整地圖未公開，正式世界進度見下方交接文件。
 
 Start with [START_HERE.md](START_HERE.md), then [LATEST.json](LATEST.json) and [WORK_IN_PROGRESS.md](WORK_IN_PROGRESS.md). This branch is an index, not the runtime. Never infer progress by branch name or chat memory. The latest verified development commit is pinned in LATEST.json. Preserve previous pointer commits; update only after reading back and checking the new development commit and archive. Do not force-push or change main. If an interrupted work-in-progress is saved but not verified, keep its status separate from latest_verified.
 

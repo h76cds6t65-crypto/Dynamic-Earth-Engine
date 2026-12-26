@@ -1,7 +1,7 @@
 {
   "phase": "M1-I73",
   "engineering": "dev/m1-i73",
-  "code": "1c1cd50ee3a2d843c0accfb6b50623691aadb3ca",
+  "code": "51a75c8bbf600fa6de01e0f66cd7cce5c849623a",
   "producer": "d5020425084c96ce781e0c2480dbc6213c96308a",
   "status": "SEA_SIX_SAVED_RANGES_REPLAYED_FOUR_ONE_SECOND",
   "formal": "NOT_ADMITTED",
@@ -34,7 +34,7 @@
   "serial": "PASS",
   "recovery": "Full snapshots of each saved history, verified I33 + I62 + I65 and embedded overlays. Sea recovery v1. Authenticate all packets. No earlier world or delta needed. No appending to archives.",
   "dots": "Uniform, scheduled and Front same-model replay PASS for stored ranges. Sea 23/23 remote readback and six restores, six same-model replays through stored heads per Dots 2026-12-24. Index checked 2026-12-26. No independent solver.",
-  "next": "Authenticate a fresh L4 copy and verify the full stored prefix before extending to 1000 ms per SEA.md. Repeat separately for A1. Preserve sealed histories. Check initial shear and mobility in physical bin 10 on matching support without coefficient changes.",
+  "next": "Continue L4 only on fresh copies with in-process rederivation per SEA.md. Then A1 separately. Compare directed boundary flows, momentum and bed/friction impulse in bin 10 over the first 500 ms, then close the full 1 s. Preserve prior evidence and coefficients.",
   "stagnation": "Integration 0 consecutive stalls. Old 3-round short-window route, unreachable fixed f4 seam, and no-return equilibrium strategy stopped. Repeated multi-world recovery interrupted, use separate processes for different worlds. Storage retries do not reset or add physics rounds.",
   "policy": "docs/UNIFIED_ENGINE_POLICY.md",
   "prompt": "VALID",
@@ -203,7 +203,7 @@
     "notices": "THIRD_PARTY_NOTICES.md"
   },
   "uniform_history": "docs/history/I73.md",
-  "prior_handoff": "e499a805d1e55467e157523afe0fae24b2dbe373",
+  "prior_handoff": "5e0ddcd44a4eb886e5a730e9e950c15d73055b0d",
   "prior_amr_history": "docs/history/I73-AMR.md",
   "front": {
     "f1": {
@@ -534,25 +534,51 @@
     "formal": "NOT_ADMITTED",
     "external_replay": "PASS_SAVED_RANGES_SAME_MODEL",
     "independent_solver": "NOT_RUN",
-    "evidence": "Dots report checked against the backup index and public endpoints. Not rerun locally in this review."
+    "evidence": "Verified 23 packet hashes, 3 dependencies, 6 restored copies. Dots same-model external replay through stored ranges. No new production or independent solver.",
+    "local_L4_replay": "PASS_TO_672_MS",
+    "opening_check": {
+      "date": "2026-12-26",
+      "report": "integration/i73/SEA_OPENING.md",
+      "data": "integration/i73/sea_opening_results.json",
+      "scope": "L2 minus L1, bin 10, 1000 ms, saved data only",
+      "matched_local_requests": 1898,
+      "native_cell_windows": 5000,
+      "net_delta_ng": 78462883086392,
+      "tests_passed": 12
+    },
+    "local_L4_check": {
+      "environment": "Python 3.13.5, SQLite 3.46.1, Node v22.16.0, zstd 1.5.7",
+      "rows": 673,
+      "covered_ms": 672,
+      "full_chain": "PASS",
+      "integrity": "PASS",
+      "inventory_matches": true,
+      "sealed_bytes_unchanged": true,
+      "advanced_ms": 0,
+      "initial_runtime_mismatch": "Node v24 refused before replay"
+    }
   },
   "game_prototype": {
     "name": "山河與人 v1",
     "branch": "dev/shanhe-v1",
-    "commit": "6ce4816a99707d644c769f24f811b7bf55cdbc38",
+    "commit": "c678409d44b07c012d534bd4debdb78ed7e469eb",
     "directory": "games/shanhe-v1",
-    "game_tree": "459d6fb18aa2945790c7b9b4525f575684d561ae",
+    "game_tree": "3caeeb082291bdb5b6948f5b9eac0988243c2910",
     "review": "REVIEW.md",
     "results": "audit/results.json",
     "status": "PROPOSED",
-    "public_files": 406,
+    "public_files": 410,
     "public_scope": "Sources, tests, stand-alone human.html and synthetic legacy diagnostic example. Full map private.",
     "full_archive_restore": "VERIFIED_RESTORE",
     "integrated_with_i73": false,
     "legacy_frames_byte_match": 15,
-    "storage_probe": "FAIL_HISTORY_ID_AND_RECEIPT_RETENTION",
+    "storage_probe": "PASS_MAP_STORAGE_V2",
     "ui_3d": "NOT_RUN",
-    "next": "Separate histories, persist idempotency and enforce visibility before read-only two-village water trial. No gameplay writeback."
+    "next": "Enforce role and arrival time before delivery, test reconnect and cache. Then L1 read-only and two villages, no formal writes.",
+    "review_baseline": "6ce4816a99707d644c769f24f811b7bf55cdbc38",
+    "storage_results": "audit/storage_results.json",
+    "browser_smoke": "PASS_CHROMIUM_131_NO_WEBGL",
+    "role_filter": "PENDING"
   },
   "development_prompt": {
     "date": "2026-12-26",
@@ -567,6 +593,11 @@
       "changing mesh and civilisation integration"
     ],
     "public_game": "Permitted sources, tests, documentation, synthetic fixtures and standalone game only. Full map private.",
-    "formal_writeback_authorized": false
+    "formal_writeback_authorized": false,
+    "edition": 2,
+    "full_chapter_count": 21,
+    "read": "Read the full authorized guide at the same revision as its index, including every chapter and the final instruction. This public policy is a summary. Report missing material or mismatches. Refresh operational status from verified handoff and code.",
+    "full_guide_bytes": 31016,
+    "full_guide_sha256": "a4b7add8342fe33bf384481794e6a9656968aa0abcfa599f4e0f740fc4aa3664"
   }
 }
