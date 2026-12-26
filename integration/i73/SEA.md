@@ -65,3 +65,7 @@ A transfer marked `i73-sea-recovery-v1` carries four complete one-second histori
 The offline set verifier accepts `--only L4` (or another single code) with a fresh output path. This runs the physical replay from that model's genesis through every committed event and compares the accounting with the pinned report. It cannot certify the full set. In recovery mode only L1 and L2 enter the one-second transect comparison. The all-grid and admission gates stay open. Preserve previous failures and compare the authenticated manifest pin out of band. Never infer the verification of one world from another.
 
 After repeated interruption, stop launching both recoveries together. First retain and independently replay the delivered snapshots. To continue later, work on a new disposable copy of a verified database without the reconstructed writer and retain its original head externally. The existing paired or range command must still rederive all pins before writing. Leave the archived snapshot unchanged. No persistent shortcut or change to the trust model is authorized.
+
+### Bin 10 opening-state diagnostic
+
+See [the one-second L1/L2 comparison](SEA_OPENING.md) for the split of active inventory, shear, and marine masks. These are read-only diagnostics. Use `make test-sea-opening` and `make -s sea-opening` with the authenticated inputs and original runtime.

@@ -1,0 +1,80 @@
+{
+  "L1": {
+    "deposition_ng": 424757507695,
+    "dry_return_ng": 0,
+    "erosion_ng": 64091197060406,
+    "exact_demand_matches": 373,
+    "first_positive_start_ms": 74,
+    "native_cell_windows": 1000,
+    "net_ng": 63666439552711,
+    "nonmarine_m2_s": 0.373,
+    "peak_native_request": {
+      "active_kg": 266.666666666666,
+      "cell_index": 4,
+      "depth_m": 1.099842608795977,
+      "requested_kg": 0.4942897570510419,
+      "shear_Pa": 11.393845338178076,
+      "specific_discharge_m2_s": [
+        -0.21460037631607,
+        1.50808728697206
+      ],
+      "start_ms": 372
+    },
+    "positive_m2_s": 0.299,
+    "requested_kg": 64.09119706040684,
+    "threshold_Pa": 0.5827140000000001
+  },
+  "L2": {
+    "deposition_ng": 971366143312,
+    "dry_return_ng": 0,
+    "erosion_ng": 143100688782415,
+    "exact_demand_matches": 1525,
+    "first_positive_start_ms": 35,
+    "native_cell_windows": 4000,
+    "net_ng": 142129322639103,
+    "nonmarine_m2_s": 0.38125,
+    "peak_native_request": {
+      "active_kg": 66.666666666666,
+      "cell_index": 20,
+      "depth_m": 0.9513265055602012,
+      "requested_kg": 0.3173998309897279,
+      "shear_Pa": 28.39196530980284,
+      "specific_discharge_m2_s": [
+        -0.122267258991692,
+        2.026525491165292
+      ],
+      "start_ms": 374
+    },
+    "positive_m2_s": 0.31275,
+    "requested_kg": 143.10068878241705,
+    "threshold_Pa": 0.5827140000000001
+  },
+  "bin_index": 10,
+  "change": {
+    "binary64_product_residual_kg": 3.2740451408373153e-17,
+    "closure_kg": 0,
+    "deposition_ng": 546608635617,
+    "dry_return_ng": 0,
+    "erosion_ng": 79009491722009,
+    "joint_area_time_m2_s": {
+      "L2_only": 0.00825,
+      "both": 0.373,
+      "neither": 0.61875
+    },
+    "net_ng": 78462883086392,
+    "quarter_second_deltas_kg": [
+      27.308251561889854,
+      51.70124016012035,
+      0.0,
+      0.0
+    ],
+    "request_delta_kg": 79.0094917220102,
+    "shared_active_mass_term_kg": -7.50156671560629e-13,
+    "shared_depth_term_kg": 14.606902921834719,
+    "shared_discharge_term_kg": 58.30625691627582,
+    "shared_shear_response_term_kg": 72.91315983811054,
+    "unmatched_mask_kg": 6.096331883900411
+  },
+  "formal": "NOT_ADMITTED",
+  "scope": "Opening local source over a fixed square metre, L2 minus L1. No solver replay."
+}

@@ -150,3 +150,11 @@ test-sea-sources: inputs
 sea-sources: inputs
 	@test -n "$(SEA_MANIFEST)" && test -n "$(TRUSTED)" && test -d "$(M1_ROOT)/../L1/world"
 	@$(PYTHON) $(AMR)/sea_sources.py "$(M1_ROOT)/.." "$(SEA_MANIFEST)" "$(TRUSTED)"
+
+# Isolated read-only check. Does not produce, append to, or qualify a world.
+.PHONY: test-sea-opening sea-opening
+test-sea-opening: inputs
+	@$(PYTHON) $(AMR)/test_sea_opening.py
+sea-opening: inputs
+	@test -n "$(SEA_MANIFEST)" && test -n "$(TRUSTED)" && test -d "$(M1_ROOT)/../L2/world"
+	@$(PYTHON) $(AMR)/sea_opening.py "$(M1_ROOT)/.." "$(SEA_MANIFEST)" "$(TRUSTED)"
