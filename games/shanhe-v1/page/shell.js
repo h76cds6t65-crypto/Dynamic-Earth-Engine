@@ -1489,6 +1489,8 @@ window.Shell = (() => {
               setTimeout(() => person({ c, r: 1 + Math.floor(Math.random() * 4), y }), 200);
             }),
             btn('帶我走一遍', () => (unveil(), A.guideOpen())),
+            document.querySelector('meta[name="dee-water-view"]') &&
+              btn('河谷水情簿', () => window.open('river.html', '_blank', 'noopener,noreferrer')),
             btn('只看地圖', unveil),
           ].filter(Boolean),
         );

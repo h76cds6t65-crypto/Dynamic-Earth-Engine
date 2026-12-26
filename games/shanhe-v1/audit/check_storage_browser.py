@@ -23,7 +23,7 @@ def smoke(chromium, private=None):
         if url.hostname != 'local.test':
             return route.abort()
         name = unquote(url.path.lstrip('/'))
-        root = PUBLIC if name in ('live.js','human.html') or not private else private
+        root = PUBLIC if name in ('live.js','human.html','shell.css') or not private else private
         path = (root / name).resolve()
         if not path.is_relative_to(root) or not path.is_file():
             return route.fulfill(status=404,body='file missing')

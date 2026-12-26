@@ -1,0 +1,105 @@
+"""Offline desktop test for the read-only water map. No server or real credentials."""
+import argparse
+import json
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+ROOT=Path(__file__).resolve().parents[1]
+def check(chromium, frames=None, screenshot=None):
+    with sync_playwright() as play:
+        browser=play.chromium.launch(executable_path=chromium,
+                args=['--disable-background-networking','--disable-gpu','--disable-webgl'])
+        try:
+            ctx=browser.new_context(viewport={'width':1280,'height':890}, service_workers='block')
+            errors,network=[],[]
+            def block(route):
+                network.append(route.request.resource_type)
+                route.abort()
+            ctx.route('https://**/*',block)
+            ctx.route('http://**/*',block)
+            page=ctx.new_page()
+            page.set_default_timeout(10000)
+            page.on('pageerror',lambda error:errors.append(str(error)))
+            page.goto((ROOT/'page/river.html').as_uri())
+            ui=lambda sel:page.locator('#'+sel)
+            cells=page.locator('#map g')
+            assert cells.count()==25
+            before=ui('facts').inner_text()
+            page.get_by_role('button',name='漲水').click()
+            assert ui('facts').inner_text()!=before
+            cells.nth(10).focus()
+            page.keyboard.press('Enter')
+            assert ui('title').inner_text().endswith('10')
+            page.keyboard.press('ArrowRight')
+            assert ui('title').inner_text().endswith('11')
+            cells.nth(12).click()
+            assert ui('title').inner_text().endswith('12')
+            if screenshot:
+                page.screenshot(path=screenshot,full_page=True)
+            ui('plus').click()
+            box=ui('map').bounding_box()
+            x,y=box['x']+box['width']*.5,box['y']+box['height']*.5
+            old=ui('map').get_attribute('viewBox')
+            page.mouse.move(x,y)
+            page.mouse.down()
+            page.mouse.move(x+48,y-50,steps=6)
+            page.mouse.up()
+            assert old!=ui('map').get_attribute('viewBox')
+            ui('home').click()
+            assert ui('map').get_attribute('viewBox')=='0 0 500 500'
+            for width,height in [(1024,768),(1440,900),(1280,890)]:
+                page.set_viewport_size(dict(width=width,height=height))
+                assert page.evaluate("()=>document.documentElement.scrollWidth<=innerWidth")
+                assert cells.count()==25
+                rect=ui('map').bounding_box()
+                page.mouse.move(rect['x']+110,rect['y']+110)
+                page.mouse.wheel(0,-150)
+                page.wait_for_function("()=>document.querySelector('#map').viewBox.baseVal.width<500")
+                ui('home').click()
+            result={'chromium':browser.version,'synthetic':'PASS','private_views':0}
+            if frames:
+                for name,count in [('L1-397',25),('L1-423',25),('L2-397',100),
+                                   ('L2-423',100),('visible-397',3),('visible-423',3)]:
+                    path=frames/(name+'.json')
+                    data=json.loads(path.read_bytes())
+                    ui('file').set_input_files(path)
+                    page.wait_for_function("s=>document.querySelector('#origin').innerText.includes(s)||document.querySelector('#origin').textContent.includes(s)",arg=data['view_sha256'])
+                    assert cells.count()==count
+                    assert page.locator('#map g').evaluate_all('(a)=>a.map(g=>+g.dataset.id)')==[c['id'] for c in data['cells']]
+                    assert ui('flows').locator('li').count()==(1 if count==3 else 2)
+                    assert page.evaluate('()=>localStorage.length+sessionStorage.length')==0
+                    if name.startswith('L2'):
+                        page.locator('[data-id="71"]').click()
+                        assert ('流向 72' if name.endswith('397') else '來自 72') in ui('flows').inner_text()
+                    assert page.evaluate("()=>view.view_sha256")==data['view_sha256']
+                    result['private_views']+=1
+                for field,val in [('private_history',[]),
+                                  ('cells',[{**data['cells'][0],'future':True},*data['cells'][1:]]),
+                                  ('faces',[{**data['faces'][0],'hidden':0},*data['faces'][1:]]),
+                                  ('generation',1),('tick_ns',1),('world','L4'),('n',10),
+                                  ('faces',[{'id':0,'a':0,'b':6,'m3_s':1}]),('cells',[]),
+                                  ('cells',[{**data['cells'][0],'depth_m':90},*data['cells'][1:]])]:
+                    bad={**data,field:val}
+                    ui('error').evaluate('(el)=>el.textContent=""')
+                    ui('file').set_input_files(dict(name='bad.json',mimeType='application/json',
+                                                  buffer=json.dumps(bad).encode()))
+                    ui('error').wait_for(state='visible')
+                    assert '合成示例' in ui('source').inner_text()
+                page.reload()
+                assert '合成示例' in ui('source').inner_text()
+                assert data['view_sha256'] not in page.content()
+                result['invalid_rejected']=10
+            assert not errors and not network,(errors,network)
+            return result
+        finally:
+            browser.close()
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('--chromium',type=Path,required=True)
+    p.add_argument('--frames',type=Path)
+    p.add_argument('--screenshot',type=Path)
+    a=p.parse_args()
+    if not __debug__:
+        p.error('Assertions required')
+    print(json.dumps(check(a.chromium,a.frames,a.screenshot),indent=2))

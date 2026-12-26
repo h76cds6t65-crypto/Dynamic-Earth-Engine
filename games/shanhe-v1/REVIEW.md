@@ -1,6 +1,6 @@
 # 《山河與人》v1 與世界引擎的整合審查
 
-> 後續更新已修復下列兩項地圖存檔問題，詳見[修正與回歸證據](audit/STORAGE.md)。本頁保留初版失敗紀錄。角色可讀資訊和 I73 接入仍待驗證。
+> 後續更新已修復下列兩項地圖存檔問題，詳見[修正與回歸證據](audit/STORAGE.md)。本頁保留初版失敗紀錄。後續[電腦版水情試驗](audit/RIVER.md)已能在引擎端篩選並讀取 L1、L2 的單次觀測。既有歷史模式的知情權限、線上驗證及正式寫入仍待處理。
 
 2026-12-26 ｜ [原型基線](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/ae87b747f70784c3163d6d3c798a41d0ff1bc172) · [測試結果](audit/results.json) · [重現方法](audit/README.md) · [工程進度](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/handoff/CURRENT.md)
 
