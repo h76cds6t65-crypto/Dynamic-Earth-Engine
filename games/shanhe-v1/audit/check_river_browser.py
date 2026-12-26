@@ -73,6 +73,32 @@ def check(chromium, frames=None, screenshot=None):
                         assert ('流向 72' if name.endswith('397') else '來自 72') in ui('flows').inner_text()
                     assert page.evaluate("()=>view.view_sha256")==data['view_sha256']
                     result['private_views']+=1
+                # Same observation tick, real filtered data, simulated delivery times.
+                # Replacement must discard old faces, selected cells and provenance.
+                for name,ids in [('resident-before',[10]),('resident-after',[10,11]),
+                                 ('resident-before',[10])]:
+                    path=frames/(name+'.json')
+                    observed=json.loads(path.read_bytes())
+                    ui('file').set_input_files(path)
+                    page.wait_for_function("s=>document.querySelector('#origin').textContent.includes(s)",
+                                           arg=observed['view_sha256'])
+                    assert '397 ms' in ui('steps').inner_text()
+                    assert cells.evaluate_all('(a)=>a.map(g=>+g.dataset.id)')==ids
+                    assert ui('flows').locator('li').count()==len(ids)-1
+                    if len(ids)==2:
+                        cells.nth(1).click()
+                        assert ui('title').inner_text().endswith('11')
+                        larger=observed['view_sha256']
+                    else:
+                        assert ui('title').inner_text().endswith('10')
+                assert larger not in page.content()
+                page.keyboard.press('Escape')
+                assert '合成示例' in ui('source').inner_text()
+                assert observed['view_sha256'] not in page.content()
+                assert page.evaluate("()=>document.activeElement.id==='choose'")
+                assert page.evaluate('()=>localStorage.length+sessionStorage.length')==0
+                result['delivery_and_replacement']='PASS'
+                result['private_views']+=2
                 for field,val in [('private_history',[]),
                                   ('cells',[{**data['cells'][0],'future':True},*data['cells'][1:]]),
                                   ('faces',[{**data['faces'][0],'hidden':0},*data['faces'][1:]]),

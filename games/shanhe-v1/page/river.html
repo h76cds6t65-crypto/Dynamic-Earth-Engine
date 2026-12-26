@@ -105,6 +105,8 @@ function scale(z){
 }
 function show(v){
  view=v;drag=null;moved=false;zoom=1;dx=dy=0;move(); const demo=v.world==='DEMO';
+ $('demo').textContent=demo?'合成示例':'清除觀測（Esc）';
+ $('origin').parentElement.open=false;
  $('error').textContent='';$('source').textContent=demo?'合成示例 · 非引擎資料':v.world+' · 本機檔案 · 唯讀';
  $('stamp').textContent='5 × 5 m　'+v.cells.length+' 格可見';
  $('steps').replaceChildren();
@@ -113,7 +115,7 @@ function show(v){
   b.onclick=()=>{++ticket;show(sample(i))};$('steps').append(b);
  }else $('steps').textContent='事件 '+v.seq+'　'+v.tick_ns/1e6+' ms';
  $('origin').textContent=demo?'手製示例，只供操作測試。':v.model+' · 網格世代 0 · '+v.tick_ns+' ns · 已核對投影摘要 '+v.view_sha256;
- $('note').textContent=demo?'這三種水位只供練習讀圖。':'此圖只呈現單次觀測。程式檢查欄位、座標與摘要，檔案來源須由操作者另行核對。';
+ $('note').textContent=demo?'這三種水位只供練習讀圖。':'顯示的是觀測時刻。新消息可能晚到，重讀時只保留本次可見的範圍。來源須由操作者核對。按 Esc 清除畫面。';
  map.innerHTML='<defs><pattern id="missing" patternUnits="userSpaceOnUse" width="12" height="12"><path d="M0 12L12 0" stroke="#bdc4b5"/></pattern></defs><rect width="500" height="500" fill="url(#missing)"/>';
  const s=500/v.n;
  for(const c of v.cells){
@@ -147,7 +149,15 @@ map.onpointermove=e=>{
  dx=drag[2]-x*k;dy=drag[3]-y*k;move();
 };
 map.onpointerup=map.onpointercancel=()=>{drag=null};
-$('demo').onclick=()=>{++ticket;show(sample(0))};
+function clearView(){
+ ++ticket;
+ $('file').value='';
+ show(sample(0));
+}
+$('demo').onclick=clearView;
+window.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){clearView();$('choose').focus()}
+});
 $('choose').onclick=()=>{$('file').click()};
 $('file').onchange=async e=>{
  const f=e.target.files[0];if(!f)return;
@@ -155,6 +165,6 @@ $('file').onchange=async e=>{
  try{if(f.size>250000)throw Error();const data=await check(JSON.parse(await f.text()));if(id===ticket)show(data)}
  catch{if(id===ticket)$('error').textContent='無法讀取這份水情檔。請核對版本、範圍與單位。已回到合成示例。'}
 };
-window.addEventListener('pagehide',()=>{++ticket;show(sample(0))});
+window.addEventListener('pagehide',clearView);
 show(sample(0));
 </script></html>
