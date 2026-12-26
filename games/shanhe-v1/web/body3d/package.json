@@ -1,0 +1,1 @@
+{"name":"valley-body3d","private":true,"type":"module","scripts":{"build":"esbuild stage.js --bundle --minify --format=iife --global-name=Body3D --legal-comments=inline --outfile=../body3d.min.js"},"dependencies":{"three":"0.188.0","fflate":"0.8.4"},"devDependencies":{"esbuild":"0.28.2"}}

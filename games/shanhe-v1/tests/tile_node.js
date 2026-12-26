@@ -1,0 +1,2 @@
+// 給 node 用：載入地塊場景的核心與資料
+const fs = require('fs'), { V } = require('./saga_node.js'), H = require('../web/hand_core.js'), W = require('../web/work_core.js'), T = require('../web/tile_core.js'), rd = f => JSON.parse(fs.readFileSync(__dirname + '/../content/' + f)); H.init(rd('hand/hand.json')); W.init(rd('work/work.json')); T.init({ ...rd('tile/tile.json'), VL: rd('tile/valley.json') }); module.exports = { V, T, H, W };

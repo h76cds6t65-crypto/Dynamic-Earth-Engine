@@ -1,0 +1,22 @@
+# 山河與人 v1 ｜ 遊戲原型
+
+這份原型把「在地圖上看千年興衰」與「在一個家裡過一生」連在一起。原作由 Claude 按專案擁有者的需求製作。2026-12-26 收錄為獨立開發候選，尚未接入 I73 世界主程式。引擎准入仍為 [M1 NOT_ADMITTED](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/handoff/CURRENT.md)。
+
+## 先玩《河谷一年》
+
+下載這個分支的 ZIP 並解壓，進入 `games/shanhe-v1/page`，在電腦瀏覽器直接開啟 [human.html](page/human.html)。可以過一生、走進一塊地、管理政體，或讓兩個村子共用一條河。存檔留在瀏覽器，請勿用正式世界存檔測試。
+
+## 開發與驗證
+
+以下指令從 `games/shanhe-v1` 執行，使用 Python 3 和 Node.js。第一行核對這份公開副本。第二行檢查人物版是否能由原始碼重建。第三行執行不需要地圖資料的測試。
+
+```sh
+sha256sum -c SHA256SUMS.txt --quiet
+python3 -B -c "from tools.build_web import build, B; assert build().encode() == (B / 'page/human.html').read_bytes()"
+python3 -B -m unittest tests.test_valley tests.test_saga tests.test_tile tests.test_polity
+```
+
+- [src](src) 內是人物、地圖、社會與交易候選規則。[web](web) 與 [page](page) 包含對應的 JavaScript 版本。[tests](tests) 內有跨語言比對和回歸案例。
+- [map.template.html](page/map.template.html) 是地圖原始入口，需另備資料。這批未附完整地圖資料與外部原始素材，請勿直接當成可部署的全圖。完整交付版在獨立封存中保留。原版的氣候、史料與字形處理見[資料說明](DISTRIBUTION.md)。
+- [地圖匯出器](tools/export_map_frames.py) 需要舊版引擎模組。將 [M0R265](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/6d31221bfcb2c6d7d4821d5522d15a5c3212c1c0) 簽出到另一目錄，將該目錄加入 PYTHONPATH，執行 `python3 -B -m unittest tests.test_map_frame_export`。使用暫存的合成世界，限開發者診斷。勿將匯出結果用作玩家授權資料。
+- [v0.11 對照](docs/V011_RECONCILE.md) 保留交付時的假設和缺口。原型文件中的歷史測試數字不能代替正式驗收。

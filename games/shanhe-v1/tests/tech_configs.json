@@ -1,0 +1,1 @@
+[{"seed":3},{"seed":3,"tseed":8,"dial":{"quake":0,"erupt":0,"storm":0,"flood":0,"drought":0,"plague":0,"solar":0}},{"seed":5,"off":["book"]},{"seed":5,"off":["mind"]},{"seed":6,"off":["ore"],"dial":{"plague":4000,"germ":2500,"tough":300}},{"seed":7,"off":["loss"]},{"seed":8,"tech":{"spark":3000,"open":200,"teach":300,"copy":0,"keep":100,"ore":200,"talk":2000}}]

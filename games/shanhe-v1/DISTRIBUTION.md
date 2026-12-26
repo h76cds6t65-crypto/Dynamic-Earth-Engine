@@ -1,0 +1,8 @@
+# 公開內容與來源
+
+2026-12-26。原型作者在交付文件中把新檔授權留給專案擁有者。此分支依專案既有[政策](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/handoff/docs/UNIFIED_ENGINE_POLICY.md)與[根目錄授權](../../LICENSE)管理有權授權的原創部分。未確認權利的部分保留待核，不主張把第三方內容改授權。發布原型不代表正式併入引擎。
+
+- 人物版的 MakeHuman 資料、three.js 及 fflate 等說明、著作權與 MIT 條款見 [CREDITS](docs/CREDITS.md)。請連同聲明保存。3D 依賴版本見 [package-lock.json](web/body3d/package-lock.json)。網頁可向 Google Fonts 請求字型。
+- [原包資料清單](docs/map/ORIGINAL_DATA_LICENSES.md) 說明完整原包的來源與處理方式，不代表該表所列項目全部隨這份公開副本提供。此批保留地圖程式與合成診斷資料，未收錄原始世界、完整地圖資料、文字包及第三方地圖輸入檔。完整資料相關的測試需要原包。
+- [CRU CL 2.0](https://crudata.uea.ac.uk/~timm/grid/CRU_CL_2_0_text.html) 的用途說明限於特定非商業科研與教育用途，這裡未發行相關的原版氣候圖與溫雨表。古文字底本與 [Baxter & Sagart 上古音資料](https://sites.lsa.umich.edu/ocbaxtersagart/) 尚待核對散布條件。不得將原包的資料目錄整批覆蓋後直接推送。
+- `page/engine.json` 是 M0R30 微型合成世界的 15 個顯示快照，限診斷。完整資料庫、個人進度、私人封存和金鑰未納入。版本資訊與工程進度以 [handoff 分支](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/handoff) 為準。

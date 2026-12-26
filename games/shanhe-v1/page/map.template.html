@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>山河與人</title>
+<meta name="claude:search" content="全螢幕的動態地球地圖，用電腦滑鼠鍵盤操作，排法像大戰略遊戲：點縣、國、人都會開視窗，可以拖動和關掉。每一縣、每一年都能走進去過日子，從出生活到老、走進 3D 地形、坐上那一國的位子，人物有 3D 本人。地圖上的田塊、房子和城牆，跟 3D 地形裡是同一份；城從壕溝木柵、夯土牆、磚城到稜堡，看當地會什麼。時間從前 4000 年到公元 3000 年。口語、文字、傳說、信仰、地名、買賣、錢、天災和科技一代一代演變，每次改變都追得到原因。規則台可以改 533 個數字，重算七千年再換到地圖上。附 v0.11 條目對照、未完成清單和交接給 GPT 的步驟。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cactus+Classical+Serif&amp;family=Chocolate+Classical+Sans&amp;family=Noto+Serif+TC:wght@700&amp;family=WDXL+Lubrifont+TC&amp;display=swap&amp;text=%25%2C.0123456789GIV%C2%B7%E3%80%87%E4%B8%80%E4%B8%83%E4%B8%89%E4%B8%8B%E4%B8%98%E4%B8%B9%E4%B8%BB%E4%B9%9D%E4%B9%9F%E4%BA%86%E4%BA%8B%E4%BA%8C%E4%BA%94%E4%BA%BA%E4%BB%80%E4%BB%87%E4%BB%A3%E4%BB%A4%E4%BC%8A%E4%BC%91%E4%BD%8F%E4%BD%9C%E4%BF%9D%E4%BF%A1%E5%80%AB%E5%82%B3%E5%84%84%E5%85%83%E5%85%88%E5%85%89%E5%85%8B%E5%85%A8%E5%85%AB%E5%85%AC%E5%85%AD%E5%87%BA%E5%88%BB%E5%89%8D%E5%8B%92%E5%8B%A4%E5%8D%80%E5%8D%81%E5%8D%83%E5%8D%97%E5%8D%A1%E5%8E%9F%E5%8F%A3%E5%8F%AF%E5%90%88%E5%90%9B%E5%92%8C%E5%93%88%E5%93%A1%E5%93%AA%E5%94%B1%E5%95%86%E5%96%84%E5%9B%9B%E5%9C%8B%E5%9C%96%E5%9C%9F%E5%9C%B0%E5%9D%8A%E5%9E%A3%E5%9F%8E%E5%9F%9F%E5%9F%A0%E5%A0%A1%E5%A1%8A%E5%A1%94%E5%A1%98%E5%A2%9F%E5%A2%A8%E5%A3%BD%E5%A4%9A%E5%A4%A0%E5%A4%A7%E5%A4%A9%E5%A4%AA%E5%A4%AF%E5%A4%B1%E5%A5%87%E5%A5%A7%E5%A5%BD%E5%A7%86%E5%A9%AD%E5%AD%97%E5%AE%85%E5%AE%88%E5%AE%89%E5%AE%98%E5%AE%9A%E5%AE%A2%E5%AE%A3%E5%AE%A4%E5%AE%B0%E5%AF%A1%E5%AF%A6%E5%AF%A7%E5%AF%AB%E5%B0%8E%E5%B0%91%E5%B0%BC%E5%B1%80%E5%B1%8B%E5%B1%AF%E5%B1%B1%E5%B2%91%E5%B2%A1%E5%B4%91%E5%B4%96%E5%B6%BA%E5%B6%BC%E5%B7%9D%E5%B7%9E%E5%B7%A5%E5%B7%A7%E5%B7%B2%E5%B8%9D%E5%B8%AD%E5%B8%B3%E5%B9%95%E5%B9%B3%E5%B9%B4%E5%BA%95%E5%BA%9C%E5%BB%A0%E5%BC%95%E5%BE%88%E5%BE%97%E5%BF%AB%E6%80%8E%E6%80%95%E6%80%A7%E6%81%86%E6%81%A9%E6%83%9C%E6%84%9B%E6%85%8B%E6%85%A8%E6%85%B7%E6%87%82%E6%87%B7%E6%88%90%E6%89%81%E6%89%8B%E6%89%B6%E6%8A%80%E6%8B%89%E6%8F%9B%E6%94%B9%E6%95%8F%E6%96%87%E6%96%B0%E6%96%B9%E6%97%A5%E6%97%A9%E6%98%8E%E6%98%9F%E6%98%A5%E6%98%AD%E6%99%82%E6%9C%83%E6%9C%88%E6%9C%94%E6%9C%9B%E6%9C%A8%E6%9C%AA%E6%9C%B1%E6%9D%91%E6%9D%B1%E6%9D%BE%E6%9E%97%E6%9F%8F%E6%A1%90%E6%A2%93%E6%A2%9D%E6%A4%B0%E6%A8%A3%E6%A8%B9%E6%A9%8B%E6%AD%8C%E6%AD%A3%E6%AF%8D%E6%B0%91%E6%B0%B4%E6%B0%B8%E6%B1%80%E6%B1%97%E6%B1%9C%E6%B1%BD%E6%B2%85%E6%B2%92%E6%B2%99%E6%B2%B3%E6%B3%95%E6%B4%9B%E6%B4%A5%E6%B4%B2%E6%B4%BB%E6%B5%A6%E6%B5%B7%E6%B7%87%E6%B7%A8%E6%B8%85%E6%B8%9A%E6%B8%A1%E6%B8%A4%E6%B9%84%E6%BA%9F%E6%BA%AA%E6%BC%86%E6%BC%AA%E6%BD%AD%E6%BE%A4%E7%80%9B%E7%80%BE%E7%81%A3%E7%81%AB%E7%82%BA%E7%83%A4%E7%87%88%E7%89%88%E7%89%A9%E7%8D%85%E7%8D%B8%E7%8E%84%E7%8E%89%E7%8E%BB%E7%90%86%E7%90%B4%E7%90%BA%E7%91%AF%E7%92%83%E7%93%A6%E7%94%9F%E7%94%A8%E7%94%B0%E7%94%B3%E7%95%9D%E7%96%91%E7%99%BD%E7%99%BE%E7%9A%AE%E7%9C%8B%E7%9F%A5%E7%9F%B3%E7%A0%82%E7%A1%AF%E7%A2%A7%E7%A3%A7%E7%A3%AF%E7%A4%BE%E7%A5%88%E7%A6%BE%E7%A7%8B%E7%A8%AE%E7%A8%BB%E7%AB%B9%E7%AC%AC%E7%AD%86%E7%AE%97%E7%B0%A1%E7%B1%B3%E7%B2%9F%E7%B3%A7%E7%B3%BB%E7%B4%84%E7%B4%99%E7%B4%A0%E7%B6%93%E7%B6%B2%E7%B6%BE%E7%B8%A3%E7%B8%BD%E7%BF%A0%E8%80%81%E8%80%95%E8%81%9A%E8%81%AF%E8%81%BD%E8%85%B3%E8%86%BD%E8%88%87%E8%88%8A%E8%88%B9%E8%8A%B7%E8%8B%94%E8%8D%89%E8%8D%92%E8%8D%BB%E8%8E%8A%E8%8E%AB%E8%8F%9C%E8%90%AC%E8%90%BD%E8%91%89%E8%91%A6%E8%92%BC%E8%93%AE%E8%96%A9%E8%97%A5%E8%98%87%E8%98%AD%E8%9E%A2%E8%A1%8C%E8%A1%8D%E8%A1%97%E8%A1%A8%E8%A3%A1%E8%A3%B1%E8%A5%BF%E8%A6%8B%E8%A8%80%E8%A8%98%E8%A9%B1%E8%AA%8D%E8%AA%93%E8%AA%9E%E8%AA%AA%E8%AB%B8%E8%AB%BE%E8%AD%98%E8%AD%B0%E8%AE%8A%E8%B0%B7%E8%B2%9D%E8%B3%9C%E8%B5%A4%E8%B5%B7%E8%B7%AF%E8%BC%95%E8%BE%A6%E8%BE%B2%E8%BF%AA%E9%81%8E%E9%81%A0%E9%82%91%E9%82%A6%E9%83%A1%E9%83%A8%E9%83%BD%E9%84%B0%E9%87%8C%E9%87%8D%E9%87%8E%E9%89%9B%E9%8A%85%E9%8C%A6%E9%90%B5%E9%91%84%E9%95%B7%E9%96%89%E9%96%93%E9%97%9C%E9%99%82%E9%99%B5%E9%99%B6%E9%99%BD%E9%9B%81%E9%9B%A8%E9%9B%AA%E9%9B%B2%E9%9B%B6%E9%9B%BB%E9%9C%9C%E9%9C%A7%E9%9C%B2%E9%9D%92%E9%A0%85%E9%A0%92%E9%A4%98%E9%AA%A8%E9%AD%9A%E9%AD%AF%E9%B3%A5%E9%B3%B4%E9%B6%B4%E9%B7%BA%E9%B9%BF%E9%BA%BC%E9%BB%83%E9%BB%9E%EF%BC%8C%EF%BC%9A"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@500;600&amp;display=swap&amp;text=%25%28%29%2A-./0123456789%3FACN%5B%5Dabdefghijklmnopqrstuvwxyz%C2%B2%C2%B3%C2%B9%C3%A3%C3%A4%C3%A6%C3%B8%C4%A9%C5%8B%C5%93%C5%A9%C9%90%C9%91%C9%92%C9%94%C9%95%C9%96%C9%99%C9%9B%C9%9C%C9%A2%C9%A3%C9%A4%C9%A5%C9%A6%C9%A8%C9%AA%C9%AF%C9%B2%C9%B3%C9%B5%C9%B8%CA%82%CA%88%CA%8A%CA%8B%CA%8F%CA%90%CA%91%CA%94%CA%B0%CA%B7%CB%90%CB%A4%CB%A5%CB%A6%CB%A7%CB%A8%CB%A9%CC%83%CC%A5%CC%A9%CC%AF%E1%BA%BD%E1%BB%B9%E2%80%94%E2%81%B4%20">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dce8de,#0e2328);--ink:light-dark(#12292d,#e7ecdf);--mut:light-dark(#3f5a58,#a9beb6);--line:light-dark(#a9c2b3,#2b4a4d);--deep:#12343b;--silk:#f0e6c9;--cin:light-dark(#ad3520,#f08a72);--jade:light-dark(#22604f,#8fc9ae)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"LXGW WenKai TC","Kaiti TC","BiauKai",serif;font-weight:700;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4.6vw,42px)}h3{font-size:21px;line-height:1.3}p{margin:0;max-width:38em}a{color:var(--jade);text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}:focus-visible{outline:3px solid #e9bd3c;outline-offset:2px}
+.band{padding-block:clamp(40px,6vw,76px);padding-inline:max(4.5vw,18px)}.in{max-width:1180px;margin:auto;display:grid;gap:26px}
+.scroll{overflow-x:auto}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+code{font:.88em ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+</style></head><body>
+<style>
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#app{--pn:#efe5cb;--ink:#2a2217;--dim:#65563b;--line:#b7a67b;--acc:#a92f1c;--on:#2f4d47;--onk:#f6eed8;--well:rgba(120,98,54,.13);--rd:3px;--me:#e9bd3c;--hf:"LXGW WenKai TC",serif;--hw:700;background:#0c181c;color:var(--ink);position:relative;display:block}
+#app[data-era="3"],#app[data-era="5"],#app[data-era="7"]{--hw:400}
+.pl{background:var(--pn) var(--tx) 0 0/256px;border:1px solid transparent;border-image:var(--fr) 64/19px/2px round;border-radius:var(--rd);color:var(--ink)}
+#app h2,#app .hf,#hy,#rn,#fn b,#res b,#card>b,#toast b{font-family:var(--hf);font-weight:var(--hw)}
+#app[data-era="3"] :is(#hy,#rn,h2,#fn b,b),#app[data-era="7"] :is(#hy,#rn,h2,#fn b){-webkit-text-stroke:.3px currentColor}
+#app.turn .pl,#app.turn #fc{animation:turn .5s ease-out}@keyframes turn{from{filter:brightness(1.55) saturate(.5)}}
+#map{position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,#12343d,#081c22);overflow:hidden}
+#map>canvas{position:absolute;inset:0;width:100%;height:100%;display:block}#ov{touch-action:none;cursor:grab}#ov:active{cursor:grabbing}
+#load{position:absolute;inset:0;display:grid;place-items:center;font-size:17px;color:#e9eede;pointer-events:none}
+.chip{background:color-mix(in srgb,var(--pn) 92%,transparent);color:var(--ink);border-radius:var(--rd);box-shadow:0 0 0 1px var(--line)}
+#bar{position:absolute;left:7px;right:7px;top:7px;display:flex;align-items:center;padding:7px 9px 6px 9px;gap:6px;z-index:3}
+#rl{display:flex;align-items:center;gap:6px;text-align:left;min-height:44px;flex:none;max-width:112px}#rl canvas{width:36px;height:44px;flex:none}#rl span{display:grid;line-height:1.2}#rn{font-size:19px;white-space:nowrap}#ra{font-style:normal;font-size:12.5px;color:var(--dim);white-space:nowrap}
+#res{flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}#res div{display:grid;justify-items:center;align-content:start;background:var(--well);border-radius:var(--rd);padding:3px 1px 3px;min-height:47px;line-height:1.2}#res i{font-style:normal;font-size:12px;color:var(--dim);white-space:nowrap}#res b{font-size:16px;white-space:nowrap;font-variant-numeric:tabular-nums}#res b.s{font-size:14px;line-height:19px;letter-spacing:-.03em}#res svg{width:46px;height:10.6px;overflow:visible;fill:none;stroke:var(--ink);stroke-width:1.7;stroke-linecap:round}#res .a{stroke:var(--acc);stroke-width:2.6}#res .t{stroke:var(--line);stroke-width:2.2}#res .f{fill:var(--acc);stroke:none}
+#al{position:absolute;left:9px;top:82px;display:grid;gap:7px;z-index:2}#al button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--pn);box-shadow:0 0 0 2px var(--me),0 0 0 3.5px rgba(10,8,6,.62),0 3px 8px rgba(8,6,4,.5);color:var(--ink)}#al svg{width:24px;fill:none;stroke:currentColor;stroke-width:var(--isw);stroke-linecap:round;stroke-linejoin:round}#al .water,#al .food,#al .lost{background:#8f2b1a;color:#fff2d8}
+#scale{position:absolute;right:8px;top:82px;bottom:62px;width:52px;z-index:2;display:flex;flex-direction:column;pointer-events:none}#scale>*{pointer-events:auto}#stops{position:relative;display:flex;flex-direction:column-reverse;overflow:hidden;flex:0 1 294px;min-height:0}#mark{position:absolute;inset:0 0 auto;height:calc(100%/7);background:var(--on);opacity:.92;will-change:transform}#stops button{flex:1;min-height:0;position:relative;font:var(--hw) 14.5px var(--hf);transition:color .15s}#stops b{font-weight:inherit}#stops [aria-current=true]{color:var(--onk)}#stops .lk{opacity:.42}
+#dive{margin-top:7px;width:52px;height:42px;flex:none;font-size:13px;line-height:1.2}
+#syn{position:absolute;right:8px;bottom:8px;padding:4px 9px 3px;font-size:13px;line-height:1.35;display:grid;justify-items:end;font-variant-numeric:tabular-nums}#syn i{height:6px;border:solid var(--ink);border-width:0 1.5px 1.5px;margin-bottom:2px}#syn em{font-style:normal;color:var(--dim);font-size:12px}
+#face{position:absolute;left:5px;bottom:5px;display:flex;align-items:flex-end;text-align:left;z-index:2}#fc{width:100px;height:100px;display:block;flex:none}#fn{margin:0 0 9px -11px;padding:4px 10px 4px 16px;display:grid;line-height:1.25;z-index:-1;max-width:136px}#fn b{font-size:18px;white-space:nowrap}#fn i{font-style:normal;font-size:12.5px;color:var(--dim)}
+#card{position:absolute;left:8px;bottom:8px;max-height:calc(100% - 14px);overflow:auto;width:min(286px,calc(100% - 78px));padding:12px 13px 11px;font-size:14.5px;line-height:1.45;z-index:4;box-shadow:0 5px 18px rgba(6,4,2,.5)}#card>b{font-size:22px;line-height:1.3}#card>i{font-style:normal;font-size:12.5px;margin-left:8px;color:var(--dim)}:is(#card,.cardlet) dl,:is(#pp,.pp) dl{margin:4px 0 0;display:grid;grid-template-columns:auto 1fr;gap:1px 12px}:is(#card,.cardlet) dt,:is(#pp,.pp) dt{color:var(--dim)}:is(#card,.cardlet) dd,:is(#pp,.pp) dd{margin:0;font-weight:600}
+:is(#card,.cardlet) .pic{display:block;width:100%;height:92px;border-radius:var(--rd);margin-bottom:6px;box-shadow:0 0 0 1px var(--line)}:is(#card,.cardlet) .gly{display:block;width:100%;height:120px;margin-bottom:4px;background:var(--well);border-radius:var(--rd)}:is(#card,.cardlet) .yin{width:100%;border-collapse:collapse;margin-top:5px;font:600 13.5px/1.35 "Noto Sans","Noto Sans TC",sans-serif;background:var(--well);border-radius:var(--rd)}:is(#card,.cardlet) .yin th{font-weight:500;font-size:12.5px;color:var(--dim);text-align:left;padding:3px 4px 0}:is(#card,.cardlet) .yin td{padding:1px 4px 3px;vertical-align:top;overflow-wrap:anywhere}:is(#card,.cardlet) .yin td:first-child,:is(#card,.cardlet) .yin th:first-child{padding-left:8px;font-size:15px;width:1.7em}:is(#card,.cardlet) .yin td:last-child{color:var(--acc)}:is(#card,.cardlet) .smp{display:block;width:100%;height:62px;margin-top:6px;background:var(--well);border-radius:var(--rd)}#card>button:not(.go),:is(#pp,.pp) .x,#toast .x{position:absolute;right:4px;top:4px;width:44px;height:44px;font-size:22px;line-height:1;color:var(--ink)}#card.pc>button:not(.go){top:var(--bt,104px)}:is(#card,.cardlet) .go{margin-top:8px;height:42px;width:100%;background:var(--on);color:var(--onk);border-radius:var(--rd);font-weight:700}
+#toast{position:absolute;left:60px;right:68px;top:82px;padding:11px 14px;font-size:14.5px;line-height:1.5;z-index:5;box-shadow:0 5px 18px rgba(6,4,2,.5)}#toast b{display:block;font-size:19px;line-height:1.35;padding-right:34px}#toast i{font-style:normal;font-size:12.5px;color:var(--dim);display:block}#toast span{display:block}#toast button:not(.x){margin-top:7px;height:42px;padding:0 16px;background:var(--on);color:var(--onk);border-radius:var(--rd);font-weight:700}
+#pp{position:absolute;inset:7px;overflow:auto;padding:14px 15px;z-index:6;overscroll-behavior:contain;font-size:14.5px;line-height:1.5}:is(#pp,.pp) .hd{display:flex;gap:13px;align-items:flex-end;padding-right:36px}:is(#pp,.pp) .bust{width:104px;height:125px;flex:none;border-radius:var(--rd);box-shadow:0 0 0 2px var(--me),0 0 0 4px var(--pn),0 0 0 5px var(--line)}:is(#pp,.pp) .hd>div{flex:1}:is(#pp,.pp) .nm{width:100%;height:40px;display:block}:is(#pp,.pp) h2{font-size:25px;line-height:1.25}:is(#pp,.pp) .g{color:var(--dim);font-size:13.5px}
+:is(#pp,.pp) .rs{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:13px 0 6px}:is(#pp,.pp) .rs button{display:grid;justify-items:center;gap:3px;padding:5px 0 4px;font-size:12.5px;line-height:1.2;border-radius:var(--rd);background:var(--well)}:is(#pp,.pp) .rs canvas{width:46px;height:46px;border-radius:50%;box-shadow:0 0 0 1.5px var(--line)}:is(#pp,.pp) .rs [aria-pressed=true]{background:var(--on);color:var(--onk)}
+:is(#pp,.pp) .n{color:var(--dim)}:is(#pp,.pp) .tr{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;padding:0}:is(#pp,.pp) .tr li{padding:2px 10px;border-radius:var(--rd);box-shadow:inset 0 0 0 1.5px var(--line)}:is(#pp,.pp) .sk{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:8px 0}:is(#pp,.pp) .sk div{background:var(--well);border-radius:var(--rd);padding:4px 6px 6px;display:grid;grid-template-columns:1fr auto;line-height:1.35}:is(#pp,.pp) .sk i{font-style:normal;font-size:12.5px;color:var(--dim)}:is(#pp,.pp) .sk b{font-size:15px}:is(#pp,.pp) .sk s{grid-column:1/-1;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--me) calc(var(--v)*100%),var(--line) 0);opacity:.92}:is(#pp,.pp) .f{font-size:12.5px;color:var(--dim);margin-top:8px}
+:is(#tr,.trc){font-size:14.5px;line-height:1.5}#tr{position:absolute;inset:7px;overflow:auto;padding:12px 14px;z-index:6;overscroll-behavior:contain}#tr .hd{position:sticky;top:-12px;margin:-12px -14px 0;padding:10px 56px 8px 14px;background:var(--pn);z-index:1;border-bottom:1px solid var(--line)}#tr .x{position:absolute;right:6px;top:6px;width:44px;height:44px;font-size:23px;line-height:1}:is(#tr,.win .trc) ol{margin:0!important}:is(#tr,.win .trc) li:first-child{border-top:0}#tr h2{font-size:23px;line-height:1.3}#tr .hd p{color:var(--dim)}#tr ol,.trc ol{list-style:none;margin:8px 0 0;padding:0}#tr li,.trc li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:2px 12px;position:relative;padding:9px 0 11px;border-top:1px solid var(--line)}#tr li canvas,.trc li canvas{width:74px;height:74px;display:block}#tr li b,.trc li b{font-size:15px;margin-right:9px;font-variant-numeric:tabular-nums}#tr li span,.trc li span{font-weight:600}#tr li p,.trc li p{margin:2px 0 0;font-size:14.5px;max-width:none}#tr li small,.trc li small{display:block;font-size:13px;line-height:1.45;color:var(--dim)}#tr li.big b,.trc li.big b{color:var(--acc)}#tr .g,.trc .g{min-height:44px;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.vs{margin:10px 0 4px;display:grid;gap:8px}.vl{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:start}.vl p{flex-basis:100%;margin:0;font-size:14px;opacity:.82}.vw{display:grid;justify-items:center;min-width:44px;padding:3px 5px 4px;border-radius:4px;background:color-mix(in srgb,currentColor 7%,transparent);border-bottom:3px solid transparent;line-height:1.3}.vw b{font:600 21px/1.25 "LXGW WenKai TC","Noto Sans TC",serif}.vw i,.vw u{font:12.5px/1.35 "Noto Sans",system-ui,sans-serif;font-style:normal;text-decoration:none}.vw i{opacity:.75}.vw.e2{background:color-mix(in srgb,#2f9087 46%,transparent)}.vw.e1{background:color-mix(in srgb,#2f9087 20%,transparent)}.vw.e0 u{opacity:.75}.vw.gone u{text-decoration:line-through}.vw.i2{border-bottom-color:#d2a445}.vw.i1{border-bottom:3px dashed #d2a445}.vw.i3{border-bottom-color:#c8402f}.vk{font-size:13.5px;line-height:1.55;margin:8px 0 4px;opacity:.9}.vk b{font-weight:600;padding:0 4px;border-radius:3px;border-bottom:2px solid transparent}.vk b.e2{background:color-mix(in srgb,#2f9087 46%,transparent)}.vk b.e1{background:color-mix(in srgb,#2f9087 20%,transparent)}.vk b.e0{background:color-mix(in srgb,currentColor 7%,transparent)}.vk b.i2{border-bottom-color:#d2a445}.vk b.i1{border-bottom:2px dashed #d2a445}.vk b.i3{border-bottom-color:#c8402f}:is(#tr,.win .trc) ol.vo>li{grid-template-columns:minmax(0,1fr)}:is(#card,.cardlet) .im{background:none}:is(#card,.cardlet) .tl{margin:7px 0 6px;max-width:none;font-size:14.5px;line-height:1.6}.tl mark{background:none;color:inherit;text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px}#tr>.tl{margin:12px 0 2px;font-size:16px;line-height:1.65;max-width:none}#tr .nt{display:block;font-size:13px;color:var(--dim)}:is(#tr,.win .trc) ol.tx li{display:block}:is(#tr,.win .trc) ol.tx li p{margin:3px 0}:is(#tr,.win .trc) ol.tx .fact{border-top:2px solid var(--acc)}#words .s{font:600 14px "Noto Sans TC",sans-serif}
+#side{padding:6px 7px 14px;display:grid;gap:9px}#hist{padding:10px 11px 8px;display:grid;gap:3px}#hr{display:grid;grid-template-columns:50px 1fr auto auto;gap:9px;align-items:center}#hp{width:50px;height:50px}#hp svg{width:50px;height:50px;display:block}#hr>div:nth-child(2){display:grid;line-height:1.25}#hy{font-size:23px;line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap}#hs{font-size:13.5px;color:var(--dim)}#stamp{font-size:12.5px;padding:1px 7px;border-radius:var(--rd);background:var(--well);color:var(--ink);box-shadow:none;white-space:nowrap}#stamp.fut{background:repeating-linear-gradient(135deg,var(--well) 0 6px,transparent 6px 10px);outline:1px dashed var(--acc);outline-offset:-1px}#stamp.now{background:var(--on);color:var(--onk)}
+#hv{min-width:38px;height:44px;font-size:15px}#md{display:grid;border-radius:var(--rd);overflow:hidden;box-shadow:inset 0 0 0 1.5px var(--line)}#md button{height:31px;padding:0 9px;font-size:13px}#md [aria-pressed=true]{background:var(--on);color:var(--onk);font-weight:700}
+#hb{height:64px}#hc{width:100%;height:64px;display:block;touch-action:none;cursor:ew-resize}#hf{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px}#hs2{font-size:14px;line-height:1.35;max-width:none}#hx{height:36px;padding:0 10px;font-size:13px;box-shadow:inset 0 0 0 1.5px var(--line);border-radius:var(--rd)}#hx[aria-pressed=true]{background:var(--on);color:var(--onk)}
+#ht{display:flex;gap:5px;overflow-x:auto;padding:4px 2px;scrollbar-width:none}#ht button{flex:none;display:grid;justify-items:center;align-content:center;height:46px;padding:0 10px;border-radius:var(--rd);font-size:14px;line-height:1.25;background:var(--well);color:var(--dim)}#ht b{font-weight:600}#ht i{font-style:normal;font-size:12px}#ht .on{color:var(--ink);box-shadow:inset 0 -3px 0 var(--good)}#ht .kn{color:var(--ink);background:repeating-linear-gradient(135deg,var(--well) 0 6px,transparent 6px 12px);box-shadow:inset 0 0 0 1px var(--line)}#ht .lo{color:var(--bad);box-shadow:inset 0 0 0 1.5px var(--bad)}#ht [aria-pressed=true]{background:var(--on);color:var(--onk)}
+#tl{display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center;padding:4px 2px}#play{display:none}#tk{position:relative}#tk div{display:flex;font-size:13px;color:var(--dim);justify-content:space-between;margin-top:-6px}#tk s{position:absolute;left:40%;top:4px;height:22px;width:2px;background:var(--acc)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:32px;background:none;margin:0;display:block;cursor:pointer}input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--tr)}input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:var(--tr)}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-9px;border-radius:50%;background:#fff8e6;border:4px solid var(--acc,#c23b22)}input[type=range]::-moz-range-thumb{width:19px;height:19px;border-radius:50%;background:#fff8e6;border:4px solid var(--acc,#c23b22)}
+#time{--tr:linear-gradient(90deg,var(--good) 0 40%,transparent 40%),repeating-linear-gradient(90deg,var(--acc) 0 7px,var(--line) 7px 12px)}#lev{height:44px;padding:0 13px;border:2px dashed var(--acc);border-radius:var(--rd);font-size:15px}#lev[aria-pressed=true]{background:var(--on);border-color:var(--on);border-style:solid;color:var(--onk);font-weight:700}
+#lens{display:grid;grid-template-columns:repeat(9,1fr);gap:2px;padding:9px 9px 8px}#lens button{height:54px;font-size:13.5px;display:grid;justify-items:center;align-content:center;gap:2px;border-radius:var(--rd)}#lens svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:var(--isw);stroke-linecap:round;stroke-linejoin:round}#lens [aria-pressed=true]{background:var(--on);color:var(--onk);font-weight:700}
+#words{display:flex;gap:5px;overflow-x:auto;scrollbar-width:none;padding:4px 2px}#words button{flex:none;min-width:44px;height:46px;padding:0 9px;border-radius:var(--rd);background:var(--well);font:var(--hw) 17px var(--hf)}#words button:first-child{font:600 14px "Noto Sans TC",sans-serif}#words .b{box-shadow:inset 0 -3px 0 var(--acc)}#words [aria-pressed=true]{background:var(--on);color:var(--onk)}
+#legend{display:flex;gap:4px 14px;overflow-x:auto;white-space:nowrap;font-size:13.5px;color:#d5e2d6;padding:2px 6px;scrollbar-width:none}#legend span{display:inline-flex;align-items:center;gap:6px;flex:none}#legend em{font-style:normal;color:#a5c0b6;flex:none}
+#guide{padding:13px 16px 11px;display:grid;gap:5px;position:relative}#guide h2{font-size:23px}#gx{font-size:16px;line-height:1.6;min-height:6.4em}#guide.off #gx{min-height:0}#guide.off .nav,#guide.off #gd{display:none}#gd{display:flex;gap:1px;margin:-3px 80px 0 -6px}#gd button{width:31px;height:30px;position:relative}#gd button::after{content:"";position:absolute;inset:11px 4px;border-radius:4px;background:var(--line)}#gd [aria-current]::after{background:var(--acc)}
+.nav{display:flex;gap:8px}.nav button{height:46px;border-radius:var(--rd);padding:0 16px;font-weight:700}#prev{box-shadow:inset 0 0 0 1.5px var(--line)}#prev:disabled{opacity:.4}#next{background:var(--on);color:var(--onk);flex:1}#gt2{position:absolute;right:10px;top:4px;font-size:14px;text-decoration:underline;text-underline-offset:3px;height:44px;padding:0 8px;color:var(--dim)}
+@media(max-width:359px){#rn{font-size:16px}#rl canvas{display:none}}
+#tree{position:absolute;inset:7px;z-index:7;display:flex;flex-direction:column;overflow:hidden}#tree[hidden]{display:none}
+#tree .thd{display:flex;align-items:center;gap:10px;padding:8px 52px 6px 14px;position:relative;border-bottom:1px solid var(--line)}#tree .thd>div:first-child{min-width:0;flex:1}#tree .thd h2{font:var(--hw) 21px/1.25 var(--hf);margin:0}#tree .thd p{margin:0;font-size:14px;line-height:1.35;color:var(--dim)}#tree .x{position:absolute;right:4px;top:4px;width:44px;height:44px;font-size:23px;line-height:1;background:none;border:0;color:inherit;cursor:pointer}
+#tree .tsw:has(button[hidden]){display:none}#tree .tsw{display:flex;flex:none;border:1px solid var(--line);border-radius:4px;overflow:hidden}#tree .tsw button{font:600 14.5px/1 "Noto Sans TC",sans-serif;min-height:44px;padding:0 12px;border:0;background:none;color:inherit;cursor:pointer}#tree .tsw button[aria-pressed=true]{background:var(--on);color:var(--onk)}
+#tree .tlg{display:flex;gap:4px 13px;padding:6px 14px;font-size:13px;line-height:1.3;white-space:nowrap;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);flex:none}#tree .tlg span{flex:none;display:inline-flex;align-items:center;gap:5px}#tree .tlg i{width:14px;height:12px;border-radius:2px;border:1px solid rgba(40,30,16,.5);flex:none}
+#tree .tnv{display:flex;gap:8px;padding:6px 8px 6px 14px;border-bottom:1px solid var(--line);flex:none;align-items:center;position:relative;z-index:5}#tree .tsr{flex:0 0 8.6em}#tree .tsr input{width:100%;box-sizing:border-box;font:16px/1.3 "Noto Sans TC",sans-serif;min-height:44px;padding:4px 10px;border:1px solid var(--line);border-radius:4px;background:var(--well);color:inherit}#tree .tch{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}#tree .tch button{flex:none;font:600 14.5px/1 "Noto Sans TC",sans-serif;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:4px;background:none;color:inherit;cursor:pointer;white-space:nowrap}
+#tfo{position:absolute;left:14px;right:14px;top:100%;max-height:44vh;overflow:auto;background:var(--pn);border:1px solid var(--line);border-radius:4px;box-shadow:0 8px 20px rgba(0,0,0,.3);z-index:6}#tfo[hidden]{display:none}#tfo button{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;min-height:44px;padding:4px 14px;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;font:600 16px/1.3 "Noto Sans TC",sans-serif;text-align:left;cursor:pointer}#tfo small{font-weight:400;font-size:13.5px;color:var(--dim)}#tfo p{margin:0;padding:12px 14px;color:var(--dim)}
+#tree .tpb{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:4px 14px;border-bottom:1px solid var(--line);flex:none;font-size:14.5px;line-height:1.35}#tree .tpb[hidden]{display:none}#tree .tpb button{flex:none;font:600 14.5px/1 "Noto Sans TC",sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:var(--on);color:var(--onk);cursor:pointer}
+#tree .tsc{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;position:relative}#tree .tin{position:relative}#tree .tin svg{position:absolute;inset:0;pointer-events:none}
+#tree .w{fill:none;stroke:var(--dim);stroke-width:1.3;opacity:.42}#tree .w.m{stroke-dasharray:5 4}#tree .w.a{stroke-dasharray:1.5 3.5;stroke-linecap:round;stroke-width:1.9}#tree .pk .w{opacity:.14}#tree .w.on{opacity:1!important;stroke:var(--acc);stroke-width:2.2}
+#tree .tln{position:absolute;left:0;border-top:1px solid var(--line);pointer-events:none}#tree .tln b{position:sticky;left:4px;display:inline-block;writing-mode:vertical-rl;font-size:13px;line-height:1.2;padding:5px 3px;background:var(--pn);border-radius:3px;color:var(--dim);letter-spacing:.06em;max-height:100%;z-index:3}
+#tree .tn{position:absolute;display:grid;align-content:center;gap:1px;padding:2px 4px;margin:0;border:1px solid var(--line);border-radius:5px;background:var(--pn);color:var(--ink);text-align:center;cursor:pointer;overflow:hidden}#tree .tn b{font:700 14px/1.2 "Noto Sans TC",sans-serif;white-space:nowrap}#tree .tn i{font:500 12px/1.2 "Noto Sans TC",sans-serif}#tree .tn i:empty{display:none}
+#tree .tn[hidden]{display:none}#tree .tn[data-g="1"]{border-left-width:1px}#tree .tn[data-g="2"]{border-left-width:4px}#tree .tn[data-g="3"]{border-left-width:7px}#tree .tn[data-s="0"]{border-style:dashed;color:var(--dim)}#tree .tn[data-s="0"] b,#tree .tn[data-s="1"] b{font-weight:500}#tree .tn[data-s="1"]{color:var(--dim)}#tree .pk .tn:not(.up,.dn,[aria-pressed=true]){opacity:.5}#tree .tn[aria-pressed=true]{outline:3px solid var(--acc);outline-offset:1px;z-index:2}#tree .tn.up{box-shadow:0 0 0 2px var(--acc)}
+#tree [data-s="2"]{background:#e6c27a;color:#33240a;border-color:#a67c2c}#tree [data-s="3"]{background:#b4d6bd;color:#0f3120;border-color:#5f9574}#tree [data-s="4"]{background:#2f7557;color:#fff;border-color:#1f5a41}#tree [data-s="5"]{background:#e09a58;color:#2c1503;border-color:#a8632a}#tree [data-s="6"]{background:#a3c4e2;color:#0c2541;border-color:#5b86ad}#tree [data-s="7"]{background:#a5341f;color:#fff;border-color:#74200f}#tree i[data-s="1"]{background:transparent;border-style:solid}
+#td{flex:none;max-height:47%;overflow:auto;overscroll-behavior:contain;border-top:2px solid var(--acc);padding:10px 14px 14px;font-size:15px;line-height:1.5}#td[hidden]{display:none}#td h3{font:var(--hw) 20px/1.3 var(--hf);margin:0}#td .dh p{margin:1px 0 6px;color:var(--dim)}
+#td .rw{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:4px 10px;padding:6px 0;border-top:1px solid var(--line);align-items:center}#td .rw>b{font-size:14px;font-weight:600;color:var(--dim);line-height:1.35}#td .rw>div{display:flex;flex-wrap:wrap;gap:6px;align-items:center}#td .tc_{font:600 14px/1.2 "Noto Sans TC",sans-serif;min-height:36px;padding:4px 10px;border:1px solid var(--line);border-radius:5px;cursor:pointer}#td .tc_:is([data-s="0"],[data-s="1"]){background:var(--pn);color:var(--ink)}#td .tc_[data-s="0"]{border-style:dashed}#td .tc0{font-size:14px;padding:4px 2px}
+#td .bt{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#td .bt button{font:600 15px/1.2 "Noto Sans TC",sans-serif;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:4px;background:var(--well);color:inherit;cursor:pointer}#td .bt button:first-child{background:var(--on);color:var(--onk);border-color:transparent}
+.jg{margin:8px 0;border:1px solid var(--line);border-left:4px solid var(--acc);padding:6px 10px}.jg p{display:flex;justify-content:space-between;gap:10px;margin:0!important;padding:3px 0;font-size:14.5px;max-width:none}.jg b{font-weight:600;text-align:right;margin:0!important}.jg b.no,:is(#tr,.win .trc) .jg b.no{color:var(--acc)}.jg b.ok,:is(#tr,.win .trc) .jg b.ok{color:color-mix(in srgb,#2f9a6c 62%,var(--ink))}.jg small{display:block;font-size:14px;line-height:1.45;padding-top:4px;border-top:1px solid var(--line)}
+:is(#card,.cardlet) .go+.go{margin-top:6px}
+#rb{position:absolute;left:50%;top:calc(env(safe-area-inset-top,0px) + 80px);transform:translateX(-50%);z-index:4;min-height:36px;padding:4px 14px;border:2px solid var(--acc);font:700 14.5px/1.2 "Noto Sans TC",sans-serif;color:inherit;cursor:pointer}#rb[hidden]{display:none}</style>
+<style>
+#mine{position:absolute;left:9px;bottom:calc(5px + 104px + 20px);z-index:3;display:grid;gap:1px;text-align:left;padding:6px 13px;line-height:1.3;cursor:pointer;color:inherit;box-shadow:0 0 0 2px #e9bd3c,0 3px 9px rgba(8,6,4,.5)}#mine[hidden]{display:none}#mine b{font-size:15px}#mine i{font-style:normal;font-size:12.5px;color:var(--dim)}
+#life{position:absolute;inset:7px;overflow:auto;overscroll-behavior:contain;padding:0 15px 15px;z-index:8;font-size:14.5px;line-height:1.5}#life[hidden]{display:none}
+#life .hd{position:sticky;top:0;margin:0 -15px;padding:12px 58px 9px 15px;background:var(--pn);z-index:1;border-bottom:1px solid var(--line)}#life h2{font-size:25px;line-height:1.3}#life .hd p{margin:0;color:var(--dim)}#life .x{position:absolute;right:6px;top:6px;width:44px;height:44px;font-size:23px;line-height:1;color:var(--ink)}
+#life .ways{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:5px}#life .ways li{display:grid;grid-template-columns:5.6em minmax(0,1fr) 4em;gap:9px;align-items:center}#life .ways i{height:11px;border-radius:6px;background:linear-gradient(90deg,var(--me) var(--w),var(--well) 0)}#life .ways b{font-weight:600}#life .ways span{text-align:right;font-variant-numeric:tabular-nums}
+#life .nt{margin:9px 0 0;color:var(--dim);font-size:13.5px}#life .nt:empty{display:none}#life .nt:not(.f){color:var(--acc);font-weight:700;font-size:14.5px}
+#life .ms{display:grid;gap:8px;margin:13px 0 4px}#life .ms button{display:grid;gap:1px;text-align:left;padding:9px 13px 10px;min-height:56px;border-radius:var(--rd);background:var(--well);box-shadow:inset 0 0 0 1.5px var(--line);color:var(--ink)}#life .ms b{font:var(--hw) 19px/1.35 var(--hf)}#life .ms span{font-size:13.5px;line-height:1.45;color:var(--dim)}#life .ms .a{background:var(--on);color:var(--onk);box-shadow:none}#life .ms .a span{color:inherit;opacity:.85}#life .ms button:hover{filter:brightness(1.08)}
+#life h3{font:var(--hw) 17px/1.3 var(--hf);margin:15px 0 7px}#life .pk>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}#life .pk>div button{display:grid;justify-items:center;gap:2px;padding:6px 2px;color:var(--ink);line-height:1.3}#life .pk canvas{width:56px;height:56px;border-radius:50%;box-shadow:0 0 0 1.5px var(--line)}#life .pk>div b{font-size:14px}#life .pk>div span{font-size:12.5px;color:var(--dim);text-align:center}
+.fp{list-style:none;margin:0;padding:0;display:grid;gap:6px}.fp button{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:baseline;width:100%;text-align:left;padding:8px 12px;border:0;border-left:5px solid #e9bd3c;border-radius:4px;background:var(--well,rgba(127,120,90,.16));color:inherit;font:inherit;cursor:pointer}.fp b{font-size:16px}.fp i{font-style:normal;font-size:13px;opacity:.75}.fp span{grid-column:1/-1;font-size:14px;line-height:1.5}
+.lvb{display:grid;gap:7px;margin:12px 0 4px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.lvb button{min-height:44px;padding:4px 10px;border-radius:var(--rd);background:var(--well);box-shadow:inset 0 0 0 1.5px var(--line);font-weight:700;color:var(--ink)}.lvb .on{background:var(--on);color:var(--onk);box-shadow:none}
+#card .lv{background:#e9bd3c;color:#2a1a0c}
+#layer{position:fixed;inset:0;z-index:90;display:grid;grid-template-rows:auto minmax(0,1fr);background:#1c1610}#layer[hidden]{display:none}#layer iframe{width:100%;height:100%;border:0;display:block;grid-row:2;grid-column:1}#layer .lb{display:flex;align-items:center;gap:12px;padding:calc(4px + env(safe-area-inset-top,0px)) 14px 4px 5px;color:#f4e8cf;font:600 15.5px/1.2 "Noto Sans TC",sans-serif;border-bottom:2px solid #e9bd3c}#layer .lb button{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 14px 0 9px;border:0;border-radius:6px;background:#e9bd3c;color:#2a1a0c;font:inherit;font-weight:700;cursor:pointer;flex:none}#layer .lb svg{width:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}#layer .lb b{font:700 20px/1.2 "LXGW WenKai TC",serif;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#layer .lb span{white-space:nowrap;opacity:.82}
+#layer .lw{display:none;grid-row:2;grid-column:1;z-index:1;place-content:center;justify-items:center;gap:6px;background:#1c1610;color:#f4e8cf;font:500 16px/1.6 "Noto Sans TC",sans-serif}#layer .lw b{font:700 30px/1.3 "LXGW WenKai TC",serif}#layer.wait .lw{display:grid}
+html.inlayer{overflow:hidden}
+#hu{background:#4b2f1d;color:#f6ead2}#hu .g{display:grid;gap:26px 52px}#hu h3{font-size:24px;margin:0 0 9px}#hu .ex{display:grid;gap:9px}#hu .ex button{display:grid;gap:2px;text-align:left;padding:13px 17px;border:0;border-radius:5px;background:#f0dfbb;color:#2a1a0c;font:inherit;cursor:pointer}#hu .ex b{font:700 20px/1.35 "LXGW WenKai TC",serif}#hu .ex span{font-size:15px;line-height:1.55}#hu .ex .fr{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px #d9bd86}#hu table{width:100%;border-collapse:collapse}#hu td,#hu th{padding:10px 12px 10px 0;border-bottom:1px solid #8a6a45;text-align:left;vertical-align:top;font-size:15.5px;line-height:1.6}#hu th{color:#e9bd3c}#fpl{--well:#ffffff14}#fpl .nt{opacity:.8}@media(min-width:800px){#hu .g{grid-template-columns:1fr 1fr}#life{inset:10px auto 10px 10px;width:420px}}@media(min-width:900px){#mine{left:14px;bottom:158px}}
+</style>
+<link rel="stylesheet" href="shell.css">
+<main id="app" data-era="3"><h1 class="vh">山河與人：動態地球引擎的地圖和人物</h1>
+<div id="map"><canvas id="gl" aria-hidden="true"></canvas><canvas id="ov" tabindex="0" role="application" aria-label="示範地圖。方向鍵移動，加減鍵縮放，Enter 選取畫面中央。"></canvas><div id="load">展開地圖</div></div>
+<div id="syn" class="chip"><i></i><span></span><em>國界與數值為示範</em></div>
+<div id="top"><div id="al" role="group" aria-label="眼前的事"></div><button id="rb" class="pl" type="button" hidden>改過的規則</button><div id="tray" aria-label="收起來的視窗"></div></div>
+<div id="bar" class="pl"><button id="rl" aria-label="回到所在地"><canvas id="rc"></canvas><span><b id="rn"></b><i id="ra"></i></span></button><div id="res"></div></div>
+<nav id="rail" aria-label="主選單"></nav>
+<aside id="out" class="pl" aria-label="盯著的事"></aside>
+<button id="face" aria-expanded="false" aria-controls="pp"><canvas id="fc"></canvas><span id="fn" class="chip"><b></b><i></i></span></button>
+<button id="mine" class="chip" type="button" hidden><b></b><i></i></button>
+<div id="mid"><div id="words" role="group" aria-label="看哪一種" hidden></div><div id="ht" aria-label="你的國家掌握的科技"></div>
+<section id="tline" class="pl" aria-label="時間軸"><div id="hb"><canvas id="hc" tabindex="0" role="slider" aria-label="年代" aria-valuemin="0" aria-valuemax="100"></canvas></div><div id="tl"><button id="play" aria-label="播放"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></button><div id="tk"><s></s><input type="range" id="time" min="0" max="30" step="1" value="12" aria-label="日期"><div><span>歷史</span><span>第 12 日</span><span>預測</span></div></div><button id="lev" aria-pressed="false">預覽築堤</button></div><div id="hf"><span id="stamp" class="chip"></span><p id="hs2" aria-live="polite"></p><button id="hx" aria-pressed="false">遇大事停</button></div><div id="legend" aria-label="圖例"></div></section></div>
+<div id="ctl"><div id="scale"><div id="stops" class="chip" role="group" aria-label="尺度"></div><button id="t3" class="chip" type="button" aria-label="3D 地形">3D</button><button id="man" class="chip" type="button">人</button><button id="dive" class="chip" aria-label="一鏡到底"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v14M7 12l5 5 5-5M5 21h14"/></svg></button></div>
+<div id="lens" class="pl" role="group" aria-label="地圖模式"></div>
+<section id="hist" class="pl" aria-label="日期和速度"><div id="hr"><button id="hp" aria-label="播放"></button><div><b id="hy"></b><span id="hs"></span></div><div id="spd"><div id="hv" role="group" aria-label="播放速度"></div><div id="md" role="group" aria-label="時間尺度"><button data-m="year" aria-pressed="true">年代</button><button data-m="day" aria-pressed="false">30 日</button></div></div></div><div id="lifebar" hidden></div></section></div>
+<div id="card" class="pl" hidden aria-live="polite"></div><div id="toast" class="pl" hidden role="status"></div><section id="pp" hidden aria-label="人物"></section><section id="tr" hidden aria-label="來歷"></section><section id="tree" hidden aria-label="科技樹"></section>
+<section id="guide" class="pl" hidden aria-live="polite"><div id="gd"></div><h2 id="gt"></h2><p id="gx"></p><div class="nav"><button id="prev">上一步</button><button id="next">下一步</button></div><button id="gt2">關閉導覽</button></section>
+<div id="tip" class="pl" role="tooltip" hidden></div><div id="menu" class="pl" role="menu" hidden></div></main>
+<div id="shelf" aria-hidden="true">
+
+
+<section class="band" id="hu"><div class="in"><h2><span style="display:inline-block">每一縣、每一年，</span><span style="display:inline-block">都走得進去</span></h2>
+<p>地圖和人物是同一個世界。在地圖上選好地方和年份，就生在那裡：那裡的人怎麼過日子、會什麼、歸誰管，都是地圖上原本的樣子。地圖上哪一年地震、鬧瘟疫、換了朝代，他就會遇到，還是同一件事，不會另外再抽一次。</p>
+<div class="g"><div><h3>先試這幾個</h3><div class="ex">
+<button data-live="open,176,1082"><b>路公渡，1082 年</b><span>印刷和市鎮都有了。種田的最多，每十個人有一個在城裡。</span></button>
+<button data-live="open,445,408"><b>湄屯，408 年</b><span>十七年後，一場瘟疫會帶走這裡將近一半的人。你在地圖上看得到，他不知道。</span></button>
+<button data-live="open,7,760"><b>聽渚，760 年</b><span>會打鐵的人越來越少。再過一代，這裡的日子會退回從前。</span></button>
+<button data-live="open,554,225"><b>雁，225 年</b><span>海邊的小地方。大風雨來的那一年，三分之一的人沒能活下來。</span></button>
+<button data-live="free" class="fr"><b>不從地圖，自己選</b><span>原來的「河谷一年」照舊：五種社會、五個時代、三個人的一年，都在。</span></button></div></div>
+<div><h3>你在地圖上活過的人</h3><div id="fpl"><p class="nt">還沒有。過完一段日子，這裡會多一張收據。</p></div></div></div>
+<table class="stack"><thead><tr><th>地圖上的</th><th>落到人身上</th></tr></thead><tbody>
+<tr><td>這一縣會什麼（326 樣科技，會失傳）</td><td>活在哪一種日子裡：早期農村、古代、近古、消毒之後、現代。只看當地會什麼，不看年份，所以同一年隔壁縣可能不一樣，失傳了也會退回去。</td></tr>
+<tr><td>怎麼討生活：打獵、放牧、種田、開店</td><td>生在哪種人家。各種人家占多少寫在旁邊，也可以讓老天抽。</td></tr>
+<tr><td>那一年那一場大災，和它帶走多少人</td><td>家人撐不撐得過、家當剩多少、要不要逃。逃的話，去地圖上那些人去的那一縣。</td></tr>
+<tr><td>換了誰管、換了什麼文字、信了什麼、學會或忘了什麼</td><td>變成家裡聽到的消息。</td></tr>
+<tr><td>這一縣真實的高低和海岸</td><td>走進去的那塊地。大形用真的高程，十八公里以內的起伏是補的；太小的島看不到，地形是編的，畫面上會說。</td></tr>
+<tr><td>那一國叫什麼、有多少人、怎麼組成</td><td>坐進去的那張位子，和每年的荒年、死傷。</td></tr>
+<tr><td>主君、縣令、商人、農家這些人</td><td>點開看本人。同一條傳承線，一代像一代；也能從他出生那年活起。</td></tr></tbody></table>
+<p>人活過的事記成收據，放在地圖旁邊，地圖的歷史一個字都不改。用他的眼睛看地圖時，只看得到消息傳得到的地方，也看不到還沒過的年；切到全知，看得到全部，但全知不能替他做決定。</p></div></section>
+
+<style>
+#desk{--row:minmax(0,1fr) 6.4em;--px:max(4.5vw,18px)}#desk .in{gap:14px}#desk h3{margin-top:16px}
+#desk .dkc{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*var(--px));padding:2px var(--px) 4px;scroll-padding:0 var(--px);scroll-snap-type:x proximity}
+#desk button{font:16px/1.3 "Noto Sans TC",sans-serif;color:inherit;cursor:pointer}
+#desk .dkc button{flex:none;scroll-snap-align:start;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:4px;background:transparent;font-weight:500;white-space:nowrap}#desk .dkc button[aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:var(--bg);font-weight:700}#desk .dkc i{font-style:normal;font-size:13px;margin-left:6px;padding:1px 6px;border-radius:9px;background:var(--cin);color:var(--bg);font-weight:700}
+#desk .dkh{margin:4px 0 2px;font-size:16px;color:var(--mut)}
+#desk .dkr{border-top:1px solid var(--line);padding:10px 0 6px;max-width:760px}#desk .dkr:last-child{border-bottom:1px solid var(--line)}
+#desk .dkr .a{display:grid;grid-template-columns:var(--row);gap:10px;align-items:center}#desk .dkr label{font-weight:600;font-size:16.5px;line-height:1.35}
+#desk .dkr .v{display:flex;align-items:center;gap:4px;justify-content:flex-end}#desk .dkr input[type=text]{width:100%;font:600 17px/1.2 "Noto Sans TC",sans-serif;font-variant-numeric:tabular-nums;text-align:right;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;min-height:44px;padding:4px 2px}#desk .dkr.ch input[type=text]{color:var(--cin);border-bottom-color:var(--cin)}#desk .dkr input[type=text]:focus-visible{outline:2px solid var(--cin);outline-offset:1px}
+#desk .dkr input[type=range]{--tr:var(--line);width:100%;height:44px;margin:0}
+#desk .dkr p{font-size:14.5px;line-height:1.5;color:var(--mut);max-width:none}#desk .dkr .b{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;min-height:26px}
+#desk .dkr .u{flex:none;background:none;border:0;font-size:14.5px;color:var(--cin);min-height:44px;margin:-10px 0;padding:0 0 0 10px;font-weight:600;white-space:nowrap}#desk .dkr .u[hidden]{display:none}
+#desk details.dg{border-bottom:1px solid var(--line);max-width:760px}#desk details.dg summary{min-height:48px;display:flex;align-items:center;gap:10px;cursor:pointer;font-weight:600;font-size:16.5px;list-style:none}#desk details.dg summary::-webkit-details-marker{display:none}#desk details.dg summary::before{content:"";width:8px;height:8px;border:solid var(--mut);border-width:0 2px 2px 0;transform:rotate(-45deg);transition:transform .15s}#desk details.dg[open] summary::before{transform:rotate(45deg)}#desk details.dg summary em{font-style:normal;font-weight:400;font-size:14.5px;color:var(--mut);margin-left:auto}
+#dkbar{position:sticky;bottom:0;z-index:4;background:var(--bg);border-top:2px solid var(--jade);margin:0 calc(-1*var(--px));padding:10px var(--px) calc(10px + env(safe-area-inset-bottom,0px))}#dkbar .m{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:760px}#desk .vo-go{margin:0;background:var(--jade);border-color:var(--jade);color:var(--bg);font-weight:700;min-width:5.6em}#desk .vo-go:disabled{background:transparent;border-color:var(--line);color:var(--mut);cursor:default}#dkbar b{font-size:16px}#dkbar small{display:block;font-size:14px;color:var(--mut);line-height:1.4}#dkbar .t{flex:1 1 12em}
+#dkbar .g{height:6px;border-radius:3px;background:var(--line);margin-top:10px;overflow:hidden;max-width:760px}#dkbar .g[hidden]{display:none}#dkbar .g i{display:block;height:100%;width:0;background:var(--cin);transition:width .4s linear}
+#desk .sb{border:1px solid var(--line);border-radius:4px;background:transparent;min-height:44px;padding:6px 14px}#desk .sb[aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:var(--bg)}
+#dkpre{display:flex;flex-wrap:wrap;gap:8px;max-width:820px}#dkpre button{text-align:left}
+#dkres{max-width:760px;margin-top:8px}#dkres[hidden]{display:none}#dkres table{width:100%;border-collapse:collapse;font-size:15.5px}#dkres td,#dkres th{padding:9px 4px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}#dkres td:first-child,#dkres th:first-child{text-align:left;white-space:normal}#dkres th{font-size:14px;color:var(--mut);font-weight:500}#dkres td.x{color:var(--cin);font-weight:700}#dkres .m{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+#dkio{max-width:760px}#dkio textarea{width:100%;min-height:120px;font:16px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;padding:10px;resize:vertical}#dkio .m{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 14px}
+#dkl .em{padding:16px 0;color:var(--mut)}
+#dknow{border:1px solid var(--cin);border-left-width:6px;padding:12px 14px;max-width:760px}#dknow[hidden]{display:none}#dknow p{margin-bottom:8px}
+@media(min-width:760px){#desk .dkr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:30px;align-items:start}#desk .dkr .s{grid-column:2;grid-row:1}#desk .dkr .b{grid-column:1/-1}}
+</style>
+<section class="band" id="desk"><div class="in"><h2><span style="display:inline-block">每一套規則，</span><span style="display:inline-block">都能自己調</span></h2>
+<p>口語、文字、傳說、經濟、天災、科技，全部 533 個數字都放在這裡，科技樹上每一格有多難也能改。改完會在你的電腦上把七千年真的重算一次，再換到地圖上看。</p>
+<div id="dknow" hidden></div>
+<h3>現成的改法</h3>
+<div id="dkpre"></div>
+<h3>自己改</h3>
+<div class="dkc" id="dkc" role="group" aria-label="哪一套規則"></div>
+<div id="dkl"></div>
+<div id="dkbar"><div class="m"><div class="t" id="dkst" role="status"><b>還沒改</b><small>現在是原本那一版。</small></div><button class="sb" id="dkhow" type="button" hidden></button><button class="vo-go" id="dkgo" type="button" disabled>重算</button></div><div class="g" id="dkg" hidden><i></i></div></div>
+<div id="dkres" hidden aria-live="polite"></div>
+<details class="dg" id="dkio"><summary>存起來，或帶給 GPT</summary><p style="margin-bottom:10px">這一段文字只寫你改過的數字。複製下來，貼回來就是同一套規則；放進交接包的程式，會算出一模一樣的歷史。</p><textarea id="dktx" spellcheck="false" aria-label="規則檔"></textarea><div class="m"><button class="sb" id="dkcp" type="button">複製</button><button class="sb" id="dkpa" type="button">照這段套用</button></div></details>
+<p style="font-size:15px;color:var(--mut)">哪一縣人多、哪裡有路、地形和最早的疆域是底圖，不在這裡改。數字多半是設計值，不是量出來的；取自研究的會寫在說明裡。重算只換地圖，下面文章裡的數字說的都是原本那一版。</p>
+</div></section>
+<style>
+#mk .ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end}
+#mk .ctl label{display:grid;gap:3px;font-size:14px;color:var(--mut);flex:1 1 280px}
+#mk select{font:16px/1.4 "Noto Sans TC",sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:6px 10px;width:100%}
+#mk select option{color:#12292d;background:#fff}
+#mk .two{display:grid;gap:20px 44px}
+#mk .two h3{border-top:2px solid var(--ink);padding-top:12px;margin-bottom:2px}
+#mk dl.c{margin:0;display:grid;grid-template-columns:5.4em minmax(0,1fr);font-size:15.5px;line-height:1.5}
+#mk dl.c>*{margin:0;padding:7px 0;border-bottom:1px solid var(--line)}
+#mk dl.c dt{font-weight:700}
+#mk .rl{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+#mk .rl th,#mk .rl td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}
+#mk .rl th{font-weight:700}
+#mk .rl thead th{border-bottom:2px solid var(--ink)}
+#mk .rl thead{display:none}
+#mk .rl tr{display:block;padding:9px 0;border-bottom:1px solid var(--line)}
+#mk .rl th,#mk .rl td{display:block;border:0;padding:0}
+#mk .rl td:before{content:attr(data-l) "　";color:var(--mut);font-size:13.5px}
+@media(min-width:760px){#mk .two{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){#mk .rl thead{display:none}#mk .rl tr{display:block;padding:9px 0;border-bottom:1px solid var(--line)}#mk .rl th,#mk .rl td{display:block;border:0;padding:0}#mk .rl td:before{content:attr(data-l) "　";color:var(--mut);font-size:13.5px}}
+#mk .strip figure{flex-basis:132px}#mk .strip canvas{width:132px;height:132px;background:color-mix(in srgb,var(--ink) 6%,transparent)}#mk .strip .old canvas{background:#d9bf8c}
+#mk .ctl label{max-width:460px}#mka{display:grid;grid-template-columns:repeat(auto-fill,minmax(152px,1fr));gap:0 18px;margin-top:14px}#mka figure{margin:0;padding:9px 0 8px;border-top:1px solid var(--line)}#mka canvas{width:100%;max-width:230px;height:auto;aspect-ratio:5;display:block}#mka figcaption{font-size:14.5px;line-height:1.45;color:var(--mut)}#mka b{color:var(--ink);font-size:17px;margin-right:8px;font-family:"Noto Sans",sans-serif}#mka i{font-style:normal;color:var(--ink)}
+#mkb{margin:0;display:grid;gap:10px}#mkb div{display:grid;grid-template-columns:5.2em minmax(0,1fr) 3.2em;gap:4px 10px;align-items:center;font-size:15px;font-variant-numeric:tabular-nums}#mkb dt,#mkb dd{margin:0}#mkb .b{height:16px;background:color-mix(in srgb,var(--ink) 9%,transparent);border-radius:0 3px 3px 0}#mkb .b i{display:block;height:100%;width:calc(var(--w)*1%);background:var(--jade);border-radius:0 3px 3px 0}
+#mk .go{font:600 16px/1.3 "Noto Sans TC",sans-serif;min-height:44px;padding:8px 16px;border:1px solid var(--ink);border-radius:4px;background:transparent;color:var(--ink);cursor:pointer}
+</style>
+<section class="band" id="mk"><div class="in"><h2><span style="display:inline-block">字從部落的記號</span><span style="display:inline-block">長出來</span></h2>
+<p>前 4000 年沒有國家，也沒有文字。每個部落拿身邊最要緊的東西當徽記，住的地方也只畫一張圖。嘴上分得清誰是誰，畫出來卻常常一樣，所以才一張一張往上加。後來的字，就是這些圖加多了、寫快了、變了形的樣子。</p>
+<p><button class="go" id="mkm" type="button">在地圖上看前 4000 年的部落</button></p>
+<h3>挑一個字，從最早的圖看起</h3>
+<div class="ctl"><label>地名的第一個字<select id="mks"></select></label></div>
+<p id="mkw" aria-live="polite"></p>
+<div class="strip" id="mko" tabindex="0" role="group" aria-label="一個字從記號到今天的樣子"></div>
+<h3><span style="display:inline-block">拼音的字母，</span><span style="display:inline-block">也是徽記變來的</span></h3>
+<p>記意思的字留下圖和意思。拼音的字只留下圖和開頭那個音：大家看到這個徽記，會叫出那個部落的名字，久了就只拿它記第一個音。環字例外，它是官府照發音設計的，不從徽記來。</p>
+<div class="ctl"><label>哪一套字<select id="mkf"></select></label></div>
+<div id="mka" aria-live="polite"></div>
+<div class="two"><div><h3>越來越擠，才越來越複雜</h3><dl id="mkb"><div><dt>前 4000 年</dt><dd class="b"><i style="--w:0.0"></i></dd><dd>0%</dd></div><div><dt>前 3500 年</dt><dd class="b"><i style="--w:39.1"></i></dd><dd>9%</dd></div><div><dt>前 3000 年</dt><dd class="b"><i style="--w:73.9"></i></dd><dd>17%</dd></div><div><dt>前 2500 年</dt><dd class="b"><i style="--w:87.0"></i></dd><dd>20%</dd></div><div><dt>前 2000 年</dt><dd class="b"><i style="--w:95.7"></i></dd><dd>22%</dd></div><div><dt>前 1400 年</dt><dd class="b"><i style="--w:100.0"></i></dd><dd>23%</dd></div></dl><p style="font-size:15px;color:var(--mut);margin-top:12px">還只有記號的地方裡，用兩張圖以上的占多少。</p></div>
+<div><h3>記號為什麼會變</h3><dl class="c"><dt>撞圖</dt><dd>鶴和雁都畫一隻鳥，附近的人分不清，小的那邊加一張圖。137 次</dd><dt>同名</dt><dd>附近有兩個雁，其中一個加上地形，變成「雁溪」。75 次</dd><dt>分家</dt><dd>部落太大，或話已經不同，分出去的人在老徽記上加自己的圖。130 次</dd><dt>合併</dt><dd>兩群人差不多大，兩個徽記並排。10 次</dd><dt>寫進簿冊</dt><dd>有了文字，單名補成雙名；有了城、埠、關，名字也跟著加</dd></dl></div></div>
+<div class="two"><div><h3>部落後來去哪了</h3><dl class="c"><dt>建國</dt><dd>16 個，其中 15 個直接拿部落名當國名，例如瀾部建了瀾邑</dd><dt>併進別國</dt><dd>305 個，名字還留在地名和姓裡</dd><dt>併進別的部落</dt><dd>64 個</dd><dt>不再論部落</dt><dd>120 個，有了印刷和機器以後改論地方</dd></dl></div>
+<div><h3>記號留下的東西</h3><dl class="c"><dt>地名</dt><dd>最早都是一個字、一張圖。後半的城、埠、關、橋，要等真的有了才加上</dd><dt>國名</dt><dd>15 個國家的第一個字，是建國那個部落的名字</dd><dt>姓</dt><dd>方字區的人，姓取自祖上的部落。人像面板看得到是哪一部</dd><dt>字母</dt><dd>四套拼音文字，72 個字母裡有 49 個來自附近的部落，其他取自附近的地方和身邊的東西</dd></dl></div></div>
+<h3>和真實的歷史比</h3>
+<table class="rl"><thead><tr><th>例子</th><th>真實</th><th>模擬</th></tr></thead><tbody>
+<tr><th>埃及最早的字</th><td data-l="真實">約前 3200 年的小牌，一塊一到四個符號，畫鳥、蠍子、山、水，其中一些記的是貨從哪裡來</td><td data-l="模擬">地名用一到三張圖</td></tr>
+<tr><th>兩河的城市</th><td data-l="真實">最早的泥板時代，有些印章上一排符號，各代表一座城</td><td data-l="模擬">每個部落一個徽記，中心的地名用同一張圖</td></tr>
+<tr><th>商代的族徽</th><td data-l="真實">青銅器上約有 700 種，比同時的甲骨文更像圖。算族名還是職名，學者還在爭論</td><td data-l="模擬">前後 506 個部落，同一張圖常有人重複用</td></tr>
+<tr><th>商周的地名</th><td data-l="真實">有些來自部族名號；普通地名後來又變成國名，國名再變成姓</td><td data-l="模擬">部落名變成地名、國名和姓</td></tr>
+<tr><th>漢字的複雜程度</th><td data-l="真實">量過三千六百年的字形，今天的字比最早的複雜，因為要分得清</td><td data-l="模擬">只有記號的時代，兩張圖以上的從零升到 23%</td></tr>
+<tr><th>最早的字母</th><td data-l="真實">畫一個牛頭，只取「牛」的第一個音，後來變成 A</td><td data-l="模擬">畫一個部落的徽記，只取部落名的第一個音</td></tr>
+<tr><th>瓦伊文字</th><td data-l="真實">1833 年左右新造的音節文字，171 年裡字形越寫越簡單</td><td data-l="模擬">字母從圖變成幾筆；造好後的一百多年再磨掉多餘的筆畫</td></tr>
+</tbody></table>
+<h3>核對</h3>
+<p>記號改了 1,657 次，每一次都查得到原因，慢的全部壓滿九十年。部落名是隨機的，徽記的圖是我自己畫的，沒有描任何出土器物。第二張圖大多取自後來那個字的聲旁，有些是照字形猜的，不是考據。字母中間那兩步是用圖和字母的形狀推出來的。</p>
+<p style="font-size:14.5px;color:var(--mut)">依據：<a href="https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2023-08/010087813.pdf">埃及的小牌和陶器記號</a>、<a href="https://archive.archaeology.org/9903/newsbriefs/egypt.html">小牌上的產地</a>、<a href="https://core.ac.uk/download/188183853.pdf">兩河的城市印章</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12949599">商代族徽和甲骨文</a>、<a href="https://archaeology.pku.edu.cn/zuhuineihanyushangdaideguojiajiegou_caodazhi.pdf">族徽是不是族名的爭論</a>、<a href="https://cssn.cn/lsx/lsx_zgs/202210/t20221024_5552572.shtml">商周地名的來源</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9987343">漢字沒有越來越簡單</a>、<a href="https://www.penn.museum/sites/expedition/the-alphabet/">字母取第一個音</a>、<a href="https://www.journals.uchicago.edu/toc/ca/2021/62/6">瓦伊文字越寫越簡單</a>。</p>
+</div></section>
+<style>
+#ld .ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end}
+#ld .ctl label{display:grid;gap:3px;font-size:14px;color:var(--mut);flex:1 1 280px;max-width:460px}
+#ld select,#ld input[type=number]{font:16px/1.4 "Noto Sans TC",sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:6px 10px;width:100%;box-sizing:border-box}
+#ld select option{color:#12292d;background:#fff}
+#ld input[type=range]{--tr:var(--line);width:100%;margin:0;height:44px}
+#ld .two{display:grid;gap:20px 44px}
+#ld .two h3{border-top:2px solid var(--ink);padding-top:12px;margin-bottom:2px}
+#ld dl.c{margin:0;display:grid;grid-template-columns:5.4em minmax(0,1fr);font-size:15.5px;line-height:1.5}
+#ld dl.c>*{margin:0;padding:7px 0;border-bottom:1px solid var(--line)}
+#ld dl.c dt{font-weight:700}
+#ld .rl{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+#ld .rl th,#ld .rl td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}
+#ld .rl th{font-weight:700}
+#ld .rl thead th{border-bottom:2px solid var(--ink)}
+@media(max-width:560px){#ld .rl thead{display:none}#ld .rl tr{display:block;padding:9px 0;border-bottom:1px solid var(--line)}#ld .rl th,#ld .rl td{display:block;border:0;padding:0}#ld .rl td:before{content:attr(data-l) "　";color:var(--mut);font-size:13.5px}}
+#ld .strip figure{flex-basis:150px}#ld .strip canvas{width:150px;height:150px}
+#ldn{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:0 32px}
+#ldn li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:2px 14px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+#ldn canvas{width:100%;height:72px;display:block;object-fit:contain}
+#ldn b{font-size:16px}#ldn small{grid-column:1/-1;font-size:14px;line-height:1.45;color:var(--mut)}#ldn span{display:block;font-size:13.5px;color:var(--mut);font-weight:400}
+#ldf{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+#ldf th,#ldf td{padding:7px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+#ldf thead th{font-size:13.5px;color:var(--mut);vertical-align:bottom;line-height:1.35}
+#ldf tbody th{width:4.4em}#ldf td:nth-child(3),#ldf td:nth-child(4),#ldf th:nth-child(3),#ldf th:nth-child(4){width:5.4em;text-align:right}#ldf td:nth-child(3){font-weight:700}
+#ldf .p{position:relative;height:18px;margin:0 10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat}
+#ldf .p i{position:absolute;top:50%;width:12px;height:12px;border-radius:50%;transform:translate(-50%,-50%);left:calc(var(--x)*1%);background:var(--jade);box-shadow:0 0 0 2px var(--bg)}
+#ldf .p i.o{background:var(--bg);box-shadow:inset 0 0 0 2px var(--mut),0 0 0 2px var(--bg)}
+#ldf .ax{display:flex;justify-content:space-between;margin:0 10px}#ldf .ax i{font-style:normal}
+#ldk{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--mut);margin:6px 0}#ldk i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--jade);margin-right:6px}#ldk i.o{background:transparent;box-shadow:inset 0 0 0 2px var(--mut)}
+#ld .go{font:600 16px/1.3 "Noto Sans TC",sans-serif;min-height:44px;padding:8px 16px;border:1px solid var(--ink);border-radius:4px;background:transparent;color:var(--ink);cursor:pointer}
+@media(min-width:760px){#ld .two,#ldn{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="ld"><div class="in"><h2><span style="display:inline-block">字也從帳裡</span><span style="display:inline-block">長出來</span></h2>
+<p>徽記說得清「我們是誰」，說不清「誰欠誰幾袋糧」。東西少、都是熟人的時候，用記的就好。往來一多，先要記幾個，再要記是什麼，再要記是誰的。等到人名多到徽記畫不出來，只好照聲音寫，那一步就是文字。</p>
+<p><button class="go" id="ldm" type="button">在地圖上看誰先有字</button></p>
+<h3>挑一個地方，看它的帳</h3>
+<div class="ctl"><label>地方<select id="lds"></select></label></div>
+<p id="ldw" aria-live="polite"></p>
+<div class="strip" id="ldo" tabindex="0" role="group" aria-label="一筆帳怎麼一步一步變成文字"></div>
+<h3>往來越多，越早有字</h3>
+<p>把 573 個縣照前 1000 年的往來分成五份，看每一份過半數的縣在哪一年開始寫字。</p>
+<div id="ldk"><span><i></i>這一版</span><span><i class="o"></i>對照：把各縣的往來打亂重抽</span></div>
+<table id="ldf"><thead><tr><th scope="col">往來</th><th scope="col"><span class="ax"><i>早</i><i>晚</i></span></th><th scope="col">這一版</th><th scope="col">打亂</th></tr></thead><tbody><tr><th scope="row">最多</th><td><div class="p"><i class="o" style="--x:79.5"></i><i style="--x:9.0"></i></div></td><td>前 525</td><td>850</td></tr><tr><th scope="row">次多</th><td><div class="p"><i class="o" style="--x:84.1"></i><i style="--x:19.5"></i></div></td><td>前 320</td><td>940</td></tr><tr><th scope="row">中間</th><td><div class="p"><i class="o" style="--x:93.2"></i><i style="--x:58.5"></i></div></td><td>440</td><td>1118</td></tr><tr><th scope="row">次少</th><td><div class="p"><i class="o" style="--x:96.2"></i><i style="--x:81.8"></i></div></td><td>895</td><td>1175</td></tr><tr><th scope="row">最少</th><td><div class="p"><i class="o" style="--x:98.2"></i><i style="--x:111.5"></i></div></td><td>1475</td><td>1215</td></tr></tbody></table>
+<p style="font-size:15px;color:var(--mut)">打亂以後差距縮到四百年左右，沒有消失，因為國家的簿冊、經書和鄰居還是會把字帶過來。</p>
+<h3>同一個數，六種寫法</h3>
+<div class="ctl"><label>數目<input type="number" id="ldi" min="1" max="7999" step="1" value="248" inputmode="numeric"></label><label><span>拉著改</span><input type="range" id="ldr" min="1" max="7999" step="1" value="248" aria-label="拉著改數目"></label></div>
+<ul id="ldn" aria-live="off"></ul>
+<div class="two"><div><h3>一步一步怎麼走</h3><dl class="c"><dt>刻痕</dt><dd>一年經手 300 馱以上，靠記性會漏</dd><dt>加貨物</dt><dd>900 馱以上，貨有三種以上，只刻數目分不清</dd><dt>加徽記</dt><dd>2,000 馱以上，和三群以上的人來往</dd><dt>自己想出字</dt><dd>4,000 馱以上，有城或國家的倉庫，徽記帳用過八代，而且人多到徽記分不清。附近還沒有人會寫才需要自己想</dd></dl><p style="font-size:15px;color:var(--mut);margin-top:12px">每一步的理由都要連續三代成立。往來掉到門檻的四成以下，記法也會慢慢沒人用。</p></div>
+<div><h3>大多數是學來的</h3><dl class="c"><dt>學記帳</dt><dd>跟做買賣的對方學，1,006 次</dd><dt>學寫字</dt><dd>往來的人會寫，跟著學，469 個縣</dd><dt>另造一套</dt><dd>看過別人寫字，照自己的話換一套，5 個縣</dd><dt>國家要求</dt><dd>都城要簿冊，43 個縣</dd><dt>經書帶來</dt><dd>28 個縣</dd><dt>自己想出來</dt><dd>只有 1 個：潭津（前 1658 年）</dd></dl></div></div>
+<h3>有帳，不一定有字</h3>
+<p>386 個縣走過「再加徽記」這一步，之後過了 830 年才有過半數會寫字，最久的停了 3,165 年。帳本身不會自動變成文字。</p>
+<h3>和真實的歷史比</h3>
+<table class="rl"><thead><tr><th>例子</th><th>真實</th><th>模擬</th></tr></thead><tbody>
+<tr><th>兩河的泥板</th><td data-l="真實">早期留下約六千片，內容幾乎都是管理的帳。先有數目的印痕，後有字</td><td data-l="模擬">先數目，再貨物，再徽記，最後才有字</td></tr>
+<tr><th>泥丸算不算文字的前身</th><td data-l="真實">有學者說是，但很多泥丸出現在和帳無關的地方，例如小孩的墓</td><td data-l="模擬">直接採用「是」，這是一種說法，不是定論</td></tr>
+<tr><th>印加的繩結</th><td data-l="真實">十進位，位置分明，管得了一個大國，卻沒有文字</td><td data-l="模擬">鞍部的繩結也只記數，字是看過別人寫才另造的</td></tr>
+<tr><th>商代的甲骨</th><td data-l="真實">現存最早成篇的字是占卜，不是帳。有人認為帳寫在竹木上爛掉了，有人不同意</td><td data-l="模擬">方字從帳裡來，採用前一種說法</td></tr>
+<tr><th>希臘的線形文字 B</th><td data-l="真實">幾乎只用來記宮殿的帳。宮殿毀了以後，幾百年看不到文字</td><td data-l="模擬">會寫字的人斷過 9 次，在 6 個縣，都是沒有人接手；最久的雁浦隔了 500 年才又有人會。沒有整片一起忘掉過</td></tr>
+<tr><th>希臘的字母</th><td data-l="真實">約前 8 世紀從腓尼基人學來，多半是透過買賣，細節不清楚</td><td data-l="模擬">469 個縣跟著買賣的對方學會</td></tr>
+</tbody></table>
+<h3>核對</h3>
+<p>2,079 次改變每一次都查得到原因，全部壓滿九十年。幾馱貨才要記、要幾代才寫得出字，是我訂的數字，沒有校準。西邊河岸那幾座城早期的人口也是我加上去的，資料裡沒有城。自己想出文字的地方是抽出來的：以前幾版換亂數重跑，有兩個地方，這一版只有一個。方字在這裡從前 1658 年開始，比現存最早的甲骨文早，那一段的字形是往回借的。</p>
+<p style="font-size:14.5px;color:var(--mut)">依據：<a href="https://en.wikipedia.org/wiki/Proto-cuneiform">原始楔形文字和泥丸的爭論</a>、<a href="https://cdli.ucla.edu/staff/englund/publications/englund2011a.pdf">數目的記號先於文字</a>、<a href="https://www.metmuseum.org/ja/essays/the-origins-of-writing">最早的泥板</a>、<a href="https://mathshistory.st-andrews.ac.uk/HistTopics/Inca_mathematics/">印加的繩結</a>、<a href="https://smarthistory.org/?p=62478">商代的甲骨</a>、<a href="https://resolve.cambridge.org/core/journals/antiquity/article/evidence-for-early-writing-utilitarian-or-ceremonial/DD1133525CA8B421EBBE14A86B15060A">最早的文字為了記帳還是儀式</a>、<a href="https://graphsearch.epfl.ch/en/concept/18551">線形文字 B</a>、<a href="https://www.worldhistory.org/Greek_Alphabet/">希臘字母</a>。</p>
+</div></section>
+<style>
+:is(#eco,#mvs) .ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end}
+:is(#eco,#mvs) .ctl label{display:grid;gap:3px;font-size:14px;color:var(--mut);flex:1 1 220px;max-width:460px}
+:is(#eco,#mvs) select{font:16px/1.4 "Noto Sans TC",sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:6px 10px;width:100%;box-sizing:border-box}
+:is(#eco,#mvs) select option{color:#12292d;background:#fff}
+:is(#eco,#mvs) input[type=range]{--tr:var(--line);width:100%;margin:0;height:44px}
+#exo{margin:14px 0 6px;border-block:1px solid var(--line);padding:14px 0 12px}
+#exo .eq{font:600 25px/1.4 "LXGW WenKai TC","Noto Sans TC",serif;margin:0 0 8px;overflow-wrap:anywhere}
+#exo .two{display:grid;gap:10px 40px}#exo .two div{font-size:15px;line-height:1.55}#exo .two b{display:block;font-size:16px}#exo .two small{display:block;font-size:14px;color:var(--mut)}
+#exo i.sw{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:7px;vertical-align:-1px;box-shadow:0 0 0 1px var(--line)}
+:is(#elc,#spc){max-width:760px;--a:light-dark(#008577,#1ba594);--b:light-dark(#b5442f,#dd6f57)}
+:is(#elc,#spc) svg{display:block;width:100%;height:auto}:is(#elc,#spc) text{font:13px "Noto Sans TC",sans-serif;fill:var(--mut)}:is(#elc,#spc) text.n{fill:var(--ink);font-weight:600}
+#ele{margin:6px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.5;max-width:760px}#ele li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}#ele li b{font-variant-numeric:tabular-nums}
+.gb{margin:10px 0 4px;display:grid;gap:9px;max-width:760px}.gb div{display:grid;grid-template-columns:6.4em minmax(0,1fr) 5em;gap:12px;align-items:center;font-size:15px}
+.gb u{text-decoration:none;position:relative;display:block;height:16px;background:linear-gradient(var(--ink),var(--ink)) calc(var(--o)*1%) 0/1px 100% no-repeat}.gb i{position:absolute;top:1px;height:14px;left:calc(var(--l)*1%);width:calc(var(--w)*1%);background:var(--jade);border-radius:0 4px 4px 0}.gb i.dn{background:var(--cin);border-radius:4px 0 0 4px}.gb em{font-style:normal;font-variant-numeric:tabular-nums}
+#mvs .ck{display:flex;flex-wrap:wrap;gap:4px 20px;margin:8px 0 2px}#mvs .ck label{display:flex;gap:9px;align-items:center;min-height:44px;font-size:15.5px;cursor:pointer}#mvs .ck input{width:20px;height:20px;accent-color:var(--jade);margin:0}
+#spt{font-size:17px;margin:8px 0}
+.et td,.et th{font-variant-numeric:tabular-nums}.et td.r{white-space:nowrap}
+#ecs small{display:block;font-weight:400;font-size:13.5px;line-height:1.4;color:var(--mut)}#ecs td{padding-right:6px}#ecs th:first-child{width:46%}#ecs thead th{white-space:nowrap}
+#tub2{margin:10px 0 4px;display:grid;gap:9px;max-width:760px}#tub2 div{display:grid;grid-template-columns:7.4em minmax(0,1fr) 9em;gap:12px;align-items:center;font-size:15px}
+#tub2 i{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--jade);width:calc(var(--w)*1%);min-width:2px}#tub2 u{text-decoration:none;background:linear-gradient(var(--line),var(--line)) 0 100%/100% 1px no-repeat;display:block}#tub2 em{font-style:normal;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:560px){#tub2 div{grid-template-columns:6.2em minmax(0,1fr) 8.8em;gap:7px;font-size:13px}}
+@media(min-width:760px){#exo .two{grid-template-columns:1fr 1fr}#exo .eq{font-size:30px}}
+</style>
+<section class="band" id="eco"><div class="in"><h2><span style="display:inline-block">從換東西，</span><span style="display:inline-block">到部落聯盟</span></h2>
+<p>一開始只是兩個部落各拿自己多的，換自己沒有的。貨多了，好幾個部落串成一圈，大家挑一種都肯收的東西當錢。再往後買賣綁得太緊，乾脆結成聯盟。沒有人規定一定要有錢：往來少的地方一直是東西換東西。</p>
+<p><button class="vo-go" id="ecm" type="button">在地圖上看聯盟</button></p>
+<h3>每個部落的錢不一樣，金屬把它們換算起來</h3>
+<div class="ctl"><label>這邊<select id="exa"></select></label><label>那邊<select id="exb"></select></label></div>
+<div class="ctl" style="margin-top:8px"><label style="max-width:none"><span id="exy">年份</span><input type="range" id="exq" min="0" max="80" step="1" value="0" aria-label="年份"></label></div>
+<div id="exo" aria-live="polite"></div>
+<h3>哪些金屬能當錢</h3>
+<p>只有一條規則：只能從地裡挖，工廠做不出來。做得出來以後要多少有多少，就沒有人肯當錢收了。</p>
+<table class="vt s et"><thead><tr><th>金屬</th><th>什麼時候能用</th><th>什麼時候不行</th><th>1082 年一兩換幾兩銀</th></tr></thead><tbody><tr><th>金</th><td data-l="能用">一直都行，河裡就淘得到</td><td data-l="不行">能從小行星整船運回來以後</td><td class="r" data-l="1082 年">12 兩</td></tr><tr><th>銀</th><td data-l="能用">會煉銅以後，銀要從鉛礦裡煉</td><td data-l="不行">能從小行星整船運回來以後</td><td class="r" data-l="1082 年">1</td></tr><tr><th>銅</th><td data-l="能用">一直都行，但會煉以後才多</td><td data-l="不行">有了電力，工廠整批電解以後</td><td class="r" data-l="1082 年">約 1/140 兩</td></tr><tr><th>錫</th><td data-l="能用">會煉銅以後，做青銅要它，所以走得最遠</td><td data-l="不行">有了電力以後</td><td class="r" data-l="1082 年">約 1/14 兩</td></tr><tr><th>鐵</th><td data-l="能用">還不會煉時只有天上掉下來的鐵，比金還貴；會煉以後變成最便宜的</td><td data-l="不行">有了蒸汽機，鋼廠整爐整爐出以後</td><td class="r" data-l="1082 年">約 1/480 兩</td></tr><tr><th>鋁</th><td data-l="能用">有了蒸汽機，剛提煉得出來時比銀貴十幾倍</td><td data-l="不行">有了電力，電解以後價錢掉到不到萬分之一</td><td class="r" data-l="1082 年">還提煉不出來</td></tr></tbody></table>
+<p style="font-size:15px;color:var(--mut);margin-top:12px">青銅是銅和錫配出來的，不算交易金屬，照裡面的銅來秤。離礦越遠越貴，走水路貴得少。</p>
+<h3>買賣越來越細</h3>
+<div id="ecs"><table class="vt et"><thead><tr><th>做法</th><th>前 1000</th><th>500</th><th>1082</th><th>2026</th></tr></thead><tbody><tr><th>各過各的<small>什麼都不用</small></th><td>170</td><td>67</td><td>31</td><td>1</td></tr><tr><th>以物易物<small>有東西可換，有個對象</small></th><td>154</td><td>78</td><td>53</td><td>5</td></tr><tr><th>串成一圈<small>三群以上的人串在一起</small></th><td>94</td><td>115</td><td>79</td><td>45</td></tr><tr><th>秤金屬<small>會打銅，有大家都收的金屬</small></th><td>155</td><td>242</td><td>122</td><td>206</td></tr><tr><th>鑄錢<small>國家或聯盟作保，有鐵模</small></th><td>—</td><td>71</td><td>227</td><td>48</td></tr><tr><th>寫票據<small>文字和紙</small></th><td>—</td><td>—</td><td>61</td><td>116</td></tr><tr><th>紙鈔和銀行<small>國家、印刷和遠洋的買賣</small></th><td>—</td><td>—</td><td>—</td><td>152</td></tr><tr><th>數字錢<small>網路</small></th><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+<p style="font-size:15px;color:var(--mut);margin-top:12px">數字是縣數，全部 573 縣。條件要連續三代都成立才走下一步，路斷了、作保的國家沒了，也會退回去。</p>
+<h3>一個聯盟的來歷</h3>
+<div class="ctl"><label>聯盟<select id="els"></select></label></div>
+<div id="elc" style="margin-top:10px"></div>
+<ol id="ele"></ol>
+<p>前後有 256 個聯盟。加入的理由裡，買賣 630 次，打下來 206 次，一起擋外敵 50 次。有 13 個國家是從聯盟裡長出來的。聯盟沒有常設的官府，中間那個撐了 264 年就散了，之後往來還在，過幾代常常又結一次。剛有字的時候，同一套字各部落寫得不一樣，像六國文字，也像希臘各地的字母。盟裡的帳要大家看得懂，寫法會慢慢變成一種：會寫字的縣寫得一樣的，從 79% 升到五代以後的 90%；如果聯盟不管怎麼寫，是 68%。錢倒是先統一的，結盟的時候已經有 90% 用同一種，買賣做得起來，本來就是因為大家肯收一樣的東西。</p>
+<h3>路口的部落長大</h3>
+<p>573 縣照前 1000 年做買賣方不方便分五份，看 1082 年人口變成不做買賣時的幾倍。同一個地區的總人口不變，只是人往方便的地方去。長到一倍半以上的，縣的視窗上的村鎮會大一級。</p>
+<div class="gb"><div style="--o:45.5"><span>最方便</span><u><i class="" style="--l:45.5;--w:39.5"></i></u><em>1.44 倍</em></div><div style="--o:45.5"><span>次方便</span><u><i class="" style="--l:45.5;--w:0.1"></i></u><em>1.00 倍</em></div><div style="--o:45.5"><span>中間</span><u><i class="dn" style="--l:28.5;--w:16.9"></i></u><em>0.81 倍</em></div><div style="--o:45.5"><span>次偏僻</span><u><i class="dn" style="--l:21.6;--w:23.8"></i></u><em>0.74 倍</em></div><div style="--o:45.5"><span>最偏僻</span><u><i class="dn" style="--l:13.6;--w:31.8"></i></u><em>0.65 倍</em></div></div>
+<h3>核對</h3>
+<p>每個人一年換到的東西，中間那個縣在前 1000 年值 0.031 天工，1082 年 0.86 天，2026 年 46 天，都照機器出現以前的工價算。金屬的總帳對得上：挖出來的等於手上的加磨掉的，一兩都沒有憑空多出來。把打仗拿掉，聯盟從 256 個變成 152 個；把聯盟拿掉，500 年會鑄錢的縣從 71 個變成 31 個。</p>
+<p>和真實的差別：部落自己人之間多半靠分享和人情，不是以物易物，這裡只算部落和部落之間。工價和路費是我參考古代的比例訂的，沒有逐地校準。沒有算利息、通貨膨脹和假錢。</p>
+<p style="font-size:14.5px;color:var(--mut)">依據：<a href="https://link.springer.com/article/10.1007/s10816-025-09694-9">錢是和外人做買賣才需要的</a>、<a href="https://www.eurekalert.org/news-releases/802957">青銅碎塊當現金</a>、<a href="https://halshs.archives-ouvertes.fr/hal-03088949v1/file/10-Michel-preprint.pdf">亞述商人用銀換算金、錫、銅</a>、<a href="https://en.wikipedia.org/wiki/Iron_currency">鐵條和鐵鋤當錢</a>、<a href="https://www.npr.org/2019/12/05/785099705/aluminums-strange-journey-from-precious-metal-to-beer-can">鋁曾經比金貴</a>、<a href="https://www.historytoday.com/archive/feature/hanseatic-league-europes-first-common-market">漢薩同盟</a>、<a href="https://en.wikipedia.org/wiki/Athenian_coinage_decree">雅典要盟國用同樣的錢和秤</a>（<a href="https://ejournals.epublishing.ekt.gr/index.php/tekmiria/article/view/38341">反對意見</a>）、<a href="https://www.open.edu/openlearn/mod/oucontent/view.php?id=114239&amp;section=7">希臘各地的字母變成一種</a>、<a href="https://www.nber.org/papers/w24825.pdf">海路方便的地方聚落多</a>。</p>
+</div></section>
+<section class="band" id="mvs"><div class="in"><h2><span style="display:inline-block">征服和移民，</span><span style="display:inline-block">也會換掉口語</span></h2>
+<p>打贏的人不一定能讓當地人改口。要看搬來多少人，還要看那種話出了家門有沒有用。人少又不好用，打贏的人自己過幾代就改說當地話。</p>
+<p><button class="vo-go" id="spm" type="button">在地圖上看哪裡改過口</button></p>
+<h3>自己試一次</h3>
+<div class="ctl"><label style="max-width:none"><span id="spl">搬來的人</span><input type="range" id="spx" min="1" max="60" step="1" value="10" aria-label="搬來的人占百分之幾"></label></div>
+<div class="ck" id="spk"></div>
+<p id="spt" aria-live="polite"></p>
+<div id="spc"></div>
+<h3>在這個世界裡</h3>
+<table class="vt s et"><thead><tr><th>為什麼來</th><th>來了一群人</th><th>當地改口</th><th>來的人融進去</th></tr></thead><tbody><tr><th>征服</th><td data-l="來了">394</td><td data-l="改口">175</td><td data-l="融進去">217</td></tr><tr><th>開墾</th><td data-l="來了">363</td><td data-l="改口">162</td><td data-l="融進去">179</td></tr><tr><th>做買賣</th><td data-l="來了">38</td><td data-l="改口">17</td><td data-l="融進去">24</td></tr><tr><th>逃難</th><td data-l="來了">38</td><td data-l="改口">3</td><td data-l="融進去">17</td></tr><tr><th>沒搬來，跟著學</th><td data-l="來了">28</td><td data-l="改口">21</td><td data-l="融進去">0</td></tr></tbody></table>
+<p style="font-size:15px;color:var(--mut);margin-top:12px">單位是次。還沒分出結果的沒有列。</p>
+<h3>征服的人在國內占多少，決定誰改口</h3>
+<div id="tub2"><div><span>不到兩成五</span><u><i style="--w:19"></i></u><em>19%（29／149 次）</em></div><div><span>兩成五到五成</span><u><i style="--w:53"></i></u><em>53%（47／89 次）</em></div><div><span>五成到七成五</span><u><i style="--w:42"></i></u><em>42%（25／59 次）</em></div><div><span>七成五以上</span><u><i style="--w:71"></i></u><em>71%（44／62 次）</em></div></div>
+<p>改了口的地方，會留下一兩個老詞；融進去的人，也會留下幾個詞給當地。地名不跟著換。</p>
+<h3>真的歷史也有兩種結局</h3>
+<table class="vt s"><thead><tr><th>誰</th><th>怎麼樣</th></tr></thead><tbody><tr><th>突厥人到安那托利亞</th><td data-l="結果">當地改說突厥語。今天土耳其人的血緣，大約一成上下來自中亞</td></tr><tr><th>馬扎爾人到匈牙利</th><td data-l="結果">語言換成匈牙利語，人口大多還是原來那些人的後代</td></tr><tr><th>滿人統治中國</th><td data-l="結果">近三百年以後，滿人多半改說漢語</td></tr><tr><th>北歐人到諾曼第</th><td data-l="結果">搬來的人學了當地的話</td></tr></tbody></table>
+<h3>核對</h3>
+<p>兩種話互相搶人的算法照 Abrams 和 Strogatz 2003 年的模型，說的人越多、越好用，越吸引人。好用程度的配分是我訂的。這一版以前，前近代幾乎沒有地方改口；現在全部歷史改口 378 次，每一次都查得到誰搬來、從哪裡來。今天和祖先不同語系的縣有 57 個。</p>
+<p style="font-size:14.5px;color:var(--mut)">依據：<a href="https://doi.org/10.1038/424900a">語言消失的模型</a>、<a href="https://arxiv.org/pdf/0704.0691">次方 1.31 怎麼來的</a>、<a href="https://arxiv.org/pdf/physics/0501097">相近的兩種話可以並存</a>、<a href="https://thediplomat.com/2016/06/the-epic-story-of-how-the-turks-migrated-from-central-asia-to-turkey">突厥人</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/pmid/39693417">喀爾巴阡盆地的古代基因</a>、<a href="https://en.wikipedia.org/wiki/Sinicization_of_the_Manchus">滿人</a>、<a href="https://en.wikipedia.org/wiki/Normans">諾曼人</a>。</p>
+</div></section>
+<style>
+#haz .ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end}
+#haz .ctl label{display:grid;gap:3px;font-size:14px;color:var(--mut);flex:1 1 220px;max-width:460px}
+#haz select{font:16px/1.4 "Noto Sans TC",sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:6px 10px;width:100%;box-sizing:border-box}
+#haz select option{color:#12292d;background:#fff}
+#haz input[type=range]{--tr:var(--line);width:100%;margin:0;height:44px}
+#hzo{margin:14px 0 6px;border-block:1px solid var(--line);padding:14px 0 12px;max-width:760px}
+#hzo .eq{font:600 25px/1.4 "LXGW WenKai TC","Noto Sans TC",serif;margin:0 0 10px;overflow-wrap:anywhere}
+#hzo div.r{display:grid;grid-template-columns:7.2em minmax(0,1fr) 5.4em;gap:12px;align-items:center;font-size:15px;min-height:28px}
+#hzo div.r.on b,#hzo div.r.on em{color:var(--ink)}#hzo div.r b{font-weight:500;color:var(--mut)}#hzo div.r.on b{font-weight:700}
+#hzo u{text-decoration:none;display:block;background:linear-gradient(var(--line),var(--line)) 0 100%/100% 1px no-repeat}#hzo i{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--jade);width:calc(var(--w)*1%);min-width:2px;opacity:.55}#hzo .on i{opacity:1;background:var(--cin)}
+#hzo em{font-style:normal;font-variant-numeric:tabular-nums;color:var(--mut);white-space:nowrap}
+#hzo p.t{font-size:15.5px;margin:12px 0 0}
+#hze,#hzg{max-width:760px}#hze svg,#hzg svg{display:block;width:100%;height:auto}#hze text,#hzg text{font:13px "Noto Sans TC",sans-serif;fill:var(--mut)}:is(#hze,#hzg) text.n{fill:var(--ink);font-weight:600}
+#hzl{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14.5px;margin:6px 0 10px}#hzl span{display:inline-flex;align-items:center;gap:7px}#hzl i{width:13px;height:13px;border-radius:3px;display:inline-block}
+#haz details.dg{border-top:1px solid var(--line);max-width:760px}#haz details.dg:last-of-type{border-bottom:1px solid var(--line)}#haz details.dg summary{min-height:44px;display:flex;align-items:center;gap:10px;cursor:pointer;font-weight:600;font-size:16.5px;list-style:none}#haz details.dg summary::-webkit-details-marker{display:none}#haz details.dg summary::before{content:"";width:8px;height:8px;border:solid var(--mut);border-width:0 2px 2px 0;transform:rotate(-45deg);transition:transform .15s}#haz details.dg[open] summary::before{transform:rotate(45deg)}#haz details.dg summary em{font-style:normal;font-weight:400;font-size:14px;color:var(--cin);margin-left:auto}
+#haz .dl{display:grid;gap:0 28px;padding:0 0 12px}#haz .dl label{display:grid;grid-template-columns:minmax(0,1fr) 6.2em 2.2em;gap:8px;align-items:center;min-height:50px;font-size:15.5px;line-height:1.35}#haz .dl small{display:block;font-size:13.5px;color:var(--mut)}#haz .dl u{text-decoration:none;font-size:14px;color:var(--mut)}
+#haz input[type=number],#haz input[type=text]{font:16px/1.4 "Noto Sans TC",sans-serif;font-variant-numeric:tabular-nums;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:6px 10px;width:100%;box-sizing:border-box}#haz input.ch{border-color:var(--cin);box-shadow:inset 0 0 0 1px var(--cin)}
+#hzp{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 14px}#haz button.sb{font:15.5px/1.3 "Noto Sans TC",sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:22px;min-height:44px;padding:6px 16px;cursor:pointer}#haz button.sb[aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:var(--bg)}#haz button.sb:disabled{opacity:.5}
+#hzgo{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:16px 0 6px}#hzgo .vo-go{margin:0}#hzst{font-size:15px;color:var(--mut)}#hzst.er{color:var(--cin)}
+#hza{margin:8px 0 0;padding:0;list-style:none;font-size:15.5px;max-width:760px}#hza li{display:flex;gap:10px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);min-height:44px}#hza button{font:15px "Noto Sans TC",sans-serif;color:var(--cin);background:none;border:0;min-width:56px;min-height:44px;cursor:pointer}
+#hzr2 table{max-width:760px}#haz .hzmy{margin:14px 0 0;padding:0;list-style:none;max-width:760px;font-size:15.5px;line-height:1.55}#haz .hzmy li{padding:7px 0;border-bottom:1px solid var(--line)}#haz .hzmy b{display:block}#hzr2 td,#hzr2 th,#hzc td,#hzc th{font-variant-numeric:tabular-nums}#hzr2 td.x{color:var(--cin);font-weight:600}
+:is(#hzt2,#hzd,#hzy){max-width:760px;--a:light-dark(#6b7f7b,#93a8a1);--b:light-dark(#b5442f,#f08a72)}:is(#hzt2,#hzd,#hzy) svg{display:block;width:100%;height:auto;touch-action:pan-y}:is(#hzt2,#hzd,#hzy) text{font:13px "Noto Sans TC",sans-serif;fill:var(--mut)}:is(#hzt2,#hzd,#hzy) text.n{fill:var(--ink);font-weight:600}.hzrd{font-size:15px;min-height:3em;margin:4px 0 0}
+#hzc table{max-width:760px}#hzc small{display:block;font-size:13.5px;line-height:1.4;color:var(--mut)}#hzc td{padding-right:6px;vertical-align:top}#hzc td:nth-child(n+2),#hzc th:nth-child(n+2){white-space:nowrap;text-align:right}
+@media(min-width:760px){#haz .dl{grid-template-columns:1fr 1fr}}
+#haz .ch2{margin:10px 0 0;padding:0;list-style:none;max-width:760px;font-size:15.5px;line-height:1.5}#haz .ch2 li{display:grid;grid-template-columns:9.4em minmax(0,1fr) auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}#haz .ch2 em{font-style:normal;font-variant-numeric:tabular-nums;color:var(--mut);white-space:nowrap}
+@media(max-width:560px){#hzo div.r{grid-template-columns:6.4em minmax(0,1fr) 5em;gap:8px;font-size:14px}#haz .ch2 li{grid-template-columns:7.6em minmax(0,1fr) auto;gap:8px;font-size:15px}}
+@media(min-width:760px){#hzo .eq{font-size:30px}}
+</style>
+<section class="band" id="haz"><div class="in"><h2><span style="display:inline-block">天災隔幾代</span><span style="display:inline-block">就來一次</span></h2>
+<p>地會搖、河會決口、雨會不下、病會跟著商隊走。哪裡容易發生，照真實紀錄推：板塊邊界、1973 年以後的地震、1980 年以後的颱風路徑、真的河、火山和雨量。哪一年發生是抽籤抽出來的。死了多少人、買賣斷多久、國家撐不撐得住，都照同一套算式往下算，每個數字都可以改。</p>
+<p><button class="vo-go" id="hzm" type="button">在地圖上看一場瘟疫怎麼傳</button></p>
+<h3 id="hzx">天災的數字自己調</h3>
+<p>100 就是照真實紀錄。改完按「重算七千年」，在瀏覽器裡要等十幾秒到一分鐘。</p>
+<div id="hzp" role="group" aria-label="現成的設定"></div>
+<div id="hzn"></div>
+<h3 style="margin-top:22px">指定一場災，放在你要的地方</h3>
+<div class="ctl"><label>照真實的一場<select id="hzv"></select></label><label>哪一種<select id="hzw"></select></label><label>哪一年<input type="number" id="hzyr" inputmode="numeric" min="-3999" max="2999" step="1" value="1556"></label><label>哪一縣<input type="text" id="hzpl" list="hzpn" autocomplete="off"><datalist id="hzpn"></datalist></label><label><span id="hzsl">規模</span><input type="number" id="hzsz" inputmode="decimal" min="6.5" max="9.2" step="0.1" value="8"></label></div>
+<p style="margin-top:10px;font-size:15px;color:var(--mut)">地點和大小照真的，但那裡住多少人、蓋什麼房子是這個世界的，死的人數不會剛好一樣。</p>
+<p style="margin-top:10px"><button class="sb" id="hzad" type="button">加進去</button></p>
+<ul id="hza"></ul>
+<div id="hzgo"><button class="vo-go" id="hzrun" type="button">重算七千年</button><button class="sb" id="hzdice" type="button">換一種運氣</button><span id="hzst" role="status">現在是照真實紀錄的那一版。</span></div>
+<div id="hzr2" hidden></div>
+<h3>對得上真實的歷史嗎</h3>
+<p>把 74 場真實的災害餵進同一套算式。一半拿來校準，另一半只拿來考試：考試的 37 場裡，26 場差不到三倍，中間那一場差 1.7 倍。點在斜線上就是算得剛好，兩條細線之間是差三倍以內。</p>
+<div id="hzd" data-c='[["quake",1556,"陝西",199446,830000,830000,0],["quake",1905,"坎格拉",49493,20000,20000,1],["quake",1920,"海原",275670,180000,273407,0],["quake",1923,"關東",104441,105000,142807,1],["quake",1927,"古浪",48352,40912,200000,0],["quake",1931,"富蘊",3454,10000,10000,1],["quake",1933,"疊溪",2863,6865,6865,1],["quake",1934,"尼泊爾和比哈爾",10074,6000,10700,0],["quake",1935,"奎達",36118,30000,60000,1],["quake",1935,"新竹台中",13092,3276,3410,0],["quake",1944,"東南海",990,998,1251,1],["quake",1946,"南海",1172,1330,2000,0],["quake",1948,"阿什哈巴德",11852,19800,110000,1],["quake",1950,"阿薩姆",15029,1500,3300,0],["quake",1970,"通海",11181,10000,15621,1],["quake",1974,"昭通",2487,1541,1541,0],["quake",1975,"海城",10345,1328,10000,1],["quake",1976,"唐山",241512,242000,655237,0],["quake",1990,"呂宋",5414,1621,2430,0],["quake",1993,"拉圖爾",228,9748,9748,1],["quake",1995,"神戶",3604,5502,6434,0],["quake",1999,"集集",7500,2297,2489,1],["quake",2001,"古吉拉特",18228,20023,20023,0],["quake",2005,"喀什米爾",88441,87351,87351,1],["quake",2006,"日惹",4286,5749,5749,0],["quake",2008,"汶川",8289,69195,87600,1],["quake",2009,"巴東",4,1115,1115,0],["quake",2010,"玉樹",5756,2698,2698,1],["quake",2015,"尼泊爾",60282,8964,8964,0],["quake",2025,"緬甸",8509,2610,5400,0],["storm",1922,"汕頭",1680,50000,100000,0],["storm",1959,"伊勢灣",1620,5000,5098,1],["storm",1960,"孟加拉",20930,8119,8119,0],["storm",1961,"孟加拉",2232,11466,11466,1],["storm",1963,"孟加拉",13604,11520,11520,0],["storm",1965,"孟加拉",32320,20152,20152,1],["storm",1970,"孟加拉",279945,500300,500300,1],["storm",1985,"孟加拉",7616,11069,11069,0],["storm",1988,"孟加拉",5916,9590,9590,0],["storm",1991,"孟加拉",127872,138958,138958,0],["storm",2007,"孟加拉",990,4234,4234,1],["storm",2008,"納吉斯",8715,138366,138374,1],["storm",2013,"海燕",290,6352,6352,1],["flood",1887,"黃河",1354500,1000000,2000000,0],["flood",1931,"長江淮河",419440,422000,2000000,1],["flood",1935,"長江",149800,145000,145000,0],["flood",1938,"黃河花園口，人挖開的",812700,470000,500000,1],["flood",1939,"天津",23940,20000,20000,0],["flood",1954,"長江",38520,33000,33000,1],["flood",1963,"海河",5700,5154,5154,0],["flood",1991,"江淮",6300,1723,1723,1],["flood",1998,"長江",5880,3656,3656,0],["flood",2010,"巴基斯坦",5880,1985,1985,1],["hunger",1743,"直隸，官府放糧",0,0,40000,0],["hunger",1769,"孟加拉",5730000,2000000,10000000,1],["hunger",1837,"阿格拉",784000,800000,800000,0],["hunger",1860,"上多阿布",1222000,2000000,2000000,1],["hunger",1865,"奧里薩",814000,1000000,1000000,0],["hunger",1868,"拉傑普塔納",2896000,1500000,1500000,1],["hunger",1873,"比哈爾，全力救災",0,0,30000,0],["hunger",1876,"印度南部",11173500,6100000,10300000,1],["hunger",1876,"華北",23760000,9500000,13000000,0],["hunger",1896,"印度",3570000,1000000,5000000,1],["hunger",1899,"印度",4140000,3000000,10000000,0],["hunger",1920,"華北，鐵路和外國救災",420000,500000,500000,1],["hunger",1928,"華北西北",12540000,6000000,10000000,0],["hunger",1942,"河南",2070000,700000,3000000,1],["erupt",1257,"林賈尼",7200,15000,20000,0],["erupt",1586,"克盧德",16877,10000,10000,1],["erupt",1815,"坦博拉，直接",3000,11000,12000,1],["erupt",1822,"加隆貢",11252,4011,4011,0],["erupt",1963,"阿貢",16877,1584,1584,1],["plague",1348,"黑死病，歐洲",30000000,30000000,30000000,0],["plague",1918,"流感，印度",12200000,12000000,18000000,1]]' data-r='[["1556 年陝西大地震","quake",1556,420,8,"約 83 萬人"],["1976 年唐山大地震","quake",1976,303,7.6,"24 萬人"],["2008 年汶川大地震","quake",2008,182,7.9,"約 8.7 萬人"],["1923 年關東大地震","quake",1923,359,7.9,"10.5 萬到 14.3 萬人"],["1970 年孟加拉颱風","storm",1970,89,62,"30 萬到 50 萬人"],["1959 年伊勢灣颱風","storm",1959,372,60,"約 5 千人"],["1887 年黃河決口","flood",1887,302,3,"100 萬到 200 萬人"],["1931 年長江大水","flood",1931,148,3,"42 萬到 200 萬人以上"],["1876 年華北大旱","drought",1876,255,3,"950 萬到 1,300 萬人"],["1815 年坦博拉火山","erupt",1815,450,7,"7 萬人以上，不算遠方的饑荒"],["1348 年黑死病那樣的新病","plague",1348,551,1,"歐洲死了四成"]]'></div>
+<p class="hzrd" id="hzdr" aria-live="polite">點一下圓點，看是哪一場。</p>
+<p style="font-size:15px;color:var(--mut)">洪水和饑荒對得準，有一部分是因為淹了多少人、少收幾成本來就照紀錄填。土屋和窯洞容易塌這一條，是看過全部地震才加的，所以地震也不算完全沒看過答案。地震看房子和離城多遠，颱風還要看漲潮和有沒有先撤，紀錄上一樣大的風，死的人可以差四十倍。</p>
+<h3>多久來一次</h3>
+<p>換 40 種運氣各跑一次七千年，數一數每種大災有幾次，和真實的次數放在一起。</p>
+<div id="hzc"><table class="vt"><thead><tr><th>死多少才算</th><th>真實</th><th>這裡</th></tr></thead><tbody><tr><td>死一萬人以上的地震<small>1900 到 2000 年</small></td><td>10</td><td>14（9–22）</td></tr><tr><td>死十萬人以上的地震<small>1900 到 2000 年</small></td><td>3</td><td>1.2（0–4）</td></tr><tr><td>七點五級以上的地震<small>每一百年</small></td><td>170</td><td>115（108–123）</td></tr><tr><td>死一萬人以上的颱風<small>1900 到 2000 年</small></td><td>12</td><td>12（1–25）</td></tr><tr><td>死十萬人以上的颱風<small>1900 到 2000 年</small></td><td>2</td><td>0.4（0–3）</td></tr><tr><td>死一萬人以上的洪水<small>1900 到 2000 年</small></td><td>6</td><td>16（4–33）</td></tr><tr><td>黃河決口<small>前 602 到 1946 年</small></td><td>1,593</td><td>1,241（1,166–1,345）</td></tr><tr><td>黃河改道<small>前 602 到 1946 年</small></td><td>26</td><td>26（19–33）</td></tr><tr><td>死一百萬人以上的饑荒<small>1750 到 1850 年</small></td><td>3</td><td>4（0–7）</td></tr><tr><td>死一百萬人以上的饑荒<small>1850 到 1950 年</small></td><td>11</td><td>2.7（0–7）</td></tr><tr><td>六級以上的火山噴發<small>每兩百年</small></td><td>3</td><td>1.8（1.5–2.3）</td></tr></tbody></table></div>
+<p style="font-size:15px;color:var(--mut);margin-top:12px">「這裡」是平均，括號裡是九成的時候落在哪裡。颱風、決口、饑荒多久一次，是看著真實的次數調的，所以這張表不算考試，只看調得像不像。死十萬人以上的地震和颱風、鐵路時代的饑荒比真實少；洪水偏多。真實那欄只數查得到出處的，可能有漏。</p>
+<details class="dg"><summary>真實那欄數了哪些</summary><ul style="margin:0 0 14px;padding-left:1.2em;font-size:15px;line-height:1.6"><li>1900 到 2000 年，死一萬人以上的地震：坎格拉、海原、關東、古浪、富蘊、尼泊爾、奎達、阿什哈巴德、通海、唐山。</li><li>1900 到 2000 年，死十萬人以上的地震：海原、關東、唐山。</li><li>每一百年，七點五級以上的地震：1904 到 1972 年的 ISC-GEM 目錄，沒有拿來校準。</li><li>1900 到 2000 年，死一萬人以上的颱風：1912、1919、1922、1937、1960、1961、1963、1965 兩場、1970、1985、1991。</li><li>1900 到 2000 年，死十萬人以上的颱風：1970、1991 孟加拉。</li><li>1900 到 2000 年，死一萬人以上的洪水：1931、1935、1938、1939、1954、1975；1938 是人挖開的，1975 是水庫垮了。</li><li>1750 到 1850 年，死一百萬人以上的饑荒：印度 1769、1783、1791；中國的沒有查全。</li><li>1850 到 1950 年，死一百萬人以上的饑荒：印度 1860、1866、1868、1876、1896、1899、1943，中國 1876、1928、1936、1942。</li><li>每兩百年，六級以上的火山噴發：1815 坦博拉、1883 喀拉喀托、1991 皮納圖博。</li></ul></details>
+<h3>國家撐多久</h3>
+<p>天災先傷人和收成，稅就少了；國庫要拿錢買糧賑災，錢不夠，民心就散。民心散了，堤沒人修，更容易決口，州縣也不聽話，最後改朝換代，有時亂上幾十年。立國久了自己也會爛掉。</p>
+<div id="hzy" data-h='[23.1, 26.6, 19, 13, 8.6, 4.6, 2.7, 1.5, 0.9]'></div>
+<p>1900 年以前，一朝平均 120 年，一半撐不到 100 年。真實的中國四十九朝平均 70 年，最長 289 年；各地的帝國平均 220 年。每一百朝有 31 朝垮在天災以後；大災後十年裡垮掉的機會是平常的 2.6 倍。沒有天災的話，七千年只會垮掉 243 朝，現在是 333 朝。</p>
+<h3>同一場災，放在不同時代</h3>
+<div class="ctl"><label>哪一種<select id="hzk"></select></label><label><span id="hzs">多大</span><input type="range" id="hzr" min="0" max="10" step="1" value="6" aria-label="多大"></label><label>放在哪個時代<select id="hzt"></select></label></div>
+<div id="hzo" aria-live="polite"></div>
+<h3>每十萬人，一年死幾個</h3>
+<p>古代最要命的是旱災和瘟疫，慢慢來，一大片一起倒。地震和颱風嚇人，死的人卻少得多。要是從來沒有防災的辦法，1950 到 2050 年每十萬人一年會死 33 個，現在是 1.4 個。</p>
+<div id="hzl"></div>
+<div id="hze"></div>
+<p style="font-size:15px;color:var(--mut)">橫條最長的是 500 到 1500 年，那段時間來了新的瘟疫。抽籤的年份會差很多，不能當成歷史規律。</p>
+<h3>一場引出另一場</h3>
+<ul class="ch2"><li><b>地震，海嘯</b><span>海底大震把海水推上岸</span><em>192 次</em></li><li><b>乾旱，蝗災</b><span>乾掉的河灘孵出蝗蟲</span><em>183 次</em></li><li><b>乾旱，瘟疫</b><span>餓久了，人也病了</span><em>123 次</em></li><li><b>火山，寒年</b><span>灰遮住太陽，夏天不暖</span><em>67 次</em></li><li><b>地震，大火</b><span>房子倒了，爐火接著燒</span><em>58 次</em></li><li><b>地震，山崩堵河</b><span>山垮下來堵住河</span><em>29 次</em></li><li><b>山崩堵河，洪水</b><span>堵住的水一次衝開</span><em>22 次</em></li><li><b>洪水，蝗災</b><span>水退後留下的泥灘</span><em>15 次</em></li><li><b>洪水，瘟疫</b><span>水退以後，井都髒了</span><em>11 次</em></li></ul>
+<p style="font-size:15px;color:var(--mut);margin-top:12px">同一個人不會死兩次：先算地震，再算活下來的人遇到海嘯。</p>
+<h3>人和買賣多久才回來</h3>
+<p>沒什麼往來的地方，少掉的人要九十年才補回六成，四通八達的地方四十五年就夠；買賣快得多，八到二十年。人和買賣一少，附近的帳、錢和聯盟也慢下來，不過放到全天下看差得不多：公元 500 年會鑄錢的縣有 71 個，沒有天災的話是 60 個。4,308 次逃難讓隔壁縣多了百分之二以上的人。前 944 年的一場地震、前 62 年的一場海嘯，後來變成「地動」和「海嘯」兩個故事，可以在「傳說」裡看它們怎麼走樣。</p>
+<h3>核對</h3>
+<p>七千年共 3,052 場大災。地圖上這一版的運氣，是四十種裡挑最像真實的，所以準不準要看上面兩張表，不能看它。由別的災引出來的都查得到源頭，死的、逃的、留下的加起來和原來的人數一致。網頁和 Python 兩份程式同樣的數字跑出來一字不差。疆域的底還是先寫好的：天災會讓國家垮掉、丟掉州縣、換一朝再起來，但不會讓別國趁機打過來。還沒算的有糧價、熱浪和野火、外國趁亂出兵。這裡調的那一版只換疆域、人口、天災和科技；要連文字、傳說也一起重算，到上面的「<a href="#desk">規則台</a>」。</p>
+<p style="font-size:14.5px;color:var(--mut)">依據：<a href="https://earthquake.usgs.gov/earthquakes/search/">USGS 地震目錄</a>、<a href="https://www.ncei.noaa.gov/products/international-best-track-archive">NOAA 颱風路徑</a>、<a href="https://github.com/fraxen/tectonicplates">PB2002 板塊邊界</a>、<a href="https://en.wikipedia.org/wiki/List_of_deadly_earthquakes_since_1900">二十世紀以後的死亡地震</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3302549">孟加拉五十年的颱風</a>、<a href="https://en.banglapedia.org/index.php/Cyclone">颱風的水高</a>、<a href="https://en.wikipedia.org/wiki/List_of_deadliest_floods">死最多人的洪水</a>、<a href="https://en.wikipedia.org/wiki/List_of_famines_in_China">中國的饑荒</a>、<a href="https://en.wikipedia.org/wiki/Timeline_of_major_famines_in_India_during_British_rule">印度的饑荒</a>、<a href="https://en.wikipedia.org/wiki/List_of_volcanic_eruptions_by_death_toll">火山死亡</a>、<a href="https://cepr.org/article/how-black-death-changed-europes-cities">黑死病以後的城市</a>、<a href="https://en.wikipedia.org/wiki/1918_flu_pandemic_in_India">1918 年的流感</a>、<a href="https://yuhuawang.scholars.harvard.edu/resource/wangyuhuawhatcanthechinesecommunistpartylearnpdf">中國四十九朝活多久</a>、<a href="https://www.discovermagazine.com/health/the-fall-of-empires-as-an-exponential-distribution">帝國活多久</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10691336/">國家越老越容易倒</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9946347">黃河為什麼越來越常決口</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3167559">一千九百年的蝗災</a>、<a href="https://www.nature.com/articles/s43247-021-00284-7">火山和朝代</a>。</p>
+</div></section>
+<style>
+#tech .ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;max-width:760px}
+#tech .ctl label{display:grid;gap:3px;font-size:14.5px;color:var(--mut);flex:1 1 230px;max-width:460px}
+#tech .ctl label.ck{grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:center;min-height:44px;color:var(--ink);font-size:15.5px;line-height:1.35}#tech .ctl label[hidden]{display:none}#tech .ck input{width:22px;height:22px;margin:0;accent-color:var(--jade)}
+#tech select{font:16px/1.4 "Noto Sans TC",sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:6px 10px;width:100%;box-sizing:border-box}#tech select :is(option,optgroup){color:#12292d;background:#fff}
+#tech input[type=range]{--tr:var(--line);width:100%;margin:0;height:44px}
+.tko{margin:14px 0 6px;border-block:1px solid var(--line);padding:14px 0 12px;max-width:760px}
+.tko .eq{font:600 24px/1.4 "LXGW WenKai TC","Noto Sans TC",serif;margin:0 0 10px;overflow-wrap:anywhere}
+.tko div.r{display:grid;grid-template-columns:9.4em minmax(0,1fr) 6.4em;gap:12px;align-items:center;font-size:15px;min-height:28px}.tko div.r b{font-weight:500;color:var(--mut)}.tko div.r.on b,.tko div.r.on em{color:var(--ink);font-weight:700}
+.tko u{text-decoration:none;display:block;background:linear-gradient(var(--line),var(--line)) 0 100%/100% 1px no-repeat}.tko u i{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--jade);width:calc(var(--w)*1%);min-width:2px;opacity:.55}.tko .on u i{opacity:1;background:var(--cin)}
+.tko em{font-style:normal;font-variant-numeric:tabular-nums;color:var(--mut);white-space:nowrap}.tko p.t{font-size:15.5px;margin:12px 0 0}
+.tko .sb2{display:flex;gap:2px;height:26px}.tko .sb2 i{display:block;width:calc(var(--w)*1%);background:var(--c);min-width:2px}.tko .sb2 i:first-child{border-radius:4px 0 0 4px}.tko .sb2 i:last-child{border-radius:0 4px 4px 0}
+#tech .lg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14.5px;margin:8px 0 0}#tech .lg span{display:inline-flex;align-items:center;gap:7px}#tech .lg i{width:13px;height:13px;border-radius:3px;background:var(--c)}#tech .lg svg{width:13px;flex:none}
+#tkc{max-width:760px;--a:light-dark(#6b7f7b,#93a8a1);--b:light-dark(#b5442f,#f08a72)}#tkc>svg{display:block;width:100%;height:auto;touch-action:pan-y}#tkc text{font:13px "Noto Sans TC",sans-serif;fill:var(--mut)}
+#tech table{max-width:760px}#tech td,#tech th{vertical-align:top}#tech td.n,#tech th.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}#tech small{display:block;font-weight:400;font-size:13.5px;line-height:1.4;color:var(--mut)}
+#tech details.dg{border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:760px;margin-top:12px}#tech details.dg summary{min-height:44px;display:flex;align-items:center;gap:10px;cursor:pointer;font-weight:600;font-size:16.5px;list-style:none}#tech details.dg summary::-webkit-details-marker{display:none}#tech details.dg summary::before{content:"";width:8px;height:8px;border:solid var(--mut);border-width:0 2px 2px 0;transform:rotate(-45deg);transition:transform .15s}#tech details.dg[open] summary::before{transform:rotate(45deg)}
+@media(max-width:560px){.tko div.r{grid-template-columns:7.6em minmax(0,1fr) 5.6em;gap:8px;font-size:14px}}
+@media(min-width:760px){.tko .eq{font-size:29px}}
+</style>
+<section class="band" id="tech"><div class="in"><h2><span style="display:inline-block">科技會突破，</span><span style="display:inline-block">也會忘記</span></h2>
+<p>樹上有 326 樣東西，分成 15 類。想出一樣新東西，要先有底子、拿得到材料，還要有對的想法。底子要練熟：剛學會的東西是粗做，做久了才撐得起下一樣，斷過再學，又要從粗做開始。有 27 樣不只一條路，有一樣底子就行。想法自己也是樹上的一格：舊說法解釋不了的事攢得夠多，才有人肯換一種想法。學會以後，會的人和寫下來的書分開記。人死了看書，書沒了問人，兩樣都沒有，就是真的忘了，靠它做的別的東西也跟著停。</p>
+<p>這裡 1580 年，桐關有人想通「同一條理管天也管地」。那時星表已經記了 2160 年、火炮打了 680 年，從部落時代的神話走到這一步花了 5580 年。真實的牛頓是 1687 年。</p>
+<p><button class="vo-go" id="tkgo" type="button">打開科技樹</button></p>
+<h3>突破要什麼</h3>
+<p>選一樣東西，看一個縣自己想，平均要等多久。少了該有的想法，機會只剩五十分之一。</p>
+<div class="ctl"><label>哪一樣<select id="tk1"></select></label><label><span id="tkls">識字的有幾人</span><input type="range" id="tkl" min="0" max="8" step="1" value="5" aria-label="識字的人數"></label><label id="tkgb"><span id="tkgs">底子做了幾年</span><input type="range" id="tkg" min="0" max="7" step="1" value="4" aria-label="底子做了幾年"></label><label id="tkob"><span id="tkos">解釋不了的事</span><input type="range" id="tko" min="0" max="10" step="1" value="6" aria-label="解釋不了的事攢了幾成"></label></div>
+<div class="ctl"><label class="ck" id="tkmb"><input type="checkbox" id="tkm1" checked><span id="tkmt"></span></label><label class="ck" id="tkab"><input type="checkbox" id="tka"><span id="tkat"></span></label><label class="ck"><input type="checkbox" id="tkh"><span>聽說別的地方做得出來</span></label></div>
+<div class="tko" id="tkr" aria-live="polite"></div>
+<h3>什麼時候算忘了</h3>
+<p>先問四件事：這裡還有人會嗎；有書嗎，讀得懂嗎；鄰縣有人會嗎；舊的還能用幾年。同樣的處境試四百次，看一百年後變成怎樣。</p>
+<div class="ctl"><label>哪一樣<select id="tk2"></select></label><label><span id="tkns">會的人</span><input type="range" id="tkn" min="0" max="9" step="1" value="2" aria-label="會的人數"></label><label><span id="tkbs">書</span><input type="range" id="tkb" min="0" max="6" step="1" value="0" aria-label="書的本數"></label><label><span id="tkds">大災</span><input type="range" id="tkd" min="0" max="95" step="5" value="80" aria-label="大災帶走幾成"></label></div>
+<div class="ctl"><label class="ck"><input type="checkbox" id="tkw" checked><span>這裡有人識字</span></label><label class="ck"><input type="checkbox" id="tkj"><span>鄰縣有人會</span></label></div>
+<div class="tko" id="tkf" aria-live="polite"></div>
+<p>想看整個天下怎麼變，到上面的「<a href="#desk">規則台</a>」：想出新東西多快、師傅肯不肯教、抄書多勤、材料好不好找，連每一格有多難都能改。</p>
+<h3>和真實的歷史比</h3>
+<p>換 64 種運氣各跑一次。156 樣拿來調難度，另外 113 樣只拿來考試，它們的難度沒有對照過自己的年份。考試的裡面，91 樣差不到兩倍，中間那一樣差 1.37 倍，先後順序對了 92%。差幾倍是把「離 2076 年多遠」兩邊相除。</p>
+<div id="tkc" data-c='[["煉銅",-3000,-2960,-3920,-1580,0],["鐵器",-1100,-620,-1700,660,0],["水車",30,260,-460,1100,0],["坩堝好鋼",-300,-200,-1180,960,0],["燒煤煉鐵",1050,1200,-20,2025,0],["火山灰水泥",-150,100,-480,1140,0],["量一量、算一算",-600,-260,-500,80,0],["推理和證明",-300,400,140,720,0],["東西由元素組成",1789,1520,1040,1875,0],["曆法",-1250,-780,-1120,-660,0],["十個數字和零",550,460,-140,1320,0],["用字母算",820,860,440,1510,0],["把運氣算出來",1812,1845,1260,2030,0],["看不見的力鋪滿四周",1865,1925,1510,2150,0],["能寫成步驟的都能算",1937,1925,1510,2105,0],["活字印刷",1040,1140,240,2055,0],["帆船",-2500,-2440,-3320,-640,0],["遠洋帆船",1000,920,200,2465,0],["真空和氣壓",1650,1180,-140,1650,0],["大量煉鋼",1856,1810,1240,2125,0],["鐵路",1825,1730,1180,2135,0],["飛機",1903,1965,1510,2200,0],["本草和醫書",-200,-280,-600,160,0],["火炮",1280,1040,340,1640,0],["化學工業",1823,1890,900,2160,0],["望遠鏡和顯微鏡",1608,1570,940,2020,0],["抗生素",1928,1990,1510,2220,0],["電報",1837,1750,1240,2030,0],["合成肥料",1909,2015,1500,2245,0],["無線電",1895,1940,1560,2160,0],["基因工程",1973,2045,1690,2265,0],["數位網路",1969,2040,1670,2255,0],["太陽能板",1954,2040,1660,2250,0],["人造衛星",1957,2030,1670,2255,0],["冷氣",1902,1925,1520,2175,0],["水輪機",1834,1890,1460,2210,0],["人造纖維",1935,1960,1200,2195,0],["織襪機",1589,1460,460,2270,0],["自行車",1885,2010,1340,2255,0],["程式語言",1957,1965,1670,2190,0],["會聊天的機器",2022,2080,1760,2280,0],["屋瓦",-1000,-760,-2320,-160,0],["用算式畫圖",1637,1690,800,2110,0],["個人電腦",1977,2055,1700,2260,0],["玻璃",-1100,-840,-2100,380,0],["不會掉下去的電梯",1853,1730,1140,2165,0],["汽輪機",1884,1850,1400,2175,0],["炸藥",1867,2055,1590,4000,0],["船上走得準的鐘",1761,1720,980,2100,0],["遺傳有定數",1866,1915,1420,2085,0],["電動車",2008,2060,1700,2275,0],["照相",1826,1960,1420,4000,0],["積體電路",1958,2040,1660,2250,0],["雷射",1960,2040,1660,2250,0],["萬物由小粒組成",-430,440,40,720,0],["讀完一整套基因",2001,2065,1700,2270,0],["早熟稻",1012,720,140,1570,0],["染色",-2300,-2420,-3600,-940,0],["海圖",1300,860,200,1800,0],["學會和學刊",1665,1360,760,2120,0],["風力發電",1980,2015,1560,2290,0],["行動電話",1983,2055,1710,2260,0],["縫紉機",1846,1885,1320,2145,0],["真空管",1904,1950,1580,2175,0],["鐵橋和鐵骨架",1779,1730,700,2225,0],["光纖",1970,2050,1670,2255,0],["炒鋼",-100,-100,-780,1060,0],["自己會開的車",2018,2090,1760,2280,0],["留聲機",1877,1935,1340,2145,0],["電影",1895,2030,1630,4000,0],["全球資訊網",1991,2060,1730,2265,0],["人人都上學",1872,1850,1200,2480,0],["時間不是到處一樣快",1905,1950,1550,2165,0],["維生素",1912,1865,1400,2115,0],["籌算",-400,-500,-780,-140,0],["牛拉的犁",-2500,-2820,-3860,-1260,0],["星表",-350,-60,-360,240,0],["腳踏的翻車",180,420,20,980,0],["液體燃料的火箭",1926,1995,1480,2240,0],["小渠引水",-3200,-3480,-3940,-2320,0],["切片一樣的掃描",1971,1980,1680,2195,0],["棉布",-2500,-3020,-3860,-1640,0],["改過基因的作物",1994,2055,1720,2275,0],["發光的晶片",1993,2040,1690,2260,0],["大地老得數不清",1788,1600,1000,1965,0],["冷凍機",1856,1865,1420,2145,0],["換器官",1954,2075,1740,4000,0],["摩擦生電",1660,1220,860,1710,0],["三角和正弦",499,1000,660,1320,0],["輪著種，地才不會累",-350,-620,-1980,1180,0],["陶輪",-2900,-3140,-3960,-1760,0],["拖拉機",1892,1965,1510,2200,0],["麻醉",1846,1845,1260,4000,0],["多錠紡紗機",1764,1600,-440,2140,0],["噴射機",1939,1990,1550,2225,0],["分門別類",-330,500,160,820,0],["電解鋁",1886,1855,1340,2135,0],["矮稈高產的稻麥",1965,2030,1520,2250,0],["發條鐘錶",1510,1460,520,2060,0],["胰島素",1921,1780,1280,2085,0],["水力鼓風",31,340,-300,1220,0],["照比例畫的地圖",267,-140,-420,160,0],["水磨",100,320,-320,1220,0],["曲轅犁",800,900,-260,2015,0],["流水線",1913,1960,1580,2160,0],["沒有擋住就一直動",1638,1240,880,1650,0],["要多硬有多硬的平爐鋼",1865,1835,1280,2155,0],["蒸餾",800,920,140,4000,0],["把話拆成規則",-400,-80,-220,180,0],["火柴",1826,1590,1120,1940,0],["登上月球",1969,2060,1760,2270,0],["電會生磁",1820,1700,1200,2015,0],["嫁接",-500,-780,-3440,1720,0],["每個孩子都打疫苗",1955,1930,1630,2160,0],["會做機器的機器",1797,1835,1200,2125,0],["地球繞著太陽轉",1543,1590,1080,1865,0],["鑿深井",1041,1180,240,1980,0],["報紙",1605,1580,840,2180,0],["馬鐙",302,200,-700,940,0],["地下鐵",1863,1790,1240,2155,0],["智慧手機",2007,2070,1750,2275,0],["馬的胸帶和肩套",-150,-40,-700,1320,0],["高塔",515,740,100,1770,0],["淘金和打金",-2800,-2900,-3820,-1820,0],["抽水的火力機",1712,1560,920,2090,0],["大陸會漂",1967,1870,1460,2090,0],["強酸",1300,1440,720,4000,0],["直升機",1939,1990,1570,2215,0],["塑膠",1907,1945,1120,2190,0],["把病人隔開",638,640,-40,1670,0],["高速鐵路",1964,1955,1650,2170,0],["鐵犁頭",-450,-160,-1140,1100,0],["煤氣燈",1792,1925,900,4000,0],["摩天樓",1885,1855,1380,2190,0],["太空站",1971,2055,1700,2265,0],["銅鏡",-2000,-1540,-2620,-380,0],["把鐵打成鋼",-550,-360,-1340,820,0],["發電機",1866,1845,1260,2125,0],["把電裝進瓶子",1745,1550,940,1965,0],["電視",1927,2080,1800,4000,0],["煉丹",-130,-140,-500,280,0],["拱和穹頂",-150,160,-220,1100,0],["紡車",200,160,-1820,1830,0],["自己飛回來的火箭",2015,2070,1760,2290,0],["渾儀",-104,200,-160,540,0],["工業機器人",1961,2050,1680,2255,0],["排好的街和水溝",-2600,-2380,-3220,-760,0],["吹玻璃",50,60,-680,1140,0],["耐震的房子",1924,1950,1480,2155,0],["煮鹽",-2000,-2580,-3440,720,0],["蓋房子的標準書",1103,1570,660,2060,0],["天氣預報",1861,1790,1280,2045,0],["一次播三行的耬車",-90,60,-780,1240,0],["滴灌",1959,1980,1180,2205,0],["夯土牆",-2800,-2740,-3560,-880,0],["氣象衛星",1960,2040,1700,2265,0],["青銅",-2850,-1940,-3160,-760,1],["大型水利",-500,-120,-940,920,1],["生鐵高爐",-500,-320,-1160,920,1],["瓷器",600,40,-640,1160,1],["磚瓦房",-300,0,-620,1040,1],["記下來再比",-1200,-600,-780,-400,1],["講道理，不只靠神",-500,80,-180,400,1],["動手試給你看",1600,1020,620,1420,1],["生物會慢慢變",1859,1800,1260,2040,1],["造紙",105,-20,-560,960,1],["雕版印書",700,960,40,1985,1],["同一條理管天也管地",1687,1810,1300,2130,1],["力不會憑空多出來",1847,1870,1440,2140,1],["小東西照另一套規矩",1925,1985,1570,2200,1],["把整套東西放在一起看",1972,1950,1580,2145,1],["車輪",-2600,-1940,-2660,-660,1],["羅盤",1088,380,-160,1690,1],["機械鐘",1092,580,20,1240,1],["蒸汽機",1769,1620,1040,2110,1],["鋼骨混凝土",1892,1830,1280,2140,1],["內燃機和汽車",1886,1940,1480,2175,1],["機器工廠",1785,1700,260,2155,1],["火藥",850,380,-20,900,1],["種痘",1550,1300,-60,2065,1],["透鏡和眼鏡",1286,1220,560,1760,1],["病菌和消毒",1865,1640,1160,2035,1],["電池",1800,1640,1040,1995,1],["電力網",1882,1885,1440,2150,1],["核能",1954,1940,1590,2175,1],["電腦",1945,1955,1650,2180,1],["半導體",1947,2030,1650,2245,1],["會學的機器",2012,2070,1740,2275,1],["鋰電池",1991,2040,1650,2260,1],["藏書和校書",-26,460,80,1000,1],["農藥",1939,1915,1100,2165,1],["水力大紡車",1313,1020,-60,1960,1],["漆器",-1300,-2820,-3720,-1360,1],["避孕藥",1960,2000,1620,2235,1],["煉鈦",1940,1860,1400,2140,1],["公開的鑰匙",1976,2050,1690,2260,1],["驗血型",1901,1720,1180,2045,1],["隔成一間一間的船艙",410,480,-200,1600,1],["樓裡種菜",2012,2060,1700,2275,1],["槓桿和滑輪",-400,-60,-320,280,1],["價錢自己會找平衡",1776,1570,1000,1905,1],["對數",1614,1320,900,1680,1],["煉鋅",1150,1140,280,4000,1],["攪煉熟鐵",1784,1420,200,2070,1],["水壩發電",1882,1960,1510,2220,1],["齒輪",-200,-60,-640,280,1],["罐頭",1810,1280,660,1620,1],["外洋來的玉米和番薯",1570,1510,780,2505,1],["官學",-124,520,160,980,1],["打孔卡",1890,1935,1340,2180,1],["一片就是一部電腦",1971,2045,1690,2255,1],["水泥",1824,1570,680,2085,1],["微積分",1684,1810,1280,2140,1],["大地是圓的",-330,720,440,1100,1],["騎馬打仗",-850,-540,-1480,200,1],["地震儀",1880,1875,1320,2100,1],["挑著配種",1760,1220,820,1740,1],["大路和驛站",-450,40,-560,1120,1],["鑽油井",1859,1800,1200,2200,1],["電話",1876,1770,1280,2045,1],["提花機",-100,200,-260,860,1],["X 光",1895,1860,1340,2135,1],["碳纖維",1963,1990,1480,2280,1],["看星星過大洋",-1400,-460,-1960,1955,1],["失蠟鑄造",-2500,-1100,-2420,-260,1],["青花",1325,280,-280,1380,1],["自來水和下水道",1859,1540,420,2115,1],["牛痘",1796,1660,1080,2085,1],["雷達",1935,1960,1600,2185,1],["可以互換的零件",1801,1880,1280,2135,1],["製鹼",1791,1910,1240,4000,1],["雲端",2006,2070,1740,2270,1],["封得住火的高溫窯",-1600,-1340,-2700,-560,1],["養蠶抽絲",-2700,-3240,-3960,-2180,1],["硫化橡膠",1839,1945,1060,2175,1],["生鐵裹著熟鐵的灌鋼",550,260,-520,1500,1],["把脈和針",-180,-60,-440,340,1],["衛星定位",1995,2065,1720,2285,1],["風車",900,1000,160,1835,1],["百科全書",1751,1480,820,2135,1],["輪船",1807,1850,1240,2510,1],["活的東西由小間組成",1839,1800,1280,2090,1],["地震預警",2007,2085,1750,2270,1],["合成染料",1856,1905,1080,2175,1],["貨櫃",1956,1965,1530,2185,1],["元素排成一張表",1869,1690,1200,1980,1],["照著寫的疫苗",2020,2080,1835,2285,1],["獨輪車",100,-300,-1280,760,1],["灰吹煉銀",-900,-1360,-2360,-120,1],["兩邊都記的帳",1494,1200,460,1820,1],["考試選人",605,880,400,1610,1],["一層一層印出來",1984,2060,1710,2275,1],["開刀",-500,-220,-640,980,1],["會進位的算機",1642,1560,860,2100,1],["煉油廠",1913,1980,1260,2235,1],["消息可以秤重",1948,1895,1400,2090,1],["船尾舵",50,180,-1040,2310,1],["船閘",984,320,-360,1240,1],["馬拉的戰車",-1700,-880,-1920,-140,1],["空著肚子的石拱橋",605,340,0,1300,1],["放射線",1896,1865,1360,2140,1],["電燈",1879,1850,1320,2135,1],["光走直線",1021,1000,440,1630,1],["火箭",1232,960,380,1800,1],["自己打開來看",1543,1060,600,1520,1],["找得到地方的剪刀",2012,2075,1720,2285,1],["熱氣球",1783,1300,260,1830,1],["不鏽鋼",1913,1845,1400,2165,1],["打字機",1868,1890,1320,2190,1]]'></div>
+<p class="hzrd" id="tkcr" aria-live="polite">點一下圓點，看是哪一樣。</p>
+<p style="font-size:15px;color:var(--mut)">差最多的是電視（算出來晚 153 年）、換器官（算出來晚 121 年）、雲端（算出來晚 64 年）。這張地圖只有歐亞的東半邊，早一點晚一點本來就說得通。真實的年份照百科的說法，有些東西什麼時候算第一次也有爭論。每一格多難先由人手填，再照拿來調的那些整體平移，不是量出來的。</p>
+<h3>真的失傳過的</h3>
+<table class="vt"><thead><tr><th>失傳的</th><th>照規則是哪一種</th><th class="n">多久才又有</th></tr></thead><tbody><tr><td>希臘的線形文字<small>前 1200 年前後，王宮垮了，只有宮裡的書吏會寫</small></td><td>只有朝廷養得起，國家垮了</td><td class="n">400 年</td></tr><tr><td>羅馬的火山灰水泥<small>450 年前後，帝國垮了，沒有人再蓋港口</small></td><td>沒有人要，也就沒有人學</td><td class="n">1300 年</td></tr><tr><td>會算日蝕的齒輪機<small>前 60 年前後，只有幾個人會做，書沒有留下來</small></td><td>會的人太少，又沒有書</td><td class="n">1350 年</td></tr><tr><td>水運儀象臺<small>1127 年前後，打仗時拆走，書還在，照著書裝不回去</small></td><td>只剩書；太靠手藝，看書學不會</td><td class="n">一直沒有</td></tr><tr><td>坩堝花紋鋼<small>1750 年前後，礦裡剛好有的東西挖完了，作坊也散了</small></td><td>材料斷了</td><td class="n">230 年</td></tr><tr><td>塔斯馬尼亞的骨針和漁具<small>前 5000 年前後，海水漲起來，四千個人和大陸斷了來往</small></td><td>人太少，沒有鄰居可以學</td><td class="n">一直沒有</td></tr></tbody></table>
+<p style="margin-top:12px">這個世界也有：指南車在 340 年失傳，沒有人接手，過了 720 年才又有人做出來。</p>
+<h3>拿掉一樣會怎樣</h3>
+<div style="overflow-x:auto"><table class="vt"><thead><tr><th>各跑 16 次</th><th class="n">縣裡忘掉</th><th class="n">天下失傳</th><th class="n">天地同一條理</th></tr></thead><tbody><tr><td>照平常</td><td class="n">7,104 次</td><td class="n">2.2 樣</td><td class="n">1840</td></tr><tr><td>從來沒有書</td><td class="n">11,732 次</td><td class="n">4.1 樣</td><td class="n">1840</td></tr><tr><td>換不換想法都一樣</td><td class="n">7,445 次</td><td class="n">3.0 樣</td><td class="n">1780</td></tr><tr><td>材料到處都有</td><td class="n">7,640 次</td><td class="n">2.1 樣</td><td class="n">1660</td></tr><tr><td>剛學會就很熟</td><td class="n">7,148 次</td><td class="n">2.2 樣</td><td class="n">1840</td></tr></tbody></table></div>
+<p style="font-size:15px;color:var(--mut);margin-top:12px">「縣裡忘掉」不算被新東西取代的。不用換想法的話，電力網早 160 年，數位網路早 135 年。沒有書，第一次想出來的年份不變，但忘掉的多 65%。</p>
+<h3>書和小島</h3>
+<p>抄本放六百五十年剩 11%，這是照中世紀手抄本剩一成調的。沒有調的是書名：同一套算法說七成七的書名還在，學者估計是六成八。太平洋的十個島，人越多、越常和別島來往，捕魚的工具越多；同一套規則排出來的順序，和真實的相關是 0.77。</p>
+<h3>核對</h3>
+<p>七千年裡，326 樣東西、573 縣，每一次學會和忘掉都有原因，天災和國家垮掉帶走的，都查得到是哪一場。忘了以後又會的，一定有人教、照書做、逃難的人帶來，或重新想出來，不會自己變回來。網頁和 Python 兩份程式跑出來一字不差。文字第一次出現的年份還是由帳目決定。還沒算的有：礦會挖完、有人故意燒書、專利和保密、國家出錢養工匠。</p>
+<p style="font-size:14.5px;color:var(--mut)">依據：<a href="https://en.wikipedia.org/wiki/Timeline_of_historic_inventions">發明年表</a>、<a href="https://www.eurekalert.org/news-releases/943175">中世紀手抄本剩多少</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2894932">太平洋的島和工具</a>、<a href="https://henrich.fas.harvard.edu/resource/pdf-69">塔斯馬尼亞為什麼忘記</a>、<a href="https://fastcompany.com/1835611/why-great-ideas-come-in-pairs">同時想出來的發明</a>、<a href="https://en.wikipedia.org/wiki/Su_Song">蘇頌的水運儀象臺</a>、<a href="https://www.wikiwand.com/en/Greek_Dark_Age">希臘忘掉文字</a>、<a href="https://www.hnn.us/article/130968">失傳的技術</a>。人口多寡會不會影響工具多寡，學界還在爭論。</p>
+</div></section>
+<style>
+#tu dl.vd{margin:0;display:grid;grid-template-columns:5em minmax(0,1fr);font-size:15.5px;line-height:1.5}#tu dl.vd>*{margin:0;padding:7px 0;border-bottom:1px solid var(--line)}#tu dl.vd dt{font-weight:700}
+#vo .ctl,#tu .ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end}
+#vo .ctl label,#tu .ctl label{display:grid;gap:3px;font-size:14px;color:var(--mut);flex:1 1 240px;max-width:460px}
+#vo select,#tu select{font:16px/1.4 "Noto Sans TC",sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:6px 10px;width:100%;box-sizing:border-box}
+#vo select option,#tu select option{color:#12292d;background:#fff}
+#vo input[type=range]{--tr:var(--line);width:100%;margin:0;height:44px}
+#vo .two,#tu .two{display:grid;gap:20px 44px}
+#vo .two h3,#tu .two h3{border-top:2px solid var(--ink);padding-top:12px;margin-bottom:2px}
+.vt{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.vt th,.vt td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}
+.vt th{font-weight:700}.vt thead th{border-bottom:2px solid var(--ink)}
+@media(max-width:560px){.vt.s thead{display:none}.vt.s tr{display:block;padding:9px 0;border-bottom:1px solid var(--line)}.vt.s th,.vt.s td{display:block;border:0;padding:0}.vt.s td:before{content:attr(data-l) "　";color:var(--mut);font-size:13.5px}}
+#vot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;margin:12px 0 4px}
+#vot div{border-top:1px solid var(--line);padding:9px 0 10px}
+#vot b{display:block;font:600 27px/1.2 "Noto Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+#vot span{display:block;font-size:14.5px;line-height:1.4}#vot small{display:block;font-size:13.5px;line-height:1.4;color:var(--mut)}
+#vov{margin:14px 0 6px;display:grid;gap:12px}
+#vov .vl p{color:var(--mut);opacity:1}
+#vog{max-width:760px;--e:light-dark(#008577,#1ba594);--s:light-dark(#b5442f,#dd6f57);--p:light-dark(#4f62b8,#7486ea);position:relative}
+#vog svg{display:block;width:100%;height:auto;touch-action:pan-y}
+#vog text{font:13px "Noto Sans TC",sans-serif;fill:var(--mut)}#vog text.n{fill:var(--ink);font-weight:600}
+#vog .k{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;margin:0 0 6px}#vog .k i{display:inline-block;width:16px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+#vor2{overflow-x:auto}#vor2 table{min-width:560px}#vor2 td,#vor2 th{padding-right:10px}#vor2 td b{display:block;font-size:15px}#vor2 td small{font:12.5px/1.45 "Noto Sans",system-ui,sans-serif;color:var(--mut)}#vor2 td.n b{color:var(--cin)}#vor2 td.y b{color:var(--jade)}
+.vo-go{font:600 16px/1.3 "Noto Sans TC",sans-serif;min-height:44px;padding:8px 16px;border:1px solid var(--ink);border-radius:4px;background:transparent;color:var(--ink);cursor:pointer}
+#tuo figure{flex-basis:190px}#tuo canvas{border:1px solid var(--line);border-radius:4px;width:190px!important;height:96px!important}
+#tub{margin:10px 0 4px;display:grid;gap:9px}#tub div{display:grid;grid-template-columns:7.4em minmax(0,1fr) 8.4em;gap:12px;align-items:center;font-size:15px}
+#tub i{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--jade);width:calc(var(--w)*1%);min-width:2px}#tub u{text-decoration:none;background:linear-gradient(var(--line),var(--line)) 0 100%/100% 1px no-repeat;display:block}#tub em{font-style:normal;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:560px){#tub div{grid-template-columns:6.2em minmax(0,1fr) 8.8em;gap:7px;font-size:13px}}
+@media(min-width:760px){#vo .two,#tu .two{grid-template-columns:1fr 1fr}#vot{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<section class="band" id="vo"><div class="in"><h2><span style="display:inline-block">口音變了，</span><span style="display:inline-block">詩還懂嗎</span></h2>
+<p>同一首詩，耳朵和眼睛懂得不一樣久。耳朵靠聲音，口音一變就認不出來。眼睛要看用哪種字：記意思的字不管怎麼念，還讀得懂；記聲音的字把當年的口音一起記下來，口音變了，拼法就對不上。</p>
+<p><button class="vo-go" id="vom" type="button">在地圖上看一首詩</button></p>
+<div class="ctl"><label>詩<select id="vop"></select></label><label>在哪裡聽、在哪裡讀<select id="voc"></select></label></div>
+<div class="ctl" style="margin-top:8px"><label style="max-width:none"><span id="voy">年份</span><input type="range" id="voq" min="0" max="60" step="1" value="0" aria-label="往後拉年份"></label></div>
+<div id="vot" aria-live="polite"></div>
+<div id="vov" tabindex="0" role="group" aria-label="逐字對照"></div>
+<p style="font-size:14.5px;color:var(--mut)">字下面兩行，上面是當年當地的念法，下面是挑的地方那一年的念法。底色越亮越聽得懂，畫掉的是已經不說的詞。金色底線是讀得懂，虛線是字還認得，紅線是意思變了會看錯，沒有底線是讀不懂。</p>
+<h3>整個語系裡，還有多少人懂大意</h3>
+<div id="vog"></div>
+<h3>詩有七種，靠口音的地方不一樣</h3>
+<table class="vt s"><thead><tr><th>種類</th><th>靠什麼</th><th>這裡的例子</th></tr></thead><tbody><tr><th>押韻</th><td data-l="靠什麼">每行最後一個音像不像</td><td data-l="例子">〈南林〉，前 800 年寫成。在家鄉，320 年就散了；全語系平均剩 16%</td></tr><tr><th>平仄</th><td data-l="靠什麼">每個字是平還是仄</td><td data-l="例子">〈寒江〉，670 年寫成。在家鄉，1400 年開始不整齊；全語系平均剩 93%</td></tr><tr><th>諧音</th><td data-l="靠什麼">兩個詞同音，一個字面、一個心事</td><td data-l="例子">〈採蓮〉，410 年寫成。在家鄉，1020 年就散了；全語系平均剩 20%</td></tr><tr><th>頭韻</th><td data-l="靠什麼">開頭的音一樣</td><td data-l="例子">〈狗眼裡的火〉，前 230 年寫成。在家鄉，前 230 年開始不整齊；全語系平均剩 63%</td></tr><tr><th>數音節</th><td data-l="靠什麼">每行有幾個音節</td><td data-l="例子">〈月下的鹿〉，670 年寫成。在家鄉，1290 年就散了；全語系平均剩 14%</td></tr><tr><th>對句</th><td data-l="靠什麼">兩句的意思對著走，不靠聲音</td><td data-l="例子">〈日在山上〉，前 410 年寫成。在家鄉，1730 年就散了；全語系平均剩 2%</td></tr><tr><th>像聲音的詞</th><td data-l="靠什麼">念起來像那個聲音</td><td data-l="例子">〈山上的風〉，1130 年寫成。在家鄉到今天還在；全語系平均剩 100%</td></tr></tbody></table>
+<h3>詞有五種，換掉的快慢不一樣</h3>
+<table class="vt s"><thead><tr><th>種類</th><th>換掉一半要多久</th><th>例子</th><th>寫成 1,500 年後換掉</th></tr></thead><tbody><tr><th>代詞和數目</th><td data-l="一半要">約 10,000 年</td><td data-l="例子">我、有、不、一</td><td data-l="1,500 年後">20%</td></tr><tr><th>天天說的</th><td data-l="一半要">約 3,500 年</td><td data-l="例子">日、水、手、火</td><td data-l="1,500 年後">40%</td></tr><tr><th>不常說的</th><td data-l="一半要">約 1,800 年</td><td data-l="例子">林、鹿、絲、橋</td><td data-l="1,500 年後">51%</td></tr><tr><th>學聲音的</th><td data-l="一半要">約 1,000 年</td><td data-l="例子">風聲、水聲、鈴聲</td><td data-l="1,500 年後">83%</td></tr><tr><th>書上的雅詞</th><td data-l="一半要">約 750 年</td><td data-l="例子">于、舟、寒、故</td><td data-l="1,500 年後">64%</td></tr></tbody></table>
+<p style="font-size:15px;color:var(--mut);margin-top:12px">最快約 750 年、最慢一萬年以上，是印歐語的研究量到的範圍，中間怎麼分是我訂的。人多的地方換得快，用的是前面那把有上限的尺。</p>
+<h3>真的詩也是這樣</h3>
+<p>韻腳的字，用幾個時代和地方的讀音念一遍。讀音來自學者的構擬和實際記音，不是模擬。</p>
+<div id="vor2" tabindex="0" role="group" aria-label="真實的詩，可以左右捲動"><table class="vt"><thead><tr><th>詩</th><th>上古</th><th>中古</th><th>官話</th><th>粵語</th><th>閩語</th><th>客家話</th></tr></thead><tbody><tr><th>《詩經．燕燕》<br><small style="font-weight:400;color:var(--mut)">約前 700 年</small></th><td class="y"><b>押</b><small>音 *qrəm<br>南 *nˤəm<br>心 *səm</small></td><td class="n"><b>不押</b><small>音 ʔim<br>南 nom<br>心 sim</small></td><td class="n"><b>不押</b><small>音 in˥<br>南 nan˧˥<br>心 ɕin˥</small></td><td class="n"><b>不押</b><small>音 jɐm˥<br>南 naːm˨˩<br>心 sɐm˥</small></td><td class="n"><b>不押</b><small>音 im˥<br>南 lam˨˦<br>心 ɕim˥</small></td><td class="n"><b>不押</b><small>音 iim˨˦<br>南 nam˩<br>心 ɕim˨˦</small></td></tr><tr><th>《詩經．關雎》<br><small style="font-weight:400;color:var(--mut)">約前 700 年</small></th><td class="y"><b>押</b><small>采 *s.r̥ˤəʔ<br>友 *ɢʷəʔ</small></td><td class="n"><b>不押</b><small>采 tsʰoj<br>友 ɣjuw</small></td><td class="n"><b>不押</b><small>采 tsʰai˨˩<br>友 joʊ˨˩</small></td><td class="n"><b>不押</b><small>采 tsʰɔːi˧˥<br>友 jɐu˩˧</small></td><td class="n"><b>不押</b><small>采 tsʰai˥˩<br>友 ju˥˩</small></td><td class="n"><b>不押</b><small>采 tsʰai˧˩<br>友 ju˨˦</small></td></tr><tr><th>李白〈玉階怨〉<br><small style="font-weight:400;color:var(--mut)">約 740 年</small></th><td><small>這個字沒有上古構擬</small></td><td class="y"><b>押</b><small>襪 mjwot<br>月 ŋjwot</small></td><td class="n"><b>不押</b><small>襪 wa˥˩<br>月 ɥɛ˥˩</small></td><td class="n"><b>不押</b><small>襪 mɐt˨<br>月 jyːt˨</small></td><td class="y"><b>押</b><small>襪 beʔ˥<br>月 geʔ˥</small></td><td class="n"><b>不押</b><small>襪 mat˨<br>月 ɲjet˥</small></td></tr><tr><th>杜牧〈山行〉<br><small style="font-weight:400;color:var(--mut)">約 840 年</small></th><td><small>這個字沒有上古構擬</small></td><td class="y"><b>押</b><small>斜 zjæ<br>家 kæ<br>花 xwæ</small></td><td class="n"><b>不押</b><small>斜 ɕjɛ˧˥<br>家 tɕiä˥<br>花 xua˥</small></td><td class="n"><b>不押</b><small>斜 tsʰɛː˨˩<br>家 kaː˥<br>花 faː˥</small></td><td class="n"><b>不押</b><small>斜 ɕja˨˦<br>家 ke˥<br>花 hwe˥</small></td><td class="y"><b>押</b><small>斜 tɕʰja˩<br>家 ka˨˦<br>花 fa˨˦</small></td></tr></tbody></table></div>
+<h3>核對</h3>
+<p>九首詩都是新寫的，方字三首的韻腳和平仄用真的上古音、中古音排，另外六首用自創的語言排。聽懂的標準是每個詞的音差在兩成以內，三成四以內算猜得出。同一首詩如果用記意思的字，2,200 年後還有過半的人讀得懂大意；用記聲音的字，1,300 年後就不到一半。記意思的字也不是永遠看得懂，詞不說了，字過很久還是會忘，〈南林〉要到 2,250 年後才過半數的人讀不懂。</p>
+<p>有一點和現實不同：真的漢字能跨口音，很大一部分是因為大家另外學了同一種書面語，不只是字本身。語序、語法的變化這裡也沒算。</p>
+<p style="font-size:14.5px;color:var(--mut)">依據：<a href="https://en.wikipedia.org/wiki/Old_Chinese_phonology">《詩經》的韻和上古音</a>、<a href="https://cyberleninka.ru/article/n/towards-a-standardized-annotation-of-rhyme-judgments-in-chinese-historical-phonology-and-beyond">沈重、陳第怎麼看不押韻</a>、<a href="https://bigthink.com/?p=58236">莎士比亞的十四行詩</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3666749">常用詞換得慢</a>、<a href="https://langsci.wisc.edu/wp-content/uploads/sites/1012/2019/01/Vejdemo.pdf">最快和最慢的半衰期</a>、<a href="https://ira.lib.polyu.edu.hk/bitstream/10397/88406/1/a0498-n03.pdf">漢文筆談</a>、<a href="https://pinyin.info/readings/texts/east_asian_languages.html">漢字跨方言的反對意見</a>。</p>
+</div></section>
+<section class="band" id="tu"><div class="in"><h2><span style="display:inline-block">文字也會</span><span style="display:inline-block">整套換掉</span></h2>
+<p>打仗換了統治的人、做買賣的對方都用另一套、經書從外面傳來，都可能讓一個地方換文字。換得成換不成，看裡外兩邊誰的力道大：外面有多少人在用，裡面有多少人已經會讀舊的。</p>
+<p><button class="vo-go" id="tum" type="button">在地圖上看哪裡換了字</button></p>
+<h3>挑一個地方，看它換過的字</h3>
+<div class="ctl"><label>地方<select id="tus"></select></label></div>
+<div class="strip" id="tuo" tabindex="0" role="group" aria-label="這個地方用過的文字"></div>
+<h3>征服的人少，推不動</h3>
+<p>被用另一套字的官府管過三代以上的縣，照「國內會這兩套字的人裡，會官府那套的占幾成」分四格，看有幾成真的換過去。</p>
+<div id="tub"><div><span>不到兩成五</span><u><i style="--w:3"></i></u><em>3%（4／157 縣）</em></div><div><span>兩成五到五成</span><u><i style="--w:82"></i></u><em>82%（18／22 縣）</em></div><div><span>五成到七成五</span><u><i style="--w:38"></i></u><em>38%（5／13 縣）</em></div><div><span>七成五以上</span><u><i style="--w:68"></i></u><em>68%（32／47 縣）</em></div></div>
+<h3>往哪個方向換</h3>
+<table class="vt s"><thead><tr><th>方向</th><th>怎麼發生</th><th>幾次</th></tr></thead><tbody>
+<tr><th>記意思變記聲音</th><td data-l="怎麼發生">借別人的字寫自己的話，250 多年後只取聲音</td><td data-l="次數">92</td></tr>
+<tr><th></th><td data-l="怎麼發生">整套換成記聲音的字。因為征服或同國多數人用 34 次，經書 42 次，買賣和結盟 4 次，學校 6 次</td><td data-l="次數">86</td></tr>
+<tr><th>記聲音變記意思</th><td data-l="怎麼發生">整套換成記意思的字。因為征服 16 次，買賣、結盟和經書 5 次</td><td data-l="次數">21</td></tr>
+<tr><th></th><td data-l="怎麼發生">只有書吏會寫別人的話，念的時候改念自己的話，整個拼法變成一個記號</td><td data-l="次數">9</td></tr>
+<tr><th>同一類互換</th><td data-l="怎麼發生">一種字母換另一種字母，含東嶼諸國自己頒行環字</td><td data-l="次數">107</td></tr>
+<tr><th>推了沒成</th><td data-l="怎麼發生">兩套並用過，後來又回到舊的</td><td data-l="次數">145</td></tr></tbody></table>
+<div class="two"><div><h3>往外拉的力道</h3><dl class="c vd"><dt>官府</dt><dd>公文用另一套字，國內會這套的人越多越有力</dd><dt>往來</dt><dd>經手的貨有幾成是和用那套字的人換的</dd><dt>聯盟</dt><dd>盟裡的帳要大家看得懂，往最多人會的那套靠</dd><dt>經書</dt><dd>信那套經書的人占幾成</dd><dt>好學</dt><dd>記聲音的字少，好教。有紙有學校才算數，有了電腦就不急</dd></dl></div>
+<div><h3>把人留住的力道</h3><dl class="c vd"><dt>會讀的人</dt><dd>越多人已經會舊的，越難換</dd><dt>舊書</dt><dd>用得越久，舊書越多</dd><dt>話不通</dt><dd>國內好幾種話互相聽不懂，記意思的字換掉就散了</dd><dt>電腦</dt><dd>再多字也打得出來</dd></dl></div></div>
+<p style="margin-top:14px">外面的力道要連續三代贏過裡面，才會有人開始兩套並用。學校普及以後，一代就能開始。並用到八成五才算換完，千年以前要 300 年上下，近代要 180 年上下。</p>
+<h3>和真實的歷史比</h3>
+<table class="vt s"><thead><tr><th>例子</th><th>真實</th><th>模擬</th></tr></thead><tbody>
+<tr><th>越南</th><td data-l="真實">漢字、喃字用了很久，二十世紀前半換成拉丁字母。殖民政府、報紙、學校都在推</td><td data-l="模擬">征服加上印刷和學校，記意思的字最容易換成記聲音的</td></tr>
+<tr><th>土耳其</th><td data-l="真實">1928 年換字母，前一年會讀的人只有一成左右</td><td data-l="模擬">會讀的人少，換起來便宜。這裡最快也要 60 年，比真實慢得多</td></tr>
+<tr><th>元朝的八思巴字</th><td data-l="真實">皇帝下令推行，官員不愛用，元朝一結束就沒人用了</td><td data-l="模擬">會官府那套字的人不到兩成五時，157 個縣只有 4 個換過去</td></tr>
+<tr><th>中古波斯文</th><td data-l="真實">寫的是亞蘭語的詞，念的是波斯語，拼法變成記號</td><td data-l="模擬">「拼法變成記號」就是照這個例子做的</td></tr>
+<tr><th>漢字沒有被拼音取代</th><td data-l="真實">提過很多次，最後簡化字形、拿拼音當輔助。方言互不相通、同音字多，都是理由</td><td data-l="模擬">瀾語系 138 縣裡，到今天有 73 縣還用方字，比真實換得多</td></tr>
+</tbody></table>
+<h3>核對</h3>
+<p>1,316 筆紀錄都查得到原因和憑據。把征服拿掉重跑，記聲音換成記意思的從 21 次降到 8 次，記意思換成記聲音的從 86 次變成 44 次，因為後者多半靠經書和學校。力道的大小是我訂的，沒有校準。嘴上說的話另外算，見前面「征服和移民，也會換掉口語」。</p>
+<p style="font-size:14.5px;color:var(--mut)">依據：<a href="https://link.springer.com/chapter/10.1007/978-981-97-3611-9_7">越南的語言政策</a>、<a href="https://en.wikipedia.org/wiki/Turkish_alphabet_reform">土耳其的字母改革</a>、<a href="https://omniglot.com/writing/phagspa.htm">八思巴字</a>、<a href="https://invisibleeast.web.ox.ac.uk/node/2179346">中古波斯文</a>、<a href="https://theworldofchinese.com/post/the-failed-movement-to-eradicate-chinese-characters">廢漢字的運動</a>、<a href="https://pinyin.info/readings/defrancis/chinese_writing_reform.html">用西里爾字母寫的漢語</a>。</p>
+</div></section>
+<style>
+#lf .ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end}#lf .ctl label{display:grid;gap:3px;font-size:14px;color:var(--mut);flex:1 1 280px}#lf select{font:16px/1.4 "Noto Sans TC",sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:6px 10px;width:100%}#lf select option{color:#12292d;background:#fff}#lf input[type=range]{--tr:var(--line);width:100%;margin:0;height:44px}
+#lf .true{border:1px solid var(--line);border-left:5px solid var(--jade);padding:12px 16px;border-radius:4px;max-width:none}#lf .true b{display:block;font-size:14px;color:var(--jade)}#lfn p{display:flex;height:20px;gap:2px;max-width:none;margin:0 0 4px}#lfn i{display:block;height:100%;outline:1px solid var(--line);outline-offset:-1px}#lfn small,#lbb small{font-size:14px;color:var(--mut)}
+#lfc{display:grid;gap:14px 26px}#lfc article{border-top:7px solid var(--c);padding-top:10px;box-shadow:0 -1px 0 var(--line)}#lfc h4{margin:0;font-size:18px;line-height:1.35}#lfc b{font-size:14.5px;color:var(--cin)}#lfc p{margin:5px 0 6px;max-width:none;line-height:1.7}#lfc small{display:block;font-size:13.5px;line-height:1.5;color:var(--mut)}#lf mark{background:none;color:inherit;text-decoration:underline;text-decoration-color:var(--cin);text-decoration-thickness:2px;text-underline-offset:4px}
+#lf .gate{display:grid;gap:0;margin:0;padding:0;list-style:none;counter-reset:g}#lf .gate li{counter-increment:g;display:grid;grid-template-columns:2.2em minmax(0,1fr);padding:11px 0;border-top:1px solid var(--line)}#lf .gate li:before{content:counter(g);font:700 24px/1.2 "Noto Serif TC",serif;color:var(--cin)}#lf .gate b{display:block}
+#lf .two{display:grid;gap:20px 44px}#lf .two h3{border-top:2px solid var(--ink);padding-top:12px;margin-bottom:2px}#lf dl.c{margin:0;display:grid;grid-template-columns:5.4em minmax(0,1fr);font-size:15.5px;line-height:1.5}#lf dl.c>*{margin:0;padding:7px 0;border-bottom:1px solid var(--line)}#lf dl.c dt{font-weight:700}
+#lbb{display:grid;gap:9px}#lbb div{display:grid;grid-template-columns:6.7em minmax(0,1fr);gap:4px 12px;align-items:center;font-size:15px;font-variant-numeric:tabular-nums}#lbb p{display:flex;height:22px;max-width:none;gap:2px;margin:0}#lbb i{display:block;height:100%;outline:1px solid var(--line);outline-offset:-1px}#lbb small{grid-column:2}
+#lfw{margin:0;display:grid;gap:7px}#lfw div{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:12px;align-items:center}#lfw dt{font-weight:700}#lfw dd{margin:0;display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);align-items:center;gap:12px;font-size:15px;line-height:1.45}#lfw dd:before{content:"";width:calc(var(--w)*3.333%);height:18px;background:var(--jade);border-radius:0 3px 3px 0}
+#lf .rl{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}#lf .rl th,#lf .rl td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}#lf .rl th{font-weight:700}#lf .rl thead th{border-bottom:2px solid var(--ink)}
+#lfg{list-style:none;margin:14px 0 0;padding:0;display:grid}#lfg li{display:grid;grid-template-columns:7.4em minmax(0,1fr);gap:2px 16px;padding:0 0 18px;position:relative}#lfg li:before{content:"";position:absolute;left:7.9em;top:.55em;bottom:-.55em;border-left:2px solid var(--line)}#lfg li:last-child:before{display:none}#lfg li:after{content:"";position:absolute;left:calc(7.9em - 5px);top:.45em;width:11px;height:11px;border-radius:50%;background:var(--d,var(--cin));box-shadow:0 0 0 1px var(--line)}#lfg li.no{color:var(--mut)}#lfg li.no:after{background:transparent}#lfg time{font-size:15px;font-variant-numeric:tabular-nums;color:var(--mut);padding-top:.1em}#lfg div{padding-left:14px}#lfg b{display:block;font-size:17px;line-height:1.4}#lfg p{margin:2px 0 0;max-width:none;line-height:1.65}#lfg figure{margin:8px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,132px));gap:10px}#lfg canvas{width:100%;aspect-ratio:1;display:block;border-radius:8px}#lfg figcaption{font-size:13.5px;color:var(--mut);grid-column:1/-1}#lf .go{font:600 16px/1.3 "Noto Sans TC",sans-serif;min-height:44px;padding:8px 16px;border:1px solid var(--ink);border-radius:4px;background:transparent;color:var(--ink);cursor:pointer}
+#lfr{margin:0;display:grid;gap:8px}#lfr div{display:grid;grid-template-columns:minmax(0,1fr) 3em;gap:0 10px;align-items:center}#lfr dt{grid-column:1/-1;font-size:15px}#lfr dt b{font-weight:700}#lfr dd{margin:0;font-variant-numeric:tabular-nums;font-size:15px}#lfr dd:nth-of-type(1){height:16px;width:calc(var(--w)*1%);background:var(--jade);border-radius:0 3px 3px 0}
+@media(max-width:560px){#lfg li{grid-template-columns:1fr;padding-left:24px}#lfg li:before{left:5px}#lfg li:after{left:0}#lfg div{padding-left:0}}
+@media(min-width:760px){#lf .two,#lfc{grid-template-columns:1fr 1fr}#lf .gate{grid-template-columns:repeat(3,1fr);gap:0 26px}}
+@media(max-width:560px){#lf .rl thead{display:none}#lf .rl tr{display:block;padding:9px 0;border-bottom:1px solid var(--line)}#lf .rl th,#lf .rl td{display:block;border:0;padding:0}#lf .rl td:before{content:attr(data-l) "　";color:var(--mut);font-size:13.5px}}
+</style>
+<section class="band" id="lf"><div class="in"><h2><span style="display:inline-block">事實不變，</span><span style="display:inline-block">講法會變</span></h2>
+<p>每件事真正的經過只記一次，永遠不改。變的是各地怎麼講它。過了夠久，口語變了，當年的話聽不太懂，事實才慢慢走成傳說。地圖上選「文字」地圖模式，再按「傳說」，點一個縣就能一路追回事實。</p>
+<div class="ctl"><label>哪一件事<select id="lfs"></select></label><label><span id="lfo" aria-live="polite"></span><input type="range" id="lfy" min="0" max="100" step="1" aria-label="看哪一年"></label></div>
+<p class="true"><b>真正發生的事</b><span id="lft"></span></p>
+<div id="lfn"></div>
+<p style="font-size:15px;color:var(--mut);margin-bottom:-6px">同一年，四個地方各自怎麼講。畫線的地方和事實不合。</p>
+<div id="lfc" aria-live="polite"></div>
+<h3><span style="display:inline-block">要變成傳說，</span><span style="display:inline-block">得先過三關</span></h3>
+<ol class="gate"><li><div><b>親眼看過的人都不在了</b>事情過後三代，約 90 年，講法一個字都不會變。</div></li><li><div><b>當年的話聽不太懂了</b>口語變了一成半以上，聽的人才會照自己的意思補。口語沒變，再久也只是記不清。</div></li><li><div><b>理由又壓了三代</b>一次只走樣一處。人也只能一步一步升：真人、名號、祖先、神。</div></li></ol>
+<div class="two"><div><h3>慢慢走樣的原因</h3><dl class="c"><dt>記不住</dt><dd>先忘了年份，再忘了他是做什麼的</dd><dt>越講越大</dt><dd>七個村變成七十個村，再變成天下</dd><dt>聽不懂</dt><dd>名字裡的詞換了說法，沒人知道原意</dd><dt>聽成別的</dt><dd>「河」和「荷」唸成一樣，治水的「河路」就被叫成「荷路」</dd><dt>補原因</dt><dd>原因講不清，就說是當地的神，再久就說是怪物</dd><dt>認祖先</dt><dd>同一支的人把他當成自己的祖先</dd><dt>立祠</dt><dd>拜了很多代，祖先成了神</dd><dt>換地方</dt><dd>沒去過那裡，就說是身邊的山水</dd><dt>併在一起</dt><dd>兩個故事都只剩名號，就說是同一個人</dd><dt>跟人講</dt><dd>說同一種話的鄰縣都這樣講，慢慢跟上</dd><dt>照書改</dt><dd>印書普及以後，照書改回來</dd></dl></div>
+<div><h3>夠大的事，當下就能改</h3><dl class="c"><dt>改說別的話</dt><dd>故事翻過去，名字翻不出意思</dd><dt>朝廷追封</dt><dd>只追封已經成為傳說的人，不能把真人直接封神</dd><dt>新信仰</dt><dd>蓮燈把老神收成護法；白石誓只准拜一個，老神就說成古人</dd><dt>挖到遺跡</dt><dd>年代和地點找回來了，故事照樣講</dd></dl><h3>書留得住事實，也留得住傳說</h3><p style="font-size:15.5px">當時就寫下來，後人又讀得懂，走樣會慢很多。大水過了 1,750 年才第一次寫成書，寫下的已經是傳說。記詞的文字撐得最久，因為口音變了字還是認得。</p></div></div>
+<h3><span style="display:inline-block">傳說會留下東西：</span><span style="display:inline-block">祠、地名、人名、圖</span></h3>
+<p>信的人夠多，傳說就有了祠。商人和船家把祠帶到別的地方，祠邊聚起人家，地名就跟著神叫。信的人給孩子取名，畫匠照著故事改圖。</p>
+<div class="ctl"><label>追哪一個故事<select id="lgs"></select></label></div>
+<ol id="lfg" aria-live="polite"></ol>
+<p><button class="go" id="lgo" type="button">在地圖上看它的祠</button></p>
+<div class="two"><div><h3>573 縣裡，151 縣改過名</h3><dl id="lfr"><div><dt><b>故事發生地</b>　大家說事情就在這裡</dt><dd style="--w:100.0"></dd><dd>53 次</dd></div><div><dt><b>祠名變地名</b>　祠邊聚起人家</dt><dd style="--w:94.3"></dd><dd>50 次</dd></div><div><dt><b>朝廷賜名</b>　追封了神，順便改名</dt><dd style="--w:64.2"></dd><dd>34 次</dd></div><div><dt><b>寺塔和白石</b>　用塔指路，或用「白石」叫</dt><dd style="--w:35.8"></dd><dd>19 次</dd></div><div><dt><b>同音換字</b>　唸起來一樣，寫著寫著換了</dt><dd style="--w:22.6"></dd><dd>12 次</dd></div></dl><p style="font-size:15px;color:var(--mut);margin-top:14px">到公元 3000 年。名字一旦叫開就很耐用：這 151 縣裡，136 縣只改過一次。理由要壓六代以上才改得動，越大的地方越難改。只有朝廷賜名是當下就改。</p></div>
+<div><h3>名字比信仰活得久</h3><dl class="c"><dt>祠</dt><dd>自己立的 797 座，沿道路分出 269 座，鄰縣分出 67 座，坐船分出 24 座</dd><dt>越晚越會走</dt><dd>公元前的新祠，16% 是分來的；1500 到 1900 年是 36%</dd><dt>地名</dt><dd>白石誓的人過了六成，祠就關掉，用神叫的地名照樣留著</dd><dt>人名</dt><dd>信的人家有一半會照信仰取名。家裡不信了，孫輩還有人用祖父母的名字</dd><dt>圖像</dt><dd>當地講的故事夠不一樣了，圖才跟著改，一共改了 883 次</dd></dl></div></div>
+<h3><span style="display:inline-block">信仰一代一代移，</span><span style="display:inline-block">老的很少全部消失</span></h3>
+<div class="ctl"><label>地方<select id="lbs"></select></label></div>
+<div id="lbb"></div>
+<h3><span style="display:inline-block">五樣東西加起來夠像，</span><span style="display:inline-block">才算同一個文化</span></h3>
+<dl id="lfw"><div><dt>信仰</dt><dd style="--w:30">30　信的東西重疊多少</dd></div><div><dt>傳說</dt><dd style="--w:25">25　會不會講同一批故事，講法多像</dd></div><div><dt>口語</dt><dd style="--w:20">20　同一種話，或同一個語系</dd></div><div><dt>圖像</dt><dd style="--w:15">15　六張圖的部件多像</dd></div><div><dt>文字</dt><dd style="--w:10">10　用不用同一套字</dd></div></dl>
+<p>文化沒有事先畫好邊界。一個縣要連續三代都比較像別人，才算換過去。五個縣以上連在一起、和誰都不像，才算一個新的文化。兩個文化的核心連續六代分不出來，就併成一個。</p>
+<h3>和真實的歷史比</h3>
+<table class="rl"><thead><tr><th>真實的例子</th><th>花了多久</th><th>這裡模擬出來</th></tr></thead><tbody>
+<tr><th>大洪水和禹</th><td data-l="真實">有研究把洪水定在前 1920 年左右，故事傳了約一千年才寫下來。是不是同一場洪水，學界還在爭論</td><td data-l="模擬">大水發生後 1,750 年才寫成書</td></tr>
+<tr><th>關羽</th><td data-l="真實">219 年前後戰死，隋代開始被當神拜，1614 年封帝。前後約 370 到 1,400 年</td><td data-l="模擬">從真人到神，最快 815 年，多半要一千年以上</td></tr>
+<tr><th>媽祖</th><td data-l="真實">987 年過世，1155 年封夫人，1281 年封天妃。前後約 170 到 290 年</td><td data-l="模擬">沒有這麼快的。這裡規定要先成為傳說，朝廷才能追封</td></tr>
+<tr><th>火山口湖</th><td data-l="真實">火山約 7,700 年前爆發，當地族人至今還在講兩個神靈打架</td><td data-l="模擬">火山的故事講了 5,600 年還在，底下仍然是「山頂炸開」</td></tr>
+<tr><th>伊朗改信</th><td data-l="真實">改信的人從約四成到約八成，花了兩百多年</td><td data-l="模擬">一個縣從 5% 到一半，蓮燈約 630 年，白石誓約 182 年</td></tr>
+<tr><th>華南的神</th><td data-l="真實">1100 年，拜的幾乎都是生前住在當地的人。後來走動的人多了，外地的神才進來</td><td data-l="模擬">公元 960 年以前，新祠有 19% 是外地分來的；960 到 1500 年升到 28%</td></tr>
+<tr><th>歐登塞、澳門</th><td data-l="真實">歐登塞的意思是「奧丁的祠」，後來是基督教的城，名字沒換。澳門的外文名，一般認為來自 1488 年建的媽閣廟</td><td data-l="模擬">42 縣用祠裡的神當地名，其中 7 縣的祠已經沒了，名字還在</td></tr>
+<tr><th>埃及人的名字</th><td data-l="真實">取基督徒名字的人，從 313 年的兩成到 353 年的近八成。也有人認為要到五世紀中才這麼多</td><td data-l="模擬">白石誓的名字從一成人用到三成人用，約 130 年。最多到五成，因為規定信的人家只有一半這樣取名</td></tr>
+<tr><th>民間故事</th><td data-l="真實">印歐語系的故事裡，跟著語言分布的比跟著距離分布的多一倍</td><td data-l="模擬">相鄰的兩縣，說同一種話的故事明顯更像；隔很遠但同語的，也比異語的像</td></tr></tbody></table>
+<h3>核對</h3>
+<p>十四件事、573 縣、七千年，講法共走樣 17,992 次，每一次都查得到原因。慢的 15,881 次全部壓滿 90 年以上。一個地方的一個講法，平均 360 年才改一次。三百年以上的事，讀不到書的地方九成以上變成傳說，讀得到書的地方是六成到六成七。如果讓口語從頭到尾不變，一則傳說都不會出現，因為規則就是這樣訂的。</p>
+<p style="font-size:15px;color:var(--mut)">依據：<a href="https://core.ac.uk/download/153401495.pdf">活的記憶大約只有三代</a>、<a href="https://www.sciencedaily.com/releases/2016/08/160804152433.htm">前 1920 年的洪水</a>和<a href="https://ui.adsabs.harvard.edu/abs/2017Sci...355Q1382W">反對意見</a>、<a href="https://www.taylorfrancis.com/books/9781351672603/chapters/10.4324%2F9781315163925-8">關帝信仰</a>、<a href="https://pages.ucsd.edu/~dkjordan/chin/MhaTzuuTitles.html">媽祖歷代封號</a>、<a href="https://www.nps.gov/crla/planyourvisit/upload/History-508.pdf">火山口湖</a>、<a href="https://en.wikipedia.org/wiki/Islamization_of_Iran">伊朗的改信</a>、<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4736946/">印歐語系的民間故事</a>、<a href="https://press.princeton.edu/node/17036">宋代的神怎麼傳開</a>、<a href="https://names.ku.dk/selectednames/odense/">歐登塞的地名</a>、<a href="https://www.scmp.com/destination-macau/article/2012133/legend-ma-how-macau-got-its-name">澳門的名字</a>、<a href="https://archive.nyu.edu/handle/2451/28172">埃及的人名和改信</a>和<a href="https://papyrology.blogspot.com/2014/05/w-clarysse-m-depauw-how-christian-was.html">後來的重算</a>。十四件事和所有信仰都是虛構的，比例、年數和權重是設計值，沒有校準。「山、三」「路、露」這類同音查的是真實的漢語讀音。</p>
+</div></section>
+<style>
+#im .ctl{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:end}#im .ctl label{display:grid;gap:3px;font-size:14px;color:var(--mut)}#im select{font:16px/1.4 "Noto Sans TC",sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:6px 10px;min-width:150px}#im select option{color:#12292d;background:#fff}#imm{display:flex;flex-wrap:wrap;gap:5px}#imm button{min-width:46px;height:44px;padding:0 10px;border:1px solid var(--line);border-radius:4px;font-weight:600}#imm [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.strip{display:flex;gap:14px;overflow-x:auto;padding:4px 0 12px;scroll-snap-type:x proximity;scrollbar-width:thin}.strip figure{margin:0;flex:0 0 158px;scroll-snap-align:start;font-size:14.5px;line-height:1.45}.strip canvas{width:158px;height:158px;display:block;border-radius:10px}.strip b{display:block;font-size:16px;margin-top:7px;font-variant-numeric:tabular-nums}.strip span{display:block;font-weight:600}.strip small{display:block;font-size:13.5px;color:var(--mut)}.strip .big b{color:var(--cin)}#imt figure{flex-basis:118px}#imt canvas{width:118px;height:118px}
+#im .two{display:grid;gap:20px 44px}#im .two h3{border-top:2px solid var(--ink);padding-top:12px;margin-bottom:2px}#im dl.c{margin:0;display:grid;grid-template-columns:5.4em minmax(0,1fr);font-size:15.5px;line-height:1.5}#im dl.c>*{margin:0;padding:7px 0;border-bottom:1px solid var(--line)}#im dl.c dt{font-weight:700}
+#img{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px 16px}#img figure{margin:0;border-top:2px solid var(--ink);padding-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;font-size:13.5px;color:var(--mut);line-height:1.4}#img canvas{width:100%;aspect-ratio:1;display:block;border-radius:8px}#img figcaption{grid-column:1/-1}
+#imc{display:grid;gap:9px}#imc div{display:grid;grid-template-columns:6.7em minmax(0,1fr);gap:4px 12px;align-items:center;font-size:15px;font-variant-numeric:tabular-nums}#imc p{display:flex;height:22px;max-width:none;gap:2px}#imc i{display:block;height:100%}#imc small{grid-column:2;font-size:13.5px;color:var(--mut)}
+@media(min-width:760px){#im .two{grid-template-columns:1fr 1fr}.strip figure{flex-basis:180px}.strip canvas{width:180px;height:180px}#imt figure{flex-basis:128px}#imt canvas{width:128px;height:128px}}
+</style>
+<section class="band" id="im"><div class="in"><h2><span style="display:inline-block">圖跟著人和文字，</span><span style="display:inline-block">慢慢變</span></h2><p>一張圖由幾個部件組成，平時不動。要改，必須說得出原因，還要壓滿三代，或遇上夠大的事。地圖上選「文字」地圖模式，再按「圖像」，點一個縣就能一路追到源頭。</p>
+<div class="ctl"><label>地方<select id="imp"></select></label><div id="imm" role="group" aria-label="看哪一張圖"></div></div>
+<p id="ims" aria-live="polite" style="font-weight:600"></p>
+<div class="strip" id="imo" tabindex="0" role="group" aria-label="從源頭到現在的每一次改變"></div>
+<h3><span style="display:inline-block">樣子沒變，</span><span style="display:inline-block">工具換了畫法就換</span></h3>
+<div class="strip" id="imt" tabindex="0" role="group" aria-label="同一張圖的十種畫法"></div>
+<div class="two"><div><h3>慢的原因，要壓滿三代</h3><dl class="c"><dt>手藝</dt><dd>新工具用了三代，才畫得出鱗片和鹿角</dd><dt>跟人學</dt><dd>鄰縣或都城先改了三代，才跟著改</dd><dt>照書畫</dt><dd>書上寫「三隻腳」，照書畫的人越來越多</dd><dt>諧音</dt><dd>「魚」和「餘」唸成一樣，才畫兩條魚祝人有餘</dd><dt>沒見過</dt><dd>沒人見過獅子，臉就畫成狗或老虎</dd><dt>走樣</dt><dd>離作坊遠、又沒有書，說不出意思的部件先省掉</dd><dt>讀錯</dt><dd>書抄錯了，或兩個詞唸起來太像，圖跟著錯</dd><dt>字入畫</dt><dd>識字的人把字畫回圖裡</dd><dt>復古</dt><dd>印書普及以後，有人照古物復原</dd></dl></div>
+<div><h3>夠大的事，當下就能改</h3><dl class="c"><dt>失傳</dt><dd>會做的人散了，做不出原來的樣子</dd><dt>官府規定</dt><dd>都城畫五爪，別處只能畫四爪</dd><dt>統一字形</dt><dd>頒新字的那一年，圖也照都城的官樣</dd><dt>換了國家</dt><dd>國徽上的圖改用新國的樣子</dd><dt>新信仰</dt><dd>帶來獅子、蓮花和珠</dd><dt>見到實物</dt><dd>活獅送到，或照片傳來</dd></dl><p style="font-size:15px;color:var(--mut);margin-top:10px">一次最多改兩個部件。大事之後至少隔一代，才會再有第二次。</p></div></div>
+<h3><span style="display:inline-block">表意和表音，</span><span style="display:inline-block">管圖的方法不同</span></h3>
+<dl class="c"><dt>表意</dt><dd>很多字本來就是圖。隸書以後字和圖分家，識字的人又會把字畫回圖裡。讀錯是因為字形像。</dd><dt>表音</dt><dd>字不像圖，只能寫在旁邊。讀錯是因為音變了，兩個詞唸起來太像。</dd><dt>共同</dt><dd>書上寫明的部件多撐兩代，書還在印就再多撐兩代。諧音看的是當地那時的讀音，不看字。</dd></dl>
+<div id="img" role="group" aria-label="甲骨文和最早的圖"></div>
+<h3><span style="display:inline-block">文明，</span><span style="display:inline-block">就是用同一批圖和同一套字的地方</span></h3>
+<p>圖佔六成，字佔四成。一個地方可以同時屬於兩個文明，不必只選一個。這是海東的聽屯：</p>
+<div id="imc"></div>
+<h3>核對</h3>
+<p>573 縣、六張圖、七千年，共改了 12,153 次，每一次都查得到原因和來處。慢的 11,444 次，全部壓滿 90 年以上，兩次改變之間也至少隔 90 年。大事引起的 709 次，沒有一次同時改超過兩個部件。</p>
+<p style="font-size:15px;color:var(--mut)">依據：<a href="https://collections.artsmia.org/art/105465">唐代見過活獅以後，石獅變得像真的</a>、<a href="https://www.nga.gov/artworks/47903-rhinoceros">杜勒的犀牛被抄了兩百多年</a>、<a href="https://en.wikipedia.org/wiki/Celtic_coinage">凱爾特錢幣上的馬</a>、<a href="https://durham-repository.worktribe.com/OutputFile/1293357">隔絕的人群會把圖畫得越來越抽象</a>、<a href="https://www.thepaper.cn/newsDetail_forward_1390175">五爪龍的禁令</a>、<a href="https://asianart.org/wp-content/uploads/2021/01/Hidden-Meanings-in-Chinese-Art.pdf">諧音圖案</a>。圖案是程式畫的原創圖，歷史是模擬的，代數和比例都是設計值，沒有校準。「魚、餘」「桂、貴」這類諧音查的是真實的漢語讀音。</p>
+</div></section>
+<style>
+#wr{background:light-dark(#efe6cb,#17353a)}#wrt{display:grid;border-top:2px solid var(--ink)}#wrt div{display:grid;grid-template-columns:4.2em minmax(0,1fr);align-items:center;gap:2px 12px;border-bottom:1px solid var(--line);padding:6px 0}#wrt b{font:700 21px/1.2 "LXGW WenKai TC",serif}#wrt canvas{width:100%;max-width:340px;height:52px;display:block}#wrt small{grid-column:2;font-size:14.5px;color:var(--mut);line-height:1.45;margin-top:-4px;padding-bottom:3px}
+#wrs{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}#wrs div{border-top:2px solid var(--ink);padding-top:8px;line-height:1.4}#wrs canvas{width:100%;height:92px;display:block}#wrs b{font:700 19px/1.3 "LXGW WenKai TC",serif;display:block}#wrs small{display:block;font-size:14px;color:var(--mut)}
+#wr .r6{display:grid;gap:20px 44px}#wr .r6 h3{border-top:2px solid var(--ink);padding-top:12px;margin-bottom:4px}#wr .r6 small{display:block;font-size:14px;color:var(--mut);margin-top:4px}
+@media(min-width:760px){#wrt{grid-template-columns:1fr 1fr;column-gap:44px}#wrs{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 32px}#wr .r6{grid-template-columns:1fr 1fr}}@media(min-width:1080px){#wrs{grid-template-columns:repeat(6,minmax(0,1fr))}#wr .r6{grid-template-columns:repeat(3,1fr)}}
+#wry{display:grid;border-top:2px solid var(--ink)}#wry>div{display:grid;grid-template-columns:54px minmax(0,1fr);gap:2px 12px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}#wry b{font:700 34px/1.1 "LXGW WenKai TC",serif;grid-row:span 2}#wry p,#wry small{margin:0;font-family:"Noto Sans","Noto Sans TC",sans-serif;line-height:1.5}#wry p{font-size:16.5px;font-weight:600}#wry small{font-size:14px;color:var(--mut)}#wry i{font-style:normal;font-weight:500;font-size:12.5px;color:var(--mut);margin-right:4px}#wry span{display:inline-block;margin-right:14px}
+#wrr{margin:14px 0 6px}#wrr summary{min-height:44px;display:flex;align-items:center;font-weight:700;cursor:pointer}#wrr summary::before{content:'＋';margin-right:6px}#wrr[open] summary::before{content:'－'}#wrr ol{list-style:none;padding:0;margin:0;display:grid;gap:0 44px}#wrr li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:0 10px;border-top:1px solid var(--line);padding:7px 0;font-size:15px;line-height:1.45}#wrr li small{display:block;font-size:14px;color:var(--mut)}#wr .tf{display:grid;gap:18px 44px;margin:22px 0 8px}#wr .tf h3{border-top:2px solid var(--ink);padding-top:12px;margin-bottom:4px}
+@media(min-width:760px){#wry{grid-template-columns:1fr 1fr;column-gap:44px}#wrr ol{grid-template-columns:1fr 1fr}#wr .tf{grid-template-columns:1fr 1fr}}@media(min-width:1080px){#wr .tf{grid-template-columns:repeat(4,1fr)}}
+</style>
+<section class="band" id="wr"><div class="in"><h2><span style="display:inline-block">字照出土的寫，</span><span style="display:inline-block">音照構擬的唸</span></h2><p>按「文字」地圖模式就能看。顏色是口語，粗虛線是兩套文字的交界。地名用當地那一代的寫法，下面附今天的字和當時的讀音。點一個縣，看得到字的來歷、出處和三個時代的音。</p>
+<div id="wrt" role="img" aria-label="同一句「雲丘大水」從甲骨文到光字的九種寫法"></div>
+<h3><span style="display:inline-block">同一個字，</span><span style="display:inline-block">三千年怎麼唸</span></h3>
+<div id="wry"></div>
+<details id="wrr"><summary>看二十條音變和大略年代</summary><ol></ol></details>
+<div class="tf"><div><h3>有考據的</h3><p>甲骨文、金文、隸書、小篆的字形，逐字有著錄號、器名或出處。上古音和中古音是 Baxter 與 Sagart 的構擬，今音是八種方言的實際記音。二十條音變都是漢語史上真的發生過的，例如濁音清化、輕唇化、入聲消失。</p><small style="display:block;font-size:14px;color:var(--mut);margin-top:4px">字形：漢典、開元小篆。古音：Baxter–Sagart（2014）。方言：WikiHan。<a href="glyph-sources.txt">完整出處與授權</a></small></div>
+<div><h3>模擬的</h3><p>每條音變從哪一縣開始、被哪條邊界擋住。年代只是大略值，學者看法不一。前 1300 年以前沒有文字可考，畫面上是把上古音和甲骨文的字形往回借。別的六個語系、五套文字和地名都是自創。</p></div>
+<div><h3>找不到的</h3><p>地圖用到 158 個字，找到甲骨文 61 個、金文 90 個、隸書 128 個、小篆 147 個。那一代沒見過的字，縣的視窗畫虛框，地圖先借最近的一代。椰、灣、埠、堡等 9 個字沒有古文字，用楷書筆順代替。</p></div>
+<div><h3>對得準不準</h3><p>把音變規則從中古音推到八種方言，和實際記音比對 970 個字音：聲母對了 86.5%，韻尾對了 96.9%。推不準的多半是不規則的字，走到底時直接用實際記音。</p></div></div>
+<h3><span style="display:inline-block">同一個「水」，</span><span style="display:inline-block">公元 1800 年的六個地方</span></h3>
+<div id="wrs"></div>
+</div></section>
+
+<style>
+#ru .rl{display:grid;border-top:2px solid var(--ink)}#ru .rl>div{border-bottom:1px solid var(--line);padding:13px 0;display:grid;gap:5px 28px}#ru .rl h3{font-size:20px}#ru .rl p{font-size:15.5px}#ru .rl dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 12px;font-size:15px;line-height:1.55}#ru .rl dt{font-weight:700;color:var(--jade)}#ru .rl dd{margin:0}#ru .rl small{color:var(--mut);font-size:13.5px}
+#rud{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;border-top:2px solid var(--ink)}#rud>div{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:baseline;border-bottom:1px solid var(--line);padding:9px 0 10px}#rud b{font-size:17px}#rud small{font-size:14px;color:var(--mut)}#rud canvas,#rud p,#rud s{grid-column:1/-1;width:100%}#rud p{font:500 14.5px/1.4 "Noto Sans","Noto Sans TC",sans-serif}#rud s{height:9px;margin-top:6px;background:linear-gradient(90deg,var(--cin) var(--w,0%),transparent 0);border-bottom:1px solid var(--line)}#rud>div::after{content:'脫節 ' attr(data-g) '%';grid-column:1/-1;font-size:14px;font-variant-numeric:tabular-nums}
+#ruc{display:grid;gap:6px}#rur{width:100%;height:44px;accent-color:var(--cin);margin:0;background:linear-gradient(var(--mut),var(--mut)) center/100% 3px no-repeat;border-radius:2px}#ruf,.lbtn{min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:4px;font-weight:700}#ruf{justify-self:start}#ruf:disabled{opacity:.45}#ruy{font:600 17px/1.5 "Noto Sans","Noto Sans TC",sans-serif}
+#cw{display:grid;gap:10px}#cw input{width:100%;height:44px;margin:0;accent-color:var(--cin);background:linear-gradient(var(--mut),var(--mut)) center/100% 3px no-repeat}#cwt{font:600 17px/1.5 "Noto Sans","Noto Sans TC",sans-serif;font-variant-numeric:tabular-nums}.ch{position:relative;--s0:light-dark(#a86a10,#c08322);--s1:light-dark(#6457c4,#8b80e0);--s2:light-dark(#1f8a5b,#2fa06f)}.ch h4{margin:0 0 2px;font-size:15.5px;font-weight:700}.ch svg{display:block;width:100%;overflow:visible;touch-action:pan-y}.ch text{font:500 12.5px "Noto Sans TC",sans-serif;fill:var(--mut);font-variant-numeric:tabular-nums}.ch .tip{position:absolute;top:0;pointer-events:none;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:6px 9px;font-size:13px;line-height:1.5;white-space:nowrap;box-shadow:0 3px 10px rgba(10,20,20,.18);font-variant-numeric:tabular-nums}.ch .tip b{margin-right:6px}.ch .tip i,.lgd i{display:inline-block;width:14px;height:0;border-top:3px solid var(--c);vertical-align:middle;margin-right:6px}.lgd{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;--s0:light-dark(#a86a10,#c08322);--s1:light-dark(#6457c4,#8b80e0);--s2:light-dark(#1f8a5b,#2fa06f)}#cwd table{border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;width:100%;white-space:nowrap}#cwd th,#cwd td{text-align:right;padding:5px 6px;border-bottom:1px solid var(--line)}#cwd th:first-child,#cwd td:first-child{text-align:left}#cwd summary{min-height:44px;display:flex;align-items:center;font-weight:700;cursor:pointer}#cwd summary::before{content:'＋';margin-right:6px}#cwd[open] summary::before{content:'－'}
+#cf{margin:0;display:grid;gap:7px}#cf div{display:grid;grid-template-columns:8.6em minmax(0,1fr) 3.2em;gap:10px;align-items:center;font-size:15px}#cf dd{margin:0;height:14px;background:linear-gradient(90deg,var(--c) var(--w),transparent 0);border-bottom:1px solid var(--line)}#cf dd+dd{height:auto;background:none;border:0;text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+@media(min-width:760px){#rud{grid-template-columns:repeat(3,1fr)}#ru .rl>div{grid-template-columns:19em 1fr}#ru .rl h3{grid-row:span 3}}
+#lbu{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}#lbu button{min-height:58px;border:1px solid var(--line);border-radius:4px;display:grid;align-content:center;line-height:1.3;padding:4px}#lbu small{font-size:12.5px;color:var(--mut)}#lbu [aria-pressed=true]{background:var(--ink);color:var(--bg)}#lbu [aria-pressed=true] small{color:inherit}
+#lbg{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:5px}#lbg button{border:1px solid var(--line);border-radius:4px;display:grid;justify-items:center;padding:3px 0 2px;font:500 13px/1.3 "Noto Sans","Noto Sans TC",sans-serif}#lbg canvas{width:50px;height:50px}#lbg .no{border-style:dashed}#lbg .no span{color:var(--mut)}#lbg [aria-pressed=true]{outline:3px solid #e9bd3c;outline-offset:-1px}
+#lbp{width:100%;max-width:340px;aspect-ratio:1;touch-action:none;border:1.5px solid var(--ink);border-radius:4px;display:block;cursor:crosshair}#lab .rw{display:flex;flex-wrap:wrap;gap:8px;align-items:center}#lab .cols{display:grid;gap:26px 44px}#lab .cols>div{display:grid;gap:12px;align-content:start}#lab label{display:grid;gap:3px;font-size:14px;color:var(--mut)}#lab input,#lab select,#lab textarea{font:16px/1.4 "Noto Sans TC",sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:6px 10px;width:100%}#lab select option{color:#12292d;background:#fff}#lab .fm{display:grid;grid-template-columns:1fr 1fr;gap:10px}#lab textarea{min-height:96px;font:13px/1.4 ui-monospace,Menlo,monospace}#lbs{margin:0;padding-left:1.2em;font-size:15px}#lbs:empty{display:none}#lbs .e{color:var(--cin);font-weight:700}#lbv{width:100%;display:block}#lab .pri{background:var(--ink);color:var(--bg)}#lbi{font-weight:700}#lbi:empty{position:absolute}#lab summary{min-height:44px;display:flex;align-items:center;font-weight:700;cursor:pointer}#lab summary::before{content:'＋';margin-right:6px}#lab [open] summary::before{content:'－'}
+@media(min-width:760px){#lbu{grid-template-columns:repeat(6,1fr)}#lab .cols{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="ru"><div class="in"><h2><span style="display:inline-block">一套規則，</span><span style="display:inline-block">看一個符號記什麼</span></h2><p>口音、記錄、字形是三層，各自變。口音只看來往，字形只看工具。表意和表音走同一套流程，差別只在一個符號記的是詞還是音。別人自創的文字也照這套走。</p>
+<h3><span style="display:inline-block">拉一拉：</span><span style="display:inline-block">寫法定下來以後，口音繼續變</span></h3>
+<div id="ruc"><p id="ruy" aria-live="polite"></p><input id="rur" type="range" min="0" max="1200" step="10" value="620" aria-label="寫法定下來以後過了幾年"><button id="ruf">官府改拼寫，追上現在的口音</button></div>
+<div id="rud"></div>
+<h3><span style="display:inline-block">人越多，變得越快，</span><span style="display:inline-block">快到上限就停</span></h3>
+<p>算的是講同一種話、又互相往來的人，不是全部人口。約 36 萬人就到上限：一代孩子學得進去的新說法有限，再多人也不會更快。</p>
+<div id="cw"><p id="cwt" aria-live="polite"></p><input id="cwr" type="range" min="0" max="1000" value="400" aria-label="互相往來、講同一種話的人數"><div class="ch" id="cwa"></div></div>
+<h3>拿歷史人口跑一遍</h3>
+<div class="lgd" id="cwl"></div>
+<div class="ch" id="cwb"></div>
+<div class="ch" id="cwc"></div>
+<details id="cwd"><summary>看數字</summary><div></div></details>
+<p style="font-size:15px;color:var(--mut)">各地區的人口漲落用 HYDE 3.2，看得到三國、安史之亂和宋元之際的下跌。縣和縣之間的比例是示範世界的。核對時把總人口改成一百倍，新說法只多四成；改成百分之一，剩下三成。</p>
+<p style="font-size:15px;color:var(--mut)">依據：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4343108">玻里尼西亞語言的研究</a>量到人多的語言新詞來得快，人少的語言舊詞丟得快，兩條都放進規則了。那份研究最多只量到 36 萬人。<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5934942/">換到別的語系再測</a>，只在印歐語系看到人少丟詞快，看不到「人多就快」；<a href="https://digitalcommons.wayne.edu/humbiol/vol81/iss2/8">另一份研究</a>也說人數影響很小。學界還沒有定論，這裡是遊戲的設定。</p>
+<h3><span style="display:inline-block">同一段歷史，</span><span style="display:inline-block">換一種文字記，差多少</span></h3>
+<p>瀾語系 137 縣，公元 1800 年。口音、印刷、官府命令都相同，只換一個符號記什麼。數字是寫法和口語脫節的比例。</p>
+<dl id="cf"><div><dt>一字記一詞</dt><dd style="--w:3.5%;--c:var(--jade)"></dd><dd>4%</dd></div><div><dt>只寫輔音</dt><dd style="--w:18.5%;--c:var(--cin)"></dd><dd>18%</dd></div><div><dt>一字記一個音</dt><dd style="--w:21.8%;--c:var(--cin)"></dd><dd>22%</dd></div><div><dt>一字記一個音節</dt><dd style="--w:29.8%;--c:var(--cin)"></dd><dd>30%</dd></div></dl>
+<h3>十二條</h3>
+<div class="rl">
+<div><h3>1　口音自己變</h3><p>一條音變從一地發生，一縣一縣傳。過不過得了邊界只看來往，擋住就留下分界。人越多，新說法冒得越快，約 36 萬人到上限；人越少，舊詞丟得越快。共九類：弱化、強化、脫落、增音、合併、顎化、清濁、元音移動、聲調。</p><small>表意、表音相同。E084</small></div>
+<div><h3>2　文字只看得見它記的東西</h3><dl><dt>表意</dt><dd>記的是詞。音怎麼變都不影響，換了詞才脫節。</dd><dt>表音</dt><dd>記的是音。音一變就脫節，但只寫輔音的看不見元音變化。</dd></dl><small>E085</small></div>
+<div><h3>3　寫法比口語慢</h3><dl><dt>共同</dt><dd>沒有印刷時慢約 150 年，有了印刷就停住。</dd><dt>表意</dt><dd>停住的是用哪個字。</dd><dt>表音</dt><dd>停住的是怎麼拼。</dd></dl><small>依據是英文：印刷普及以後拼字固定，發音繼續變。</small></div>
+<div><h3>4　記不下來就借最近的</h3><dl><dt>表意</dt><dd>先借同音的字，之後加上意符，造出新字。</dd><dt>表音</dt><dd>先借相近的字母，會混時再加點或橫。</dd></dl><small>同一條：先借，會混再加記號。</small></div>
+<div><h3>5　借給別的語言，用法會變</h3><dl><dt>表意</dt><dd>不同語系用滿 250 年，改拿字來記音節。海東在環字以前就是這樣。</dd><dt>表音</dt><dd>只寫輔音會讓太多詞同形時，借去的人會補上元音。</dd></dl><small>參考漢字到假名、楔形文字借給阿卡德語。E085</small></div>
+<div><h3>6　工具換了，字形就換</h3><p>刀刻、銅鑄、毛筆、版刻、鉛字、螢幕，每一種工具一種畫法，所有文字共用。</p><small>表意、表音相同</small></div>
+<div><h3>7　不會自動越變越簡單</h3><p>新造的字在頭 170 年磨掉多餘筆畫，磨到再磨會混為止，之後不再變簡單。</p><small>研究量過大批漢字，現代漢字反而比最早的複雜；利比里亞的瓦伊文是新造的，才在早期明顯變簡單。</small></div>
+<div><h3>8　符號越多，會讀的人越少</h3><dl><dt>表意</dt><dd>約 2,000 個。</dd><dt>表音</dt><dd>音節 80、音素 20、輔音 15。</dd></dl><small>學習時間是設計值，還沒校準。</small></div>
+<div><h3>9　命令改得了字，改不了話</h3><dl><dt>表意</dt><dd>可以統一字形。前 225 年 84 縣換字，那裡的話沒有動。</dd><dt>表音</dt><dd>可以改拼寫。脫節到 35%，學校又推得動，就會改。</dd></dl><small>E087</small></div>
+<div><h3>10　失傳以後讀得出什麼</h3><dl><dt>表意</dt><dd>別處還有同一套字，就懂意思，不一定會唸。</dd><dt>表音</dt><dd>拼得出音，不一定懂意思。</dd></dl><small>E086、E092</small></div>
+<div><h3>11　查得到的，就用查到的</h3><p>方字用出土字形，瀾語系用上古音、中古音構擬和方言記音。沒有資料的才由規則推。</p><small>表意、表音相同</small></div>
+<div><h3>12　同樣的輸入，同樣的結果</h3><p>每次改變都記下年份和原因。文字包只能放符號，不能夾帶規則。</p><small>E086、E306、E317</small></div>
+</div>
+<p style="font-size:15px;color:var(--mut)">依據：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9987343">漢字三千年的複雜度</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8346946">133 種文字的複雜度</a>、<a href="https://doi.org/10.1086/717779">瓦伊文的演變</a>、<a href="https://warwick.ac.uk/newsandevents/knowledgecentre/society/linguistics/bad_spelling/">英文拼字與母音大推移</a>。每條規則的數值是設計值，沒有校準。</p>
+</div></section>
+
+<section class="band" id="lab" style="background:light-dark(#cbdccf,#132d32)"><div class="in"><h2><span style="display:inline-block">做一套</span><span style="display:inline-block">自己的文字</span></h2><p>選一個符號記什麼，畫幾個符號，就能放上地圖。不用畫完，缺的會照第 4 條去借。</p>
+<div id="lbu" role="group" aria-label="一個符號記什麼"></div>
+<div class="cols"><div><div id="lbg" role="group" aria-label="符號"></div></div>
+<div><p id="lbc" style="font-weight:700"></p><canvas id="lbp" role="img" aria-label="手寫板，用手指或滑鼠畫"></canvas><div class="rw"><button class="lbtn" id="lbz">退一筆</button><button class="lbtn" id="lbx">擦掉這個</button><button class="lbtn" id="lbr">換一套起頭</button><button class="lbtn" id="lbe">全部清空</button><button class="lbtn" id="lbh" hidden>拿回剛才那套</button></div></div></div>
+<div class="cols"><div><div class="fm"><label>名稱<input id="lbn" maxlength="20" autocomplete="off"></label><label>作者<input id="lba" maxlength="30" autocomplete="off"></label><label>方向<select id="lbd"><option value="ltr">由左往右</option><option value="rtl">由右往左</option><option value="ttb">由上往下</option></select></label><label>授權<select id="lbl"><option value="CC-BY-4.0">可用，要標作者</option><option value="CC0-1.0">隨便用</option><option value="All rights reserved">只限我自己</option></select></label></div><p id="lbk" style="font-size:15px"></p><ul id="lbs"></ul></div>
+<div><canvas id="lbv" role="img" aria-label="用六種工具寫出來的樣子"></canvas><p id="lbw" style="font-size:15px;color:var(--mut)"></p></div></div>
+<div class="rw"><label style="flex:1 1 180px">用在哪裡<select id="lbo"></select></label><button class="lbtn pri" id="lbm" style="align-self:end">放到地圖上</button><button class="lbtn" id="lbq" style="align-self:end" hidden>換回原來的</button></div>
+<p id="lbi" aria-live="polite"></p>
+<details><summary>給別人用，或讀進別人的</summary><div style="display:grid;gap:10px"><p style="font-size:15px">文字包只有符號和作者資料，讀進來會先檢查。草稿只存在這台裝置的瀏覽器裡，清掉瀏覽資料就沒了，請複製一份留著。</p><textarea id="lbt" aria-label="文字包" spellcheck="false" placeholder="把別人給你的文字包貼在這裡"></textarea><div class="rw"><button class="lbtn" id="lby">複製我的</button><button class="lbtn" id="lbj">讀進來</button></div></div></details>
+</div></section>
+
+<style>
+#uis{display:grid;gap:14px}#uis>div{position:relative;display:grid;grid-template-columns:104px minmax(0,1fr);gap:4px 12px;align-items:center;padding:14px 15px;min-height:134px}#uis canvas{width:104px;height:104px;display:block}#uis h3{font-family:var(--hf);font-weight:var(--hw,700);font-size:22px;line-height:1.25}#uis p{font-size:14.5px;line-height:1.45;color:var(--dim)}#uis .st{display:flex;gap:6px;margin-top:6px}#uis .st div{background:var(--well);border-radius:var(--rd);padding:3px 8px;line-height:1.25;font-size:14px}#uis .st i{display:block;font-style:normal;font-size:12px;color:var(--dim)}#uis .st b{font-family:var(--hf);font-weight:var(--hw,700)}#uis .st svg{display:block;width:46px;height:11px;margin:2px 0 1px;overflow:visible;fill:none;stroke:currentColor;stroke-width:1.7}#uis .a{stroke:var(--acc)}#uis .t{stroke:var(--line)}#uis .f{fill:var(--acc);stroke:none}#uis [data-era="3"],#uis [data-era="5"],#uis [data-era="7"]{--hw:400}
+@media(min-width:760px){#uis{grid-template-columns:1fr 1fr}}@media(min-width:1180px){#uis{grid-template-columns:repeat(4,1fr)}#uis>div{grid-template-columns:1fr;justify-items:start;align-content:start}}
+#ui .sm{display:grid;gap:20px 44px}#ui .sm h3{border-top:2px solid var(--ink);padding-top:12px;margin-bottom:4px}@media(min-width:900px){#ui .sm{grid-template-columns:repeat(3,1fr)}}#ui dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:5px 14px;font-size:15.5px}#ui dt{font-weight:700}#ui dd{margin:0}
+</style>
+<section class="band" id="ui"><div class="in"><h2><span style="display:inline-block">介面跟著時代、</span><span style="display:inline-block">科技和人一起換</span></h2><p>排法參考 CK3：人像在左下，資源在上方，眼前的事排在旁邊。材質、像框、時計和人像都是程式畫的原創圖。</p>
+<div id="uis"></div>
+<div class="sm"><div><h3>時代換材質</h3><p>看的是這個人住的縣會什麼，不看年份。同樣在 1825 年，會造蒸汽機的縣，板子已經是鑄鐵；只會種田的地方還是獸皮和骨頭。</p></div>
+<div><h3>科技換儀器</h3><dl><dt>文字</dt><dd>數量從「很多、很少」變成寫得下來的數；消息可靠的路程從鄰縣、8 日加到 13 日</dd><dt>鐵器</dt><dd>有驛馬，看得到的縣變多</dd><dt>遠洋帆船</dt><dd>可以把地圖拉到整顆行星</dd><dt>電力</dt><dd>電報當日到，數字直接顯示</dd><dt>太空</dt><dd>可以拉到太陽系</dd><dt>星際航行</dt><dd>可以拉到星域</dd></dl></div>
+<div><h3>人換內容</h3><p>主君看縣數和誰讀得懂命令，縣令看糧和堤，商人看路和話通不通，農家看家裡能撐幾日。同一場洪水編號相同，四種人聽到的說法不同。</p><p style="margin-top:8px">人會老，會交棒。長相每一代遺傳，過世後由子女接手，世界不會重來。選出來的縣長和議長沒有血緣。</p></div></div></div></section>
+
+<style>
+#sc ol{list-style:none;margin:0;padding:0;display:grid;border-top:2px solid var(--ink)}#sc li{display:grid;grid-template-columns:5.3em minmax(0,1fr);gap:2px 18px;padding:14px 0;border-bottom:1px solid var(--line)}#sc li h3{font-size:26px;grid-row:span 3}#sc li b{font-size:17px}#sc small{font-size:15px;color:var(--mut)}
+@media(min-width:860px){#sc li{grid-template-columns:5em 13em 1fr 1fr;align-items:baseline}#sc li h3{grid-row:auto}}
+</style>
+<section class="band" id="sc"><div class="in"><h2>八層都在同一個空間，放大就到，不換畫面</h2><p>整張圖只有一個倍率，地面上一路是真的公里。星變成太陽，光點變成地球，球面攤開成地圖，河谷從中心長出田地。你選好的地圖模式和選中的物件不會被縮放改掉。</p>
+<ol><li><h3>星域</h3><b>哪些勢力</b><small>出現：太陽和 77 個鄰近恆星系、航線、勢力範圍</small><small>還沒出現：星名、距離</small></li>
+<li><h3>鄰星</h3><b>誰離我最近</b><small>出現：星名、多星系統、4、8、12 光年圈、星港</small><small>收掉：勢力名與星域底光</small></li>
+<li><h3>太陽系</h3><b>天體和補給</b><small>出現：八大行星、小行星帶、液態水帶、在途船隻</small><small>收掉：鄰近的星與勢力色</small></li>
+<li><h3>行星</h3><b>哪片大陸</b><small>出現：真實地球、雲、夜側燈火、月球、攬星站</small><small>收掉：太陽與其他行星</small></li>
+<li><h3>天下</h3><b>誰在管</b><small>出現：手繪紙圖、國色、沿國土彎的國名、各國盾徽</small><small>收掉：球面、雲、太空。這一層完全沒有建築</small></li>
+<li><h3>郡縣</h3><b>哪條河、哪條路</b><small>出現：立體地形、縣界、路、林子，用當地寫法寫的縣名</small><small>收掉：紙圖與國名，國色只留邊界內側一圈。城只有一個小點，照真的大小還看不到</small></li>
+<li><h3>鄉里</h3><b>哪座城、哪個村子</b><small>出現：照真實大小的城、市鎮、一個個村子、村邊的田、河和樹林</small><small>收掉：縣界和大地圖的路。每一縣都有，和 3D 是同一份地形</small></li>
+<li><h3>田塊</h3><b>哪一塊地</b><small>出現：田畦、樹、一間間房、路、橋、水深</small><small>收掉：國名與國界</small></li></ol></div></section>
+
+<style>
+#ea{background:var(--deep);color:#e9eede}#ea .g{display:grid;gap:26px 48px}#ea h3{font-size:24px;border-bottom:2px solid currentColor;padding-bottom:8px;margin-bottom:4px}#ea dl{margin:0}#ea dt{font-weight:700;padding-top:12px}#ea dd{margin:0;color:#c5d8ce;font-size:15.5px;padding-bottom:12px;border-bottom:1px solid #2f5358}@media(min-width:800px){#ea .g{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="ea"><div class="in"><h2>底圖是真的，世界局勢是示範</h2><p>兩者在畫面上分開標：比例尺旁一直寫著「國界與數值為示範」。</p>
+<div class="g"><div><h3>真實資料</h3><dl><dt>地表顏色與明暗</dt><dd>Natural Earth 地貌暈渲、NASA Blue Marble。東亞到南亞這一塊解析度較高。</dd><dt>海岸、湖泊、河流</dt><dd>Natural Earth 一千萬分之一。河名只標大河。</dd><dt>高程與海深</dt><dd>ETOPO1，解析度 10 角分，約 18 公里一格。</dd><dt>行星位置</dt><dd>依平均軌道推算，第 0 日對應 2026 年 12 月 10 日。距離用對數刻度，大小是示意。</dd><dt>恆星位置</dt><dd>37 光年內挑出 77 個，依赤經和距離攤平在圖上。不是完整星表。</dd></dl></div>
+<div><h3>合成示範</h3><dl><dt>國家、縣界、縣名、地盤</dt><dd>573 縣和各時代的 21 個勢力全是虛構，和現實的國界、行政區無關。</dd><dt>人口、存糧、商路、洪水</dt><dd>由固定種子產生，只用來示範畫法。人口是例外：縣和縣的比例是假的，各地區隨時代的漲落照歷史人口資料 HYDE 3.2。2016 年以後是假設。</dd><dt>歷史與科技</dt><dd>前 4000 年到公元 3000 年的勢力興衰是合成的，科技什麼時候、在哪裡出現由機制算出來，不是史料。海岸線固定為現代的樣子。</dd><dt>青渡河谷</dt><dd>位在真實漢水旁，但田地和村子是虛構的。從郡縣到田塊，比例會從每屏數百公里跳到 3.4 公里，這段在比例尺上寫「進入示範河谷」。</dd><dt>人物、口語、文字</dt><dd>人名、長相、年號、五套字母和六個語系是自創，由固定種子算出，年號刻意避開真實用過的。方字的古字形和瀾語系的古音有考據，傳播路線是模擬。</dd><dt>房子的大小</dt><dd>田塊裡的房子比真實比例大得多，否則看不見。</dd><dt>雲、行星花紋、太空設施</dt><dd>程式生成的示意，不是照片或觀測。</dd></dl></div></div></div></section>
+
+<style>
+#gal{display:grid;border-top:2px solid var(--ink)}#gal figure{margin:0;display:grid;grid-template-columns:5.2em minmax(0,1fr);align-items:center;border-bottom:1px solid var(--line);gap:0 8px}#gal figcaption{font:700 17px/1.3 "LXGW WenKai TC",serif}#gal figcaption small{display:block;font:400 13px/1.3 "Noto Sans TC",sans-serif;color:var(--mut)}#gal canvas{width:100%;aspect-ratio:7/1.12;display:block}#gal .hd{font-size:13px;color:var(--mut)}#gal .hd span{display:grid;grid-template-columns:repeat(7,1fr);text-align:center}@media(min-width:900px){#gal figure{grid-template-columns:9em minmax(0,1fr)}#gal figcaption{font-size:21px}#gal .hd{font-size:15px}}
+#bd .sm{display:grid;gap:18px 40px}#bd .sm b{display:block;font:700 21px/1.3 "LXGW WenKai TC",serif;margin-bottom:3px}@media(min-width:900px){#bd .sm{grid-template-columns:repeat(4,1fr)}}
+</style>
+<section class="band" id="bd"><div class="in"><h2><span style="display:inline-block">城池收進縣的視窗，</span><span style="display:inline-block">地圖只留山河和地名</span></h2><p>郡縣層不再畫任何城池，畫面才看得清地形和界線。點一個縣，城的樣子出現在縣的視窗上。外觀看的是當地會什麼，不是年份：學會青銅和夯土就有土城，磚瓦加印刷才有街市，有電又有鋼骨混凝土才蓋高樓。286 個模型全部由程式蓋出來，沒有用任何遊戲或外部素材。</p>
+<div id="gal"></div>
+<div class="sm"><p><b>地圖上靠什麼看時代</b>縣名的寫法、路的種類、林子還剩多少，再加上整個介面的材質。</p><p><b>田塊照樣有房子</b>房子的大小由那塊田的寬窄決定。比對了 25,896 種擺法，超出超過 2% 的有 184 種，最差超出 6.7%。</p><p><b>風格看地域</b>粉牆、氈帳、石樓、土坯各在該在的氣候帶。進入工業以後外觀趨同，中央仍留著當地的老建築。</p><p><b>路也會進步</b>小徑、官道、鐵路、公路、磁浮，兩端都做得出來才接得上。</p></div></div></section>
+
+<style>
+#tm{background:light-dark(#efe6cb,#17353a)}#tm .g{display:grid;gap:22px 44px}#tm h3{border-top:2px solid var(--ink);padding-top:12px;margin-bottom:4px}#tm small{display:block;font-size:14px;color:var(--mut);margin-top:4px}@media(min-width:760px){#tm .g{grid-template-columns:1fr 1fr}}@media(min-width:1080px){#tm .g{grid-template-columns:repeat(3,1fr)}}
+</style>
+<section class="band" id="tm"><div class="in"><h2>時間與科技的六條規則</h2><p>這六條都從 v0.11 來。時間條上那條彩帶就是證據：每一格是那一年各種面貌的比例，新舊一直並存。</p>
+<div class="g"><div><h3>不強制時代</h3><p>沒有「全世界進入工業時代」這回事。每縣各自學、各自用，早晚可以差幾百年。</p><small>E057、E124、E150、CV12</small></div>
+<div><h3>知道不等於造得出來</h3><p>八種狀態分開畫：沒聽過、聽說過、會但做不出來、會但全靠口傳、會也有書、沒人會了但舊的還在用、只剩書、忘了。缺底子或材料，會也做不出來。</p><small>E054、E313、CV13</small></div>
+<div><h3>會失傳，也能找回</h3><p>會的人都沒了，書也讀不到，就是忘了，不會假裝還知道。忘了以後要有人來教、照書再做，或重新想一次。縣的視窗上的城和田塊裡的房子，會跟著退回舊樣子。</p><small>E057、E032、CV13</small></div>
+<div><h3>只看已存的版本</h3><p>時間條有 101 個快照，拖到中間就顯示前一個，不自己編出過渡狀態。</p><small>沿用 history_timeline 的 version_at</small></div>
+<div><h3>歷史唯讀，未來是推演</h3><p>2026 年以前只能看。之後一律畫斜紋，是一種可能，不是答案。</p><small>E309、UX07、E314</small></div>
+<div><h3>快轉不漏大事</h3><p>四種速度，打開「遇大事停」就會在大事發生的那一版停下。</p><small>E161、E308、UX06</small></div></div></div></section>
+
+<style>
+#mo .g{display:grid;gap:22px 40px}#mo .g div{border-top:2px solid var(--ink);padding-top:12px;display:grid;gap:5px;align-content:start}@media(min-width:760px){#mo .g{grid-template-columns:1fr 1fr}}@media(min-width:1080px){#mo .g{grid-template-columns:repeat(4,1fr)}}
+</style>
+<section class="band" id="mo" style="background:light-dark(#cbdccf,#132d32)"><div class="in"><h2>過渡的四條規則</h2>
+<div class="g"><div><h3>一個倍率</h3><p>雙指張開兩倍，地圖就放大兩倍。飛行走「先退後進」的最短路徑，放手後有慣性。</p></div>
+<div><h3>用變形，不用淡入淡出</h3><p>球攤成平面是同一張網格把曲率從 1 降到 0，國界、河流和地名用同一條公式投影，不會錯位。</p></div>
+<div><h3>一次只換一樣</h3><p>紙圖先褪成地形，路和林子再出來，最後才長出田、樹、房子。舊的退完，新的才滿。</p></div>
+<div><h3>字和房子慢慢進退場</h3><p>碰撞時漸隱，不會一格亮一格暗。系統設定「減少動態」時全部直接到位。</p></div></div></div></section>
+
+<style>
+#real{background:var(--deep);color:#e9eede}#real .in{grid-template-columns:minmax(0,1fr)}#real p{color:#c5d8ce}#real code{font:14px ui-monospace,Menlo,monospace;color:#f0e6c9}
+.duo{display:grid;gap:22px}.duo figure{margin:0;display:grid;gap:10px;align-content:start}.duo figcaption{font-size:15px;color:#c5d8ce}.duo img{width:100%;background:#f7f9fa;border-radius:3px;display:block}#eng{width:100%;aspect-ratio:1;display:block;border-radius:3px;cursor:pointer}
+#er{--tr:#7fb39c}#nums{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 18px;margin:0}#nums dt{font-size:14.5px;color:#a5c0b6}#nums dd{margin:0;font:700 26px/1.2 "LXGW WenKai TC",serif}#ec{font-size:15px;min-height:3.2em}
+@media(min-width:820px){.duo{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="real"><div class="in"><h2>用你引擎的真實輸出畫一次</h2><p>上面的局勢是合成的示範。這一張用的是引擎自己的 5 × 5 公尺微型世界，我把 <code>tools/experiment_m0r30.py</code> 的實驗重跑一遍，用交接包裡的匯出器取出 15 個版本。重跑產生的舊圖和存檔裡的 SVG 逐位元相同。</p>
+<div class="duo"><figure><img src="now.svg" alt="引擎目前的診斷圖：六張小方格圖，分別是高程、海水、水深、懸浮泥沙、高程變化、底床質量"><figcaption>引擎現在的圖（版本 14）。數字正確，但要自己對六張圖。</figcaption></figure>
+<figure><canvas id="eng" role="img" aria-label="同一份資料的新畫法，可點選格子"></canvas><input type="range" id="er" min="0" max="14" step="1" value="14" aria-label="版本"><figcaption id="ev"></figcaption><dl id="nums"><div><dt>海域</dt><dd id="eo"></dd></div><div><dt>最深沖刷</dt><dd id="ed"></dd></div><div><dt>最大格間水流</dt><dd id="ef"></dd></div><div><dt>狀態雜湊</dt><dd id="eh" style="font-size:18px;font-family:ui-monospace,Menlo,monospace"></dd></div></dl><p id="ec"></p></figure></div>
+<p>六張合成一張：底色是高程，藍色深淺是水深，墨線是海岸，短齒是陡坎，箭頭是格間淨水流，朱砂倒三角是沖刷超過 10 公釐。每格保持原值，沒有內插。</p></div></section>
+
+<style>
+#src ul{list-style:none;margin:0;padding:0;display:grid;gap:0 44px;border-top:2px solid var(--ink)}#src li{padding:16px 0;border-bottom:1px solid var(--line);display:grid;gap:5px}#src li p b{color:var(--jade)}#src li p+p b{color:var(--cin)}#src small{font-size:14px;color:var(--mut)}
+@media(min-width:860px){#src ul{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="src"><div class="in"><h2>各家取一個強項，也避開一個毛病</h2><p>只借讀圖的方法，不用任何遊戲的素材、介面圖樣或數值。地面三層和操作介面走 CK3 類型的排法，國色仍是青綠山水：石青、石綠、赭石，本國泥金，警訊朱砂。</p>
+<ul>
+<li><h3>十字軍之王 III</h3><p><b>取</b>　人放在最前面，用衣著看身分；版面留白，插圖隨情境換。左下人像、上方資源、旁邊警示的位置也照這個習慣。</p><p><b>取</b>　遠看是紙圖加盾徽，中段是國色，近看是地形。地形圖保持乾淨，字和界線才讀得到。</p><p><b>避</b>　海怪和歐洲紋章。盾徽改用國名的第一個字，山用排線，海用水紋。</p><small><a href="https://forum.paradoxplaza.com/forum/threads/ck3-dev-diary-2-the-medieval-map.1274052/">官方開發日誌 2</a>、<a href="https://forum.paradoxplaza.com/forum/threads/ckiii-dev-diary-28-art-focus.1393627/">28</a>、<a href="https://www.gamepressure.com/crusader-kings-3/interface-description/z2f0f6">介面說明</a>（非官方）</small></li>
+<li><h3>歐陸風雲 IV</h3><p><b>取</b>　實心國色加清楚國界，一眼看出勢力，沒探索的地方直接留白。</p><p><b>避</b>　實心色蓋掉地形。我們放大後只留邊上一圈。</p></li>
+<li><h3>歐陸風雲 V</h3><p><b>取</b>　資料深度。第三方整理的圖層有八大類、八十多種。</p><p><b>取</b>　城鎮模型隨文化和發展變樣子。我們做成七種地域、四個等級。</p><p><b>避</b>　全部攤給玩家選，我們收成八面地圖模式。也有玩家嫌城市模型太大，我們乾脆把城收進縣的視窗。</p><small><a href="https://noping.com/blog/europa-universalis-v-map">圖層整理</a>（非官方）、<a href="https://admin-forum.paradoxplaza.com/forum/threads/3d-map-and-ui-reveals.1742852">玩家討論串</a></small></li>
+<li><h3>群星</h3><p><b>取</b>　預設細節圖層會標出能殖民的行星，藏起不能殖民的。我們的災害地圖模式照這個想法，只標你該處理的。據點也立在星旁，太空站和採氣平台直接看得到。</p><p><b>避</b>　銀河圖和恆星系是兩個畫面，要切來切去。我們中間沒有切換，一路放大就到。</p><small><a href="https://forum.paradoxplaza.com/forum/developer-diary/stellaris-dev-diary-66-graphics-interface-in-banks.1007122/">官方開發日誌 66</a></small></li>
+<li><h3>維多利亞 3</h3><p><b>取</b>　五面地圖模式，看圖和下令放在同一處；另有色盲配色。</p><p><b>避</b>　有玩家嫌爭議地的斜紋突兀。我們的斜紋只有「重疊」和「可能」兩個意思，別處一律不用。</p><small><a href="https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-29-user-experience.1506484/">官方開發日誌 29</a></small></li>
+<li><h3>文明 VI</h3><p><b>取</b>　看過但現在看不到的地方變成手繪圖，地圖像活的紀錄。</p><p><b>避</b>　有玩家抱怨對比太低，分不清探索過沒有。我們把「過時」和「未知」畫成兩種樣子。</p><small><a href="https://forums.civfanatics.com/threads/new-fog-of-war-makes-the-map-harder-to-use.600464/">玩家討論串</a></small></li></ul></div></section>
+
+<style>
+#kn{background:light-dark(#efe6cb,#17353a)}#kn .g{display:grid;gap:20px 28px}#kn figure{margin:0;display:grid;gap:8px;align-content:start}#kn svg{width:100%;height:auto;display:block;border-radius:3px}#kn figcaption{font-size:15.5px}@media(min-width:760px){#kn .g{grid-template-columns:repeat(4,1fr)}}@media(max-width:759px){#kn .g{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="kn"><div class="in"><h2>不知道，也要看得出是哪一種不知道</h2><p>v0.11 規定缺值不當成零、角色不能偷看沒收到的消息、預測要帶誤差。這三件事各有固定畫法，另外計畫也和現況分開。</p>
+<div class="g"><figure><svg viewBox="0 0 160 110"><defs><pattern id="pd" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#d8cdb0"/><circle cx="4" cy="4" r="1.4" fill="#6e6246"/><circle cx="11" cy="11" r="1.4" fill="#6e6246"/></pattern><pattern id="ph" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#cfd8b4"/><rect width="4.5" height="9" fill="#357788"/></pattern></defs><rect width="160" height="110" fill="url(#pd)"/><path d="M0 74C40 60 60 92 160 70" fill="none" stroke="#6e6246" stroke-width="1.4"/></svg><figcaption><b>未知</b>　素絹加墨點，不給顏色，也不猜。</figcaption></figure>
+<figure><svg viewBox="0 0 160 110"><rect width="160" height="110" fill="#c3c79f"/><path d="M0 0h160v44C110 60 60 30 0 52z" fill="#a9b38d"/><path d="M0 52C60 30 110 60 160 44" fill="none" stroke="#33403a" stroke-width="1.6"/><text x="80" y="86" text-anchor="middle" font-size="19" fill="#4d4630" font-family="LXGW WenKai TC,serif" font-weight="700">9 日前</text></svg><figcaption><b>過時</b>　原色褪淡，直接寫上幾日前的消息。</figcaption></figure>
+<figure><svg viewBox="0 0 160 110"><rect width="160" height="110" fill="#cfd8b4"/><path d="M0 22C50 34 110 8 160 26V110H0z" fill="url(#ph)"/><path d="M0 60C50 72 110 46 160 64V110H0z" fill="#357788"/></svg><figcaption><b>預測</b>　實色一定發生，斜紋可能發生，邊界就是誤差。</figcaption></figure>
+<figure><svg viewBox="0 0 160 110"><rect width="160" height="110" fill="#d6c993"/><path d="M0 84C60 66 100 100 160 78V110H0z" fill="#357788"/><path d="M0 60C60 42 100 76 160 54" fill="none" stroke="#c23b22" stroke-width="6" stroke-dasharray="14 7"/></svg><figcaption><b>計畫</b>　朱砂虛線。確認執行後才變成實物。</figcaption></figure></div></div></section>
+
+<style>
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.5}th{text-align:start;font-weight:700;border-bottom:2px solid var(--ink);padding:8px 14px 8px 0;vertical-align:bottom}td{border-bottom:1px solid var(--line);padding:11px 14px 11px 0;vertical-align:top}td:first-child{font-weight:700}td code{font:13.5px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+@media(max-width:700px){.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0;display:grid;grid-template-columns:5.2em 1fr;gap:10px}.stack td::before{content:attr(data-l);color:var(--mut);font-weight:400}.stack td:first-child{font-size:19px;display:block}.stack td:first-child::before{content:none}}
+</style>
+<section class="band" id="len"><div class="in"><h2>十面地圖模式，顏色之外都有第二種線索</h2>
+<table class="stack"><thead><tr><th>地圖模式</th><th>回答</th><th>顏色</th><th>輔助線索</th><th>現有來源</th></tr></thead><tbody>
+<tr><td>疆域</td><td>誰在管、誰也想要</td><td>每國一種礦物色，本國金線</td><td>盾徽、國名、斜紋、線粗</td><td><code>political_geography_candidate</code> 已分主張、控制、行政</td></tr>
+<tr><td>地形</td><td>高低、能不能走</td><td>真實地表色</td><td>等高線、明暗、森林</td><td><code>terrain_*</code>、<code>elevation_mm</code></td></tr>
+<tr><td>水文</td><td>水從哪來、往哪去</td><td>花青</td><td>線寬代表流量、箭頭</td><td><code>micro_world_map</code>、<code>interval_flux_map</code>、<code>river_network_candidate</code></td></tr>
+<tr><td>民生</td><td>人夠不夠吃</td><td>朱到綠五級，分級固定不自動縮放</td><td>直接印日數、未知用墨點</td><td><code>population_food_candidate</code>、<code>demography</code></td></tr>
+<tr><td>商路</td><td>貨走哪、卡在哪</td><td>赭紅</td><td>線寬代表運量、流動方向</td><td><code>trade_candidate</code>、<code>road_logistics</code></td></tr>
+<tr><td>災害</td><td>哪裡遭過災、哪裡危險，和眼前要處理什麼</td><td>朱砂，失傳用紫，其餘退色</td><td>圓水、三角糧、方界、紫圈失傳</td><td>尚缺彙整層，可從 <code>history_timeline</code> 接起</td></tr>
+<tr><td>道路</td><td>哪裡有路、壞了沒有</td><td>一種路一種顏色和粗細</td><td>壞了的路是虛線，只剩路基的是紫色短劃</td></tr>
+<tr><td>氣候</td><td>每個月多熱、下多少雨、哪裡積雪、一年種幾次</td><td>冷藍熱紅；雨黃到藍；雪是白的</td><td>月份拉桿，結冰的河描成白線；改過氣候可以看差多少</td><td>真實測站資料，見「冷暖和雨」</td></tr>
+<tr><td>科技</td><td>誰會什麼、傳到哪</td><td>八種時代面貌各一色</td><td>點一樣東西改看八種狀態，斜紋是做不出來或忘了；「科技樹」一次看完</td><td>引擎還沒有技術模組，可以從 <code>tech_engine_candidate</code> 接起</td></tr>
+<tr><td>文字</td><td>說什麼話、用哪套字</td><td>七個語系各一色，同語系深淺不同</td><td>直接印當地的字和讀音，粗虛線是文字交界，細點是沒有文字</td><td>引擎沒有語言模組；<code>locales/zh-Hant.json</code> 只管介面翻譯</td></tr>
+<tr><td>圖像、文明</td><td>這裡把水獸畫成什麼樣、為什麼</td><td>七個源頭各一色，樣子不同深淺不同</td><td>直接印當地的圖，畫法隨工具；斜紋是同時屬於兩個文明</td><td>引擎沒有藝術或信仰模組，這裡全是合成</td></tr>
+<tr><td>傳說、信仰、文化</td><td>這裡怎麼講那件事、信什麼、和誰是一家</td><td>傳說越深離事實越遠；信仰和文化各一色</td><td>縣名下面直接寫程度、比例或文化名；斜紋是兩種差不多多</td><td>引擎沒有信仰或史料模組，這裡全是合成</td></tr></tbody></table></div></section>
+
+<section class="band" id="v11" style="background:light-dark(#cbdccf,#132d32)"><div class="in"><h2>對照 v0.11 的地圖要求</h2><p>編號取自你連結的分支裡的 v0.11 驗證登記表，當時全部是 NOT_RUN。之後的 <code>dev/m0r-264-e015</code> 和 <code>dev/m0r-265-e016</code> 已各跑過一個本機案例。這個原型只示範做法，不算通過任何一條。</p>
+<table class="stack"><thead><tr><th>條目</th><th>要求</th><th>做法</th><th>試試看</th></tr></thead><tbody>
+<tr><td>E015、E162</td><td>球面、平面、手機選到同一物件，ID 不變</td><td>先選物件再投影，ID 不跟著尺度重編</td><td>在天下點一縣，再切到行星</td></tr>
+<tr><td>E300、E301</td><td>銀河、日地月、河谷一路貫通；同一人物從地方看到恆星系</td><td>八層共用一個倍率與同一份物件 ID</td><td>按「一鏡到底」</td></tr>
+<tr><td>E057、E124、E313</td><td>不強制年代解鎖；不同技術並存；知識、設備、產量分開；可失傳與復原</td><td>每縣每一樣分開記：幾個人會、幾本書、用不用得起來；忘掉有原因，可以找回；房子只看用不用得起來</td><td>按科技地圖模式的「科技樹」，再按「下一件」</td></tr>
+<tr><td>E032、E034</td><td>聚落與道路影響可追溯；荒廢後能恢復</td><td>縣的 ID 不變，縣的視窗上的城和道路隨技術增減</td><td>科技地圖模式，按「忘掉多少」，點一個忘得多的縣，前後拖時間</td></tr>
+<tr><td>E084 到 E087</td><td>隔離與接觸下語言演變可重現，不必然分化；口語和文字分離；借詞、失傳、復振有來源；標準化不瞬間改變口語</td><td>口語、文字、寫法分三份資料，共用十二條規則；人越多變得越快，有上限；同種子重跑結果相同</td><td>文字地圖模式，從前 230 年拖到前 140 年，中原的字換了寫法，底色幾乎不動</td></tr>
+<tr><td>E057、E086、E103、E111</td><td>知識靠接觸傳開，也會失傳；作品的傳播有來源、有延遲；兩種文化接觸後可以同時保有多重身份</td><td>圖像的每次改變都記下原因、來處和等了幾代；文明用比例算，不強迫只選一個</td><td>文字地圖模式按「圖像」，點一個縣，一路追到源頭；再按「文明」</td></tr>
+<tr><td>E092、E093、E116、E163</td><td>沒有記錄的事，角色不能直接知道；矛盾的史料可以並存；失傳或重新推論不改真相；敘事不能改寫歷史</td><td>事實、書、各地講法分三份存；講法怎麼走樣都不動事實；書寫下的若已是傳說，就照原樣留著</td><td>文字地圖模式按「傳說」，點一個縣，再按「這個講法怎麼來的」</td></tr>
+<tr><td>E306、E317</td><td>外加內容要鎖定版本、有命名空間；衝突、循環、缺依賴要拒絕；不能改規則</td><td>自創文字是只有資料的文字包，夾帶規則、缺授權或格式不對就不收</td><td>到「做一套自己的文字」畫幾筆，放到地圖上</td></tr>
+<tr><td>E082、E083</td><td>訊息會過期、失真；角色查不到未知的真值</td><td>用道路和當地交通算消息要走幾日，超過就畫成未知</td><td>換成商人，從 1700 年拖到 1950 年</td></tr>
+<tr><td>E104</td><td>兩種曆法對到同一件事，換曆不重複觸發</td><td>世界只有一條時間；年號、干支、公元只是叫法</td><td>換成縣令，看年份下面那一行</td></tr>
+<tr><td>E157、PLAY06</td><td>君主死亡由繼承人接續，世界不重置</td><td>每個身分一條傳承線，像框內圈是任期走了多少</td><td>換成主君，慢慢拖時間</td></tr>
+<tr><td>E301、UX01、UX03</td><td>同一人物換視圖不改世界；同一場洪水對不同人有不同說法</td><td>換人只換篩選和文字，事件編號不變</td><td>1082 年，點左上的水滴，再換人點一次</td></tr>
+<tr><td>E320</td><td>介面語言和世界語言隔離</td><td>世界裡的字只是畫面內容，旁邊一定有中文</td><td>文字地圖模式，點恆洲或海東的縣</td></tr>
+<tr><td>E161、E308、UX06</td><td>快慢結果相同；快轉不漏重要事件</td><td>速度只改播放，不改快照；可設定遇大事停</td><td>打開「遇大事停」再按播放</td></tr>
+<tr><td>E224、E198</td><td>4 光年的消息至少走 4 年，沒到的命令不執行</td><td>鄰星畫光年圈，標出消息最少晚幾年</td><td>警訊地圖模式，停在鄰星</td></tr>
+<tr><td>E184</td><td>月亮遮住太陽時，影區日照降低</td><td>月影落在地球上，位置由太陽和月球的方向算出；軌道傾角未計入，所以是示意</td><td>停在行星，切到 30 日，拉到第 29 日</td></tr>
+<tr><td>E189、E191、E192</td><td>氣態巨星沒有地表；小天體可聚合也可解析；環有質量帳</td><td>每類天體各有畫法；小行星帶是一群，穀神星單獨標出</td><td>地形地圖模式，停在太陽系</td></tr>
+<tr><td>E196、E203</td><td>出發、在途、抵達互斥；地月飛行與棲地補給</td><td>實線是走過的，虛線是還沒走的，船只有一艘</td><td>年代拉到 2045 年以後，商路地圖模式，停在行星</td></tr>
+<tr><td>E172</td><td>封閉棲地受氧、水限制</td><td>攬星站直接寫供氧日數，低於 30 日變急報</td><td>年代拉到 2060 年以後，民生或警訊地圖模式，停在行星</td></tr>
+<tr><td>E022</td><td>快慢、暫停、存檔再讀，結果一樣；未來的資料不能漏出來</td><td>人物一年一年領地圖的事實，最多先領七年，放在規則裡等，畫面不會說。少一年就停下來，不會跳過</td><td>按「一直過下去」，再關掉重開</td></tr>
+<tr><td>E053、E116、E148</td><td>災害改變生死，但人口只記一次；同一件死亡重送只算一次</td><td>死傷照地圖那一場的比例落到家人身上，用同一個編號；地圖的人口已經扣過，不再扣第二次</td><td>到湄屯 408 年，活過 425 年</td></tr>
+<tr><td>E058、E122、E150</td><td>條件不夠不強迫建國；沒有國家的人群也能過日子</td><td>那一縣沒有國家，坐進去的就是遊群、部落或游牧聯盟，不會被換成王朝</td><td>到前 2000 年，隨便點一縣</td></tr>
+<tr><td>E163、E290、E301</td><td>同一件事只留一則記錄；重送不重算，內容不同就拒絕；換視角不改世界</td><td>人物那一層沒有寫回地圖的路，只留收據。同一張重送不會變兩張，編號一樣而內容倒退就不收</td><td>過一段日子後按「看地圖」，看時間軸的金線</td></tr>
+<tr><td>E305</td><td>沒有專用模型的，要標 NOT_SUPPORTED</td><td>騎馬、揮刀、走路是簡化規則，不是力學模型，不算通過</td><td></td></tr>
+<tr><td>E043</td><td>自然模組要用獨立資料報告誤差</td><td>走進去的地形，大形取自 10 角分的公開高程，更細的起伏是補的，沒有對過實測，不算通過</td><td>在縣裡按「走進這塊地」</td></tr>
+<tr><td>E016、E037</td><td>鏡頭不能改變世界</td><td>地圖只讀快照，縮放不寫入、不重抽</td><td>來回縮放，田塊與數值不變</td></tr>
+<tr><td>E154、E222</td><td>缺值不當成零</td><td>未知固定用墨點，不進色階</td><td>民生地圖模式裡的「未知」</td></tr>
+<tr><td>E159、E289</td><td>角色不能提前知情，全知不能借權</td><td>全知和角色分開，全知不能下令；正式版要在引擎端過濾，不能只在畫面上蓋掉</td><td>換成縣令後往外縮，會停在那個時代看得到的尺度</td></tr>
+<tr><td>E303、UX08</td><td>合併通知不能丟 ID，重要事件不漏</td><td>急報往上彙總成件數，放大後各回各的位置</td><td>警訊地圖模式，從星域一路放大</td></tr>
+<tr><td>E314、UX04</td><td>預覽不改真值，預測附來源與誤差</td><td>計畫用虛線，好處和代價一起列</td><td>預覽築堤，再取消</td></tr>
+<tr><td>E309、UX07</td><td>歷史查閱唯讀</td><td>兩種尺都分歷史、現在、推演三段</td><td>拖到現在的左邊和右邊</td></tr>
+<tr><td>PLAY01、02、05，UX09</td><td>新手看得懂、目標清楚、知道為何失敗，提示可關</td><td>二十步引導：全局、時間、部落、帳、聯盟、科技、天災、文字、詩、圖像、傳說、地名、文化、異常、原因、後果、決定、規則、走進去、一輩子</td><td>地圖旁的引導卡</td></tr>
+<tr><td>UX13、PLAY13</td><td>鍵盤可用，不靠顏色辨識</td><td>方向鍵、加減鍵、Enter；記號另有形狀和文字</td><td>點一下地圖後用鍵盤</td></tr></tbody></table></div></section>
+
+<style>
+#gap .g{display:grid;gap:30px 48px}#gap h3{font-size:24px;border-bottom:2px solid var(--ink);padding-bottom:8px}#gap ul{list-style:none;margin:0;padding:0}#gap li{padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px}#gap li b{display:block;font-size:16.5px}@media(min-width:800px){#gap .g{grid-template-columns:1fr 1fr}}
+#ho{background:#22604f;color:#f1efdd}#ho .g{display:grid;gap:26px 48px}#ho ol{margin:0;padding-left:1.3em;display:grid;gap:9px}#ho h3{font-size:24px;margin-bottom:8px}@media(min-width:800px){#ho .g{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="gap"><div class="in"><h2>專案說還沒做的事</h2><p>整理自你的 <code>handoff</code> 分支（2026-12-22）、v0.11 驗證登記表和 GEO01 到 10 的審核。登記表 331 條目前都記為 NOT_RUN；之後的分支已有 E002 到 E006、E013 到 E016 的本機小案例通過，但那不算正式通過，也還沒回填。</p>
+<div class="g"><div><h3>主線，要先過</h3><ul>
+<li><b>M1 還沒准入</b>有限海域、自由水位、回流的四庫封存還沒收齊，細格與 Fan8 粗格沒跑完。</li>
+<li><b>實際候選的三格一秒收斂</b>NOT_RUN。現場選區在細格碰不到分區接縫，跨區覆蓋仍是 FAIL。</li>
+<li><b>起點的量化差</b>粗格比細格多 250 奈克、水量多 50 奈克，容差沒有核准。</li>
+<li><b>獨立求解器驗證</b>NOT_RUN。目前的重播都是同一個模型。</li>
+<li><b>M2 與 E299</b>M2 未准入，E299 BLOCKED，13 條真人試玩都沒跑。</li></ul></div>
+<div><h3>地圖這一塊</h3><ul>
+<li><b>真實高程只到底圖</b>GEO08B 已經放進唯讀的 ETOPO1 全球圖，和這裡是同一個來源。還沒接任何物理，逐點精度沒驗，更細的 ETOPO 2022 仍拿不到。</li>
+<li><b>技術、聚落成長、勢力興衰</b>引擎沒有這些模組，也沒有千年尺度的演化紀錄。這裡的歷史全是合成，只示範畫法。原規格把 E313 排在 M2 和 P1。</li>
+<li><b>口語、文字、人物傳承</b>引擎也沒有。E082 到 E087、E104、E157 都是 NOT_RUN，這裡只示範資料長什麼樣、畫面怎麼放。文字與口音的十二條規則已寫成獨立模組，數值全是設計值，還沒校準。識字人口的那一條寫好了，地圖還沒用到。圖像傳承也是獨立模組，還沒有信仰、節慶和遺物的真資料可接。</li>
+<li><b>軌道與星圖</b>引擎只有固定日照和靜態重力。這裡的行星位置只夠畫圖，不能拿來算日照。</li>
+<li><b>角色能看到什麼</b>要由引擎過濾後才送出。這個原型只在畫面上蓋掉，不算通過 E159、E289。</li>
+<li><b>警訊彙整、政治權威、家戶尺度</b>三項都還沒有資料來源。</li>
+<li><b>自動精細度、分塊網格接合、居民地形接口、一鍵安裝</b>都只有草案或局部實驗。</li>
+<li><b>手機實測（E024）</b>我只在模擬的手機尺寸測過，還沒在真手機量延遲和耗電。</li></ul></div></div></div></section>
+<section class="band" id="bkroad"><div class="in"><h2>路要人做，也要人養</h2><p>664 條縣和縣之間的路，從公元前四千年算到三千年，每十年一步。七千年的國界、人口、科技一個字都沒有改，路是從那份歷史推出來的。</p>
+<div class="tf"><div><h3>路挑最平的地方走</h3><p>每走一步先看坡，陡一點就貴很多，再找整條路加起來最省力的走法。所以路會順著河谷走，到了山口才翻過去，不會從山中間劈過去。改了以後，平均走一公里要爬的高度從十二公尺降到六公尺，路只長了一成。古代的褒斜道也是這樣：沿著兩條河穿過秦嶺。</p></div>
+<div><h3>三條規則</h3><ol><li><b>路有兩層。</b>路面壞得快，路基壞得慢。沒有人養，普通大道約五十年就不能走。</li><li><b>工有限。</b>每一縣每年拿得出的工，先養舊的，剩下才修新的。沒有國家、兩國交界、剛受過大災的地方，路會壞。</li><li><b>看會什麼，不看公元幾年。</b></li></ol></div>
+<div><h3>花大錢，撐千年</h3><p>直道寬 22 公尺，一公里要十萬個工，是普通大道的十六倍。沒有人養，兩千年後路基還剩將近三成。史書上的秦直道有七百多公里，用了三十多萬人，兩年多修完；黃土夯的路基現在還看得到。</p></div>
+<div><h3>水路便宜很多</h3><p>同樣一噸糧走一公里，車路要吃掉 4,600 公克，運河 600 公克，海更少。羅馬時代海、順流、逆流、車的運費大約是 1：5：10：52。</p></div>
+<div><h3>還是假設的</h3><p>每公里幾個工、幾年壞一半，是照幾筆史料推的整數。路好了會不會帶來商人和瘟疫，還沒有做。軍隊走得快慢，已經照路況算了。</p></div></div></div></section>
+<section class="band" id="bkheir"><div class="in"><h2>位子給誰</h2><p>當家的人走了，位子不會自己空著。七種政體、五個時代，一共 19 套規矩：誰能接、誰決定、空幾天、接的人還小怎麼辦、沒接到的人去哪裡。國家視窗的「交接」頁可以看現在這一位要是今天走了會怎樣，也可以自己改條件試一次。</p>
+<div class="tf"><div><h3>規矩只是底</h3><p>真正的結果還要看那天的情況：有幾個孩子、多大、定好了沒有、有沒有功勞很大的將軍、民心好不好。孩子還小，手下換人的機會就變大；早一點說清楚，爭位的機會就變小。</p></div>
+<div><h3>歷代主君也照這套來</h3><p>七千年裡每一位主君怎麼坐上去、怎麼下來，都由同一套規則推出來：有人傳給孩子，有人傳給弟弟，有小孩當皇帝，也有人被換掉。長相跟著真正的親戚關係走。</p></div>
+<div><h3>地圖的歷史沒有改</h3><p>國界、朝代起訖都照原本的。一個朝代中間不管怎麼換，都還是同一家；朝代結束那一年，才換一家人。</p></div>
+<div><h3>查到的和沒查到的</h3><p>中國 282 位皇帝裡大約一半不得善終，歐洲長子繼承的王國比較穩，威尼斯抽籤選首長，草原要等大會：這些查到了出處。每一種結果占多少是設計值。</p></div></div></div></section>
+<section class="band" id="bkclim"><div class="in"><h2>冷兩度，黃河一帶少一成多的人</h2><p>地圖上每一縣都有十二個月的溫度和雨，來自真的測站；七千年的冷暖來自湖底、海底和樹木年輪。這些都可以改：改哪幾年、哪個地方、冷多少、雨多少。改完先看田，再把天災、人口和每一國的興亡從頭算一遍。</p>
+<div class="tf"><div><h3>改了以後，先變的是田</h3><p>一塊地一年能種幾次，看暖的日子夠不夠長、那時候有沒有水。整個天下冷一度，養得活的人大約少 3%；冷兩度少 7%，其中黃河一帶少一成多，更北邊少將近兩成，熱帶幾乎不變。雨少兩成，草原少一成半，南方少 2%。</p></div>
+<div><h3>人不會當年就少</h3><p>糧不夠，第一年吃存糧，再來是晚結婚、少生、搬走。這裡讓人口花二、三十年慢慢降到新的數目，回升更慢。突然變壞的那幾年，旱災、飢荒和民心散掉的機會跟著變高，朝代就容易在那時候結束。</p></div>
+<div><h3>還會變的</h3><ol><li><b>天災。</b>雨少旱就多，雨多水就多，天冷寒年就多。</li><li><b>路。</b>雨多的地方，路壞得快。</li><li><b>軍隊。</b>下雪、結冰、爛泥、濕熱，都會讓隊伍變慢、生病。</li><li><b>3D。</b>在氣候模式選好月份再走進去，就是那個月的天氣。</li></ol></div>
+<div><h3>照什麼資料</h3><p>溫度和下雨的日子是英國東英吉利大學的 CRU CL 2.0，雨量是美國的 GPCP。七千年的冷暖接了三份：一萬兩千年的 Temperature 12k、兩千年的 PAGES 2k、一百七十年的 HadCRUT5。北方的雨在公元前五千年前後比今天多三成，是照湖泊和花粉的研究。</p></div>
+<div><h3>還是假設的</h3><p>冷一度收成少多少，歷史學家和農學家算出來的不一樣，這裡取中間偏小的。公元 2020 年以後還沒有發生，這裡當作照現在的速度再暖，比十九世紀高兩度半就停住。</p></div></div></div></section>
+<section class="band" id="bkarmy"><div class="in"><h2>一萬人走路，要排十公里</h2><p>一支軍隊不是一個點。路只有幾公尺寬，四、五個人並排，騎兵、步兵、砲、車一個接一個，隊頭紮營的時候，隊尾可能還沒出發。所以人多就要分好幾路走。</p>
+<div class="tf"><div><h3>一天吃多少</h3><p>一個兵一天大約吃一公斤多的糧，一匹馬要吃七公斤。一萬人連人帶馬，古代一天要十幾到三十幾噸；有汽車和砲以後，一天要四百多噸，大部分是油和彈藥。</p></div>
+<div><h3>糧送得到多遠</h3><p>運糧的人和牛在路上也要吃。挑夫走到兩百五十公里，挑的糧就被自己吃光了；牛車大約四百六十公里，馬車五百多公里。船幾乎不用吃，所以大軍總是沿著河走。北宋的沈括算過同一筆帳：一個民夫供一個兵，來回只能走十幾天。</p></div>
+<div><h3>不靠後面送</h3><p>也可以在路上找。秋收以後找得到最多，春天最少；人多的地方才有得找，同一條路走第二次就沒有了。草原上的騎兵一個人帶好幾匹馬，邊走邊吃草、喝奶，不用車隊，所以走得最遠。</p></div>
+<div><h3>死得最多的不是打仗</h3><p>抗生素出現以前，軍隊裡病死的比戰死的多。這裡也是：圍城越久病得越多，餓了幾天就有人逃。冬天河結冰，船走不了，要換雪橇。</p></div>
+<div><h3>歷史上的仗</h3><p>地圖的歷史裡，有 138 次是一國拿下另一國的縣。每一次都照那時候的人口、路和天氣，推出一支隊伍。其中 108 次照規則打得下來；剩下的標成「歷史上是別的辦法」。人數和日子都是推算的，不是紀錄。</p></div>
+<div><h3>寫進歷史</h3><p>自己出兵打贏了，可以把那個縣換人管這件事放進歷史，再重算後來的天災、人口和朝代。那個縣會一直歸你，直到原本的歷史裡它下一次換人管。原本的歷史檔不會動，隨時換得回來。</p></div></div></div></section>
+<section class="band" id="bksize"><div class="in"><h2>古代的城，走路十分鐘就到頭</h2><p>這張地圖從天下到一間房子，一路都是真的公里。放大到「鄉里」，一個畫面二十四公里寬，古代的縣城只有指甲大，旁邊是一個一個村子和田；到了有電車和汽車的時代，同一座城才會把村子和田都吃掉。</p>
+<svg viewBox="0 0 1060 232" role="img" aria-label="同一個縣在七個時代的城有多大，用正方形的大小比較" style="width:100%;height:auto;font:15px inherit"><style>#bksize text{fill:var(--ink)}#bksize .d{fill:var(--mut);font-size:14px}</style><rect x="20" y="131.3" width="18.7" height="18.7" fill="var(--on)" stroke="var(--ink)"/><text x="20" y="172">青銅夯土</text><text x="20" y="192" class="d">7 公頃</text><rect x="170" y="112.2" width="37.8" height="37.8" fill="var(--on)" stroke="var(--ink)"/><text x="170" y="172">鐵器磚瓦</text><text x="170" y="192" class="d">29 公頃</text><rect x="320" y="90.7" width="59.3" height="59.3" fill="var(--on)" stroke="var(--ink)"/><text x="320" y="172">印刷商市</text><text x="320" y="192" class="d">72 公頃</text><rect x="470" y="61.1" width="88.9" height="88.9" fill="var(--on)" stroke="var(--ink)"/><text x="470" y="172">火器遠航</text><text x="470" y="192" class="d">1.6 平方公里</text><rect x="640" y="117.7" width="32.3" height="32.3" fill="var(--on)" stroke="var(--ink)"/><text x="640" y="172">蒸汽工業</text><text x="640" y="192" class="d">12 平方公里</text><rect x="750" y="50.3" width="99.7" height="99.7" fill="var(--on)" stroke="var(--ink)"/><text x="750" y="172">電力都會</text><text x="750" y="192" class="d">118 平方公里</text><rect x="890" y="7.8" width="142.2" height="142.2" fill="var(--on)" stroke="var(--ink)"/><text x="890" y="172">生態城市</text><text x="890" y="192" class="d">239 平方公里</text><path d="M20 214h70M20 210v8M90 210v8" fill="none" stroke="var(--ink)"/><text x="98" y="219" class="d">左邊四座：這麼長是一公里</text><path d="M640 214h92M640 210v8M732 210v8" fill="none" stroke="var(--ink)"/><text x="740" y="219" class="d">右邊三座：這麼長是十公里</text></svg>
+<div class="tf"><div><h3>大小怎麼來</h3><p>先算全縣有多少人住城鎮，再算最大的那一座分到多少，最後換成面積。古代照各地遺址量出來的關係：人多一倍，城大概只大六成，因為會越住越擠。</p></div>
+<div><h3>都城比較大</h3><p>都城會從全國多拿一點人，所以同一個時代，都城可以比縣城大好幾倍。大城外面的田也要多一圈，不然養不起。</p></div>
+<div><h3>村子不亂跑</h3><p>每個村子的位置和名字一開始就排好，離河近、地勢低、靠路的先有人住。人多了才一個一個出現，舊的不會搬家。每十幾個村子有一個市鎮，中間一條街。</p></div>
+<div><h3>和 3D 是同一份</h3><p>地圖上點哪個村子，走進 3D 就站在哪個村子，房子一間一間都對得上。大城市外圍的街區，走到了才會一間一間排出來。</p></div></div></div></section>
+<section class="band" id="bkfate"><div class="in"><h2>怎麼來，怎麼走</h2><p>每個人都會出生，也都會死。七種政體、五個時代，一共 25 套規矩、107 種人家：誰來接生、多久取名、怎麼防病、第幾天下葬、守喪多久、葬在哪裡。</p>
+<div class="tf"><div><h3>誰照誰的規矩</h3><p>採集、部落、放牧的人住在別人的國家裡，還是照自己的規矩。種田的和城裡的人照那一國的。信仰和氣候會讓規矩改樣子：信白石誓的當天就葬，乾沙裡的身子自己會留住。</p></div>
+<div><h3>防不防得住</h3><p>一共 41 樣，要當地有人會，這一家也用得到才算。有的很有用，有的一點用都沒有，還有一樣反而害命：長生的丹藥。</p></div>
+<div><h3>數字從哪裡來</h3><p>一百個孩子裡走幾個，和「活一輩子」用的是同一張表。下葬的日子、花費和人數，有出處的照史料，沒有的是假設。</p></div>
+<div><h3>查到的和沒查到的</h3><p>每一家的頁面最下面都寫了參考哪個社會、有沒有查到出處。沒有請歷史、人類學或原住民族文化工作者看過。陪葬、奴隸和刑徒是真的發生過的事，寫進來，不畫細節。</p></div></div></div></section>
+<section class="band" id="ho"><div class="in"><h2>交給 GPT 的包</h2><div class="g"><div><h3>裡面有什麼</h3><p>這個頁面和人物那一層的全部原始碼與素材、兩邊的接點規則（Python 和網頁各一份，逐題核對過）、房子、世界、歷史和語言的生成程式、引擎端的唯讀匯出器和測試、資料格式、每一套規則的模組和測試、規則台的數字清單、網頁上重算用的翻譯程式、文字包格式、字形與古音的出處、第三方授權清單、未完成清單。</p></div><div><h3>縫合順序</h3><ol><li>先跑匯出器的測試，確認快照雜湊不變。我在 E016 分支的副本上跑過，連同 E015、E016、微型世界地圖和歷史時間線共 31 個測試通過。</li><li>用微型世界的真輸出取代示範河谷。</li><li>接 E015 選取和 E016 鏡頭觀察，重跑它們的案例。</li><li>疆域、水文改吃引擎資料，民生和商路等 M2。</li><li>縣令視角改由 <code>player_access</code> 過濾。</li><li>時間條改吃 <code>history_timeline</code> 的版本，匯出函式和測試都在包裡。技術、聚落、語言和人物等引擎有資料再換。</li></ol></div></div></div></section></div>
+<script src="store.js"></script><script src="burg_core.js"></script><script src="land_core.js"></script><script src="shire.js"></script><script src="world_core.js"></script><script src="road_core.js"></script><script src="climate_core.js"></script><script src="march_core.js"></script><script src="farewell_core.js"></script><script src="heir_core.js"></script><script src="live.js"></script><script src="shell.js"></script><script src="gl.js"></script><script src="rules.js"></script><script src="glyph.js"></script><script src="image.js"></script><script src="mark.js"></script><script src="origin.js" defer></script><script src="ledger.js"></script><script src="account.js" defer></script><script src="voice.js" defer></script><script src="econ.js" defer></script><script src="haz_rules.js"></script><script src="haz_tech.js"></script><script src="tree.js"></script><script src="haz.js"></script><script src="haz_engine.js" defer></script><script src="pipe.js" defer></script><script src="desk.js" defer></script><script src="tech.js" defer></script><script src="people.js"></script><script src="skin.js"></script><script src="road.js"></script><script src="climate.js"></script><script src="army.js"></script><script src="fate.js"></script><script src="heir.js"></script><script src="app.js"></script><script src="lab.js"></script><script src="lore.js"></script><script src="crowd.js"></script><script src="tale.js"></script>
+<script>{for(const t of document.querySelectorAll('.stack')){const h=[...t.tHead.rows[0].cells].map(c=>c.textContent);for(const r of t.tBodies[0].rows)[...r.cells].forEach((c,i)=>{c.dataset.l=h[i];if(i&&c.childNodes.length>1){const s=document.createElement('span');s.append(...c.childNodes);c.append(s)}})}}</script>
+<script>
+{const G=document.getElementById('gal'),S=['江南','北方','熱帶','草原','高原','旱地','海東'],K=[['聚落初起','會農耕'],['青銅夯土','會青銅'],['鐵器磚瓦','鐵器加磚瓦或水利'],['印刷商市','磚瓦加印刷'],['火器遠航','火藥加遠洋帆船'],['蒸汽工業','蒸汽機'],['電力都會','電力加鋼骨混凝土'],['生態城市','生態城']],M=[[0,0,2,3,3,5,0],[0,0,2,3,5,5,0]];
+G.innerHTML='<figure class="hd"><figcaption></figcaption><span>'+S.map(n=>`<i style="font-style:normal">${n}</i>`).join('')+'</span></figure>'+K.map(([n,t],i)=>`<figure><figcaption>${n}<small>${t}</small></figcaption><canvas data-k="${i}" role="img" aria-label="${n}：七種地域的城"></canvas></figure>`).join('');
+const draw=()=>G.querySelectorAll('canvas').forEach(c=>{const w=c.clientWidth;if(!w)return;const q=Math.min(2,devicePixelRatio||1),h=w/7*1.12;c.width=w*q;c.height=h*q;const x=c.getContext('2d'),k=+c.dataset.k;x.scale(q,q);x.imageSmoothingQuality='high';for(let i=0;i<7;i++){const s=k<2?M[k][i]:i;__map.fit(`t${k}${s}${k?2:1}`,(i+.5)*w/7,h*.52,w/14*.98,x)}});
+const go=()=>{window.__map&&__map.sheets().length>8?(draw(),new ResizeObserver(draw).observe(G)):setTimeout(go,400)};go()}
+{const m=()=>window.__map,q=Math.min(2,devicePixelRatio||1),cx=(c,w,h)=>{c.width=w*q;c.height=h*q;const x=c.getContext('2d');x.scale(q,q);return x},ink=()=>getComputedStyle(document.getElementById('wr')).color;
+const A=document.getElementById('wrt'),B=document.getElementById('wrs'),U=document.getElementById('uis');
+A.innerHTML=Glyph.HAN.slice(1).map(([n,d],i)=>`<div><b>${n}</b><canvas data-s="${i+1}"></canvas><small>${d}</small></div>`).join('');
+const run=()=>{const M=m(),D=M.D,cu=M.cu(),Y=60;
+const draw=()=>{A.querySelectorAll('canvas').forEach(c=>{const w=c.clientWidth,x=cx(c,w,52);Glyph.text(x,'雲丘大水',88,27,40,+c.dataset.s,{c:ink(),y:[0,-1150,-850,-215,120][+c.dataset.s]})});
+B.querySelectorAll('canvas').forEach(c=>{const w=c.clientWidth,x=cx(c,w,92),{f,s,t}=c._d,v=f?Glyph.size(t,f):[1,1];f?Glyph.script(x,t,f,f===2?26:Math.min(w,v[0]*46)/2+2,46,f===2?Math.min(36,84/v[1]):Math.min(46,(w-6)/v[0]),s,{c:ink()}):Glyph.text(x,'水',32,46,54,s,{c:ink()})})};
+const pick=[0,1,2,3,4,5].map(f=>{let b=-1;for(let i=0;i<573;i++){const e=M.script(i,1800);if(e.fam===f&&e.st>3&&(b<0||(D.P[i].p||0)>(D.P[b].p||0)))b=i}return b}).filter(i=>i>=0);
+for(const i of pick){const e=M.script(i,1800),d=document.createElement('div'),t=M.words(i,Y).f[0];d.innerHTML='<canvas></canvas><b></b><small></small>';d.querySelector('canvas')._d={f:e.fam,s:e.st,t};d.querySelector('b').textContent=t;d.querySelector('small').textContent=`${D.P[i].n}，${M.lname(M.cult(M.snap(Y)).l[i])}，${Glyph.FAM[e.fam][0]}${Glyph.nm(e.fam,e.st)[0]}`;B.append(d)}
+{const J=M.han(),W=document.getElementById('wry'),T=['','平','上','去','入'];
+W.innerHTML=[...'水山日田鐵雲城路'].map(c=>{const i=J.ch.indexOf(c),d=J.d[i];return `<div><b>${c}</b><p><span><i>上古</i>${J.oc[i]}</span><span><i>中古</i>${J.mc[i].replace(/[¹²³⁴]/,x=>' '+T['¹²³⁴'.indexOf(x)+1])}</span></p><small>${[0,2,6,7].map(k=>`<span><i>${J.var[k][1]}</i>${d[k]}</span>`).join('')}</small></div>`}).join('');
+document.querySelector('#wrr ol').innerHTML=J.rule.map(r=>`<li><b>${r[2]<0?'前 '+-r[2]:r[2]} 年</b><div>${r[1]}<small>${r[3]}</small></div></li>`).join('');
+const S0=()=>{[[1,-1150],[2,-850],[3,-215],[4,120]].forEach(([k,y])=>{const o=[...'雲丘大水'].map(c=>[c,Glyph.origin(c,k,y)]);A.children[k-1].querySelector('small').textContent=o.every(v=>v[1]===o[0][1])?'《'+o[0][1]+'》':o.map(v=>v.join('：')).join('；')});draw()};
+document.addEventListener('relics',S0);Glyph.pick('水',1)&&S0()}
+draw();new ResizeObserver(draw).observe(A);matchMedia('(prefers-color-scheme:dark)').addEventListener('change',draw);new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});document.fonts.ready.then(draw);
+[[-3200,1,40],[-1200,4,60],[230,2,80],[1082,2,72],[1700,3,31],[1888,1,35],[2005,2,350],[2300,4,190]].forEach(([y,r,v],k)=>{const e=document.createElement('div'),p=People.person(176,r,y,{look:k,sty:0,col:r===1?'#e0ae33':undefined});e.className='pl';U.append(e);const s=Skin.PAL[k],g=Skin.get(k);e.dataset.era=k;for(const n in s)e.style.setProperty('--'+n,s[n]);e.style.setProperty('--tx',`url(${g.t})`);e.style.setProperty('--fr',`url(${g.f})`);e.style.setProperty('--hf',Skin.FONT[k]);e.style.setProperty('--rd',[7,3,2,1,3,3,8,14][k]+'px');
+const L=[['縣',84,120],['家裡',5,9],['存糧',80,180],['存糧',80,180],['走得到',v,573],['縣',35,60],['通消息',v,573],['存糧',v,220]][k],n=Skin.num(L[1],k,L[2]);
+e.innerHTML=`<canvas role="img" aria-label="${Skin.NAME[k]}的像框"></canvas><div><h3>${Skin.NAME[k]}</h3><p>${p.title}${p.name}，${p.age} 歲</p><div class="st"><div><i>${L[0]}</i><b>${n[0]}</b>${n[1]}</div><div><i>報時</i><b>${Skin.CLOCK[k][0]}</b></div></div></div>`;
+const c=e.querySelector('canvas');c.width=c.height=208;Skin.medal(c.getContext('2d'),k,208,(C,w)=>People.draw(C,p,w),null,.6)})};
+const w8=()=>m()&&m().D&&m().cu()&&Glyph.ready()?setTimeout(run,500):setTimeout(w8,400);w8()}
+</script>
+
+</body></html>

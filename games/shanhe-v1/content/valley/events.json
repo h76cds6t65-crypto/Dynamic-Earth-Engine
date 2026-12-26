@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "events": {
+  "EV31":{"title":"心裡堵得慌","text":"妳躺下以後，今天做過的事又一件一件回來。再這樣下去不行，得找個出口。","break":1,"opts":[
+    {"k":"diary","text":"把事情寫下來","note":"養成「寫日誌」","base":3,"w":{"think":2},"ax":{"think":1},"eff":[["habit","@me","diary"],["load","@me",-60]]},
+    {"k":"walk","text":"半夜出門，沿著河走","note":"養成「散步」","base":3,"w":{"change":1,"social":-1},"ax":{"change":1},"eff":[["habit","@me","walk"],["load","@me",-60]]},
+    {"k":"drink","text":"倒一碗酒","note":"壓力降最多，但會養成「借酒」","base":2,"w":{"risk":1,"think":-1},"ax":{"think":-1},"eff":[["habit","@me","drink"],["load","@me",-150]]},
+    {"k":"bear","text":"忍著，睡一覺就好","note":"什麼都不變","base":0,"w":{"change":-1},"ax":{},"eff":[["load","@me",-10]]}]},
+  "EV32":{"title":"繃不住了","text":"有人問了妳一句很普通的話，妳發現自己的手在抖。所有人都在看。","break":1,"opts":[
+    {"k":"snap","text":"當場罵回去","note":"壓力大降，養成「發脾氣」，大家信任 −3","base":1,"w":{"care":-1,"forgive":-2},"ax":{"care":-1},"eff":[["habit","@me","snap"],["load","@me",-220],["relall","@me",-3]]},
+    {"k":"hide","text":"轉身離開，把門關上","note":"養成「躲著不見人」","base":2,"w":{"social":-3},"ax":{"social":-1},"eff":[["habit","@me","hide"],["load","@me",-190]]},
+    {"k":"gamble","text":"去後院跟人賭兩把","note":"養成「賭兩把」","base":0,"w":{"risk":3},"ax":{"risk":1},"eff":[["habit","@me","gamble"],["load","@me",-200]]},
+    {"k":"sit","text":"深吸一口氣，坐下來","note":"降得少，但養成「靜坐」","base":3,"w":{"think":1,"faith":1},"ax":{"think":1},"eff":[["habit","@me","sit"],["load","@me",-110]]},
+    {"k":"own","text":"承認自己撐不住","note":"壓力略降，大家信任 +2","base":2,"w":{"faith":2,"care":1},"ax":{"faith":1},"eff":[["load","@me",-90],["relall","@me",2]]}]},
+  "EV33":{"title":"有人想跟妳走近","text":"{by}帶了一點自己做的東西來，坐了很久才走。看得出來是真心想跟妳做朋友。","opts":[
+    {"k":"yes","text":"留他吃飯，好好聊","note":"成為朋友，壓力 −60","base":4,"w":{"social":2},"ax":{"social":1},"eff":[["tie","@me","@by","friend"],["rel","@by","@me",10,14],["rel","@me","@by",8,14],["load","@me",-60]]},
+    {"k":"soft","text":"謝謝他，但保持一點距離","note":"關係不變","base":3,"w":{},"ax":{},"eff":[["rel","@by","@me",1,1]]},
+    {"k":"no","text":"說自己很忙","note":"他會記得","base":0,"w":{"social":-3},"ax":{"social":-1},"eff":[["rel","@by","@me",-8,-8],["mem","@by","@me","coldly"]]}]},
+  "EV34":{"title":"他知道妳的事","text":"{by}把聲音壓得很低。他知道妳不想讓人知道的那件事，想要 8 錢，換他不說。","opts":[
+    {"k":"pay","text":"給他 8 錢","note":"他暫時不說，手上仍有妳的把柄","need":["@purse","cash",8],"base":2,"w":{"risk":-2},"ax":{"faith":-1},"eff":[["move","@purse","#gift","cash",8],["hook","@by","@me",1,"paid"],["load","@me",40]]},
+    {"k":"tell","text":"自己先去說清楚","note":"祕密公開，但是妳親口說的","base":3,"w":{"faith":3},"ax":{"faith":1},"eff":[["own"],["relall","@me",2],["rel","@by","@me",-6,-6]]},
+    {"k":"let","text":"隨他去說","note":"祕密傳開，大家信任 −6，你們結仇","base":1,"w":{"risk":2},"ax":{"risk":1},"eff":[["own"],["relall","@me",-6],["tie","@me","@by","rival"]]},
+    {"k":"turn","text":"提起他自己的祕密","note":"要先知道他的祕密。他會閉嘴，換他欠妳","know":1,"base":2,"w":{"think":2},"ax":{"care":-1},"eff":[["hook","@me","@by",2,"turned"],["rel","@by","@me",-10,-6]]}]},
+  "EV35":{"title":"有人對妳有意思","text":"{by}送妳回家，到了門口還不走。他說想問妳，願不願意多見幾次面。","opts":[
+    {"k":"yes","text":"好","note":"你們開始交往，壓力 −100","base":2,"w":{"care":1},"ax":{},"eff":[["tie","@me","@by","lover"],["rel","@by","@me",10,18],["rel","@me","@by",10,18],["load","@me",-100]]},
+    {"k":"slow","text":"我需要一點時間","note":"關係略好，沒有承諾","base":3,"w":{},"ax":{},"eff":[["rel","@by","@me",2,3]]},
+    {"k":"no","text":"謝謝你，但不了","note":"他會難過一陣子","base":2,"w":{},"ax":{},"eff":[["rel","@by","@me",0,-6],["load","@by",50]]}]},
+  "EV36":{"title":"背後有人說話","text":"許多人看妳的眼神變了。問了才知道，是{by}到處說妳的不是。","opts":[
+    {"k":"face","text":"當面問清楚","note":"他收斂，大家信任 +3","base":3,"w":{"risk":2,"faith":1},"ax":{"risk":1},"eff":[["relall","@me",3],["rel","@by","@me",-4,-4],["load","@me",10]]},
+    {"k":"back","text":"也說他的不是","note":"大家對他的信任 −6，你們結仇","base":0,"w":{"forgive":-3,"care":-1},"ax":{"forgive":-1},"eff":[["relall","@by",-6],["tie","@me","@by","rival"]]},
+    {"k":"let","text":"清者自清","note":"壓力 +30","base":2,"w":{"forgive":2},"ax":{"forgive":1},"eff":[["load","@me",30]]}]},
+  "EV01":{"title":"鄰村來借糧","text":"Bob 走了半天的路過來。B 村的存糧撐不到下個月，他想借 60 份。","opts":[
+    {"k":"lend","text":"借他 60 份","note":"A 村存糧 −60，Bob 會記得","base":0,"w":{"care":3,"gain":-2,"risk":1},"ax":{"care":1},"eff":[["move","A","B","grain",60],["rel","bob","@me",18,10],["mem","bob","@me","lent"],["flag","lent",60],["hook","@me","bob",1,"lent"]]},
+    {"k":"sell","text":"照價賣他 40 份","note":"收現金 20","base":6,"w":{"gain":2},"ax":{"gain":1},"eff":[["trade","A","B",40,20],["rel","bob","@me",4,2],["mem","bob","@me","sold"]]},
+    {"k":"swap","text":"借 40 份，換他們派人修渠","note":"A 村存糧 −40，修渠進度 +30","base":8,"w":{"think":2,"care":1},"ax":{"think":1},"eff":[["move","A","B","grain",40],["work","A","canal",30],["rel","bob","@me",12,8],["mem","bob","@me","swapped"]]},
+    {"k":"no","text":"現在幫不上忙","note":"保住存糧，關係變差","base":2,"w":{"care":-4,"risk":-1},"ax":{"care":-1},"eff":[["rel","bob","@me",-14,-6],["mem","bob","@me","refused"]]}]},
+  "EV02":{"title":"田裡的水少了","text":"今年旱得早。妳田頭那條小渠還有水，別人的田已經開始裂。","opts":[
+    {"k":"wide","text":"趁夜把小渠挖寬一點","note":"自家多收一點，被發現會很難看","base":-4,"w":{"faith":-3,"gain":2},"ax":{"faith":-1},"eff":[["flag","private",2],["load","@me",25]]},
+    {"k":"less","text":"把小渠填了，少種一些","note":"自家少收一點，以後不用再躲","base":3,"w":{"care":2,"gain":-1},"ax":{"care":1},"eff":[["flag","private",0],["flag","canal_clear",1],["rel","ye-lan","@me",5,2]]},
+    {"k":"wait","text":"再看幾旬","note":"維持原樣","base":2,"w":{"change":-1},"ax":{},"eff":[]}]},
+  "EV03":{"title":"兩份報告說法相反","text":"倉房的水尺說水位平穩。許知微的五十年紀錄說，旱成這樣的年份，雨季都有大水。","opts":[
+    {"k":"look","text":"派周牧去看堤","note":"會知道堤的真實狀況","base":4,"w":{"think":3},"ax":{"think":1},"eff":[["fact","levee-flaw","@me"],["fact","old-record","@me"],["rel","zhou-mu","@me",8,5],["warn","V"]]},
+    {"k":"record","text":"相信紀錄，先準備","note":"加固堤防 +15 進度，預擬撤離","base":3,"w":{"risk":-3,"care":1},"ax":{"risk":-1},"eff":[["fact","old-record","@me"],["work","@v","levee",15],["rel","xu-zhiwei","@me",10,5],["warn","V"]]},
+    {"k":"gauge","text":"相信水尺，照常過日子","note":"不花人手","base":2,"w":{"think":-3,"risk":2},"ax":{"risk":1},"eff":[["mem","xu-zhiwei","@me","ignored"]]},
+    {"k":"both","text":"兩份都貼出來","note":"村民自己有準備，也有人慌","base":3,"w":{"faith":2,"social":1},"ax":{"faith":1},"eff":[["fact","old-record","@me"],["warn","AB"],["rel","xu-zhiwei","@me",6,3]]}]},
+  "EV04":{"title":"沈苗想去上學","text":"她把水車拆開又裝回去，然後問：「許老師那裡，還收人嗎？」","opts":[
+    {"k":"school","text":"送她去許知微那裡讀書","note":"學費 6，家裡少一雙手","need":["shen","cash",6],"base":4,"w":{"change":2,"care":2},"ax":{"care":1},"eff":[["move","shen","#use","cash",6],["flag","school",1],["skill","shen-miao",5,8],["rel","shen-miao","@me",10,5],["mem","shen-miao","@me","school"]]},
+    {"k":"craft","text":"拜周牧為師學工程","note":"不用錢，週期長","base":3,"w":{"think":1,"change":1},"ax":{"think":1},"eff":[["flag","school",2],["skill","shen-miao",1,8],["rel","zhou-mu","@me",8,6],["rel","shen-miao","@me",8,4],["mem","shen-miao","@me","craft"]]},
+    {"k":"home","text":"今年先留在家幫忙","note":"田裡多一個人手，她會失望","base":2,"w":{"change":-2,"gain":1},"ax":{"care":-1},"eff":[["flag","helper",1],["rel","shen-miao","@me",-12,-3],["mem","shen-miao","@me","waited"]]}]},
+  "EV05":{"title":"倉裡的數字對不上","text":"查完帳，實際存糧比帳面少。倉官 Alice 站在門口，沒有說話。","opts":[
+    {"k":"ask","text":"關起門來問她","note":"她會說實話，外人不知道","base":4,"w":{"care":2,"forgive":2},"ax":{"forgive":1},"eff":[["rel","alice","@me",12,8],["fact","book-grain","@me"],["mem","alice","@me","spared"],["flag","book_talk",1]]},
+    {"k":"open","text":"把真實數字貼出來","note":"村民會抱怨，但帳乾淨了","base":3,"w":{"faith":3},"ax":{"faith":1},"eff":[["rel","alice","@me",-10,-5],["fact","book-grain","@me"],["mem","alice","@me","exposed"],["flag","book_open",1],["load","alice",80]]},
+    {"k":"hide","text":"先裝作沒看到","note":"省事，問題還在","base":0,"w":{"faith":-3,"risk":-1},"ax":{"faith":-1},"eff":[["load","@me",30]]}]},
+  "EV06":{"title":"債主上門","text":"船行的人坐在碼頭，說這個月至少要還 12。","opts":[
+    {"k":"pay","text":"先還 12","note":"現金 −12","need":["lu","cash",12],"base":4,"w":{"faith":2},"ax":{"faith":1},"eff":[["move","lu","#debt","cash",12],["debt",-12],["mem","lu-yuan","lu-yuan","paid"]]},
+    {"k":"goods","text":"拿 30 份糧抵 12","note":"貨變少","need":["lu","grain",30],"base":2,"w":{"gain":-1},"ax":{},"eff":[["move","lu","#debt","grain",30],["debt",-12]]},
+    {"k":"later","text":"求他再寬限","note":"債務 +4","base":1,"w":{"risk":1,"faith":-1},"ax":{"faith":-1},"eff":[["debt",4],["load","@me",30]]}]},
+  "EV07":{"title":"兩家都來要貨","text":"B 村和上游的外村，都說這 40 份糧是你答應他們的。","opts":[
+    {"k":"bob","text":"給 B 村","note":"收 18，外村不再找你","need":["lu","grain",40],"base":3,"w":{"care":2},"ax":{"care":1},"eff":[["trade","lu","B",40,18],["rel","bob","@me",10,5],["mem","bob","@me","kept"],["flag","promise_half",1]]},
+    {"k":"out","text":"給外村，價錢好","note":"收 26，Bob 會很生氣","need":["lu","grain",40],"base":2,"w":{"gain":3,"care":-1},"ax":{"gain":1},"eff":[["move","lu","#market","grain",40],["move","#market","lu","cash",26],["rel","bob","@me",-20,-8],["mem","bob","@me","broken"]]},
+    {"k":"split","text":"各給一半，當面道歉","note":"收 22，兩邊都不滿意但都講清楚了","need":["lu","grain",40],"base":2,"w":{"faith":2,"social":1},"ax":{"faith":1},"eff":[["trade","lu","B",20,9],["move","lu","#market","grain",20],["move","#market","lu","cash",13],["rel","bob","@me",4,4],["mem","bob","@me","honest"],["flag","promise_clear",1]]},
+    {"k":"wait","text":"先請兩家等等","note":"貨留著，兩邊都不高興","base":-2,"w":{"risk":-1},"ax":{"faith":-1},"eff":[["rel","bob","@me",-8,-2],["mem","bob","@me","waited"],["load","@me",20]]}]},
+  "EV08":{"title":"欠你一句話的人","text":"上次沒拿到貨的那一家，託人來問你怎麼說。","opts":[
+    {"k":"sorry","text":"道歉，下次便宜給","note":"現金 −4，信用補回來","need":["lu","cash",4],"base":4,"w":{"faith":2,"care":1},"ax":{"faith":1},"eff":[["move","lu","#use","cash",4],["flag","promise_clear",1],["rel","bob","@me",12,5],["mem","bob","@me","sorry"]]},
+    {"k":"deny","text":"說是他們記錯了","note":"暫時沒事","base":0,"w":{"faith":-3},"ax":{"faith":-1},"eff":[["rel","bob","@me",-8,-4],["load","@me",30]]}]},
+  "EV10":{"title":"救援只到六成","text":"外面答應送 100 份糧，路壞了，只到 60。","opts":[
+    {"k":"need","text":"先給老人、孩子和病人","note":"B 村健康 +5","base":4,"w":{"care":3},"ax":{"care":1},"eff":[["move","#aid","B","grain",60],["vadd","B","health",5],["mem","he-an","@me","fair"]]},
+    {"k":"head","text":"按人頭平分","note":"沒人說閒話","base":3,"w":{"faith":2},"ax":{"faith":1},"eff":[["move","#aid","B","grain",60],["vadd","B","health",2]]},
+    {"k":"gap","text":"公開還缺 40，再求援","note":"晚一點再到 25","base":3,"w":{"think":2,"social":1},"ax":{"think":1},"eff":[["move","#aid","B","grain",60],["flag","aid2",1]]}]},
+  "EV11":{"title":"床位不夠","text":"90 個人要離開低地，安全的床只有 50 張。","opts":[
+    {"k":"borrow","text":"請鄰村開放民宅","note":"看兩村交情","base":3,"w":{"social":2,"care":1},"ax":{"social":1},"eff":[["shelter","A"],["mem","bob","ye-lan","sheltered"]]},
+    {"k":"tent","text":"搭臨時棚","note":"材料 −12","need":["B","mat",12],"base":4,"w":{"think":1},"ax":{},"eff":[["move","B","#use","mat",12],["shelter","T"]]},
+    {"k":"cram","text":"先擠一擠","note":"省錢，容易生病","base":0,"w":{"care":-3},"ax":{"care":-1},"eff":[["vadd","B","health",-8],["shelter","C"]]}]},
+  "EV15":{"title":"有人看見閘門開太大","text":"B 村的人半夜量了水。A 村放給自己的，比約定多。","opts":[
+    {"k":"pay","text":"道歉，補 30 份糧","note":"A 村存糧 −30","need":["A","grain",30],"base":4,"w":{"faith":3},"ax":{"faith":1},"eff":[["move","A","B","grain",30],["rel","bob","@me",10,4],["mem","bob","@me","repaid"]]},
+    {"k":"explain","text":"解釋是閘門舊了","note":"半信半疑","base":2,"w":{"social":1},"ax":{},"eff":[["rel","bob","@me",-4,0]]},
+    {"k":"deny","text":"否認","note":"水約可能破裂","base":0,"w":{"faith":-3,"risk":1},"ax":{"faith":-1},"eff":[["rel","bob","@me",-20,-8],["mem","bob","@me","lied"]]}]},
+  "EV16":{"title":"那條小渠被看見了","text":"有人沿著水聲找到妳田頭。水約簽了，每一份水都要算。","opts":[
+    {"k":"file","text":"補辦申請","note":"先登記，等首長核可","base":4,"w":{"faith":3},"ax":{"faith":1},"eff":[["petition","private"],["rel","ye-lan","@me",6,3],["fact","private-canal","ye-lan"]]},
+    {"k":"fill","text":"把它填掉","note":"自家少收一點","base":3,"w":{"gain":-2,"care":1},"ax":{"gain":-1},"eff":[["flag","private",0],["flag","canal_clear",1],["rel","ye-lan","@me",8,3]]},
+    {"k":"deny","text":"說不是妳挖的","note":"有人不信","base":0,"w":{"faith":-3},"ax":{"faith":-1},"eff":[["rel","ye-lan","@me",-12,-4],["load","@me",50]]}]},
+  "EV18":{"title":"沈苗發燒了","text":"她說沒事，手卻很燙。田裡今天還有活。","opts":[
+    {"k":"stay","text":"留在家照顧她","note":"用掉 1 個時段","slot":1,"base":4,"w":{"care":3},"ax":{"care":1},"eff":[["rel","shen-miao","@me",12,8],["mem","shen-miao","@me","stayed"]]},
+    {"k":"doctor","text":"請何安來看","note":"用掉 A 村 1 份藥","need":["A","med",1],"base":4,"w":{"think":2},"ax":{},"eff":[["move","A","#use","med",1],["rel","he-an","@me",6,6],["rel","shen-miao","@me",4,2]]},
+    {"k":"granny","text":"託沈婆看著","note":"省下時間","base":2,"w":{"gain":1},"ax":{},"eff":[["load","shen-po",40],["rel","shen-po","@me",-2,0]]}]},
+  "EV20":{"title":"祭典沒有人手","text":"大水過後第一次辦祭典。要 20 個人工，現在只湊得出 12 個。","opts":[
+    {"k":"small","text":"辦小一點","note":"大家都鬆口氣","base":3,"w":{"think":1},"ax":{},"eff":[["loadall",-40]]},
+    {"k":"join","text":"請鄰村一起辦","note":"兩村更熟","base":4,"w":{"social":3},"ax":{"social":1},"eff":[["loadall",-60],["rel","bob","ye-lan",8,12],["rel","ye-lan","bob",8,12],["flag","festival",1]]},
+    {"k":"skip","text":"今年不辦","note":"省人工","base":1,"w":{"gain":1,"social":-2},"ax":{"social":-1},"eff":[["loadall",10]]}]},
+  "EV22":{"title":"河換了位置","text":"水退以後，河道往 B 村田邊移了一截。兩塊田變成濕地。","opts":[
+    {"k":"move","text":"把田遷到高處","note":"材料 −8，田數不變","need":["B","mat",8],"base":3,"w":{"think":1},"ax":{},"eff":[["move","B","#use","mat",8],["mem","bob","bob","moved"]]},
+    {"k":"wall","text":"築堤把河擋回去","note":"堤防進度 +10，田先少 1 塊","base":2,"w":{"gain":2},"ax":{"gain":1},"eff":[["vadd","B","plots",-1],["work","B","levee",10]]},
+    {"k":"give","text":"還給濕地","note":"田少 2 塊，以後大水比較輕","base":2,"w":{"change":2,"care":1},"ax":{"change":1},"eff":[["vadd","B","plots",-2],["vadd","B","height",-15],["flag","wetland",1]]}]},
+  "EV24":{"title":"撐不住了","text":"事情堆在一起，睡不好，也不想見人。","opts":[
+    {"k":"leave","text":"請假休息幾天","note":"這旬剩下的時段都用來休息","slot":9,"base":4,"w":{},"ax":{},"eff":[["load","@me",-450]]},
+    {"k":"talk","text":"找信任的人說說話","note":"用掉 1 個時段","slot":1,"base":3,"w":{"social":2},"ax":{"social":1},"eff":[["load","@me",-300]]},
+    {"k":"row","text":"跟人大吵一架","note":"鬆了一點，也傷了一點","base":1,"w":{"forgive":-2},"ax":{"forgive":-1},"eff":[["load","@me",-250],["relall","@me",-6]]}]}
+ },
+ "goals": {
+  "shen-he":[
+    {"id":"home","text":"家裡沒有斷糧","test":["flags.hungry_shen","<=",0]},
+    {"id":"miao","text":"沈苗有書讀，或有師傅教","test":["flags.school",">=",1]},
+    {"id":"canal","text":"那條小渠講清楚了","test":["flags.canal_clear",">=",1]},
+    {"id":"field","text":"田沒有被大水沖掉","test":["flags.lost_A","<=",0]}],
+  "lu-yuan":[
+    {"id":"debt","text":"船債還清","test":["debt","<=",0]},
+    {"id":"promise","text":"兩家都有交代","test":["flags.promise_clear",">=",1]},
+    {"id":"trust","text":"Bob 信得過你","test":["rel.bob>lu-yuan.1",">=",55]}],
+  "ye-lan":[
+    {"id":"pact","text":"水約守滿 18 旬","test":["flags.pact_kept",">=",18]},
+    {"id":"live","text":"兩村沒有人因缺糧或大水過世","test":["flags.deaths","<=",0]},
+    {"id":"book","text":"公庫短少說清楚了","test":["flags.book_clear",">=",1]},
+    {"id":"flood","text":"大水來時，低地的人都已撤離","test":["flags.evac_ok",">=",1]}],
+  "observer":[{"id":"seen","text":"看完河谷的一年","test":["t",">=",36]}]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "note": "造型只影響外觀，不影響能力。顏色與花樣是本遊戲自己的設計。",
+ "people": {
+  "shen-he": {"hair": "pony", "pose": "stand", "outfit": {"kind": "mid", "slim": 1, "main": "#96573a", "trim": "#efe0bd", "belt": "#5a4a30", "pants": "#6b6250", "cuff": "#8a4526"}},
+  "lu-yuan": {"hair": "manlong", "beard": "goatee", "pose": "open", "outfit": {"main": "#1f5560", "trim": "#d6a64a", "belt": "#3a2a20", "coat": "#6b2f25", "coatTrim": "#d6a64a", "pat": "wave", "patC": "#2f7480", "gloss": 0.35}},
+  "ye-lan": {"hair": "bun", "pose": "clasp", "outfit": {"main": "#43305f", "trim": "#cbb06a", "belt": "#7c2a34", "under": "#ddd2bd", "coat": "#22314d", "coatPat": "cloud", "coatPatC": "#4c628c", "pat": "grain", "patC": "#5e4a86", "wide": 1.5, "gloss": 0.3}},
+  "alice": {"hair": "braid", "pose": "clasp", "outfit": {"main": "#3d5f4c", "trim": "#eadfc3", "belt": "#7a5230", "pat": "lattice", "patC": "#4f7560", "wide": 0.9}},
+  "bob": {"hair": "short", "beard": "full", "pose": "hip", "outfit": {"kind": "work", "slim": 1, "main": "#435568", "trim": "#d5c7a2", "belt": "#3a2c22", "pat": "stripe", "patC": "#55697d", "pants": "#4b443a"}},
+  "zhou-mu": {"hair": "topknot", "beard": "long", "pose": "behind", "outfit": {"main": "#4b4f55", "trim": "#1f252b", "belt": "#2a2320", "slim": 1, "coat": "#6a5a43", "coatTrim": "#3a3024"}},
+  "xu-zhiwei": {"hair": "half", "pose": "stand", "outfit": {"main": "#dfe6e4", "trim": "#2b4673", "belt": "#2b4673", "skirt": "#3a5785", "skirtPat": "grain", "patC": "#5b7aa6", "inner": "#f6f3ea", "wide": 1.4}},
+  "he-an": {"hair": "topknot", "pose": "clasp", "outfit": {"main": "#e6e0cf", "trim": "#3b7470", "belt": "#3b7470", "coat": "#47706d", "coatTrim": "#e6e0cf", "wide": 0.8}},
+  "luo-zhi": {"hair": "braid", "pose": "stand", "outfit": {"main": "#a5524d", "trim": "#f0dfc0", "belt": "#5a3a48", "inner": "#f6efe2", "pat": "grain", "patC": "#b96a5f", "wide": 1.0}},
+  "shen-miao": {"hair": "twin", "pose": "stand", "outfit": {"kind": "mid", "slim": 1, "main": "#b98a3a", "trim": "#f3e8cc", "belt": "#8a3d2c", "pants": "#7a6a4a"}},
+  "shen-po": {"hair": "lowbun", "pose": "clasp", "outfit": {"main": "#77675b", "trim": "#cfc2aa", "belt": "#463a32", "wide": 0.7, "pat": "grain", "patC": "#8a7a6d"}}
+ }
+}

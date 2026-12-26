@@ -1,0 +1,6 @@
+// 長到十八歲的人：多高、認得多少字、什麼時候開始做活。用法：node tests/grows.js 每組人數 [json 輸出檔]
+const { S } = require('./saga_node.js'), fs = require('fs'), N = +process.argv[2] || 100, B = S.B, out = {}, avg = l => l.length ? l.reduce((a, b) => a + b, 0) / l.length : 0;
+for (const so of B.order) for (const era of Object.keys(B.cls[so])) for (const cls of Object.keys(B.cls[so][era])) { const o = { f: [], m: [], zf: [], zm: [], u: 0, n: 0 };
+  for (let j = 0; j < N; j++) { const s = S.auto({ seed: `G${so}${era}${cls}${j}`, so, era, cls, sex: j % 2 ? 'm' : 'f' }, 'c', 76), p = s.past[0]; o.n++; if (p && p.q < 60) o.u++; if (s.over && s.past.length) continue; const a = s.p[s.who], x = a.sx, h = a.hh[a.hh.length - 1]; if (!h || Math.floor(h / 10000) < 18) continue; o[x].push(h % 10000 / 10); o['z' + x].push(a.zi); }
+  const w = S.R.way({ so, era, cls }), r = { n: w.n, f: Math.round(avg(o.f) * 10) / 10, m: Math.round(avg(o.m) * 10) / 10, zf: Math.round(avg(o.zf)), zm: Math.round(avg(o.zm)), wm: w.m.map(b => b[0]), wf: w.f.map(b => b[0]), sm: w.m.map(b => b[1]), sf: w.f.map(b => b[1]) }; ((out[so] ||= {})[era] ||= {})[cls] = r; console.log([so, era, cls].join(' ').padEnd(22), `十八歲 女 ${r.f} 男 ${r.m} 公分`, `認得的字 女 ${r.zf} 男 ${r.zm}`, `十到十二歲 做活 女 ${r.wf[2]} 男 ${r.wm[2]}，讀書 女 ${r.sf[2]} 男 ${r.sm[2]}`); }
+if (process.argv[3]) fs.writeFileSync(process.argv[3], JSON.stringify(out));

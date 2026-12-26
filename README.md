@@ -1,4 +1,8 @@
-# Dynamic-Earth-Engine
+# Dynamic-Earth-Engine ｜ 山河與人 v1
+
+**[遊戲原型、操作與測試](games/shanhe-v1/README.md)** · [人物版](games/shanhe-v1/page/human.html) · [公開範圍](games/shanhe-v1/DISTRIBUTION.md)
+
+獨立候選分支，未接入正式世界。
 
 A source-available dynamic planetary, civilization and universe simulation engine.
 

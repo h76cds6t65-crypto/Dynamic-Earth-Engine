@@ -1,0 +1,2 @@
+// 給 node 用：載入兩個核心與資料
+const fs = require('fs'), V = require('../web/core.js'), read = f => JSON.parse(fs.readFileSync(__dirname + '/../content/' + f)); const W = read('valley/world.json'); V.init(W, read('valley/events.json'), read('valley/bonds.json'), read('valley/life.json')); const S = require('../web/saga_core.js'); S.init(read('saga/base.json'), read('saga/events.json'), W.pool, read('saga/wed.json'), read('saga/grow.json'), read('world/world.json')); module.exports = { V, S };

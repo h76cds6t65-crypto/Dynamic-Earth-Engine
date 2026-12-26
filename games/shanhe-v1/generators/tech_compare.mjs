@@ -1,0 +1,23 @@
+// 換 N 顆種子各跑一次七千年，看科技第一次出現的年份、先後、失傳和找回來要多久，和真實的放在一起。
+// 用法：node tech_compare.mjs 世界檔 起 迄 輸出.jsonl [設定 json]   每顆種子寫一行；再用 node tech_compare.mjs sum 結果.json 正常.jsonl [名字=對照.jsonl …] 合起來
+import fs from 'fs';import vm from 'vm';import path from 'path';import {fileURLToPath} from 'url';
+const D=path.dirname(fileURLToPath(import.meta.url))+'/',at=f=>[D+f,D+'../page/'+f].find(p=>fs.existsSync(p));for(const f of['haz_rules.js','haz_tech.js','haz_engine.js'])vm.runInThisContext(fs.readFileSync(at(f),'utf8'));
+const T=HazTech,g=(s,i)=>s.charCodeAt(i)-35,py=fs.readFileSync([D+'tech_history.py',D+'../src/tech_history.py'].find(p=>fs.existsSync(p)),'utf8'),list=k=>py.match(new RegExp(`^${k} = '([^']*)'`,'m'))[1].split(' '),CAL=list('CAL'),HELD=list('HELD');
+const read=s=>{const o=[];for(let i=0;i<s.length;){const y=g(s,i)*90+g(s,i+1)-4000,p=g(s,i+2),q=g(s,i+3);i+=4;let r=-1;if(q===5||q===6){r=g(s,i)*90+g(s,i+1)-1;i+=2}o.push([y,p,q,r])}return o};
+const [,,a1,a2,a3,a4,a5='{}']=process.argv;
+if(a1!=='sum'){
+ const w=new HazEngine.World(JSON.parse(fs.readFileSync(a1))),cfg=JSON.parse(a5);
+ for(let s=+a2;s<=+a3;s++){const R=new HazEngine.Run(w,{...cfg,tseed:s}).run(),J=R.tc,why={},back=[],own=[],q1=[],q2=[];
+  J.ev.forEach((E,i)=>{const u=[];let n1=0;for(const e of E){let p=0,t=null,f=9999;for(const[y,s2,c]of read(e)){if(f===9999&&(s2===3||s2===4))f=y;if(c===1&&p<2)n1++;if((s2===6||s2===7)&&p>=2&&p<=5){why[c]=(why[c]||0)+1;t=y}if(s2>=2&&s2<=4&&p>=6&&t!==null){back.push(y-t);t=null}p=s2}u.push(f)}u.sort((x,y)=>x-y);q1.push(u[Math.floor(w.n/4)]);q2.push(u[w.n>>1]);own.push(n1)});
+  const gone=J.world.filter(v=>v[2]===1).map(v=>[v[1],v[0],(J.world.find(u=>u[1]===v[1]&&u[2]===2&&u[0]>v[0])||[null])[0],v[4]]);back.sort((x,y)=>x-y);
+  const at=y=>w.Y.findIndex(v=>v>=y);
+  fs.appendFileSync(a4,JSON.stringify({s,first:J.first.map(v=>v?v[0]:null),q1,q2,own,why,back:[back.length,back[back.length>>1]??null,back[Math.floor(back.length*.9)]??null],gone,use:[-1000,0,1000,1500,1800,1900,2026].map(y=>J.count.reduce((t,c)=>t+c[at(y)*3],0)),die:J.lost.reduce((x,y)=>x+y,0)})+'\n')}
+}else{
+ const L=f=>fs.readFileSync(f,'utf8').trim().split('\n').map(x=>{const r=JSON.parse(x);r.gone=r.gone.filter(v=>v[3]!==13);return r}),A=L(a3),q=(a,p)=>{const s=[...a].sort((x,y)=>x-y);return s[Math.min(s.length-1,Math.floor(s.length*p))]},no=v=>v??4000,off=(s,r)=>{const a=2076-Math.min(s,2070),b=2076-Math.min(r,2070);return Math.max(a/b,b/a)};
+ const row=T.KEYS.map((k,i)=>{const a=A.map(r=>no(r.first[i]));return[k,T.NODES[k].year,q(a,.5),q(a,.05),q(a,.95)]}),R=Object.fromEntries(row.map(r=>[r[0],r])),st=S=>{const e=S.map(k=>off(R[k][2],R[k][1])).sort((x,y)=>x-y);let ok=0,n=0;for(const a of S)for(const b of S)if(R[a][1]<R[b][1]){n++;ok+=R[a][2]<R[b][2]}return{n:S.length,mid:+e[e.length>>1].toFixed(2),two:e.filter(v=>v<=2).length,order:Math.round(100*ok/n),in90:S.filter(k=>R[k][1]>=R[k][3]&&R[k][1]<=R[k][4]).length}};
+ // 只看真實年份差兩百年以上的，先後對不對；整體都偏早或偏晚也看得出來
+ const seed=A.map(r=>{let t=0,n=0;for(const k of[...CAL,...HELD]){t+=Math.log(off(no(r.first[T.KI[k]]),T.NODES[k].year));n++}return[+(t/n).toFixed(4),r.s]}).sort((x,y)=>x[0]-y[0]);
+ const gap=A.flatMap(r=>r.gone.map(v=>[T.KEYS[v[0]],v[1],v[2],v[3]])),mean=f=>+(A.reduce((t,r)=>t+f(r),0)/A.length).toFixed(1),lw=T.KI.laws,brief=A=>({n:A.length,why:A.reduce((o,r)=>{for(const k in r.why)o[k]=+((o[k]||0)+r.why[k]/A.length).toFixed(1);return o},{}),gone:+(A.reduce((t,r)=>t+r.gone.length,0)/A.length).toFixed(2),use:A[0].use.map((_,i)=>Math.round(A.reduce((t,r)=>t+r.use[i],0)/A.length)),key:Object.fromEntries(['iron','print','laws','steam','electric','net'].map(k=>[k,q(A.map(r=>no(r.first[T.KI[k]])),.5)]))});
+ const O={n:A.length,row,cal:st(CAL),held:st(HELD),multi:{mean:mean(r=>r.own.reduce((x,y)=>x+y,0)/r.own.filter(v=>v).length),two:Math.round(100*A.reduce((t,r)=>t+r.own.filter(v=>v>1).length/r.own.filter(v=>v).length,0)/A.length)},laws:[q(A.filter(r=>r.first[lw]!==null).map(r=>r.q1[lw]-r.first[lw]),.5),q(A.filter(r=>r.first[lw]!==null).map(r=>r.q2[lw]-r.first[lw]),.5)],back:[q(A.map(r=>r.back[1]),.5),q(A.map(r=>r.back[2]),.5)],gap:{n:gap.length,seeds:A.filter(r=>r.gone.length).length,who:gap.reduce((o,v)=>(o[v[0]]=(o[v[0]]||0)+1,o),{}),mid:q(gap.filter(v=>v[2]!==null).map(v=>v[2]-v[1]),.5)??null,never:gap.filter(v=>v[2]===null).length,why:gap.reduce((o,v)=>(o[v[3]]=(o[v[3]]||0)+1,o),{})},base:brief(A),ctrl:{}};
+ for(const p of process.argv.slice(5)){const[k,f]=p.split('=');O.ctrl[k]=brief(L(f))}
+ fs.writeFileSync(a2,JSON.stringify(O));console.log(row.map(r=>r.join(' ')).join('\n'));console.log({...O,row:0});console.log('最像的種子',seed.slice(0,8).map(v=>v.join(':')).join(' '))}
