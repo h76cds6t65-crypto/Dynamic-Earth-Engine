@@ -57,6 +57,9 @@ def check(chromium, frames=None, screenshot=None):
                 page.wait_for_function("()=>document.querySelector('#map').viewBox.baseVal.width<500")
                 ui('home').click()
             result={'chromium':browser.version,'synthetic':'PASS','private_views':0}
+            ui('plots').locator('summary').click()
+            page.wait_for_function("()=>document.querySelector('#map').classList.contains('showPlots')")
+            assert page.locator('#map .plotOutline').count()==2
             if frames:
                 for name,count in [('L1-397',25),('L1-423',25),('L2-397',100),
                                    ('L2-423',100),('visible-397',3),('visible-423',3)]:
@@ -68,6 +71,17 @@ def check(chromium, frames=None, screenshot=None):
                     assert page.locator('#map g').evaluate_all('(a)=>a.map(g=>+g.dataset.id)')==[c['id'] for c in data['cells']]
                     assert ui('flows').locator('li').count()==(1 if count==3 else 2)
                     assert page.evaluate('()=>localStorage.length+sessionStorage.length')==0
+                    if count==3:
+                        assert all('範圍不足' in ui(p).inner_text() for p in ('plotA','plotB'))
+                    else:
+                        depth={c['id']:c['depth_m'] for c in data['cells']}
+                        for i,p in enumerate(('plotA','plotB')):
+                            if count==25:
+                                expected=.75*depth[10+i]+.25*depth[11+i]
+                            else:
+                                expected=sum(w*depth[10*y+2*i+x] for y in (4,5)
+                                             for x,w in enumerate((.125,.25,.125)))
+                            assert abs(float(ui(p).inner_text().split()[-2])-expected)<=.000050001
                     if name.startswith('L2'):
                         page.locator('[data-id="71"]').click()
                         assert ('流向 72' if name.endswith('397') else '來自 72') in ui('flows').inner_text()
@@ -85,6 +99,8 @@ def check(chromium, frames=None, screenshot=None):
                     assert '397 ms' in ui('steps').inner_text()
                     assert cells.evaluate_all('(a)=>a.map(g=>+g.dataset.id)')==ids
                     assert ui('flows').locator('li').count()==len(ids)-1
+                    assert ('範圍不足' in ui('plotA').inner_text())==(len(ids)==1)
+                    assert '範圍不足' in ui('plotB').inner_text()
                     if len(ids)==2:
                         cells.nth(1).click()
                         assert ui('title').inner_text().endswith('11')

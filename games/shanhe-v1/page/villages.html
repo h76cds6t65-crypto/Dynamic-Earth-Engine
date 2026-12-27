@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>兩村一河 · 山河與人</title>
+<style>
+:root{--ink:#173f3e;--quiet:#526b62;--line:#c7cfbf;--paper:#f6f3e9;--seal:#ac4328;--blue:#217982}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums;margin:0 auto;width:min(94%,1220px);padding:0 0 26px}
+header,.bar,.intro,.line,.choice,.tools,.legend,footer,.control,.timer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.intro,.line,.bar,footer{justify-content:space-between}header{padding:17px 0;border-bottom:1px solid #a9b7aa}nav{gap:28px}
+a{color:var(--ink);text-underline-offset:4px}header a{text-decoration:none}a:hover{text-decoration:underline}.brand,h1,h2,strong{font-family:"Noto Serif CJK TC","PMingLiU",serif;font-weight:700}.brand{font-size:20px;letter-spacing:.15em}.brand i{font-style:normal;letter-spacing:0;background:var(--seal);color:white;padding:3px 7px;margin-right:10px}
+h1,h2,p,figure{margin:0}h1{letter-spacing:.09em;font-size:40px;line-height:1.2}h2{font-size:23px}small,.small,footer,.legend{font-size:14px;color:var(--quiet)}.intro{margin:20px 0}.intro p{color:var(--quiet);margin-top:5px}
+button{cursor:pointer;min-height:36px;font:inherit;font-size:15px;color:inherit;background:#fffcf4;border:1px solid #a4b4a6;border-radius:5px;padding:6px 13px}
+button:hover{background:#e9ece1}button:disabled{opacity:.5;cursor:default}button[aria-pressed=true],#play{color:white;border-color:var(--ink);background:var(--ink)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--seal);outline-offset:3px}
+.choice{gap:0}.choice :first-child{border-radius:5px 0 0 5px}.choice :last-child{border-radius:0 5px 5px 0;margin-left:-1px}.tools{gap:24px}
+.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(358px,1fr);gap:22px;align-items:stretch}
+figure,aside{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fffdf6}
+figcaption,.legend{padding:12px 18px}.legend{gap:16px;border-top:1px solid var(--line)}.legend i{display:inline-block;width:14px;height:11px;border:1px solid #6c755742;margin-right:6px}.legend span:last-child{margin-left:auto}
+#reachMap{width:100%;display:block;background:#e9e8cd}svg text{font-family:"Noto Sans CJK TC",sans-serif}#reachMap .label{fill:#193f3b;font-size:19px;font-weight:700}
+figure{display:flex;flex-direction:column}.note{flex:1;padding:12px 18px;border-top:1px solid var(--line);font-size:15px;min-height:68px;background:#f9f7ee}
+aside{padding:14px 22px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:right;padding:6px 0;border-bottom:1px solid #e4e6d9}th{font-weight:500}th:first-child,td:first-child{text-align:left;color:var(--quiet)}thead th{border-color:var(--line);font-weight:700}tr.total td{font-size:19px;font-weight:700}tr:last-child td,tr:last-child th{border-bottom:0}.down{color:var(--seal);font-weight:650}
+.home{padding:12px 14px;background:#f3ead7;border-radius:6px}.home strong{font-size:19px}.home p{font-size:15px;margin-top:5px}
+.timeline{padding:14px 4px 8px}.timer{gap:7px}#when{color:var(--seal);font:700 24px "Noto Serif CJK TC",serif;min-width:165px}#play{min-width:78px}#track{position:relative;margin:12px 0 0}#chart{display:block;width:100%;height:62px}input{width:100%;accent-color:var(--seal);margin:0;cursor:pointer}#seek{display:block;height:18px}#seasons{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;color:var(--quiet);font-size:14px;margin-top:3px}#seasons span+span{border-left:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding-top:12px;margin-top:7px}details{max-width:760px}summary{cursor:pointer;color:var(--ink)}details p{margin:7px 0}
+@media(max-height:900px) and (min-width:971px){
+body{width:min(94%,1140px)}header{padding:10px 0}.intro{margin:14px 0}h1{font-size:34px}td,th{padding:4px 0}.timeline{padding-top:10px}#track{margin-top:6px}#chart{height:50px}.note{min-height:60px}aside{gap:5px}.legend,figcaption{padding:8px 15px}
+}
+@media(max-height:800px) and (min-width:971px){
+body{width:min(95%,1080px)}.intro{margin:10px 0}.intro p{margin:0;font-size:14px}
+aside{padding:9px 18px}.home{padding:7px 12px}.home p{margin-top:2px}td,th{padding:3px 0}
+#chart{height:40px}.legend,figcaption{padding:6px 15px}.note{padding:9px 15px}.timeline{padding-top:8px}
+}
+@media(max-width:970px){.layout{grid-template-columns:1fr}.intro{gap:16px}aside{gap:14px}.tools{gap:10px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+<header><div class="brand"><i>川</i>山河與人</div><nav><small>合成試驗 · 觀察者</small><a href="river.html">河谷水情簿</a><a href="human.html">進入《河谷一年》 ↗</a></nav></header>
+<section class="intro">
+  <div><h1>兩村一河</h1><p>沿著一條河，看一場洪水怎樣影響兩村和沈家的飯桌。</p></div>
+  <div class="tools">
+    <div class="control"><span>河況</span><div class="choice" role="group" aria-label="河況"><button id="dry">無洪水</button><button id="wet">有洪水</button></div></div>
+    <div class="control"><span>旱季上游取水上限</span><div class="choice" role="group" aria-label="旱季上游取水上限"><button id="g40">40 份</button><button id="g30">30 份</button></div></div>
+  </div>
+</section>
+<main class="layout">
+<figure>
+<figcaption class="line"><h2 id="period">雨季</h2><span id="river"></span></figcaption>
+<svg id="reachMap" viewBox="0 0 720 325" role="img" aria-labelledby="mapTitle mapText">
+<title id="mapTitle">上游 A 村和下游 B 村農田</title><desc id="mapText"></desc>
+<defs>
+ <pattern id="rice" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#cfbd72"/><path d="M0 0H20V20H0Z" stroke="#ede1a2" stroke-width="2" fill="none"/><path d="M6 8l4 5 4-5M10 13V5" fill="none" stroke="#8f883f" stroke-width="1.4"/></pattern>
+ <pattern id="flood" width="27" height="12" patternUnits="userSpaceOnUse"><rect width="27" height="12" fill="#63b8c2"/><path d="M2 5q6 -3 12 0t12 0" fill="none" stroke="#ecf8ec"/></pattern>
+ <pattern id="land" width="43" height="37" patternUnits="userSpaceOnUse"><path d="M10 22l1 3 3-4M32 7l2 4 1-5" fill="none" stroke="#c4be87" stroke-width="1.1"/></pattern>
+ <g id="tree"><path d="M0 4v10" stroke="#716039" stroke-width="3"/><circle cy="-2" r="10" fill="#60825d"/><circle cx="-3" cy="-6" r="7" fill="#83a472"/></g>
+ <g id="house"><path fill="#ffefd1" stroke="#a78d69" d="M-17 0h34v19h-34z"/><path fill="#6b4a32" d="M-5 7H4V19H-5Z"/><path fill="#a75537" stroke="#893f28" d="M-25 1l10-12h29L25 1Z"/><path d="M-22 -2L22 -2" stroke="#e8a178" stroke-width="2"/></g>
+ <g id="hamlet"><use href="#tree" x="-42" y="5"/><use href="#house" x="-12" y="-6"/><use href="#house" x="24" y="6"/><use href="#tree" x="50" y="-2"/></g>
+</defs>
+<rect width="720" height="325" fill="#e9e8cd"/><rect width="720" height="325" fill="url(#land)"/>
+<path d="M0 41L75 0l45 17 42-16 38 18 48-20 90 42 65-35 37 13 61-21 42 20 48-16 52 29 77-29V76H0" fill="#c6d4ae"/>
+<path d="M0 53l100-26 40 9 22-7 58 11 74-16 47 27 80-27 50 20 65-18 77 14 45-15 62 24v48H0" fill="#96af87"/>
+<path d="M-5 54Q120 15 256 47T502 50T725 49V117H-5Z" fill="#528d8f"/>
+<path d="M-5 65Q120 26 256 58T502 61T725 60V107H-5Z" fill="#448689"/>
+<g stroke="#b9e2dc" fill="none" stroke-width="2"><path d="M10 75q60-24 120-15m109 26q62 13 126 9m111-18q36-13 104-15m29 17q48-7 93 0M232 58l30 6-10-9m10 9-12 5M630 67h35l-8-7m8 7-8 7"/></g>
+<text x="36" y="96" fill="#fff9df" font-size="20" font-weight="600">上游</text><text x="659" y="103" fill="#fff9df" font-size="20" font-weight="600">下游</text>
+<g stroke="#bca676" stroke-width="7" stroke-linecap="round" fill="none"><path d="M0 291L247 283 340 271 399 285 575 266 725 274M345 270L366 115"/></g>
+<g fill="url(#rice)" stroke="#877a45" stroke-width="2"><rect id="fieldA" x="84" y="176" width="200" height="80"/><rect id="fieldB" x="438" y="136" width="220" height="80"/></g>
+<rect id="water" x="0" y="116" width="720" height="0" fill="url(#flood)" opacity=".58"/>
+<path id="edge" stroke="#237883" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<path d="M0 116H720" stroke="#225c5d" stroke-width="2"/>
+<g fill="none" stroke="#284c3a" stroke-width="1.6"><rect x="84" y="176" width="200" height="80"/><rect x="438" y="136" width="220" height="80"/></g>
+<g transform="translate(184 216)"><rect x="-94" y="-18" width="188" height="36" rx="4" fill="#fffcf1"/><text class="label" id="aLabel" text-anchor="middle" y="7"/></g>
+<g transform="translate(548 176)"><rect x="-94" y="-18" width="188" height="36" rx="4" fill="#fffcf1"/><text class="label" id="bLabel" text-anchor="middle" y="7"/></g>
+<g transform="translate(362 86) rotate(4)"><rect x="-11" y="-46" width="22" height="87" fill="#d9b886" stroke="#896b43" stroke-width="2"/><path d="M-10 -34h20m-20 11h20m-20 11h20m-20 11h20m-20 11h20m-20 11h20m-20 11h20" stroke="#926f48" stroke-width="2"/></g>
+<use href="#hamlet" x="113" y="286"/><use href="#hamlet" x="496" y="281"/><use href="#tree" x="693" y="291"/><use href="#tree" x="318" y="296"/>
+<g class="label"><text x="190" y="302">A 村 · 沈家</text><text x="575" y="297">B 村</text></g>
+</svg>
+<div class="legend"><span><i style="background:#cfbd72"></i>農田</span><span><i style="background:#63b8c2"></i>本旬最大淹水範圍</span><span id="bank"></span></div>
+<p id="note" class="note" aria-live="polite"></p>
+</figure>
+<aside>
+<div class="line"><h2>兩村糧簿</h2><small>本旬結算 · 遊戲糧食單位</small></div>
+<table><thead><tr><th scope="col">村倉</th><th scope="col">上游 A 村</th><th scope="col">下游 B 村</th></tr></thead><tbody id="ledger"></tbody></table>
+<div class="home"><div class="line"><strong>沈家飯桌</strong><span id="meal"></span></div><p id="family"></p></div>
+</aside>
+</main>
+<section class="timeline" aria-label="三季時間軸">
+<div class="bar"><div class="timer"><span id="when"></span><button id="prev">上一旬</button><button id="play">播放</button><button id="next">下一旬</button></div><small>柱高表示來水量 · 紅點表示有田地淹水 · 可用左右鍵</small></div>
+<div id="track"><svg id="chart" viewBox="0 0 1080 62" preserveAspectRatio="none" aria-hidden="true"></svg>
+<input id="seek" aria-label="選擇旬次" type="range" min="1" max="36" value="19"></div>
+<div id="seasons"><span>旱季　1–12</span><span>雨季　13–24</span><span>涼季　25–36</span></div>
+</section>
+<footer><details><summary>這些數字怎麼來的？</summary><p>這是公開合成案例的離線重播。每旬十天，兩村共用來水。旱季改上游閘門會切換整條歷史。雨季水勢由同一組逐日漫岸距離決定。關掉洪水只取消漫岸，兩村可用的灌溉來水保持不變。</p><p>每塊田依淹水面積和天數扣當旬新收，沈家另計。村倉期末量還受吃飯和耗損影響。缺糧是未能供應的份數。圖為示意，村莊不計直接洪損。這裡沒有把 I73 的一秒換算成一年。</p></details><span>合成河谷 · 36 旬 · 不更動遊戲存檔</span></footer>
+<script src="villages-data.js"></script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const runs=Object.fromEntries(Object.entries(villagesData.runs).map(([k,rows])=>[k,rows.map(row=>Object.fromEntries(villagesData.columns.map((c,i)=>[c,row[i]])))]));
+let flood=1,gate=40,t=19,timer=null;
+const stat=[['take','灌溉取水（份）'],['peak','最多淹水（m²）'],['wet_days','有田淹水（天）'],['area_days','累計淹水（m²·天）'],['gross','原可收糧'],['loss','洪損'],['net','實收'],['store','期末存糧'],['short','缺糧']];
+function render(){
+ const rows=runs[flood+'-'+gate],r=rows[t-1],base=runs['0-'+gate][t-1];
+ const season=['旱季','雨季','涼季'][Math.floor((t-1)/12)];
+ el('when').textContent=season+' · 第 '+t+' 旬';
+ el('period').textContent='第 '+t+' 旬 · '+(r.reach?'河水漫岸':'河水在岸內');
+ el('river').textContent='本旬來水 '+r.flow+' 份';
+ el('bank').textContent='最遠漫岸 '+r.reach+' 公尺';
+ el('water').setAttribute('height',r.reach*2);
+ el('edge').setAttribute('d',r.reach?'M0 '+(116+2*r.reach)+'h720':'');
+ for(const [v,id] of [['A','aLabel'],['B','bLabel']]){
+   const area=villagesData.plots[v].slice(1).reduce((a,b)=>a*b);
+   el(id).textContent=v+' 田 · 最多淹 '+Math.round(r[v+'_peak']*100/area)+'%';
+ }
+ el('mapText').textContent=el('aLabel').textContent+'，'+el('bLabel').textContent+'。'+el('bank').textContent;
+ el('ledger').replaceChildren();
+ for(const [key,label] of stat){
+   const tr=document.createElement('tr'),th=document.createElement('th');
+   th.scope='row'; th.textContent=label; tr.append(th);
+   if(key==='store')tr.className='total';
+   for(const v of ['A','B']){
+     const n=r[v+'_'+key],td=document.createElement('td');
+     td.id=v+'_'+key;td.textContent=n.toLocaleString('zh-TW');
+     if(n && ['loss','short'].includes(key))td.className='down';
+     tr.append(td);
+   }
+   el('ledger').append(tr);
+ }
+ el('meal').textContent='吃到 '+r.shen_ate+' / '+r.shen_need+' 份';
+ el('family').textContent='收成 '+r.shen_net+' 份，洪損 '+r.shen_loss+' 份。吃飯後還有 '+r.shen_store+' 份糧。';
+ const diff=v=>{let d=r[v+'_store']-base[v+'_store'];return d===0?'相同':(d>0?'多 ':'少 ')+Math.abs(d)+' 份'};
+ el('note').textContent=(!flood?'對照組保留相同來水，沒有漫岸。切換「有洪水」可比較同一旬的糧倉。':
+   (r.A_loss+r.B_loss>0?'這一旬，兩村村倉合計損失 '+(r.A_loss+r.B_loss)+' 份新糧。':'本旬兩村村倉沒有新增洪損。')+
+   '與無洪水的同一旬相比，A 村存糧'+diff('A')+'，B 村'+diff('B')+'。');
+ for(const [id,on] of [['wet',flood],['dry',!flood],['g40',gate===40],['g30',gate===30]])el(id).setAttribute('aria-pressed',String(Boolean(on)));
+ el('prev').disabled=t===1;el('next').disabled=t===36;
+ el('seek').value=t;el('seek').setAttribute('aria-valuetext',el('when').textContent);
+ el('chart').innerHTML=rows.map((z,i)=>{
+   const h=z.flow/3;
+   return '<rect x="'+(i*30+4)+'" y="'+(61-h)+'" width="22" height="'+h+'" rx="2" fill="'+(i+1===t?'#a64328':'#80a9a1')+'"/>'+
+   (z.A_peak+z.B_peak?'<circle cx="'+(i*30+15)+'" cy="6" r="4" fill="#a64328"/>':'');
+ }).join('');
+}
+function stop(){clearInterval(timer);timer=null;el('play').textContent='播放'}
+function go(n){stop();t=Math.min(36,Math.max(1,n));render()}
+el('wet').onclick=()=>{flood=1;go(t)};el('dry').onclick=()=>{flood=0;go(t)};
+el('g40').onclick=()=>{gate=40;go(t)};el('g30').onclick=()=>{gate=30;go(t)};
+el('seek').oninput=e=>go(Number(e.target.value));
+el('chart').style.cursor='pointer';
+el('chart').onclick=e=>{const b=el('chart').getBoundingClientRect();go(1+Math.floor((e.clientX-b.left)*36/b.width))};
+el('prev').onclick=()=>go(t-1);el('next').onclick=()=>go(t+1);
+el('play').onclick=()=>{
+ if(timer)return stop();
+ if(t===36)go(1);
+ el('play').textContent='暫停';
+ timer=setInterval(()=>{t++;render();if(t===36)stop()},1200);
+};
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape')stop();
+ if(e.target===el('seek')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(t+(e.key==='ArrowLeft'?-1:1))}
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+render();
+</script>
+</html>
