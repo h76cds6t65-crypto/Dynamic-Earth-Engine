@@ -1,17 +1,17 @@
 # 工程現況｜2026-12-27
 
-**M1-I73 · NOT_ADMITTED**。五項殘差為零與跨解析度泥沙收斂分別驗收。水情頁為離線唯讀候選。
+**M1-I73 · NOT_ADMITTED**。五項殘差為零與跨解析度泥沙收斂分別驗收。電腦版支援唯讀觀測與獨立的兩村洪水對照。
 
 ## 核實位置
 
 | 對象 | 版本或證據 |
 | --- | --- |
-| dev/m1-i73 | [766b6ad8e679efb2703db51317c975de5cd2e1dc](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/766b6ad8e679efb2703db51317c975de5cd2e1dc) |
-| dev/shanhe-v1 | [2dcae30531bf13cb0f8dc7cbf691f440e635b07c](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/2dcae30531bf13cb0f8dc7cbf691f440e635b07c/games/shanhe-v1) |
+| dev/m1-i73 | [58cd1d4cb02ab18dac73bafadf4c40919918382a](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/58cd1d4cb02ab18dac73bafadf4c40919918382a) |
+| dev/shanhe-v1 | [a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501/games/shanhe-v1) |
 | Sea 生產與恢復工具 | [5d91c5e7](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md)，保留原模型及基底 |
-| 前一份交接 | [2c95bb31](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/2c95bb31f91da99bc13a444d01aca14cdaf494ff) |
+| 前一份交接 | [14f65392](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/14f6539213437ecc38a4f2bf47ece83566216c76) |
 
-已核對 v0.11 原包和 170 項內部雜湊、I33／I62／I65 恢復依賴、原始 23 件 Sea 封存、六座資料庫與既有外部重播範圍。預設最新 Release 排序不能取代逐版索引。原保存庫未覆寫。
+沿用先前已核對的 v0.11 原包和 170 項內部雜湊、I33／I62／I65 恢復依賴、原始 23 件 Sea 封存、六座資料庫與既有外部重播範圍。預設最新 Release 排序不能取代逐版索引。原保存庫未覆寫。
 
 | 世界 | 當前本機 ms | 當前列數 | 原 Dots 重播 ms | 移動海域回流 |
 | --- | ---: | ---: | ---: | --- |
@@ -24,18 +24,23 @@ L4、A1 各在新工作副本從原點重推前綴再延伸，依序執行。全
 
 ## 物理與驗收
 
-- [共同區域比較](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/766b6ad8e679efb2703db51317c975de5cd2e1dc/integration/i73/sea_compare_results.json)在 3 m² 固定內部區域測得固體淨流入 64.363412、145.824550、250.661181 kg。L1–L2 絕對差 81.461138 kg，L2–L4 絕對差 104.836632 kg。後者為 L4 的 41.82404%，嚴格縮小 FAIL。A1 另列 214.983949 kg。
+- [共同區域比較](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/sea_compare_results.json)在 3 m² 固定內部區域測得固體淨流入 64.363412、145.824550、250.661181 kg。L1–L2 絕對差 81.461138 kg，L2–L4 絕對差 104.836632 kg。後者為 L4 的 41.82404%，嚴格縮小 FAIL。A1 另列 214.983949 kg。
 - 原指定水位 I60 篩查的 6.044779016883456% 及嚴格縮小只適用舊配置。自由海域尚缺適用配置的完整正式驗收，原門檻為三解析度、相同物理支撐、完整一秒、泥沙差距不超過 10% 且嚴格縮小。不得移植舊成績。保留起點 50 ng 水量、250 ng 活動層與底層反向差異。
-- [一秒診斷](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/766b6ad8e679efb2703db51317c975de5cd2e1dc/integration/i73/SEA_ONE_SECOND.md)及[後續對照](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/766b6ad8e679efb2703db51317c975de5cd2e1dc/integration/i73/SEA_DRAG.md)核對 21,000 格步。第一步總水量和動量積分相同，北側非零流量集中在 1/1、2/4、4/16 格。第二步只統一摩擦因子仍保留超過 99.99998% 的四邊水量差。水深和單寬流量共同平均才大幅改變差異。僅限單步敏感度，不證明整秒原因。
-- A1 真實重映射 19 次、細化 23 個父格、釋放 0，終點 186 格。待驗粗化後演化、斷開、全能量、完整動態 AMR、E002–006、E013–018、M0、LC07、全球幾何、視角與鏡頭、獨立驗證及正式批准。
-- 引擎定向測試 28 項 PASS。單次運算耗時見[原始摘要](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/766b6ad8e679efb2703db51317c975de5cd2e1dc/integration/i73/sea_one_second_results.json)。未作正式效能前後比較，不能推估全球一年速度。
+- [一秒診斷](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/SEA_ONE_SECOND.md)及[後續對照](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/SEA_DRAG.md)核對 21,000 格步。第一步總水量和動量積分相同，北側非零流量集中在 1/1、2/4、4/16 格。第二步只統一摩擦因子仍保留超過 99.99998% 的四邊水量差。水深和單寬流量共同平均才大幅改變差異。僅限單步敏感度，不證明整秒原因。
+- [近面試驗](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/SEA_NEARFACE.md)用粗格本身的支付與四分區重建單步水流。全秒跨面水量絕對誤差從 7.263237 降至 7.178283 m³，懸浮泥沙由 206.116637 降至 205.957126 kg。加入泥沙記憶反而增至 211.601071 kg。[原生來源對照](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/SEA_DONOR.md)在 125,000 格步核對收支，M268 的 20,806 筆原生需求吻合，但四分區重建的侵蝕與沉降未共同改善。近面修正第二輪停止，沒有調係數或寫回。
+- [A1 粗化與隔離對照](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/SEA_RELEASE.md)核對 1,000 個時間窗。原 A1 重映射 19 次、細化 23 個父格、釋放 0，終點 186 格。6,736 次請求都有精確水量差。共同粗化函式已能提早拒絕這種有損合併，逐次決策與原收據相同。預排的 SeaCoast 小例由 25 → 53 → 46 格，50 ms 內共 100 微步、596 次粗細通量校正，重開重播與五項殘差通過。未把測例當作 A1 自動粗化。
+- [海域斷開](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/SEA_DISCONNECT.md)另以高度分層算法核對 1,020 個狀態、127,819 格次。第 78 ms 的混合海岸拒絕強制合併。985.5 ms 起有 20 次子格退出海域，均仍有水。原生末 15 ms 的 30 個微步重算後狀態與收據相符。只驗本配置的幾何分類。
+- 引擎定向測試共 56 項 PASS。[局部效能](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/sea_release_bench.json)每版冷暖各 6 次。第 900 ms 的單批 15 筆粗化候選，預熱後 p50 從 24.148 降至 20.026 ms。全球年度速度無法估算。全能量、動態 AMR 完整閉環、E002–006、E013–018、M0、LC07、全球幾何、視角與鏡頭、獨立驗證及正式批准仍待辦。
 
 ## 《山河與人》
 
-[地圖與水情測試](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/2dcae30531bf13cb0f8dc7cbf691f440e635b07c/games/shanhe-v1/audit/RIVER.md) · [初版審查](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/2dcae30531bf13cb0f8dc7cbf691f440e635b07c/games/shanhe-v1/REVIEW.md) · [存檔修復](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/2dcae30531bf13cb0f8dc7cbf691f440e635b07c/games/shanhe-v1/audit/STORAGE.md)
+[地圖與水情測試](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501/games/shanhe-v1/audit/RIVER.md) · [初版審查](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501/games/shanhe-v1/REVIEW.md) · [存檔修復](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501/games/shanhe-v1/audit/STORAGE.md)
 
 原包七卷與內部清冊核對通過。完整地圖只在私人副本測試。二維縮放、拖曳、行政區點選與水情按鈕通過。SwiftShader 桌面端操作逾時，實體 GPU 和完整 3D 畫質 NOT_RUN。未單獨核實 Opus 來源。手機暫緩。
 
-公開 415 檔以 git 物件核對。25 個 Python 模組共 668 通過、1 跳過，存檔 7/7，241 筆重開與重送去重通過。水情頁通過 8 份真實資料投影、10 份異常拒絕案例。L2 第 46 面流向反轉與收據相符。L1 居民的第 397 ms 觀測於 423 ms 收到鄰格消息。角色授權與送達時間為合成案例。重新限閱或按 Esc 可清除舊畫面，無法撤回既有檔案。原型歷史預載、線上身分驗證、雙村結算和正式世界寫入均未接入。
+公開遊戲目錄 421 個檔案逐一比對 Git 物件。前版 Python 668 通過、1 跳過，本輪定向 43 項和儲存 7 項通過，241 筆重開與重送後仍為 241 筆。Chromium 131 驗證四種桌面尺寸，四種合成歷史共 144 次畫面回讀與程式結果相符。
+
+- [兩村一河](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501/games/shanhe-v1/audit/VILLAGES.md)重用原型的耕作、移糧、用糧與守恆檢查。第 19 旬上游旱季限額 40 時，有洪水組的 B 村當旬收成從 132 降至 0，期末庫存從 203 降至 0，當旬少供 60 份。沈家從庫存吃到 3 份。灌溉供給及逐日漫岸距離為合成試驗，畫面僅供觀察。
+- 水情簿通過 8 份真實引擎投影和 10 項拒絕案例。L1、L2 在 397 和 423 ms 的已提交水深可依面積投影到兩塊 1 m² 試驗田。只用單一觀測，覆蓋不全就不算。L1 居民須等第 11 格消息到達才看得到甲田結果，重新限閱清除。角色和傳遞延遲為合成設定。未接入連線授權、真實農業年度、正式命令或共同世界寫入。
 
 [下一輪操作](WORK_IN_PROGRESS.md) · [版本與歷史索引](LATEST.json) · [公開政策](docs/UNIFIED_ENGINE_POLICY.md)

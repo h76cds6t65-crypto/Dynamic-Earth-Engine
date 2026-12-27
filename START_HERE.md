@@ -1,8 +1,8 @@
-# I73 Sea｜六個世界各完成一秒，M1 尚未准入
+# I73 Sea｜海域連通、粗化與電腦版兩村一河
 
 2026-12-27 · **NOT_ADMITTED** · [完整進度](CURRENT.md) · [下一輪](WORK_IN_PROGRESS.md) · [機器可讀交接](LATEST.json) · [公開政策](docs/UNIFIED_ENGINE_POLICY.md)
 
-這一秒已足以看出差距。固定海域的泥沙收支能對上，但網格加密後，差距由 81.46 kg 擴大到 104.84 kg。先處理粗格邊界附近的水深與流量分布。保留早期控制試驗及全部失敗證據。
+A1 已核實 20 次仍有水的子格退出海域。原 A1 沒有可安全合併的父格，另用隔離試驗驗過合併後的水、泥沙和碳交換。固定區泥沙差距仍由 81.46 kg 擴大到 104.84 kg。停止重複單步近面修正，下一步查共同核心的能量收支。
 
 ## 接續提示詞
 
@@ -12,8 +12,8 @@
 
 ## 從哪裡繼續
 
-- [引擎 766b6ad8](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/766b6ad8e679efb2703db51317c975de5cd2e1dc) 已核對 [一秒世界](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/766b6ad8e679efb2703db51317c975de5cd2e1dc/integration/i73/SEA_ONE_SECOND.md)和[第 10 區塊摩擦與面通量](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/766b6ad8e679efb2703db51317c975de5cd2e1dc/integration/i73/SEA_DRAG.md)。新的 L4、A1 一秒增量已讀回及本機還原。原 Dots 重播只覆蓋 L4 672 ms、A1 816 ms，新增區段待異環境重播。
-- [遊戲 2dcae305](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/2dcae30531bf13cb0f8dc7cbf691f440e635b07c/games/shanhe-v1) 可下載[電腦版分支 ZIP](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/archive/2dcae30531bf13cb0f8dc7cbf691f440e635b07c.zip)。解壓後在 games/shanhe-v1/page 開啟 [human.html](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/2dcae30531bf13cb0f8dc7cbf691f440e635b07c/games/shanhe-v1/page/human.html) 玩《河谷一年》，或開啟 [river.html](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/2dcae30531bf13cb0f8dc7cbf691f440e635b07c/games/shanhe-v1/page/river.html) 查看合成水情。[測試紀錄](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/2dcae30531bf13cb0f8dc7cbf691f440e635b07c/games/shanhe-v1/audit/RIVER.md)分開列出公開範例、隔離引擎資料與私人地圖。完整地圖不公開。
-- [前一份交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/2c95bb31f91da99bc13a444d01aca14cdaf494ff)、[Sea 基線](docs/history/I73-SEA.md)、[Front 歷史](docs/history/I73-FRONT.md)、[預排 AMR](docs/history/I73-AMR.md)、[原均勻格](docs/history/I73.md)、[更早歷史](docs/history/pre-I73/)及[部署與地形接口](docs/DEPLOYMENT_AND_TERRAIN.md)保留原有適用範圍。
+- [引擎 58cd1d4c](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/58cd1d4cb02ab18dac73bafadf4c40919918382a) 的[一秒結果](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/SEA_ONE_SECOND.md)、[近面重建](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/SEA_NEARFACE.md)、[供體濃度](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/SEA_DONOR.md)、[安全粗化](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/SEA_RELEASE.md)與[海域斷開](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/58cd1d4cb02ab18dac73bafadf4c40919918382a/integration/i73/SEA_DISCONNECT.md)均保留重現方法。L4、A1 的一秒增量已讀回及本機還原。原 Dots 重播只覆蓋 L4 672 ms、A1 816 ms，新增區段待異環境重播。
+- [遊戲 a27b3f6d](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501/games/shanhe-v1) 可下載[電腦版 ZIP](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/archive/a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501.zip)。完整解壓後到 games/shanhe-v1/page。開啟 [human.html](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501/games/shanhe-v1/page/human.html) 玩《河谷一年》，或開啟 [villages.html](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501/games/shanhe-v1/page/villages.html) 在第 19 旬切換洪水，比較兩村和沈家的存糧。保留同目錄的 villages-data.js。[兩村一河](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501/games/shanhe-v1/audit/VILLAGES.md)使用合成歷史。[river.html](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501/games/shanhe-v1/page/river.html) 預設合成水情，另支援[獲准的唯讀觀測](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/a27b3f6d6172cc3ed1f7e23a8b4dc04f2c51c501/games/shanhe-v1/audit/RIVER.md)。完整地圖與實際世界資料均未隨附。
+- [前一份交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/14f6539213437ecc38a4f2bf47ece83566216c76)、[Sea 基線](docs/history/I73-SEA.md)、[Front 歷史](docs/history/I73-FRONT.md)、[預排 AMR](docs/history/I73-AMR.md)、[原均勻格](docs/history/I73.md)、[更早歷史](docs/history/pre-I73/)及[部署與地形接口](docs/DEPLOYMENT_AND_TERRAIN.md)保留原有適用範圍。
 
 適用原創部分使用 [MITNC-1.0](LICENSE)。保留[授權紀錄](docs/LICENSE_MIGRATION.md)及[第三方清冊](THIRD_PARTY_NOTICES.md)。本提示詞仍然有效，可以繼續使用。
