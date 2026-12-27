@@ -28,7 +28,7 @@ g[role]{cursor:pointer}rect{stroke:#fff9e8;stroke-opacity:.6;stroke-width:1}g[ar
 <script>
 'use strict';
 const $=id=>document.getElementById(id), map=$('map');
-let view, selected, zoom=1, dx=0, dy=0, drag, moved=false, ticket=0;
+let view, selected, zoom=1, dx=0, dy=0, drag, moved=false, ticket=0, loading=false;
 function sample(seq){
  const cells=Array.from({length:25},(_,id)=>{
   const r=Math.floor(id/5), x=id%5, d=Math.abs(x-[1,1,2,3,3][r]);
@@ -138,10 +138,10 @@ function show(v){
  $('steps').replaceChildren();
  if(demo)for(const [i,label] of ['低水位','漲水','高水位'].entries()){
   const b=document.createElement('button');b.textContent=label;b.className=i===v.seq?'active':'';
-  b.onclick=()=>{++ticket;show(sample(i))};$('steps').append(b);
+  b.onclick=()=>{++ticket;loading=false;show(sample(i))};$('steps').append(b);
  }else $('steps').textContent='事件 '+v.seq+'　'+v.tick_ns/1e6+' ms';
  $('origin').textContent=demo?'手製示例，只供操作測試。':v.model+' · 網格世代 0 · '+v.tick_ns+' ns · 已核對投影摘要 '+v.view_sha256;
- $('note').textContent=demo?'這三種水位只供練習讀圖。':'顯示的是觀測時刻。新消息可能晚到，重讀時只保留本次可見的範圍。來源須由操作者核對。按 Esc 清除畫面。';
+ $('note').textContent=demo?'這三種水位只供練習讀圖。':'顯示的是觀測時刻。新消息可能晚到，重讀時只保留本次可見的範圍。來源須由操作者核對。按 Esc、換檔或隱藏分頁會清除觀測。';
  map.innerHTML='<defs><pattern id="missing" patternUnits="userSpaceOnUse" width="12" height="12"><path d="M0 12L12 0" stroke="#bdc4b5"/></pattern></defs><rect width="500" height="500" fill="url(#missing)"/>';
  const s=500/v.n;
  for(const c of v.cells){
@@ -177,7 +177,7 @@ map.onpointermove=e=>{
 };
 map.onpointerup=map.onpointercancel=()=>{drag=null};
 function clearView(){
- ++ticket;
+ ++ticket;loading=false;
  $('file').value='';
  show(sample(0));
 }
@@ -185,13 +185,32 @@ $('demo').onclick=clearView;
 window.addEventListener('keydown',e=>{
  if(e.key==='Escape'){clearView();$('choose').focus()}
 });
-$('choose').onclick=()=>{$('file').click()};
+// The old grant ends before the picker opens, even if the next reader cancels.
+$('choose').onclick=()=>{clearView();$('file').click()};
 $('file').onchange=async e=>{
- const f=e.target.files[0];if(!f)return;
- const id=++ticket;e.target.value='';show(sample(0));
- try{if(f.size>250000)throw Error();const data=await check(JSON.parse(await f.text()));if(id===ticket)show(data)}
- catch{if(id===ticket)$('error').textContent='無法讀取這份水情檔。請核對版本、範圍與單位。已回到合成示例。'}
+ const f=e.target.files[0];clearView();
+ if(!f||document.hidden)return;
+ const id=ticket;
+ loading=true;
+ $('demo').textContent='取消讀取（Esc）';
+ $('note').textContent='正在核對本機水情，畫面暫時顯示合成示例。';
+ try{
+  if(f.size>250000)throw Error();
+  const raw=await f.text();
+  if(id!==ticket)return;
+  const data=await check(JSON.parse(raw));
+  if(id!==ticket)return;
+  if(document.hidden){clearView();return}
+  loading=false;show(data);
+ }catch{
+  if(id!==ticket)return;
+  clearView();
+  $('error').textContent='無法讀取這份水情檔。請核對版本、範圍與單位。已回到合成示例。';
+ }
 };
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden&&(loading||view.world!=='DEMO'))clearView();
+});
 window.addEventListener('pagehide',clearView);
 show(sample(0));
 </script></html>

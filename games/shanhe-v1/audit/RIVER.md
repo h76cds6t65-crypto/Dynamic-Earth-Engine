@@ -2,6 +2,14 @@
 
 2026-12-26 · PASS_WITH_SCOPE · [開啟說明](../README.md) · [引擎端與重現程序](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/ed7c904cd8d109fb0911fdc97b50642c287a08a8/integration/i73/SEA_ONE_SECOND.md) · [保留原始失敗證據](../REVIEW.md)
 
+## 2026-12-27 換人、移動位置和取消讀取
+
+[引擎端匯出器](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/844aabdf4540dedce99f530820bdfcc7547b588e/integration/i73/amr/export_sea_views.py) 先以同一份 L1 已提交觀測切換角色、身分與地點，逐一核對該次可見格和兩端均可見的面，再換回原居民。這些變更只用於隔離測試。既有八份合法匯出和操作者的核對資料逐位元組保持相同。新增拒絕不明確身分、空白來源和與世界不符的網格尺度。
+
+開啟新檔案選擇器之前會先清除舊觀測，取消選檔後仍只顯示合成資料。讀檔時可按 Esc 或「取消讀取」。分頁回報已隱藏時，也會清除觀測並取消尚未完成的讀取。這些動作不會刪除硬碟上的檔案。持有原始檔案的人仍能再開檔，這項機制沒有提供線上身分認證。
+
+用下方的瀏覽器檢查指令及八份授權觀測重現。Chromium 131 的八份資料和十個拒絕案例通過。另在 L2 全圖讀取回應延後時先載入只能看一格的 L1 居民，再讓舊檔完成，畫面仍只有該居民的一格。開啟選擇器後取消、讀取中按 Esc 也通過。無頭模式切換分頁未觸發可見性變化，因此已載入和讀取中的隱藏分頁測試均使用模擬事件，實體桌面操作仍待驗收。
+
 ## 2026-12-27 追加的居民知情測試
 
 使用[新版測試匯出器](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/766b6ad8e679efb2703db51317c975de5cd2e1dc/integration/i73/amr/export_sea_views.py)產生 8 份隔離檔案。原有 6 份投影逐位元組一致。另一對使用真實 L1 第 397 筆水情及合成居民送達紀錄。第 423 ms 前 1 ns 只能看見第 10 格，消息抵達後可見第 10、11 格與兩者的交界。兩次畫面都顯示原觀測時間 397 ms。

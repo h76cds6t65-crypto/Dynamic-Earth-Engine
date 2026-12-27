@@ -5,6 +5,77 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT=Path(__file__).resolve().parents[1]
+def interruptions(page,frames):
+    """User-facing replacement and controlled asynchronous races, no network."""
+    picker = page.locator('#file')
+    def load(name):
+        path = frames/(name+'.json')
+        pin = json.loads(path.read_bytes())['view_sha256']
+        picker.set_input_files(path)
+        page.wait_for_function("pin=>view.view_sha256===pin",arg=pin)
+        return pin
+
+    def demo(pin):
+        assert page.evaluate("()=>view.world==='DEMO' && !loading")
+        assert pin not in page.content()
+        assert not picker.input_value()
+
+    old = load('L2-423')
+    with page.expect_file_chooser() as dialog:
+        page.locator('#choose').click()
+    demo(old)
+    dialog.value.set_files([])
+    demo(old)
+
+    def delay():
+        # Simulate a slow disk only for the first file. The actual onchange
+        # promise is captured so every assertion waits for that callback.
+        page.evaluate("""()=>{
+          const input=document.getElementById('file'), original=input.onchange;
+          input.onchange=function(e){
+            input.onchange=original;
+            const f=e.target.files[0], read=f.text.bind(f);
+            f.text=()=>new Promise((ok,fail)=>{window.releaseRead=()=>read().then(ok,fail)});
+            window.pendingRead=original.call(this,e);
+          };
+        }""")
+        picker.set_input_files(frames/'L2-423.json')
+        assert page.evaluate("()=>loading && view.world==='DEMO'")
+
+    def finish():
+        page.evaluate("async()=>{releaseRead();await pendingRead;delete window.pendingRead;delete window.releaseRead}")
+        assert old not in page.content()
+        assert not page.locator('#error').text_content()
+
+    delay()
+    page.keyboard.press('Escape')
+    finish()
+    demo(old)
+    delay()
+    latest = load('resident-before')
+    finish()
+    assert page.evaluate('()=>view.view_sha256')==latest
+    assert page.locator('#map g').count()==1
+    assert '範圍不足' in page.locator('#plotA').text_content()
+
+    def hide():
+        # Headless Chromium does not report a real desktop tab switch.
+        page.evaluate("""()=>{
+          Object.defineProperty(document,'hidden',{value:true,configurable:true});
+          try{document.dispatchEvent(new Event('visibilitychange'))}
+          finally{delete document.hidden}
+        }""")
+    hide()
+    demo(latest)
+    delay()
+    hide()
+    finish()
+    demo(old)
+    assert page.evaluate('()=>localStorage.length+sessionStorage.length')==0
+    return dict(picker_cancel='PASS',pending_escape='PASS',superseded_read='PASS',
+                hidden_loaded='PASS_SIMULATED',hidden_pending='PASS_SIMULATED')
+
+
 def check(chromium, frames=None, screenshot=None):
     with sync_playwright() as play:
         browser=play.chromium.launch(executable_path=chromium,
@@ -131,6 +202,7 @@ def check(chromium, frames=None, screenshot=None):
                 assert '合成示例' in ui('source').inner_text()
                 assert data['view_sha256'] not in page.content()
                 result['invalid_rejected']=10
+                result['interruptions']=interruptions(page,frames)
             assert not errors and not network,(errors,network)
             return result
         finally:
