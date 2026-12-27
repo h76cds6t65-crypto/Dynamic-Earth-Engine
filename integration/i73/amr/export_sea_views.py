@@ -45,6 +45,12 @@ def export(base, manifest, trusted, output):
                 continue
             raise AssertionError('expected denial')
         need(reader.read(now,[home],seq)[0]==before,'revocation on reconnect')
+        # Same event, independent grants at the new seat. Only compare the
+        # projected IDs here. Do not export a second user's records.
+        for field,value,cell in (('actor','other',5),('role','observer',15),('location',15,15)):
+            moved,_ = reader.read(replace(now,**{field:value}),ledger,seq)
+            need([c['id'] for c in moved['cells']]==[cell] and not moved['faces'],'seat isolation')
+        need(reader.read(now,ledger,seq)[0]==after,'stale seat')
 
     for world, n in (('L1', 5), ('L2', 10)):
         reader = WaterReader(base, manifest, trusted, world)

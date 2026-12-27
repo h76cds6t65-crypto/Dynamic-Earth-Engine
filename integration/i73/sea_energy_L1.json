@@ -1,0 +1,69 @@
+{
+  "cell_steps": 25000,
+  "checks": "exact rational per cell, binary64 fsum summaries",
+  "first_500ms": {
+    "change_J": -264807.5880467915,
+    "closing_J": 1206692.4119532085,
+    "face_stage_J": -265085.44427688955,
+    "opening_J": 1471500.0,
+    "positive_face_steps": 0,
+    "reported_sum_difference_J": 1.4555056432485654e-10,
+    "terms_J": {
+      "bed_shift": -1202.2328514457865,
+      "drag": -53.38011971391638,
+      "pores": 1529.7211949824614,
+      "rain": 3.748006279367112,
+      "rounding": -4.215454977808839e-09,
+      "shared": -323197.0176137065,
+      "sided": 139923.888329373,
+      "wall": -81812.31499255603
+    }
+  },
+  "formal": "NOT_ADMITTED",
+  "full": {
+    "change_J": -300902.62205855316,
+    "closing_J": 1170597.3779414468,
+    "face_stage_J": -301579.9918331586,
+    "opening_J": 1471500.0,
+    "positive_face_steps": 0,
+    "reported_sum_difference_J": 1.7388075250023907e-11,
+    "terms_J": {
+      "bed_shift": -1399.4921611299962,
+      "drag": -123.69014172883148,
+      "pores": 2195.572946962066,
+      "rain": 4.979130512826026,
+      "rounding": -1.0643107934797213e-08,
+      "shared": -518249.92027956457,
+      "sided": 358059.95212913136,
+      "wall": -141390.02368272538
+    }
+  },
+  "full_energy": "NOT_RUN",
+  "head": [
+    1000,
+    0,
+    1000000000,
+    "de5071f09d49e8ba6cd5f30fec0af128ea1fffd4889285292127f13d678f1c5e"
+  ],
+  "last_500ms": {
+    "change_J": -36095.03401176166,
+    "closing_J": 1170597.3779414468,
+    "face_stage_J": -36494.54755626911,
+    "opening_J": 1206692.4119532085,
+    "positive_face_steps": 0,
+    "reported_sum_difference_J": -5.532497527666969e-11,
+    "terms_J": {
+      "bed_shift": -197.25930968420968,
+      "drag": -70.31002201491509,
+      "pores": 665.8517519796045,
+      "rain": 1.231124233458914,
+      "rounding": -6.427652956988374e-09,
+      "shared": -195052.9026658581,
+      "sided": 218136.06379975835,
+      "wall": -59577.70869016937
+    }
+  },
+  "native_frictions_exact": "PASS",
+  "scope": "Resolved surface water only. Diagnostic decomposition, not physical closure.",
+  "world": "L1"
+}

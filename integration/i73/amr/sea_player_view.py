@@ -47,7 +47,10 @@ class Notice:
 
 def allowed(seat, ledger, world, seq, n, trust):
     # Ledger belongs to one authenticated restore. Bind each grant to an event.
-    if (seat.writer != trust or world not in KINDS or seat.world != world or not seat.actor
+    if (type(trust) is not str or not trust or seat.writer != trust
+        or world not in KINDS or seat.world != world
+        or type(n) is not int or n!=5*int(world[1])
+        or type(seat.actor) is not str or not seat.actor.strip()
         or seat.role not in ('resident','observer')
         or type(seat.location) is not int or not 0 <= seat.location < n*n
         or type(seq) is not int or not 1 <= seq <= 1000

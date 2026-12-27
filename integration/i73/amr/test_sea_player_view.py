@@ -43,6 +43,29 @@ class TestAccess(unittest.TestCase):
         with self.assertRaises(PermissionError):
             self.query(replace(self.viewer,location=12),expanded)
 
+    def test_reject_ambiguous_identity_and_wrong_support(self):
+        for actor in (True,1,'  '):
+            with self.subTest(actor=actor),self.assertRaises(PermissionError):
+                self.query(replace(self.viewer,actor=actor),[replace(self.row,actor=actor)])
+        for n in (10,5.0,-5):
+            with self.assertRaises(PermissionError):
+                allowed(self.viewer,[self.row],'L1',5,n,'restore-a')
+        with self.assertRaises(PermissionError):
+            allowed(replace(self.viewer,writer=''),[replace(self.row,writer='')],'L1',5,5,'')
+
+    def test_move_handoff_and_return(self):
+        rows=[self.row,replace(self.row,actor='B',cell=7),
+              replace(self.row,location=7,cell=9,arrival_ns=8*MS),
+              replace(self.row,role='observer',cell=10)]
+        moved=replace(self.viewer,location=7)
+        with self.assertRaises(PermissionError):
+            self.query(moved,rows)
+        self.assertEqual(self.query(replace(moved,now_ns=8*MS),rows),{9})
+        self.assertEqual(self.query(replace(self.viewer,actor='B'),rows),{7})
+        self.assertEqual(self.query(replace(self.viewer,role='observer'),rows),{10})
+        self.assertEqual(self.query(self.viewer,rows),{6})
+
+
 class TestUniform(unittest.TestCase):
     def run_case(self,values,closed=True):
         bins=[[0]*6 for _ in range(25)]

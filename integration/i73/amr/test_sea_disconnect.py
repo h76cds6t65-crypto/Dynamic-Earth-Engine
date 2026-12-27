@@ -5,6 +5,7 @@ import unittest
 
 from free_basin import reachable
 from sea_disconnect import slabs
+from sea_sections import slices
 
 
 class Slabs(unittest.TestCase):
@@ -34,6 +35,7 @@ class Slabs(unittest.TestCase):
         for values in product([(0,0),(0,1),(0,3),(1,2),(2,3)],repeat=5):
             a,b = slabs(values,edges,{0})
             self.assertLessEqual(a,b)
+            self.assertEqual(a,slices(values,edges,{0}))
             self.assertEqual(a,reachable((keys,{0},None,graph,None,None),dict(enumerate(values))))
             self.assertEqual((a,b),slabs(values,edges[::-1],{0}))
 
