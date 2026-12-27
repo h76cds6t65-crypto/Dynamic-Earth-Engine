@@ -1,0 +1,214 @@
+{
+  "counts": {
+    "checked_states": 1020,
+    "columns": 127819,
+    "mixed_parent_states": 121,
+    "pairwise_extra_columns": 24447,
+    "parents_ever_requested": 15,
+    "requests": 6736,
+    "unequal_before_first_request": 10
+  },
+  "exits": [
+    {
+      "dry": 0,
+      "end_ns": 985500000,
+      "left": 4,
+      "pairwise_only": 4,
+      "water_no_path": 0
+    },
+    {
+      "dry": 0,
+      "end_ns": 986000000,
+      "left": 1,
+      "pairwise_only": 1,
+      "water_no_path": 0
+    },
+    {
+      "dry": 0,
+      "end_ns": 986500000,
+      "left": 1,
+      "pairwise_only": 1,
+      "water_no_path": 0
+    },
+    {
+      "dry": 0,
+      "end_ns": 988000000,
+      "left": 1,
+      "pairwise_only": 1,
+      "water_no_path": 0
+    },
+    {
+      "dry": 0,
+      "end_ns": 990000000,
+      "left": 1,
+      "pairwise_only": 1,
+      "water_no_path": 0
+    },
+    {
+      "dry": 0,
+      "end_ns": 990500000,
+      "left": 1,
+      "pairwise_only": 1,
+      "water_no_path": 0
+    },
+    {
+      "dry": 0,
+      "end_ns": 992000000,
+      "left": 9,
+      "pairwise_only": 9,
+      "water_no_path": 0
+    },
+    {
+      "dry": 0,
+      "end_ns": 999500000,
+      "left": 1,
+      "pairwise_only": 1,
+      "water_no_path": 0
+    },
+    {
+      "dry": 0,
+      "end_ns": 1000000000,
+      "left": 1,
+      "pairwise_only": 1,
+      "water_no_path": 0
+    }
+  ],
+  "first_mixed_sync": {
+    "marine_children": 4,
+    "ms": 78,
+    "parent": [
+      1,
+      1
+    ],
+    "refused_without_mutation": true,
+    "seq": 79
+  },
+  "first_replayed_seq": 1005,
+  "formal": "NOT_ADMITTED",
+  "head": [
+    1019,
+    19,
+    1000000000,
+    "5ef01d8ceceb3a0c226a6ca414fad50fa2395499d1ad878a2296beeed5b104b7"
+  ],
+  "independent_physics": "NOT_RUN",
+  "scope": "A1 stored states and exact tail replay only, shared geometry and physics.",
+  "tail": {
+    "dry": 0,
+    "half_steps": 30,
+    "left": 20,
+    "pairwise_only": 20,
+    "water_no_path": 0,
+    "windows": 15
+  },
+  "timeline": {
+    "1": {
+      "first_request_ms": 1,
+      "first_unequal_water_ms": 1,
+      "refined_ms": 0
+    },
+    "2": {
+      "first_request_ms": 1,
+      "first_unequal_water_ms": 1,
+      "refined_ms": 0
+    },
+    "3": {
+      "first_request_ms": 779,
+      "first_unequal_water_ms": 208,
+      "refined_ms": 207
+    },
+    "4": {
+      "first_request_ms": 780,
+      "first_unequal_water_ms": 749,
+      "refined_ms": 748
+    },
+    "5": {
+      "first_request_ms": 1,
+      "first_unequal_water_ms": 1,
+      "refined_ms": 0
+    },
+    "6": {
+      "first_request_ms": 1,
+      "first_unequal_water_ms": 1,
+      "refined_ms": 0
+    },
+    "7": {
+      "first_request_ms": 409,
+      "first_unequal_water_ms": 185,
+      "refined_ms": 184
+    },
+    "8": {
+      "first_request_ms": 759,
+      "first_unequal_water_ms": 204,
+      "refined_ms": 203
+    },
+    "9": {
+      "first_request_ms": 782,
+      "first_unequal_water_ms": 413,
+      "refined_ms": 412
+    },
+    "10": {
+      "first_request_ms": 1,
+      "first_unequal_water_ms": 1,
+      "refined_ms": 0
+    },
+    "11": {
+      "first_request_ms": 409,
+      "first_unequal_water_ms": 299,
+      "refined_ms": 298
+    },
+    "13": {
+      "first_request_ms": 412,
+      "first_unequal_water_ms": 232,
+      "refined_ms": 231
+    },
+    "14": {
+      "first_unequal_water_ms": 639,
+      "refined_ms": 638
+    },
+    "15": {
+      "first_unequal_water_ms": 556,
+      "refined_ms": 555
+    },
+    "16": {
+      "first_request_ms": 767,
+      "first_unequal_water_ms": 176,
+      "refined_ms": 175
+    },
+    "17": {
+      "first_request_ms": 412,
+      "first_unequal_water_ms": 244,
+      "refined_ms": 243
+    },
+    "18": {
+      "first_unequal_water_ms": 701,
+      "refined_ms": 700
+    },
+    "19": {
+      "first_unequal_water_ms": 812,
+      "refined_ms": 811
+    },
+    "20": {
+      "first_unequal_water_ms": 763,
+      "refined_ms": 762
+    },
+    "21": {
+      "first_unequal_water_ms": 475,
+      "refined_ms": 474
+    },
+    "22": {
+      "first_request_ms": 782,
+      "first_unequal_water_ms": 451,
+      "refined_ms": 450
+    },
+    "23": {
+      "first_unequal_water_ms": 709,
+      "refined_ms": 708
+    },
+    "24": {
+      "first_unequal_water_ms": 851,
+      "refined_ms": 850
+    }
+  },
+  "vertical_slab_check": "PASS"
+}
