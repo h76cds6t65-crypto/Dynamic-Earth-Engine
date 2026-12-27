@@ -1,0 +1,127 @@
+{
+  "candidate_sha256": "c5d33760b7ab7954f0936227c35e18dc7c76eec82b1f9089fbb4427a32def319",
+  "python": "3.13.5",
+  "raw": {
+    "after": [
+      {
+        "first_ns": 13828061,
+        "inblock": 0,
+        "oublock": 0,
+        "peak_rss_KiB": 28824,
+        "warm_ns": 20025714
+      },
+      {
+        "first_ns": 23552697,
+        "inblock": 0,
+        "oublock": 0,
+        "peak_rss_KiB": 28824,
+        "warm_ns": 21552472
+      },
+      {
+        "first_ns": 22901148,
+        "inblock": 0,
+        "oublock": 0,
+        "peak_rss_KiB": 28824,
+        "warm_ns": 20342129
+      },
+      {
+        "first_ns": 20756565,
+        "inblock": 0,
+        "oublock": 0,
+        "peak_rss_KiB": 28824,
+        "warm_ns": 19652946
+      },
+      {
+        "first_ns": 24262650,
+        "inblock": 0,
+        "oublock": 0,
+        "peak_rss_KiB": 28824,
+        "warm_ns": 21868410
+      },
+      {
+        "first_ns": 20683378,
+        "inblock": 0,
+        "oublock": 0,
+        "peak_rss_KiB": 28824,
+        "warm_ns": 18795052
+      }
+    ],
+    "before": [
+      {
+        "first_ns": 30436427,
+        "inblock": 0,
+        "oublock": 0,
+        "peak_rss_KiB": 28824,
+        "warm_ns": 24277122
+      },
+      {
+        "first_ns": 27377401,
+        "inblock": 0,
+        "oublock": 0,
+        "peak_rss_KiB": 28824,
+        "warm_ns": 24980766
+      },
+      {
+        "first_ns": 49748944,
+        "inblock": 0,
+        "oublock": 0,
+        "peak_rss_KiB": 28824,
+        "warm_ns": 28657812
+      },
+      {
+        "first_ns": 24732157,
+        "inblock": 0,
+        "oublock": 0,
+        "peak_rss_KiB": 28824,
+        "warm_ns": 23089784
+      },
+      {
+        "first_ns": 24110567,
+        "inblock": 0,
+        "oublock": 0,
+        "peak_rss_KiB": 28824,
+        "warm_ns": 24147532
+      },
+      {
+        "first_ns": 20860176,
+        "inblock": 0,
+        "oublock": 0,
+        "peak_rss_KiB": 28824,
+        "warm_ns": 15417454
+      }
+    ]
+  },
+  "reference_sha256": "f0b51b37b69f2c4a54700ba47cf01ce21b6ad4d05bb5b9c52698e081fc563474",
+  "same_decisions": "PASS",
+  "scope": "A1 900 ms, 15 parents. Complete request with validation, preloaded grid. Fresh worker first request, then five warmups and one warm request. Alternating order. Nearest-rank. Linux RSS and block I/O per whole worker.",
+  "sequence": 919,
+  "summary": {
+    "after": {
+      "first_ns": {
+        "p50": 20756565,
+        "p95": 24262650
+      },
+      "max_inblock": 0,
+      "max_oublock": 0,
+      "max_peak_rss_KiB": 28824,
+      "warm_ns": {
+        "p50": 20025714,
+        "p95": 21868410
+      }
+    },
+    "before": {
+      "first_ns": {
+        "p50": 24732157,
+        "p95": 49748944
+      },
+      "max_inblock": 0,
+      "max_oublock": 0,
+      "max_peak_rss_KiB": 28824,
+      "warm_ns": {
+        "p50": 24147532,
+        "p95": 28657812
+      }
+    }
+  },
+  "trials": 6
+}

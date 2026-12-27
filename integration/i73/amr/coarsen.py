@@ -8,6 +8,15 @@ from coastal_amr import DRIVER, decode
 from run_common import need
 
 
+def _water_mismatch(grid,keys,x):
+    """Necessary rejection only. Equal positive areas imply identical re-split volumes."""
+    area = grid.parents[keys[0]][1]
+    if area <= 0 or any(grid.parents[k][1] != area for k in keys[1:]):
+        return False
+    first = x[grid.index[keys[0]]][0]
+    return any(x[grid.index[k]][0] != first for k in keys[1:])
+
+
 def request(model, state, wanted):
     from src.r02_epoch_ledger import pin
     from transfer import SUB, redistribute, restrict
@@ -27,6 +36,10 @@ def request(model, state, wanted):
     for pid in sorted(selected):
         keys = grid.groups[pid]
         need(len(keys)==8,'Fan8 group')
+        # Validation has already run. This cannot admit a parent or skip debt checks.
+        if _water_mismatch(grid,keys,x):
+            blocked[pid] = 'physical'
+            continue
         area = sum(grid.parents[k][1] for k in keys)
         weights = {k:grid.parents[k][1]/area for k in keys}
         rows = {k:(x[grid.index[k]],beds[grid.index[k]],s['carbon'][k]) for k in keys}

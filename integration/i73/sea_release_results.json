@@ -1,0 +1,114 @@
+{
+  "choices": {
+    "deferred_parent_windows": 1536,
+    "refined": 23,
+    "released": 0,
+    "retained_parent_windows": 6736,
+    "windows": 1000
+  },
+  "first_half": {
+    "accepted": 0,
+    "active": 4608,
+    "active_layer": 449,
+    "any_extensive": 1325,
+    "east": 1325,
+    "momentum_either": 1325,
+    "north": 1325,
+    "physical": 1325,
+    "pore": 449,
+    "protected": 3283,
+    "requested": 1325,
+    "substrate": 449,
+    "suspension": 1097,
+    "water": 1325
+  },
+  "formal": "NOT_ADMITTED",
+  "full": {
+    "accepted": 0,
+    "active": 14328,
+    "active_layer": 2802,
+    "any_extensive": 6736,
+    "east": 6736,
+    "momentum_either": 6736,
+    "north": 6736,
+    "physical": 6736,
+    "pore": 2802,
+    "protected": 7592,
+    "requested": 6736,
+    "substrate": 2802,
+    "suspension": 6332,
+    "water": 6736
+  },
+  "head": [
+    1019,
+    19,
+    1000000000,
+    "5ef01d8ceceb3a0c226a6ca414fad50fa2395499d1ad878a2296beeed5b104b7"
+  ],
+  "paired_advances": 19,
+  "refused_by_parent": {
+    "1": {
+      "physical": 870
+    },
+    "2": {
+      "physical": 605
+    },
+    "3": {
+      "physical": 213
+    },
+    "4": {
+      "physical": 211
+    },
+    "5": {
+      "physical": 616
+    },
+    "6": {
+      "physical": 865
+    },
+    "7": {
+      "physical": 591
+    },
+    "8": {
+      "physical": 241
+    },
+    "9": {
+      "physical": 204
+    },
+    "10": {
+      "physical": 262
+    },
+    "11": {
+      "physical": 591
+    },
+    "13": {
+      "physical": 428
+    },
+    "16": {
+      "physical": 233
+    },
+    "17": {
+      "physical": 588
+    },
+    "22": {
+      "physical": 218
+    }
+  },
+  "scope": "A1 original physical states. Selection replay only, counts in parent-windows.",
+  "second_half": {
+    "accepted": 0,
+    "active": 9720,
+    "active_layer": 2353,
+    "any_extensive": 5411,
+    "east": 5411,
+    "momentum_either": 5411,
+    "north": 5411,
+    "physical": 5411,
+    "pore": 2353,
+    "protected": 4309,
+    "requested": 5411,
+    "substrate": 2353,
+    "suspension": 5235,
+    "water": 5411
+  },
+  "selection_replay": "PASS"
+}

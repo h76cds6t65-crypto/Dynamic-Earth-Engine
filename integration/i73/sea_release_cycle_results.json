@@ -1,0 +1,114 @@
+{
+  "actual_front_release": false,
+  "additional_2_to_50ms": {
+    "corrections": 576,
+    "first_suspension_window_end_ns": 14000000,
+    "maximum_cfl": 0.044494652828312595,
+    "microsteps": 96,
+    "nonzero_bed": 60,
+    "nonzero_suspended_carbon": 255,
+    "nonzero_suspension": 268,
+    "nonzero_water": 1152,
+    "nonzero_water_corrections": 384,
+    "subface_times": 1152
+  },
+  "decision": {
+    "accepted": [
+      [
+        0,
+        0
+      ]
+    ],
+    "retained": [
+      [
+        [
+          0,
+          1
+        ],
+        "physical"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        "physical"
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        "physical"
+      ]
+    ]
+  },
+  "energy": "NOT_RUN",
+  "events": [
+    {
+      "cells": 53,
+      "end_ns": 0,
+      "kind": "remap",
+      "quadrants": 16
+    },
+    {
+      "cells": 53,
+      "corrections": 8,
+      "end_ns": 1000000,
+      "kind": "advance",
+      "maximum_cfl": 0.04277452334713356,
+      "microsteps": 2,
+      "nonzero_bed": 0,
+      "nonzero_suspended_carbon": 0,
+      "nonzero_suspension": 0,
+      "nonzero_water": 16,
+      "nonzero_water_corrections": 4,
+      "subface_times": 16
+    },
+    {
+      "cells": 46,
+      "end_ns": 1000000,
+      "kind": "remap",
+      "quadrants": 4
+    },
+    {
+      "cells": 46,
+      "corrections": 12,
+      "end_ns": 2000000,
+      "kind": "advance",
+      "maximum_cfl": 0.0427776176338848,
+      "microsteps": 2,
+      "nonzero_bed": 0,
+      "nonzero_suspended_carbon": 0,
+      "nonzero_suspension": 0,
+      "nonzero_water": 22,
+      "nonzero_water_corrections": 8,
+      "subface_times": 24
+    }
+  ],
+  "formal": "NOT_ADMITTED",
+  "head": [
+    52,
+    2,
+    50000000,
+    "aa88a895e45caffdd23f9d5bc0f004b88b134b80a0e3d74bf1b5c8c59e6ea17f"
+  ],
+  "head_at_2ms": [
+    4,
+    2,
+    2000000,
+    "861fc1eec6898387125e7c97f6541e1ddfb77abb2247e014319232f1119fbc24"
+  ],
+  "independent_solver": "NOT_RUN",
+  "initial_cells": 25,
+  "source": "SeaCoast f1 native initial state, prescribed four-parent test only",
+  "uncached_full_reopen": "PASS",
+  "unsafe_merge_rejected": "lossy coarsening: retain fine cells",
+  "water_with_pores_solid_carbon_xy_residuals": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
