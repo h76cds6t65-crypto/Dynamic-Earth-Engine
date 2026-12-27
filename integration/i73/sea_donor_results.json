@@ -1,0 +1,109 @@
+{
+  "absolute_request_error_kg": {
+    "first_half": {
+      "all": {
+        "deposition": {
+          "native": 0.7705557197990095,
+          "trial": 0.7705557198540683
+        },
+        "erosion": {
+          "native": 132.99049834769738,
+          "trial": 132.9815795231348
+        }
+      },
+      "bin10": {
+        "deposition": {
+          "native": 0.5466086356172738,
+          "trial": 0.5466086356631422
+        },
+        "erosion": {
+          "native": 79.0094917220102,
+          "trial": 79.00741317155844
+        }
+      }
+    },
+    "full": {
+      "all": {
+        "deposition": {
+          "native": 1.7913587814431258,
+          "trial": 1.791358781507286
+        },
+        "erosion": {
+          "native": 194.84239589435487,
+          "trial": 194.8303081781957
+        }
+      },
+      "bin10": {
+        "deposition": {
+          "native": 0.5466086356172738,
+          "trial": 0.5466086356631422
+        },
+        "erosion": {
+          "native": 79.0094917220102,
+          "trial": 79.00741317155844
+        }
+      }
+    },
+    "second_half": {
+      "all": {
+        "deposition": {
+          "native": 1.0208030616441164,
+          "trial": 1.0208030616532178
+        },
+        "erosion": {
+          "native": 61.85189754665748,
+          "trial": 61.84872865506091
+        }
+      },
+      "bin10": {
+        "deposition": {
+          "native": 0.0,
+          "trial": 0.0
+        },
+        "erosion": {
+          "native": 0.0,
+          "trial": 0.0
+        }
+      }
+    }
+  },
+  "donor_directions": 8000,
+  "formal": "NOT_ADMITTED",
+  "full_improvement": "FAIL",
+  "l1_active_openings": 10403,
+  "native_cell_steps": 125000,
+  "native_requests_matched": 20806,
+  "parent_concentration_kg": {
+    "first_half": {
+      "deposition": -0.341613466188949,
+      "dry": 0.0,
+      "erosion": 64.02817483939283,
+      "initial": 0.0,
+      "inverse_volume": 2.112988153614776,
+      "total": 31.39976692134926,
+      "transport": -34.39978260546939
+    },
+    "full": {
+      "deposition": -0.576717729743517,
+      "dry": 0.0,
+      "erosion": 101.11387447354959,
+      "initial": 0.0,
+      "inverse_volume": 3.6904372768050373,
+      "total": 47.9111726989743,
+      "transport": -56.31642132163681
+    },
+    "second_half": {
+      "deposition": -0.23510426355456798,
+      "dry": 0.0,
+      "erosion": 37.08569963415676,
+      "initial": 0.0,
+      "inverse_volume": 1.5774491231902614,
+      "total": 16.511405777625036,
+      "transport": -21.91663871616742
+    }
+  },
+  "prediction_sha256": "c1563b60436f853e2604d853ea6de85b7f08a027d134e6d7f519f8cd49688c76",
+  "scope": "M268 raw requests, frozen bed and opening mask. No candidate payment or write.",
+  "source_ledger": "PASS",
+  "trial_requests": 83224
+}
