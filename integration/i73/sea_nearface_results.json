@@ -1,0 +1,272 @@
+{
+  "L1": {
+    "bedload_ng": 0,
+    "head": "de5071f09d49e8ba6cd5f30fec0af128ea1fffd4889285292127f13d678f1c5e",
+    "solid_ng": 64363412010144,
+    "suspended_ng": 64363412010144
+  },
+  "L2": {
+    "bedload_ng": 0,
+    "head": "181142f09778100cc6d3eb46860817e42874b4403aaf1b6c9f061a0b301daa12",
+    "solid_ng": 145824549762902,
+    "suspended_ng": 145824549762902
+  },
+  "absolute_errors": {
+    "first": {
+      "all": {
+        "suspension_kg": {
+          "native": 0.0,
+          "trial": 0.0,
+          "trial_over_native": null
+        },
+        "water_m3": {
+          "native": 0.0,
+          "trial": 0.0,
+          "trial_over_native": null
+        }
+      },
+      "bin10": {
+        "suspension_kg": {
+          "native": 0.0,
+          "trial": 0.0,
+          "trial_over_native": null
+        },
+        "water_m3": {
+          "native": 0.0,
+          "trial": 0.0,
+          "trial_over_native": null
+        }
+      },
+      "cut": {
+        "suspension_kg": {
+          "native": 0.0,
+          "trial": 0.0,
+          "trial_over_native": null
+        },
+        "water_m3": {
+          "native": 0.0,
+          "trial": 0.0,
+          "trial_over_native": null
+        }
+      }
+    },
+    "first_half": {
+      "all": {
+        "suspension_kg": {
+          "native": 97.345893067446,
+          "trial": 97.3497936670405,
+          "trial_over_native": 1.0000400694828677
+        },
+        "water_m3": {
+          "native": 3.716781712650375,
+          "trial": 3.6640552869856604,
+          "trial_over_native": 0.9858139568742346
+        }
+      },
+      "bin10": {
+        "suspension_kg": {
+          "native": 67.637340356888,
+          "trial": 67.63085365403377,
+          "trial_over_native": 0.9999040958319767
+        },
+        "water_m3": {
+          "native": 0.1642518739834177,
+          "trial": 0.1627230666114221,
+          "trial_over_native": 0.9906922987548383
+        }
+      },
+      "cut": {
+        "suspension_kg": {
+          "native": 72.39180941798,
+          "trial": 72.38693857050083,
+          "trial_over_native": 0.9999327154892477
+        },
+        "water_m3": {
+          "native": 0.9293411655879182,
+          "trial": 0.9169978147329687,
+          "trial_over_native": 0.9867181705578049
+        }
+      }
+    },
+    "full": {
+      "all": {
+        "suspension_kg": {
+          "native": 206.116637067318,
+          "trial": 205.9571261878552,
+          "trial_over_native": 0.9992261135164421
+        },
+        "water_m3": {
+          "native": 7.263237467043218,
+          "trial": 7.178283061209368,
+          "trial_over_native": 0.9883035070491184
+        }
+      },
+      "bin10": {
+        "suspension_kg": {
+          "native": 106.544984390244,
+          "trial": 106.46478392815396,
+          "trial_over_native": 0.9992472619659291
+        },
+        "water_m3": {
+          "native": 0.38339592785358745,
+          "trial": 0.38289509682357264,
+          "trial_over_native": 0.9986936975757185
+        }
+      },
+      "cut": {
+        "suspension_kg": {
+          "native": 89.122342779844,
+          "trial": 89.09511681949819,
+          "trial_over_native": 0.9996945102709758
+        },
+        "water_m3": {
+          "native": 1.4118151195438333,
+          "trial": 1.401240230876069,
+          "trial_over_native": 0.9925097213357644
+        }
+      }
+    },
+    "second": {
+      "all": {
+        "suspension_kg": {
+          "native": 0.0,
+          "trial": 0.0,
+          "trial_over_native": null
+        },
+        "water_m3": {
+          "native": 0.0002226172963491891,
+          "trial": 8.194171946481622e-12,
+          "trial_over_native": 3.68083346660924e-08
+        }
+      },
+      "bin10": {
+        "suspension_kg": {
+          "native": 0.0,
+          "trial": 0.0,
+          "trial_over_native": null
+        },
+        "water_m3": {
+          "native": 1.4264311109182076e-05,
+          "trial": 3.849417846846367e-13,
+          "trial_over_native": 2.698635649055957e-08
+        }
+      },
+      "cut": {
+        "suspension_kg": {
+          "native": 0.0,
+          "trial": 0.0,
+          "trial_over_native": null
+        },
+        "water_m3": {
+          "native": 5.4534945855832205e-05,
+          "trial": 3.663607611725794e-12,
+          "trial_over_native": 6.717908222391666e-08
+        }
+      }
+    },
+    "second_half": {
+      "all": {
+        "suspension_kg": {
+          "native": 108.770743999872,
+          "trial": 108.60733252081471,
+          "trial_over_native": 0.9984976522817801
+        },
+        "water_m3": {
+          "native": 3.5464557543928428,
+          "trial": 3.5142277742237074,
+          "trial_over_native": 0.9909126230803201
+        }
+      },
+      "bin10": {
+        "suspension_kg": {
+          "native": 38.907644033356,
+          "trial": 38.83393027412019,
+          "trial_over_native": 0.9981054170442031
+        },
+        "water_m3": {
+          "native": 0.21914405387016975,
+          "trial": 0.22017203021215054,
+          "trial_over_native": 1.0046908703376902
+        }
+      },
+      "cut": {
+        "suspension_kg": {
+          "native": 16.730533361864,
+          "trial": 16.708178248997356,
+          "trial_over_native": 0.9986638134969682
+        },
+        "water_m3": {
+          "native": 0.48247395395591497,
+          "trial": 0.4842424161431002,
+          "trial_over_native": 1.0036654044693714
+        }
+      }
+    }
+  },
+  "child_checks": 100000,
+  "cut_decomposition_kg": {
+    "first_half": {
+      "net": 72.39180941798,
+      "parent_concentration": 31.39976692134926,
+      "payment": -3.6117621019152854e-12,
+      "water": 4.887875877276866,
+      "within_parent": 36.104166619357486
+    },
+    "full": {
+      "net": 81.461137752758,
+      "parent_concentration": 47.9111726989743,
+      "payment": -5.774718581374907e-13,
+      "water": 0.973177458864859,
+      "within_parent": 32.576787594919416
+    },
+    "second_half": {
+      "net": 9.069328334778,
+      "parent_concentration": 16.511405777625036,
+      "payment": 3.0342902437777945e-12,
+      "water": -3.914698418412007,
+      "within_parent": -3.5273790244380656
+    }
+  },
+  "face_receipts": 220000,
+  "formal": "NOT_ADMITTED",
+  "full_window_improvement": "PASS",
+  "integrals_and_sided_balance": "PASS",
+  "limited_parents": 0,
+  "max_cfl": 0.06440989343231798,
+  "parent_checks": 25000,
+  "passive_memory": {
+    "balance_and_water_identity": "PASS",
+    "improves_over_uniform_concentration": "FAIL",
+    "prediction_sha256": "5d64de1273122c13fe3fe8300039039afac3feb90ace66e1c2e311d1580cecb1",
+    "suspension_kg": {
+      "first": {
+        "all": 0.0,
+        "bin10": 0.0,
+        "cut": 0.0
+      },
+      "first_half": {
+        "all": 102.26327313047913,
+        "bin10": 69.15211561349085,
+        "cut": 75.54630493232213
+      },
+      "full": {
+        "all": 211.60107113193675,
+        "bin10": 108.070528380458,
+        "cut": 93.88927639974676
+      },
+      "second": {
+        "all": 0.0,
+        "bin10": 0.0,
+        "cut": 0.0
+      },
+      "second_half": {
+        "all": 109.33779800145761,
+        "bin10": 38.918412766967144,
+        "cut": 18.342971467424633
+      }
+    }
+  },
+  "prediction_sha256": "9842dfd63f520c720d7a11983dd50db7f6f410b736dd8d77a83db405bcace8fa",
+  "scope": "Isolated 1 ms flux predictions, no coupled evolution or gate credit",
+  "windows": 1000
+}
