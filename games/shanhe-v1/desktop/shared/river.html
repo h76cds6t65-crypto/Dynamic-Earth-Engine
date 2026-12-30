@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>河谷水情簿 · 山河與人</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f6f3e9;color:#163d3d;font:16px/1.6 system-ui,sans-serif;max-width:1080px;padding:0 4vw 3rem}header,nav,footer,.row{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}header{padding:20px 0 15px;border-bottom:1px solid #b3bdaa}h1,h2,.brand{font-family:serif}h1{font-size:clamp(28px,4vw,44px);margin:22px 0 10px;letter-spacing:.09em}h2{margin:0 0 16px;font-size:24px}.brand{font-size:20px;font-weight:bold;letter-spacing:.14em}.brand i{background:#ae4a2f;color:white;font-style:normal;padding:4px 7px;margin-right:9px;letter-spacing:0}small,footer{font-size:14px;color:#486463}button,.pick{border:1px solid #a0b1a6;border-radius:6px;padding:8px 12px;background:transparent;font:inherit;cursor:pointer;color:inherit}button:hover,button:focus-visible,.pick,.active{color:white;background:#195758}button:focus-visible{outline:3px solid #d68c37}#source{padding:4px 10px;background:#eee0bb;color:#704213;border-radius:4px}main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(265px,1fr);gap:clamp(20px,4vw,44px);margin-top:14px}aside{border-top:3px double #74908a;padding-top:16px}.sheet{position:relative;background:#dde2d3;border:1px solid #81998c;padding:10px;overflow:hidden;border-radius:6px}
+#frame{overflow:hidden;touch-action:none;cursor:grab}svg{width:100%;display:block;user-select:none;background:#e5e4d8}
+g[role]{cursor:pointer}rect{stroke:#fff9e8;stroke-opacity:.6;stroke-width:1}g[aria-pressed=true] rect,g[role]:focus-visible rect{stroke:#b2431c;stroke-width:5;stroke-opacity:1}text{font:600 17px system-ui;pointer-events:none;font-variant-numeric:tabular-nums}#tools{margin-top:10px;gap:6px}#tools button{min-width:44px;padding:5px 10px}#ramp{display:inline-block;width:92px;height:.7em;background:linear-gradient(90deg,#cfebd9,#57a5aa,#104258);margin:0 5px}dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}dl{margin:10px 0 20px}dl div{display:flex;justify-content:space-between;border-bottom:1px solid #ccd4c9;padding:8px 0}ul{padding:0;list-style:none;margin:8px 0}li{display:flex;justify-content:space-between;gap:6px;font-variant-numeric:tabular-nums}footer{margin-top:24px;border-top:1px solid #bccac1;padding-top:12px}#error{color:#9e3318}#error:empty{display:none}summary{cursor:pointer}code{overflow-wrap:anywhere}#steps{margin-bottom:8px}#steps button{padding:5px 10px;margin-right:6px}a{color:inherit}p{margin:10px 0}button[disabled]{opacity:.4;cursor:default}
+@media(max-width:700px){main{display:block}aside{margin-top:20px}header{padding-top:12px}h1{margin-top:10px}nav{gap:6px}button,.pick{font-size:15px}#tools{gap:4px}#ramp{width:60px}.sheet{padding:5px}}
+#map:not(.showPlots) .plotOutline{display:none}
+#plots{padding:10px 0;border-block:1px solid #cad0bd}#plots p{margin:3px 0;font-weight:600}
+</style>
+<header><span class="brand"><i>川</i>山河與人</span><nav><button id="demo">合成示例</button><button class="pick" id="choose">讀取水情檔</button><input id="file" hidden type="file" accept=".json"></nav></header>
+<div class="row"><h1>河谷水情簿</h1><span id="source"></span></div>
+<div id="error" role="alert"></div>
+<div class="row"><div id="steps"></div><small id="stamp"></small></div>
+<main><section>
+<div class="sheet"><div id="frame"><svg viewBox="0 0 500 500" aria-label="俯視水深圖，左上角為第 0 格" id="map"></svg></div></div>
+<div class="row" id="tools"><div><button id="minus" aria-label="縮小">−</button> <button id="plus" aria-label="放大">＋</button> <button id="home">復位</button></div><small>淺<span id="ramp"></span>深</small></div>
+<p><small>每格顯示水深（公尺）。點選或用方向鍵查水流，滾輪放大後可拖曳。斜線區沒有可讀資料。</small></p>
+</section>
+<aside aria-live="polite"><h2 id="title"></h2><dl id="facts"></dl><strong>相鄰地塊的水流</strong><ul id="flows"></ul><small>以選取格為準，水量以 m³/s 表示。僅顯示兩端皆可見的內部交界。</small>
+<details id="plots"><summary>查看兩塊試驗田的平均水深</summary>
+<small>虛線框從左到右為甲、乙，各 1 m²。依田地與可見格相交面積加權。只有完整覆蓋時才顯示。單一時刻不計收成。</small>
+<p id="plotA"></p><p id="plotB"></p></details>
+<p id="note"></p><details><summary>核對來源</summary><code id="origin"></code></details></aside></main>
+<footer>離線唯讀 · 不傳送或儲存檔案<a href="villages.html">兩村一河試驗 ↗</a><a href="human.html">進入《河谷一年》 ↗</a></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), map=$('map');
+let view, selected, zoom=1, dx=0, dy=0, drag, moved=false, ticket=0, loading=false;
+function sample(seq){
+ const cells=Array.from({length:25},(_,id)=>{
+  const r=Math.floor(id/5), x=id%5, d=Math.abs(x-[1,1,2,3,3][r]);
+  const bed_m=+(d*.84+r*.08).toFixed(2);
+  return {id,bed_m,area_m2:1,depth_m:Math.max(0,1.23+seq*.32-bed_m)};
+ });
+ const faces=[];
+ for(let i=0;i<25;i++)for(const j of [i+1,i+5]){
+  if(j>=25||j===i+1&&j%5===0)continue;
+  faces.push({id:faces.length,a:i,b:j,m3_s:(cells[i].depth_m-cells[j].depth_m)*.025});
+ }
+ return {world:'DEMO',n:5,seq,cells,faces,generation:0};
+}
+async function check(v){
+ // The operator hashes the same ordered fields, using big-endian binary64 hex.
+ const buf=new DataView(new ArrayBuffer(8));
+ const dec=x=>{
+   buf.setFloat64(0,x,false);
+   return Array.from(new Uint8Array(buf.buffer),b=>b.toString(16).padStart(2,'0')).join('');
+ };
+ const ok=t=>{if(!t)throw Error('invalid')},I=Number.isSafeInteger;
+ const exact=(o,names)=>ok(o&&typeof o==='object'&&!Array.isArray(o)&&
+   Object.keys(o).length===names.length&&names.every(k=>Object.hasOwn(o,k)));
+ exact(v,['schema','model','world','n','side_m','generation','seq','dt_ns','tick_ns','view_sha256','cells','faces']);
+ ok(v.schema==='shanhe.water/1'&&v.model==='i73-local-free-basin-v1'&&
+    ((v.world==='L1'&&v.n===5)||(v.world==='L2'&&v.n===10))&&v.side_m===5&&v.generation===0);
+ ok(I(v.seq)&&v.seq>=1&&v.seq<=1000&&v.dt_ns===1000000&&v.tick_ns===v.seq*v.dt_ns&&
+    typeof v.view_sha256==='string'&&/^[0-9a-f]{64}$/.test(v.view_sha256));
+ const n=v.n, seen=new Set(),pairs=new Set(),ids=new Set();
+ ok(Array.isArray(v.cells)&&v.cells.length&&Array.isArray(v.faces));
+ for(const c of v.cells){
+  exact(c,['id','area_m2','bed_m','depth_m']);
+  ok(I(c.id)&&c.id>=0&&c.id<n*n&&!seen.has(c.id)&&c.area_m2===25/n/n&&Number.isFinite(c.bed_m)&&Number.isFinite(c.depth_m)&&c.depth_m>=0);
+  seen.add(c.id);
+ }
+ for(const f of v.faces){
+  exact(f,['id','a','b','m3_s']);
+  const {id,a,b,m3_s}=f;
+  const key=[Math.min(a,b),Math.max(a,b)].join('/');
+  ok(I(id)&&id>=0&&!ids.has(id)&&!pairs.has(key)&&seen.has(a)&&seen.has(b)&&
+   Math.abs(a%n-b%n)+Math.abs(Math.floor(a/n)-Math.floor(b/n))===1&&Number.isFinite(m3_s));
+  ids.add(id);pairs.add(key);
+ }
+ const fields=[v.schema,v.world,v.model,v.generation,v.seq,v.tick_ns,v.dt_ns,v.n,v.side_m,
+   v.cells.map(c=>[c.id,dec(c.area_m2),dec(c.bed_m),dec(c.depth_m)]),
+   v.faces.map(f=>[f.id,f.a,f.b,dec(f.m3_s)])];
+ const sum=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(fields)));
+ ok(Array.from(new Uint8Array(sum),b=>b.toString(16).padStart(2,'0')).join('')===v.view_sha256);
+ return v;
+}
+function details(id){
+ selected=id;
+ const c=view.cells.find(t=>t.id===id);
+ for(const g of map.querySelectorAll('g'))g.setAttribute('aria-pressed',String(+g.dataset.id===id));
+ $('title').textContent='地塊 '+String(id).padStart(2,'0');
+ $('facts').replaceChildren(); $('flows').replaceChildren();
+ for(const [label,value] of [['水深',c.depth_m.toFixed(4)+' m'],['河床高程',c.bed_m.toFixed(4)+' m'],['面積',c.area_m2+' m²']]){
+  const row=document.createElement('div');
+  for(const [tag,t] of [['dt',label],['dd',value]]){const s=document.createElement(tag);s.textContent=t;row.append(s)}
+  $('facts').append(row);
+ }
+ for(const f of view.faces)if(f.a===id||f.b===id){
+  const out=f.a===id?f.m3_s:-f.m3_s, li=document.createElement('li');
+  for(const t of [(out>0?'流向 ':out<0?'來自 ':'平衡 ')+(f.a===id?f.b:f.a),Math.abs(out).toPrecision(4)]){
+   const s=document.createElement('span');s.textContent=t;li.append(s);
+  }
+  $('flows').append(li);
+ }
+ if(!$('flows').children.length)$('flows').textContent='沒有可讀的相鄰面';
+}
+function move(){
+ const size=500/zoom;
+ dx=Math.min(500-size,Math.max(0,dx));dy=Math.min(500-size,Math.max(0,dy));
+ map.setAttribute('viewBox',[dx,dy,size,size].join(' '));
+}
+function scale(z){
+ const old=zoom; zoom=Math.min(4,Math.max(1,z));
+ dx+=250/old-250/zoom;dy+=250/old-250/zoom;move();
+}
+// Fixed local metres east and south from the map's upper-left corner.
+// This overlay uses one authorised observation at a time, never an annual yield.
+function plots(v){
+ const size=5/v.n,overlap=(a,b,x,y)=>Math.max(0,Math.min(b,y)-Math.max(a,x));
+ for(const [label,start,id] of [['甲',.25,'plotA'],['乙',1.25,'plotB']]){
+   let area=0,volume=0;
+   for(const cell of v.cells){
+     const x=cell.id%v.n*size,y=Math.floor(cell.id/v.n)*size;
+     const w=overlap(start,start+1,x,x+size)*overlap(2,3,y,y+size);
+     area+=w;volume+=cell.depth_m*w;
+   }
+   $(id).textContent=label+'田 · '+(area===1?(volume/area).toFixed(4)+' m':'可見範圍不足');
+   const outline=document.createElementNS(map.namespaceURI,'path');
+   outline.setAttribute('d','M'+start*100+' 200h100v100h-100Z');
+   outline.setAttribute('aria-hidden','true');
+   outline.setAttribute('class','plotOutline');
+   outline.style.cssText='pointer-events:none;fill:none;stroke:#ffd37c;stroke-width:3;stroke-dasharray:8 4;filter:drop-shadow(0 0 1px #3c2c18)';
+   map.append(outline);
+ }
+}
+$('plots').ontoggle=()=>map.classList.toggle('showPlots',$('plots').open);
+function show(v){
+ view=v;drag=null;moved=false;zoom=1;dx=dy=0;move(); const demo=v.world==='DEMO';
+ $('demo').textContent=demo?'合成示例':'清除觀測（Esc）';
+ $('origin').parentElement.open=false;
+ $('error').textContent='';$('source').textContent=demo?'合成示例 · 非引擎資料':v.world+' · 本機檔案 · 唯讀';
+ $('stamp').textContent='5 × 5 m　'+v.cells.length+' 格可見';
+ $('steps').replaceChildren();
+ if(demo)for(const [i,label] of ['低水位','漲水','高水位'].entries()){
+  const b=document.createElement('button');b.textContent=label;b.className=i===v.seq?'active':'';
+  b.onclick=()=>{++ticket;loading=false;show(sample(i))};$('steps').append(b);
+ }else $('steps').textContent='事件 '+v.seq+'　'+v.tick_ns/1e6+' ms';
+ $('origin').textContent=demo?'手製示例，只供操作測試。':v.model+' · 網格世代 0 · '+v.tick_ns+' ns · 已核對投影摘要 '+v.view_sha256;
+ $('note').textContent=demo?'這三種水位只供練習讀圖。':'顯示的是觀測時刻。新消息可能晚到，重讀時只保留本次可見的範圍。來源須由操作者核對。按 Esc、換檔或隱藏分頁會清除觀測。';
+ map.innerHTML='<defs><pattern id="missing" patternUnits="userSpaceOnUse" width="12" height="12"><path d="M0 12L12 0" stroke="#bdc4b5"/></pattern></defs><rect width="500" height="500" fill="url(#missing)"/>';
+ const s=500/v.n;
+ for(const c of v.cells){
+  const g=document.createElementNS(map.namespaceURI,'g'),x=c.id%v.n*s,y=Math.floor(c.id/v.n)*s;
+  const t=c.depth_m,p=Math.min(1,Math.sqrt(t/4)),color=t?'hsl('+(165+p*33)+' 42% '+(91-67*p)+'%)':'#e8d6ae';
+  g.dataset.id=c.id;g.tabIndex=0;g.setAttribute('role','button');g.setAttribute('aria-label','地塊 '+c.id+'，水深 '+t.toFixed(3)+' 公尺');
+  g.innerHTML='<rect x="'+(x+1)+'" y="'+(y+1)+'" width="'+(s-2)+'" height="'+(s-2)+'" rx="3" fill="'+color+'"/><text x="'+(x+s/2)+'" y="'+(y+s/2+5)+'" text-anchor="middle" style="font-size:'+(v.n===5?19:12)+'px" fill="'+(p>.54?'white':'#153b36')+'">'+t.toFixed(2)+'</text>';
+  g.onclick=()=>{if(!moved)details(c.id)};
+  g.onkeydown=e=>{
+   if(e.key==='Enter'||e.key===' '){e.preventDefault();details(c.id);return}
+   const shift={ArrowLeft:c.id%v.n?-1:0,ArrowRight:(c.id+1)%v.n?1:0,ArrowUp:-v.n,ArrowDown:v.n}[e.key];
+   if(!shift)return;
+   e.preventDefault();
+   const next=map.querySelector('[data-id="'+(c.id+shift)+'"]');
+   if(next){next.focus();details(c.id+shift);dx=(c.id+shift)%v.n*s+s/2-250/zoom;dy=Math.floor((c.id+shift)/v.n)*s+s/2-250/zoom;move()}
+  };
+  map.append(g);
+ }
+ plots(v);
+ details(demo?12:v.cells[0].id);
+}
+$('plus').onclick=()=>scale(zoom*1.5);$('minus').onclick=()=>scale(zoom/1.5);$('home').onclick=()=>scale(1);
+map.onwheel=e=>{e.preventDefault();scale(zoom*(e.deltaY<0?1.25:.8))};
+map.onpointerdown=e=>{if(e.button!==0)return;moved=false;drag=[e.clientX,e.clientY,dx,dy]};
+map.onpointermove=e=>{
+ if(!drag)return;
+ if(!(e.buttons&1)){drag=null;return}
+ const x=e.clientX-drag[0],y=e.clientY-drag[1];
+ if(!moved&&Math.hypot(x,y)<5)return;
+ moved=true;map.setPointerCapture(e.pointerId);
+ const k=500/zoom/map.clientWidth;
+ dx=drag[2]-x*k;dy=drag[3]-y*k;move();
+};
+map.onpointerup=map.onpointercancel=()=>{drag=null};
+function clearView(){
+ ++ticket;loading=false;
+ $('file').value='';
+ show(sample(0));
+}
+$('demo').onclick=clearView;
+window.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){clearView();$('choose').focus()}
+});
+// The old grant ends before the picker opens, even if the next reader cancels.
+$('choose').onclick=()=>{clearView();$('file').click()};
+$('file').onchange=async e=>{
+ const f=e.target.files[0];clearView();
+ if(!f||document.hidden)return;
+ const id=ticket;
+ loading=true;
+ $('demo').textContent='取消讀取（Esc）';
+ $('note').textContent='正在核對本機水情，畫面暫時顯示合成示例。';
+ try{
+  if(f.size>250000)throw Error();
+  const raw=await f.text();
+  if(id!==ticket)return;
+  const data=await check(JSON.parse(raw));
+  if(id!==ticket)return;
+  if(document.hidden){clearView();return}
+  loading=false;show(data);
+ }catch{
+  if(id!==ticket)return;
+  clearView();
+  $('error').textContent='無法讀取這份水情檔。請核對版本、範圍與單位。已回到合成示例。';
+ }
+};
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden&&(loading||view.world!=='DEMO'))clearView();
+});
+window.addEventListener('pagehide',clearView);
+show(sample(0));
+</script></html>

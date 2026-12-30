@@ -1,5 +1,9 @@
 # 第三方清冊 · Third-party notices
 
+## 2026-12-31 遊戲分支增補
+
+本次[專案擁有者提供的交付](deliveries/shanhe-20261230/README.md)含原包、地圖、模型及補丁。來源及待釐清事項見[遊戲說明](games/shanhe-v1/DISTRIBUTION.md)，請保留原包附帶的聲明。模型館內含 three.js 0.180.0、GLTFLoader 及 OrbitControls，採 [MIT 授權](games/shanhe-v1/desktop/THREE-LICENSE.txt)。此批遊戲素材的收錄狀態以本增補為準。下列舊版紀錄保留供查核。
+
 適用於 Dynamic-Earth-Engine 的公開分支與後續發布審查，2026-12-20。各分支攜帶的檔案不同。這份清冊區分執行依賴、歷史參考及資料來源，並未把整套依賴放入本倉庫。每份交付應另附實際版本與成員表。
 
 **The [root license](LICENSE) covers only original material the project can license.** Third-party components, their own portions of modified files, upstream notices, quoted material, external data and assets retain their original terms. A link, benchmark or mention confers no redistribution rights. Unverified material is excluded from the grant and held from redistribution pending review.

@@ -1,5 +1,11 @@
 # Dynamic-Earth-Engine ｜ 山河與人 v1
 
+**[《山河與人》電腦版](games/shanhe-v1/desktop/README.md)**　·　[下載遊戲分支 ZIP](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/archive/refs/heads/dev/shanhe-v1.zip)　·　[整合前的 13 份原檔](deliveries/shanhe-20261230/README.md)
+
+2026-12-31 版包含八卷地圖、家族樹及 470 件三維模型。完整解壓後，使用 Python 3.9 以上，在 Windows 雙擊 `games/shanhe-v1/desktop/start.cmd`，或從根目錄執行 `python3 games/shanhe-v1/desktop/play.py`。地圖中按 Alt + K 查看家族。第三方資料仍保留各自條款，詳見[來源與限制](games/shanhe-v1/DISTRIBUTION.md)。
+
+![電腦版家族樹](games/shanhe-v1/desktop/proof/family.png)
+
 **[遊戲原型、操作與測試](games/shanhe-v1/README.md)** · [整合審查](games/shanhe-v1/REVIEW.md) · [人物版](games/shanhe-v1/page/human.html) · [公開範圍](games/shanhe-v1/DISTRIBUTION.md)
 
 獨立候選分支，未接入正式世界。

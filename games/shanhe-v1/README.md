@@ -1,5 +1,9 @@
 # 山河與人 v1 ｜ 遊戲原型
 
+## 2026-12-31 電腦版
+
+點選[啟動說明與遊戲畫面](desktop/README.md)。八卷地圖都能按 Alt + K 查看家族樹，模型館可檢視 470 件 GLB。請完整解壓遊戲分支，保留[原始交付](../../deliveries/shanhe-20261230/README.md)。[本次實測](desktop/proof/results.json)與下列初版測試分別記錄。
+
 這份原型把「在地圖上看千年興衰」與「在一個家裡過一生」連在一起。原作由 Claude 按專案擁有者的需求製作。2026-12-26 收錄為獨立開發候選，尚未接入 I73 世界主程式。引擎准入仍為 [M1 NOT_ADMITTED](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/handoff/CURRENT.md)。
 
 [**地圖存檔修正與測試**](audit/STORAGE.md) · [初版整合審查](REVIEW.md) · [重現方法](audit/README.md) · [測試數據](audit/results.json)
@@ -35,6 +39,6 @@ python3 -B -m unittest tests.test_valley tests.test_saga tests.test_tile tests.t
 ```
 
 - [src](src) 內是人物、地圖、社會與交易候選規則。[web](web) 與 [page](page) 包含對應的 JavaScript 版本。[tests](tests) 內有跨語言比對和回歸案例。
-- [map.template.html](page/map.template.html) 是地圖原始入口，需另備資料。這批未附完整地圖資料與外部原始素材，請勿直接當成可部署的全圖。完整交付版在獨立封存中保留。原版的氣候、史料與字形處理見[資料說明](DISTRIBUTION.md)。
+- [map.template.html](page/map.template.html) 是早期地圖模板。新版請從[電腦版](desktop/README.md)進入。原版的氣候、史料與字形處理見[資料說明](DISTRIBUTION.md)。
 - [地圖匯出器](tools/export_map_frames.py) 需要舊版引擎模組。將 [M0R265](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/6d31221bfcb2c6d7d4821d5522d15a5c3212c1c0) 簽出到另一目錄，將該目錄加入 PYTHONPATH，執行 `python3 -B -m unittest tests.test_map_frame_export`。使用暫存的合成世界，限開發者診斷。勿將匯出結果用作玩家授權資料。
 - [v0.11 對照](docs/V011_RECONCILE.md) 保留交付時的假設和缺口。原型文件中的歷史測試數字不能代替正式驗收。

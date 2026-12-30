@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-31",
+  "scope": "Desktop candidate, local Linux checks. No I73 write or M1 admission.",
+  "environment": {
+    "python": "3.12.16",
+    "node": "v24.24.0",
+    "browser": "Chromium 131"
+  },
+  "public_source": "f3238619ae512874da8b7841946ad3a19ab0ab75",
+  "archive": {
+    "manifest_sha256": "d623bc2bb410d19caccdb780760c030c2081de3713d47db7885de41bc4464767",
+    "files": 13,
+    "parts": 26,
+    "bytes": 217100787,
+    "zip_crc_passed": 12
+  },
+  "rebuild": {
+    "files_checked": 1551,
+    "linux_sha256sums_digest": "d89487a0ea80c9dca93f3f9568192a27b69a6e6ea0b1b725dadbb1a659bdd442",
+    "local_http_default_inputs_same_manifest": true
+  },
+  "original_family_patch": {
+    "files": 509,
+    "checks": 508,
+    "unit_tests_passed": 8,
+    "seed": 20261230,
+    "inputs": 100,
+    "comparisons": 816,
+    "mismatches": 0
+  },
+  "desktop_maps": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "webgl": false,
+    "roles": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "families_metric": "unique tree nodes per role at one sample location in each map",
+    "results": {
+      "asia": {
+        "errors": [],
+        "families": [
+          59,
+          86,
+          83,
+          92
+        ],
+        "counties": 573,
+        "receipt": [
+          "saved",
+          "duplicate",
+          1
+        ]
+      },
+      "sea": {
+        "errors": [],
+        "families": [
+          59,
+          86,
+          83,
+          92
+        ],
+        "counties": 573,
+        "receipt": [
+          "saved",
+          "duplicate",
+          1
+        ]
+      },
+      "steppe": {
+        "errors": [],
+        "families": [
+          59,
+          86,
+          83,
+          92
+        ],
+        "counties": 573,
+        "receipt": [
+          "saved",
+          "duplicate",
+          1
+        ]
+      },
+      "iran": {
+        "errors": [],
+        "families": [
+          59,
+          87,
+          83,
+          92
+        ],
+        "counties": 620,
+        "receipt": [
+          "saved",
+          "duplicate",
+          1
+        ]
+      },
+      "west": {
+        "errors": [],
+        "families": [
+          85,
+          87,
+          83,
+          92
+        ],
+        "counties": 210,
+        "receipt": [
+          "saved",
+          "duplicate",
+          1
+        ]
+      },
+      "naf": {
+        "errors": [],
+        "families": [
+          5,
+          87,
+          83,
+          92
+        ],
+        "counties": 416,
+        "receipt": [
+          "saved",
+          "duplicate",
+          1
+        ]
+      },
+      "meso": {
+        "errors": [],
+        "families": [
+          12,
+          82,
+          82,
+          75
+        ],
+        "counties": 78,
+        "receipt": [
+          "saved",
+          "duplicate",
+          1
+        ]
+      },
+      "ee": {
+        "errors": [],
+        "families": [
+          33,
+          87,
+          83,
+          92
+        ],
+        "counties": 383,
+        "receipt": [
+          "saved",
+          "duplicate",
+          1
+        ]
+      }
+    }
+  },
+  "storage": {
+    "passed_per_map": 7,
+    "total_passed": 56,
+    "failed": 0
+  },
+  "museum": {
+    "renderer": "WebGL 2 via SwiftShader",
+    "selection_viewport": [
+      1366,
+      768
+    ],
+    "model_sweep_stage_css_px": [
+      160,
+      120
+    ],
+    "loaded_and_rendered": {
+      "sea": 86,
+      "iran": 145,
+      "naf": 173,
+      "ee": 66
+    },
+    "failed": [],
+    "scope": "Nonempty geometry and renderer completion, not a visual review of each model."
+  },
+  "not_run": [
+    "Windows start.cmd",
+    "Physical GPU",
+    "Full regional campaigns",
+    "Global world stitching",
+    "Independent environment replay"
+  ]
+}
