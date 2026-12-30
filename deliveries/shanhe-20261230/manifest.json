@@ -1,0 +1,275 @@
+[
+  {
+    "id": 1,
+    "name": "DEE_SEA_GLB_v1.zip",
+    "size": 14581571,
+    "sha256": "41d4ef6623db256601d872f660f99450bd29525ceffd2d529d742d83b7e38c0b",
+    "sha": "2b9ebe22c95d2d3d74ad7a5af462f5e76192b3c6",
+    "parts": [
+      {
+        "file": "DEE_SEA_GLB_v1.zip.001",
+        "bytes": 12000000,
+        "sha256": "f1836f576f892ff32c794338bbe8b44d6e16ec150fac4159ab6bab2ad83f14bd",
+        "sha": "dbf538dc2260a9aa22d8c27b056b140c2af2637b"
+      },
+      {
+        "file": "DEE_SEA_GLB_v1.zip.002",
+        "bytes": 2581571,
+        "sha256": "2c1223a0077880c2e8ed125a297dc6ee78124cbb16d0ddd397f823a8278c27dd",
+        "sha": "66513ed774c16c3ce82e21b552b3e915df8b3dcf"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "DEE_SEA_patch_v1.zip",
+    "size": 13617437,
+    "sha256": "c012febc432b902ffd6e522e9f21aa961a66116776ab00889f69b2266c2e1573",
+    "sha": "d0c7c715d215509c835f97dc749704674aa96fce",
+    "parts": [
+      {
+        "file": "DEE_SEA_patch_v1.zip.001",
+        "bytes": 12000000,
+        "sha256": "b8b5c6679cc32bf3f5c5c81cf4e25cb572c8d5b54de959ac62a68c73e4334590",
+        "sha": "a579254b223476291d2b521dbcc7aa16aa858c87"
+      },
+      {
+        "file": "DEE_SEA_patch_v1.zip.002",
+        "bytes": 1617437,
+        "sha256": "12a16f7f390e257a9e8b718879ddf5d0993c10b400e5e9e0818b7744e7a0802a",
+        "sha": "30f9e57b048f07a4c16d7ab40972d882c4d4b356"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "DEE_SEA_preview.webp",
+    "size": 310754,
+    "sha256": "b209c5c6c4de0303c180fa6f588f79842700c27ae485251ddf0008c8ef62fe3a",
+    "sha": "7253d50efc7c5d2443b7b29c1293d5bb5eb10fb9",
+    "parts": [
+      {
+        "file": "DEE_SEA_preview.webp",
+        "bytes": 310754,
+        "sha256": "b209c5c6c4de0303c180fa6f588f79842700c27ae485251ddf0008c8ef62fe3a",
+        "sha": "7253d50efc7c5d2443b7b29c1293d5bb5eb10fb9"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "歐亞大草原_補丁_v1.zip",
+    "size": 4442331,
+    "sha256": "5d5ad490ffcdf6b58c5e4480884c978a9bb9040fa26d6612476bd749f881a729",
+    "sha": "f8ba93fad9b875e44fa401d7e821eff8225d9492",
+    "parts": [
+      {
+        "file": "歐亞大草原_補丁_v1.zip",
+        "bytes": 4442331,
+        "sha256": "5d5ad490ffcdf6b58c5e4480884c978a9bb9040fa26d6612476bd749f881a729",
+        "sha": "f8ba93fad9b875e44fa401d7e821eff8225d9492"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "DEE_山河與人_補丁.zip",
+    "size": 20706914,
+    "sha256": "6f7678c8ab2c9031a4120dc38c417b85d348e8acf9d8414c53d9214577e03f07",
+    "sha": "bddc5b73247580cad8f9340c668f9c9edbc12f73",
+    "parts": [
+      {
+        "file": "DEE_山河與人_補丁.zip.001",
+        "bytes": 12000000,
+        "sha256": "6625da24da4c61a3bbaa9e05b690dd6c1eb5ee3db87fc4a59f61161a493997aa",
+        "sha": "e5662e4d0c0429abd70159fddbc484e7cfec72ca"
+      },
+      {
+        "file": "DEE_山河與人_補丁.zip.002",
+        "bytes": 8706914,
+        "sha256": "134c7c5cd0928872bcb924eac353c90c9a3a2d5f624384062529c282dc62db84",
+        "sha": "6696638f85c0d90d968fe20f4cb8dea000711f88"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "伊朗建築模型_GLB.zip",
+    "size": 12695487,
+    "sha256": "78b46209788c64b3cd42096f5553841733c2ac64b87c3b22b14f699de8c4f246",
+    "sha": "149b2350f3aae1c79186cb39455eb2be197463a6",
+    "parts": [
+      {
+        "file": "伊朗建築模型_GLB.zip.001",
+        "bytes": 12000000,
+        "sha256": "82a19418a9e8344205b0827f890313c21a631be7485e77a5e1907dd1fccbc449",
+        "sha": "36c5f6828117dc1e9a0b001837e00f9e9c94a55b"
+      },
+      {
+        "file": "伊朗建築模型_GLB.zip.002",
+        "bytes": 695487,
+        "sha256": "9297d907c591e6615be0ca5abae44f923d8385e6a71cb25a8a6107b32079e5d6",
+        "sha": "b6042afba0fe8377dd0dece79b9260d1835e2b8a"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "DEE_伊朗補丁_v1.zip",
+    "size": 13759864,
+    "sha256": "6291555f4f3e444ab69fe628bbd81053bc64dd5b05e4cb041fe018d99072a9ee",
+    "sha": "4a45c79d5256dfefe5023e2d2bb284b3a617f83c",
+    "parts": [
+      {
+        "file": "DEE_伊朗補丁_v1.zip.001",
+        "bytes": 12000000,
+        "sha256": "f363ffd5d2cb0358deaf44d97c0a54e607ddef96ce5988bcaff136185665666a",
+        "sha": "de1790421675c405301ce8bc1a6b50417a7165b8"
+      },
+      {
+        "file": "DEE_伊朗補丁_v1.zip.002",
+        "bytes": 1759864,
+        "sha256": "6f5dfde2492013e3431424bd9ba9664357db5603ea213bb2d35f06324ee74010",
+        "sha": "720e2c62a9544e03ab764e562e3d97ec4be795be"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "DEE_山河與人_給GPT_v1_3.zip",
+    "size": 28337874,
+    "sha256": "04bf24c33a265b518a0a1166a0cc23cda6a081a61c9a9982bc58019ac0eb0d77",
+    "sha": "ee2c34657b894a4bad7c709e53c23d5188020c8d",
+    "parts": [
+      {
+        "file": "DEE_山河與人_給GPT_v1_3.zip.001",
+        "bytes": 12000000,
+        "sha256": "6efa57620bf84629f4bffb80a09be69ac95502ae04a86eaa103370c9a94d150f",
+        "sha": "855777b3602b0e1ae9b467f1f3a19a6b1a9ba712"
+      },
+      {
+        "file": "DEE_山河與人_給GPT_v1_3.zip.002",
+        "bytes": 12000000,
+        "sha256": "86e9c4cf4d5934bca2c2f2ed32398d7249de89986d8e5b0fee10fbe5edd89190",
+        "sha": "19e8ee5cb18271a13bfbbdbb5205c5687398d88f"
+      },
+      {
+        "file": "DEE_山河與人_給GPT_v1_3.zip.003",
+        "bytes": 4337874,
+        "sha256": "c57ba864b8c7f07c1d3dcf6410043e9ec4ecced0ce4cede1b11921e08d9d5e94",
+        "sha": "26d8d2f958cd9a2d0ebcf75e8d32510c466b7d8f"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "DEE_山河與人_西歐補丁_v1_3.zip",
+    "size": 14575616,
+    "sha256": "c75a73aabf9231f837e61dd7a568b95ba83875589e000dacd1e3afb834733014",
+    "sha": "835a435176cdfcfbf6d582ba890ce24c8b1a19e9",
+    "parts": [
+      {
+        "file": "DEE_山河與人_西歐補丁_v1_3.zip.001",
+        "bytes": 12000000,
+        "sha256": "1a527b0b7ec81ad44f7d4c20203b9a9dbb2df436deb23cac67cacc336c153155",
+        "sha": "8e6c2d70420266ecd4196c2c5ecd0f29e4ff15ab"
+      },
+      {
+        "file": "DEE_山河與人_西歐補丁_v1_3.zip.002",
+        "bytes": 2575616,
+        "sha256": "76048911fd1548f1dca572f5090bd5a06c63f8b0bc26e127f889020955699e94",
+        "sha": "ef0bde5a09cde06508b4c858fe3b1e0779688cad"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "DEE_北非與埃及_建築模型_GLB.zip",
+    "size": 45082233,
+    "sha256": "c4d72008fc5f15c75c28a3bf870e5ef47c4ce0d08f7614398b0b4b47a167f063",
+    "sha": "f94289cd13c02d7a594de7e8017035daf98e34bd",
+    "parts": [
+      {
+        "file": "DEE_北非與埃及_建築模型_GLB.zip.001",
+        "bytes": 12000000,
+        "sha256": "d07b0b97812843d5d5083d3b28485a6d80caefcecc26f31e6817cdfa4bd531c3",
+        "sha": "69d64d73283c6a8a27eb10d65988fb2e0a727e6f"
+      },
+      {
+        "file": "DEE_北非與埃及_建築模型_GLB.zip.002",
+        "bytes": 12000000,
+        "sha256": "9935848e7dda589a03a4e5c62409cbdd61c85684720477d8c5a26700793b30a1",
+        "sha": "33acd0fffbbcc6e79399e78b8ff38461e9b9b00a"
+      },
+      {
+        "file": "DEE_北非與埃及_建築模型_GLB.zip.003",
+        "bytes": 12000000,
+        "sha256": "25e8de759d7cbf5cb66d1102c34bc45b124b08ac78419724636df093d18e2177",
+        "sha": "8696dab4d4e6f3435944c36bb4b21ca8a30077b3"
+      },
+      {
+        "file": "DEE_北非與埃及_建築模型_GLB.zip.004",
+        "bytes": 9082233,
+        "sha256": "2044959789be432ea90a7b5424d2d47eddf7fbd5e0ce6b251b429a8072578f76",
+        "sha": "8a785531de036e7b1bda1f507b15ba2fba5f2725"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "DEE_山河與人_北非與埃及補丁_v1_0.zip",
+    "size": 12406031,
+    "sha256": "23797d8510991276f1745f0d02362f85fbf1f1cf7c9300eccaef200854d10a4b",
+    "sha": "8c07fd4bbb57cf951829592790e6b0c81188b400",
+    "parts": [
+      {
+        "file": "DEE_山河與人_北非與埃及補丁_v1_0.zip",
+        "bytes": 12406031,
+        "sha256": "23797d8510991276f1745f0d02362f85fbf1f1cf7c9300eccaef200854d10a4b",
+        "sha": "8c07fd4bbb57cf951829592790e6b0c81188b400"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "DEE_山河與人_兩河補丁_v0_1.zip",
+    "size": 16555719,
+    "sha256": "0bf7e084e61fec1a26338707d178b29c4762d9c75490f688cd3ae5f5bd1adf80",
+    "sha": "79ac65a1f69fb6ebcfbd9057ea493b5f1c59afdc",
+    "parts": [
+      {
+        "file": "DEE_山河與人_兩河補丁_v0_1.zip.001",
+        "bytes": 12000000,
+        "sha256": "4ee9684e0d41e1f71b4f608b11b6a997d6bbb0c1b5fd4473879573d84fc68ffd",
+        "sha": "b5731a018c0d6e00b4e5389f0e0bc3b0064d8a89"
+      },
+      {
+        "file": "DEE_山河與人_兩河補丁_v0_1.zip.002",
+        "bytes": 4555719,
+        "sha256": "66ff8195d80d027b0ad42df5f4b7ef999320a9c562737fc6e5de5525a19928fc",
+        "sha": "f8b8b5c2268cd5a7be45b710309ba17a347bae9c"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "DEE_山河與人_東歐補丁_v1_0.zip",
+    "size": 20028956,
+    "sha256": "4f21ca84d277b1dcc4b35d130281266ef304fa39a41467ba5ceb644b49645a21",
+    "sha": "22d3a690aecb254c971ddc6f03a0fc8fc45e5875",
+    "parts": [
+      {
+        "file": "DEE_山河與人_東歐補丁_v1_0.zip.001",
+        "bytes": 12000000,
+        "sha256": "85944eae389bcdcd5d033da0c158c4787e0c405c2d69edfe9bc0ba8cde123873",
+        "sha": "9923b024a002226c5d5f765520c386354f60c790"
+      },
+      {
+        "file": "DEE_山河與人_東歐補丁_v1_0.zip.002",
+        "bytes": 8028956,
+        "sha256": "3ca86e680fa6b9d7f89f04fcf7932d7453165dbfdf70e44c84625f73d8c88494",
+        "sha": "ce6fcfc65ec06fb4cf5a02c03845761e3ae85014"
+      }
+    ]
+  }
+]
