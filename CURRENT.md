@@ -1,15 +1,15 @@
-# 工程現況｜2026-12-27
+# 工程現況｜2026-12-31
 
-**M1-I73 · NOT_ADMITTED**。五項殘差為零與跨解析度泥沙收斂分別驗收。電腦版支援唯讀觀測與獨立的兩村洪水對照。
+**M1-I73 · NOT_ADMITTED**。五項殘差為零與跨解析度泥沙收斂分別驗收。遊戲本輪完成八卷地圖、家族樹與模型館。物理驗收狀態沿用前輪。
 
 ## 核實位置
 
 | 對象 | 版本或證據 |
 | --- | --- |
 | dev/m1-i73 | [844aabdf4540dedce99f530820bdfcc7547b588e](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/844aabdf4540dedce99f530820bdfcc7547b588e) |
-| dev/shanhe-v1 | [ecd156b507e865ade7f287e9a2a82a992262bd8d](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/ecd156b507e865ade7f287e9a2a82a992262bd8d/games/shanhe-v1) |
+| dev/shanhe-v1 | [6f5df80f2d7892076a909560a18754e43f092b25](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1) |
 | Sea 生產與恢復工具 | [5d91c5e7](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md)，保留原模型及基底 |
-| 前一份交接 | [9206f8f5](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/9206f8f57b6c944fd0c8a3d6c350fc6310a3a128) |
+| 前一份交接 | [2174a60e](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/2174a60e79cfa170b07010909761d98eb4aba49f) |
 
 沿用先前已核對的 v0.11 原包和 170 項內部雜湊、I33／I62／I65 恢復依賴、原始 23 件 Sea 封存、六座資料庫與既有外部重播範圍。預設最新 Release 排序不能取代逐版索引。原保存庫未覆寫。
 
@@ -35,13 +35,10 @@ L4、A1 各在新工作副本從原點重推前綴再延伸，依序執行。全
 
 ## 《山河與人》
 
-[地圖與水情測試](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/ecd156b507e865ade7f287e9a2a82a992262bd8d/games/shanhe-v1/audit/RIVER.md) · [初版審查](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/ecd156b507e865ade7f287e9a2a82a992262bd8d/games/shanhe-v1/REVIEW.md) · [存檔修復](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/ecd156b507e865ade7f287e9a2a82a992262bd8d/games/shanhe-v1/audit/STORAGE.md)
+[電腦版及啟動方式](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1/desktop) · [整合前交付](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/f3238619ae512874da8b7841946ad3a19ab0ab75/deliveries/shanhe-20261230) · [測試結果](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1/desktop/proof/results.json)
 
-原包七卷與內部清冊核對通過。完整地圖只在私人副本測試。二維縮放、拖曳、行政區點選與水情按鈕通過。SwiftShader 桌面端操作逾時，實體 GPU 和完整 3D 畫質 NOT_RUN。未單獨核實 Opus 來源。手機暫緩。
+先保存 13 份原檔，共 217,100,787 bytes。從公開端取回 26 件資料，逐卷及整檔 SHA-256、12 份 ZIP CRC 通過。整合後兩庫的遊戲目錄 449 檔、交付目錄 30 檔，Git 物件與大小一致。輸出清冊 1,551 檔通過。第三方資料保留[原條件](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1/DISTRIBUTION.md)。
 
-公開遊戲目錄 421 個檔案逐一比對 Git 物件。原始 Python 668 通過、1 跳過。雙村定向 43 項和儲存 7 項通過，241 筆重開與重送後仍為 241 筆。Chromium 131 驗證四種桌面尺寸，四種合成歷史共 144 次畫面回讀與程式結果相符。
-
-- [兩村一河](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/ecd156b507e865ade7f287e9a2a82a992262bd8d/games/shanhe-v1/audit/VILLAGES.md)重用原型的耕作、移糧、用糧與守恆檢查。第 19 旬上游旱季限額 40 時，有洪水組的 B 村當旬收成從 132 降至 0，期末庫存從 203 降至 0，當旬少供 60 份。沈家從庫存吃到 3 份。灌溉供給及逐日漫岸距離為合成試驗，畫面僅供觀察。
-- 水情簿通過 8 份真實引擎投影和 10 項拒絕案例。L1、L2 在 397 和 423 ms 的已提交水深可依面積投影到兩塊 1 m² 試驗田。只用單一觀測，覆蓋不全就不算。L1 居民須等第 11 格消息到達才看得到甲田結果，重新限閱清除。角色和傳遞延遲為合成設定。換人、移動及讀取中撤回通過，舊檔晚到未擴大可見範圍。分頁隱藏以模擬事件驗證。未接入連線授權、真實農業年度、正式命令或共同世界寫入。
+Chromium 131 在八卷各抽一地、四種角色，家族樹共 32 組通過。家族規則跨語言比對 816 次，差異 0。八卷儲存測試共 56 項通過，含重開 241 筆及重送去重。模型館 SwiftShader 小視窗逐件載入 470 件。Windows 啟動器與實體 GPU 未驗。保留[早期地圖逾時及雙村證據](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/2174a60e79cfa170b07010909761d98eb4aba49f/CURRENT.md)。各卷獨立存檔，河谷預設合成案例，未接入正式世界。
 
 [下一輪操作](WORK_IN_PROGRESS.md) · [版本與歷史索引](LATEST.json) · [公開政策](docs/UNIFIED_ENGINE_POLICY.md)
