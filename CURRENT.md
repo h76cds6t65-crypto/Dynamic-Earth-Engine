@@ -9,7 +9,7 @@
 | dev/m1-i73 | [844aabdf4540dedce99f530820bdfcc7547b588e](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/844aabdf4540dedce99f530820bdfcc7547b588e) |
 | dev/shanhe-v1 | [6f5df80f2d7892076a909560a18754e43f092b25](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1) |
 | Sea 生產與恢復工具 | [5d91c5e7](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md)，保留原模型及基底 |
-| 前一份交接 | [2174a60e](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/2174a60e79cfa170b07010909761d98eb4aba49f) |
+| 前一份交接 | [a6a5d27c](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/a6a5d27c32307ce665727b760e30eb658965a98b) |
 
 沿用先前已核對的 v0.11 原包和 170 項內部雜湊、I33／I62／I65 恢復依賴、原始 23 件 Sea 封存、六座資料庫與既有外部重播範圍。預設最新 Release 排序不能取代逐版索引。原保存庫未覆寫。
 
@@ -34,6 +34,8 @@ L4、A1 各在新工作副本從原點重推前綴再延伸，依序執行。全
 - 引擎先前 56 項與後續定向 16 項均 PASS，兩批部分重疊。[局部效能](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/844aabdf4540dedce99f530820bdfcc7547b588e/integration/i73/sea_release_bench.json)每版冷暖各 6 次。第 900 ms 的單批 15 筆粗化候選，預熱後 p50 從 24.148 降至 20.026 ms。全球年度速度無法估算。全能量、動態 AMR 完整閉環、E002–006、E013–018、M0、LC07、全球幾何、視角與鏡頭、獨立驗證及正式批准仍待辦。
 
 ## 《山河與人》
+
+[整體回歸與重現方法](docs/history/SHANHE-DESKTOP-20261231.md)　公開副本原有 668 項通過，文字包 1 項跳過。以家族補丁所附五個示例包在隔離目錄補驗，該項通過。
 
 [電腦版及啟動方式](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1/desktop) · [整合前交付](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/f3238619ae512874da8b7841946ad3a19ab0ab75/deliveries/shanhe-20261230) · [測試結果](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1/desktop/proof/results.json)
 
