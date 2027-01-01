@@ -28,12 +28,18 @@ def ritter(a, b, t):
 
 
 def geometry(scale, fine_right=True, uniform=False):
-    from src.mixed_exchange_candidate import multistrip_geometry
     need(scale in (1, 2, 4), 'scale')
     center = 2*scale
     refined = {(r, center-int(not fine_right)) for r in range(scale)}
     if uniform:
         refined = set()
+    return strip(scale, refined, uniform)
+
+
+def strip(scale, refined, uniform=False):
+    """Use the same physical cut even when peripheral columns change."""
+    from src.mixed_exchange_candidate import multistrip_geometry
+    center = 2*scale
     m = multistrip_geometry(scale, 4*scale, 1000//scale, refined)
     fine = tuple('/t' in k for k in m.keys)
     col = [int(k.split('c')[1].split('/')[0]) for k in m.keys]
@@ -124,7 +130,14 @@ def simulate(grid, direction, sync, contact=False, *, duration=TIME):
         # gate within two stencil updates (at least two parents per side).
         return dict(result, exact_tracer_kg=float(t),
                     tracer_error_kg=float(direction*total[3]-t))
-    need(t == duration and 2*C*float(t) < 2, 'reference time')
+    need(t == duration, 'reference time')
+    return score(grid, direction, x, t, result)
+
+
+def score(grid, direction, x, t, result):
+    """Compare final extensive stocks with Ritter using the actual closing grid."""
+    n = grid.scale
+    need(0 < 2*C*float(t) < 2, 'reference time')
     volumes = [F()]*(4*n)
     for c, state in zip(grid.col, x, strict=True):
         volumes[c] += state[0]

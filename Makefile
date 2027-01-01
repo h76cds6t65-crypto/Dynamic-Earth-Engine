@@ -182,3 +182,12 @@ sea-window-compare: inputs
 	@$(PYTHON) $(AMR)/sea_window_compare.py "$(M1_ROOT)/.." "$(SEA_MANIFEST)"
 test-e018-reference: inputs
 	@$(PYTHON) $(AMR)/test_e018_reference.py
+
+# Isolated E017/E018 fixed-bed replay and desktop fixture
+.PHONY: amr-transport test-amr-transport export-amr-strip
+amr-transport: inputs
+	@$(PYTHON) $(AMR)/run_amr_transport.py --suite
+test-amr-transport: inputs
+	@$(PYTHON) $(AMR)/test_amr_transport.py
+export-amr-strip: inputs
+	@$(PYTHON) $(AMR)/export_amr_replay.py
