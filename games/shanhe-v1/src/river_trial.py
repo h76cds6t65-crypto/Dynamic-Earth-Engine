@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 """Isolated desktop study. Only synthetic fixtures enter this observer projection.
 
 Run from games/shanhe-v1 with python3 -m src.river_trial [--check].

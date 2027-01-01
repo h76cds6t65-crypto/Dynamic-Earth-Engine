@@ -18,12 +18,14 @@ Start with the [handoff index](https://github.com/h76cds6t65-crypto/Dynamic-Eart
 
 ## 授權 · License
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
-本專案有權授權的原創成果採用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。非排除對象遵守條款時，可研究、使用、修改、散布和商用。請保留所需聲明並向下游傳遞第 2 條。第 2 條界定 Anthropic 等排除對象、獨立使用者的工具選擇及保留權利。此為原始碼可取得的自訂授權，不屬於 OSI 開放原始碼授權。第三方內容及既有合法授權另行保留。
+適用的專案原創成果採用 [MIT + No Capture License (MITNC-1.1)](LICENSE)。符合條款且未受排除的使用者可研究、修改、散布與商用。第 2 條依行為界定排除對象與例外。請保留完整授權、著作權、SPDX 與相關署名及權利標識。已發出的 1.0 副本及第三方內容沿用各自條款。
 
-Eligible original work is available under [MITNC-1.0](LICENSE), a custom source-available license. Subject to its terms, non-excluded users may research, use, modify, distribute and commercialize the work. Preserve the required notices and pass Section 2 downstream. See Section 2 for the exact Anthropic exclusions, reservations and independent tool-use provision. Third-party terms and prior lawful grants remain in place.
+[MITNC-1.1](LICENSE) is a custom source-available license for eligible original work. NC means **No Capture**. Commercial use is possible under its terms. See Section 1 for required notices and downstream obligations, and Section 2 for conduct-based exclusions, exceptions and independent use of AI services. Earlier grants and third-party terms remain in place.
 
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+SPDX-License-Identifier: LicenseRef-MITNC-1.1
 
-[第三方清冊 · Third-party notices](THIRD_PARTY_NOTICES.md) · [適用範圍及遷移 · Scope and migration](docs/LICENSE_MIGRATION.md) · [官方來源 · Upstream](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)
+Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
+[第三方清冊 · Third-party notices](THIRD_PARTY_NOTICES.md) · [遷移與例外 · Migration and exceptions](docs/LICENSE_MIGRATION.md) · [上游 v1.1](https://github.com/the-shop/mitnc/releases/tag/v1.1)
