@@ -158,3 +158,17 @@ test-sea-opening: inputs
 sea-opening: inputs
 	@test -n "$(SEA_MANIFEST)" && test -n "$(TRUSTED)" && test -d "$(M1_ROOT)/../L2/world"
 	@$(PYTHON) $(AMR)/sea_opening.py "$(M1_ROOT)/.." "$(SEA_MANIFEST)" "$(TRUSTED)"
+
+# Surface energy diagnostics. The AMR control uses a disposable ledger.
+.PHONY: test-face-energy sea-face-energy sea-face-cycle sea-face-front
+test-face-energy: inputs
+	@$(PYTHON) $(AMR)/test_sea_energy.py
+	@$(PYTHON) $(AMR)/test_sea_face_energy.py
+sea-face-energy: inputs
+	@test -f "$(SEA_MANIFEST)" && (test "$(CASE)" = L1 || test "$(CASE)" = L2)
+	@$(PYTHON) $(AMR)/sea_face_energy.py "$(M1_ROOT)/.." "$(SEA_MANIFEST)" "$(CASE)"
+sea-face-cycle: inputs
+	@$(PYTHON) $(AMR)/sea_face_cycle.py "$(M1_ROOT)"
+sea-face-front: inputs
+	@test -f "$(SEA_MANIFEST)"
+	@$(PYTHON) $(AMR)/sea_face_front.py "$(M1_ROOT)/.." "$(SEA_MANIFEST)"

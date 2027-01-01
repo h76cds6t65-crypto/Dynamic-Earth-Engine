@@ -95,7 +95,7 @@ def audit(model,old,event,residuals):
                 nonzero_suspended_carbon=nz['suspended_carbon'],nonzero_bed=nz['bed'])
 
 
-def run(root):
+def run(root,*,observe=None):
     model = SeaCoast(root,1,cached=True)
     from src.r02_epoch_ledger import Ledger, pin, token
     from batch_ledger import BatchLedger
@@ -125,7 +125,10 @@ def run(root):
                 else:
                     body = dict(opening=pin(old),**change)
                 head = ledger.commit(head,kind,body)
-                records.append(audit(model,old,ledger.verify(head),residuals))
+                event = ledger.verify(head)
+                records.append(audit(model,old,event,residuals))
+                if observe is not None:
+                    observe(model,old,event)
             need(head[:3]==(4,2,2*NS) and [r['cells'] for r in records]==[53,53,46,46],
                  'endpoint')
             prefix = list(head)
@@ -136,6 +139,8 @@ def run(root):
             for seq,raw in ledger.db.execute('SELECT seq,body FROM epoch_events WHERE seq>4 ORDER BY seq'):
                 event = json.loads(raw)
                 data = audit(model,old,event,residuals)
+                if observe is not None:
+                    observe(model,old,event)
                 old = event['state']
                 need(seq==event['seq'] and data['cells']==46 and data['kind']=='advance',
                      'post-merge topology')

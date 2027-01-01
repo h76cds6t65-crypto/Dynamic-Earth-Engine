@@ -1,0 +1,133 @@
+{
+  "first": {
+    "J": {
+      "change": -29082.942262324512,
+      "cut_advective": 1695.3178773463098,
+      "cut_change": 6898.111485965889,
+      "cut_defect": -18405.434663508724,
+      "cut_jump": 22651.72296076578,
+      "cut_pressure": 882.5337106234774,
+      "cut_temporal": 73.97160073904631,
+      "frozen_shift": 0.0,
+      "interior": -29206.547776299823,
+      "temporal": 128.23805219279444,
+      "wall": -4.6325382174872995
+    },
+    "at_step": 50,
+    "face_counts": {
+      "above_tol": 0,
+      "cut": 400,
+      "interior": 3608,
+      "positive": 0,
+      "wall": 1102
+    },
+    "face_index": 0,
+    "max_cell_error_J": 6.752671338761118e-14,
+    "max_signed_spatial_J": -0.0,
+    "positive_steps": 0
+  },
+  "formal": "NOT_ADMITTED",
+  "full_energy": "NOT_RUN",
+  "head": [
+    52,
+    2,
+    50000000,
+    "aa88a895e45caffdd23f9d5bc0f004b88b134b80a0e3d74bf1b5c8c59e6ea17f"
+  ],
+  "register_entries": 596,
+  "remaps": [
+    {
+      "parents": 25,
+      "seq": 1,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 3,
+      "surface_change_J": 0
+    }
+  ],
+  "scope": "SeaCoast 50 ms prescribed reversible control, not A1",
+  "second": {
+    "J": {
+      "change": -28822.071884429053,
+      "cut_advective": 1717.8503858901213,
+      "cut_change": 6993.770394667959,
+      "cut_defect": -18234.490307700013,
+      "cut_jump": 22544.577205645877,
+      "cut_pressure": 893.3810476134901,
+      "cut_temporal": 72.45206321848438,
+      "frozen_shift": 10.796441498939478,
+      "interior": -28943.15130328843,
+      "temporal": 125.9641570994307,
+      "wall": -4.884738240057616
+    },
+    "at_step": 1,
+    "face_counts": {
+      "above_tol": 60,
+      "cut": 400,
+      "interior": 3608,
+      "positive": 173,
+      "wall": 1102
+    },
+    "face_index": 85,
+    "max_cell_error_J": 5.1263541793867446e-14,
+    "max_signed_spatial_J": 0.00022039980504045786,
+    "positive_steps": 0
+  },
+  "second_coarse_J": {
+    "absolute_cell_correction": 37.27426597652385,
+    "coarse_actual": -15913.515671099698,
+    "correction": -36.79090954930644,
+    "provisional": -15876.724761550391
+  },
+  "second_excess": {
+    "above_threshold_J": 1e-10,
+    "by_face_type": {
+      "coarse": 60
+    },
+    "first": {
+      "actual_J": 5.331350203292118e-05,
+      "face": 5,
+      "left": "west:r2c0",
+      "level": "coarse",
+      "predictor_J": 0.0,
+      "right": "west:r3c0",
+      "start_ns": 500000,
+      "synchronous_J": -4.237583985274018e-05
+    },
+    "paired_above": 60,
+    "paired_first": {
+      "combined_J": 5.331350203292118e-05,
+      "face": 5,
+      "first_J": 0.0,
+      "level": "coarse",
+      "second_J": 5.331350203292118e-05,
+      "start_ns": 500000
+    },
+    "paired_peak": {
+      "combined_J": 0.00022039980504045786,
+      "face": 85,
+      "first_J": 0.0,
+      "level": "coarse",
+      "second_J": 0.00022039980504045786,
+      "start_ns": 500000
+    },
+    "peak": {
+      "actual_J": 0.00022039980504045786,
+      "face": 85,
+      "left": "east:r0c0",
+      "level": "coarse",
+      "predictor_J": 0.0,
+      "right": "east:r0c1",
+      "start_ns": 500000,
+      "synchronous_J": -0.000209769737963994
+    },
+    "positive_sum_J": 0.0006282086738086135,
+    "predictor_above": 0,
+    "synchronous_above": 0
+  },
+  "uncached_reopen": "PASS",
+  "unchanged_control": "PASS",
+  "windows": 50
+}

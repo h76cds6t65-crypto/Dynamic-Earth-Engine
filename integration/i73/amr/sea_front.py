@@ -88,7 +88,7 @@ def inherit(before,after,wet):
     return sorted(result)
 
 
-def window(patch,state,dt):
+def window(patch,state,dt,*,observe=None):
     """Hydraulic predictor frozen for the pair, live local sources per micro."""
     from window import HydroWindow,registers
     from src.r02_epoch_ledger import pin
@@ -110,6 +110,8 @@ def window(patch,state,dt):
         mid,r = solve(m,u,'advance',dict(opening=pin(u),dt_ns=half))
         need(not r['reset'] and mid['tick']==u['tick']+half,'unpaid reset or clock')
         patch.audit(m,u,mid,r)
+        if observe is not None:
+            observe(grid,u,r,hydro.start)
         old,change = patch.project(m,wet,mid)
         records.append(r)
         changes.append(change)

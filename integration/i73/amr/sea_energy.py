@@ -113,7 +113,8 @@ def row_terms(a,z,z1,initial,final,rain,delta,side,wall,local,drag,rounding):
     return changes,(e0,e6)
 
 
-def step(model,old,new,r):
+def step(model,old,new,r,observer=None):
+    cells = []
     start,end = old['core'],new['core']
     wet = set(old['wet'])
     n = len(model.keys)
@@ -128,12 +129,18 @@ def step(model,old,new,r):
         rain = q(fall)
         need(rain==(0 if key in wet else a/10**8) and outgoing[i]<=initial[0]+rain,'rain or donor')
         need(loc[0]==key and q(b1[2])-q(b[2])==q(loc[1][3])-q(loc[1][2]),'pore inventory')
-        changes,(first,last) = row_terms(a,bed(b,d,a),bed(b1,d,a),initial,final,rain,
+        z = bed(b,d,a)
+        changes,(first,last) = row_terms(a,z,bed(b1,d,a),initial,final,rain,
                                         delta[i],side[i],wall[i],loc[1],drag,rounding)
+        if observer is not None:
+            stock = (initial[0]+rain,*initial[1:])
+            cells.append((a,z,stock,tuple(delta[i]),sum(changes[1:4])))
         for name,value in zip(FIELDS,changes,strict=True):
             sums[name].append(float(value))
         sums['opening'].append(float(first))
         sums['closing'].append(float(last))
+    if observer is not None:
+        observer(model,tuple(cells),r)
     return {name:fsum(items) for name,items in sums.items()}
 
 
@@ -149,7 +156,7 @@ def summary(steps):
                                         for row in steps))
 
 
-def audit(base,manifest,world):
+def audit(base,manifest,world,observer=None):
     raw = manifest.read_bytes()
     need(sha256(raw).hexdigest()==PIN and world in ('L1','L2'),'source')
     doc = json.loads(raw)
@@ -179,7 +186,9 @@ def audit(base,manifest,world):
                 need(canonical(s)==canonical(model.initial),'origin')
             else:
                 need(e['kind']=='advance' and e['request']==dict(opening=pin(old),dt_ns=MS),'request')
-                steps.append(step(model,old,s,e['receipt']['transport']))
+                steps.append(step(model,old,s,e['receipt']['transport'],observer))
+                if observer is not None:
+                    need(canonical(e)==body,'event changed during audit')
             prev,old = h,s
     need([i,0,i*MS,h]==w['head'] and len(steps)==1000 and bound(directory,trust)==(path,w),'seal')
     total = summary(steps)

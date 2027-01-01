@@ -1,0 +1,66 @@
+{
+  "first_500ms": {
+    "J": {
+      "change": -265085.44427688955,
+      "cut_advective": 75372.66875223326,
+      "cut_change": 190467.44324771446,
+      "cut_defect": -153948.65207739998,
+      "cut_jump": 239826.774918818,
+      "cut_pressure": 28703.289886829185,
+      "cut_temporal": 513.3617672340101,
+      "interior": -247471.04692326495,
+      "temporal": 809.5189427831278,
+      "wall": -18423.916296407733
+    },
+    "at_step": 500,
+    "face_counts": {
+      "above_tol": 0,
+      "cut": 2000,
+      "interior": 20000,
+      "positive": 0,
+      "wall": 10000
+    },
+    "face_index": 45,
+    "max_cell_error_J": 3.241851231905457e-13,
+    "max_signed_spatial_J": -0.0,
+    "positive_steps": 0
+  },
+  "formal": "NOT_ADMITTED",
+  "full": {
+    "J": {
+      "change": -301579.99183315865,
+      "cut_advective": 163555.2134132535,
+      "cut_change": 303245.0242288083,
+      "cut_defect": -169534.50468875174,
+      "cut_jump": 243493.43299781406,
+      "cut_pressure": 65169.32813029196,
+      "cut_temporal": 561.5543762004671,
+      "interior": -277988.63377976837,
+      "temporal": 906.3246000675646,
+      "wall": -24497.682653457847
+    },
+    "at_step": 921,
+    "face_counts": {
+      "above_tol": 0,
+      "cut": 4000,
+      "interior": 40000,
+      "positive": 0,
+      "wall": 20000
+    },
+    "face_index": 45,
+    "max_cell_error_J": 3.241851231905457e-13,
+    "max_signed_spatial_J": -0.0,
+    "positive_steps": 0
+  },
+  "full_energy": "NOT_RUN",
+  "head": [
+    1000,
+    0,
+    1000000000,
+    "de5071f09d49e8ba6cd5f30fec0af128ea1fffd4889285292127f13d678f1c5e"
+  ],
+  "prior_audit": "PASS",
+  "scope": "E018 synchronous surface face stage only",
+  "unchanged_events": 1000,
+  "world": "L1"
+}

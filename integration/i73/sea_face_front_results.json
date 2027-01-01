@@ -1,0 +1,252 @@
+{
+  "chain_rows": 835,
+  "first": {
+    "J": {
+      "change": -3352.394940881559,
+      "cut_advective": 2032.54450700019,
+      "cut_change": 3076.239786649278,
+      "cut_defect": -1930.8680141485659,
+      "cut_jump": 2290.524886730343,
+      "cut_pressure": 677.2718958842497,
+      "cut_temporal": 6.766511183061188,
+      "frozen_shift": 0.0,
+      "interior": -3081.9436584077457,
+      "temporal": 10.953602486986819,
+      "wall": -281.40488496080013
+    },
+    "at_step": 18,
+    "face_counts": {
+      "above_tol": 0,
+      "cut": 144,
+      "interior": 3199,
+      "positive": 0,
+      "wall": 501
+    },
+    "face_index": 2,
+    "max_cell_error_J": 2.2758379382425975e-14,
+    "max_signed_spatial_J": 0.0,
+    "positive_steps": 0
+  },
+  "formal": "NOT_ADMITTED",
+  "full_energy": "NOT_RUN",
+  "full_replay_this_run": false,
+  "head": [
+    834,
+    18,
+    816000000,
+    "0b9fab7caa1aa4aeea6b38ad3b8ad22030d009d863f69ca74a0b4e5f7d7cd438"
+  ],
+  "register_entries": 478,
+  "remaps": [
+    {
+      "parents": 25,
+      "seq": 1,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 177,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 187,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 207,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 212,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 237,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 250,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 306,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 421,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 460,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 485,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 567,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 651,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 714,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 723,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 764,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 779,
+      "surface_change_J": 0
+    },
+    {
+      "parents": 25,
+      "seq": 829,
+      "surface_change_J": 0
+    }
+  ],
+  "replayed_events": [
+    1,
+    2,
+    177,
+    178,
+    187,
+    188,
+    207,
+    208,
+    212,
+    213,
+    237,
+    238,
+    250,
+    251,
+    306,
+    307,
+    421,
+    422,
+    460,
+    461,
+    485,
+    486,
+    567,
+    568,
+    651,
+    652,
+    714,
+    715,
+    723,
+    724,
+    764,
+    765,
+    779,
+    780,
+    829,
+    830
+  ],
+  "scope": "Original A1 through 816 ms. Physics only at remaps and next advances.",
+  "second": {
+    "J": {
+      "change": -3332.349737096119,
+      "cut_advective": 2033.7178302545838,
+      "cut_change": 3084.2208288694737,
+      "cut_defect": -1917.0368981748177,
+      "cut_jump": 2282.8345975270317,
+      "cut_pressure": 678.1186339254645,
+      "cut_temporal": 6.586665337211644,
+      "frozen_shift": 3.8297230298480716,
+      "interior": -3063.5653921738403,
+      "temporal": 10.71696255347897,
+      "wall": -279.501307475758
+    },
+    "at_step": 13,
+    "face_counts": {
+      "above_tol": 47,
+      "cut": 144,
+      "interior": 3199,
+      "positive": 59,
+      "wall": 501
+    },
+    "face_index": 204,
+    "max_cell_error_J": 3.2029934260435766e-14,
+    "max_signed_spatial_J": 0.0020145513335536685,
+    "positive_steps": 0
+  },
+  "second_coarse_J": {
+    "absolute_cell_correction": 9.261242083003788,
+    "coarse_actual": -801.4182024596379,
+    "correction": -0.7549414410861564,
+    "provisional": -800.6632610185517
+  },
+  "second_excess": {
+    "above_threshold_J": 1e-10,
+    "by_face_type": {
+      "coarse": 46,
+      "wall": 1
+    },
+    "first": {
+      "actual_J": 8.920310795623721e-08,
+      "face": 2,
+      "left": "west:r3c0",
+      "level": "wall",
+      "predictor_J": -4.912636191539699e-09,
+      "right": null,
+      "start_ns": 175500000,
+      "synchronous_J": -5.114068889672252e-09
+    },
+    "paired_above": 47,
+    "paired_first": {
+      "combined_J": 8.429047176469752e-08,
+      "face": 2,
+      "first_J": -4.912636191539699e-09,
+      "level": "wall",
+      "second_J": 8.920310795623721e-08,
+      "start_ns": 175500000
+    },
+    "paired_peak": {
+      "combined_J": 0.0020144967259193643,
+      "face": 204,
+      "first_J": -5.4607634304383544e-08,
+      "level": "coarse",
+      "second_J": 0.0020145513335536685,
+      "start_ns": 638500000
+    },
+    "peak": {
+      "actual_J": 0.0020145513335536685,
+      "face": 204,
+      "left": "east:r3c1",
+      "level": "coarse",
+      "predictor_J": -5.4607634304383544e-08,
+      "right": "east:r3c2",
+      "start_ns": 638500000,
+      "synchronous_J": -5.4767009474048616e-08
+    },
+    "positive_sum_J": 0.014481124411638584,
+    "predictor_above": 0,
+    "synchronous_above": 0
+  },
+  "windows": 18
+}
