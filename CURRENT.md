@@ -1,26 +1,26 @@
-# 工程現況｜2026-12-31
+# 工程現況｜2027-01-01
 
-**M1-I73 · NOT_ADMITTED**。五項殘差為零與跨解析度泥沙收斂分別驗收。遊戲本輪完成八卷地圖、家族樹與模型館。物理驗收狀態沿用前輪。
+**M1-I73 · NOT_ADMITTED**。五項殘差為零與跨解析度泥沙收斂分別驗收。本輪更新 [MITNC-1.1](docs/LICENSE_MIGRATION.md)，核對 Dots 既有證據。模型、遊戲邏輯及門檻未變。[本輪回歸](WORK_IN_PROGRESS.md)共 89 項通過，補齊歷史庫後零跳過。
 
 ## 核實位置
 
 | 對象 | 版本或證據 |
 | --- | --- |
-| dev/m1-i73 | [844aabdf4540dedce99f530820bdfcc7547b588e](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/844aabdf4540dedce99f530820bdfcc7547b588e) |
-| dev/shanhe-v1 | [6f5df80f2d7892076a909560a18754e43f092b25](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1) |
+| dev/m1-i73 | [755387becf21aa9ac0a71bdefeafd3719f944ae7](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/755387becf21aa9ac0a71bdefeafd3719f944ae7) |
+| dev/shanhe-v1 | [b6721d41f8327ac608bc7f31a932933b6417e8b1](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/b6721d41f8327ac608bc7f31a932933b6417e8b1/games/shanhe-v1) |
 | Sea 生產與恢復工具 | [5d91c5e7](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/5d91c5e7d15caa66d915a619ae82fc1797a950cf/integration/i73/SEA.md)，保留原模型及基底 |
-| 前一份交接 | [a6a5d27c](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/a6a5d27c32307ce665727b760e30eb658965a98b) |
+| 前一份交接 | [12ef2dcd](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/12ef2dcdaa9bc7bb79ee1ad49bf687c07fdf13ed) |
 
 沿用先前已核對的 v0.11 原包和 170 項內部雜湊、I33／I62／I65 恢復依賴、原始 23 件 Sea 封存、六座資料庫與既有外部重播範圍。預設最新 Release 排序不能取代逐版索引。原保存庫未覆寫。
 
-| 世界 | 當前本機 ms | 當前列數 | 原 Dots 重播 ms | 移動海域回流 |
+| 世界 | 當前本機 ms | 當前列數 | Dots 重播 ms | 移動海域回流 |
 | --- | ---: | ---: | ---: | --- |
 | C1、C2 各自 | 1,000 | 1,001 | 1,000 | FAIL |
 | L1、L2 各自 | 1,000 | 1,001 | 1,000 | PASS |
-| L4 | 1,000 | 1,001 | 672 | PASS |
-| A1 | 1,000 | 1,020 | 816 | PASS |
+| L4 | 1,000 | 1,001 | 1,000 | PASS |
+| A1 | 1,000 | 1,020 | 1,000 | PASS |
 
-L4、A1 各在新工作副本從原點重推前綴再延伸，依序執行。全鏈 64、66 段同模型重播、SQLite 完整性及終點核對通過。含孔隙水、固體、碳及兩軸含衝量動量殘差均為零。兩份增量共 21 + 11 卷，遠端讀回與本地逐位元組還原通過。重建後的共同區比較與原結果相同。Dots 新 Release 與新增區段的異環境重播 PENDING，獨立求解器 NOT_RUN。
+L4、A1 各在新工作副本從原點重推前綴再延伸，依序執行。全鏈 64、66 段同模型重播、SQLite 完整性及終點核對通過。含孔隙水、固體、碳及兩軸含衝量動量殘差均為零。兩份增量共 21 + 11 卷，遠端讀回與本地逐位元組還原通過。重建後的共同區比較與原結果相同。2026-12-28 Dots 兩份 Release 共 38 件讀回、兩庫重建及同模型異環境重播至一秒 PASS。L4 清冊僅差末行換行。獨立求解器 NOT_RUN。
 
 ## 物理與驗收
 
@@ -37,9 +37,9 @@ L4、A1 各在新工作副本從原點重推前綴再延伸，依序執行。全
 
 [整體回歸與重現方法](docs/history/SHANHE-DESKTOP-20261231.md)　公開副本原有 668 項通過，文字包 1 項跳過。以家族補丁所附五個示例包在隔離目錄補驗，該項通過。
 
-[電腦版及啟動方式](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1/desktop) · [整合前交付](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/f3238619ae512874da8b7841946ad3a19ab0ab75/deliveries/shanhe-20261230) · [測試結果](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1/desktop/proof/results.json)
+[電腦版及啟動方式](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/b6721d41f8327ac608bc7f31a932933b6417e8b1/games/shanhe-v1/desktop) · [整合前交付](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/f3238619ae512874da8b7841946ad3a19ab0ab75/deliveries/shanhe-20261230) · [測試結果](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/b6721d41f8327ac608bc7f31a932933b6417e8b1/games/shanhe-v1/desktop/proof/results.json)
 
-先保存 13 份原檔，共 217,100,787 bytes。從公開端取回 26 件資料，逐卷及整檔 SHA-256、12 份 ZIP CRC 通過。整合後兩庫的遊戲目錄 449 檔、交付目錄 30 檔，Git 物件與大小一致。輸出清冊 1,551 檔通過。第三方資料保留[原條件](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1/DISTRIBUTION.md)。
+先保存 13 份原檔，共 217,100,787 bytes。從公開端取回 26 件資料，逐卷及整檔 SHA-256、12 份 ZIP CRC 通過。整合後兩庫的遊戲目錄 449 檔、交付目錄 30 檔，Git 物件與大小一致。輸出清冊 1,551 檔通過。第三方資料保留[原條件](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/b6721d41f8327ac608bc7f31a932933b6417e8b1/games/shanhe-v1/DISTRIBUTION.md)。
 
 Chromium 131 在八卷各抽一地、四種角色，家族樹共 32 組通過。家族規則跨語言比對 816 次，差異 0。八卷儲存測試共 56 項通過，含重開 241 筆及重送去重。模型館 SwiftShader 小視窗逐件載入 470 件。Windows 啟動器與實體 GPU 未驗。保留[早期地圖逾時及雙村證據](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/2174a60e79cfa170b07010909761d98eb4aba49f/CURRENT.md)。各卷獨立存檔，河谷預設合成案例，未接入正式世界。
 

@@ -1,44 +1,34 @@
-# MITNC-1.0 授權遷移紀錄 · Licensing decision
+# MITNC-1.1 授權遷移紀錄
 
-2026-12-20（臺灣時間）。此決策補上 v0.11 第 04 節尚待選擇的軟體授權。保留原規格、資料分權、科學前置、歷史證據、備份及批准制度。正式文本為根目錄 [LICENSE](../LICENSE)。
+2027-01-01（臺灣時間）。本次依專案擁有者指示更新 [LICENSE](../LICENSE)。自各分支首次採用本版的提交起，專案自有或已取得改授權同意的原創成果，預設採 MIT + No Capture License（`LicenseRef-MITNC-1.1`）。本次對 main 的授權僅及於這次授權文件更新。
 
-## 適用範圍 · Scope
+## 哪些內容適用
 
-自各分支首次加入本授權的提交起，專案權利人對有權授權的原創程式、文件、數值模型、研究、測試工具、基準、設定及其餘適格成果採用 MIT + NO CLAUDE License (MITNC-1.0)。識別為 `LicenseRef-MITNC-1.0`。未來新增的適格原創內容沿用此授權。僅在已確定適用的範圍內授權，檔案所在目錄、作者帳號、合併或備份均不證明權利歸屬。
+- 程式、研究、文件、數值模型、基準、測試及設定依實際權利逐件判斷。適用範圍限權利人自有，或已取得全體相關貢獻者書面同意的內容。未釐清權利的部分不納入。提交者帳號、使用的工具與公開託管位置都不能證明權利歸屬。
+- 已依 1.0 發出的副本維持原授權。參閱[原專案全文](../LICENSES/LicenseRef-MITNC-1.0.txt)、[首次遷移及生效紀錄](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/69239abe85072eb3b932bf06e6e274f3456588e0/docs/LICENSE_MIGRATION.md)與[第三方清冊](../THIRD_PARTY_NOTICES.md)。不撤銷既有合法授權，也不改動封存、先前版本或私人資產的公開權限。
+- 《山河與人》原始交付包、外部模型、地圖、氣候與語言資料、字型和函式庫的權利分開核對。沿用[遊戲來源與限制](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/dev/shanhe-v1/games/shanhe-v1/DISTRIBUTION.md)。不覆寫第三方條款、舊版規格或歷史實驗紀錄。
+- 引擎的 `integration/i73/amr/restore_front.py` 與 `restore_sea.py` 保留 1.0。兩者與 `restore_amr.py` 共同受既有 Sea 清冊逐位元組驗證。復原時用原清冊和原工具，勿調低驗證要求。重現舊實驗或效能基準請取當時提交，例如[更新前的 I73](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/844aabdf4540dedce99f530820bdfcc7547b588e)。
 
-Existing lawful grants remain intact. Third-party materials and contributions lacking relicensing authority are outside this grant. Keep their original terms, notices and attribution. Never replace an existing third-party header. See [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md). Archived snapshots retain their historical status. This decision neither revises evidence nor asserts permission to publish private assets.
+## 版本核對
 
-## 官方版本與核對
+| 對象 | SHA-256 |
+| --- | --- |
+| [上游 v1.1 原文](https://github.com/the-shop/mitnc/blob/8dea197056e82416279401cd7223d6ff8ad0f198/LICENSE) | `0949c23956044756098dd944286457dcaceb2d894a81a5b9e5705468c3a9b35b` |
+| 本專案 LICENSE | `456243ea8165e06e29e410651f94ebc67f39d3a7daefaaa6b21becd4493fc603` |
+| 本專案 1.0 歷史全文 | `10b5cba066053746469394d0ccc3bf7497334dd1963dde1a70d914773062fb08` |
 
-- [The Shop 官方來源](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)與[使用說明](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/README.md)，提交 `c60939f0d38bcd3368c16680de33d2cf96adb87a`。官方 LICENSE 的 SHA-256 為 `2090f6c6012b88de074e5c60de0a0fcd54bccae4b6250be747ebe0e90c9dfb71`。
-- 依官方說明，著作權行使用 2026 年及公開專案擁有者帳號 `h76cds6t65-crypto`。未推定個人法定姓名。其餘位元組完全相同。專案 LICENSE 的 SHA-256 為 `10b5cba066053746469394d0ccc3bf7497334dd1963dde1a70d914773062fb08`。
-- 本次核對三個分支的 245 個不同檔案內容、各分支 README 與 LICENSE 路徑歷史及倉庫公開 Release。原先均無根 LICENSE，main 的簡介曾以 Open-source 描述初衷。未發現指定套件授權的設定檔、既有授權徽章或公開 Release。這項檢查未涵蓋所有舊分支、離線授權、外部合約或個別貢獻者權利鏈。
-- MITNC 屬 source-available。因[開放原始碼定義第 5 項](https://opensource.org/osd)的限制，發布資料應避免單獨使用「MIT」「OSI 開源」等標籤。託管平台的 Other 或 NOASSERTION 只反映自動識別。
-- 現行範圍限 main、handoff 及 dev/m1-i73。其他分支日後整合時先核對來源及權利。原始封存、歷史提交與事件鏈保持原樣。私人備份繼續依原本權限管理。
+[上游發布](https://github.com/the-shop/mitnc/releases/tag/v1.1)標籤指向 `8dea197056e82416279401cd7223d6ff8ad0f198`。依[採用說明](https://github.com/the-shop/mitnc/blob/8dea197056e82416279401cd7223d6ff8ad0f198/README.md)保留原著作權行 `Copyright (c) 2026 h76cds6t65-crypto`，其餘位元組與範本一致。2027 是更新日期。以下列出每個分支的遷移前版本，下一個加入 1.1 的提交為生效點。
 
-## 工具、模型及長期合作
+| 分支 | 遷移前提交 |
+| --- | --- |
+| `handoff` | [12ef2dcdaa9bc7bb79ee1ad49bf687c07fdf13ed](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/12ef2dcdaa9bc7bb79ee1ad49bf687c07fdf13ed) |
+| `dev/m1-i73` | [844aabdf4540dedce99f530820bdfcc7547b588e](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/844aabdf4540dedce99f530820bdfcc7547b588e) |
+| `dev/shanhe-v1` | [6f5df80f2d7892076a909560a18754e43f092b25](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/6f5df80f2d7892076a909560a18754e43f092b25) |
+| `main` | [69239abe85072eb3b932bf06e6e274f3456588e0](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/69239abe85072eb3b932bf06e6e274f3456588e0) |
 
-以下為專案操作流程，不另設授權條件。所有定義、例外、範圍及補救依 LICENSE 第 1 至 3 條原文。
+## 發布和復原檢查
 
-1. 原創成果的副本或重要部分須保留要求的聲明。再散布、轉授權及衍生作品（包括衍生資料集、權重及基準）須遵守第 2 條的下游要求。不得向排除對象轉授權、轉交、出售或明知而提供受涵蓋成果。公開託管本身受第 2(c) 條保障。
-2. 依第 2(a) 條核對主體、控制關係、代表身分及實際受益人。Claude、Claude Code、Opus 與代理平台依實際營運和用途判斷。不得簡化成禁止一切獨立使用者選用某個工具。第 2(c) 條保留獨立第三方為自身非 Anthropic 目的選用工具的自由，並未賦予 Anthropic 或關係企業留存、訓練、評測、蒸餾或其他使用權利。
-3. 團隊預設改用本機測試、直接程式審查或權利相容的服務。使用代管平台前檢查實際模型路由、受益方、服務條款、留存、回饋、訓練與評測。僅關閉訓練不足以判斷其他用途。無法核實時先用獨立撰寫、未含本案材料的抽象問題，停用自動整庫匯入與回傳。私人檔案及 Dots 備份不得移交未獲授權的第三方。參考[商用資料用途](https://privacy.anthropic.com/en/articles/7996868-is-my-data-used-for-model-training)及[留存](https://privacy.anthropic.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data)。
-4. 不對歷史工具使用作追溯判定。公開 GitHub 中的 LICENSE 不會技術性阻擋爬蟲。對未來自有站點可另行決定是否啟用爬蟲控制。未更改主機、第三方帳戶或已授予的權利。
-
-## 發布及恢復
-
-- 從歷史封存還原時保留原件，在新的發布副本套用生效紀錄及權利清冊。對照 LICENSE 全檔雜湊、README 及 SPDX，檢查原始檔、發行包及適用第三方通知。舊檔不得反向覆蓋現行政策。
-- 如新增 Python PEP 639 套件，使用 `LicenseRef-MITNC-1.0` 並納入 LICENSE。npm 使用 `SEE LICENSE IN LICENSE`，Cargo 使用 `license-file = "LICENSE"` 且避免重複宣告 license。混合授權交付物另作元件及成員審查。
-- 每次發布先核對來源、原始授權、署名、第三方相容性和散布方式，再做物理與恢復驗收。保留成熟技術重用及原訂 30/25/20/10/10/5 調度。任何新授權、權利爭議或相容性例外另行審核。此文件為工程紀錄，不保證特定司法管轄區的法律效果。
-
-## 生效提交 · Effective commits
-
-下表所列提交在各分支首次加入 LICENSE。後續登記及讀回提交不更改生效點。下游應核對實際取得的分支、提交及隨附檔案。
-
-| 分支 | 遷移前提交 | 生效提交 |
-|---|---|---|
-| `main` | [6c417cfa1434d75113e2ef7bfce7df3491c68b35](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/6c417cfa1434d75113e2ef7bfce7df3491c68b35) | [f90de7759c89256e5b894879d56151f5a7bf962b](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/f90de7759c89256e5b894879d56151f5a7bf962b) |
-| `handoff` | [c1fa601ebe8ccde5b4e7584a7de9c1fef4c86257](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/c1fa601ebe8ccde5b4e7584a7de9c1fef4c86257) | [28554adb8efe7a9dafdc5c6ee3d0a237ffcc4925](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/28554adb8efe7a9dafdc5c6ee3d0a237ffcc4925) |
-| `dev/m1-i73` | [e3cbcf8f77c4cbc91d40eef59b000aa71177600a](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/e3cbcf8f77c4cbc91d40eef59b000aa71177600a) | [24ef9579126b90ef8684fd8a5964533b5591008e](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/commit/24ef9579126b90ef8684fd8a5964533b5591008e) |
-
-三個分支的 LICENSE 內容完全一致，Git blob 為 `b65cd8725fd864a4b707d4a45eee749de4462b15`。已依原父提交檢查變更集合。未改寫任何歷史提交或正式基準。後續工具與整合進度見 [handoff](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/handoff)。
+1. 依第 1 條保留著作權、完整授權、SPDX 及相關署名和權利管理標識。受涵蓋的衍生成果再散布時亦須遵守。取得舊封存後先驗證原檔，再對新發行副本分別檢查。
+2. 本版 NC 代表 No Capture。第 2(a) 條按集團控制關係、訓練來源、研究限制及差別供應等實際條件判斷，並須一併查核第 2(b) 條例外。勿沿用舊版的單一公司名單。第 2(c) 條列出排除用途。獨立使用者使用第三方工具前，依第 2(d) 條檢查用途、暫存、留存及再利用。狀態變動、補救與終止見第 2(e) 條。私人資料仍遵守原備份和存取政策。
+3. 對外標明自訂 source-available 授權。新增 npm 套件使用 `SEE LICENSE IN LICENSE`，Cargo 使用 `license-file = "LICENSE"`，Python 專案依 PEP 639 標示 `LicenseRef-MITNC-1.1` 並打包 LICENSE。引擎分支執行 `make verify-license`。可用同一份檢查器對其他分支的工作副本執行 `python3 tools/check_license.py /path/to/checkout`。
+4. 本次不改原始驗收、正式基準、模型身分、歷史事件、部署或網路存取規則。授權以英文全文為準。第三方相容性、資料權利與實際交付範圍須另行審查。

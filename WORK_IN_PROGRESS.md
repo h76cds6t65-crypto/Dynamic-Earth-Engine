@@ -1,11 +1,18 @@
-# 待辦與停止條件｜2026-12-31
+# 待辦與停止條件｜2027-01-01
 
 最新安全點見 [CURRENT.md](CURRENT.md) 和 [LATEST.json](LATEST.json)。M1 **NOT_ADMITTED**。兩個開發分支已完成遠端讀回。交接不代替全文指引、正式驗收或獨立驗證。
+
+## 2027-01-01 授權維護
+
+四個公開分支的適格原創部分採用 [MITNC-1.1](docs/LICENSE_MIGRATION.md)。舊版發行與第三方權利保留。遊戲與交付兩個目錄的公開和私人 Git 樹一致。這次 main 授權僅適用這批授權文件。沒有新世界或大型資產，不重建封存。
+
+- 上游 v1.1、專案新舊授權全文、三支原還原工具及四個分支宣告均通過核對。執行引擎分支的 `make verify-license`，另以 `tools/check_license.py` 核對其他分支。保留舊版還原工具的精確雜湊。
+- 除兩支授權驗證工具，56 份程式只換標頭。補齊 I33、I62、I65、原運行包及河谷依賴後，66 項 Sea、5 項河谷、2 組授權測試及河谷資料重產比對通過。首次快速回歸因缺歷史庫跳過 test_original_rows。另核對 I66、I68、I70、I72 四批增量的雜湊、CRC 和內部清冊，依序復原到新副本。重跑快速回歸 16 項全部通過，零跳過。未重跑整批世界，不重設停滯輪數。
 
 ## 先確認保存狀態
 
 1. 沿用原始 23 件與恢復依賴。檢查私人索引中的補充備份分支，核對兩份增量清冊、原始庫、末事件和工具版本。新一秒終點可由原封存加各自的增量在空目錄復原。禁止直接續寫封存、拼接歷史或重新上傳相同分卷。
-2. 檢查 Dots 是否已完成新 Release、重新下載與獨立環境重播。若仍待辦，先處理 L4，再處理 A1，每次一座庫。原外部重播覆蓋範圍維持原值直到有新證據。不要只看 writer 狀態、Release 排序或最新日誌。
+2. 2026-12-28 Dots L4／A1 兩份 Release 的 24＋14 件大小和 SHA-256 均與讀回清冊一致。原前綴 672／816 ms 保留。兩庫重播前後的資料庫 SHA-256、末事件、1,001／1,020 列與五項零殘差相符。L4 收支 JSON 按排序及兩格縮排重建，末尾無 LF 為 6,954 bytes（605595e1），有 LF 為 6,955 bytes（4070daf0），恰為兩份紀錄的雜湊。兩庫皆為同模型、異環境從原點重播。獨立求解器仍待驗證。
 3. 生產環境使用 Python 3.13.5、SQLite 3.46.1、Node 22.16.0 和 zstd 1.5.7。[一秒重現方法](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/844aabdf4540dedce99f530820bdfcc7547b588e/integration/i73/SEA_ONE_SECOND.md)保留各項證據。新段的同模型外部重播與獨立求解器分列。未執行新生產時不要再跑昂貴前綴。
 
 ## M1 主線
@@ -19,8 +26,8 @@
 
 ## 電腦版遊戲
 
-- 從[八卷整合版](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1/desktop)接續。已核對 13 份原檔及兩庫完整遊戲樹，不重傳。保留舊版存檔、區域擴充與家族樹。地圖、模型館及 I73 分開驗收。各卷獨立，模型展示不代表全部物件已放入城鎮。
+- 從[八卷整合版](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/b6721d41f8327ac608bc7f31a932933b6417e8b1/games/shanhe-v1/desktop)接續。已核對 13 份原檔及兩庫完整遊戲樹，不重傳。保留舊版存檔、區域擴充與家族樹。地圖、模型館及 I73 分開驗收。各卷獨立，模型展示不代表全部物件已放入城鎮。
 
-- 保留可單獨玩的《河谷一年》。從[兩村一河](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1/audit/VILLAGES.md)和[實際水情](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/6f5df80f2d7892076a909560a18754e43f092b25/games/shanhe-v1/audit/RIVER.md)繼續。已驗角色、移動、送達、換檔取消、晚到舊讀取與合成隱藏事件。下一步在隔離副本驗證地塊按地面座標跨網格世代重新定位及舊格號拒絕。另在實體桌面驗隱藏分頁。把合成觀察者和玩家可見資料分開，禁止把完整歷史交給連線角色。
+- 保留可單獨玩的《河谷一年》。從[兩村一河](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/b6721d41f8327ac608bc7f31a932933b6417e8b1/games/shanhe-v1/audit/VILLAGES.md)和[實際水情](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/b6721d41f8327ac608bc7f31a932933b6417e8b1/games/shanhe-v1/audit/RIVER.md)繼續。已驗角色、移動、送達、換檔取消、晚到舊讀取與合成隱藏事件。下一步在隔離副本驗證地塊按地面座標跨網格世代重新定位及舊格號拒絕。另在實體桌面驗隱藏分頁。把合成觀察者和玩家可見資料分開，禁止把完整歷史交給連線角色。
 - 真實水深只作當刻投影。若無完整持續時間、河段支撐及作物參數，不能由一秒海盆外推收成。後續可在隔離副本依既有提案測試運糧、在途、冪等及回滾。未獲批准不得變更 schema19 或寫入正式世界。
 - 電腦版待測 Windows 啟動與實體 GPU。舊地圖 SwiftShader 兩次逾時仍保留。模型館分開測過軟體渲染。接著量測實機首幀、縮放、選取及人物進入場景。第三方權利待核，舊私人原包與正式世界繼續保密。
