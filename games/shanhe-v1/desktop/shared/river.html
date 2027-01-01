@@ -9,6 +9,10 @@ g[role]{cursor:pointer}rect{stroke:#fff9e8;stroke-opacity:.6;stroke-width:1}g[ar
 @media(max-width:700px){main{display:block}aside{margin-top:20px}header{padding-top:12px}h1{margin-top:10px}nav{gap:6px}button,.pick{font-size:15px}#tools{gap:4px}#ramp{width:60px}.sheet{padding:5px}}
 #map:not(.showPlots) .plotOutline{display:none}
 #plots{padding:10px 0;border-block:1px solid #cad0bd}#plots p{margin:3px 0;font-weight:600}
+#ground{border-top:1px solid #cad0bd;padding:12px 0}
+#ground small{display:block;margin:5px 0;font-variant-numeric:tabular-nums}
+#ground button{padding:5px 10px}
+#pin,#fan{pointer-events:none}
 </style>
 <header><span class="brand"><i>川</i>山河與人</span><nav><button id="demo">合成示例</button><button class="pick" id="choose">讀取水情檔</button><input id="file" hidden type="file" accept=".json"></nav></header>
 <div class="row"><h1>河谷水情簿</h1><span id="source"></span></div>
@@ -19,7 +23,9 @@ g[role]{cursor:pointer}rect{stroke:#fff9e8;stroke-opacity:.6;stroke-width:1}g[ar
 <div class="row" id="tools"><div><button id="minus" aria-label="縮小">−</button> <button id="plus" aria-label="放大">＋</button> <button id="home">復位</button></div><small>淺<span id="ramp"></span>深</small></div>
 <p><small>每格顯示水深（公尺）。點選或用方向鍵查水流，滾輪放大後可拖曳。斜線區沒有可讀資料。</small></p>
 </section>
-<aside aria-live="polite"><h2 id="title"></h2><dl id="facts"></dl><strong>相鄰地塊的水流</strong><ul id="flows"></ul><small>以選取格為準，水量以 m³/s 表示。僅顯示兩端皆可見的內部交界。</small>
+<aside aria-live="polite"><h2 id="title"></h2><dl id="facts"></dl><div id="ground" hidden><button id="remesh"></button>
+<small id="where"></small><small>點選要追蹤的位置。細格沿用母格水深，水流仍按母格列出。僅供定位練習。</small></div>
+<strong id="flowTitle">相鄰地塊的水流</strong><ul id="flows"></ul><small>以選取格為準，水量以 m³/s 表示。僅顯示兩端皆可見的內部交界。</small>
 <details id="plots"><summary>查看兩塊試驗田的平均水深</summary>
 <small>虛線框從左到右為甲、乙，各 1 m²。依田地與可見格相交面積加權。只有完整覆蓋時才顯示。單一時刻不計收成。</small>
 <p id="plotA"></p><p id="plotB"></p></details>
@@ -29,7 +35,28 @@ g[role]{cursor:pointer}rect{stroke:#fff9e8;stroke-opacity:.6;stroke-width:1}g[ar
 'use strict';
 const $=id=>document.getElementById(id), map=$('map');
 let view, selected, zoom=1, dx=0, dy=0, drag, moved=false, ticket=0, loading=false;
-function sample(seq){
+// The anchor is a position, never a cell ID. Local mm east and south.
+// Same corner order as T01 multistrip_cells after flipping the vertical axis.
+let anchor=null;
+function fan(id){
+ const x=id%5*1000,y=Math.floor(id/5)*1000;
+ const corners=[[0,0],[0,500],[0,1000],[500,1000],[1000,1000],[1000,500],[1000,0],[500,0]]
+    .map(([a,b])=>[x+a,y+b]);
+ return corners.map((a,i)=>[a,corners[(i+1)%8],[x+500,y+500]]);
+}
+function locate(v,point){
+ if(v.world!=='DEMO'||!Array.isArray(point)||point.length!==2||
+    !point.every(n=>Number.isInteger(n)&&n>=0&&n<5000))return null;
+ const [x,y]=point,id=Math.floor(y/1000)*5+Math.floor(x/1000);
+ if(!v.cells.some(c=>c.id===id))return null;
+ if(v.split!==id)return {id,child:null};
+ // Half-open parent boxes. The lowest child index owns a shared ray.
+ const child=fan(id).findIndex(t=>t.every(([a,b],i)=>{
+  const [c,d]=t[(i+1)%3];return (c-a)*(y-b)-(d-b)*(x-a)<=0;
+ }));
+ return child<0?null:{id,child};
+}
+function sample(seq,split=null,generation=0){
  const cells=Array.from({length:25},(_,id)=>{
   const r=Math.floor(id/5), x=id%5, d=Math.abs(x-[1,1,2,3,3][r]);
   const bed_m=+(d*.84+r*.08).toFixed(2);
@@ -40,7 +67,7 @@ function sample(seq){
   if(j>=25||j===i+1&&j%5===0)continue;
   faces.push({id:faces.length,a:i,b:j,m3_s:(cells[i].depth_m-cells[j].depth_m)*.025});
  }
- return {world:'DEMO',n:5,seq,cells,faces,generation:0};
+ return {world:'DEMO',n:5,seq,cells,faces,split,generation};
 }
 async function check(v){
  // The operator hashes the same ordered fields, using big-endian binary64 hex.
@@ -79,13 +106,36 @@ async function check(v){
  ok(Array.from(new Uint8Array(sum),b=>b.toString(16).padStart(2,'0')).join('')===v.view_sha256);
  return v;
 }
-function details(id){
+function overlay(v,hit){
+ const f=$('fan');f.replaceChildren();
+ if(v.split!==null)fan(v.split).forEach((triangle,i)=>{
+  const p=document.createElementNS(map.namespaceURI,'polygon');
+  p.setAttribute('points',triangle.map(([x,y])=>[x/10,y/10].join(',')).join(' '));
+  p.setAttribute('stroke','#264945');p.setAttribute('stroke-width','.9');
+  p.setAttribute('fill',hit.child===i?'#ffb14c99':'none');
+  f.append(p);
+ });
+ $('pin').setAttribute('cx',anchor[0]/10);$('pin').setAttribute('cy',anchor[1]/10);
+ $('where').textContent='第 '+v.generation+' 代 · 東 '+(anchor[0]/1000).toFixed(3)+' m · 南 '+(anchor[1]/1000).toFixed(3)+' m';
+}
+function details(v,id,point=null){
+ if(v!==view)return;
+ const c=v.cells.find(t=>t.id===id);
+ if(!c)return;
+ let child=null;
+ if(v.world==='DEMO'){
+  const pos=point??[id%5*1000+500,Math.floor(id/5)*1000+500];
+  const hit=locate(v,pos);
+  if(!hit||hit.id!==id)return;
+  anchor=pos;child=hit.child;overlay(v,hit);
+ }
  selected=id;
- const c=view.cells.find(t=>t.id===id);
- for(const g of map.querySelectorAll('g'))g.setAttribute('aria-pressed',String(+g.dataset.id===id));
- $('title').textContent='地塊 '+String(id).padStart(2,'0');
+ const fine=child!==null;
+ $('flowTitle').textContent=fine?'母格與相鄰地塊的水流':'相鄰地塊的水流';
+ for(const g of map.querySelectorAll('g[role]'))g.setAttribute('aria-pressed',String(+g.dataset.id===id));
+ $('title').textContent='地塊 '+String(id).padStart(2,'0')+(fine?' / t'+child:'');
  $('facts').replaceChildren(); $('flows').replaceChildren();
- for(const [label,value] of [['水深',c.depth_m.toFixed(4)+' m'],['河床高程',c.bed_m.toFixed(4)+' m'],['面積',c.area_m2+' m²']]){
+ for(const [label,value] of [['水深',c.depth_m.toFixed(4)+' m'],['河床高程',c.bed_m.toFixed(4)+' m'],['面積',(fine?c.area_m2/8:c.area_m2)+' m²']]){
   const row=document.createElement('div');
   for(const [tag,t] of [['dt',label],['dd',value]]){const s=document.createElement(tag);s.textContent=t;row.append(s)}
   $('facts').append(row);
@@ -129,16 +179,29 @@ function plots(v){
  }
 }
 $('plots').ontoggle=()=>map.classList.toggle('showPlots',$('plots').open);
-function show(v){
- view=v;drag=null;moved=false;zoom=1;dx=dy=0;move(); const demo=v.world==='DEMO';
+function show(v,keep=false){
+ const demo=v.world==='DEMO';
+ const hit=keep&&demo&&view?.world==='DEMO'?locate(v,anchor):null;
+ if(!hit){anchor=null;zoom=1;dx=dy=0}
+ view=v;drag=null;moved=false;move();
+ $('ground').hidden=!demo;$('where').textContent='';
+ const button=$('remesh');
+ button.textContent=!demo?'':v.split===null?'細化選取格':'合併細格';
+ button.onclick=demo?()=>{
+  if(view!==v||!anchor)return;
+  const old=locate(v,anchor);
+  if(!old)return;
+  ++ticket;loading=false;
+  show(sample(v.seq,v.split===null?old.id:null,v.generation+1),true);
+ }:null;
  $('demo').textContent=demo?'合成示例':'清除觀測（Esc）';
  $('origin').parentElement.open=false;
  $('error').textContent='';$('source').textContent=demo?'合成示例 · 非引擎資料':v.world+' · 本機檔案 · 唯讀';
- $('stamp').textContent='5 × 5 m　'+v.cells.length+' 格可見';
+ $('stamp').textContent='5 × 5 m　'+(v.cells.length+(demo&&v.split!==null?7:0))+' 格可見';
  $('steps').replaceChildren();
  if(demo)for(const [i,label] of ['低水位','漲水','高水位'].entries()){
   const b=document.createElement('button');b.textContent=label;b.className=i===v.seq?'active':'';
-  b.onclick=()=>{++ticket;loading=false;show(sample(i))};$('steps').append(b);
+  b.onclick=()=>{if(view!==v)return;++ticket;loading=false;show(sample(i,v.split,v.generation),true)};$('steps').append(b);
  }else $('steps').textContent='事件 '+v.seq+'　'+v.tick_ns/1e6+' ms';
  $('origin').textContent=demo?'手製示例，只供操作測試。':v.model+' · 網格世代 0 · '+v.tick_ns+' ns · 已核對投影摘要 '+v.view_sha256;
  $('note').textContent=demo?'這三種水位只供練習讀圖。':'顯示的是觀測時刻。新消息可能晚到，重讀時只保留本次可見的範圍。來源須由操作者核對。按 Esc、換檔或隱藏分頁會清除觀測。';
@@ -149,19 +212,34 @@ function show(v){
   const t=c.depth_m,p=Math.min(1,Math.sqrt(t/4)),color=t?'hsl('+(165+p*33)+' 42% '+(91-67*p)+'%)':'#e8d6ae';
   g.dataset.id=c.id;g.tabIndex=0;g.setAttribute('role','button');g.setAttribute('aria-label','地塊 '+c.id+'，水深 '+t.toFixed(3)+' 公尺');
   g.innerHTML='<rect x="'+(x+1)+'" y="'+(y+1)+'" width="'+(s-2)+'" height="'+(s-2)+'" rx="3" fill="'+color+'"/><text x="'+(x+s/2)+'" y="'+(y+s/2+5)+'" text-anchor="middle" style="font-size:'+(v.n===5?19:12)+'px" fill="'+(p>.54?'white':'#153b36')+'">'+t.toFixed(2)+'</text>';
-  g.onclick=()=>{if(!moved)details(c.id)};
+  g.onclick=e=>{
+   if(view!==v||moved)return;
+   if(!demo||!e.detail){details(v,c.id);return}
+   const matrix=map.getScreenCTM();
+   if(!matrix)return;
+   const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());
+   details(v,c.id,[Math.floor(p.x*10),Math.floor(p.y*10)]);
+  };
   g.onkeydown=e=>{
-   if(e.key==='Enter'||e.key===' '){e.preventDefault();details(c.id);return}
+   if(view!==v)return;
+   if(e.key==='Enter'||e.key===' '){e.preventDefault();details(v,c.id);return}
    const shift={ArrowLeft:c.id%v.n?-1:0,ArrowRight:(c.id+1)%v.n?1:0,ArrowUp:-v.n,ArrowDown:v.n}[e.key];
    if(!shift)return;
    e.preventDefault();
    const next=map.querySelector('[data-id="'+(c.id+shift)+'"]');
-   if(next){next.focus();details(c.id+shift);dx=(c.id+shift)%v.n*s+s/2-250/zoom;dy=Math.floor((c.id+shift)/v.n)*s+s/2-250/zoom;move()}
+   if(next){next.focus();details(v,c.id+shift);dx=(c.id+shift)%v.n*s+s/2-250/zoom;dy=Math.floor((c.id+shift)/v.n)*s+s/2-250/zoom;move()}
   };
   map.append(g);
  }
  plots(v);
- details(demo?12:v.cells[0].id);
+ if(demo){
+  const layer=document.createElementNS(map.namespaceURI,'g');
+  layer.id='fan';layer.setAttribute('aria-hidden','true');
+  const pin=document.createElementNS(map.namespaceURI,'circle');
+  for(const [key,val] of Object.entries({id:'pin',r:4,stroke:'white','stroke-width':1.5,fill:'#b2431c','aria-hidden':'true'}))pin.setAttribute(key,val);
+  map.append(layer,pin);
+ }
+ details(v,hit?hit.id:demo?12:v.cells[0].id,hit?anchor:null);
 }
 $('plus').onclick=()=>scale(zoom*1.5);$('minus').onclick=()=>scale(zoom/1.5);$('home').onclick=()=>scale(1);
 map.onwheel=e=>{e.preventDefault();scale(zoom*(e.deltaY<0?1.25:.8))};

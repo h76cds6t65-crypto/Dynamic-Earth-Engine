@@ -55,7 +55,7 @@ def interruptions(page,frames):
     latest = load('resident-before')
     finish()
     assert page.evaluate('()=>view.view_sha256')==latest
-    assert page.locator('#map g').count()==1
+    assert page.locator('#map g[role=button]').count()==1
     assert '範圍不足' in page.locator('#plotA').text_content()
 
     def hide():
@@ -76,6 +76,69 @@ def interruptions(page,frames):
                 hidden_loaded='PASS_SIMULATED',hidden_pending='PASS_SIMULATED')
 
 
+def ground(page):
+    """Track a world point, including reuse of an old parent number."""
+    ui=lambda name:page.locator('#'+name)
+    def status():
+        return page.evaluate('()=>[view.generation,view.split,selected,anchor,zoom,dx,dy]')
+    def pick(x,y):
+        a,b=page.evaluate("""([x,y])=>{
+          const p=new DOMPoint(x/10,y/10).matrixTransform(map.getScreenCTM());
+          return [p.x,p.y];
+        }""",[x,y])
+        page.mouse.click(a,b)
+    # Exercise the full Fan8 winding and ties, independently of mouse rounding.
+    assert page.evaluate("""()=>fan(12).map(t=>locate(view,t.reduce(
+        (p,[x,y])=>[p[0]+Math.floor(x/3),p[1]+Math.floor(y/3)],[0,0])).id)""")==[12]*8
+    ui('plus').click()
+    pick(2110,2290)
+    prev=status()
+    assert prev[2]==12 and abs(prev[3][0]-2110)<15 and abs(prev[3][1]-2290)<15
+    page.evaluate("""()=>{
+      window.stale=[map.querySelector('[data-id="0"]'),$('remesh').onclick,
+                    $('steps').lastChild.onclick];
+    }""")
+    depth=ui('facts').locator('dd').first.inner_text()
+    field=[ui(k).text_content() for k in ('plotA','plotB')]
+    ui('remesh').click()
+    assert status()==[1,12,*prev[2:]]
+    assert ui('title').inner_text().endswith('t0')
+    assert ui('facts').locator('dd').last.inner_text()=='0.125 m²'
+    assert ui('facts').locator('dd').first.inner_text()==depth
+    assert [ui(k).text_content() for k in ('plotA','plotB')]==field
+    assert page.locator('#fan polygon').count()==8
+    assert page.evaluate("""()=>[[2100,2300],[2100,2700],[2300,2900],[2700,2900],
+       [2900,2700],[2900,2300],[2700,2100],[2300,2100],[2500,2500],
+       [2000,2000],[3000,2500],[2500,3000]].map(p=>locate(view,p).child)""")==[*range(8),0,0,None,None]
+    assert page.evaluate("""()=>[[5000,0],[0,5000],[-1,0],[1.5,1],[NaN,0],null]
+                                   .every(p=>locate(view,p)===null)""")
+    for i,(x,y) in enumerate([(2100,2300),(2100,2700),(2300,2900),(2700,2900),
+                              (2900,2700),(2900,2300),(2700,2100),(2300,2100)]):
+        pick(x,y)
+        assert ui('title').inner_text().endswith('t'+str(i))
+    anchor=status()[3]
+    page.get_by_role('button',name='高水位').click()
+    assert status()==[1,12,12,anchor,*prev[4:]]
+    assert ui('title').inner_text().endswith('t7')
+    ui('remesh').click()
+    assert status()==[2,None,12,anchor,*prev[4:]]
+    assert ui('facts').locator('dd').last.inner_text()=='1 m²'
+    assert page.locator('#fan polygon').count()==0
+    page.evaluate("""()=>{stale[0].dispatchEvent(new MouseEvent('click'));
+       stale[0].dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowRight'}));
+       stale[1]();stale[2]();delete window.stale}""")
+    assert status()==[2,None,12,anchor,*prev[4:]]
+    ui('remesh').click()
+    assert ui('title').inner_text().endswith('t7')
+    page.locator('#map [data-id="12"]').press('ArrowLeft')
+    assert status()[2:4]==[11,[1500,2500]]
+    ui('remesh').click()
+    assert status()[:4]==[4,None,11,[1500,2500]]
+    page.keyboard.press('Escape')
+    assert status()==[0,None,12,[2500,2500],1,0,0]
+    assert page.evaluate('()=>localStorage.length+sessionStorage.length')==0
+
+
 def check(chromium, frames=None, screenshot=None):
     with sync_playwright() as play:
         browser=play.chromium.launch(executable_path=chromium,
@@ -93,7 +156,7 @@ def check(chromium, frames=None, screenshot=None):
             page.on('pageerror',lambda error:errors.append(str(error)))
             page.goto((ROOT/'page/river.html').as_uri())
             ui=lambda sel:page.locator('#'+sel)
-            cells=page.locator('#map g')
+            cells=page.locator('#map g[role=button]')
             assert cells.count()==25
             before=ui('facts').inner_text()
             page.get_by_role('button',name='漲水').click()
@@ -131,6 +194,11 @@ def check(chromium, frames=None, screenshot=None):
             ui('plots').locator('summary').click()
             page.wait_for_function("()=>document.querySelector('#map').classList.contains('showPlots')")
             assert page.locator('#map .plotOutline').count()==2
+            for entry in ('desktop/shared/river.html','page/river.html'):
+                page.goto((ROOT/entry).as_uri())
+                ground(page)
+            result['fan8_both_entries']='PASS'
+            ui('plots').locator('summary').click()
             if frames:
                 for name,count in [('L1-397',25),('L1-423',25),('L2-397',100),
                                    ('L2-423',100),('visible-397',3),('visible-423',3)]:
@@ -138,8 +206,10 @@ def check(chromium, frames=None, screenshot=None):
                     data=json.loads(path.read_bytes())
                     ui('file').set_input_files(path)
                     page.wait_for_function("s=>document.querySelector('#origin').innerText.includes(s)||document.querySelector('#origin').textContent.includes(s)",arg=data['view_sha256'])
+                    assert ui('ground').is_hidden()
+                    assert page.evaluate("()=>anchor===null && !$('pin') && !$('remesh').onclick")
                     assert cells.count()==count
-                    assert page.locator('#map g').evaluate_all('(a)=>a.map(g=>+g.dataset.id)')==[c['id'] for c in data['cells']]
+                    assert page.locator('#map g[role=button]').evaluate_all('(a)=>a.map(g=>+g.dataset.id)')==[c['id'] for c in data['cells']]
                     assert ui('flows').locator('li').count()==(1 if count==3 else 2)
                     assert page.evaluate('()=>localStorage.length+sessionStorage.length')==0
                     if count==3:
