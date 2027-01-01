@@ -172,3 +172,13 @@ sea-face-cycle: inputs
 sea-face-front: inputs
 	@test -f "$(SEA_MANIFEST)"
 	@$(PYTHON) $(AMR)/sea_face_front.py "$(M1_ROOT)/.." "$(SEA_MANIFEST)"
+
+# Read-only E018 validation. Never resume a production ledger from a witness.
+.PHONY: e018-reference sea-window-compare test-e018-reference
+e018-reference: inputs
+	@$(PYTHON) $(AMR)/e018_reference.py
+sea-window-compare: inputs
+	@test -f "$(SEA_MANIFEST)"
+	@$(PYTHON) $(AMR)/sea_window_compare.py "$(M1_ROOT)/.." "$(SEA_MANIFEST)"
+test-e018-reference: inputs
+	@$(PYTHON) $(AMR)/test_e018_reference.py

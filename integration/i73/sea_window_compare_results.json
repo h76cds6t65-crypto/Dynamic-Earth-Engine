@@ -1,0 +1,162 @@
+{
+  "A1": {
+    "baseline": {
+      "budget_absolute_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "corrections": 24,
+      "face_budget_J": {
+        "change": -502.01296454398806,
+        "interior": -451.5057975403504,
+        "temporal": 0.968914418058415,
+        "wall": -51.47608142169608
+      },
+      "first_J": -4.912636191539699e-09,
+      "max_cfl": 0.055703646993877656,
+      "nonface_remainder_J": 0.5619044305070133,
+      "pair_J": 8.429047176469752e-08,
+      "paired_positive_over_line": 5,
+      "resolved_surface_change_J": -501.45106011348105,
+      "second_J": 8.920310795623721e-08
+    },
+    "end_stock_L1": {
+      "qx_m4_s": 0.00024724163921,
+      "qy_m4_s": 0.000216292243864,
+      "surface_m3": 6.43052396348163e-05,
+      "suspended_kg": 9.894719e-05
+    },
+    "face": 2,
+    "kind": "wall",
+    "matching_first_half": true,
+    "matching_second_rain": true,
+    "opening_ns": 175000000,
+    "paired_faces": 128,
+    "second_paid_faces_changed": 64,
+    "second_solid_receipts_identical": false,
+    "sync": {
+      "budget_absolute_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "corrections": 24,
+      "face_budget_J": {
+        "change": -502.2714181136561,
+        "interior": -451.4872100569728,
+        "temporal": 0.9678421634962191,
+        "wall": -51.752050220179555
+      },
+      "first_J": -4.912636191539699e-09,
+      "max_cfl": 0.055703646993877656,
+      "nonface_remainder_J": 0.5619074287263288,
+      "pair_J": -1.002670508121195e-08,
+      "paired_positive_over_line": 0,
+      "resolved_surface_change_J": -501.7095106849298,
+      "second_J": -5.114068889672252e-09
+    },
+    "wet_set_identical": true
+  },
+  "A1_rederived": [
+    177,
+    178
+  ],
+  "admission": "NOT_ADMITTED",
+  "diagnostic_J": 1e-10,
+  "full_energy": "NOT_RUN",
+  "full_replay": false,
+  "preset": {
+    "baseline": {
+      "budget_absolute_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "corrections": 8,
+      "face_budget_J": {
+        "change": -1820.6328265139393,
+        "interior": -1832.042043684779,
+        "temporal": 11.4092171708397,
+        "wall": 0.0
+      },
+      "first_J": 0.0,
+      "max_cfl": 0.04277452334713356,
+      "nonface_remainder_J": 0.010783768548435546,
+      "pair_J": 5.331350203292118e-05,
+      "paired_positive_over_line": 2,
+      "resolved_surface_change_J": -1820.622042745391,
+      "second_J": 5.331350203292118e-05
+    },
+    "end_stock_L1": {
+      "qx_m4_s": 0.000127750552217,
+      "qy_m4_s": 9.6241533249e-05,
+      "surface_m3": 4.128477576178074e-05,
+      "suspended_kg": 0.0
+    },
+    "face": 5,
+    "kind": "coarse",
+    "matching_first_half": true,
+    "matching_second_rain": true,
+    "opening_ns": 0,
+    "paired_faces": 104,
+    "second_paid_faces_changed": 56,
+    "second_solid_receipts_identical": true,
+    "sync": {
+      "budget_absolute_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "corrections": 8,
+      "face_budget_J": {
+        "change": -1820.4419706334834,
+        "interior": -1831.8489868880447,
+        "temporal": 11.407016254561476,
+        "wall": 0.0
+      },
+      "first_J": 0.0,
+      "max_cfl": 0.04277452334713356,
+      "nonface_remainder_J": 0.010783769568433854,
+      "pair_J": -4.237583985274018e-05,
+      "paired_positive_over_line": 0,
+      "resolved_surface_change_J": -1820.431186863915,
+      "second_J": -4.237583985274018e-05
+    },
+    "wet_set_identical": true
+  },
+  "preset_topology": [
+    {
+      "cells": 25,
+      "fan8": [],
+      "tick_ns": 0
+    },
+    {
+      "cells": 53,
+      "fan8": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "tick_ns": 0
+    },
+    {
+      "cells": 46,
+      "fan8": [
+        1,
+        5,
+        6
+      ],
+      "tick_ns": 1000000
+    }
+  ]
+}

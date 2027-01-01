@@ -1,0 +1,1481 @@
+{
+  "admission": "NOT_ADMITTED",
+  "cases": [
+    {
+      "contact": {
+        "cells": 11,
+        "exact_tracer_kg": 0.001,
+        "gate_normal_momentum_m4_s": 0.0059050000000000005,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.001,
+        "gate_volume_m3": 0.001,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "peak_cfl": 0.025387261646832703,
+        "tracer_error_kg": 0.0,
+        "tracer_residual": 0,
+        "windows": 1
+      },
+      "dam": {
+        "cells": 11,
+        "common_band_errors_m": [
+          -0.0015915695328461155,
+          -0.016247075614776896,
+          0.01783817531640493,
+          4.6983121808126407e-07
+        ],
+        "common_depth_mae_m": 0.008919322573811506,
+        "depth_column_max_abs_m": 0.01783817531640493,
+        "depth_column_mean_abs_m": 0.008919322573811506,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.07444272508963903,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.0475355169951908,
+        "gate_volume_m3": 0.0475355169951908,
+        "mass_residual": 0,
+        "micro_dt_s": 0.002,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.018570608243694303,
+        "peak_cfl": 0.0617715873740036,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.017838645147623008,
+        "windows": 8
+      },
+      "dx_m": 1.0,
+      "from_fine": false,
+      "path": "I73"
+    },
+    {
+      "contact": {
+        "cells": 11,
+        "exact_tracer_kg": 0.001,
+        "gate_normal_momentum_m4_s": 0.0059050000000000005,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.001,
+        "gate_volume_m3": 0.001,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "peak_cfl": 0.025387261646832703,
+        "tracer_error_kg": 0.0,
+        "tracer_residual": 0,
+        "windows": 1
+      },
+      "dam": {
+        "cells": 11,
+        "common_band_errors_m": [
+          -0.0016973628954609632,
+          -0.016112421232217233,
+          0.017809315685232963,
+          4.684424452656579e-07
+        ],
+        "common_depth_mae_m": 0.008904892063839107,
+        "depth_column_max_abs_m": 0.017809315685232963,
+        "depth_column_mean_abs_m": 0.008904892063839107,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.0743506622378122,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.04750665597524602,
+        "gate_volume_m3": 0.04750665597524602,
+        "mass_residual": 0,
+        "micro_dt_s": 0.002,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.01866267109552114,
+        "peak_cfl": 0.061764901933179656,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.017809784127678228,
+        "windows": 8
+      },
+      "dx_m": 1.0,
+      "from_fine": false,
+      "path": "sync"
+    },
+    {
+      "contact": {
+        "cells": 11,
+        "exact_tracer_kg": 0.001,
+        "gate_normal_momentum_m4_s": 0.0059050000000000005,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.001,
+        "gate_volume_m3": 0.001,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "peak_cfl": 0.025387261646832703,
+        "tracer_error_kg": 0.0,
+        "tracer_residual": 0,
+        "windows": 1
+      },
+      "dam": {
+        "cells": 11,
+        "common_band_errors_m": [
+          -4.52647915727411e-06,
+          -0.018056788699362447,
+          0.016857872455909275,
+          0.001203442722610569
+        ],
+        "common_depth_mae_m": 0.009030657589259892,
+        "depth_column_max_abs_m": 0.018056788699362447,
+        "depth_column_mean_abs_m": 0.009030657589259892,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.07253900710773764,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.04775818702608763,
+        "gate_volume_m3": 0.04775818702608763,
+        "mass_residual": 0,
+        "micro_dt_s": 0.002,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.020474326225595696,
+        "peak_cfl": 0.08603776532625966,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.018061315178519843,
+        "windows": 8
+      },
+      "dx_m": 1.0,
+      "from_fine": true,
+      "path": "I73"
+    },
+    {
+      "contact": {
+        "cells": 11,
+        "exact_tracer_kg": 0.001,
+        "gate_normal_momentum_m4_s": 0.0059050000000000005,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.001,
+        "gate_volume_m3": 0.001,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "peak_cfl": 0.025387261646832703,
+        "tracer_error_kg": 0.0,
+        "tracer_residual": 0,
+        "windows": 1
+      },
+      "dam": {
+        "cells": 11,
+        "common_band_errors_m": [
+          -4.5253773389708485e-06,
+          -0.018026644264566793,
+          0.01674558352517864,
+          0.0012855861167271664
+        ],
+        "common_depth_mae_m": 0.009015584820952893,
+        "depth_column_max_abs_m": 0.018026644264566793,
+        "depth_column_mean_abs_m": 0.009015584820952893,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.07250080364635463,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.0477280414894736,
+        "gate_volume_m3": 0.0477280414894736,
+        "mass_residual": 0,
+        "micro_dt_s": 0.002,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.02051252968697871,
+        "peak_cfl": 0.08603765972539809,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.01803116964190581,
+        "windows": 8
+      },
+      "dx_m": 1.0,
+      "from_fine": true,
+      "path": "sync"
+    },
+    {
+      "contact": {
+        "cells": 30,
+        "exact_tracer_kg": 0.001,
+        "gate_normal_momentum_m4_s": 0.0059050000000000005,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.001,
+        "gate_volume_m3": 0.001,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "peak_cfl": 0.050774523293665406,
+        "tracer_error_kg": 0.0,
+        "tracer_residual": 0,
+        "windows": 1
+      },
+      "dam": {
+        "cells": 30,
+        "common_band_errors_m": [
+          -0.00018564725201586363,
+          -0.015537744567324152,
+          0.015723234146090465,
+          1.576732496511627e-07
+        ],
+        "common_depth_mae_m": 0.007861695909670034,
+        "depth_column_max_abs_m": 0.031422920716006324,
+        "depth_column_mean_abs_m": 0.007861695909670062,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.07210661294162074,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.045420263666907906,
+        "gate_volume_m3": 0.045420263666907906,
+        "mass_residual": 0,
+        "micro_dt_s": 0.001,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.020906720391712597,
+        "peak_cfl": 0.06951462041284558,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.015723391819340116,
+        "windows": 16
+      },
+      "dx_m": 0.5,
+      "from_fine": false,
+      "path": "I73"
+    },
+    {
+      "contact": {
+        "cells": 30,
+        "exact_tracer_kg": 0.001,
+        "gate_normal_momentum_m4_s": 0.0059050000000000005,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.001,
+        "gate_volume_m3": 0.001,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "peak_cfl": 0.050774523293665406,
+        "tracer_error_kg": 0.0,
+        "tracer_residual": 0,
+        "windows": 1
+      },
+      "dam": {
+        "cells": 30,
+        "common_band_errors_m": [
+          -0.0002035179047144009,
+          -0.015498030521997497,
+          0.015701373125482695,
+          1.753012292727989e-07
+        ],
+        "common_depth_mae_m": 0.007850774213355966,
+        "depth_column_max_abs_m": 0.03137930143849344,
+        "depth_column_mean_abs_m": 0.007850774213355966,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.07203736297095535,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.04539842027427976,
+        "gate_volume_m3": 0.04539842027427976,
+        "mass_residual": 0,
+        "micro_dt_s": 0.001,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.020975970362377985,
+        "peak_cfl": 0.06951399688431,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.01570154842671197,
+        "windows": 16
+      },
+      "dx_m": 0.5,
+      "from_fine": false,
+      "path": "sync"
+    },
+    {
+      "contact": {
+        "cells": 30,
+        "exact_tracer_kg": 0.001,
+        "gate_normal_momentum_m4_s": 0.0059050000000000005,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.001,
+        "gate_volume_m3": 0.001,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "peak_cfl": 0.050774523293665406,
+        "tracer_error_kg": 0.0,
+        "tracer_residual": 0,
+        "windows": 1
+      },
+      "dam": {
+        "cells": 30,
+        "common_band_errors_m": [
+          -2.1190412213822896e-06,
+          -0.016378485802054255,
+          0.01630258377476884,
+          7.802106850695414e-05
+        ],
+        "common_depth_mae_m": 0.008190302421637857,
+        "depth_column_max_abs_m": 0.032606254210461594,
+        "depth_column_mean_abs_m": 0.008190302421637896,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.06965801653117312,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.04607747669084358,
+        "gate_volume_m3": 0.04607747669084358,
+        "mass_residual": 0,
+        "micro_dt_s": 0.001,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.023355316802160214,
+        "peak_cfl": 0.08667030545107056,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.016380604843275793,
+        "windows": 16
+      },
+      "dx_m": 0.5,
+      "from_fine": true,
+      "path": "I73"
+    },
+    {
+      "contact": {
+        "cells": 30,
+        "exact_tracer_kg": 0.001,
+        "gate_normal_momentum_m4_s": 0.0059050000000000005,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.001,
+        "gate_volume_m3": 0.001,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "peak_cfl": 0.050774523293665406,
+        "tracer_error_kg": 0.0,
+        "tracer_residual": 0,
+        "windows": 1
+      },
+      "dam": {
+        "cells": 30,
+        "common_band_errors_m": [
+          -2.330588699583913e-06,
+          -0.016354914561312328,
+          0.016271197670982427,
+          8.604747902947379e-05
+        ],
+        "common_depth_mae_m": 0.008178622575005953,
+        "depth_column_max_abs_m": 0.03255956860619014,
+        "depth_column_mean_abs_m": 0.008178622575005939,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.0696362253419832,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.04605411699757969,
+        "gate_volume_m3": 0.04605411699757969,
+        "mass_residual": 0,
+        "micro_dt_s": 0.001,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.023377107991350135,
+        "peak_cfl": 0.08667023438408451,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.0163572451500119,
+        "windows": 16
+      },
+      "dx_m": 0.5,
+      "from_fine": true,
+      "path": "sync"
+    },
+    {
+      "contact": {
+        "cells": 92,
+        "exact_tracer_kg": 0.001,
+        "gate_normal_momentum_m4_s": 0.0059050000000000005,
+        "gate_subfaces": 8,
+        "gate_tracer_kg": 0.001,
+        "gate_volume_m3": 0.001,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "peak_cfl": 0.10154904658733081,
+        "tracer_error_kg": 0.0,
+        "tracer_residual": 0,
+        "windows": 1
+      },
+      "dam": {
+        "cells": 92,
+        "common_band_errors_m": [
+          -4.492103412467863e-06,
+          -0.013287335947238521,
+          0.013291823498269708,
+          4.55238131532057e-09
+        ],
+        "common_depth_mae_m": 0.006645914025325503,
+        "depth_column_max_abs_m": 0.05224301379246783,
+        "depth_column_mean_abs_m": 0.00664591402532551,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.06993181246004046,
+        "gate_subfaces": 8,
+        "gate_tracer_kg": 0.04298869989821882,
+        "gate_volume_m3": 0.04298869989821882,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.023081520873292877,
+        "peak_cfl": 0.07842712737867055,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.013291828050651027,
+        "windows": 32
+      },
+      "dx_m": 0.25,
+      "from_fine": false,
+      "path": "I73"
+    },
+    {
+      "contact": {
+        "cells": 92,
+        "exact_tracer_kg": 0.001,
+        "gate_normal_momentum_m4_s": 0.0059050000000000005,
+        "gate_subfaces": 8,
+        "gate_tracer_kg": 0.001,
+        "gate_volume_m3": 0.001,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "peak_cfl": 0.10154904658733081,
+        "tracer_error_kg": 0.0,
+        "tracer_residual": 0,
+        "windows": 1
+      },
+      "dam": {
+        "cells": 92,
+        "common_band_errors_m": [
+          -5.203749623539089e-06,
+          -0.013267387042337542,
+          0.01327258518797281,
+          5.6039882635430465e-09
+        ],
+        "common_depth_mae_m": 0.006636295395980539,
+        "depth_column_max_abs_m": 0.05216807718644616,
+        "depth_column_mean_abs_m": 0.006636295395980538,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.0698929328095216,
+        "gate_subfaces": 8,
+        "gate_tracer_kg": 0.04296946263952886,
+        "gate_volume_m3": 0.04296946263952886,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.023120400523811743,
+        "peak_cfl": 0.07841907262685538,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.01327259079196107,
+        "windows": 32
+      },
+      "dx_m": 0.25,
+      "from_fine": false,
+      "path": "sync"
+    },
+    {
+      "contact": {
+        "cells": 92,
+        "exact_tracer_kg": 0.001,
+        "gate_normal_momentum_m4_s": 0.0059050000000000005,
+        "gate_subfaces": 8,
+        "gate_tracer_kg": 0.001,
+        "gate_volume_m3": 0.001,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "peak_cfl": 0.10154904658733081,
+        "tracer_error_kg": 0.0,
+        "tracer_residual": 0,
+        "windows": 1
+      },
+      "dam": {
+        "cells": 92,
+        "common_band_errors_m": [
+          -1.2925416392750577e-07,
+          -0.01419881780632315,
+          0.014198386918421377,
+          5.601420657885082e-07
+        ],
+        "common_depth_mae_m": 0.007099473530243561,
+        "depth_column_max_abs_m": 0.05356338234761038,
+        "depth_column_mean_abs_m": 0.007099473530243589,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.06851794072853683,
+        "gate_subfaces": 8,
+        "gate_tracer_kg": 0.043895818908054954,
+        "gate_volume_m3": 0.043895818908054954,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.02449539260479651,
+        "peak_cfl": 0.08738427311541545,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.014198947060487164,
+        "windows": 32
+      },
+      "dx_m": 0.25,
+      "from_fine": true,
+      "path": "I73"
+    },
+    {
+      "contact": {
+        "cells": 92,
+        "exact_tracer_kg": 0.001,
+        "gate_normal_momentum_m4_s": 0.0059050000000000005,
+        "gate_subfaces": 8,
+        "gate_tracer_kg": 0.001,
+        "gate_volume_m3": 0.001,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "peak_cfl": 0.10154904658733081,
+        "tracer_error_kg": 0.0,
+        "tracer_residual": 0,
+        "windows": 1
+      },
+      "dam": {
+        "cells": 92,
+        "common_band_errors_m": [
+          -1.5404272801777807e-07,
+          -0.014183760193476447,
+          0.014183255065673857,
+          6.591705307235904e-07
+        ],
+        "common_depth_mae_m": 0.007091957118102262,
+        "depth_column_max_abs_m": 0.05350403871816489,
+        "depth_column_mean_abs_m": 0.007091957118102295,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.06851276560619986,
+        "gate_subfaces": 8,
+        "gate_tracer_kg": 0.04388078608377237,
+        "gate_volume_m3": 0.04388078608377237,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.02450056772713348,
+        "peak_cfl": 0.08738719531541372,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.014183914236204579,
+        "windows": 32
+      },
+      "dx_m": 0.25,
+      "from_fine": true,
+      "path": "sync"
+    }
+  ],
+  "independent_physics_solver": false,
+  "scope": "Fixed bed 4 m x 1 m synthetic Fan8 strip only",
+  "time_followup": [
+    {
+      "dam": {
+        "cells": 11,
+        "common_band_errors_m": [
+          -0.024650632305445508,
+          -0.02849608508251078,
+          0.05222325970088092,
+          0.0009234576870752871
+        ],
+        "common_depth_mae_m": 0.026573358693978123,
+        "depth_column_max_abs_m": 0.05222325970088092,
+        "depth_column_mean_abs_m": 0.026573358693978123,
+        "exact_m3": 0.11878748739027116,
+        "exact_m4_s": 0.37205333333333335,
+        "gate_normal_momentum_m4_s": 0.27966871978250596,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.17193420477822735,
+        "gate_volume_m3": 0.17193420477822735,
+        "mass_residual": 0,
+        "micro_dt_s": 0.002,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.09238461355082739,
+        "peak_cfl": 0.0784199700853499,
+        "time_s": 0.128,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.05314671738795619,
+        "windows": 32
+      },
+      "direction": 1,
+      "dx_m": 1.0,
+      "path": "I73"
+    },
+    {
+      "dam": {
+        "cells": 11,
+        "common_band_errors_m": [
+          -0.0032206843912216954,
+          -0.05357321654119085,
+          0.036161681849357794,
+          0.0206322190830547
+        ],
+        "common_depth_mae_m": 0.02839695046620626,
+        "depth_column_max_abs_m": 0.05357321654119085,
+        "depth_column_mean_abs_m": 0.02839695046620626,
+        "exact_m3": 0.11878748739027116,
+        "exact_m4_s": 0.37205333333333335,
+        "gate_normal_momentum_m4_s": 0.27407122392705563,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.17558138832268363,
+        "gate_volume_m3": 0.17558138832268363,
+        "mass_residual": 0,
+        "micro_dt_s": 0.002,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.09798210940627772,
+        "peak_cfl": 0.08738428352203291,
+        "time_s": 0.128,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.056793900932412475,
+        "windows": 32
+      },
+      "direction": -1,
+      "dx_m": 1.0,
+      "path": "I73"
+    },
+    {
+      "dam": {
+        "cells": 4,
+        "common_band_errors_m": [
+          -0.02566817019671619,
+          -0.04011814674092262,
+          0.04380619565369,
+          0.02198012128394875
+        ],
+        "common_depth_mae_m": 0.03289315846881939,
+        "depth_column_max_abs_m": 0.04380619565369,
+        "depth_column_mean_abs_m": 0.03289315846881939,
+        "exact_m3": 0.11878748739027116,
+        "exact_m4_s": 0.37205333333333335,
+        "gate_normal_momentum_m4_s": 0.28304075256609024,
+        "gate_subfaces": 1,
+        "gate_tracer_kg": 0.1845738043279099,
+        "gate_volume_m3": 0.1845738043279099,
+        "mass_residual": 0,
+        "micro_dt_s": 0.002,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.08901258076724311,
+        "peak_cfl": 0.025063525717195934,
+        "time_s": 0.128,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.06578631693763874,
+        "windows": 32
+      },
+      "direction": 1,
+      "dx_m": 1.0,
+      "path": "uniform"
+    },
+    {
+      "dam": {
+        "cells": 11,
+        "common_band_errors_m": [
+          -0.08378021553630732,
+          0.0035612711269337183,
+          0.07185420577559457,
+          0.00836473863377896
+        ],
+        "common_depth_mae_m": 0.04189010776815364,
+        "depth_column_max_abs_m": 0.08378021553630732,
+        "depth_column_mean_abs_m": 0.04189010776815364,
+        "exact_m3": 0.23757497478054232,
+        "exact_m4_s": 0.7441066666666667,
+        "gate_normal_momentum_m4_s": 0.5541716749159672,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.31779391918991584,
+        "gate_volume_m3": 0.31779391918991584,
+        "mass_residual": 0,
+        "micro_dt_s": 0.002,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.1899349917506995,
+        "peak_cfl": 0.08366888117087519,
+        "time_s": 0.256,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.08021894440937352,
+        "windows": 64
+      },
+      "direction": 1,
+      "dx_m": 1.0,
+      "path": "I73"
+    },
+    {
+      "dam": {
+        "cells": 11,
+        "common_band_errors_m": [
+          -0.03572565747776435,
+          -0.054949999290136775,
+          0.026218866502024457,
+          0.06445679026587654
+        ],
+        "common_depth_mae_m": 0.045337828383950535,
+        "depth_column_max_abs_m": 0.06445679026587654,
+        "depth_column_mean_abs_m": 0.045337828383950535,
+        "exact_m3": 0.23757497478054232,
+        "exact_m4_s": 0.7441066666666667,
+        "gate_normal_momentum_m4_s": 0.5647172253876055,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.3282506315484433,
+        "gate_volume_m3": 0.3282506315484433,
+        "mass_residual": 0,
+        "micro_dt_s": 0.002,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.1793894412790612,
+        "peak_cfl": 0.08833918448434472,
+        "time_s": 0.256,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.09067565676790099,
+        "windows": 64
+      },
+      "direction": -1,
+      "dx_m": 1.0,
+      "path": "I73"
+    },
+    {
+      "dam": {
+        "cells": 4,
+        "common_band_errors_m": [
+          -0.08799464446587657,
+          -0.021304007857490426,
+          0.04240970409540404,
+          0.06688894822796289
+        ],
+        "common_depth_mae_m": 0.054649326161683484,
+        "depth_column_max_abs_m": 0.08799464446587657,
+        "depth_column_mean_abs_m": 0.054649326161683484,
+        "exact_m3": 0.23757497478054232,
+        "exact_m4_s": 0.7441066666666667,
+        "gate_normal_momentum_m4_s": 0.5428041754518957,
+        "gate_subfaces": 1,
+        "gate_tracer_kg": 0.34687362710390923,
+        "gate_volume_m3": 0.34687362710390923,
+        "mass_residual": 0,
+        "micro_dt_s": 0.002,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.20130249121477095,
+        "peak_cfl": 0.025063525717195934,
+        "time_s": 0.256,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.10929865232336691,
+        "windows": 64
+      },
+      "direction": 1,
+      "dx_m": 1.0,
+      "path": "uniform"
+    },
+    {
+      "dam": {
+        "cells": 30,
+        "common_band_errors_m": [
+          -0.009779465415931776,
+          -0.030622500062383984,
+          0.03937660931327107,
+          0.001025356165044636
+        ],
+        "common_depth_mae_m": 0.020200982739157866,
+        "depth_column_max_abs_m": 0.07229399033689413,
+        "depth_column_mean_abs_m": 0.02184513140367604,
+        "exact_m3": 0.11878748739027116,
+        "exact_m4_s": 0.37205333333333335,
+        "gate_normal_momentum_m4_s": 0.27795788759058315,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.15918945286858688,
+        "gate_volume_m3": 0.15918945286858688,
+        "mass_residual": 0,
+        "micro_dt_s": 0.001,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.0940954457427502,
+        "peak_cfl": 0.08378658774735555,
+        "time_s": 0.128,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.04040196547831572,
+        "windows": 64
+      },
+      "direction": 1,
+      "dx_m": 0.5,
+      "path": "I73"
+    },
+    {
+      "dam": {
+        "cells": 30,
+        "common_band_errors_m": [
+          -0.0028236434129288446,
+          -0.04255738941655551,
+          0.039390887047893966,
+          0.005990145781590427
+        ],
+        "common_depth_mae_m": 0.022690516414742186,
+        "depth_column_max_abs_m": 0.05429904829964072,
+        "depth_column_mean_abs_m": 0.022690516414742217,
+        "exact_m3": 0.11878748739027116,
+        "exact_m4_s": 0.37205333333333335,
+        "gate_normal_momentum_m4_s": 0.28237118050135745,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.16416852021975556,
+        "gate_volume_m3": 0.16416852021975556,
+        "mass_residual": 0,
+        "micro_dt_s": 0.001,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.08968215283197589,
+        "peak_cfl": 0.08840060447161287,
+        "time_s": 0.128,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.0453810328294844,
+        "windows": 64
+      },
+      "direction": -1,
+      "dx_m": 0.5,
+      "path": "I73"
+    },
+    {
+      "dam": {
+        "cells": 16,
+        "common_band_errors_m": [
+          -0.01030124549358502,
+          -0.04478709674987558,
+          0.048819978866220484,
+          0.00626836337724002
+        ],
+        "common_depth_mae_m": 0.027544171121730274,
+        "depth_column_max_abs_m": 0.07125009130652293,
+        "depth_column_mean_abs_m": 0.027544171121730264,
+        "exact_m3": 0.11878748739027116,
+        "exact_m4_s": 0.37205333333333335,
+        "gate_normal_momentum_m4_s": 0.27231295930577215,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.17387582963373166,
+        "gate_volume_m3": 0.17387582963373166,
+        "mass_residual": 0,
+        "micro_dt_s": 0.001,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.0997403740275612,
+        "peak_cfl": 0.025195160906734307,
+        "time_s": 0.128,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.0550883422434605,
+        "windows": 64
+      },
+      "direction": 1,
+      "dx_m": 0.5,
+      "path": "uniform"
+    },
+    {
+      "dam": {
+        "cells": 30,
+        "common_band_errors_m": [
+          -0.052626680585815766,
+          -0.00043953104382876695,
+          0.04101850188603626,
+          0.012047709743608269
+        ],
+        "common_depth_mae_m": 0.026533105814822266,
+        "depth_column_max_abs_m": 0.09044960536057678,
+        "depth_column_mean_abs_m": 0.049831355211733624,
+        "exact_m3": 0.23757497478054232,
+        "exact_m4_s": 0.7441066666666667,
+        "gate_normal_momentum_m4_s": 0.5775368019702871,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.2906411864101868,
+        "gate_volume_m3": 0.2906411864101868,
+        "mass_residual": 0,
+        "micro_dt_s": 0.001,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.16656986469637958,
+        "peak_cfl": 0.08739176813756838,
+        "time_s": 0.256,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.053066211629644505,
+        "windows": 128
+      },
+      "direction": 1,
+      "dx_m": 0.5,
+      "path": "I73"
+    },
+    {
+      "dam": {
+        "cells": 30,
+        "common_band_errors_m": [
+          -0.0331231132035974,
+          -0.031422975538746734,
+          0.034417742519678135,
+          0.030128346222665883
+        ],
+        "common_depth_mae_m": 0.03227304437117204,
+        "depth_column_max_abs_m": 0.062076824893492755,
+        "depth_column_mean_abs_m": 0.032273044371172024,
+        "exact_m3": 0.23757497478054232,
+        "exact_m4_s": 0.7441066666666667,
+        "gate_normal_momentum_m4_s": 0.6025079612058618,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.3021210635228863,
+        "gate_volume_m3": 0.3021210635228863,
+        "mass_residual": 0,
+        "micro_dt_s": 0.001,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.14159870546080489,
+        "peak_cfl": 0.08924611993506801,
+        "time_s": 0.256,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.064546088742344,
+        "windows": 128
+      },
+      "direction": -1,
+      "dx_m": 0.5,
+      "path": "I73"
+    },
+    {
+      "dam": {
+        "cells": 16,
+        "common_band_errors_m": [
+          -0.05588254284059602,
+          -0.027416759341280406,
+          0.0542857526767527,
+          0.029013549505123668
+        ],
+        "common_depth_mae_m": 0.0416496510909382,
+        "depth_column_max_abs_m": 0.103268017426702,
+        "depth_column_mean_abs_m": 0.05375827577697352,
+        "exact_m3": 0.23757497478054232,
+        "exact_m4_s": 0.7441066666666667,
+        "gate_normal_momentum_m4_s": 0.5482702178395132,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.32087427696241866,
+        "gate_volume_m3": 0.32087427696241866,
+        "mass_residual": 0,
+        "micro_dt_s": 0.001,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.19583644882715345,
+        "peak_cfl": 0.02525500532467654,
+        "time_s": 0.256,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.08329930218187634,
+        "windows": 128
+      },
+      "direction": 1,
+      "dx_m": 0.5,
+      "path": "uniform"
+    },
+    {
+      "dam": {
+        "cells": 92,
+        "common_band_errors_m": [
+          -0.002489861343708877,
+          -0.024047889400110378,
+          0.02613030470738302,
+          0.0004074460364361423
+        ],
+        "common_depth_mae_m": 0.013268875371909605,
+        "depth_column_max_abs_m": 0.09002526986008552,
+        "depth_column_mean_abs_m": 0.024929402069650112,
+        "exact_m3": 0.11878748739027116,
+        "exact_m4_s": 0.37205333333333335,
+        "gate_normal_momentum_m4_s": 0.28878366646023995,
+        "gate_subfaces": 8,
+        "gate_tracer_kg": 0.14532523813409035,
+        "gate_volume_m3": 0.14532523813409035,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.0832696668730934,
+        "peak_cfl": 0.08739377881720645,
+        "time_s": 0.128,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.026537750743819186,
+        "windows": 128
+      },
+      "direction": 1,
+      "dx_m": 0.25,
+      "path": "I73"
+    },
+    {
+      "dam": {
+        "cells": 92,
+        "common_band_errors_m": [
+          -0.0010788213174940386,
+          -0.031194457639972306,
+          0.03136115966294879,
+          0.0009121192945174665
+        ],
+        "common_depth_mae_m": 0.01613663947873315,
+        "depth_column_max_abs_m": 0.06194585547772047,
+        "depth_column_mean_abs_m": 0.016136639478733148,
+        "exact_m3": 0.11878748739027116,
+        "exact_m4_s": 0.37205333333333335,
+        "gate_normal_momentum_m4_s": 0.3012547212591539,
+        "gate_subfaces": 8,
+        "gate_tracer_kg": 0.15106076634773744,
+        "gate_volume_m3": 0.15106076634773744,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.07079861207417942,
+        "peak_cfl": 0.08924854138153515,
+        "time_s": 0.128,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.032273278957466275,
+        "windows": 128
+      },
+      "direction": -1,
+      "dx_m": 0.25,
+      "path": "I73"
+    },
+    {
+      "dam": {
+        "cells": 64,
+        "common_band_errors_m": [
+          -0.002655719871776263,
+          -0.03900001971639633,
+          0.040775827100116416,
+          0.0008799124880561474
+        ],
+        "common_depth_mae_m": 0.02082786979408629,
+        "depth_column_max_abs_m": 0.10280539981862491,
+        "depth_column_mean_abs_m": 0.026893581993574223,
+        "exact_m3": 0.11878748739027116,
+        "exact_m4_s": 0.37205333333333335,
+        "gate_normal_momentum_m4_s": 0.274152331268991,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.1604432269784437,
+        "gate_volume_m3": 0.1604432269784437,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.09790100206434232,
+        "peak_cfl": 0.02528435815251101,
+        "time_s": 0.128,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.04165573958817255,
+        "windows": 128
+      },
+      "direction": 1,
+      "dx_m": 0.25,
+      "path": "uniform"
+    },
+    {
+      "dam": {
+        "cells": 92,
+        "common_band_errors_m": [
+          -0.028711993948691283,
+          -0.003938805095078601,
+          0.02699890176113165,
+          0.005651897282638093
+        ],
+        "common_depth_mae_m": 0.016325399521884908,
+        "depth_column_max_abs_m": 0.1122112332678189,
+        "depth_column_mean_abs_m": 0.034626660580216496,
+        "exact_m3": 0.23757497478054232,
+        "exact_m4_s": 0.7441066666666667,
+        "gate_normal_momentum_m4_s": 0.6152318486513567,
+        "gate_subfaces": 8,
+        "gate_tracer_kg": 0.27022577382431207,
+        "gate_volume_m3": 0.27022577382431207,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.12887481801530998,
+        "peak_cfl": 0.08913663440203519,
+        "time_s": 0.256,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.032650799043769746,
+        "windows": 256
+      },
+      "direction": 1,
+      "dx_m": 0.25,
+      "path": "I73"
+    },
+    {
+      "dam": {
+        "cells": 92,
+        "common_band_errors_m": [
+          -0.021704191434697817,
+          -0.019764937442510067,
+          0.032150750282591206,
+          0.009318378594616483
+        ],
+        "common_depth_mae_m": 0.020734564438603893,
+        "depth_column_max_abs_m": 0.09751578410724715,
+        "depth_column_mean_abs_m": 0.027829556704269887,
+        "exact_m3": 0.23757497478054232,
+        "exact_m4_s": 0.7441066666666667,
+        "gate_normal_momentum_m4_s": 0.6374832642085526,
+        "gate_subfaces": 8,
+        "gate_tracer_kg": 0.27904410365775,
+        "gate_volume_m3": 0.27904410365775,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.10662340245811408,
+        "peak_cfl": 0.08927717996383044,
+        "time_s": 0.256,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.04146912887720769,
+        "windows": 256
+      },
+      "direction": -1,
+      "dx_m": 0.25,
+      "path": "I73"
+    },
+    {
+      "dam": {
+        "cells": 64,
+        "common_band_errors_m": [
+          -0.030571949559461187,
+          -0.02718796916033639,
+          0.0510900278242066,
+          0.006669890895590919
+        ],
+        "common_depth_mae_m": 0.028879959359898774,
+        "depth_column_max_abs_m": 0.12017223861926818,
+        "depth_column_mean_abs_m": 0.03839349647667913,
+        "exact_m3": 0.23757497478054232,
+        "exact_m4_s": 0.7441066666666667,
+        "gate_normal_momentum_m4_s": 0.5842701970867793,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.2953348935003398,
+        "gate_volume_m3": 0.2953348935003398,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.1598364695798874,
+        "peak_cfl": 0.02528836492211141,
+        "time_s": 0.256,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.05775991871979749,
+        "windows": 256
+      },
+      "direction": 1,
+      "dx_m": 0.25,
+      "path": "uniform"
+    }
+  ],
+  "uniform_followup": [
+    {
+      "dam": {
+        "cells": 4,
+        "common_band_errors_m": [
+          -0.0017105252560006834,
+          -0.01759212822908718,
+          0.01797510618751984,
+          0.0013275472975680042
+        ],
+        "common_depth_mae_m": 0.009651326742543927,
+        "depth_column_max_abs_m": 0.01797510618751984,
+        "depth_column_mean_abs_m": 0.009651326742543927,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.07597309079700636,
+        "gate_subfaces": 1,
+        "gate_tracer_kg": 0.048999525332655634,
+        "gate_volume_m3": 0.048999525332655634,
+        "mass_residual": 0,
+        "micro_dt_s": 0.002,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.01704024253632698,
+        "peak_cfl": 0.025059365846986845,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.019302653485087844,
+        "windows": 8
+      },
+      "direction": 1,
+      "dx_m": 1.0
+    },
+    {
+      "dam": {
+        "cells": 4,
+        "common_band_errors_m": [
+          -0.0017105252560006834,
+          -0.01759212822908718,
+          0.01797510618751984,
+          0.0013275472975680042
+        ],
+        "common_depth_mae_m": 0.009651326742543927,
+        "depth_column_max_abs_m": 0.01797510618751984,
+        "depth_column_mean_abs_m": 0.009651326742543927,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.07597309079700636,
+        "gate_subfaces": 1,
+        "gate_tracer_kg": 0.048999525332655634,
+        "gate_volume_m3": 0.048999525332655634,
+        "mass_residual": 0,
+        "micro_dt_s": 0.002,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.01704024253632698,
+        "peak_cfl": 0.025059365846986845,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.019302653485087844,
+        "windows": 8
+      },
+      "direction": -1,
+      "dx_m": 1.0
+    },
+    {
+      "dam": {
+        "cells": 16,
+        "common_band_errors_m": [
+          -0.00020599669178800184,
+          -0.018039773536713044,
+          0.018154509668838196,
+          9.126055966296824e-05
+        ],
+        "common_depth_mae_m": 0.009122885114250552,
+        "depth_column_max_abs_m": 0.030942431456859952,
+        "depth_column_mean_abs_m": 0.009122885114250566,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.07381691539471785,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.04794264207606896,
+        "gate_volume_m3": 0.04794264207606896,
+        "mass_residual": 0,
+        "micro_dt_s": 0.001,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.019196417938615484,
+        "peak_cfl": 0.025073548435285052,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.018245770228501167,
+        "windows": 16
+      },
+      "direction": 1,
+      "dx_m": 0.5
+    },
+    {
+      "dam": {
+        "cells": 16,
+        "common_band_errors_m": [
+          -0.00020599669178800184,
+          -0.018039773536713044,
+          0.018154509668838196,
+          9.126055966296824e-05
+        ],
+        "common_depth_mae_m": 0.009122885114250552,
+        "depth_column_max_abs_m": 0.030942431456859952,
+        "depth_column_mean_abs_m": 0.009122885114250566,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.07381691539471785,
+        "gate_subfaces": 2,
+        "gate_tracer_kg": 0.04794264207606896,
+        "gate_volume_m3": 0.04794264207606896,
+        "mass_residual": 0,
+        "micro_dt_s": 0.001,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.019196417938615484,
+        "peak_cfl": 0.025073548435285052,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.018245770228501167,
+        "windows": 16
+      },
+      "direction": -1,
+      "dx_m": 0.5
+    },
+    {
+      "dam": {
+        "cells": 64,
+        "common_band_errors_m": [
+          -5.288105117018382e-06,
+          -0.016450112954305762,
+          0.016454675118388207,
+          7.259410346524481e-07
+        ],
+        "common_depth_mae_m": 0.00822770052971141,
+        "depth_column_max_abs_m": 0.043749842254918445,
+        "depth_column_mean_abs_m": 0.008227700529711432,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.07077712498147581,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.04615227290699065,
+        "gate_volume_m3": 0.04615227290699065,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.022236208351857523,
+        "peak_cfl": 0.025111656848561602,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.01645540105942286,
+        "windows": 32
+      },
+      "direction": 1,
+      "dx_m": 0.25
+    },
+    {
+      "dam": {
+        "cells": 64,
+        "common_band_errors_m": [
+          -5.288105117018382e-06,
+          -0.016450112954305762,
+          0.016454675118388207,
+          7.259410346524481e-07
+        ],
+        "common_depth_mae_m": 0.00822770052971141,
+        "depth_column_max_abs_m": 0.043749842254918445,
+        "depth_column_mean_abs_m": 0.008227700529711432,
+        "exact_m3": 0.02969687184756779,
+        "exact_m4_s": 0.09301333333333334,
+        "gate_normal_momentum_m4_s": 0.07077712498147581,
+        "gate_subfaces": 4,
+        "gate_tracer_kg": 0.04615227290699065,
+        "gate_volume_m3": 0.04615227290699065,
+        "mass_residual": 0,
+        "micro_dt_s": 0.0005,
+        "momentum_after_walls_residual": [
+          0,
+          0
+        ],
+        "momentum_error_m4_s": -0.022236208351857523,
+        "peak_cfl": 0.025111656848561602,
+        "time_s": 0.032,
+        "tracer_residual": 0,
+        "volume_error_m3": 0.01645540105942286,
+        "windows": 32
+      },
+      "direction": -1,
+      "dx_m": 0.25
+    }
+  ]
+}
