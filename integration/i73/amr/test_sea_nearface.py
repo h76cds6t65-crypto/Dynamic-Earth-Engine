@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 """Run with M1_ROOT and production import paths. No private world required."""
 from fractions import Fraction as F
 import os

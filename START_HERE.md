@@ -19,4 +19,4 @@
 
 [上次完整 Front 交接](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/tree/d853dd61fc518c29a22bbce3c41285abc19e00a7) · [預排 AMR](docs/history/I73-AMR.md) · [均勻格](docs/history/I73.md) · [歷史索引](docs/history/pre-I73/) · [部署和地形接口](docs/DEPLOYMENT_AND_TERRAIN.md)。
 
-適格原創部分採 [MITNC-1.0](LICENSE)，自訂代碼 `LicenseRef-MITNC-1.0`。[授權紀錄](docs/LICENSE_MIGRATION.md)與[第三方清冊](THIRD_PARTY_NOTICES.md)繼續有效。保留 v0.11、三輪防停滯、30/25/20/10/10/5、原始驗收與批准制度。本提示詞仍然有效，可以繼續使用。
+適格原創部分採 [MITNC-1.1](LICENSE)，自訂代碼 `LicenseRef-MITNC-1.1`。[授權紀錄](docs/LICENSE_MIGRATION.md)與[第三方清冊](THIRD_PARTY_NOTICES.md)繼續有效。保留 v0.11、三輪防停滯、30/25/20/10/10/5、原始驗收與批准制度。本提示詞仍然有效，可以繼續使用。

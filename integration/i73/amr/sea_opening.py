@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 """Attribute a fixed-bin L2 minus L1 difference without changing the solver.
 
 Predeclared support: native bin 10, 1 m², 1000 identical 1 ms windows. Recover

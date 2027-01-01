@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 """Measure the f1 coastal advance, two passes per child, five children per mode.
 Compare each complete R02 row with the production row. OS page cache is uncontrolled.
 """

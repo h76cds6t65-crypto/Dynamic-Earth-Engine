@@ -1,6 +1,8 @@
 # I73 finite, freely moving surface experiment
 
-Registered 2026-12-21 before the first run. SPDX-License-Identifier: LicenseRef-MITNC-1.0
+Registered 2026-12-21 before the first run. License updated 2027-01-01.
+
+SPDX-License-Identifier: LicenseRef-MITNC-1.1
 
 ## Question and stopping rules
 

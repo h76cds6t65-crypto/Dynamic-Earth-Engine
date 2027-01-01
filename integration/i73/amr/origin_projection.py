@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 """Compare native t=0 stocks to exact saturation. Never build a new world.
 
 This is valid only for the authenticated 5 m -> 0 m I73 saturated fixture.

@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 """Keep 1 ms selection boundaries. Bisect only CFL-rejected hydraulic windows."""
 from coastal_amr import CoastalAMR
 from front import Front, NS

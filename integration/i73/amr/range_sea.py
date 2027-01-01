@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 """Parallel plain R02 verification for a recovered copy. No external prefix trust.
 
 Each worker rederives every canonical row in [lo, hi) from the preceding

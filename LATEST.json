@@ -189,18 +189,20 @@
     "exact_equality": false
   },
   "license": {
-    "id": "LicenseRef-MITNC-1.0",
+    "id": "LicenseRef-MITNC-1.1",
     "file": "LICENSE",
-    "sha256": "10b5cba066053746469394d0ccc3bf7497334dd1963dde1a70d914773062fb08",
-    "upstream": "c60939f0d38bcd3368c16680de33d2cf96adb87a",
-    "effective": {
+    "sha256": "456243ea8165e06e29e410651f94ebc67f39d3a7daefaaa6b21becd4493fc603",
+    "upstream": "8dea197056e82416279401cd7223d6ff8ad0f198",
+    "scope": "eligible original work only",
+    "migration": "docs/LICENSE_MIGRATION.md",
+    "notices": "THIRD_PARTY_NOTICES.md",
+    "prior": "LICENSES/LicenseRef-MITNC-1.0.txt",
+    "adopted": "2027-01-01",
+    "effective_1_0": {
       "main": "f90de7759c89256e5b894879d56151f5a7bf962b",
       "handoff": "28554adb8efe7a9dafdc5c6ee3d0a237ffcc4925",
       "dev/m1-i73": "24ef9579126b90ef8684fd8a5964533b5591008e"
-    },
-    "scope": "eligible original work only",
-    "migration": "docs/LICENSE_MIGRATION.md",
-    "notices": "THIRD_PARTY_NOTICES.md"
+    }
   },
   "uniform_history": "docs/history/I73.md",
   "prior_handoff": "2c0d34eea710023deb2602d1d0569c92be5aa572",
