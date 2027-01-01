@@ -139,7 +139,71 @@ def ground(page):
     assert page.evaluate('()=>localStorage.length+sessionStorage.length')==0
 
 
-def check(chromium, frames=None, screenshot=None):
+def topology(page, expected):
+    """Reproduce the isolated remaps. Visibility can be lost at any generation."""
+    ui=lambda name:page.locator('#'+name)
+    if expected is not None:
+        assert page.evaluate("()=>preset")==expected
+    first=page.locator('#map [data-id="0"]')
+    first.press('Enter')
+    ui('cycle').click()
+    assert ui('stamp').inner_text().endswith('53 格可見')
+    assert page.locator('#fan polygon').count()==32
+    assert page.locator('#depthTags text').count()==4
+    assert page.locator('#fan polygon[fill="#ffb14c99"]').count()==1
+    assert ui('title').inner_text().endswith('00 / t0')
+    assert '合成示例' in ui('phase').inner_text()
+    assert ui('remesh').is_hidden()
+    page.evaluate("""()=>{window.saved=[map.querySelector('[data-id="0"]'),
+       $('cycle').onclick,$('limit').onclick,$('steps').firstChild.onclick]}""")
+    ui('cycle').click()
+    assert ui('stamp').inner_text().endswith('46 格可見')
+    assert page.locator('#fan polygon').count()==24
+    assert ui('title').inner_text().endswith('00')
+    assert page.evaluate('()=>anchor')==[500,500]
+    assert ui('facts').locator('dd').last.inner_text()=='1 m²'
+    page.locator('#map [data-id="6"]').press('Enter')
+    assert ui('title').inner_text().endswith('06 / t0')
+    ui('limit').click()
+    assert ui('cycle').is_disabled()
+    assert not page.locator('#depthTags text').count()
+    assert page.locator('#map [data-id]').count()==10
+    assert page.locator('#fan polygon').count()==0
+    assert ui('pin').is_hidden()
+    assert page.evaluate("""()=>view.faces.every(f=>f.a>=15&&f.b>=15) &&
+       view.cells.every(c=>c.id>=15)&&view.fan8.length===0""")
+    assert all('範圍不足' in ui(k).text_content() for k in ('plotA','plotB'))
+    page.evaluate("""()=>{saved[0].dispatchEvent(new KeyboardEvent('keydown',{key:'Enter'}));
+       saved.slice(1).forEach(f=>f());delete window.saved}""")
+    assert page.evaluate('()=>view.stage===2&&view.limited')
+    page.get_by_role('button',name='漲水').click()
+    for restore in (False,True):
+        if restore:
+            ui('limit').click()
+        assert page.evaluate('()=>selected===null&&anchor===null')
+        assert not page.locator('#map [aria-pressed=true]').count()
+        assert not any(ui(k).text_content() for k in ('facts','flows','where'))
+        assert ui('pin').is_hidden()
+        assert '重新選取' in ui('title').inner_text()
+    page.locator('#map [data-id="6"]').press('Enter')
+    assert ui('title').inner_text().endswith('06 / t0')
+    ui('cycle').click()
+    assert ui('title').inner_text().endswith('06')
+    assert ui('remesh').is_enabled()
+    assert ui('stamp').inner_text().endswith('25 格可見')
+    ui('remesh').click()
+    ui('limit').click()
+    assert ui('remesh').is_disabled()
+    assert page.evaluate('()=>view.split===null&&selected===null')
+    page.locator('#map [data-id="21"]').press('Enter')
+    ui('remesh').click()
+    assert ui('title').inner_text().endswith('21 / t0')
+    assert page.locator('#map [data-id]').count()==10
+    page.keyboard.press('Escape')
+    assert page.evaluate('()=>view.stage===0&&!view.limited&&selected===12')
+
+
+def check(chromium, frames=None, screenshot=None, expected=None):
     with sync_playwright() as play:
         browser=play.chromium.launch(executable_path=chromium,
                 args=['--disable-background-networking','--disable-gpu','--disable-webgl'])
@@ -197,6 +261,8 @@ def check(chromium, frames=None, screenshot=None):
             for entry in ('desktop/shared/river.html','page/river.html'):
                 page.goto((ROOT/entry).as_uri())
                 ground(page)
+                topology(page,expected)
+            result["preset_and_revocation_both_entries"]="PASS"
             result['fan8_both_entries']='PASS'
             ui('plots').locator('summary').click()
             if frames:
@@ -207,7 +273,7 @@ def check(chromium, frames=None, screenshot=None):
                     ui('file').set_input_files(path)
                     page.wait_for_function("s=>document.querySelector('#origin').innerText.includes(s)||document.querySelector('#origin').textContent.includes(s)",arg=data['view_sha256'])
                     assert ui('ground').is_hidden()
-                    assert page.evaluate("()=>anchor===null && !$('pin') && !$('remesh').onclick")
+                    assert page.evaluate("()=>anchor===null && !$('pin') && !$('remesh').onclick && !$('cycle').onclick && !$('limit').onclick")
                     assert cells.count()==count
                     assert page.locator('#map g[role=button]').evaluate_all('(a)=>a.map(g=>+g.dataset.id)')==[c['id'] for c in data['cells']]
                     assert ui('flows').locator('li').count()==(1 if count==3 else 2)
@@ -283,7 +349,9 @@ if __name__=='__main__':
     p.add_argument('--chromium',type=Path,required=True)
     p.add_argument('--frames',type=Path)
     p.add_argument('--screenshot',type=Path)
+    p.add_argument('--control',type=Path,help='Public I73 sea_window_compare_results.json')
     a=p.parse_args()
     if not __debug__:
         p.error('Assertions required')
-    print(json.dumps(check(a.chromium,a.frames,a.screenshot),indent=2))
+    expected=json.loads(a.control.read_bytes())['preset_topology'] if a.control else None
+    print(json.dumps(check(a.chromium,a.frames,a.screenshot,expected),indent=2))

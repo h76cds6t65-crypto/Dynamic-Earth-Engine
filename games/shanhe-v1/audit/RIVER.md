@@ -2,6 +2,16 @@
 
 2026-12-26 · PASS_WITH_SCOPE · [開啟說明](../README.md) · [引擎端與重現程序](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/ed7c904cd8d109fb0911fdc97b50642c287a08a8/integration/i73/SEA_ONE_SECOND.md) · [保留原始失敗證據](../REVIEW.md)
 
+## 2027-01-01　跟著粗細網格找回河岸
+
+在合成示例選左上角的第 0 格，按「重播四格細化」，再按「合併左上格」。原先的 25 格會變成 53 格，最後留下 46 格。左上格恢復為 1 m²，相鄰三格仍各分成八片。紅點追蹤同一個地面位置，標示的水深始終來自合成母格。試驗田和相鄰流量也仍以母格計算。
+
+- 網格次序取自 [I73 隔離 SeaCoast 兩次重映射的公開結果](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/8aa05301518fdfebb702542fcd27d289d8870955/integration/i73/sea_window_compare_results.json) 中的 preset_topology。只收錄時刻、格數及細化母格編號。0 ms 細化 0、1、5、6，1 ms 合併 0。畫面世代計數供撤銷舊操作，與引擎時刻分開。沒有載入 A1 世界或即時地形。
+- 試按「只看南側兩列」。超出範圍時撤銷定位、鄰面、水情、標記和可見區外的三角形。恢復全圖也須重新選取。切換水位保留目前範圍。這是合成資料的顯示與撤銷試驗。真實觀測仍須由引擎先篩選，L1 及 L2 唯讀檔案不開放以上控制。
+- Chromium 131 核對兩個入口的預排資料、三角形數、單一選取、位置及舊操作拒絕。另驗 8 份獲准的水情投影、10 份異常輸入、7 項存檔回歸及重開重送 241 筆。實體分頁隱藏、實體 GPU 與線上授權仍待驗證。
+
+依下方重現指令加上 `--control "$CONTROL"` 可比對公開結果，其中 CONTROL 指向下載的 sea_window_compare_results.json。無須複製引擎資料庫。
+
 ## 2026-12-27 換人、移動位置和取消讀取
 
 [引擎端匯出器](https://github.com/h76cds6t65-crypto/Dynamic-Earth-Engine/blob/844aabdf4540dedce99f530820bdfcc7547b588e/integration/i73/amr/export_sea_views.py) 先以同一份 L1 已提交觀測切換角色、身分與地點，逐一核對該次可見格和兩端均可見的面，再換回原居民。這些變更只用於隔離測試。既有八份合法匯出和操作者的核對資料逐位元組保持相同。新增拒絕不明確身分、空白來源和與世界不符的網格尺度。
