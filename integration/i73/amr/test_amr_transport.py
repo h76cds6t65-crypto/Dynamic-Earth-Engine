@@ -4,6 +4,7 @@
 from contextlib import closing
 from copy import deepcopy
 from fractions import Fraction as F
+import json
 from pathlib import Path
 import subprocess
 import sys
@@ -31,6 +32,33 @@ class Coupled(unittest.TestCase):
     def step(self, state):
         kind, req, _ = self.model.decide(state)
         return self.model(state, kind, req)[0]
+
+    def test_saved_matrix_counts_from_remaps(self):
+        results = Path(__file__).resolve().parents[1]/'amr_transport_results.json'
+        cases = json.loads(results.read_bytes())
+        roster = {(r['n'],r['direction'],r['track']) for r in cases}
+        self.assertEqual(roster, {(n,d,t) for n in (1,2,4) for d in (-1,1) for t in (False,True)})
+        self.assertEqual(len(cases),len(roster))
+        added = 0
+        for r in cases:
+            seen = set()
+            states = r['topology']
+            for left,right in zip(states,states[1:]):
+                if right['action'] == 'follow':
+                    new = set(right['columns'])-set(left['columns'])
+                    self.assertFalse(new & seen)
+                    self.assertTrue(new and r['track'])
+                    seen.update(new)
+            n = r['n']
+            for c in seen:
+                distance = (c-2*n if r['direction']>0 else 2*n-c-1)/n
+                self.assertGreater(distance,2*9.81**.5*r['head'][2]/1e9)
+            self.assertEqual(sorted(seen),r['follow_wholly_beyond_front'])
+            added += len(seen)
+        self.assertEqual(added,19)
+        self.assertEqual(sum(r['windows'] for r in cases),224)
+        self.assertEqual(sum(r['head'][0]+1 for r in cases),279)
+        self.assertEqual(sum(r['corrections'] for r in cases),2900)
 
     def test_mask_and_clock(self):
         for cols in [(2,2), (3,2), (True,), (4,)]:
