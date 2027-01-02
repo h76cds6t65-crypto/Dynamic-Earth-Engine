@@ -203,7 +203,80 @@ def topology(page, expected):
     assert page.evaluate('()=>view.stage===0&&!view.limited&&selected===12')
 
 
-def check(chromium, frames=None, screenshot=None, expected=None):
+def camera(page):
+    """A drag must move only the camera. Test the same field with an active grid."""
+    def snapshot():
+        return page.evaluate("""()=>JSON.stringify([view,anchor,selected,$('facts').innerText,
+            $('flows').innerText,$('plotA').textContent,$('plotB').textContent])""")
+    start=snapshot()
+    page.locator('#plus').click()
+    svg=page.locator('#map')
+    box=svg.bounding_box()
+    x,y=box['x']+box['width']/2,box['y']+box['height']/2
+    old=svg.get_attribute('viewBox')
+    page.mouse.move(x,y)
+    page.mouse.down()
+    page.mouse.move(x-35,y+45,steps=6)
+    page.mouse.up()
+    assert old!=svg.get_attribute('viewBox') and snapshot()==start
+    page.locator('#home').click()
+    assert svg.get_attribute('viewBox')=='0 0 500 500' and snapshot()==start
+
+
+def wave(page,strip):
+    from hashlib import sha256
+    ui=lambda name:page.locator('#'+name)
+    payload=(ui('stripData').text_content()+'\n').encode()
+    assert sha256(payload).hexdigest()=='028bae60adc9be1097ded92a92c00c0065b5b7461f9b68b4c6aa36d685cd0501'
+    if strip:
+        assert payload==strip.read_bytes()
+    data=json.loads(payload)
+    assert len(data['frames'])==22
+    ui('experiment').click()
+    for i,f in enumerate(data['frames']):
+        if i:
+            ui('waveNext').click()
+        assert int(ui('waveTime').input_value())==f['seq']==i
+        assert ui('waveLabel').inner_text().startswith(str(f['tick_ns']//1000000)+' ms')
+        assert f"第 {f['epoch']} 代" in ui('waveCount').inner_text()
+        assert abs(f['ritter_front_mm']-(2000+2*9.81**.5*f['tick_ns']/1e6))<1e-9
+        assert float(ui('waveFront').get_attribute('d')[1:].split()[0])==f['ritter_front_mm']
+        rendered=page.locator('#waveMap polygon').evaluate_all("""els=>Object.fromEntries(
+           els.map(el=>[el.dataset.cell,[+el.dataset.depth,Array.from(el.points,p=>[p.x,p.y])]]))""")
+        keys=[]
+        for r in range(2):
+            for c in range(8):
+                parent=f'r{r}c{c}'
+                keys.extend([parent+'/t'+str(t) for t in range(8)] if c in f['columns'] else [parent])
+        assert rendered=={k:[h,data['shapes_mm'][k]] for k,h in zip(keys,f['depth_m'],strict=True)}
+        assert abs(sum(h*(.03125 if '/' in k else .25) for k,(h,_) in rendered.items())-2)<1e-12
+        point=ui('wavePoint').inner_text()
+        assert point.startswith('r0c7/t0' if 7 in f['columns'] else 'r0c7　')
+        assert '3600' in point and '150' in point
+    assert ui('waveNext').is_disabled()
+    ui('wavePrev').click()
+    ui('waveZoom').click()
+    ui('waveMerge').click()
+    assert ui('waveTime').input_value()=='3' and '0.25 m²' in ui('wavePoint').inner_text()
+    ui('waveSplit').click()
+    assert ui('waveTime').input_value()=='1' and '0.03125 m²' in ui('wavePoint').inner_text()
+    ui('waveStart').click()
+    assert ui('wavePrev').is_disabled()
+    ui('waveEnd').click()
+    assert ui('waveMap').get_attribute('viewBox').endswith('2000 500')
+    ui('waveZoom').click()
+    a,b=page.evaluate("""()=>{const p=new DOMPoint(2100,150).matrixTransform(
+           $('waveMap').getScreenCTM());return [p.x,p.y]}""")
+    page.mouse.click(a,b)
+    assert ui('wavePoint').inner_text().startswith('r0c4/t0')
+    ui('waveMap').press('ArrowRight')
+    assert page.evaluate("()=>+$('waveMap').querySelector('circle').getAttribute('cx')") in range(2143,2156)
+    page.keyboard.press('Escape')
+    assert not ui('trial').is_visible()
+    assert page.evaluate("()=>view.world==='DEMO'&&!loading&&!localStorage.length&&!sessionStorage.length")
+
+
+def check(chromium, frames=None, screenshot=None, expected=None, strip=None):
     with sync_playwright() as play:
         browser=play.chromium.launch(executable_path=chromium,
                 args=['--disable-background-networking','--disable-gpu','--disable-webgl'])
@@ -262,6 +335,8 @@ def check(chromium, frames=None, screenshot=None, expected=None):
                 page.goto((ROOT/entry).as_uri())
                 ground(page)
                 topology(page,expected)
+                wave(page,strip)
+            result['strip_events_per_entry']=22
             result["preset_and_revocation_both_entries"]="PASS"
             result['fan8_both_entries']='PASS'
             ui('plots').locator('summary').click()
@@ -275,6 +350,7 @@ def check(chromium, frames=None, screenshot=None, expected=None):
                     assert ui('ground').is_hidden()
                     assert page.evaluate("()=>anchor===null && !$('pin') && !$('remesh').onclick && !$('cycle').onclick && !$('limit').onclick")
                     assert cells.count()==count
+                    camera(page)
                     assert page.locator('#map g[role=button]').evaluate_all('(a)=>a.map(g=>+g.dataset.id)')==[c['id'] for c in data['cells']]
                     assert ui('flows').locator('li').count()==(1 if count==3 else 2)
                     assert page.evaluate('()=>localStorage.length+sessionStorage.length')==0
@@ -339,6 +415,14 @@ def check(chromium, frames=None, screenshot=None, expected=None):
                 assert data['view_sha256'] not in page.content()
                 result['invalid_rejected']=10
                 result['interruptions']=interruptions(page,frames)
+                ui('file').set_input_files(frames/'L1-423.json')
+                page.wait_for_function("()=>view.world==='L1'")
+                old=page.evaluate('()=>view.view_sha256')
+                ui('experiment').click()
+                assert old not in page.content() and not ui('file').input_value()
+                ui('waveClose').click()
+                assert page.evaluate("()=>view.world==='DEMO'&&!loading")
+                result['camera_and_revocation']='PASS'
             assert not errors and not network,(errors,network)
             return result
         finally:
@@ -350,8 +434,9 @@ if __name__=='__main__':
     p.add_argument('--frames',type=Path)
     p.add_argument('--screenshot',type=Path)
     p.add_argument('--control',type=Path,help='Public I73 sea_window_compare_results.json')
+    p.add_argument('--strip',type=Path,help='Public I73 amr_strip.json')
     a=p.parse_args()
     if not __debug__:
         p.error('Assertions required')
     expected=json.loads(a.control.read_bytes())['preset_topology'] if a.control else None
-    print(json.dumps(check(a.chromium,a.frames,a.screenshot,expected),indent=2))
+    print(json.dumps(check(a.chromium,a.frames,a.screenshot,expected,a.strip),indent=2))
