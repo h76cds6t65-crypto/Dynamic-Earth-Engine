@@ -1,0 +1,214 @@
+{
+  "A1_modified": false,
+  "by_parent": {
+    "0,2": {
+      "bed_nonzero": 84,
+      "corrections": 42,
+      "nonzero_water_corrections": 42,
+      "payments": 84,
+      "suspended_carbon_nonzero": 0,
+      "suspension_nonzero": 0,
+      "water_nonzero": 84
+    },
+    "1,2": {
+      "bed_nonzero": 108,
+      "corrections": 246,
+      "nonzero_water_corrections": 246,
+      "payments": 492,
+      "suspended_carbon_nonzero": 22,
+      "suspension_nonzero": 22,
+      "water_nonzero": 492
+    },
+    "2,0": {
+      "bed_nonzero": 106,
+      "corrections": 364,
+      "nonzero_water_corrections": 364,
+      "payments": 728,
+      "suspended_carbon_nonzero": 12,
+      "suspension_nonzero": 12,
+      "water_nonzero": 728
+    }
+  },
+  "changes": [
+    {
+      "cells": 53,
+      "end_ns": 0,
+      "kind": "remap",
+      "preset": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "quadrants": 16
+    },
+    {
+      "added": [],
+      "cells": 46,
+      "end_ns": 1000000,
+      "kind": "remap",
+      "merged": [
+        [
+          0,
+          0
+        ]
+      ],
+      "quadrants": 4,
+      "retained": [
+        [
+          [
+            0,
+            1
+          ],
+          "physical"
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          "physical"
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          "physical"
+        ]
+      ]
+    },
+    {
+      "added": [
+        [
+          2,
+          0
+        ]
+      ],
+      "cells": 53,
+      "end_ns": 37000000,
+      "kind": "remap",
+      "merged": [],
+      "quadrants": 4,
+      "retained": []
+    },
+    {
+      "added": [
+        [
+          1,
+          2
+        ]
+      ],
+      "cells": 60,
+      "end_ns": 80000000,
+      "kind": "remap",
+      "merged": [],
+      "quadrants": 4,
+      "retained": []
+    },
+    {
+      "added": [
+        [
+          0,
+          2
+        ]
+      ],
+      "cells": 67,
+      "end_ns": 107000000,
+      "kind": "remap",
+      "merged": [],
+      "quadrants": 4,
+      "retained": []
+    }
+  ],
+  "choices": 127,
+  "controller": "i73-sea-release-control-live-selection-v1",
+  "final_cells": 67,
+  "first_nonzero_substep_end_ns": {
+    "0,2": {
+      "bed": 107500000,
+      "water": 107500000
+    },
+    "1,2": {
+      "bed": 80500000,
+      "suspended_carbon": 100500000,
+      "suspension": 100500000,
+      "water": 80500000
+    },
+    "2,0": {
+      "bed": 83000000,
+      "suspended_carbon": 125500000,
+      "suspension": 125500000,
+      "water": 37500000
+    }
+  },
+  "first_suspension_end_ns": 14000000,
+  "formal": "NOT_ADMITTED",
+  "head": [
+    133,
+    5,
+    128000000,
+    "ca31696de7a42eb989cae57a77e18dd235f8c0b8eabca00d4520b5191b64c0f0"
+  ],
+  "independent_solver": "NOT_RUN",
+  "max_cfl": 0.0534238317293605,
+  "natural_A1_coarsening": false,
+  "new_child_coarse_interfaces": {
+    "bed_nonzero": 298,
+    "corrections": 652,
+    "nonzero_water_corrections": 652,
+    "payments": 1304,
+    "suspended_carbon_nonzero": 34,
+    "suspension_nonzero": 34,
+    "water_nonzero": 1304,
+    "windows": 91
+  },
+  "resume_at": [
+    53,
+    3,
+    50000000,
+    "a5d059fb55a88f17cb70527690d19426cb21b5b7e30dd3e125b3d0c065d1f298"
+  ],
+  "retained_requests": {
+    "physical": 30
+  },
+  "same_preset_physical_1ms": "f12f0086f5f08245cacd9513462bd0c7039c7c1211b463b75a572a1cbd2d5b2c",
+  "sea_front_plan_checks": {
+    "deferred_parent_windows": 174,
+    "refined": 3,
+    "released": 1,
+    "retained_parent_windows": 30,
+    "windows": 127
+  },
+  "selection_sha256": "db7861844cfb40376c00ac3a421f1bb6bcc2aa9299b605610ca8bd0a97692bfc",
+  "totals": {
+    "corrections": 1864,
+    "microsteps": 256,
+    "nonzero_bed": 486,
+    "nonzero_suspended_carbon": 1137,
+    "nonzero_suspension": 1150,
+    "nonzero_water": 3726,
+    "nonzero_water_corrections": 1615,
+    "subface_times": 3728
+  },
+  "uncached_replay": "PASS",
+  "water_with_pores_solid_carbon_xy_abs_residual": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

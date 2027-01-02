@@ -195,3 +195,7 @@ export-amr-strip: inputs
 .PHONY: sea-adaptive-cycle
 sea-adaptive-cycle: inputs
 	@$(PYTHON) $(AMR)/sea_adaptive_cycle.py "$(M1_ROOT)"
+
+.PHONY: sea-adaptive-extension
+sea-adaptive-extension: inputs
+	@$(PYTHON) $(AMR)/sea_adaptive_extension.py "$(M1_ROOT)"

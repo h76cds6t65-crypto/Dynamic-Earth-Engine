@@ -18,6 +18,7 @@ from sea_release_cycle import MASK, audit
 
 
 class Adaptive(Front):
+    end = 50*NS
     controller = 'i73-sea-release-control-live-selection-v1'
 
     def __init__(self, root, *, cached=False):
@@ -27,7 +28,7 @@ class Adaptive(Front):
     def plan(self, s):
         from src.r02_epoch_ledger import pin
         need(set(s) == set(self.initial) and s['controller'] == self.controller and
-             type(s['pending']) is bool and 0 <= s['tick'] < 50*NS, 'control state')
+             type(s['pending']) is bool and 0 <= s['tick'] < self.end, 'control state')
         inner = {k:s[k] for k in self.coast.initial}
         patch = self.coast.current(inner)
         decision = None
@@ -73,6 +74,8 @@ def check(model, ledger, head, reference):
     peak, first = 0., None
     census, extra = Counter(), Counter()
     extra_parents = set()
+    by_parent = {}
+    first_by_parent = {}
     old = ledger.genesis()
     for raw, in db.execute('SELECT body FROM epoch_events WHERE seq>0 ORDER BY seq'):
         event = json.loads(raw)
@@ -113,22 +116,38 @@ def check(model, ledger, head, reference):
                         if divmod(pid, 5) not in extra_parents:
                             continue
                         need(grid.interface[fi] == (co,child), 'new child interface')
-                        extra['corrections'] += 1
-                        extra['nonzero_water_corrections'] += int(bool(fraction(delta[0])))
-                        for step in pair:
-                            extra['payments'] += 1
+                        rc = '%d,%d' % divmod(pid,5)
+                        here = by_parent.setdefault(rc, Counter())
+                        first_seen = first_by_parent.setdefault(rc, {})
+                        for bucket in (here,extra):
+                            bucket['corrections'] += 1
+                            bucket['nonzero_water_corrections'] += int(bool(fraction(delta[0])))
+                        ends = leaf['register']['interval_ns'][1:]
+                        for t, step in zip(ends, pair, strict=True):
+                            for bucket in (here,extra):
+                                bucket['payments'] += 1
                             for key,j in [('water',0),('suspension',3),('bed',4),('suspended_carbon',5)]:
-                                extra[key+'_nonzero'] += int(bool(fraction(step[j]) if j<5 else step[j]))
+                                paid = bool(fraction(step[j]) if j<5 else step[j])
+                                for bucket in (here,extra):
+                                    bucket[key+'_nonzero'] += int(paid)
+                                if paid:
+                                    first_seen[key] = min(t, first_seen.get(key,t))
             peak = max(peak,stats.pop('maximum_cfl'))
             totals.update({k:v for k,v in stats.items() if k not in ('cells','kind','end_ns')})
             if first is None and stats['nonzero_suspension']:
                 first = event['tick']
         old = event
-    need(token(old)==head and not state['pending'] and head[2]==50*NS and
-         [t for t,_ in choices]==list(range(NS,50*NS,NS)) and
+    need(token(old)==head and not state['pending'] and head[2]==model.end and
+         [t for t,_ in choices]==list(range(NS,model.end,NS)) and
          totals['subface_times']==2*totals['corrections'] and len(changes)==head[1], 'coverage')
     need(census['windows']==len(choices) and extra['payments']==2*extra['corrections'], 'coverage')
-    return dict(controller=model.controller, head=head, same_preset_physical_1ms=opening,
+    if model.end > 50*NS:
+        need(all(sum(row[k] for row in by_parent.values()) == v for k,v in extra.items()
+                 if k != 'windows'), 'per-parent mismatch')
+        detail = dict(by_parent=by_parent, first_nonzero_substep_end_ns=first_by_parent)
+    else:
+        detail = {}
+    return dict(**detail, controller=model.controller, head=head, same_preset_physical_1ms=opening,
                 sea_front_plan_checks=census, new_child_coarse_interfaces=extra,
                 choices=len(choices), selection_sha256=pin(choices), retained_requests=reasons,
                 changes=changes, totals=totals, max_cfl=peak, first_suspension_end_ns=first,
