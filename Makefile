@@ -191,3 +191,7 @@ test-amr-transport: inputs
 	@$(PYTHON) $(AMR)/test_amr_transport.py
 export-amr-strip: inputs
 	@$(PYTHON) $(AMR)/export_amr_replay.py
+
+.PHONY: sea-adaptive-cycle
+sea-adaptive-cycle: inputs
+	@$(PYTHON) $(AMR)/sea_adaptive_cycle.py "$(M1_ROOT)"

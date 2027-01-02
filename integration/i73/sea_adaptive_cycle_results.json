@@ -1,0 +1,140 @@
+{
+  "A1_modified": false,
+  "changes": [
+    {
+      "cells": 53,
+      "end_ns": 0,
+      "kind": "remap",
+      "preset": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "quadrants": 16
+    },
+    {
+      "added": [],
+      "cells": 46,
+      "end_ns": 1000000,
+      "kind": "remap",
+      "merged": [
+        [
+          0,
+          0
+        ]
+      ],
+      "quadrants": 4,
+      "retained": [
+        [
+          [
+            0,
+            1
+          ],
+          "physical"
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          "physical"
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          "physical"
+        ]
+      ]
+    },
+    {
+      "added": [
+        [
+          2,
+          0
+        ]
+      ],
+      "cells": 53,
+      "end_ns": 37000000,
+      "kind": "remap",
+      "merged": [],
+      "quadrants": 4,
+      "retained": []
+    }
+  ],
+  "choices": 49,
+  "controller": "i73-sea-release-control-live-selection-v1",
+  "final_cells": 53,
+  "first_suspension_end_ns": 14000000,
+  "formal": "NOT_ADMITTED",
+  "head": [
+    53,
+    3,
+    50000000,
+    "a5d059fb55a88f17cb70527690d19426cb21b5b7e30dd3e125b3d0c065d1f298"
+  ],
+  "independent_solver": "NOT_RUN",
+  "max_cfl": 0.04449466770298617,
+  "natural_A1_coarsening": false,
+  "new_child_coarse_interfaces": {
+    "bed_nonzero": 0,
+    "corrections": 52,
+    "nonzero_water_corrections": 52,
+    "payments": 104,
+    "suspended_carbon_nonzero": 0,
+    "suspension_nonzero": 0,
+    "water_nonzero": 104,
+    "windows": 13
+  },
+  "prefix_2ms": [
+    4,
+    2,
+    2000000,
+    "31fcf2041e8f0615e61fa1fe4b4247c203fda042b83461c977754c10df4bc7ad"
+  ],
+  "restart": "PASS",
+  "retained_requests": {
+    "physical": 30
+  },
+  "same_preset_physical_1ms": "f12f0086f5f08245cacd9513462bd0c7039c7c1211b463b75a572a1cbd2d5b2c",
+  "sea_front_plan_checks": {
+    "deferred_parent_windows": 63,
+    "refined": 1,
+    "released": 1,
+    "retained_parent_windows": 30,
+    "windows": 49
+  },
+  "selection_sha256": "81bfeeb0175894a4485d04ab9b42242aa3d1068274b9cbb1e5ab4e293ce5f429",
+  "totals": {
+    "corrections": 622,
+    "microsteps": 100,
+    "nonzero_bed": 60,
+    "nonzero_suspended_carbon": 255,
+    "nonzero_suspension": 268,
+    "nonzero_water": 1242,
+    "nonzero_water_corrections": 448,
+    "subface_times": 1244
+  },
+  "uncached_replay": "PASS",
+  "water_with_pores_solid_carbon_xy_abs_residual": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
